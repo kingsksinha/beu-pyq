@@ -1,0 +1,353 @@
+{
+  "id": "sem3_ml_2022_105602",
+  "semester": 3,
+  "subject_code": "ml",
+  "subject_name": "Machine Learning",
+  "year": "2022",
+  "exam_code": "105602",
+  "duration": "3 Hours",
+  "full_marks": "70",
+  "title": "B.Tech 6th Semester Exam., 2022 ( New Course ) Machine Learning Time: 3 Hours Code: 105602 Full Marks: 70",
+  "source": "https://www.beuconnect.in/pyq/cse/6th-sem/machine-learning",
+  "question_count": 9,
+  "total_subquestions": 27,
+  "max_freq": 1,
+  "has_mcq": true,
+  "instructions": [
+    "The marks are indicated in the right-hand margin.",
+    "There are NINE questions in this paper.",
+    "Attempt FIVE questions in all.",
+    "Question No. 1 is compulsory."
+  ],
+  "questions": [
+    {
+      "id": "sem3_ml_2022_105602_q1",
+      "number": 1,
+      "title": "Q.1 Choose the correct answer/Answer the following (Any seven):",
+      "marks": "[2×7=14]",
+      "subQuestions": [
+        {
+          "id": "sem3_ml_2022_105602_q1_s1",
+          "subNumber": "a",
+          "text": "Which of the following is false regarding regression?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "It relates inputs to outputs.",
+            "It is used for prediction.",
+            "It may be used for interpretation.",
+            "It discovers causal relationships."
+          ]
+        },
+        {
+          "id": "sem3_ml_2022_105602_q1_s2",
+          "subNumber": "b",
+          "text": "Consider a linear-regression model with N = 3 and D = 1 with input-output pairs as follows: y1 = 22, x1 = 1, y2 = 3, x2 = 1, y3 = 3, x3 = 2. What is the gradient of mean-square error (MSE) with respect to β1 when β0 = 0 and β1 = 1? Give your answer correct to two decimal digits.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_ml_2022_105602_q1_s3",
+          "subNumber": "c",
+          "text": "You observe the following while fitting a linear regression to the data: As you increase the amount of training data, the test error decreases and the training error increases. The train error is quite low (almost what you expect it to), while the test error is much higher than the train error. What do you think is the main reason behind this behaviour? Choose the most probable option:",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "High variance",
+            "High model bias",
+            "High estimation bias",
+            "None of the above"
+          ]
+        },
+        {
+          "id": "sem3_ml_2022_105602_q1_s4",
+          "subNumber": "d",
+          "text": "The square of the correlation coefficient r^2 will always be positive and is called the",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "regression",
+            "coefficient of determination",
+            "KNN",
+            "algorithm"
+          ]
+        },
+        {
+          "id": "sem3_ml_2022_105602_q1_s5",
+          "subNumber": "e",
+          "text": "The parameter β0 is termed as intercept term and the parameter β1 is termed as slope parameter. These parameters are usually called as",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "regressionists",
+            "coefficients",
+            "regressive",
+            "regression coefficients"
+          ]
+        },
+        {
+          "id": "sem3_ml_2022_105602_q1_s6",
+          "subNumber": "f",
+          "text": "In order to calculate confidence intervals and hypothesis tests, it is assumed that the errors are independent and normally distributed with mean zero and",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "mean",
+            "variance",
+            "SD",
+            "KNN"
+          ]
+        },
+        {
+          "id": "sem3_ml_2022_105602_q1_s7",
+          "subNumber": "g",
+          "text": "Which of the following is true about residuals?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Lower is better",
+            "Higher is better",
+            "(i) or (ii) depending on the situation",
+            "None of the above"
+          ]
+        },
+        {
+          "id": "sem3_ml_2022_105602_q1_s8",
+          "subNumber": "h",
+          "text": "Suppose that we have N independent variables (X1, X2, ..., Xn) and dependent variable is Y. Now imagine that you are applying linear regression by fitting the best fit line using least square error on this data. You found that correlation coefficient for one of its variables (Say X1) with Y is -0.95. Which of the following is true for X1?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Relation between X1 and Y is weak",
+            "Relation between X1 and Y is strong",
+            "Relation between X1 and Y is neutral",
+            "Correlation cannot judge the relationship"
+          ]
+        },
+        {
+          "id": "sem3_ml_2022_105602_q1_s9",
+          "subNumber": "i",
+          "text": "Suppose you plotted a scatter plot between the residuals and predicted values in linear regression and you found that there is a relationship between them. Which of the following conclusions would you make about this situation?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Since there is a relationship, it means our model is not good",
+            "Since there is a relationship, it means our model is good",
+            "Cannot say",
+            "None of the above"
+          ]
+        },
+        {
+          "id": "sem3_ml_2022_105602_q1_s10",
+          "subNumber": "j",
+          "text": "What would be the root mean square training error for this data if you run a linear regression model of the form (Y = A0 + A1X)?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Less than zero",
+            "Greater than zero",
+            "Equal to zero",
+            "None of the above"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sem3_ml_2022_105602_q2",
+      "number": 2,
+      "title": "Q.2",
+      "marks": "",
+      "subQuestions": [
+        {
+          "id": "sem3_ml_2022_105602_q2_s1",
+          "subNumber": "a",
+          "text": "Discuss various challenges in machine learning based applications with suitable examples.",
+          "freq": 1,
+          "stars": "",
+          "marks": "[7]"
+        },
+        {
+          "id": "sem3_ml_2022_105602_q2_s2",
+          "subNumber": "b",
+          "text": "Consider a learning problem where each instance is described by a conjunction of n Boolean attributes a1 ··· an. Thus, a typical instance would be (a1 = T) ∧ (a2 = F) ∧ ··· ∧ (an = T). Now consider a hypothesis space H in which each hypothesis is a disjunction of constraints over these attributes. For example, a typical hypothesis would be (a1 = T) ∨ (a5 = F) ∨ (a7 = T). Propose an algorithm that accepts a sequence of training examples and outputs a consistent hypothesis if one exists. Your algorithm should run in time that is polynomial in n and in the number of training examples.",
+          "freq": 1,
+          "stars": "",
+          "marks": "[7]"
+        }
+      ]
+    },
+    {
+      "id": "sem3_ml_2022_105602_q3",
+      "number": 3,
+      "title": "Q.3",
+      "marks": "",
+      "subQuestions": [
+        {
+          "id": "sem3_ml_2022_105602_q3_s1",
+          "subNumber": "a",
+          "text": "Consider the following set of training examples:\nInstance | Classification | a1 | a2 |\n1 | + | T | T |\n2 | + | T | T |\n3 | − | T | F |\n4 | + | F | F |\n5 | − | F | T |\n6 | − | F | T |\nWhat is the entropy of this collection of training examples with respect to the target function classification?\nWhat is the information gain of a2 relative to these training examples?",
+          "freq": 1,
+          "stars": "",
+          "marks": "[6]"
+        },
+        {
+          "id": "sem3_ml_2022_105602_q3_s2",
+          "subNumber": "b",
+          "text": "Design a two-input perceptron that implements the Boolean function A ∧ B. Design a two-layer network of perceptrons that implements A XOR B.",
+          "freq": 1,
+          "stars": "",
+          "marks": "[8]"
+        }
+      ]
+    },
+    {
+      "id": "sem3_ml_2022_105602_q4",
+      "number": 4,
+      "title": "Q.4",
+      "marks": "",
+      "subQuestions": [
+        {
+          "id": "sem3_ml_2022_105602_q4_s1",
+          "subNumber": "a",
+          "text": "Consider a two-layer feedforward ANN with two inputs a and b, one hidden unit c, and one output unit d. This network has five weights (wca, wcb, wc0, wdc, wd0), where wx0 represents the threshold weight for unit x. Initialize these weights to the values (·.1, ·.1, ·.1, ·.1, ·.1), then give their values after each of the first two training iterations of the BACKPROPAGATION algorithm. Assume learning rate η = 0.3, momentum α = 0.9, incremental weight updates, and the following training examples:\na | b | d |\n1 | 0 | 1 |\n0 | 1 | 0 |",
+          "freq": 1,
+          "stars": "",
+          "marks": "[7]"
+        },
+        {
+          "id": "sem3_ml_2022_105602_q4_s2",
+          "subNumber": "b",
+          "text": "Draw two-class, two-dimensional data such that (i) PCA and LDA find the same direction and (ii) PCA and LDA find totally different directions.",
+          "freq": 1,
+          "stars": "",
+          "marks": "[7]"
+        }
+      ]
+    },
+    {
+      "id": "sem3_ml_2022_105602_q5",
+      "number": 5,
+      "title": "Q.5",
+      "marks": "",
+      "subQuestions": [
+        {
+          "id": "sem3_ml_2022_105602_q5_s1",
+          "subNumber": "a",
+          "text": "Suppose you test a hypothesis h and find that it commits r = 300 errors on a sample S of n = 1000 randomly drawn test examples. What is the standard deviation in errors(h)? How does this compare to the standard deviation in the example at the end of Section 5.3.4?",
+          "freq": 1,
+          "stars": "",
+          "marks": "[6]"
+        },
+        {
+          "id": "sem3_ml_2022_105602_q5_s2",
+          "subNumber": "b",
+          "text": "Considering the training data provided in the following table, try to build an associative classifier model by generating all relevant association rules with support and confidence thresholds 10% and 60% respectively. Classify using this model the new example: age ≤ 30, income = medium, student = yes, credit-rating = fair, selecting the rule with the highest confidence. What would be the classification if we choose to vote the class among all rules that apply?\nRID | age | income | student | credit_rating | class:buys_computer |\n1 | ≤ 30 | high | no | fair | no |\n2 | ≤ 30 | high | no | excellent | no |\n3 | 31...40 | high | no | fair | yes |\n4 | > 40 | medium | no | fair | yes |\n5 | > 40 | low | yes | fair | yes |\n6 | > 40 | low | yes | excellent | no |\n7 | 31...40 | low | yes | excellent | yes |\n8 | ≤ 30 | medium | no | fair | no |\n9 | ≤ 30 | low | yes | fair | yes |\n10 | > 40 | medium | yes | fair | yes |\n11 | ≤ 30 | medium | yes | excellent | yes |\n12 | 31...40 | medium | no | excellent | yes |\n13 | 31...40 | high | yes | fair | yes |\n14 | > 40 | medium | no | excellent | no |",
+          "freq": 1,
+          "stars": "",
+          "marks": "[8]"
+        }
+      ]
+    },
+    {
+      "id": "sem3_ml_2022_105602_q6",
+      "number": 6,
+      "title": "Q.6",
+      "marks": "",
+      "subQuestions": [
+        {
+          "id": "sem3_ml_2022_105602_q6_s1",
+          "subNumber": "a",
+          "text": "Draw the Bayesian belief network that represents the conditional independence assumptions of the naive Bayes classifier for the Play Tennis problem stated in the following table. Give the conditional probability table associated with the node wind.\nDay | Outlook | Temperature | Humidity | Wind | PlayTennis |\nD1 | Sunny | Hot | High | Weak | No |\nD2 | Sunny | Hot | High | Strong | No |\nD3 | Overcast | Hot | High | Weak | Yes |\nD4 | Rain | Mild | High | Weak | Yes |\nD5 | Rain | Cool | Normal | Weak | Yes |\nD6 | Rain | Cool | Normal | Strong | No |\nD7 | Overcast | Cool | Normal | Strong | Yes |\nD8 | Sunny | Mild | High | Weak | No |\nD9 | Sunny | Cool | Normal | Weak | Yes |\nD10 | Rain | Mild | Normal | Weak | Yes |\nD11 | Sunny | Mild | Normal | Strong | Yes |\nD12 | Overcast | Mild | High | Strong | Yes |\nD13 | Overcast | Hot | Normal | Weak | Yes |\nD14 | Rain | Mild | High | Strong | No |",
+          "freq": 1,
+          "stars": "",
+          "marks": "[8]"
+        },
+        {
+          "id": "sem3_ml_2022_105602_q6_s2",
+          "subNumber": "b",
+          "text": "What is kernel regression and noise variance? Explain in detail.",
+          "freq": 1,
+          "stars": "",
+          "marks": "[6]"
+        }
+      ]
+    },
+    {
+      "id": "sem3_ml_2022_105602_q7",
+      "number": 7,
+      "title": "Q.7",
+      "marks": "",
+      "subQuestions": [
+        {
+          "id": "sem3_ml_2022_105602_q7_s1",
+          "subNumber": "a",
+          "text": "What is the lazy version of the eager decision tree learning algorithm? What are the advantages and disadvantages of your lazy algorithm compare to the original eager algorithm?",
+          "freq": 1,
+          "stars": "",
+          "marks": "[6]"
+        },
+        {
+          "id": "sem3_ml_2022_105602_q7_s2",
+          "subNumber": "b",
+          "text": "What is clustering? Why do we use this in machine learning? Discuss the following algorithms:\nK-means\nK-medoid",
+          "freq": 1,
+          "stars": "",
+          "marks": "[8]"
+        }
+      ]
+    },
+    {
+      "id": "sem3_ml_2022_105602_q8",
+      "number": 8,
+      "title": "Q.8",
+      "marks": "",
+      "subQuestions": [
+        {
+          "id": "sem3_ml_2022_105602_q8_s1",
+          "subNumber": "a",
+          "text": "How can machine learning techniques help to identify forged data recognition application? Explain the method in detail.",
+          "freq": 1,
+          "stars": "",
+          "marks": "[7]"
+        },
+        {
+          "id": "sem3_ml_2022_105602_q8_s2",
+          "subNumber": "b",
+          "text": "Differentiate between supervised and unsupervised training. Explain with suitable examples.",
+          "freq": 1,
+          "stars": "",
+          "marks": "[7]"
+        }
+      ]
+    },
+    {
+      "id": "sem3_ml_2022_105602_q9",
+      "number": 9,
+      "title": "Q.9 Write short notes on the following:",
+      "marks": "[4+5+5]",
+      "subQuestions": [
+        {
+          "id": "sem3_ml_2022_105602_q9_s1",
+          "subNumber": "a",
+          "text": "Linear Algebra for ML",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_ml_2022_105602_q9_s2",
+          "subNumber": "b",
+          "text": "ANN",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_ml_2022_105602_q9_s3",
+          "subNumber": "c",
+          "text": "Reinforcement Learning",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    }
+  ]
+}

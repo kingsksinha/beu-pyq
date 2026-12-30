@@ -1,0 +1,352 @@
+{
+  "id": "sem2_analog-electronics_2025_103302",
+  "semester": 2,
+  "subject_code": "analog-electronics",
+  "subject_name": "Analog Electronics",
+  "year": "2025",
+  "exam_code": "103302",
+  "duration": "03 Hours",
+  "full_marks": "70",
+  "title": "Bihar Engineering University, Patna B.Tech 3rd Semester Exam., 2025 Analog Electronics Time: 03 Hours Code: 103302 Semester: III Full Marks: 70",
+  "source": "https://www.beuconnect.in/pyq/electrical/3rd-sem/analog-electronics",
+  "question_count": 9,
+  "total_subquestions": 28,
+  "max_freq": 1,
+  "has_mcq": true,
+  "instructions": [
+    "The marks are indicated in the right-hand margin.",
+    "There are NINE questions in this paper.",
+    "Attempt FIVE questions in all.",
+    "Question No. 1 is compulsory."
+  ],
+  "questions": [
+    {
+      "id": "sem2_analog-electronics_2025_103302_q1",
+      "number": 1,
+      "title": "Q.1 Choose the correct option / answer the following (Any seven questions only)",
+      "marks": "[2 x 7 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem2_analog-electronics_2025_103302_q1_s1",
+          "subNumber": "a",
+          "text": "For a phase shift oscillator with equal RC sections, frequency is",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "1/2πRC",
+            "1/πRC",
+            "1/(2πRC√6)",
+            "1/RC"
+          ]
+        },
+        {
+          "id": "sem2_analog-electronics_2025_103302_q1_s2",
+          "subNumber": "b",
+          "text": "In a Zener regulator, maximum power dissipation occurs when",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "The Load current is maximum",
+            "Input voltage is minimum",
+            "The Load current is minimum",
+            "Zener is off"
+          ]
+        },
+        {
+          "id": "sem2_analog-electronics_2025_103302_q1_s3",
+          "subNumber": "c",
+          "text": "An 8-bit ADC with a 5V reference has a resolution",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "19.53 mV",
+            "10 mV",
+            "5 mV",
+            "2.5 mV"
+          ]
+        },
+        {
+          "id": "sem2_analog-electronics_2025_103302_q1_s4",
+          "subNumber": "d",
+          "text": "In BJT, high-frequency response is limited by",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Resistances",
+            "Inductance",
+            "Capacitances",
+            "Power"
+          ]
+        },
+        {
+          "id": "sem2_analog-electronics_2025_103302_q1_s5",
+          "subNumber": "e",
+          "text": "A silicon diode at 300K carries 1 mA at 0.7V. The current at 0.8V is approximately",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "2 mA",
+            "5 mA",
+            "10 mA",
+            "20 mA"
+          ]
+        },
+        {
+          "id": "sem2_analog-electronics_2025_103302_q1_s6",
+          "subNumber": "f",
+          "text": "In a PN junction under forward bias, the depletion region",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Widens",
+            "Narrows",
+            "Remains same",
+            "Breaks"
+          ]
+        },
+        {
+          "id": "sem2_analog-electronics_2025_103302_q1_s7",
+          "subNumber": "g",
+          "text": "MOSFET, in saturation region",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "V_(DS) < V_(GS) − V_(T)",
+            "V_(DS) > V_(GS) − V_(T)",
+            "V_(GS) < V_(T)",
+            "None"
+          ]
+        },
+        {
+          "id": "sem2_analog-electronics_2025_103302_q1_s8",
+          "subNumber": "h",
+          "text": "In reverse bias, diode behaves like",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Short circuit",
+            "Open circuit",
+            "Capacitor",
+            "Inductor"
+          ]
+        },
+        {
+          "id": "sem2_analog-electronics_2025_103302_q1_s9",
+          "subNumber": "i",
+          "text": "MOSFET acts as current source in",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Cutoff",
+            "Triode",
+            "Saturation",
+            "Breakdown"
+          ]
+        },
+        {
+          "id": "sem2_analog-electronics_2025_103302_q1_s10",
+          "subNumber": "j",
+          "text": "In an op-amp circuit, slew rate limits",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Gain",
+            "Frequency response",
+            "Rate of output change",
+            "Offset"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sem2_analog-electronics_2025_103302_q2",
+      "number": 2,
+      "title": "Q.2",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem2_analog-electronics_2025_103302_q2_s1",
+          "subNumber": "a",
+          "text": "Explain the current mirror circuit and its applications.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_analog-electronics_2025_103302_q2_s2",
+          "subNumber": "b",
+          "text": "Explain the instrumentation amplifier and its advantages.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem2_analog-electronics_2025_103302_q3",
+      "number": 3,
+      "title": "Q.3",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem2_analog-electronics_2025_103302_q3_s1",
+          "subNumber": "a",
+          "text": "Explain the working of a bridge rectifier with waveform diagrams.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_analog-electronics_2025_103302_q3_s2",
+          "subNumber": "b",
+          "text": "Design a square-wave generator using an op-amp and explain its operation.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem2_analog-electronics_2025_103302_q4",
+      "number": 4,
+      "title": "Q.4",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem2_analog-electronics_2025_103302_q4_s1",
+          "subNumber": "a",
+          "text": "Explain the small-signal model of MOSFET.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_analog-electronics_2025_103302_q4_s2",
+          "subNumber": "b",
+          "text": "Derive the expression for the voltage gain of a non-inverting amplifier.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem2_analog-electronics_2025_103302_q5",
+      "number": 5,
+      "title": "Q.5",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem2_analog-electronics_2025_103302_q5_s1",
+          "subNumber": "a",
+          "text": "Calculate the input and output impedance of a CE BJT amplifier.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_analog-electronics_2025_103302_q5_s2",
+          "subNumber": "b",
+          "text": "Evaluate the limitations of differential amplifiers in practical applications.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem2_analog-electronics_2025_103302_q6",
+      "number": 6,
+      "title": "Q.6",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem2_analog-electronics_2025_103302_q6_s1",
+          "subNumber": "a",
+          "text": "Describe the basic working principle of a differential amplifier.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_analog-electronics_2025_103302_q6_s2",
+          "subNumber": "b",
+          "text": "Explain the structure and operation of MOSFET.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem2_analog-electronics_2025_103302_q7",
+      "number": 7,
+      "title": "Q.7",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem2_analog-electronics_2025_103302_q7_s1",
+          "subNumber": "a",
+          "text": "Design a PI controller using an op-amp and explain its advantage over P controller.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_analog-electronics_2025_103302_q7_s2",
+          "subNumber": "b",
+          "text": "Explain the operation of a clipping circuit and design a positive clipper.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem2_analog-electronics_2025_103302_q8",
+      "number": 8,
+      "title": "Q.8",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem2_analog-electronics_2025_103302_q8_s1",
+          "subNumber": "a",
+          "text": "Derive expressions for upper and lower threshold voltages in a Schmitt trigger by taking a suitable circuit diagram.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_analog-electronics_2025_103302_q8_s2",
+          "subNumber": "b",
+          "text": "Examine the impact of input bias current on op-amp circuits.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem2_analog-electronics_2025_103302_q9",
+      "number": 9,
+      "title": "Q.9 Write short notes on any two of the following:",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem2_analog-electronics_2025_103302_q9_s1",
+          "subNumber": "a",
+          "text": "Hybrid-π model of BJT",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_analog-electronics_2025_103302_q9_s2",
+          "subNumber": "b",
+          "text": "Waveform shaping circuits using op-amp",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_analog-electronics_2025_103302_q9_s3",
+          "subNumber": "c",
+          "text": "Need for filters in rectifier circuits",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_analog-electronics_2025_103302_q9_s4",
+          "subNumber": "d",
+          "text": "Miller’s theorem",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    }
+  ]
+}

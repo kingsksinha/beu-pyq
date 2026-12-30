@@ -1,0 +1,327 @@
+{
+  "id": "sem2_structure_2025_101408",
+  "semester": 2,
+  "subject_code": "structure",
+  "subject_name": "Structural Analysis",
+  "year": "2025",
+  "exam_code": "101408",
+  "duration": "03 Hours",
+  "full_marks": "70",
+  "title": "Bihar Engineering University, Patna B.Tech 4th Semester Exam., 2025 Structural Analysis Time: 03 Hours Code: 101408 Semester: IV Full Marks: 70",
+  "source": "https://www.beuconnect.in/pyq/civil/4th-sem/structural-analysis-code-101408",
+  "question_count": 9,
+  "total_subquestions": 23,
+  "max_freq": 1,
+  "has_mcq": true,
+  "instructions": [
+    "The marks are indicated in the right-hand margin.",
+    "There are NINE questions in this paper.",
+    "Attempt FIVE questions in all.",
+    "Question No. 1 is compulsory."
+  ],
+  "questions": [
+    {
+      "id": "sem2_structure_2025_101408_q1",
+      "number": 1,
+      "title": "Q.1 Choose the correct option / answer the following (Any seven question only):",
+      "marks": "[2 x 7 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem2_structure_2025_101408_q1_s1",
+          "subNumber": "a",
+          "text": "In the force method, the unknowns are primarily",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Redundant forces",
+            "Rotations only",
+            "Member stiffness",
+            "Joint displacements"
+          ]
+        },
+        {
+          "id": "sem2_structure_2025_101408_q1_s2",
+          "subNumber": "b",
+          "text": "Flexibility coefficient represents",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Moment caused by unit load",
+            "Displacement caused by unit force",
+            "Stress per unit strain",
+            "Force required for unit displacement"
+          ]
+        },
+        {
+          "id": "sem2_structure_2025_101408_q1_s3",
+          "subNumber": "c",
+          "text": "Castigliano’s theorem is commonly used in force method to compute",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Redundant forces",
+            "Strains",
+            "Displacements",
+            "Reactions"
+          ]
+        },
+        {
+          "id": "sem2_structure_2025_101408_q1_s4",
+          "subNumber": "d",
+          "text": "The point of contraflexure is the point where",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Shear force is zero",
+            "Bending moment is maximum",
+            "Bending moment changes sign",
+            "Deflection is maximum"
+          ]
+        },
+        {
+          "id": "sem2_structure_2025_101408_q1_s5",
+          "subNumber": "e",
+          "text": "A Castigliano’s Second Theorem is applicable when",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Material is nonlinear",
+            "Structure behaves elastically",
+            "Loads are dynamic",
+            "Temperature effects dominate"
+          ]
+        },
+        {
+          "id": "sem2_structure_2025_101408_q1_s6",
+          "subNumber": "f",
+          "text": "In moment distribution method, the distribution factor at a joint depends on",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Load on the member",
+            "Flexural rigidity of connected members",
+            "Length of member",
+            "Support conditions only"
+          ]
+        },
+        {
+          "id": "sem2_structure_2025_101408_q1_s7",
+          "subNumber": "g",
+          "text": "For a linearly elastic structure, the strain energy is equal to",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Total potential energy",
+            "Plastic work",
+            "Kinetic energy",
+            "External work done"
+          ]
+        },
+        {
+          "id": "sem2_structure_2025_101408_q1_s8",
+          "subNumber": "h",
+          "text": "The carry-over factor in moment distribution method for a prismatic member is",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "1",
+            "1/2",
+            "1/3",
+            "2/3"
+          ]
+        },
+        {
+          "id": "sem2_structure_2025_101408_q1_s9",
+          "subNumber": "i",
+          "text": "Cantilever method is best suited for analysis of",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Single-storey frames",
+            "Low-rise frames",
+            "Tall multi-storey frames",
+            "Simply supported beams"
+          ]
+        },
+        {
+          "id": "sem2_structure_2025_101408_q1_s10",
+          "subNumber": "j",
+          "text": "The portal method generally neglects the effect of",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Axial forces in columns",
+            "Bending moments in beams",
+            "Shear forces",
+            "Storey shear distribution"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sem2_structure_2025_101408_q2",
+      "number": 2,
+      "title": "Q.2 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem2_structure_2025_101408_q2_s1",
+          "subNumber": "a",
+          "text": "State and explain the Principle of Minimum Potential Energy.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_structure_2025_101408_q2_s2",
+          "subNumber": "b",
+          "text": "State Castigliano’s second theorem and explain how it differs from the first theorem.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem2_structure_2025_101408_q3",
+      "number": 3,
+      "title": "Q.3 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem2_structure_2025_101408_q3_s1",
+          "subNumber": "a",
+          "text": "A cantilever beam with support at left end have span length of L is subjected to a tip moment of M. Evaluate slope and deflection at a point (3L/4) from left support. Assume EI of the given beam to be constant",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_structure_2025_101408_q3_s2",
+          "subNumber": "b",
+          "text": "Name the type of rolling loads for which the absolute maximum bending moment occurs at the mid span of a beam?",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem2_structure_2025_101408_q4",
+      "number": 4,
+      "title": "Q.4 Solve both questions :",
+      "marks": "[4+10=14]",
+      "subQuestions": [
+        {
+          "id": "sem2_structure_2025_101408_q4_s1",
+          "subNumber": "a",
+          "text": "State Muller Breslau’s principle",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_structure_2025_101408_q4_s2",
+          "subNumber": "b",
+          "text": "A simply supported beam has a span of 16 m is subjected to a UDL (dead load) of 5 kN/m and a UDL (live load) of 8 kN/m (longer than the span) traveling from left to right. Draw the ILD for shear force and bending moment at a section 4 m from the left end. Use these diagrams to determine the maximum shear force and bending moment at this section.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem2_structure_2025_101408_q5",
+      "number": 5,
+      "title": "Q.5 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem2_structure_2025_101408_q5_s1",
+          "subNumber": "a",
+          "text": "A cantilever beam of length L carries a point load P at the free end and a moment M at the same point. Using the moment area method, determine the free-end slope and deflection.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_structure_2025_101408_q5_s2",
+          "subNumber": "b",
+          "text": "Discuss about the sway in frames also discuss about sway correction.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem2_structure_2025_101408_q6",
+      "number": 6,
+      "title": "Q.6",
+      "marks": "[14]",
+      "subQuestions": [
+        {
+          "id": "sem2_structure_2025_101408_q6_s1",
+          "subNumber": "a",
+          "text": "Analyze the continuous beam ABC shown in Fig. 6.1 by slope deflection method and sketch the bending moment and shear force diagram. Take EI = constant.",
+          "freq": 1,
+          "stars": "",
+          "images": [
+            "img/beuconnect/CE_101408_2025_6.jpeg"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sem2_structure_2025_101408_q7",
+      "number": 7,
+      "title": "Q.7",
+      "marks": "[14]",
+      "subQuestions": [
+        {
+          "id": "sem2_structure_2025_101408_q7_s1",
+          "subNumber": "a",
+          "text": "Analyse the portal frame shown in figure 7.1 by slope deflection method and determine the shear force and bending moment diagram.",
+          "freq": 1,
+          "stars": "",
+          "images": [
+            "img/beuconnect/CE_101408_2025_7.jpeg"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sem2_structure_2025_101408_q8",
+      "number": 8,
+      "title": "Q.8",
+      "marks": "[14]",
+      "subQuestions": [
+        {
+          "id": "sem2_structure_2025_101408_q8_s1",
+          "subNumber": "a",
+          "text": "For the continuous beam shown in Fig. 7.1, Determine the support reactions and draw the shear force and bending moment diagram using Moment Distribution method.",
+          "freq": 1,
+          "stars": "",
+          "images": [
+            "img/beuconnect/CE_101408_2025_8.jpeg"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sem2_structure_2025_101408_q9",
+      "number": 9,
+      "title": "Q.9 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem2_structure_2025_101408_q9_s1",
+          "subNumber": "a",
+          "text": "Compare force methods, displacement methods, and energy methods of structural analysis.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_structure_2025_101408_q9_s2",
+          "subNumber": "b",
+          "text": "Discuss about the Portal and cantilever method for the analysis of multi-storey frames.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    }
+  ],
+  "variant": "Force method"
+}

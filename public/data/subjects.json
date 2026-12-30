@@ -54,8 +54,8 @@
       "2023",
       "2024"
     ],
-    "paperCount": 5,
-    "totalSubquestions": 126,
+    "paperCount": 6,
+    "totalSubquestions": 154,
     "maxFreq": 4
   },
   {
@@ -70,6 +70,19 @@
     ],
     "paperCount": 2,
     "totalSubquestions": 46,
+    "maxFreq": 1
+  },
+  {
+    "code": "analog-electronics",
+    "name": "Analog Electronics",
+    "semesters": [
+      2
+    ],
+    "years": [
+      "2025"
+    ],
+    "paperCount": 1,
+    "totalSubquestions": 28,
     "maxFreq": 1
   },
   {
@@ -133,6 +146,19 @@
     "maxFreq": 3
   },
   {
+    "code": "artificial-neural-network",
+    "name": "Artificial Neural Network",
+    "semesters": [
+      4
+    ],
+    "years": [
+      "2022"
+    ],
+    "paperCount": 1,
+    "totalSubquestions": 22,
+    "maxFreq": 1
+  },
+  {
     "code": "automan",
     "name": "Automation in Manufacturing",
     "semesters": [
@@ -171,10 +197,11 @@
       "2022",
       "2023",
       "2024",
-      "2025"
+      "2025",
+      "2026"
     ],
-    "paperCount": 9,
-    "totalSubquestions": 242,
+    "paperCount": 10,
+    "totalSubquestions": 270,
     "maxFreq": 7
   },
   {
@@ -231,12 +258,13 @@
     "years": [
       "2020",
       "2021",
+      "2022",
       "2024",
       "2025",
       "2026"
     ],
-    "paperCount": 6,
-    "totalSubquestions": 153,
+    "paperCount": 8,
+    "totalSubquestions": 205,
     "maxFreq": 4
   },
   {
@@ -317,17 +345,20 @@
     "code": "cd",
     "name": "Compiler Design",
     "semesters": [
-      2
+      2,
+      3
     ],
     "years": [
       "2017",
       "2018",
       "2019",
       "2022",
-      "2023"
+      "2023",
+      "2025",
+      "2026"
     ],
-    "paperCount": 5,
-    "totalSubquestions": 128,
+    "paperCount": 7,
+    "totalSubquestions": 184,
     "maxFreq": 9
   },
   {
@@ -343,12 +374,13 @@
       "2017",
       "2018",
       "2019",
+      "2022",
       "2023",
       "2025",
       "2026"
     ],
-    "paperCount": 9,
-    "totalSubquestions": 234,
+    "paperCount": 10,
+    "totalSubquestions": 253,
     "maxFreq": 4
   },
   {
@@ -404,15 +436,32 @@
     "code": "cs",
     "name": "Control Systems",
     "semesters": [
-      2
+      2,
+      3
     ],
     "years": [
       "2012",
-      "2020"
+      "2020",
+      "2022",
+      "2024",
+      "2025"
     ],
-    "paperCount": 2,
-    "totalSubquestions": 45,
+    "paperCount": 5,
+    "totalSubquestions": 128,
     "maxFreq": 3
+  },
+  {
+    "code": "control-systems-design",
+    "name": "Control Systems Design",
+    "semesters": [
+      4
+    ],
+    "years": [
+      "2022"
+    ],
+    "paperCount": 1,
+    "totalSubquestions": 26,
+    "maxFreq": 1
   },
   {
     "code": "cryptography-and-network-security",
@@ -447,10 +496,11 @@
       4
     ],
     "years": [
+      "2022",
       "2025"
     ],
-    "paperCount": 1,
-    "totalSubquestions": 28,
+    "paperCount": 2,
+    "totalSubquestions": 56,
     "maxFreq": 1
   },
   {
@@ -491,27 +541,30 @@
       "2020",
       "2022",
       "2023",
+      "2024",
       "2025"
     ],
-    "paperCount": 6,
-    "totalSubquestions": 148,
+    "paperCount": 7,
+    "totalSubquestions": 174,
     "maxFreq": 3
   },
   {
     "code": "dbms",
     "name": "Database Management Systems",
     "semesters": [
-      2
+      2,
+      3
     ],
     "years": [
       "2017",
       "2019",
       "2020",
       "2022",
+      "2025",
       "2026"
     ],
-    "paperCount": 5,
-    "totalSubquestions": 120,
+    "paperCount": 6,
+    "totalSubquestions": 148,
     "maxFreq": 2
   },
   {
@@ -539,27 +592,30 @@
       "2020",
       "2022",
       "2023",
+      "2025",
       "2026"
     ],
-    "paperCount": 6,
-    "totalSubquestions": 138,
+    "paperCount": 7,
+    "totalSubquestions": 166,
     "maxFreq": 4
   },
   {
     "code": "dome",
     "name": "Design of Machine Elements",
     "semesters": [
-      2
+      2,
+      3
     ],
     "years": [
       "2014",
       "2018",
       "2019",
       "2022",
-      "2024"
+      "2024",
+      "2025"
     ],
-    "paperCount": 5,
-    "totalSubquestions": 103,
+    "paperCount": 6,
+    "totalSubquestions": 129,
     "maxFreq": 2
   },
   {
@@ -599,10 +655,11 @@
       3
     ],
     "years": [
+      "2024",
       "2026"
     ],
-    "paperCount": 1,
-    "totalSubquestions": 28,
+    "paperCount": 2,
+    "totalSubquestions": 54,
     "maxFreq": 1
   },
   {
@@ -721,15 +778,17 @@
     "code": "eca",
     "name": "Electrical Circuit Analysis",
     "semesters": [
+      2,
       3
     ],
     "years": [
       "2020",
       "2022",
-      "2023"
+      "2023",
+      "2024"
     ],
-    "paperCount": 4,
-    "totalSubquestions": 103,
+    "paperCount": 5,
+    "totalSubquestions": 131,
     "maxFreq": 7
   },
   {
@@ -776,10 +835,11 @@
       "2018",
       "2019",
       "2020",
+      "2024",
       "2026"
     ],
-    "paperCount": 5,
-    "totalSubquestions": 135,
+    "paperCount": 6,
+    "totalSubquestions": 161,
     "maxFreq": 3
   },
   {
@@ -795,6 +855,19 @@
     "paperCount": 2,
     "totalSubquestions": 49,
     "maxFreq": 3
+  },
+  {
+    "code": "electromagnetic-waves",
+    "name": "Electromagnetic Waves",
+    "semesters": [
+      4
+    ],
+    "years": [
+      "2022"
+    ],
+    "paperCount": 1,
+    "totalSubquestions": 28,
+    "maxFreq": 1
   },
   {
     "code": "eim",
@@ -858,6 +931,21 @@
     "maxFreq": 4
   },
   {
+    "code": "estimation",
+    "name": "Engineering Economics, Estimation & Costing",
+    "semesters": [
+      3
+    ],
+    "years": [
+      "2023",
+      "2024",
+      "2025"
+    ],
+    "paperCount": 3,
+    "totalSubquestions": 78,
+    "maxFreq": 1
+  },
+  {
     "code": "geology",
     "name": "Engineering Geology",
     "semesters": [
@@ -891,10 +979,11 @@
       "2021",
       "2022",
       "2024",
-      "2025"
+      "2025",
+      "2026"
     ],
-    "paperCount": 9,
-    "totalSubquestions": 175,
+    "paperCount": 10,
+    "totalSubquestions": 194,
     "maxFreq": 5
   },
   {
@@ -969,15 +1058,17 @@
     "code": "em",
     "name": "Engineering Mechanics",
     "semesters": [
+      2,
       3
     ],
     "years": [
       "2020",
       "2021",
-      "2023"
+      "2023",
+      "2024"
     ],
-    "paperCount": 5,
-    "totalSubquestions": 122,
+    "paperCount": 6,
+    "totalSubquestions": 148,
     "maxFreq": 2
   },
   {
@@ -1073,6 +1164,7 @@
     "code": "formal",
     "name": "Formal Language & Automata Theory",
     "semesters": [
+      2,
       3
     ],
     "years": [
@@ -1080,10 +1172,12 @@
       "2019",
       "2020",
       "2021",
-      "2022"
+      "2022",
+      "2025",
+      "2026"
     ],
-    "paperCount": 5,
-    "totalSubquestions": 119,
+    "paperCount": 7,
+    "totalSubquestions": 175,
     "maxFreq": 4
   },
   {
@@ -1097,10 +1191,12 @@
       "2020",
       "2021",
       "2022",
+      "2024",
+      "2025",
       "2026"
     ],
-    "paperCount": 4,
-    "totalSubquestions": 103,
+    "paperCount": 6,
+    "totalSubquestions": 157,
     "maxFreq": 2
   },
   {
@@ -1193,10 +1289,11 @@
       "2021",
       "2022",
       "2023",
+      "2024",
       "2025"
     ],
-    "paperCount": 6,
-    "totalSubquestions": 143,
+    "paperCount": 7,
+    "totalSubquestions": 173,
     "maxFreq": 2
   },
   {
@@ -1223,6 +1320,19 @@
     ],
     "paperCount": 1,
     "totalSubquestions": 23,
+    "maxFreq": 1
+  },
+  {
+    "code": "internet-of-things",
+    "name": "Internet of Things",
+    "semesters": [
+      4
+    ],
+    "years": [
+      "2022"
+    ],
+    "paperCount": 1,
+    "totalSubquestions": 22,
     "maxFreq": 1
   },
   {
@@ -1280,6 +1390,20 @@
     "maxFreq": 1
   },
   {
+    "code": "linear-control-system",
+    "name": "Linear Control System",
+    "semesters": [
+      3
+    ],
+    "years": [
+      "2022",
+      "2025"
+    ],
+    "paperCount": 2,
+    "totalSubquestions": 53,
+    "maxFreq": 1
+  },
+  {
     "code": "lint",
     "name": "Linear Integrated Circuits and Applications",
     "semesters": [
@@ -1287,10 +1411,11 @@
     ],
     "years": [
       "2020",
+      "2021",
       "2025"
     ],
-    "paperCount": 2,
-    "totalSubquestions": 52,
+    "paperCount": 3,
+    "totalSubquestions": 76,
     "maxFreq": 3
   },
   {
@@ -1301,11 +1426,13 @@
       4
     ],
     "years": [
+      "2022",
       "2023",
+      "2025",
       "2026"
     ],
-    "paperCount": 2,
-    "totalSubquestions": 53,
+    "paperCount": 4,
+    "totalSubquestions": 108,
     "maxFreq": 2
   },
   {
@@ -1487,11 +1614,12 @@
       "2016",
       "2017",
       "2018",
+      "2023",
       "2025",
       "2026"
     ],
-    "paperCount": 5,
-    "totalSubquestions": 128,
+    "paperCount": 6,
+    "totalSubquestions": 157,
     "maxFreq": 3
   },
   {
@@ -1508,8 +1636,8 @@
       "2024",
       "2025"
     ],
-    "paperCount": 5,
-    "totalSubquestions": 129,
+    "paperCount": 6,
+    "totalSubquestions": 157,
     "maxFreq": 3
   },
   {
@@ -1563,6 +1691,7 @@
     "code": "power2",
     "name": "Power Systems – II",
     "semesters": [
+      3,
       4
     ],
     "years": [
@@ -1570,10 +1699,11 @@
       "2017",
       "2018",
       "2019",
-      "2020"
+      "2020",
+      "2024"
     ],
-    "paperCount": 5,
-    "totalSubquestions": 139,
+    "paperCount": 6,
+    "totalSubquestions": 165,
     "maxFreq": 5
   },
   {
@@ -1644,6 +1774,7 @@
     "code": "signals",
     "name": "Signals and Systems",
     "semesters": [
+      2,
       4
     ],
     "years": [
@@ -1651,10 +1782,11 @@
       "2020",
       "2022",
       "2023",
-      "2024"
+      "2024",
+      "2026"
     ],
-    "paperCount": 5,
-    "totalSubquestions": 144,
+    "paperCount": 6,
+    "totalSubquestions": 172,
     "maxFreq": 16
   },
   {
@@ -1664,10 +1796,11 @@
       4
     ],
     "years": [
+      "2022",
       "2025"
     ],
-    "paperCount": 1,
-    "totalSubquestions": 28,
+    "paperCount": 2,
+    "totalSubquestions": 48,
     "maxFreq": 1
   },
   {
@@ -1693,6 +1826,7 @@
     "code": "solid",
     "name": "Solid Mechanics",
     "semesters": [
+      2,
       4
     ],
     "years": [
@@ -1700,10 +1834,11 @@
       "2018",
       "2019",
       "2022",
-      "2023"
+      "2023",
+      "2025"
     ],
-    "paperCount": 5,
-    "totalSubquestions": 114,
+    "paperCount": 6,
+    "totalSubquestions": 142,
     "maxFreq": 3
   },
   {
@@ -1727,16 +1862,18 @@
     "code": "structure",
     "name": "Structural Analysis",
     "semesters": [
+      2,
       4
     ],
     "years": [
       "2018",
       "2019",
       "2022",
-      "2025"
+      "2025",
+      "2026"
     ],
-    "paperCount": 4,
-    "totalSubquestions": 92,
+    "paperCount": 6,
+    "totalSubquestions": 143,
     "maxFreq": 2
   },
   {
@@ -1824,10 +1961,12 @@
       3
     ],
     "years": [
+      "2023",
+      "2025",
       "2026"
     ],
-    "paperCount": 1,
-    "totalSubquestions": 28,
+    "paperCount": 3,
+    "totalSubquestions": 80,
     "maxFreq": 1
   },
   {
@@ -1845,8 +1984,8 @@
       "2025",
       "2026"
     ],
-    "paperCount": 11,
-    "totalSubquestions": 275,
+    "paperCount": 12,
+    "totalSubquestions": 303,
     "maxFreq": 14
   }
 ]

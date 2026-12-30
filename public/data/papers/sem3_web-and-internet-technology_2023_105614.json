@@ -1,0 +1,338 @@
+{
+  "id": "sem3_web-and-internet-technology_2023_105614",
+  "semester": 3,
+  "subject_code": "web-and-internet-technology",
+  "subject_name": "Web and Internet Technology",
+  "year": "2023",
+  "exam_code": "105614",
+  "duration": "03 Hours",
+  "full_marks": "70",
+  "title": "Bihar Engineering University, Patna End Semester Examination - 2023 Web and Internet Technology Time: 03 Hours Code: 105614 Semester: VI Full Marks: 70",
+  "source": "https://www.beuconnect.in/pyq/cse/6th-sem/web-and-internet-technology",
+  "question_count": 9,
+  "total_subquestions": 26,
+  "max_freq": 1,
+  "has_mcq": true,
+  "instructions": [
+    "The marks are indicated in the right-hand margin.",
+    "There are NINE questions in this paper.",
+    "Attempt FIVE questions in all.",
+    "Question No. 1 is compulsory."
+  ],
+  "questions": [
+    {
+      "id": "sem3_web-and-internet-technology_2023_105614_q1",
+      "number": 1,
+      "title": "Q.1 Choose the correct answer of the following (Any seven question\nonly):",
+      "marks": "[14]",
+      "subQuestions": [
+        {
+          "id": "sem3_web-and-internet-technology_2023_105614_q1_s1",
+          "subNumber": "a",
+          "text": "Which of the following tag is used to embed css in html page?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "<css>",
+            "<!DOCTYPE html>",
+            "<script>",
+            "<style>"
+          ]
+        },
+        {
+          "id": "sem3_web-and-internet-technology_2023_105614_q1_s2",
+          "subNumber": "b",
+          "text": "Which of the following is not a web server?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Apache tomcat",
+            "BlueGriffon",
+            "Jetty",
+            "Tornado"
+          ]
+        },
+        {
+          "id": "sem3_web-and-internet-technology_2023_105614_q1_s3",
+          "subNumber": "c",
+          "text": "Which of the following are automatically loaded and operate as a part of the browser?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Add-ons",
+            "Plug-ins",
+            "Utilities",
+            "Widgets"
+          ]
+        },
+        {
+          "id": "sem3_web-and-internet-technology_2023_105614_q1_s4",
+          "subNumber": "d",
+          "text": "A characteristic of a file server is which of the following?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Acts as a fat client and is limited to one PC",
+            "Manages file operations and is limited to one PC",
+            "Acts as a fat client and is shared on a network",
+            "Manages file operations and is shared on a network"
+          ]
+        },
+        {
+          "id": "sem3_web-and-internet-technology_2023_105614_q1_s5",
+          "subNumber": "e",
+          "text": "Which of the following is the correct syntax for adding an external style sheet?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "<style href='main.css'></style>",
+            "<style src='main.css'></style>",
+            "<link rel='stylesheet' type=\"text/css\" src='main.css'>",
+            "<link rel='stylesheet' type=\"text/css\" href='main.css'>"
+          ]
+        },
+        {
+          "id": "sem3_web-and-internet-technology_2023_105614_q1_s6",
+          "subNumber": "f",
+          "text": "What is HTML?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "HTML describes the structure of a webpage",
+            "HTML is the standard markup language mainly used to create web pages",
+            "HTML consists of a set of elements that helps the browser how to view the content",
+            "All of the mentioned"
+          ]
+        },
+        {
+          "id": "sem3_web-and-internet-technology_2023_105614_q1_s7",
+          "subNumber": "g",
+          "text": "What is an event in delegation event model used by Java programming language?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "An event is an object that describes a state change in a source",
+            "An event is an object that describes a state change in processing",
+            "An event is an object that describes any change by the user and system",
+            "An event is a class used for defining objects, to create events"
+          ]
+        },
+        {
+          "id": "sem3_web-and-internet-technology_2023_105614_q1_s8",
+          "subNumber": "h",
+          "text": "XML is designed to ____ and ____ data.",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "design, style",
+            "design, send",
+            "store, style",
+            "store, transport"
+          ]
+        },
+        {
+          "id": "sem3_web-and-internet-technology_2023_105614_q1_s9",
+          "subNumber": "i",
+          "text": "What will be the output of the following JavaScript code snippet?\n<p id=\"demo\"></p>\nvar txt1 = \"BEU_\";\nvar txt2 = \"Javascript\";\ndocument.getElementById(\"demo\").innerHTML = txt1 + txt2;",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "error",
+            "BEU_ Javascript",
+            "undefined",
+            "BEU_Javascript"
+          ]
+        },
+        {
+          "id": "sem3_web-and-internet-technology_2023_105614_q1_s10",
+          "subNumber": "j",
+          "text": "Which server supports Ajax?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "WWW",
+            "SMTP",
+            "HTTP",
+            "All of the above"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sem3_web-and-internet-technology_2023_105614_q2",
+      "number": 2,
+      "title": "Q.2 Solve both questions :",
+      "marks": "[14]",
+      "subQuestions": [
+        {
+          "id": "sem3_web-and-internet-technology_2023_105614_q2_s1",
+          "subNumber": "a",
+          "text": "Explain TCP/IP in detail.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_web-and-internet-technology_2023_105614_q2_s2",
+          "subNumber": "b",
+          "text": "Explain the server-side scripting and client-side scripting in detail with examples.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_web-and-internet-technology_2023_105614_q3",
+      "number": 3,
+      "title": "Q.3",
+      "marks": "[14]",
+      "subQuestions": [
+        {
+          "id": "sem3_web-and-internet-technology_2023_105614_q3_s1",
+          "subNumber": "a",
+          "text": "Explain the XML parser. Describe DTD and Schema with an example.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_web-and-internet-technology_2023_105614_q4",
+      "number": 4,
+      "title": "Q.4 Solve both questions :",
+      "marks": "[14]",
+      "subQuestions": [
+        {
+          "id": "sem3_web-and-internet-technology_2023_105614_q4_s1",
+          "subNumber": "a",
+          "text": "Write a javascript to print all prime numbers from 1 to 100.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_web-and-internet-technology_2023_105614_q4_s2",
+          "subNumber": "b",
+          "text": "Explain the difference between client-side and server-side javascript.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_web-and-internet-technology_2023_105614_q5",
+      "number": 5,
+      "title": "Q.5 Solve both questions :",
+      "marks": "[14]",
+      "subQuestions": [
+        {
+          "id": "sem3_web-and-internet-technology_2023_105614_q5_s1",
+          "subNumber": "a",
+          "text": "What is MySQL? Give it salient features.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_web-and-internet-technology_2023_105614_q5_s2",
+          "subNumber": "b",
+          "text": "Write a note on type conversion in PHP. Give example.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_web-and-internet-technology_2023_105614_q6",
+      "number": 6,
+      "title": "Q.6",
+      "marks": "[14]",
+      "subQuestions": [
+        {
+          "id": "sem3_web-and-internet-technology_2023_105614_q6_s1",
+          "subNumber": "a",
+          "text": "Write the difference between HTML, DHTML AND XHTML in detail.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_web-and-internet-technology_2023_105614_q7",
+      "number": 7,
+      "title": "Q.7 Solve both questions :",
+      "marks": "[14]",
+      "subQuestions": [
+        {
+          "id": "sem3_web-and-internet-technology_2023_105614_q7_s1",
+          "subNumber": "a",
+          "text": "Write a JavaScript program to print this pattern.\n*\n**\n***\n****\n*****",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_web-and-internet-technology_2023_105614_q7_s2",
+          "subNumber": "b",
+          "text": "What is a search engine? Explain its working with an example.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_web-and-internet-technology_2023_105614_q8",
+      "number": 8,
+      "title": "Q.8 Solve both questions :",
+      "marks": "[14]",
+      "subQuestions": [
+        {
+          "id": "sem3_web-and-internet-technology_2023_105614_q8_s1",
+          "subNumber": "a",
+          "text": "What is HTTP. Explain the steps that are involved in for each request from a client to the server?",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_web-and-internet-technology_2023_105614_q8_s2",
+          "subNumber": "b",
+          "text": "AJAX (Asynchronous Javascript and XML) is used by web application client to communicate with server side scripts. What four XMLHttpRequest functions are required to make and handle an AJAX call? Write each step in detail.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_web-and-internet-technology_2023_105614_q9",
+      "number": 9,
+      "title": "Q.9 Write short notes on any two of the following:",
+      "marks": "[14]",
+      "subQuestions": [
+        {
+          "id": "sem3_web-and-internet-technology_2023_105614_q9_s1",
+          "subNumber": "a",
+          "text": "Event-driven Programming",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_web-and-internet-technology_2023_105614_q9_s2",
+          "subNumber": "b",
+          "text": "Data Binding",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_web-and-internet-technology_2023_105614_q9_s3",
+          "subNumber": "c",
+          "text": "Xlinks and Xpointer",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_web-and-internet-technology_2023_105614_q9_s4",
+          "subNumber": "d",
+          "text": "Dynamic HTML",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    }
+  ]
+}

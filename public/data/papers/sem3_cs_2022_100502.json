@@ -1,0 +1,355 @@
+{
+  "id": "sem3_cs_2022_100502",
+  "semester": 3,
+  "subject_code": "cs",
+  "subject_name": "Control Systems",
+  "year": "2022",
+  "exam_code": "100502",
+  "duration": "03 Hours",
+  "full_marks": "70",
+  "title": "Bihar Engineering University, Patna B.Tech End Semester Exam., 2022 Control Systems Time: 03 Hours Code: 100502 Semester: V Full Marks: 70",
+  "source": "https://www.beuconnect.in/pyq/electrical/5th-sem/control-systems",
+  "question_count": 9,
+  "total_subquestions": 28,
+  "max_freq": 1,
+  "has_mcq": true,
+  "instructions": [
+    "The marks are indicated in the right-hand margin.",
+    "There are NINE questions in this paper.",
+    "Attempt FIVE questions in all.",
+    "Question No. 1 is compulsory."
+  ],
+  "questions": [
+    {
+      "id": "sem3_cs_2022_100502_q1",
+      "number": 1,
+      "title": "Q.1 Choose the correct option / answer the following (Any seven question only):",
+      "marks": "[2 x 7 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_cs_2022_100502_q1_s1",
+          "subNumber": "a",
+          "text": "The Laplace transform of e^(−2t)sin2t is.",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "4/(s+2)^(2)+4",
+            "4/s^(2)+4",
+            "2/s^(2)+4s+8",
+            "2/s^(2)+4"
+          ]
+        },
+        {
+          "id": "sem3_cs_2022_100502_q1_s2",
+          "subNumber": "b",
+          "text": "The error detector element in a control system gives.",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "The sum of the reference signal and feedback signal",
+            "The sum of the reference signal and output signal",
+            "The difference of the reference signal and output signal",
+            "The difference of the reference signal and the feedback signal"
+          ]
+        },
+        {
+          "id": "sem3_cs_2022_100502_q1_s3",
+          "subNumber": "c",
+          "text": "The frequency at which the phase curve of a bode plot crosses −180° line is called",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Natural frequency",
+            "Phase crossover frequency",
+            "Gain crossover frequency",
+            "Corner frequency"
+          ]
+        },
+        {
+          "id": "sem3_cs_2022_100502_q1_s4",
+          "subNumber": "d",
+          "text": "A system is said to be marginally stable if",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "repeated poles lie on the imaginary axis",
+            "non-repeated poles lie on the imaginary axis",
+            "poles lie on the right hand side of s-plane",
+            "None of these"
+          ]
+        },
+        {
+          "id": "sem3_cs_2022_100502_q1_s5",
+          "subNumber": "e",
+          "text": "If the characteristic equation of a system is given as, s^(4)+5s^(3)+2s^(2)+5s+k=0, then the range of ‘k’ for the system to be stable is",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "k > 1",
+            "k < 0",
+            "0 < k < 1",
+            "−1 < k < 0"
+          ]
+        },
+        {
+          "id": "sem3_cs_2022_100502_q1_s6",
+          "subNumber": "f",
+          "text": "If an amplifier with resistive negative feedback has two left half planes poles in its open-loop transfer function then amplifier",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "will always be unstable at high frequencies;",
+            "will be stable for all frequencies.",
+            "may be unstable, depending upon the feedback factor.",
+            "will oscillate at low frequencies."
+          ]
+        },
+        {
+          "id": "sem3_cs_2022_100502_q1_s7",
+          "subNumber": "g",
+          "text": "The type 0 system has ____ at the origin.",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "no pole",
+            "net pole",
+            "simple pole",
+            "two poles"
+          ]
+        },
+        {
+          "id": "sem3_cs_2022_100502_q1_s8",
+          "subNumber": "h",
+          "text": "Position error constant of a system is measured when the input to the system is unit",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Parabolic",
+            "Ramp",
+            "Impulse",
+            "Step"
+          ]
+        },
+        {
+          "id": "sem3_cs_2022_100502_q1_s9",
+          "subNumber": "i",
+          "text": "The open loop transfer function of a unity feedback control system is given by G(s) = 5(S+1)/S^(2)(S+2). The stability characteristics of the open loop configuration.",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Stable",
+            "Unstable",
+            "Conditionally stable",
+            "Marginally stable"
+          ]
+        },
+        {
+          "id": "sem3_cs_2022_100502_q1_s10",
+          "subNumber": "j",
+          "text": "The slope of (1+jω) is",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "+20db",
+            "+40db",
+            "−40db",
+            "−20db"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sem3_cs_2022_100502_q2",
+      "number": 2,
+      "title": "Q.2 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_cs_2022_100502_q2_s1",
+          "subNumber": "a",
+          "text": "Sketch the Nyquist plot for a system having\nG(s)H(s) = 10(1+0.9s)/[s^(2)(0.1s+1)(0.05s+1)]\nIn addition, comment on the closed-loop stability.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_cs_2022_100502_q2_s2",
+          "subNumber": "b",
+          "text": "Sketch the Bode plot for the system\nG(s)H(s) = K e^(−0.2s)/[s(s+10)(1+0.5s)]\nDetermine the system gain K for the gain cross-over frequency to be 4 rad/s. What is the phase margin for this value of K?",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_cs_2022_100502_q3",
+      "number": 3,
+      "title": "Q.3 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_cs_2022_100502_q3_s1",
+          "subNumber": "a",
+          "text": "Find the transfer function of the given state-space model\nẋ = [−2 0 1; 1 −2 0; 1 1 −1] x + [1 0; 0 1; 1 0] u, y = [2 1 −1; 0 1 0] x",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_cs_2022_100502_q3_s2",
+          "subNumber": "b",
+          "text": "Consider the state-space model of an LTI system with matrices\nA = [0 1; −6 −5], B = [0; 8]. Find the state transition matrix.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_cs_2022_100502_q4",
+      "number": 4,
+      "title": "Q.4 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_cs_2022_100502_q4_s1",
+          "subNumber": "a",
+          "text": "Find the numbers of poles in LHP, RHP and jω axis for the system below by R-H criterion and comment on stability:",
+          "freq": 1,
+          "stars": "",
+          "images": [
+            "img/beuconnect/EE_100502_2022_4A.jpeg"
+          ]
+        },
+        {
+          "id": "sem3_cs_2022_100502_q4_s2",
+          "subNumber": "b",
+          "text": "For the unity feedback system the open loop transfer function is given by\nG(s) = K/[s(s+2)(s^(2)+6s+25)]\n(i) Sketch the root locus for 0 ≤ k ≤ ∞\n(ii) At what value of ‘K’ the system becomes unstable\n(iii) At this point of instability determine the frequency of oscillations of the system.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_cs_2022_100502_q5",
+      "number": 5,
+      "title": "Q.5 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_cs_2022_100502_q5_s1",
+          "subNumber": "a",
+          "text": "Explain P, PI and PID controllers.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_cs_2022_100502_q5_s2",
+          "subNumber": "b",
+          "text": "A second order control system is represented by a transfer function given below:\nθ_(0)(s)/T(s) = 1/(Js^(2)+fs+K)\nWhere θ_(0) is the proportional output and T is the input torque. A step input of 10 Nm is applied to the system and test results are given below: (a) M_(p) = 6%, (b) t_(p) = 1 sec and (c) The steady state value of the output is 0.5 radian. Determine the values of J, f and K",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_cs_2022_100502_q6",
+      "number": 6,
+      "title": "Q.6 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_cs_2022_100502_q6_s1",
+          "subNumber": "a",
+          "text": "Consider a unity feedback system with forward path transfer function\nG(s) = K(s+2)/(s^(3)+ps^(2)+3s+2)\nHaving the oscillation of 2.5 rad/sec. Determine the values of K_(marginal) and p. There are no poles in RHP.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_cs_2022_100502_q6_s2",
+          "subNumber": "b",
+          "text": "Draw root locus for the system having\nG(s) = K/[s(s+2)(s+3)] and find the gain K for damping ratio ξ = 0.341.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_cs_2022_100502_q7",
+      "number": 7,
+      "title": "Q.7 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_cs_2022_100502_q7_s1",
+          "subNumber": "a",
+          "text": "Consider the transfer function\nG(s)H(s) = 60/[(s+1)(s+2)(s+5)]\nUsing Nyquist stability criterion determine whether the close loop system is stable or not.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_cs_2022_100502_q7_s2",
+          "subNumber": "b",
+          "text": "Design a suitable phase lag compensating network for\nG(s) = K/[s(1+0.1s)(1+0.2s)]\nTo meet the following specifications K_(v) = 30 sec^(−1), P.M. ≥ 40°",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_cs_2022_100502_q8",
+      "number": 8,
+      "title": "Q.8 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_cs_2022_100502_q8_s1",
+          "subNumber": "a",
+          "text": "Apply Routh-Hurwitz criterion to determine the stability of the system whose characteristic equation is:\nS^(6) + 2s^(5) + 8s^(4) + 12s^(3) + 20s^(2) + 16s + 16 = 0",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_cs_2022_100502_q8_s2",
+          "subNumber": "b",
+          "text": "Find the steady-state error for the unity feedback system whose open loop transfer function is\nG(s) = 10/[s(s+10)], when the input is r(t) = 10u(t) + 9tu(t).",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_cs_2022_100502_q9",
+      "number": 9,
+      "title": "Q.9 Write short notes on the following",
+      "marks": "[3½ x 4 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_cs_2022_100502_q9_s1",
+          "subNumber": "a",
+          "text": "Observability & controllability",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_cs_2022_100502_q9_s2",
+          "subNumber": "b",
+          "text": "Gain margin & phase margin",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_cs_2022_100502_q9_s3",
+          "subNumber": "c",
+          "text": "PID Controller",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_cs_2022_100502_q9_s4",
+          "subNumber": "d",
+          "text": "Effect of addition of zeros & poles on root locus",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    }
+  ]
+}

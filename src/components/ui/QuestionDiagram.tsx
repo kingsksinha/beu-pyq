@@ -135,6 +135,16 @@ interface QuestionDiagramProps {
 export const QuestionDiagram: React.FC<QuestionDiagramProps> = ({ images, questionText = '' }) => {
   if (!images || images.length === 0) return null;
 
+  if (images.every(path => /^img\/beuconnect\/[\w-]+\.(?:png|jpe?g)$/i.test(path))) {
+    return <div className="my-3 space-y-2">
+      {images.map(path => (
+        <img key={path} src={import.meta.env.BASE_URL + path} loading="lazy"
+          className="max-w-full max-h-96 object-contain rounded-lg bg-white"
+          alt={'Exam diagram for ' + questionText.slice(0, 90)} />
+      ))}
+    </div>;
+  }
+
   const textLower = questionText.toLowerCase();
 
   // Strict 1:1 image and question targeting (never match generic text or other years)
@@ -220,7 +230,7 @@ export const QuestionDiagram: React.FC<QuestionDiagramProps> = ({ images, questi
         </span>
       </div>
       <p className="text-xs text-slate-600 dark:text-slate-300 leading-relaxed">
-        This examination question references a schematic figure from the physical question paper sheet. Full step-by-step mathematical working, formulas, and evaluation scheme are provided in the <strong>Official Model Answer</strong> below.
+        The diagram is unavailable in this transcript. Refer to the original paper for the figure.
       </p>
     </div>
   );

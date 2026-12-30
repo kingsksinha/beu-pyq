@@ -1,0 +1,284 @@
+{
+  "id": "sem4_control-systems-design_2022_100802",
+  "semester": 4,
+  "subject_code": "control-systems-design",
+  "subject_name": "Control Systems Design",
+  "year": "2022",
+  "exam_code": "100802",
+  "duration": "03 Hours",
+  "full_marks": "70",
+  "title": "Bihar Engineering University, Patna B.Tech 8th Semester Exam., 2022 CONTROL SYSTEMS DESIGN Time: 03 Hours Code: 100802 Semester: VIII Full Marks: 70",
+  "source": "https://www.beuconnect.in/pyq/electrical/8th-sem/control-systems-design",
+  "question_count": 9,
+  "total_subquestions": 26,
+  "max_freq": 1,
+  "has_mcq": false,
+  "instructions": [
+    "The marks are indicated in the right-hand margin.",
+    "There are NINE questions in this paper.",
+    "Attempt FIVE questions in all.",
+    "Question No. 1 is compulsory."
+  ],
+  "questions": [
+    {
+      "id": "sem4_control-systems-design_2022_100802_q1",
+      "number": 1,
+      "title": "Q.1 Answer any seven of the following :",
+      "marks": "[2 x 7 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem4_control-systems-design_2022_100802_q1_s1",
+          "subNumber": "a",
+          "text": "Discuss the requirement of compensation of a control system.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem4_control-systems-design_2022_100802_q1_s2",
+          "subNumber": "b",
+          "text": "Define resonant peak and resonant frequency.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem4_control-systems-design_2022_100802_q1_s3",
+          "subNumber": "c",
+          "text": "Define underdamped, overdamped and critically damped systems.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem4_control-systems-design_2022_100802_q1_s4",
+          "subNumber": "d",
+          "text": "Write design steps of lag compensator.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem4_control-systems-design_2022_100802_q1_s5",
+          "subNumber": "e",
+          "text": "Define phase-plane technique.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem4_control-systems-design_2022_100802_q1_s6",
+          "subNumber": "f",
+          "text": "What do you mean by describing function?",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem4_control-systems-design_2022_100802_q1_s7",
+          "subNumber": "g",
+          "text": "Define State regulator problem via Riccati equation.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem4_control-systems-design_2022_100802_q1_s8",
+          "subNumber": "h",
+          "text": "Write the advantages and disadvantages of static error coefficient method.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem4_control-systems-design_2022_100802_q1_s9",
+          "subNumber": "i",
+          "text": "Write the effect of lag-lead compensator.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem4_control-systems-design_2022_100802_q1_s10",
+          "subNumber": "j",
+          "text": "Define controllability and observability.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem4_control-systems-design_2022_100802_q2",
+      "number": 2,
+      "title": "Q.2",
+      "marks": "[7+7=14]",
+      "subQuestions": [
+        {
+          "id": "sem4_control-systems-design_2022_100802_q2_s1",
+          "subNumber": "a",
+          "text": "A unity feedback servo driven instrument has open-loop transfer function\nG(s) = 10/(s(s + 2))\nfind the following :\n(i) The time domain response for a unit step input;\n(ii) The natural frequency of oscillation;\n(iii) The maximum overshoot and peak time;\n(iv) Steady-state error to an input 1 + 4t.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem4_control-systems-design_2022_100802_q2_s2",
+          "subNumber": "b",
+          "text": "A unity feedback servo driven instrument has open-loop transfer function\nG(s) = K/(s(sT + 2))\n(i) Find the factor by which the gain (K) must be multiplied so that the damping ratio increases from 0.3 to 0.9.\n(ii) Find the factor by which the time constant (T) must be multiplied so that the damping ratio decreases from 0.9 to 0.3.\n(iii) Show that\n(TK_(1) − 1)/(TK_(1) − 2) = 11.39\nwhen the system overshoot reduces from 70% to 30% where K_(1) and K_(2) are values of K for 70% and 30% overshoot.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem4_control-systems-design_2022_100802_q3",
+      "number": 3,
+      "title": "Q.3",
+      "marks": "[7+7=14]",
+      "subQuestions": [
+        {
+          "id": "sem4_control-systems-design_2022_100802_q3_s1",
+          "subNumber": "a",
+          "text": "Derive peak overshoot. Find J and D for the system shown in figure below to yield 35% peak overshoot and a settling time of 1.5 seconds (for 2% error band) for a step input of torque T(t) :",
+          "freq": 1,
+          "stars": "",
+          "images": [
+            "img/beuconnect/EE_100802_2022_3A.jpeg"
+          ]
+        },
+        {
+          "id": "sem4_control-systems-design_2022_100802_q3_s2",
+          "subNumber": "b",
+          "text": "The block diagram of closed-loop control system is shown in figure below. Determine the steady-state error to the unit ramp input, damping ratio and settling time for the system without derivative feedback. Also discuss the effect of derivative feedback on transient and steady-state behaviour of the system assuming α = 0.2 :",
+          "freq": 1,
+          "stars": "",
+          "images": [
+            "img/beuconnect/EE_100802_2022_3B.jpeg"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sem4_control-systems-design_2022_100802_q4",
+      "number": 4,
+      "title": "Q.4",
+      "marks": "[7+7=14]",
+      "subQuestions": [
+        {
+          "id": "sem4_control-systems-design_2022_100802_q4_s1",
+          "subNumber": "a",
+          "text": "For a given unity feedback control system with forward path transfer function\nG(s) = 120/(s(s + 12.63))\nDetermine the following :\n(i) The damping ratio when a unit step input is applied;\n(ii) The damping ratio, percentage peak overshoot and settling time if a PD controller with K_(p) = 1 and K_(D) = 1/40 is introduced in the forward path.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem4_control-systems-design_2022_100802_q4_s2",
+          "subNumber": "b",
+          "text": "A 2nd-order system has overshoot of 40% and period of oscillations 0.25 sec. when subjected to unit step input. Determine the resonant peak, resonant frequency and bandwidth.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem4_control-systems-design_2022_100802_q5",
+      "number": 5,
+      "title": "Q.5",
+      "marks": "[7+7=14]",
+      "subQuestions": [
+        {
+          "id": "sem4_control-systems-design_2022_100802_q5_s1",
+          "subNumber": "a",
+          "text": "Develop and discuss the necessary and sufficient condition for pole-placement.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem4_control-systems-design_2022_100802_q5_s2",
+          "subNumber": "b",
+          "text": "Develop the Ackermann's formula for determination of state feedback gain matrix.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem4_control-systems-design_2022_100802_q6",
+      "number": 6,
+      "title": "Q.6",
+      "marks": "[7+7=14]",
+      "subQuestions": [
+        {
+          "id": "sem4_control-systems-design_2022_100802_q6_s1",
+          "subNumber": "a",
+          "text": "A regulator system has a plant\nY(s)/U(s) = 24/((s + 1.5)(s + 4.5)(s + 3.5))\nDefine state variable as x_(1) = 2y and x_(2) = 3ẋ_(1), x_(3) = 5ẋ_(2). By use of the state feedback control u = −Kx, it is desired to place the closed-loop poles at s = −4 ± √3j and s = −12. Determine the necessary state-feedback gain matrix K.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem4_control-systems-design_2022_100802_q6_s2",
+          "subNumber": "b",
+          "text": "Derive the expressions peak time and peak overshoot for 2nd-order system.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem4_control-systems-design_2022_100802_q7",
+      "number": 7,
+      "title": "Q.7",
+      "marks": "[7+7=14]",
+      "subQuestions": [
+        {
+          "id": "sem4_control-systems-design_2022_100802_q7_s1",
+          "subNumber": "a",
+          "text": "The open-loop transfer function with unity feedback is given by\nG(s) = 20/(s(s + 8))\nDesign a lead compensator such that the closed-loop system satisfies the following specifications :\nStatic velocity error constant = 15 s^(−1)\nPhase margin = 55°\nGain margin ≥ 12 dB",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem4_control-systems-design_2022_100802_q7_s2",
+          "subNumber": "b",
+          "text": "A system has\nG(s) = 0.035/(s(1 + 0.5s)(1 + 0.04s))\nDesign a suitable lag compensator to give velocity error constant 27.3 s^(−1) and phase margin = 45°.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem4_control-systems-design_2022_100802_q8",
+      "number": 8,
+      "title": "Q.8",
+      "marks": "[7+7=14]",
+      "subQuestions": [
+        {
+          "id": "sem4_control-systems-design_2022_100802_q8_s1",
+          "subNumber": "a",
+          "text": "Explain singular point. Find out the singular point for the following systems :\n(i) y″ + 5y′ − 20 = 0\n(ii) y″ + 3.5y′ + 2.5y = 0\nShow the trajectories of the singular point.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem4_control-systems-design_2022_100802_q8_s2",
+          "subNumber": "b",
+          "text": "Consider the system defined by\nẋ_(1) |\nẋ_(2) |\nẋ_(3) | =\n0 | 1 | 0 |\n0 | 0 | 1 |\n1.78 | 0.55 | −5.5 |\nx_(1) |\nx_(2) |\nx_(3) | +\n0 |\n0 |\n1.54 | u\ny = [1 0 0]\nx_(1) |\nx_(2) |\nx_(3) |\nGiven the set of desired poles for the observer to be s = −4.2 ± 1.3√3j and s = −11. Design a full-order observer.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem4_control-systems-design_2022_100802_q9",
+      "number": 9,
+      "title": "Q.9",
+      "marks": "[7+7=14]",
+      "subQuestions": [
+        {
+          "id": "sem4_control-systems-design_2022_100802_q9_s1",
+          "subNumber": "a",
+          "text": "Describe the different types of singular points and discuss their importance in stability analyses of non-linear system.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem4_control-systems-design_2022_100802_q9_s2",
+          "subNumber": "b",
+          "text": "Derive the describing function of saturation non-linearity.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    }
+  ]
+}

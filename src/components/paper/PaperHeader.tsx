@@ -33,7 +33,7 @@ export const PaperHeader: React.FC<PaperHeaderProps> = ({ paper }) => {
       </div>
 
       <h1 className="text-xl sm:text-2xl md:text-3xl font-extrabold text-slate-900 dark:text-white mt-2">
-        {paper.subject_name}
+        {paper.subject_name}{paper.variant && " · " + paper.variant}
       </h1>
 
       <p className="text-sm font-semibold text-slate-500 dark:text-slate-400 mt-1">
@@ -59,8 +59,9 @@ export const PaperHeader: React.FC<PaperHeaderProps> = ({ paper }) => {
         </div>
         <div className="flex items-center gap-1.5">
           <Hash className="w-4 h-4 text-indigo-500 dark:text-indigo-400" />
-          <span>Paper Code: {paper.exam_code}</span>
-          {paper.source?.startsWith('https://www.beuconnect.in/pyq/') && (
+          <span>Paper Code: {paper.exam_code}{paper.alternateCode && " / " + paper.alternateCode}</span>
+          {(paper.source?.startsWith('https://www.beuconnect.in/pyq/') ||
+            paper.source?.startsWith('https://raw.githubusercontent.com/Beuconnect/beu-pyq-pdfs/main/')) && (
             <a className="underline" href={paper.source} target="_blank" rel="noopener noreferrer">
               BEU Connect · {paper.year}
             </a>

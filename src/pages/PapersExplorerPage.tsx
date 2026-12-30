@@ -3,8 +3,7 @@ import { useSearchParams } from 'react-router-dom';
 import { Compass, FileQuestion } from 'lucide-react';
 import { FilterBar } from '../components/filters/FilterBar';
 import { PaperCard } from '../components/paper/PaperCard';
-import { dataService } from '../services/dataService';
-import { curriculumService } from '../services/curriculumService';
+import { dataService, matchesBranch } from '../services/dataService';
 import type { FilterState, PaperCatalogItem, SortMode, SubjectItem } from '../types/paper';
 
 export const PapersExplorerPage: React.FC = () => {
@@ -51,7 +50,7 @@ export const PapersExplorerPage: React.FC = () => {
         pool = pool.filter(p => p.semester === semNum);
       }
       if (updated.branch && updated.branch !== 'ALL') {
-        pool = pool.filter(p => (p.branch || curriculumService.detectBranch(p.exam_code, p.subject_code)) === updated.branch);
+        pool = pool.filter(p => matchesBranch(p, updated.branch));
       }
       const isSubjValid = pool.some(p => p.subject_code === updated.subject);
       if (!isSubjValid) {
@@ -86,7 +85,7 @@ export const PapersExplorerPage: React.FC = () => {
         pool = pool.filter(p => p.semester === semNum);
       }
       if (filters.branch && filters.branch !== 'ALL') {
-        pool = pool.filter(p => (p.branch || curriculumService.detectBranch(p.exam_code, p.subject_code)) === filters.branch);
+        pool = pool.filter(p => matchesBranch(p, filters.branch));
       }
       const isSubjValid = pool.some(p => p.subject_code === filters.subject);
       if (!isSubjValid) {
@@ -105,7 +104,7 @@ export const PapersExplorerPage: React.FC = () => {
       pool = pool.filter(p => p.semester === semNum);
     }
     if (filters.branch && filters.branch !== 'ALL') {
-      pool = pool.filter(p => (p.branch || curriculumService.detectBranch(p.exam_code, p.subject_code)) === filters.branch);
+      pool = pool.filter(p => matchesBranch(p, filters.branch));
     }
     if (filters.subject !== 'ALL') {
       pool = pool.filter(p => p.subject_code === filters.subject);

@@ -1,0 +1,352 @@
+{
+  "id": "sem3_dbms_2025_105502",
+  "semester": 3,
+  "subject_code": "dbms",
+  "subject_name": "Database Management Systems",
+  "year": "2025",
+  "exam_code": "105502",
+  "duration": "03 Hours",
+  "full_marks": "70",
+  "title": "Bihar Engineering University, Patna B.Tech 5th Semester Exam., 2025 DATABASE MANAGEMENT SYSTEMS Time: 03 Hours Code: 105502 Semester: V Full Marks: 70",
+  "source": "https://www.beuconnect.in/pyq/cse/4th-sem/database-management-system",
+  "question_count": 9,
+  "total_subquestions": 28,
+  "max_freq": 1,
+  "has_mcq": true,
+  "instructions": [
+    "The marks are indicated in the right-hand margin.",
+    "There are NINE questions in this paper.",
+    "Attempt FIVE questions in all.",
+    "Question No. 1 is compulsory."
+  ],
+  "questions": [
+    {
+      "id": "sem3_dbms_2025_105502_q1",
+      "number": 1,
+      "title": "Q.1 Choose the correct option / answer the following (Any seven question only):",
+      "marks": "[2 x 7 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_dbms_2025_105502_q1_s1",
+          "subNumber": "a",
+          "text": "Which statement is FALSE?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Every weak entity depends on a strong entity",
+            "A weak entity can have a partial key",
+            "Every many-to-many relationship becomes a separate relation",
+            "Every relation generated from ER always has a single candidate key"
+          ]
+        },
+        {
+          "id": "sem3_dbms_2025_105502_q1_s2",
+          "subNumber": "b",
+          "text": "For relation: R(A,B,C); FDs={A→B, B→A}, Which statement is true?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "A and B both are candidate keys",
+            "Only A is key",
+            "Only B is key",
+            "Neither A nor B is key"
+          ]
+        },
+        {
+          "id": "sem3_dbms_2025_105502_q1_s3",
+          "subNumber": "c",
+          "text": "The relational algebra expression π_(A)(R)−π_(A)((π_(A)(R)×S)−R) is equivalent to:",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Selection",
+            "Join",
+            "Division",
+            "Projection"
+          ]
+        },
+        {
+          "id": "sem3_dbms_2025_105502_q1_s4",
+          "subNumber": "d",
+          "text": "Which query is best solved using division operation?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Find students enrolled in DBMS",
+            "Find students enrolled in all courses",
+            "Find students with marks >80",
+            "Find students from CSE"
+          ]
+        },
+        {
+          "id": "sem3_dbms_2025_105502_q1_s5",
+          "subNumber": "e",
+          "text": "A relation is in BCNF if:",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Every non-prime attribute depends on key",
+            "Every FD is trivial",
+            "Every determinant is a superkey",
+            "Every attribute is atomic"
+          ]
+        },
+        {
+          "id": "sem3_dbms_2025_105502_q1_s6",
+          "subNumber": "f",
+          "text": "Suppose relation R(A,B,C) is decomposed into: R1(A,B) and R2(B,C)\nThe decomposition is lossless if:",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "B→A or B→C",
+            "A→B",
+            "A→C",
+            "C→B"
+          ]
+        },
+        {
+          "id": "sem3_dbms_2025_105502_q1_s7",
+          "subNumber": "g",
+          "text": "Compared with B-tree indexing, hashing is preferred when queries mainly involve:",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Range searches",
+            "Ordered traversal",
+            "Exact match search",
+            "Sorting"
+          ]
+        },
+        {
+          "id": "sem3_dbms_2025_105502_q1_s8",
+          "subNumber": "h",
+          "text": "For a B-tree of order m, every non-root internal node must have at least:",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "m/2 children",
+            "⌈m/2⌉ children",
+            "⌊m/2⌋−1 children",
+            "m−1 children"
+          ]
+        },
+        {
+          "id": "sem3_dbms_2025_105502_q1_s9",
+          "subNumber": "i",
+          "text": "Consider the schedule: R1(X), R2(X), W1(X), W2(X). The schedule is:",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "View serializable only",
+            "Conflict serializable",
+            "Not serializable",
+            "Recoverable"
+          ]
+        },
+        {
+          "id": "sem3_dbms_2025_105502_q1_s10",
+          "subNumber": "j",
+          "text": "Under strict two-phase locking:",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Exclusive locks are held until commit/abort",
+            "Deadlocks are impossible",
+            "Locks can be released anytime",
+            "Transactions become serial"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sem3_dbms_2025_105502_q2",
+      "number": 2,
+      "title": "Q.2",
+      "marks": "[7+7=14]",
+      "subQuestions": [
+        {
+          "id": "sem3_dbms_2025_105502_q2_s1",
+          "subNumber": "a",
+          "text": "Explain the three-level database architecture with a neat diagram. How does it support data abstraction and data independence?",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_dbms_2025_105502_q2_s2",
+          "subNumber": "b",
+          "text": "Explain integrity constraints in DBMS. Discuss different types with examples.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_dbms_2025_105502_q3",
+      "number": 3,
+      "title": "Q.3",
+      "marks": "[7+7=14]",
+      "subQuestions": [
+        {
+          "id": "sem3_dbms_2025_105502_q3_s1",
+          "subNumber": "a",
+          "text": "Design an ER diagram for a Hospital Management System containing Patients, Doctors, Departments, and Appointments. Clearly identify entities, attributes, relationships, and cardinalities.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_dbms_2025_105502_q3_s2",
+          "subNumber": "b",
+          "text": "What is a JOIN in SQL? Explain various JOIN operations with a suitable example for each and discuss their applications in database systems.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_dbms_2025_105502_q4",
+      "number": 4,
+      "title": "Q.4",
+      "marks": "[10+4=14]",
+      "subQuestions": [
+        {
+          "id": "sem3_dbms_2025_105502_q4_s1",
+          "subNumber": "a",
+          "text": "Consider:\nStudent(SID, Name, Dept, Age)\nCourse(CID, CName, Faculty)\nEnroll(SID, CID, Marks)\nWrite relational algebra expressions to find:\nStudents enrolled in DBMS\nStudents scoring >80 marks\nStudents not enrolled in any course\nWrite SQL queries:\nFind highest marks\nFind average marks department-wise\nDisplay students enrolled in more than two courses\nTranslate the following query into tuple relational calculus: “Find names of students from CSE department.”\nConvert the following relational algebra into SQL:\nπ_(Name)(σ_(Marks>60)(Student ⋈ Enroll))",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_dbms_2025_105502_q4_s2",
+          "subNumber": "b",
+          "text": "For relation R(A,B,C,D,E) functional dependencies are given as follows:\nA→BC\nCD→E\nB→D\nFind candidate keys.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_dbms_2025_105502_q5",
+      "number": 5,
+      "title": "Q.5",
+      "marks": "[7+7=14]",
+      "subQuestions": [
+        {
+          "id": "sem3_dbms_2025_105502_q5_s1",
+          "subNumber": "a",
+          "text": "Explain different normal forms up to BCNF with examples.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_dbms_2025_105502_q5_s2",
+          "subNumber": "b",
+          "text": "Explain different indexing techniques used in databases.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_dbms_2025_105502_q6",
+      "number": 6,
+      "title": "Q.6",
+      "marks": "[7+7=14]",
+      "subQuestions": [
+        {
+          "id": "sem3_dbms_2025_105502_q6_s1",
+          "subNumber": "a",
+          "text": "Consider a hash table of size 10 with the hash function h(k)=k mod 10. Insert the keys 23, 43, 13, 27, 37, and 50 into the hash table. Construct the hash table using separate chaining for collision resolution and then reconstruct it using linear probing. Compare the final arrangements obtained using both methods.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_dbms_2025_105502_q6_s2",
+          "subNumber": "b",
+          "text": "Define serializability. Explain conflict and view serializability.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_dbms_2025_105502_q7",
+      "number": 7,
+      "title": "Q.7",
+      "marks": "[7+7=14]",
+      "subQuestions": [
+        {
+          "id": "sem3_dbms_2025_105502_q7_s1",
+          "subNumber": "a",
+          "text": "Explain two-phase locking protocol with an example.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_dbms_2025_105502_q7_s2",
+          "subNumber": "b",
+          "text": "Explain concurrency control problems such as lost update, dirty read, and unrepeatable read.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_dbms_2025_105502_q8",
+      "number": 8,
+      "title": "Q.8",
+      "marks": "[7+7=14]",
+      "subQuestions": [
+        {
+          "id": "sem3_dbms_2025_105502_q8_s1",
+          "subNumber": "a",
+          "text": "Explain authentication, authorization, and the role of encryption in DBMS security.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_dbms_2025_105502_q8_s2",
+          "subNumber": "b",
+          "text": "Explain object-oriented databases and discuss their advantages over relational databases.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_dbms_2025_105502_q9",
+      "number": 9,
+      "title": "Q.9 Write short note on any two of the following;",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_dbms_2025_105502_q9_s1",
+          "subNumber": "a",
+          "text": "Dependency Preservation and Lossless Decomposition",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_dbms_2025_105502_q9_s2",
+          "subNumber": "b",
+          "text": "Database Recovery Techniques",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_dbms_2025_105502_q9_s3",
+          "subNumber": "c",
+          "text": "SQL injection attacks",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_dbms_2025_105502_q9_s4",
+          "subNumber": "d",
+          "text": "data mining",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    }
+  ]
+}

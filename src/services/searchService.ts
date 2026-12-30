@@ -135,7 +135,7 @@ export const searchService = {
       const titleLower = p.title.toLowerCase();
       const subjectNameLower = p.subject_name.toLowerCase();
 
-      const exactExamCode = examCodeLower === q;
+      const exactExamCode = examCodeLower === q || p.alternateCode?.toLowerCase() === q;
       const startsExamCode = examCodeLower.startsWith(q);
       const exactSubjectCode = subjectCodeLower === q;
       const exactSubjectName = subjectNameLower === q;

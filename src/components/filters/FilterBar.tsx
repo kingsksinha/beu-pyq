@@ -1,8 +1,8 @@
 import React, { useMemo } from 'react';
 import { Filter, RotateCcw, Sparkles } from 'lucide-react';
 import type { FilterState, PaperCatalogItem, SortMode, SubjectItem } from '../../types/paper';
-import { curriculumService, MAJOR_BRANCHES } from '../../services/curriculumService';
-import { dataService } from '../../services/dataService';
+import { MAJOR_BRANCHES } from '../../services/curriculumService';
+import { dataService, matchesBranch } from '../../services/dataService';
 import { ActiveFilterChips } from './ActiveFilterChips';
 import { SortDropdown } from './SortDropdown';
 
@@ -48,7 +48,7 @@ export const FilterBar: React.FC<FilterBarProps> = ({
       const semNum = parseInt(newSem, 10);
       pool = pool.filter(p => p.semester === semNum);
       if (filters.branch && filters.branch !== 'ALL') {
-        pool = pool.filter(p => (p.branch || curriculumService.detectBranch(p.exam_code, p.subject_code)) === filters.branch);
+        pool = pool.filter(p => matchesBranch(p, filters.branch));
       }
       const isSubjValid = pool.some(p => p.subject_code === filters.subject);
       if (!isSubjValid) {
@@ -67,7 +67,7 @@ export const FilterBar: React.FC<FilterBarProps> = ({
         const semNum = parseInt(filters.semester, 10);
         pool = pool.filter(p => p.semester === semNum);
       }
-      pool = pool.filter(p => (p.branch || curriculumService.detectBranch(p.exam_code, p.subject_code)) === newBranch);
+      pool = pool.filter(p => matchesBranch(p, newBranch));
       const isSubjValid = pool.some(p => p.subject_code === filters.subject);
       if (!isSubjValid) {
         changes.subject = 'ALL';

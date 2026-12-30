@@ -13,6 +13,17 @@ const server = await createServer({
 const report = [];
 const seen = new Set();
 try {
+  const { dataService } = await server.ssrLoadModule('/src/services/dataService.ts');
+  const catalog = read('public/data/papers_catalog.json');
+  const select = criteria => dataService.filterAndSort(catalog, {
+    semester: 'ALL', subject: 'ALL', year: 'ALL', branch: 'ALL', ...criteria
+  });
+  const physics = select({ branch: 'COMMON', subject: 'phy' });
+  assert.deepEqual(physics, select({ semester: '1', subject: 'phy' }));
+  assert(physics.length >= 9 && physics.some(p => p.exam_code === '105201'));
+  assert(select({ branch: 'CSE', subject: 'phy' }).some(p => p.exam_code === '105201'));
+  assert.equal(select({ examCode: '101408', year: '2025' }).length, 2);
+  assert(select({ examCode: 'PCC-EEE-01' }).some(p => p.exam_code === '100306'));
   const { splitMathText } = await server.ssrLoadModule('/src/utils/splitMathText.ts');
   const format = text => splitMathText(text, true).join('');
   assert.equal(format('Calculate (i) voltage (ii) current'), 'Calculate\n(i) voltage\n(ii) current');

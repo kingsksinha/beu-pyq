@@ -1,0 +1,342 @@
+{
+  "id": "sem3_linear-control-system_2022_104503",
+  "semester": 3,
+  "subject_code": "linear-control-system",
+  "subject_name": "Linear Control System",
+  "year": "2022",
+  "exam_code": "104503",
+  "duration": "03 Hours",
+  "full_marks": "70",
+  "title": "Bihar Engineering University, Patna B.Tech End Semester Exam., 2022 Linear Control System Time: 03 Hours Code: 104503 Semester: V Full Marks: 70",
+  "source": "https://www.beuconnect.in/pyq/ece/5th-sem/linear-control-system",
+  "question_count": 9,
+  "total_subquestions": 27,
+  "max_freq": 1,
+  "has_mcq": true,
+  "instructions": [
+    "The marks are indicated in the right-hand margin.",
+    "There are NINE questions in this paper.",
+    "Attempt FIVE questions in all.",
+    "Question No. 1 is compulsory."
+  ],
+  "questions": [
+    {
+      "id": "sem3_linear-control-system_2022_104503_q1",
+      "number": 1,
+      "title": "Q.1 Choose the correct option of the following (Any seven question only):",
+      "marks": "[2 x 7 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_linear-control-system_2022_104503_q1_s1",
+          "subNumber": "a",
+          "text": "The transfer function of a linear system is the",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Ratio of the output υ_(0)(t) and the input υ_(i)(t)",
+            "Ratio of the derivatives of the output and the input",
+            "Ratio of the Laplace transform of the output and that of the input with all initial conditions assumed to be zero",
+            "None of the above"
+          ]
+        },
+        {
+          "id": "sem3_linear-control-system_2022_104503_q1_s2",
+          "subNumber": "b",
+          "text": "Signal flow graph is used to find:-",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Stability of the system",
+            "Controllability of the system",
+            "Transfer of the system",
+            "Poles of the system"
+          ]
+        },
+        {
+          "id": "sem3_linear-control-system_2022_104503_q1_s3",
+          "subNumber": "c",
+          "text": "In the characteristic equation\n1 + k/[s(s+1)(s+2)] = 0\nThe centroid of the asymptotes (in root locus) is given by",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "1",
+            "-1",
+            "2",
+            "-2"
+          ]
+        },
+        {
+          "id": "sem3_linear-control-system_2022_104503_q1_s4",
+          "subNumber": "d",
+          "text": "Negative feedback in a closed-loop control system does not",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Reduce the overall gain",
+            "Reduce bandwidth",
+            "Improve disturbance rejection",
+            "Reduce sensitivity to parameter variation"
+          ]
+        },
+        {
+          "id": "sem3_linear-control-system_2022_104503_q1_s5",
+          "subNumber": "e",
+          "text": "The final value theorem is used to find the",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Steady state value of the system output",
+            "Initial value of the system output",
+            "Transient behaviour of the system output",
+            "None of these"
+          ]
+        },
+        {
+          "id": "sem3_linear-control-system_2022_104503_q1_s6",
+          "subNumber": "f",
+          "text": "If a characteristic equation of a closed-loop system is s^(2) + 2s + 2 = 0 then the system is",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "over damped",
+            "critically damped",
+            "under damped",
+            "undamped"
+          ]
+        },
+        {
+          "id": "sem3_linear-control-system_2022_104503_q1_s7",
+          "subNumber": "g",
+          "text": "If an amplifier with resistive negative feedback has two left half planes poles in its open-loop transfer function then amplifier",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "will always be unstable at high frequencies",
+            "will be stable for all frequencies",
+            "may be unstable, depending upon the feedback factor",
+            "will oscillate at low frequencies."
+          ]
+        },
+        {
+          "id": "sem3_linear-control-system_2022_104503_q1_s8",
+          "subNumber": "h",
+          "text": "In a Bode magnitude plot, which one of the following slopes would be exhibited at high frequencies by a 4^(th) order all-pole system?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "-80dB/decade",
+            "-40 dB/decade",
+            "+40 dB/decade",
+            "+80 dB/decade"
+          ]
+        },
+        {
+          "id": "sem3_linear-control-system_2022_104503_q1_s9",
+          "subNumber": "i",
+          "text": "The type 0 system has ____ at the origin",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "no pole",
+            "net pole",
+            "simple pole",
+            "two poles"
+          ]
+        },
+        {
+          "id": "sem3_linear-control-system_2022_104503_q1_s10",
+          "subNumber": "j",
+          "text": "The step error coefficient of a system, G(s) = 1/[(s+2)(s+3)] with unity feedback is ____",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_linear-control-system_2022_104503_q2",
+      "number": 2,
+      "title": "Q.2 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_linear-control-system_2022_104503_q2_s1",
+          "subNumber": "a",
+          "text": "Define Breakaway point, centroid and root locus.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_linear-control-system_2022_104503_q2_s2",
+          "subNumber": "b",
+          "text": "Sketch the root locus diagram for the given open loop transfer function.\nG(s)H(s) = K(s+2)(s+4)/(s^(2)+2s+2)\nAlso mention the range of K for which system to be under-damped, critical damped and over-damped.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_linear-control-system_2022_104503_q3",
+      "number": 3,
+      "title": "Q.3 Solve both questions :",
+      "marks": "[4+10=14]",
+      "subQuestions": [
+        {
+          "id": "sem3_linear-control-system_2022_104503_q3_s1",
+          "subNumber": "a",
+          "text": "What do you mean by Nyquist criterion?",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_linear-control-system_2022_104503_q3_s2",
+          "subNumber": "b",
+          "text": "Consider a unity feedback system has open-loop transfer function\nG(s) = 1/[s^(2)(s+1)(s+2)]\nComment on the stability of the system using Nyquist Stability criterion.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_linear-control-system_2022_104503_q4",
+      "number": 4,
+      "title": "Q.4 Solve both questions :",
+      "marks": "[4+10=14]",
+      "subQuestions": [
+        {
+          "id": "sem3_linear-control-system_2022_104503_q4_s1",
+          "subNumber": "a",
+          "text": "What are the gain margin and phase margin?",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_linear-control-system_2022_104503_q4_s2",
+          "subNumber": "b",
+          "text": "Determine the value of K for a unity feedback control system having open-loop transfer function\nG(s)H(s) = K/[s(s+2)(s+4)]\nSuch that\n(i) gain margin = 20dB\n(ii) phase margin = 60°",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_linear-control-system_2022_104503_q5",
+      "number": 5,
+      "title": "Q.5 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_linear-control-system_2022_104503_q5_s1",
+          "subNumber": "a",
+          "text": "Discuss lead and lag compensator along with their requirements.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_linear-control-system_2022_104503_q5_s2",
+          "subNumber": "b",
+          "text": "A control system with a PD controller is shown in the figure. If the velocity error constant K_(v) = 1000 and the damping ratio ξ = 0.5, then find the values of K_(p) and K_(D) shown in figure.",
+          "freq": 1,
+          "stars": "",
+          "images": [
+            "img/beuconnect/EE_104503_2022_5B.jpeg"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sem3_linear-control-system_2022_104503_q6",
+      "number": 6,
+      "title": "Q.6 Solve both questions :",
+      "marks": "[8+6=14]",
+      "subQuestions": [
+        {
+          "id": "sem3_linear-control-system_2022_104503_q6_s1",
+          "subNumber": "a",
+          "text": "Discuss the correlation between the time and frequency response of the second order system.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_linear-control-system_2022_104503_q6_s2",
+          "subNumber": "b",
+          "text": "A second order system has a natural frequency of oscillations of 3 rad/sec and damping ratio of 0.5 what are the value of resonant frequency and resonant peak of the system.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_linear-control-system_2022_104503_q7",
+      "number": 7,
+      "title": "Q.7 Solve both questions :",
+      "marks": "[4+10=14]",
+      "subQuestions": [
+        {
+          "id": "sem3_linear-control-system_2022_104503_q7_s1",
+          "subNumber": "a",
+          "text": "Using Routh Hurwitz Stability criteria. Find out how many roots of the characteristic equation lie on the left half of the S Plane.\nS^(6)+3S^(5)+5S^(4)+9S^(3)+8S^(2)+6S+4=0",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_linear-control-system_2022_104503_q7_s2",
+          "subNumber": "b",
+          "text": "The open loop transfer function of a unity feedback system is given by\nG(S) = K(S+1)/(S^(3)+aS^(2)+2S+1)\nUsing Routh’s criterion. Determine value k and A so that the system oscillates at a frequency of 2 rad/sec.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_linear-control-system_2022_104503_q8",
+      "number": 8,
+      "title": "Q.8 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_linear-control-system_2022_104503_q8_s1",
+          "subNumber": "a",
+          "text": "With the help of Routh’s stability criterion find the stability of the following systems represented by the characteristic equation :\ns^(4)+8 s^(3)+18 s^(2)+16s+5=0",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_linear-control-system_2022_104503_q8_s2",
+          "subNumber": "b",
+          "text": "What is the characteristic equation? List the significance of characteristic equation.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_linear-control-system_2022_104503_q9",
+      "number": 9,
+      "title": "Q.9 Write short notes on any two of the following",
+      "marks": "[7x2=14]",
+      "subQuestions": [
+        {
+          "id": "sem3_linear-control-system_2022_104503_q9_s1",
+          "subNumber": "a",
+          "text": "PID Controller",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_linear-control-system_2022_104503_q9_s2",
+          "subNumber": "b",
+          "text": "Signal flow graph",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_linear-control-system_2022_104503_q9_s3",
+          "subNumber": "c",
+          "text": "State Transition matrix",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    }
+  ]
+}

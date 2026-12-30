@@ -19,6 +19,8 @@ export interface Question {
 }
 
 export interface PaperDetail {
+  variant?: string;
+  alternateCode?: string;
   source?: string;
   id: string;
   semester: number;
@@ -38,6 +40,8 @@ export interface PaperDetail {
 }
 
 export interface PaperCatalogItem {
+  variant?: string;
+  alternateCode?: string;
   id: string;
   semester: number;
   subject_code: string;

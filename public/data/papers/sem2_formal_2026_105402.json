@@ -1,0 +1,355 @@
+{
+  "id": "sem2_formal_2026_105402",
+  "semester": 2,
+  "subject_code": "formal",
+  "subject_name": "Formal Language & Automata Theory",
+  "year": "2026",
+  "exam_code": "105402",
+  "duration": "03 Hours",
+  "full_marks": "70",
+  "title": "Bihar Engineering University, Patna B.Tech 4th Semester Examination, 2026 FORMAL LANGUAGE AUTOMATA THEORY Time: 03 Hours Code: 105402 Semester: IV Full Marks: 70",
+  "source": "https://www.beuconnect.in/pyq/cse/4th-sem/formal-language-automata-theory",
+  "question_count": 9,
+  "total_subquestions": 28,
+  "max_freq": 1,
+  "has_mcq": true,
+  "instructions": [
+    "The marks are indicated in the right-hand margin.",
+    "There are NINE questions in this paper.",
+    "Attempt FIVE questions in all.",
+    "Question No. 1 is compulsory."
+  ],
+  "questions": [
+    {
+      "id": "sem2_formal_2026_105402_q1",
+      "number": 1,
+      "title": "Q.1 Choose the correct option / answer the following (Any seven question only):",
+      "marks": "[2 x 7 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem2_formal_2026_105402_q1_s1",
+          "subNumber": "a",
+          "text": "A context-free grammar belongs to",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Type 0",
+            "Type 1",
+            "Type 2",
+            "Type 3"
+          ]
+        },
+        {
+          "id": "sem2_formal_2026_105402_q1_s2",
+          "subNumber": "b",
+          "text": "A string containing no symbols is called",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Universal string",
+            "Terminal string",
+            "Infinite string",
+            "Empty string"
+          ]
+        },
+        {
+          "id": "sem2_formal_2026_105402_q1_s3",
+          "subNumber": "c",
+          "text": "DFA minimization aims to reduce the number of",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "States",
+            "Input symbols",
+            "Languages",
+            "Alphabets"
+          ]
+        },
+        {
+          "id": "sem2_formal_2026_105402_q1_s4",
+          "subNumber": "d",
+          "text": "Regular languages are closed under",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Union",
+            "Intersection",
+            "Complement",
+            "All of these"
+          ]
+        },
+        {
+          "id": "sem2_formal_2026_105402_q1_s5",
+          "subNumber": "e",
+          "text": "Which normal form permits productions A→BC or A→a, with suitable restrictions?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Chomsky normal form",
+            "Regular form only",
+            "Greibach normal form",
+            "Unrestricted form"
+          ]
+        },
+        {
+          "id": "sem2_formal_2026_105402_q1_s6",
+          "subNumber": "f",
+          "text": "A context-sensitive grammar generally uses",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Non-contracting productions",
+            "Only right-linear productions",
+            "Only A→ a productions",
+            "No non-terminals"
+          ]
+        },
+        {
+          "id": "sem2_formal_2026_105402_q1_s7",
+          "subNumber": "g",
+          "text": "Every Turing-decidable language is",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Non-recognizable",
+            "Non-computable",
+            "Undecidable",
+            "Turing-recognizable"
+          ]
+        },
+        {
+          "id": "sem2_formal_2026_105402_q1_s8",
+          "subNumber": "h",
+          "text": "A Turing-decidable language is one for which a TM",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Has no accepting state",
+            "Never halts",
+            "Halts on every input",
+            "Accepts only some inputs and loops on others"
+          ]
+        },
+        {
+          "id": "sem2_formal_2026_105402_q1_s9",
+          "subNumber": "i",
+          "text": "A universal Turing machine can",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Simulate other Turing machines",
+            "Recognize only regular languages",
+            "Minimize every CFG",
+            "Solve every undecidable problem"
+          ]
+        },
+        {
+          "id": "sem2_formal_2026_105402_q1_s10",
+          "subNumber": "j",
+          "text": "Rice's theorem applies to nontrivial properties of",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Input alphabets only",
+            "Languages recognized by Turing machines",
+            "DFA state names only",
+            "Sorting methods"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sem2_formal_2026_105402_q2",
+      "number": 2,
+      "title": "Q.2 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem2_formal_2026_105402_q2_s1",
+          "subNumber": "a",
+          "text": "Define finite Automata. Also, write down the differences among DFA, NFA and ε-NFA.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_formal_2026_105402_q2_s2",
+          "subNumber": "b",
+          "text": "Draw a DFA to accept set of all strings on the alphabet Σ = {a, b} that accepts language L= {w, n_(a)(w) ≥ 1, n_(b)(w)=2}.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem2_formal_2026_105402_q3",
+      "number": 3,
+      "title": "Q.3 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem2_formal_2026_105402_q3_s1",
+          "subNumber": "a",
+          "text": "Construct a DFA for the regular expression r=(ab|ba)*aa(ab|ba).",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_formal_2026_105402_q3_s2",
+          "subNumber": "b",
+          "text": "Define closure properties of regular language. Why we use closure properties of regular languages. What is reversal of a language?",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem2_formal_2026_105402_q4",
+      "number": 4,
+      "title": "Q.4 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem2_formal_2026_105402_q4_s1",
+          "subNumber": "a",
+          "text": "Define the pumping lemma for CFL. Show that L = {0^(n)1^(n)2^(n) | n≥0} is not context free using pumping lemma for context free language.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_formal_2026_105402_q4_s2",
+          "subNumber": "b",
+          "text": "Explain the different types of grammar according to Noam Chomsky.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem2_formal_2026_105402_q5",
+      "number": 5,
+      "title": "Q.5 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem2_formal_2026_105402_q5_s1",
+          "subNumber": "a",
+          "text": "Design a PDA to accept the following language: L={0^(2n)1^(n), n≥1} Draw the transition diagram for the constructed PDA. Also, show the moves made by PDA for the string \"000011\".",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_formal_2026_105402_q5_s2",
+          "subNumber": "b",
+          "text": "State Rice's theorem and illustrate its application with an example.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem2_formal_2026_105402_q6",
+      "number": 6,
+      "title": "Q.6 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem2_formal_2026_105402_q6_s1",
+          "subNumber": "a",
+          "text": "Construct the Turing machine for the language L= {a^(n)b^(n)c^(n) | n>=1} and the transition table.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_formal_2026_105402_q6_s2",
+          "subNumber": "b",
+          "text": "Explain the Church–Turing thesis and its significance in computation theory.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem2_formal_2026_105402_q7",
+      "number": 7,
+      "title": "Q.7 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem2_formal_2026_105402_q7_s1",
+          "subNumber": "a",
+          "text": "Find the minimal DFA for given machine using state equivalent method",
+          "freq": 1,
+          "stars": "",
+          "images": [
+            "img/beuconnect/CSE_105402_2026_7A.jpeg"
+          ]
+        },
+        {
+          "id": "sem2_formal_2026_105402_q7_s2",
+          "subNumber": "b",
+          "text": "Explain the closure properties of decidable and recognizable languages.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem2_formal_2026_105402_q8",
+      "number": 8,
+      "title": "Q.8 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem2_formal_2026_105402_q8_s1",
+          "subNumber": "a",
+          "text": "Write down the differences between regular, context-free, and context-sensitive languages.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_formal_2026_105402_q8_s2",
+          "subNumber": "b",
+          "text": "Define CNF. Convert the CFG into CNF\nS→0A|1B\nA→0AA |1S|1\nB→1BB|0S|0",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem2_formal_2026_105402_q9",
+      "number": 9,
+      "title": "Q.9 Write short note on any two of the following:",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem2_formal_2026_105402_q9_s1",
+          "subNumber": "a",
+          "text": "Equivalence of DFA and NFA",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_formal_2026_105402_q9_s2",
+          "subNumber": "b",
+          "text": "Alphabet, string, language and grammar with suitable examples",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_formal_2026_105402_q9_s3",
+          "subNumber": "c",
+          "text": "Basic model of a Turing machine",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_formal_2026_105402_q9_s4",
+          "subNumber": "d",
+          "text": "Halting problem",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    }
+  ]
+}

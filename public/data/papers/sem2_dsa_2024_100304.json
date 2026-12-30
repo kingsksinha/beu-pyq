@@ -1,0 +1,338 @@
+{
+  "id": "sem2_dsa_2024_100304",
+  "semester": 2,
+  "subject_code": "dsa",
+  "subject_name": "Data Structure and Algorithms",
+  "year": "2024",
+  "exam_code": "100304",
+  "duration": "03 Hours",
+  "full_marks": "70",
+  "title": "Bihar Engineering University, Patna B.Tech 3rd Semester Examination, 2024 Data Structure & Algorithms Time: 03 Hours Code: 100304 Full Marks: 70",
+  "source": "https://www.beuconnect.in/pyq/cse/3rd-sem/data-structure-and-algorithms",
+  "question_count": 9,
+  "total_subquestions": 26,
+  "max_freq": 1,
+  "has_mcq": true,
+  "instructions": [
+    "The marks are indicated in the right-hand margin.",
+    "There are NINE questions in this paper.",
+    "Attempt FIVE questions in all.",
+    "Question No. 1 is compulsory."
+  ],
+  "questions": [
+    {
+      "id": "sem2_dsa_2024_100304_q1",
+      "number": 1,
+      "title": "Q.1 Choose the correct option/answer the following (Any seven question\nonly):",
+      "marks": "[14]",
+      "subQuestions": [
+        {
+          "id": "sem2_dsa_2024_100304_q1_s1",
+          "subNumber": "a",
+          "text": "Which of the following is not a linear data structure?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Stack",
+            "Array",
+            "Queue",
+            "Tree"
+          ]
+        },
+        {
+          "id": "sem2_dsa_2024_100304_q1_s2",
+          "subNumber": "b",
+          "text": "Which asymptotic notation gives the best case complexity?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Big Theta",
+            "Big Omega",
+            "Big O",
+            "Little o"
+          ]
+        },
+        {
+          "id": "sem2_dsa_2024_100304_q1_s3",
+          "subNumber": "c",
+          "text": "In stack, which operation is not allowed directly?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Push",
+            "Peek",
+            "Pop",
+            "Deletion from bottom"
+          ]
+        },
+        {
+          "id": "sem2_dsa_2024_100304_q1_s4",
+          "subNumber": "d",
+          "text": "Which data structure is used in recursive function calls?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Queue",
+            "Linked List",
+            "Stack",
+            "Array"
+          ]
+        },
+        {
+          "id": "sem2_dsa_2024_100304_q1_s5",
+          "subNumber": "e",
+          "text": "Which queue allows insertion and deletion at both ends?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Circular queue",
+            "Deque",
+            "Simple queue",
+            "Priority queue"
+          ]
+        },
+        {
+          "id": "sem2_dsa_2024_100304_q1_s6",
+          "subNumber": "f",
+          "text": "Which of the following expression is in postfix form?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "A + B",
+            "A B C * +",
+            "A + B * C",
+            "(A + B) * C"
+          ]
+        },
+        {
+          "id": "sem2_dsa_2024_100304_q1_s7",
+          "subNumber": "g",
+          "text": "Which of the following has both forward and backward traversal?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Singly Linked List",
+            "Doubly Linked List",
+            "Circular Queue",
+            "Simple Queue"
+          ]
+        },
+        {
+          "id": "sem2_dsa_2024_100304_q1_s8",
+          "subNumber": "h",
+          "text": "Which of the following trees is height-balanced?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Binary Tree",
+            "AVL Tree",
+            "B-Tree",
+            "Threaded Tree"
+          ]
+        },
+        {
+          "id": "sem2_dsa_2024_100304_q1_s9",
+          "subNumber": "i",
+          "text": "What is the time complexity for insertion at the beginning of a singly linked list?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "O(1)",
+            "O(n)",
+            "O(log n)",
+            "O(n log n)"
+          ]
+        },
+        {
+          "id": "sem2_dsa_2024_100304_q1_s10",
+          "subNumber": "j",
+          "text": "Which of the following uses divide and conquer strategy?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Insertion Sort",
+            "Merge Sort",
+            "Bubble Sort",
+            "Linear Search"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sem2_dsa_2024_100304_q2",
+      "number": 2,
+      "title": "Q.2 Solve both questions :",
+      "marks": "[14]",
+      "subQuestions": [
+        {
+          "id": "sem2_dsa_2024_100304_q2_s1",
+          "subNumber": "a",
+          "text": "Assume the declaration of multi-dimensional arrays A and B to be, A (-2:2, 2:22)\nand B (1:8, -5:5, -10:5).\n(i) Find the length of each dimension and number of elements in A and B.\n(ii) Find the address of element B (2, 2, 3), assuming Base address of B = 400 and\nthere are W=4 words per memory location.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_dsa_2024_100304_q2_s2",
+          "subNumber": "b",
+          "text": "What is Sparse matrix? Explain how a Sparse matrix can be implemented by using\nthe linked list.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem2_dsa_2024_100304_q3",
+      "number": 3,
+      "title": "Q.3 Solve both questions :",
+      "marks": "[14]",
+      "subQuestions": [
+        {
+          "id": "sem2_dsa_2024_100304_q3_s1",
+          "subNumber": "a",
+          "text": "Write an algorithm for Insertion Sort. Use Insertion sort algorithm, sort the\nfollowing elements:\n2, 8, 7, 1, 3, 5, 6, 4.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_dsa_2024_100304_q3_s2",
+          "subNumber": "b",
+          "text": "What is circular linked list? Write an algorithm to delete a node from begin in\nsingle linked list.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem2_dsa_2024_100304_q4",
+      "number": 4,
+      "title": "Q.4 Solve both questions :",
+      "marks": "[14]",
+      "subQuestions": [
+        {
+          "id": "sem2_dsa_2024_100304_q4_s1",
+          "subNumber": "a",
+          "text": "Consider the following infix expression and convert it into postfix using stack:\nA + (B * C - (D/E-F) * G) * H",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_dsa_2024_100304_q4_s2",
+          "subNumber": "b",
+          "text": "Find the shortest path from S to all remaining vertices of graph using Dijikstra\nAlgorithm\n[Figure unavailable from BEU Connect: 24dsa4b.png]",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem2_dsa_2024_100304_q5",
+      "number": 5,
+      "title": "Q.5 Solve both questions :",
+      "marks": "[14]",
+      "subQuestions": [
+        {
+          "id": "sem2_dsa_2024_100304_q5_s1",
+          "subNumber": "a",
+          "text": "Define Hashing. Explain the mid-square and digit folding method hash function\nwith the help of an example.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_dsa_2024_100304_q5_s2",
+          "subNumber": "b",
+          "text": "Use Heap sort algorithm to sort the following sequence {8, 5, 45, 24, 36, 11, 43,\nand 21}.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem2_dsa_2024_100304_q6",
+      "number": 6,
+      "title": "Q.6 Solve both questions :",
+      "marks": "[14]",
+      "subQuestions": [
+        {
+          "id": "sem2_dsa_2024_100304_q6_s1",
+          "subNumber": "a",
+          "text": "Discuss spanning tree. Write down the Kruskal algorithm to obtain a minimum\ncost spanning tree. Use Kruskal algorithm to find the minimum cost spanning tree\nin the following graph:\n[Figure unavailable from BEU Connect: 24dsa6a.png]",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_dsa_2024_100304_q6_s2",
+          "subNumber": "b",
+          "text": "What do you mean by priority queue? Explain the types to maintain the priority\nqueue in memory.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem2_dsa_2024_100304_q7",
+      "number": 7,
+      "title": "Q.7 Solve both questions :",
+      "marks": "[14]",
+      "subQuestions": [
+        {
+          "id": "sem2_dsa_2024_100304_q7_s1",
+          "subNumber": "a",
+          "text": "Explain B-tree. Write down the properties of it. Consider following sequence of\ninputs:\n10, 20, 35, 40, 50, 60, 75, 80, 95\nAssume that the order of the B-tree is 3.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_dsa_2024_100304_q7_s2",
+          "subNumber": "b",
+          "text": "Draw a binary tree with following traversals:\nPreorder: A B C D E F G H I J K L\nPostorder: C F E G D B K J L I H A",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem2_dsa_2024_100304_q8",
+      "number": 8,
+      "title": "Q.8 Solve both questions :",
+      "marks": "[14]",
+      "subQuestions": [
+        {
+          "id": "sem2_dsa_2024_100304_q8_s1",
+          "subNumber": "a",
+          "text": "Do the following operations for constructing a BST\n(i) 45, 37, 98, 76, 13, 39, 105, 80, 5 insert element as per their occurrence.\n(ii) Delete 39 and 45 respectively\nNow Traverse the final BST in Inorder, Preorder and Postorder.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_dsa_2024_100304_q8_s2",
+          "subNumber": "b",
+          "text": "Describe an AVL tree. Construct an AVL tree by inserting the following elements\nin the order of their occurrence (60, 2, 15, 20, 12, 115, 90 and 88).",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem2_dsa_2024_100304_q9",
+      "number": 9,
+      "title": "Q.9 Solve both questions :",
+      "marks": "[14]",
+      "subQuestions": [
+        {
+          "id": "sem2_dsa_2024_100304_q9_s1",
+          "subNumber": "a",
+          "text": "Write merge sort algorithm and its analysis. Use merge sort algorithm to sort\n9, 11, 10, 1, 60, 10, 6, 25, 40, and 30. Is it a stable sorting algorithm? Justify.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_dsa_2024_100304_q9_s2",
+          "subNumber": "b",
+          "text": "Write short notes on any one the following:\n(i) Double-ended Queue (Deque)\n(ii) Threaded Binary Tree\n(iii) Time Complexity and Big-O Notation\n(iv) DFS, BFS",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    }
+  ]
+}

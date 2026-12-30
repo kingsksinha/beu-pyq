@@ -1,0 +1,352 @@
+{
+  "id": "sem4_cyber-security_2022_105713",
+  "semester": 4,
+  "subject_code": "cyber-security",
+  "subject_name": "Cyber Security",
+  "year": "2022",
+  "exam_code": "105713",
+  "duration": "03 Hours",
+  "full_marks": "70",
+  "title": "Bihar Engineering University, Patna B.Tech End Semester Exam., 2022 CYBER SECURITY Time: 03 Hours Code: 105713 Semester: VII Full Marks: 70",
+  "source": "https://www.beuconnect.in/pyq/cse/7th-sem/cyber-security",
+  "question_count": 9,
+  "total_subquestions": 28,
+  "max_freq": 1,
+  "has_mcq": true,
+  "instructions": [
+    "The marks are indicated in the right-hand margin.",
+    "There are NINE questions in this paper.",
+    "Attempt FIVE questions in all.",
+    "Question No. 1 is compulsory."
+  ],
+  "questions": [
+    {
+      "id": "sem4_cyber-security_2022_105713_q1",
+      "number": 1,
+      "title": "Q.1 Choose the correct answer of the following: (Answer any Seven)",
+      "marks": "[2 x 7 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem4_cyber-security_2022_105713_q1_s1",
+          "subNumber": "a",
+          "text": "Which of the following is not a type of cybercrime?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Data Theft",
+            "Forgery",
+            "Damage to data and systems",
+            "Installing antivirus for protection"
+          ]
+        },
+        {
+          "id": "sem4_cyber-security_2022_105713_q1_s2",
+          "subNumber": "b",
+          "text": "Which of the following is considered as the unsolicited commercial email?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Malware",
+            "Spam",
+            "Virus",
+            "All of the above"
+          ]
+        },
+        {
+          "id": "sem4_cyber-security_2022_105713_q1_s3",
+          "subNumber": "c",
+          "text": "__________ is the act of determining whether a particular user ( or computer system) has the right to carry out a certain activity, such as reading a file or running a programme.",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Non-repudiation",
+            "Authorization",
+            "Authentication",
+            "All of the above"
+          ]
+        },
+        {
+          "id": "sem4_cyber-security_2022_105713_q1_s4",
+          "subNumber": "d",
+          "text": "Among the following, identify the one which does not need any host program and is independent.",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Trap door",
+            "Virus",
+            "Trojan Horse",
+            "Worm"
+          ]
+        },
+        {
+          "id": "sem4_cyber-security_2022_105713_q1_s5",
+          "subNumber": "e",
+          "text": "Identify the element which is not considered in the triad, according to the CIA.",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Availability",
+            "Authenticity",
+            "Integrity",
+            "Confidentiality"
+          ]
+        },
+        {
+          "id": "sem4_cyber-security_2022_105713_q1_s6",
+          "subNumber": "f",
+          "text": "When information is modified in authorized ways, the result is known as______",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Loss of confidentiality",
+            "Loss of integrity",
+            "Loss of availability",
+            "All of the above"
+          ]
+        },
+        {
+          "id": "sem4_cyber-security_2022_105713_q1_s7",
+          "subNumber": "g",
+          "text": "Under which section of IT act, stealing any digital asset or information is written as cyber crime.",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "65",
+            "65-D",
+            "67",
+            "70"
+          ]
+        },
+        {
+          "id": "sem4_cyber-security_2022_105713_q1_s8",
+          "subNumber": "h",
+          "text": "What is the full form for ITA-2000?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Information Tech Act-2000",
+            "Indian Technology Act-2000",
+            "International Technology Act-2000",
+            "Information Technology Act-2000"
+          ]
+        },
+        {
+          "id": "sem4_cyber-security_2022_105713_q1_s9",
+          "subNumber": "i",
+          "text": "_____ is a technique used by penetration testers to compromise any system within a network for targeting other systems.",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Exploiting",
+            "Cracking",
+            "Hacking",
+            "Pivoting"
+          ]
+        },
+        {
+          "id": "sem4_cyber-security_2022_105713_q1_s10",
+          "subNumber": "j",
+          "text": "Which of the following is not a vulnerability of the network layer:",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Route spoofing",
+            "Identity & Resource ID vulnerability",
+            "IP address spoofing",
+            "Weak or non-existent authentication."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sem4_cyber-security_2022_105713_q2",
+      "number": 2,
+      "title": "Q.2",
+      "marks": "[7+7=14]",
+      "subQuestions": [
+        {
+          "id": "sem4_cyber-security_2022_105713_q2_s1",
+          "subNumber": "a",
+          "text": "Consider a scenario where you receive the following email from an email ID:\nDear XYZ Email user,\nBeginning next week, we will be deleting all inactive email accounts in order create space for more users; You are required to send the following information in order to continue using your email account. If we do not receive this information from you by the end of the wee, your email account will be closed.\nName (first and last)\nEmail Id:\nPassword:\nAlternate Email:Please contact the Webmail Team with any questions.\nThank you for your immediate attention.\nWhat should you do? What type of cybercrime is it? List and explain in detail with major risks associated with this scenario.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem4_cyber-security_2022_105713_q2_s2",
+          "subNumber": "b",
+          "text": "What is digital signature? How it is different from digital certificate? Explain in detail.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem4_cyber-security_2022_105713_q3",
+      "number": 3,
+      "title": "Q.3",
+      "marks": "[7+7=14]",
+      "subQuestions": [
+        {
+          "id": "sem4_cyber-security_2022_105713_q3_s1",
+          "subNumber": "a",
+          "text": "Define an insider attack? Explain it with an example.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem4_cyber-security_2022_105713_q3_s2",
+          "subNumber": "b",
+          "text": "Explain the impact of cybercrime on cloud computing.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem4_cyber-security_2022_105713_q4",
+      "number": 4,
+      "title": "Q.4",
+      "marks": "[7+7=14]",
+      "subQuestions": [
+        {
+          "id": "sem4_cyber-security_2022_105713_q4_s1",
+          "subNumber": "a",
+          "text": "What is credit card fraud? Mention the tips to prevent credit card frauds.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem4_cyber-security_2022_105713_q4_s2",
+          "subNumber": "b",
+          "text": "Give an overview of National Cyber security policy.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem4_cyber-security_2022_105713_q5",
+      "number": 5,
+      "title": "Q.5",
+      "marks": "[7+7=14]",
+      "subQuestions": [
+        {
+          "id": "sem4_cyber-security_2022_105713_q5_s1",
+          "subNumber": "a",
+          "text": "Explain about Trojan Horses and Backdoors in details with examples.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem4_cyber-security_2022_105713_q5_s2",
+          "subNumber": "b",
+          "text": "Differentiate between Worms and Virus with examples.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem4_cyber-security_2022_105713_q6",
+      "number": 6,
+      "title": "Q.6",
+      "marks": "[7+7=14]",
+      "subQuestions": [
+        {
+          "id": "sem4_cyber-security_2022_105713_q6_s1",
+          "subNumber": "a",
+          "text": "How should risk management in Information security systems be improved on social media portals.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem4_cyber-security_2022_105713_q6_s2",
+          "subNumber": "b",
+          "text": "What steps will you take to secure a server?",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem4_cyber-security_2022_105713_q7",
+      "number": 7,
+      "title": "Q.7",
+      "marks": "[7+7=14]",
+      "subQuestions": [
+        {
+          "id": "sem4_cyber-security_2022_105713_q7_s1",
+          "subNumber": "a",
+          "text": "What are DDoS attacks? Explain how to protect from DDoS attacks.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem4_cyber-security_2022_105713_q7_s2",
+          "subNumber": "b",
+          "text": "Discuss about the Intrusion Detection and Prevention Techniques in detail.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem4_cyber-security_2022_105713_q8",
+      "number": 8,
+      "title": "Q.8",
+      "marks": "[7+7=14]",
+      "subQuestions": [
+        {
+          "id": "sem4_cyber-security_2022_105713_q8_s1",
+          "subNumber": "a",
+          "text": "Describe Access Control. Differentiate between Discretionary Access Control ( DAC) and Mandatory Access Control ( MAC)",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem4_cyber-security_2022_105713_q8_s2",
+          "subNumber": "b",
+          "text": "Discuss about SQL Injection in detail.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem4_cyber-security_2022_105713_q9",
+      "number": 9,
+      "title": "Q.9 Write short notes on any two of the following:-",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem4_cyber-security_2022_105713_q9_s1",
+          "subNumber": "a",
+          "text": "Firewall",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem4_cyber-security_2022_105713_q9_s2",
+          "subNumber": "b",
+          "text": "Steganography",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem4_cyber-security_2022_105713_q9_s3",
+          "subNumber": "c",
+          "text": "Cyber security safeguards",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem4_cyber-security_2022_105713_q9_s4",
+          "subNumber": "d",
+          "text": "Cyber forensics.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    }
+  ]
+}

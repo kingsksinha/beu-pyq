@@ -1,0 +1,338 @@
+{
+  "id": "sem3_power2_2024_103601",
+  "semester": 3,
+  "subject_code": "power2",
+  "subject_name": "Power Systems – II",
+  "year": "2024",
+  "exam_code": "103601",
+  "duration": "03 Hours",
+  "full_marks": "70",
+  "title": "Bihar Engineering University, Patna B.Tech 6th Semester Exam., 2024 POWER SYSTEM &NDASH II (OPERATION AND CONTROL) Time: 03 Hours Code: 103601 Semester: VI Full Marks: 70",
+  "source": "https://www.beuconnect.in/pyq/electrical/6th-sem/power-system-ii",
+  "question_count": 9,
+  "total_subquestions": 26,
+  "max_freq": 1,
+  "has_mcq": true,
+  "instructions": [
+    "The marks are indicated in the right-hand margin.",
+    "There are NINE questions in this paper.",
+    "Attempt FIVE questions in all.",
+    "Question No. 1 is compulsory."
+  ],
+  "questions": [
+    {
+      "id": "sem3_power2_2024_103601_q1",
+      "number": 1,
+      "title": "Q.1 Choose the correct answer the following (Any seven question only):",
+      "marks": "[2 x 7 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_power2_2024_103601_q1_s1",
+          "subNumber": "a",
+          "text": "The inertia constant of two machines are respectively 30 and 42 MJ per MVA. When the change in frequency due to change in load in first machine is 12 Hz, the change in the second machine frequency will be",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "10 Hz",
+            "12 Hz",
+            "15 Hz",
+            "42 Hz"
+          ]
+        },
+        {
+          "id": "sem3_power2_2024_103601_q1_s2",
+          "subNumber": "b",
+          "text": "Maximum short circuit current occurs due to",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "L-L-L-G fault",
+            "L-L fault",
+            "L-G fault",
+            "L-L-G fault"
+          ]
+        },
+        {
+          "id": "sem3_power2_2024_103601_q1_s3",
+          "subNumber": "c",
+          "text": "A 11 kV, 10 MVA alternator has impedance of 0.10 pu when referred to its ratings as bases. The new value for base as 110 kV, 20 MVA will be",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "0.002 pu",
+            "0.20 pu",
+            "0.10 pu",
+            "0.02 pu"
+          ]
+        },
+        {
+          "id": "sem3_power2_2024_103601_q1_s4",
+          "subNumber": "d",
+          "text": "The negative sequence component of voltage is equal to",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Positive sequence component with reverse direction",
+            "Same as positive sequence component",
+            "Complex conjugate of positive sequence component",
+            "None of these"
+          ]
+        },
+        {
+          "id": "sem3_power2_2024_103601_q1_s5",
+          "subNumber": "e",
+          "text": "The per unit impedances of a transformer referred from the primary and secondary side are",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "equal",
+            "Inversely proportional to square of transformation ratio of transformer",
+            "Proportional to square of transformation ratio of transformer",
+            "None of the above"
+          ]
+        },
+        {
+          "id": "sem3_power2_2024_103601_q1_s6",
+          "subNumber": "f",
+          "text": "Convergence of power flow is always assured in case of",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Newton-Raphson method",
+            "Gauss Method",
+            "Gauss-Seidal method",
+            "Both (i) and (iii)"
+          ]
+        },
+        {
+          "id": "sem3_power2_2024_103601_q1_s7",
+          "subNumber": "g",
+          "text": "Load flow study is carried out for",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Fault calculation",
+            "Stability study",
+            "System planning",
+            "All of the above"
+          ]
+        },
+        {
+          "id": "sem3_power2_2024_103601_q1_s8",
+          "subNumber": "h",
+          "text": "For the following method of load flow analysis number of iterations does not depend on the size of the system under study",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Gauss Seidal method",
+            "Both of these",
+            "Newton Raphson Method",
+            "None of these"
+          ]
+        },
+        {
+          "id": "sem3_power2_2024_103601_q1_s9",
+          "subNumber": "i",
+          "text": "The most accurate solution can be achieved by",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Gauss-Seidal method",
+            "Fast Decoupled method",
+            "Newton Raphson Method",
+            "Both (i) and (iii)"
+          ]
+        },
+        {
+          "id": "sem3_power2_2024_103601_q1_s10",
+          "subNumber": "j",
+          "text": "In an admittance matrix if a mutual admittance element is zero it means",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "There is no connection between those two buses",
+            "The line connecting those buses is purely resistive",
+            "There is a transformer connected between those buses",
+            "None of the above"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sem3_power2_2024_103601_q2",
+      "number": 2,
+      "title": "Q.2 Solve both questions :",
+      "marks": "[8+6=14]",
+      "subQuestions": [
+        {
+          "id": "sem3_power2_2024_103601_q2_s1",
+          "subNumber": "a",
+          "text": "In a 3-phase, 4-wire system, the currents in R, Y and B lines under a fault condition are given as: I_(R) = 100 ∠30° A; I_(Y) = 50 ∠300° A; I_(B) = 30 ∠180° A. Calculate the positive, negative and zero sequence currents in the R-line and return current in the neutral wire?",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_power2_2024_103601_q2_s2",
+          "subNumber": "b",
+          "text": "Prove that in case of a delta connection, the zero sequence component of current has no effect on the line current.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_power2_2024_103601_q3",
+      "number": 3,
+      "title": "Q.3 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_power2_2024_103601_q3_s1",
+          "subNumber": "a",
+          "text": "Derive Swing equation.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_power2_2024_103601_q3_s2",
+          "subNumber": "b",
+          "text": "A 2pole, 50 Hz, 11kv turbo alternator has a rating of 100 MW, power factor 0.85 lagging. The rotor has a moment of inertia of 10,000 kgm^(2). Calculate H and M.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_power2_2024_103601_q4",
+      "number": 4,
+      "title": "Q.4 Solve both questions :",
+      "marks": "[8+6=14]",
+      "subQuestions": [
+        {
+          "id": "sem3_power2_2024_103601_q4_s1",
+          "subNumber": "a",
+          "text": "Write down the algorithm (steps) of Newton-Raphson power flow method.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_power2_2024_103601_q4_s2",
+          "subNumber": "b",
+          "text": "What do you understand by contingency analysis? Explain the different states of the power system",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_power2_2024_103601_q5",
+      "number": 5,
+      "title": "Q.5 Solve both questions :",
+      "marks": "[10+4=14]",
+      "subQuestions": [
+        {
+          "id": "sem3_power2_2024_103601_q5_s1",
+          "subNumber": "a",
+          "text": "Derive the expression of voltage, active and reactive power used in load flow study by Gauss-Seidal method.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_power2_2024_103601_q5_s2",
+          "subNumber": "b",
+          "text": "What is acceleration factor used in Gauss-Seidal method of power flow? What is its typical value and why it is used?",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_power2_2024_103601_q6",
+      "number": 6,
+      "title": "Q.6 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_power2_2024_103601_q6_s1",
+          "subNumber": "a",
+          "text": "Calculate the bus admittance matrix for the given system. The impedance values of the branches and the bus numbers are given in the diagram.\n[Figure unavailable from BEU Connect: EEE_103601_2024_6A.jpeg]",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_power2_2024_103601_q6_s2",
+          "subNumber": "b",
+          "text": "For the 3-bus system given in Q6(a) what will be size of the Jacobian matrix? Write the expressions of the elements of the jacobian matrix. (Only expression in terms of V and Y elements are required).",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_power2_2024_103601_q7",
+      "number": 7,
+      "title": "Q.7 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_power2_2024_103601_q7_s1",
+          "subNumber": "a",
+          "text": "Describe the working principle of Static Var Compensator (SVC) with neat schematic diagram.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_power2_2024_103601_q7_s2",
+          "subNumber": "b",
+          "text": "Explain the role of SVC on regulating AC voltage.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_power2_2024_103601_q8",
+      "number": 8,
+      "title": "Q.8 Solve both questions :",
+      "marks": "[6+8=14]",
+      "subQuestions": [
+        {
+          "id": "sem3_power2_2024_103601_q8_s1",
+          "subNumber": "a",
+          "text": "What are the advantages of pu system representation in power system? How to find out the pu value of any given quantity?",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_power2_2024_103601_q8_s2",
+          "subNumber": "b",
+          "text": "Draw the reactance diagram for the power system shown in figure below. Use a base of 100 MVA, 220KV in the transmission line. The ratings of the generator motor and transformer are: Generator: 40MVA, 25KV, X=20% Motor: 50MVA, 11KV, X=30% Transformer T1: 40MVA, 33/220 KV, X=15% Transformer T2: 30MVA, 11/220 KV, X=15%.\n[Figure unavailable from BEU Connect: EEE_103601_2024_8B.jpeg]",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_power2_2024_103601_q9",
+      "number": 9,
+      "title": "Q.9 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_power2_2024_103601_q9_s1",
+          "subNumber": "a",
+          "text": "Explain the equal area criterion for a single machine connected to infinite bus.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_power2_2024_103601_q9_s2",
+          "subNumber": "b",
+          "text": "Write short note on – Automatic Generation Control (AGC)",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    }
+  ]
+}

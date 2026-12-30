@@ -1,0 +1,376 @@
+{
+  "id": "sem2_structure_2026_101405",
+  "semester": 2,
+  "subject_code": "structure",
+  "subject_name": "Structural Analysis",
+  "year": "2026",
+  "exam_code": "101405",
+  "duration": "03 Hours",
+  "full_marks": "70",
+  "title": "Bihar Engineering University, Patna B.Tech 4th Semester Exam., 2026 STRUCTURAL ANALYSIS Time: 03 Hours Code: 101405 Semester: IV Full Marks: 70",
+  "source": "https://www.beuconnect.in/pyq/civil/4th-sem/structural-analysis-code-101408",
+  "question_count": 9,
+  "total_subquestions": 28,
+  "max_freq": 1,
+  "has_mcq": true,
+  "instructions": [
+    "The marks are indicated in the right-hand margin.",
+    "There are NINE questions in this paper.",
+    "Attempt FIVE questions in all.",
+    "Question No. 1 is compulsory."
+  ],
+  "questions": [
+    {
+      "id": "sem2_structure_2026_101405_q1",
+      "number": 1,
+      "title": "Q.1 Choose the correct option / answer the following (Any seven question only):",
+      "marks": "[2 x 7 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem2_structure_2026_101405_q1_s1",
+          "subNumber": "a",
+          "text": "The degree of static indeterminacy of a propped cantilever beam subjected to vertical loads is",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "0",
+            "1",
+            "2",
+            "3"
+          ]
+        },
+        {
+          "id": "sem2_structure_2026_101405_q1_s2",
+          "subNumber": "b",
+          "text": "The unit load method is primarily used to determine",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "The degree of static indeterminacy",
+            "Support reactions only",
+            "Displacements and rotations in structures",
+            "The yield strength of structural materials"
+          ]
+        },
+        {
+          "id": "sem2_structure_2026_101405_q1_s3",
+          "subNumber": "c",
+          "text": "The principle of virtual work states that a system is in equilibrium when the total virtual work done by external and internal forces is",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Maximum",
+            "Minimum",
+            "Zero",
+            "Equal to the total strain energy in every case"
+          ]
+        },
+        {
+          "id": "sem2_structure_2026_101405_q1_s4",
+          "subNumber": "d",
+          "text": "The Müller-Breslau principle can be applied to determine qualitative influence lines for",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Only statically determinate beams",
+            "Only statically indeterminate frames",
+            "Both statically determinate and indeterminate structures",
+            "Only simply supported beams"
+          ]
+        },
+        {
+          "id": "sem2_structure_2026_101405_q1_s5",
+          "subNumber": "e",
+          "text": "To obtain the qualitative influence line for the bending moment at an intermediate section of a beam, one should",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Release the vertical support at that section",
+            "Release the rotational restraint at that section and impose a unit rotation",
+            "Apply a unit axial displacement at the section",
+            "Remove the entire beam section without imposing any displacement"
+          ]
+        },
+        {
+          "id": "sem2_structure_2026_101405_q1_s6",
+          "subNumber": "f",
+          "text": "The moment-area method is based primarily on the relationship between the",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Shear force and bending moment diagrams",
+            "Bending moment and curvature of the elastic curve",
+            "Axial force and shear force",
+            "Load intensity and cross-sectional area"
+          ]
+        },
+        {
+          "id": "sem2_structure_2026_101405_q1_s7",
+          "subNumber": "g",
+          "text": "For a prismatic member with the far end fixed, the carry-over factor is",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "0",
+            "1/4",
+            "1/2",
+            "1"
+          ]
+        },
+        {
+          "id": "sem2_structure_2026_101405_q1_s8",
+          "subNumber": "h",
+          "text": "In the moment distribution method, sway correction is required when",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "The frame undergoes lateral joint translation",
+            "All joints are prevented from translating laterally",
+            "The beam carries only a uniformly distributed load",
+            "The structure has no rotational degrees of freedom"
+          ]
+        },
+        {
+          "id": "sem2_structure_2026_101405_q1_s9",
+          "subNumber": "i",
+          "text": "The fundamental matrix equation used in the direct stiffness method of structural analysis is",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "[F]{P} = {Δ}",
+            "[K]{Δ} = {P}",
+            "[P]{K} = {Δ}",
+            "[K]{P} = {Δ}"
+          ]
+        },
+        {
+          "id": "sem2_structure_2026_101405_q1_s10",
+          "subNumber": "j",
+          "text": "In the displacement method of structural analysis, the primary unknowns are",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Member forces only",
+            "Joint displacements and rotations",
+            "Support reactions only",
+            "Material densities and unit weights"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sem2_structure_2026_101405_q2",
+      "number": 2,
+      "title": "Q.2 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem2_structure_2026_101405_q2_s1",
+          "subNumber": "a",
+          "text": "Determine the moment at the fixed wall for the beam shown below. EI = constant.",
+          "freq": 1,
+          "stars": "",
+          "images": [
+            "img/beuconnect/CE_101405_2026_2A.jpeg"
+          ]
+        },
+        {
+          "id": "sem2_structure_2026_101405_q2_s2",
+          "subNumber": "b",
+          "text": "Using influence line diagrams determine the shear force and bending moment at section C in the simply supported beam shown in Figure below.",
+          "freq": 1,
+          "stars": "",
+          "images": [
+            "img/beuconnect/CE_101405_2026_2B.jpeg"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sem2_structure_2026_101405_q3",
+      "number": 3,
+      "title": "Q.3 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem2_structure_2026_101405_q3_s1",
+          "subNumber": "a",
+          "text": "A three-hinged parabolic arch of span 20 metre and rise 4 metre carries a uniformly distributed load of 20 kN per metre run on the left half of the span. Find the maximum bending moment for the arch.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_structure_2026_101405_q3_s2",
+          "subNumber": "b",
+          "text": "A beam of span 10 m is fixed at each end and carries a downward point load of 70 kN at a distance of 3 m from the left end and an upward point load of 30 kN at midspan. Find (i) the reactions at each support and (ii) The bending moment at each support. Draw also B.M. and S.F. diagrams.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem2_structure_2026_101405_q4",
+      "number": 4,
+      "title": "Q.4 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem2_structure_2026_101405_q4_s1",
+          "subNumber": "a",
+          "text": "A beam of span l carries a concentrated load P at mid-span. Find the central deflection using Strain Energy Method.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_structure_2026_101405_q4_s2",
+          "subNumber": "b",
+          "text": "Find the central deflection of a simply supported beam carrying a concentrated load at mid-span. Assume uniform flexural rigidity. Use Castigliano's theorem.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem2_structure_2026_101405_q5",
+      "number": 5,
+      "title": "Q.5 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem2_structure_2026_101405_q5_s1",
+          "subNumber": "a",
+          "text": "Draw ILD for R_(A), V_(B) & M_(B).",
+          "freq": 1,
+          "stars": "",
+          "images": [
+            "img/beuconnect/CE_101405_2026_5A.jpeg"
+          ]
+        },
+        {
+          "id": "sem2_structure_2026_101405_q5_s2",
+          "subNumber": "b",
+          "text": "A continuous beam consists of three successive spans of 8 metres, 10 metres and 6 metres and carries loads of 60 kN per metre, 40 kN per metre and 80 kN per metre on the spans respectively. Determine the bending moments and reaction at the supports.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem2_structure_2026_101405_q6",
+      "number": 6,
+      "title": "Q.6 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem2_structure_2026_101405_q6_s1",
+          "subNumber": "a",
+          "text": "Analyse the continuous beam using slope deflection method. Draw also B.M. and S.F. diagrams.",
+          "freq": 1,
+          "stars": "",
+          "images": [
+            "img/beuconnect/CE_101405_2026_6A.jpeg"
+          ]
+        },
+        {
+          "id": "sem2_structure_2026_101405_q6_s2",
+          "subNumber": "b",
+          "text": "Analyse the portal frame. All members have the same flexural rigidity.",
+          "freq": 1,
+          "stars": "",
+          "images": [
+            "img/beuconnect/CE_101405_2026_6B.jpeg"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sem2_structure_2026_101405_q7",
+      "number": 7,
+      "title": "Q.7 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem2_structure_2026_101405_q7_s1",
+          "subNumber": "a",
+          "text": "Determine the support moments for the continuous beam using moment distribution method and draw the B.M. diagram.",
+          "freq": 1,
+          "stars": "",
+          "images": [
+            "img/beuconnect/CE_101405_2026_7A.jpeg"
+          ]
+        },
+        {
+          "id": "sem2_structure_2026_101405_q7_s2",
+          "subNumber": "b",
+          "text": "Analyse the portal frame. Given I_(ab) : I_(bc) : I_(cd) = 4:5:3",
+          "freq": 1,
+          "stars": "",
+          "images": [
+            "img/beuconnect/CE_101405_2026_7B.jpeg"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sem2_structure_2026_101405_q8",
+      "number": 8,
+      "title": "Q.8 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem2_structure_2026_101405_q8_s1",
+          "subNumber": "a",
+          "text": "Develop flexibility matrix for the beam shown in figure below with respect to the Co-ordinate shown.",
+          "freq": 1,
+          "stars": "",
+          "images": [
+            "img/beuconnect/CE_101405_2026_8A.jpeg"
+          ]
+        },
+        {
+          "id": "sem2_structure_2026_101405_q8_s2",
+          "subNumber": "b",
+          "text": "Explain portal and Cantilever methods for lateral load analysis.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem2_structure_2026_101405_q9",
+      "number": 9,
+      "title": "Q.9 Write short note on any two of the following:",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem2_structure_2026_101405_q9_s1",
+          "subNumber": "a",
+          "text": "Maximum bending moment under a chosen wheel load",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_structure_2026_101405_q9_s2",
+          "subNumber": "b",
+          "text": "Analysis of Beams and Frames: Moment Area method",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_structure_2026_101405_q9_s3",
+          "subNumber": "c",
+          "text": "Effect of symmetry and ant symmetry",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_structure_2026_101405_q9_s4",
+          "subNumber": "d",
+          "text": "Lateral load analysis: Displacement/Stiffness methods",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    }
+  ]
+}

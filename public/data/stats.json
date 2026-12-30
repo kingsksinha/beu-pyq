@@ -1,14 +1,14 @@
 {
-  "totalPapers": 459,
-  "totalSubjects": 118,
+  "totalPapers": 508,
+  "totalSubjects": 125,
   "totalSemesters": 4,
-  "totalSubQuestions": 11445,
-  "totalQuestions": 4127,
+  "totalSubQuestions": 12738,
+  "totalQuestions": 4567,
   "semesterDistribution": {
-    "1": 103,
-    "2": 124,
-    "3": 125,
-    "4": 107
+    "1": 106,
+    "2": 139,
+    "3": 150,
+    "4": 113
   },
   "yearDistribution": {
     "2012": 1,
@@ -20,12 +20,12 @@
     "2018": 26,
     "2019": 34,
     "2020": 58,
-    "2021": 34,
-    "2022": 63,
-    "2023": 47,
-    "2024": 53,
-    "2025": 61,
-    "2026": 38
+    "2021": 36,
+    "2022": 74,
+    "2023": 50,
+    "2024": 64,
+    "2025": 76,
+    "2026": 45
   },
   "topSubjects": [
     {
@@ -43,9 +43,27 @@
         "2025",
         "2026"
       ],
-      "paperCount": 11,
-      "totalSubquestions": 275,
+      "paperCount": 12,
+      "totalSubquestions": 303,
       "maxFreq": 14
+    },
+    {
+      "code": "bee",
+      "name": "Basic Electrical Engineering",
+      "semesters": [
+        1
+      ],
+      "years": [
+        "2021",
+        "2022",
+        "2023",
+        "2024",
+        "2025",
+        "2026"
+      ],
+      "paperCount": 10,
+      "totalSubquestions": 270,
+      "maxFreq": 7
     },
     {
       "code": "eng",
@@ -66,6 +84,28 @@
       "maxFreq": 8
     },
     {
+      "code": "cn",
+      "name": "Computer Networks",
+      "semesters": [
+        2,
+        3
+      ],
+      "years": [
+        "2015",
+        "2016",
+        "2017",
+        "2018",
+        "2019",
+        "2022",
+        "2023",
+        "2025",
+        "2026"
+      ],
+      "paperCount": 10,
+      "totalSubquestions": 253,
+      "maxFreq": 4
+    },
+    {
       "code": "che",
       "name": "Engineering Chemistry",
       "semesters": [
@@ -84,42 +124,23 @@
       "maxFreq": 4
     },
     {
-      "code": "bee",
-      "name": "Basic Electrical Engineering",
+      "code": "egd",
+      "name": "Engineering Graphics & Design",
       "semesters": [
         1
       ],
       "years": [
+        "2019",
+        "2020",
         "2021",
         "2022",
-        "2023",
         "2024",
-        "2025"
-      ],
-      "paperCount": 9,
-      "totalSubquestions": 242,
-      "maxFreq": 7
-    },
-    {
-      "code": "cn",
-      "name": "Computer Networks",
-      "semesters": [
-        2,
-        3
-      ],
-      "years": [
-        "2015",
-        "2016",
-        "2017",
-        "2018",
-        "2019",
-        "2023",
         "2025",
         "2026"
       ],
-      "paperCount": 9,
-      "totalSubquestions": 234,
-      "maxFreq": 4
+      "paperCount": 10,
+      "totalSubquestions": 194,
+      "maxFreq": 5
     },
     {
       "code": "geology",
@@ -141,24 +162,6 @@
       ],
       "paperCount": 9,
       "totalSubquestions": 218,
-      "maxFreq": 5
-    },
-    {
-      "code": "egd",
-      "name": "Engineering Graphics & Design",
-      "semesters": [
-        1
-      ],
-      "years": [
-        "2019",
-        "2020",
-        "2021",
-        "2022",
-        "2024",
-        "2025"
-      ],
-      "paperCount": 9,
-      "totalSubquestions": 175,
       "maxFreq": 5
     },
     {
@@ -197,24 +200,24 @@
       "maxFreq": 13
     },
     {
-      "code": "coa",
-      "name": "Computer Organization & Architecture",
+      "code": "bio",
+      "name": "Biology",
       "semesters": [
         2,
-        3
+        3,
+        4
       ],
       "years": [
-        "2017",
-        "2019",
+        "2020",
+        "2021",
         "2022",
-        "2023",
         "2024",
         "2025",
         "2026"
       ],
       "paperCount": 8,
-      "totalSubquestions": 195,
-      "maxFreq": 3
+      "totalSubquestions": 205,
+      "maxFreq": 4
     }
   ]
 }

@@ -1,0 +1,352 @@
+{
+  "id": "sem3_formal_2025_105503",
+  "semester": 3,
+  "subject_code": "formal",
+  "subject_name": "Formal Language & Automata Theory",
+  "year": "2025",
+  "exam_code": "105503",
+  "duration": "03 Hours",
+  "full_marks": "70",
+  "title": "Bihar Engineering University, Patna B.Tech 5th Semester Exam., 2025 Formal Language & Automata Theory Time: 03 Hours Code: 105503 Semester: V Full Marks: 70",
+  "source": "https://www.beuconnect.in/pyq/cse/4th-sem/formal-language-automata-theory",
+  "question_count": 9,
+  "total_subquestions": 28,
+  "max_freq": 1,
+  "has_mcq": true,
+  "instructions": [
+    "The marks are indicated in the right-hand margin.",
+    "There are NINE questions in this paper.",
+    "Attempt FIVE questions in all.",
+    "Question No. 1 is compulsory."
+  ],
+  "questions": [
+    {
+      "id": "sem3_formal_2025_105503_q1",
+      "number": 1,
+      "title": "Q.1 Choose the correct option / answer the following (Any seven question only):",
+      "marks": "[2 x 7 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_formal_2025_105503_q1_s1",
+          "subNumber": "a",
+          "text": "Which of the following is the smallest unit in the definition of a language?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Grammar",
+            "Alphabet",
+            "String",
+            "Production"
+          ]
+        },
+        {
+          "id": "sem3_formal_2025_105503_q1_s2",
+          "subNumber": "b",
+          "text": "A language is a",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Set of alphabets",
+            "Set of strings over an alphabet",
+            "Set of grammars",
+            "Set of automata"
+          ]
+        },
+        {
+          "id": "sem3_formal_2025_105503_q1_s3",
+          "subNumber": "c",
+          "text": "Which grammar type is the most powerful?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Type-0",
+            "Type-1",
+            "Type-2",
+            "Type-3"
+          ]
+        },
+        {
+          "id": "sem3_formal_2025_105503_q1_s4",
+          "subNumber": "d",
+          "text": "Epsilon (ε) transitions are allowed in",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "DFA only",
+            "Both DFA and NFA",
+            "NFA only",
+            "None"
+          ]
+        },
+        {
+          "id": "sem3_formal_2025_105503_q1_s5",
+          "subNumber": "e",
+          "text": "Context-Free Grammars are equivalent to",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Finite Automata",
+            "Turing Machines",
+            "Linear Bounded Automata",
+            "Pushdown Automata"
+          ]
+        },
+        {
+          "id": "sem3_formal_2025_105503_q1_s6",
+          "subNumber": "f",
+          "text": "Pumping Lemma for CFLs is used to prove a language is",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Not Context-Free",
+            "Regular",
+            "Decidable",
+            "Turing recognizable"
+          ]
+        },
+        {
+          "id": "sem3_formal_2025_105503_q1_s7",
+          "subNumber": "g",
+          "text": "Which of the following requires context sensitivity?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "a^(n)b^(n)",
+            "a^(n)b^(n)c^(n)",
+            "(a+b)*",
+            "a*"
+          ]
+        },
+        {
+          "id": "sem3_formal_2025_105503_q1_s8",
+          "subNumber": "h",
+          "text": "Recursively Enumerable languages are also called",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Turing Recognizable",
+            "Turing Decidable",
+            "Regular",
+            "Context-Free"
+          ]
+        },
+        {
+          "id": "sem3_formal_2025_105503_q1_s9",
+          "subNumber": "i",
+          "text": "The Halting Problem is",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Decidable",
+            "Undecidable",
+            "Context-Free",
+            "Regular"
+          ]
+        },
+        {
+          "id": "sem3_formal_2025_105503_q1_s10",
+          "subNumber": "j",
+          "text": "Which of the following is used to prove many undecidability results?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Pumping Lemma",
+            "Rice’s Theorem",
+            "Chomsky Normal Form",
+            "Subset Construction"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sem3_formal_2025_105503_q2",
+      "number": 2,
+      "title": "Q.2 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_formal_2025_105503_q2_s1",
+          "subNumber": "a",
+          "text": "Define the terms: Alphabet, Language, Grammar, and Derivation. Explain the relationship between them with suitable examples.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_formal_2025_105503_q2_s2",
+          "subNumber": "b",
+          "text": "Explain Chomsky Hierarchy of languages with examples of each type and their corresponding automata.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_formal_2025_105503_q3",
+      "number": 3,
+      "title": "Q.3 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_formal_2025_105503_q3_s1",
+          "subNumber": "a",
+          "text": "Explain the concept of a Finite Automaton. List and describe its main components. Also, differentiate between Deterministic Finite Automaton and Non-deterministic Finite Automaton with suitable examples.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_formal_2025_105503_q3_s2",
+          "subNumber": "b",
+          "text": "Construct a DFA that accepts all strings over {0,1} containing even number of 0s and odd number of 1s. Also, write its formal 5-tuple definition.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_formal_2025_105503_q4",
+      "number": 4,
+      "title": "Q.4 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_formal_2025_105503_q4_s1",
+          "subNumber": "a",
+          "text": "Convert the regular expression (a + b)abb(a + b) into an equivalent DFA. Show all steps.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_formal_2025_105503_q4_s2",
+          "subNumber": "b",
+          "text": "Using Pumping Lemma, prove that the language L = {0^(n)1^(n) | n ≥ 0} is not regular.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_formal_2025_105503_q5",
+      "number": 5,
+      "title": "Q.5 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_formal_2025_105503_q5_s1",
+          "subNumber": "a",
+          "text": "Explain how ambiguity arises in the grammar E → E + E | E * E | id | (E). Remove the ambiguity by rewriting the grammar.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_formal_2025_105503_q5_s2",
+          "subNumber": "b",
+          "text": "Using Pumping Lemma for CFLs, prove that L = {a^(n)b^(n)c^(n) | n ≥ 0} is not context-free.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_formal_2025_105503_q6",
+      "number": 6,
+      "title": "Q.6 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_formal_2025_105503_q6_s1",
+          "subNumber": "a",
+          "text": "Explain Linear Bounded Automata and its relationship with Context-Sensitive Languages.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_formal_2025_105503_q6_s2",
+          "subNumber": "b",
+          "text": "Explain the basic model of a Turing Machine with its formal 7-tuple definition.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_formal_2025_105503_q7",
+      "number": 7,
+      "title": "Q.7 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_formal_2025_105503_q7_s1",
+          "subNumber": "a",
+          "text": "Design a Turing Machine that accepts the language L = {a^(n)b^(n) | n ≥ 0}. Show the transition diagram/table and trace for input aabb.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_formal_2025_105503_q7_s2",
+          "subNumber": "b",
+          "text": "State and explain the Church-Turing Thesis.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_formal_2025_105503_q8",
+      "number": 8,
+      "title": "Q.8 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_formal_2025_105503_q8_s1",
+          "subNumber": "a",
+          "text": "Explain the concept of Universal Turing Machine. How does it help in proving undecidability?",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_formal_2025_105503_q8_s2",
+          "subNumber": "b",
+          "text": "Discuss the power and limitations of Turing Machines. Compare Turing Machines with Pushdown Automata.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_formal_2025_105503_q9",
+      "number": 9,
+      "title": "Q.9 Write short note on any two of the following:",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_formal_2025_105503_q9_s1",
+          "subNumber": "a",
+          "text": "Pushdown Automata",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_formal_2025_105503_q9_s2",
+          "subNumber": "b",
+          "text": "Rice’s theorem",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_formal_2025_105503_q9_s3",
+          "subNumber": "c",
+          "text": "Minimization of finite automata",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_formal_2025_105503_q9_s4",
+          "subNumber": "d",
+          "text": "Closure properties of CFLs",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    }
+  ]
+}

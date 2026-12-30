@@ -1,0 +1,359 @@
+{
+  "id": "sem3_java_2023_105606",
+  "semester": 3,
+  "subject_code": "java",
+  "subject_name": "OOPs (JAVA) / Java Programming Language",
+  "year": "2023",
+  "exam_code": "105606",
+  "duration": "02 Hours",
+  "full_marks": "70",
+  "title": "Bihar Engineering University, Patna B.Tech 6th Semester Exam., 2023 Introduction to Java Programming Language Time: 02 Hours Code: 105606 Semester: VI Full Marks: 70",
+  "source": "https://www.beuconnect.in/pyq/cse/6th-sem/introduction-to-java-programming-language",
+  "question_count": 9,
+  "total_subquestions": 29,
+  "max_freq": 1,
+  "has_mcq": true,
+  "instructions": [
+    "The marks are indicated in the right-hand margin.",
+    "There are NINE questions in this paper.",
+    "Attempt FIVE questions in all.",
+    "Question No. 1 is compulsory."
+  ],
+  "questions": [
+    {
+      "id": "sem3_java_2023_105606_q1",
+      "number": 1,
+      "title": "Q.1 Answer any seven question of the following:",
+      "marks": "[2 x 7 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_java_2023_105606_q1_s1",
+          "subNumber": "a",
+          "text": "Which of the following provides a reusable mechanism?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Abstraction",
+            "Inheritance",
+            "Dynamic binding",
+            "Encapsulation"
+          ]
+        },
+        {
+          "id": "sem3_java_2023_105606_q1_s2",
+          "subNumber": "b",
+          "text": "Which will legally declare, construct and initialize an array?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "int [ ] myList = {'1', '2', '3'};",
+            "int { myList = (5,8,2);",
+            "int myList [ ] = {4,9,7,0};",
+            "int myList [ ] = {4,3,7};"
+          ]
+        },
+        {
+          "id": "sem3_java_2023_105606_q1_s3",
+          "subNumber": "c",
+          "text": "What is the correct signature of the main method?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Public static void main (String[ ]args)",
+            "Static public void main (String[ ]args)",
+            "Public void main (String[ ]args)",
+            "Both (i) and (ii)"
+          ]
+        },
+        {
+          "id": "sem3_java_2023_105606_q1_s4",
+          "subNumber": "d",
+          "text": "Which keyword is used to inherit class?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Inherit",
+            "Extends",
+            "Inheritance",
+            "Extend"
+          ]
+        },
+        {
+          "id": "sem3_java_2023_105606_q1_s5",
+          "subNumber": "e",
+          "text": "Which of these methods of thread class is used to suspend a thread for a period of time?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Sleep",
+            "terminate",
+            "Suspend",
+            "Stop"
+          ]
+        },
+        {
+          "id": "sem3_java_2023_105606_q1_s6",
+          "subNumber": "f",
+          "text": "Identify the corrected definition of a package",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "A package is a collection of editing tools",
+            "A package is a collection of classes",
+            "A package is a collection of classes and interfaces",
+            "A package is a collection of interfaces"
+          ]
+        },
+        {
+          "id": "sem3_java_2023_105606_q1_s7",
+          "subNumber": "g",
+          "text": "Which of the following is true about the anonymous inner class?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "It has only methods",
+            "Object can't be created",
+            "It has a fixed class name",
+            "It has no class name"
+          ]
+        },
+        {
+          "id": "sem3_java_2023_105606_q1_s8",
+          "subNumber": "h",
+          "text": "Which option is false about the final keyword?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "A final method cannot be overridden in its subclasses.",
+            "A final class cannot be extended.",
+            "A final class cannot extend other classes.",
+            "A final method can be inherited."
+          ]
+        },
+        {
+          "id": "sem3_java_2023_105606_q1_s9",
+          "subNumber": "i",
+          "text": "In java, jar stands for ___________.",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Java archive runner",
+            "Java Application Resource",
+            "Java Application Runner",
+            "None of the above"
+          ]
+        },
+        {
+          "id": "sem3_java_2023_105606_q1_s10",
+          "subNumber": "j",
+          "text": "What is the use of the intern() method?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "It return the existing string from memory.",
+            "It creates a new string in the database",
+            "It modifies the existing in the database",
+            "None of the above"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sem3_java_2023_105606_q2",
+      "number": 2,
+      "title": "Q.2 Write the answers in short:",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_java_2023_105606_q2_s1",
+          "subNumber": "a",
+          "text": "What is construction? Write a java program to find the area of the circle given constructor.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_java_2023_105606_q2_s2",
+          "subNumber": "b",
+          "text": "Write a program to find the factorial of given number using Recursion.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_java_2023_105606_q3",
+      "number": 3,
+      "title": "Q.3 Write the answers in short:",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_java_2023_105606_q3_s1",
+          "subNumber": "a",
+          "text": "How to handle multiple catch blocks for a nested try block? Explain with an example.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_java_2023_105606_q3_s2",
+          "subNumber": "b",
+          "text": "Discuss a various AWT containers with examples.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_java_2023_105606_q4",
+      "number": 4,
+      "title": "Q.4 Write the answers in short:",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_java_2023_105606_q4_s1",
+          "subNumber": "a",
+          "text": "Write the differences between method overloading and method overriding with suitable example of each.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_java_2023_105606_q4_s2",
+          "subNumber": "b",
+          "text": "What are the characteristics of JDBC? What are the various steps for using JDBC?",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_java_2023_105606_q5",
+      "number": 5,
+      "title": "Q.5 Write the answers in short:",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_java_2023_105606_q5_s1",
+          "subNumber": "a",
+          "text": "What are the various types of exception available in java? Also discuss on how they are handled?",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_java_2023_105606_q5_s2",
+          "subNumber": "b",
+          "text": "How packages differ from interface? Explain in with a suitable program.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_java_2023_105606_q6",
+      "number": 6,
+      "title": "Q.6 Write the answers in short:",
+      "marks": "[5+5+4=14]",
+      "subQuestions": [
+        {
+          "id": "sem3_java_2023_105606_q6_s1",
+          "subNumber": "a",
+          "text": "What is an applet? Explain its life cycle.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_java_2023_105606_q6_s2",
+          "subNumber": "b",
+          "text": "Write an applet to display the mouse cursor position in that applet window.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_java_2023_105606_q6_s3",
+          "subNumber": "c",
+          "text": "Explain about components in swings.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_java_2023_105606_q7",
+      "number": 7,
+      "title": "Q.7 Write the answers in short:",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_java_2023_105606_q7_s1",
+          "subNumber": "a",
+          "text": "Write a java program to find the area and perimeter of square and circle using interface.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_java_2023_105606_q7_s2",
+          "subNumber": "b",
+          "text": "How to assign the value to the variable in the class at the time of creation of object to that class? Explain with example.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_java_2023_105606_q8",
+      "number": 8,
+      "title": "Q.8 Write the answers in short:",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_java_2023_105606_q8_s1",
+          "subNumber": "a",
+          "text": "What happen when print Writer method receiver a string type argument?",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_java_2023_105606_q8_s2",
+          "subNumber": "b",
+          "text": "What are the problems with procedure languages? How object oriented languages overcome the problems of procedural languages?",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_java_2023_105606_q9",
+      "number": 9,
+      "title": "Q.9 Write short notes on any two of the following:",
+      "marks": "[7+7=14]",
+      "subQuestions": [
+        {
+          "id": "sem3_java_2023_105606_q9_s1",
+          "subNumber": "a",
+          "text": "Copy constructor",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_java_2023_105606_q9_s2",
+          "subNumber": "b",
+          "text": "Polymorphism",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_java_2023_105606_q9_s3",
+          "subNumber": "c",
+          "text": "Java virtual machine",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_java_2023_105606_q9_s4",
+          "subNumber": "d",
+          "text": "\"super\" and \"this\" keyword",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    }
+  ]
+}

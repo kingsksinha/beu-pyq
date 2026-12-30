@@ -1,0 +1,352 @@
+{
+  "id": "sem3_ml_2025_105602",
+  "semester": 3,
+  "subject_code": "ml",
+  "subject_name": "Machine Learning",
+  "year": "2025",
+  "exam_code": "105602",
+  "duration": "B.Tech",
+  "full_marks": "70",
+  "title": "Bihar Engineering University, Patna B.Tech 6th Semester Examination, 2025 Machine Learning Course: B.Tech Code: 105602 Time: 03 Hours Full Marks: 70",
+  "source": "https://www.beuconnect.in/pyq/cse/6th-sem/machine-learning",
+  "question_count": 9,
+  "total_subquestions": 28,
+  "max_freq": 1,
+  "has_mcq": true,
+  "instructions": [
+    "The marks are indicated in the right-hand margin.",
+    "There are NINE questions in this paper.",
+    "Attempt FIVE questions in all.",
+    "Question No. 1 is compulsory."
+  ],
+  "questions": [
+    {
+      "id": "sem3_ml_2025_105602_q1",
+      "number": 1,
+      "title": "Q.1 Choose the correct option for the following questions (Answer any seven):",
+      "marks": "[2 x 7 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_ml_2025_105602_q1_s1",
+          "subNumber": "a",
+          "text": "Gradient Descent is an example of",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Evolutionary algorithm",
+            "Sampling algorithm",
+            "Optimization algorithm",
+            "Clustering algorithm"
+          ]
+        },
+        {
+          "id": "sem3_ml_2025_105602_q1_s2",
+          "subNumber": "b",
+          "text": "Which regression technique performs feature selection?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Ridge Regression",
+            "Linear Regression",
+            "LASSO",
+            "Polynomial Regression"
+          ]
+        },
+        {
+          "id": "sem3_ml_2025_105602_q1_s3",
+          "subNumber": "c",
+          "text": "PCA chooses components that",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Maximize variance",
+            "Maximize covariance",
+            "Minimize variance",
+            "Increase dimensionality"
+          ]
+        },
+        {
+          "id": "sem3_ml_2025_105602_q1_s4",
+          "subNumber": "d",
+          "text": "In Bayesian Learning, a conjugate prior is chosen because it",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "simplifies posterior calculation",
+            "eliminates noise",
+            "improves accuracy",
+            "selects features"
+          ]
+        },
+        {
+          "id": "sem3_ml_2025_105602_q1_s5",
+          "subNumber": "e",
+          "text": "Logistic Regression uses",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Linear activation",
+            "ReLU activation",
+            "Sigmoid activation",
+            "hyperbolic tangent"
+          ]
+        },
+        {
+          "id": "sem3_ml_2025_105602_q1_s6",
+          "subNumber": "f",
+          "text": "Perceptron works only on",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Linear separable data",
+            "High-dimensional data",
+            "Non-linear data",
+            "Unsupervised data"
+          ]
+        },
+        {
+          "id": "sem3_ml_2025_105602_q1_s7",
+          "subNumber": "g",
+          "text": "Bagging mainly helps in reducing",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Bias",
+            "Variance",
+            "Noise",
+            "Over-sampling"
+          ]
+        },
+        {
+          "id": "sem3_ml_2025_105602_q1_s8",
+          "subNumber": "h",
+          "text": "K-medoids is more robust to",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Large data",
+            "Gaussian distribution",
+            "Outliers",
+            "High variance"
+          ]
+        },
+        {
+          "id": "sem3_ml_2025_105602_q1_s9",
+          "subNumber": "i",
+          "text": "Bayesian networks represent",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Undirected dependencies",
+            "Fully connected graph",
+            "Directed acyclic graph",
+            "Weighted graph"
+          ]
+        },
+        {
+          "id": "sem3_ml_2025_105602_q1_s10",
+          "subNumber": "j",
+          "text": "K-means uses",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Manhattan distance",
+            "Medoids",
+            "Centroids",
+            "Probabilities"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sem3_ml_2025_105602_q2",
+      "number": 2,
+      "title": "Q.2",
+      "marks": "",
+      "subQuestions": [
+        {
+          "id": "sem3_ml_2025_105602_q2_s1",
+          "subNumber": "a",
+          "text": "(a)Define hypothesis space and inductive bias with examples. [7]",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_ml_2025_105602_q2_s2",
+          "subNumber": "b",
+          "text": "(b)Explain the difference between supervised, unsupervised, and reinforcement learning with real world applications. [7]",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_ml_2025_105602_q3",
+      "number": 3,
+      "title": "Q.3",
+      "marks": "",
+      "subQuestions": [
+        {
+          "id": "sem3_ml_2025_105602_q3_s1",
+          "subNumber": "a",
+          "text": "(a)What is bias-variance trade-off? Describe K-fold cross-validation and its importance. [7]",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_ml_2025_105602_q3_s2",
+          "subNumber": "b",
+          "text": "(b)Draw the perceptron network with the notation. Derive an equation of gradient descent rule to minimize the error. [7]",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_ml_2025_105602_q4",
+      "number": 4,
+      "title": "Q.4",
+      "marks": "",
+      "subQuestions": [
+        {
+          "id": "sem3_ml_2025_105602_q4_s1",
+          "subNumber": "a",
+          "text": "(a)Explain PCA with derivation of eigen decomposition and dimensionality reduction. [7]",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_ml_2025_105602_q4_s2",
+          "subNumber": "b",
+          "text": "(b)Compare ML, MAP and Bayes estimators using an example. [7]",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_ml_2025_105602_q5",
+      "number": 5,
+      "title": "Q.5",
+      "marks": "",
+      "subQuestions": [
+        {
+          "id": "sem3_ml_2025_105602_q5_s1",
+          "subNumber": "a",
+          "text": "(a)Describe ANN architecture and derive back propagation equations. [7]",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_ml_2025_105602_q5_s2",
+          "subNumber": "b",
+          "text": "(b)Explain Decision Tree learning using Gini Index & Information Gain. [7]",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_ml_2025_105602_q6",
+      "number": 6,
+      "title": "Q.6",
+      "marks": "",
+      "subQuestions": [
+        {
+          "id": "sem3_ml_2025_105602_q6_s1",
+          "subNumber": "a",
+          "text": "(a)Explain ensemble learning. How do Bagging and Boosting reduce error? [7]",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_ml_2025_105602_q6_s2",
+          "subNumber": "b",
+          "text": "(b)Discuss hypothesis-testing and its role in ML model comparison. [7]",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_ml_2025_105602_q7",
+      "number": 7,
+      "title": "Q.7",
+      "marks": "",
+      "subQuestions": [
+        {
+          "id": "sem3_ml_2025_105602_q7_s1",
+          "subNumber": "a",
+          "text": "(a)Compare K-means, K-medoids, and spectral clustering in detail. [7]",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_ml_2025_105602_q7_s2",
+          "subNumber": "b",
+          "text": "(b)Derive the Expectation-Maximization algorithm step-by-step. [7]",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_ml_2025_105602_q8",
+      "number": 8,
+      "title": "Q.8",
+      "marks": "",
+      "subQuestions": [
+        {
+          "id": "sem3_ml_2025_105602_q8_s1",
+          "subNumber": "a",
+          "text": "(a)Explain reinforcement learning with policy, reward, and value functions. [7]",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_ml_2025_105602_q8_s2",
+          "subNumber": "b",
+          "text": "(b)Describe Bayesian Networks and inference techniques. [7]",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_ml_2025_105602_q9",
+      "number": 9,
+      "title": "Q.9 Write short notes on any two of the following:",
+      "marks": "[2 x 7 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_ml_2025_105602_q9_s1",
+          "subNumber": "a",
+          "text": "(a)Support Vector Machine",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_ml_2025_105602_q9_s2",
+          "subNumber": "b",
+          "text": "(b)Linear Regression",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_ml_2025_105602_q9_s3",
+          "subNumber": "c",
+          "text": "(c)Gaussian Mixture Model",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_ml_2025_105602_q9_s4",
+          "subNumber": "d",
+          "text": "(d)AdaBoost algorithm",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    }
+  ]
+}

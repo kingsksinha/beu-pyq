@@ -1,0 +1,338 @@
+{
+  "id": "sem2_em_2024_100310",
+  "semester": 2,
+  "subject_code": "em",
+  "subject_name": "Engineering Mechanics",
+  "year": "2024",
+  "exam_code": "100310",
+  "duration": "03 Hours",
+  "full_marks": "70",
+  "title": "Bihar Engineering University, Patna B.Tech 3rd Semester Examination, 2024 ENGINEERING MECHANICS Time: 03 Hours Code: 100310 Semester: III Full Marks: 70",
+  "source": "https://www.beuconnect.in/pyq/cse/3rd-sem/engineering-mechanics",
+  "question_count": 9,
+  "total_subquestions": 26,
+  "max_freq": 1,
+  "has_mcq": true,
+  "instructions": [
+    "The marks are indicated in the right-hand margin.",
+    "There are NINE questions in this paper.",
+    "Attempt FIVE questions in all.",
+    "Question No. 1 is compulsory."
+  ],
+  "questions": [
+    {
+      "id": "sem2_em_2024_100310_q1",
+      "number": 1,
+      "title": "Q.1 Choose the correct option / answer the following (Any seven question only):",
+      "marks": "[2 x 7 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem2_em_2024_100310_q1_s1",
+          "subNumber": "a",
+          "text": "Which of the following is a second-order tensor?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Scalar",
+            "Stress tensor",
+            "Vector",
+            "Displacement"
+          ]
+        },
+        {
+          "id": "sem2_em_2024_100310_q1_s2",
+          "subNumber": "b",
+          "text": "The principal axes of a tensor correspond to:",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Directions of zero stress",
+            "Eigenvectors of the tensor",
+            "Directions where the tensor is anti-symmetric",
+            "Directions perpendicular to force"
+          ]
+        },
+        {
+          "id": "sem2_em_2024_100310_q1_s3",
+          "subNumber": "c",
+          "text": "In a simply supported beam with a central point load, the maximum bending moment occurs",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "At the supports",
+            "At the point of load application",
+            "At the mid-span",
+            "At quarter-span"
+          ]
+        },
+        {
+          "id": "sem2_em_2024_100310_q1_s4",
+          "subNumber": "d",
+          "text": "In a cantilever beam with a point load at the free end, the maximum bending moment occurs at",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Free end",
+            "Mid-point",
+            "Fixed end",
+            "Quarter-span"
+          ]
+        },
+        {
+          "id": "sem2_em_2024_100310_q1_s5",
+          "subNumber": "e",
+          "text": "In a shear force diagram (SFD), a sudden jump indicates",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "A uniformly distributed load",
+            "A uniformly varying load",
+            "A point load",
+            "No loading"
+          ]
+        },
+        {
+          "id": "sem2_em_2024_100310_q1_s6",
+          "subNumber": "f",
+          "text": "The unit of the modulus of rigidity G in SI system is",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Pascal (Pa)",
+            "Meter (m)",
+            "Newton (N)",
+            "Joule (J)"
+          ]
+        },
+        {
+          "id": "sem2_em_2024_100310_q1_s7",
+          "subNumber": "g",
+          "text": "In a solid circular shaft under torsion, where does the maximum shear stress occur?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "At the center",
+            "At the axis",
+            "At the outer surface",
+            "Uniformly throughout"
+          ]
+        },
+        {
+          "id": "sem2_em_2024_100310_q1_s8",
+          "subNumber": "h",
+          "text": "Which property is considered when designing a shaft based on strength?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Torsional rigidity",
+            "Lateral rigidity",
+            "Yield strength",
+            "Flexibility"
+          ]
+        },
+        {
+          "id": "sem2_em_2024_100310_q1_s9",
+          "subNumber": "i",
+          "text": "The force of friction always acts",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "In the direction of motion",
+            "Perpendicular to the surface",
+            "Opposite to the direction of motion or tendency of motion",
+            "Along the normal to the surface"
+          ]
+        },
+        {
+          "id": "sem2_em_2024_100310_q1_s10",
+          "subNumber": "j",
+          "text": "Angle of repose is the angle at which",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "The body starts rotating",
+            "A body just begins to slide down an inclined plane",
+            "The friction becomes zero",
+            "Normal force equals weight"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sem2_em_2024_100310_q2",
+      "number": 2,
+      "title": "Q.2 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem2_em_2024_100310_q2_s1",
+          "subNumber": "a",
+          "text": "What is a tensor? How does it differ from a vector? Explain using indicial notation and describe the transformation law for a second-order tensor.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_em_2024_100310_q2_s2",
+          "subNumber": "b",
+          "text": "How do vectors and tensors transform under a rotation of the coordinate system?",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem2_em_2024_100310_q3",
+      "number": 3,
+      "title": "Q.3 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem2_em_2024_100310_q3_s1",
+          "subNumber": "a",
+          "text": "What is a rigid body? How can its motion be described using a moving coordinate system attached to it?",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_em_2024_100310_q3_s2",
+          "subNumber": "b",
+          "text": "State the five-term acceleration formula for motion relative to a rotating rigid body. Explain each term briefly.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem2_em_2024_100310_q4",
+      "number": 4,
+      "title": "Q.4 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem2_em_2024_100310_q4_s1",
+          "subNumber": "a",
+          "text": "State and prove the parallel axes theorem in the determination of moment of inertia of areas with the help of a neat sketch.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_em_2024_100310_q4_s2",
+          "subNumber": "b",
+          "text": "Calculate the mass moment of inertia for solid cylinder about an axis passing through its centre and perpendicular to its own axis of cylindrical symmetry.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem2_em_2024_100310_q5",
+      "number": 5,
+      "title": "Q.5 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem2_em_2024_100310_q5_s1",
+          "subNumber": "a",
+          "text": "Describe the phenomenon of free precession in a gyroscope.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_em_2024_100310_q5_s2",
+          "subNumber": "b",
+          "text": "Define beam. Sketch different types of beams, types of supports and types of loads indicating their names.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem2_em_2024_100310_q6",
+      "number": 6,
+      "title": "Q.6 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem2_em_2024_100310_q6_s1",
+          "subNumber": "a",
+          "text": "A 6 m long cantilever beam carries loads of 5 kN, 8 kN and 15 kN at 1 m, 2.5 m and 5 m respectively from the free end and a uniformly distributed load of 12 kN/m over a length of 4 m from the fixed end. Draw shear force and bending moment diagrams.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_em_2024_100310_q6_s2",
+          "subNumber": "b",
+          "text": "Derive the torsion equation T/J = τ/r = Gθ/L and state the assumptions involved.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem2_em_2024_100310_q7",
+      "number": 7,
+      "title": "Q.7 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem2_em_2024_100310_q7_s1",
+          "subNumber": "a",
+          "text": "Derive the formula for angle of twist in a hollow circular shaft under torsion and compare it with that of a solid shaft.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_em_2024_100310_q7_s2",
+          "subNumber": "b",
+          "text": "A shaft is required to transmit 50 kW power at 400 r.p.m. It is hollow shaft having inside diameter 0.6 times the outside diameter. It is made of plain carbon steel and the permissible shear stress is 84 N/mm^(2). Find the inner and outer diameter of the shaft nearly.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem2_em_2024_100310_q8",
+      "number": 8,
+      "title": "Q.8 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem2_em_2024_100310_q8_s1",
+          "subNumber": "a",
+          "text": "State and explain Coulomb's laws of friction. How do they apply to the motion of a body on an inclined plane?",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_em_2024_100310_q8_s2",
+          "subNumber": "b",
+          "text": "A body resting on a rough horizontal plane required a pull of 18 N inclined at 30° to the plane just to move it. It was found that a push of 22 N inclined at 30° to the plane just moved the body. Determine the weight of the body and coefficient of friction.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem2_em_2024_100310_q9",
+      "number": 9,
+      "title": "Q.9 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem2_em_2024_100310_q9_s1",
+          "subNumber": "a",
+          "text": "A simply supported beam of length l is loaded by a uniformly distributed load w over the entire span, it is propped at the mid span so that the deflection at the centre is zero, calculate the reaction at the prop.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_em_2024_100310_q9_s2",
+          "subNumber": "b",
+          "text": "Define the following terms\n(i) Torsion\n(ii) Torsional rigidity\n(iii) Moment of inertia\n(iv) Polar Moment of inertia",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    }
+  ]
+}

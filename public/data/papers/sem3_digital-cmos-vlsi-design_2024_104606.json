@@ -1,0 +1,338 @@
+{
+  "id": "sem3_digital-cmos-vlsi-design_2024_104606",
+  "semester": 3,
+  "subject_code": "digital-cmos-vlsi-design",
+  "subject_name": "Digital CMOS VLSI Design",
+  "year": "2024",
+  "exam_code": "104606",
+  "duration": "03 Hours",
+  "full_marks": "70",
+  "title": "Bihar Engineering University, Patna B.Tech 6th Semester Exam., 2024 DIGITAL CMOS VLSI DESIGN Time: 03 Hours Code: 104606 Semester: VI Full Marks: 70",
+  "source": "https://www.beuconnect.in/pyq/ece/6th-sem/digital-cmos-vlsi-design",
+  "question_count": 9,
+  "total_subquestions": 26,
+  "max_freq": 1,
+  "has_mcq": true,
+  "instructions": [
+    "The marks are indicated in the right-hand margin.",
+    "There are NINE questions in this paper.",
+    "Attempt FIVE questions in all.",
+    "Question No. 1 is compulsory."
+  ],
+  "questions": [
+    {
+      "id": "sem3_digital-cmos-vlsi-design_2024_104606_q1",
+      "number": 1,
+      "title": "Q.1 Choose the correct answer the following (Any seven question only)",
+      "marks": "[2 x 7 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_digital-cmos-vlsi-design_2024_104606_q1_s1",
+          "subNumber": "a",
+          "text": "Which is the first step in CMOS fabrication?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Lithography",
+            "Oxidation",
+            "Diffusion",
+            "Ion implantation"
+          ]
+        },
+        {
+          "id": "sem3_digital-cmos-vlsi-design_2024_104606_q1_s2",
+          "subNumber": "b",
+          "text": "nWell process is commonly used in:",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "PMOS fabrication",
+            "NMOS fabrication",
+            "CMOS fabrication",
+            "Bipolar fabrication"
+          ]
+        },
+        {
+          "id": "sem3_digital-cmos-vlsi-design_2024_104606_q1_s3",
+          "subNumber": "c",
+          "text": "In a MOS transistor, the current between drain and source flows due to the movement of:",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Electrons only",
+            "Holes only",
+            "Electrons and holes",
+            "Neither electrons nor holes"
+          ]
+        },
+        {
+          "id": "sem3_digital-cmos-vlsi-design_2024_104606_q1_s4",
+          "subNumber": "d",
+          "text": "What controls the conductivity in a MOSFET?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Source voltage",
+            "Drain voltage",
+            "Gate voltage",
+            "Substrate"
+          ]
+        },
+        {
+          "id": "sem3_digital-cmos-vlsi-design_2024_104606_q1_s5",
+          "subNumber": "e",
+          "text": "Which of the following loads is used in a CMOS inverter?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Resistor",
+            "Depletion-mode MOSFET",
+            "Enhancement-mode MOSFET",
+            "Capacitor"
+          ]
+        },
+        {
+          "id": "sem3_digital-cmos-vlsi-design_2024_104606_q1_s6",
+          "subNumber": "f",
+          "text": "Inverter delay time can be minimized by:",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Increasing supply voltage",
+            "Reducing load capacitance",
+            "Both a and b",
+            "None of the above"
+          ]
+        },
+        {
+          "id": "sem3_digital-cmos-vlsi-design_2024_104606_q1_s7",
+          "subNumber": "g",
+          "text": "Which of the following gates is a basic building block of CMOS logic?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "AND gate",
+            "NOT gate",
+            "XOR gate",
+            "NAND gate"
+          ]
+        },
+        {
+          "id": "sem3_digital-cmos-vlsi-design_2024_104606_q1_s8",
+          "subNumber": "h",
+          "text": "The logic level of a MOS circuit is determined by:",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Gate voltage",
+            "Source voltage",
+            "Drain voltage",
+            "Substrate voltage"
+          ]
+        },
+        {
+          "id": "sem3_digital-cmos-vlsi-design_2024_104606_q1_s9",
+          "subNumber": "i",
+          "text": "In MOS logic circuits, a pass gate is constructed using:",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Only PMOS",
+            "Only NMOS",
+            "Both NMOS and PMOS",
+            "None of the above"
+          ]
+        },
+        {
+          "id": "sem3_digital-cmos-vlsi-design_2024_104606_q1_s10",
+          "subNumber": "j",
+          "text": "What does MOS stand for in MOSFET?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Metal Oxide Semiconductor",
+            "Metal Oxide Silicon",
+            "Metal Organic Semiconductor",
+            "Metal Oxide Structure"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sem3_digital-cmos-vlsi-design_2024_104606_q2",
+      "number": 2,
+      "title": "Q.2 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_digital-cmos-vlsi-design_2024_104606_q2_s1",
+          "subNumber": "a",
+          "text": "Explain the structure and operation of a MOSFET with a neat diagram.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_digital-cmos-vlsi-design_2024_104606_q2_s2",
+          "subNumber": "b",
+          "text": "How does the nWell process differ from the pWell process in CMOS technology?",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_digital-cmos-vlsi-design_2024_104606_q3",
+      "number": 3,
+      "title": "Q.3 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_digital-cmos-vlsi-design_2024_104606_q3_s1",
+          "subNumber": "a",
+          "text": "Describe the current-voltage characteristics of MOSFETs in different operating regions.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_digital-cmos-vlsi-design_2024_104606_q3_s2",
+          "subNumber": "b",
+          "text": "Describe the CMOS fabrication process in detail, highlighting each step.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_digital-cmos-vlsi-design_2024_104606_q4",
+      "number": 4,
+      "title": "Q.4 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_digital-cmos-vlsi-design_2024_104606_q4_s1",
+          "subNumber": "a",
+          "text": "Compare the operation of n-channel and p-channel MOSFETs.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_digital-cmos-vlsi-design_2024_104606_q4_s2",
+          "subNumber": "b",
+          "text": "Explain the importance of mask layers in CMOS fabrication and their design considerations.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_digital-cmos-vlsi-design_2024_104606_q5",
+      "number": 5,
+      "title": "Q.5 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_digital-cmos-vlsi-design_2024_104606_q5_s1",
+          "subNumber": "a",
+          "text": "What is switching power dissipation in CMOS inverters? Derive the formula and explain the factors affecting it.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_digital-cmos-vlsi-design_2024_104606_q5_s2",
+          "subNumber": "b",
+          "text": "Explain the working principle of a CMOS NAND gate with a circuit diagram.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_digital-cmos-vlsi-design_2024_104606_q6",
+      "number": 6,
+      "title": "Q.6 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_digital-cmos-vlsi-design_2024_104606_q6_s1",
+          "subNumber": "a",
+          "text": "Explain the voltage transfer characteristics of a CMOS inverter.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_digital-cmos-vlsi-design_2024_104606_q6_s2",
+          "subNumber": "b",
+          "text": "Design a 4-input CMOS logic circuit for the AND-OR-INVERT function and explain its working.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_digital-cmos-vlsi-design_2024_104606_q7",
+      "number": 7,
+      "title": "Q.7 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_digital-cmos-vlsi-design_2024_104606_q7_s1",
+          "subNumber": "a",
+          "text": "Discuss the factors affect the delay time of a MOS inverter and how it can be optimized.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_digital-cmos-vlsi-design_2024_104606_q7_s2",
+          "subNumber": "b",
+          "text": "Explain the role of clock signals in sequential logic circuits and its impact on circuit performance.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_digital-cmos-vlsi-design_2024_104606_q8",
+      "number": 8,
+      "title": "Q.8 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_digital-cmos-vlsi-design_2024_104606_q8_s1",
+          "subNumber": "a",
+          "text": "Discuss the advantages and disadvantages of MOS logic circuits having depletion-mode nMOS loads.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_digital-cmos-vlsi-design_2024_104606_q8_s2",
+          "subNumber": "b",
+          "text": "Design a clocked CMOS D flip-flop and explain its operation.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_digital-cmos-vlsi-design_2024_104606_q9",
+      "number": 9,
+      "title": "Q.9 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_digital-cmos-vlsi-design_2024_104606_q9_s1",
+          "subNumber": "a",
+          "text": "Explain the operation of a CMOS SR latch with a detailed circuit diagram.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_digital-cmos-vlsi-design_2024_104606_q9_s2",
+          "subNumber": "b",
+          "text": "Describe how interconnect parasitics impact the performance of MOS inverters.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    }
+  ]
+}

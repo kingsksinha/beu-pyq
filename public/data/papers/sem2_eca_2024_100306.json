@@ -1,0 +1,373 @@
+{
+  "id": "sem2_eca_2024_100306",
+  "semester": 2,
+  "subject_code": "eca",
+  "subject_name": "Electrical Circuit Analysis",
+  "year": "2024",
+  "exam_code": "100306",
+  "duration": "03 Hours",
+  "full_marks": "70",
+  "title": "Bihar Engineering University, Patna B.Tech 3rd Semester Examination, 2024 ELECTRICAL CIRCUIT ANALYSIS Time: 03 Hours Code: 100306 Semester: III Full Marks: 70",
+  "source": "https://www.beuconnect.in/pyq/electrical/3rd-sem/electrical-circuit-analysis",
+  "question_count": 9,
+  "total_subquestions": 28,
+  "max_freq": 1,
+  "has_mcq": true,
+  "instructions": [
+    "The marks are indicated in the right-hand margin.",
+    "There are NINE questions in this paper.",
+    "Attempt FIVE questions in all.",
+    "Question No. 1 is compulsory."
+  ],
+  "questions": [
+    {
+      "id": "sem2_eca_2024_100306_q1",
+      "number": 1,
+      "title": "Q.1 Choose the correct answer from the following (Any seven question only):",
+      "marks": "[2 x 7 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem2_eca_2024_100306_q1_s1",
+          "subNumber": "a",
+          "text": "Thevenin's and Norton's equivalents are:",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Different representations with different values",
+            "Identical in all circuits",
+            "Equivalent with same behavior at load terminals",
+            "Applicable only for AC circuits"
+          ]
+        },
+        {
+          "id": "sem2_eca_2024_100306_q1_s2",
+          "subNumber": "b",
+          "text": "Mesh analysis is preferred when:",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "The number of meshes is more than nodes",
+            "The number of meshes is less than nodes",
+            "Dependent sources are present",
+            "Circuits are complex"
+          ]
+        },
+        {
+          "id": "sem2_eca_2024_100306_q1_s3",
+          "subNumber": "c",
+          "text": "The steady-state response in a circuit is observed:",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "During initial t = 0",
+            "When t→∞",
+            "When energy is maximum",
+            "Just after switching"
+          ]
+        },
+        {
+          "id": "sem2_eca_2024_100306_q1_s4",
+          "subNumber": "d",
+          "text": "In a critically damped RLC circuit, the roots of characteristic equation are:",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Complex conjugates",
+            "Real and distinct",
+            "Real and equal",
+            "Purely imaginary"
+          ]
+        },
+        {
+          "id": "sem2_eca_2024_100306_q1_s5",
+          "subNumber": "e",
+          "text": "The admittance of an inductor is:",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "jωL",
+            "1/(jωL)",
+            "−jωL",
+            "jωC"
+          ]
+        },
+        {
+          "id": "sem2_eca_2024_100306_q1_s6",
+          "subNumber": "f",
+          "text": "The average power in a purely capacitive circuit is:",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Zero",
+            "Maximum",
+            "Depends on frequency",
+            "Infinite"
+          ]
+        },
+        {
+          "id": "sem2_eca_2024_100306_q1_s7",
+          "subNumber": "g",
+          "text": "Poles are values of 's' where:",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Input is zero",
+            "Output is zero",
+            "Denominator of transfer function is zero",
+            "Numerator is zero"
+          ]
+        },
+        {
+          "id": "sem2_eca_2024_100306_q1_s8",
+          "subNumber": "h",
+          "text": "Convolution in time domain becomes……… in Laplace domain:",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Division",
+            "Addition",
+            "Multiplication",
+            "Integration"
+          ]
+        },
+        {
+          "id": "sem2_eca_2024_100306_q1_s9",
+          "subNumber": "i",
+          "text": "A network is reciprocal if it contains only:",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Resistors",
+            "Resistors and capacitors",
+            "Passive linear elements",
+            "Active devices"
+          ]
+        },
+        {
+          "id": "sem2_eca_2024_100306_q1_s10",
+          "subNumber": "j",
+          "text": "The h-parameters are mainly used for:",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Filter design",
+            "Inductor modeling",
+            "Transistor modeling",
+            "Transformer design"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sem2_eca_2024_100306_q2",
+      "number": 2,
+      "title": "Q.2 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem2_eca_2024_100306_q2_s1",
+          "subNumber": "a",
+          "text": "State Maximum Power Transfer Theorem. Prove that efficiency of the circuit under maximum power transfer condition is 50%.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_eca_2024_100306_q2_s2",
+          "subNumber": "b",
+          "text": "Find the voltage across 3Ω resistor using any theorem for the circuit shown in Figure-1",
+          "freq": 1,
+          "stars": "",
+          "images": [
+            "img/beuconnect/EE_100306_2024_2B.jpeg"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sem2_eca_2024_100306_q3",
+      "number": 3,
+      "title": "Q.3 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem2_eca_2024_100306_q3_s1",
+          "subNumber": "a",
+          "text": "Find V_(A) using the principle of superposition in network as shown in Figure 2.",
+          "freq": 1,
+          "stars": "",
+          "images": [
+            "img/beuconnect/EE_100306_2024_3A.jpeg"
+          ]
+        },
+        {
+          "id": "sem2_eca_2024_100306_q3_s2",
+          "subNumber": "b",
+          "text": "State Reciprocity Theorem. Verify the Reciprocity Theorem for the circuit shown in Figure 3.",
+          "freq": 1,
+          "stars": "",
+          "images": [
+            "img/beuconnect/EE_100306_2024_3B.jpeg"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sem2_eca_2024_100306_q4",
+      "number": 4,
+      "title": "Q.4 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem2_eca_2024_100306_q4_s1",
+          "subNumber": "a",
+          "text": "Explain the behaviour of RL and RC elements for transient condition. Mention their representation at the time of switching.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_eca_2024_100306_q4_s2",
+          "subNumber": "b",
+          "text": "Draw the circuit of parallel RLC circuit and derive the formulae for resonant frequency, half-power frequencies, bandwidth and quality factor.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem2_eca_2024_100306_q5",
+      "number": 5,
+      "title": "Q.5 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem2_eca_2024_100306_q5_s1",
+          "subNumber": "a",
+          "text": "Determine Laplace transform of a following (i) sin2t (ii) cos2t",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_eca_2024_100306_q5_s2",
+          "subNumber": "b",
+          "text": "Synthesis the waveform shown in Figure 4 below and Determine Laplace transform of periodic waveform.",
+          "freq": 1,
+          "stars": "",
+          "images": [
+            "img/beuconnect/EE_100306_2024_5B.jpeg"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sem2_eca_2024_100306_q6",
+      "number": 6,
+      "title": "Q.6 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem2_eca_2024_100306_q6_s1",
+          "subNumber": "a",
+          "text": "To find Thevenin equivalent between terminals 'a' and 'b' as shown in Figure 5.",
+          "freq": 1,
+          "stars": "",
+          "images": [
+            "img/beuconnect/EE_100306_2024_6A.jpeg"
+          ]
+        },
+        {
+          "id": "sem2_eca_2024_100306_q6_s2",
+          "subNumber": "b",
+          "text": "A switch is moved from position 1 to 2 at t=0 as shown in Figure 6. Find V_(R)(t) and V_(C)(t) for t>0.",
+          "freq": 1,
+          "stars": "",
+          "images": [
+            "img/beuconnect/EE_100306_2024_6B.jpeg"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sem2_eca_2024_100306_q7",
+      "number": 7,
+      "title": "Q.7 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem2_eca_2024_100306_q7_s1",
+          "subNumber": "a",
+          "text": "Explain about the transmission parameters and derive the condition for symmetry and reciprocity.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_eca_2024_100306_q7_s2",
+          "subNumber": "b",
+          "text": "Determine z-parameter of network shown below in Figure 7 & give its equivalent circuit.",
+          "freq": 1,
+          "stars": "",
+          "images": [
+            "img/beuconnect/EE_100306_2024_7B.jpeg"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sem2_eca_2024_100306_q8",
+      "number": 8,
+      "title": "Q.8 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem2_eca_2024_100306_q8_s1",
+          "subNumber": "a",
+          "text": "Define two-port network and write assumptions to be made to find network and also obtain Y parameter.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_eca_2024_100306_q8_s2",
+          "subNumber": "b",
+          "text": "Two coils connected in series have an equivalent inductance of 10H. When the connections of one coil are reversed, the effective inductance is 6H. If the co-efficient of coupling is 0.6, calculate the self-inductance of each coil and mutual inductance.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem2_eca_2024_100306_q9",
+      "number": 9,
+      "title": "Q.9 Write short notes on any two of the following:",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem2_eca_2024_100306_q9_s1",
+          "subNumber": "a",
+          "text": "Poles and Zeros",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_eca_2024_100306_q9_s2",
+          "subNumber": "b",
+          "text": "Convolution integral",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_eca_2024_100306_q9_s3",
+          "subNumber": "c",
+          "text": "Mutual coupled circuits",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_eca_2024_100306_q9_s4",
+          "subNumber": "d",
+          "text": "Transmission and Hybrid parameters",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    }
+  ]
+}

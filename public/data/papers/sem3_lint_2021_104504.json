@@ -1,0 +1,256 @@
+{
+  "id": "sem3_lint_2021_104504",
+  "semester": 3,
+  "subject_code": "lint",
+  "subject_name": "Linear Integrated Circuits and Applications",
+  "year": "2021",
+  "exam_code": "104504",
+  "duration": "3 Hours",
+  "full_marks": "70",
+  "title": "Bihar Engineering University, Patna B.Tech 5th Semester Exam., 2021 LINEAR INTEGRATED CIRCUITS AND APPLICATIONS Time: 3 Hours Code: 104504 Semester: V Full Marks: 70",
+  "source": "https://www.beuconnect.in/pyq/ece/5th-sem/linear-integrated-circuits-and-applications",
+  "question_count": 8,
+  "total_subquestions": 24,
+  "max_freq": 1,
+  "has_mcq": false,
+  "instructions": [
+    "The marks are indicated in the right-hand margin.",
+    "There are EIGHT questions in this paper.",
+    "Attempt FIVE questions in all.",
+    "Question No. 1 is compulsory."
+  ],
+  "questions": [
+    {
+      "id": "sem3_lint_2021_104504_q1",
+      "number": 1,
+      "title": "Q.1 Answer any seven of the following questions :",
+      "marks": "[2 x 7 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_lint_2021_104504_q1_s1",
+          "subNumber": "a",
+          "text": "What is a comparator?",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_lint_2021_104504_q1_s2",
+          "subNumber": "b",
+          "text": "Define settling time of D/A converter.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_lint_2021_104504_q1_s3",
+          "subNumber": "c",
+          "text": "How does a precision rectifier differ from the conventional rectifier?",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_lint_2021_104504_q1_s4",
+          "subNumber": "d",
+          "text": "What output voltage would be produced by a D/A converter whose output range is 0 to 10 V and whose input binary number is 0101 for a 4-bit DAC?",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_lint_2021_104504_q1_s5",
+          "subNumber": "e",
+          "text": "What is the main drawback of dual slope ADC?",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_lint_2021_104504_q1_s6",
+          "subNumber": "f",
+          "text": "Give the classification of voltage regulators with example.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_lint_2021_104504_q1_s7",
+          "subNumber": "g",
+          "text": "A PLL frequency multiplier has an input frequency of f and a decade counter is included in the loop. What will be the frequency of the PLL output?",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_lint_2021_104504_q1_s8",
+          "subNumber": "h",
+          "text": "Why is frequency compensation required in operational amplifiers?",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_lint_2021_104504_q1_s9",
+          "subNumber": "i",
+          "text": "Draw a sample and hold circuit.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_lint_2021_104504_q1_s10",
+          "subNumber": "j",
+          "text": "Which is fastest ADC? Give proper reasoning.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_lint_2021_104504_q2",
+      "number": 2,
+      "title": "Q.2 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_lint_2021_104504_q2_s1",
+          "subNumber": "a",
+          "text": "With the help of neat circuit diagram, explain the working of a basic bandgap voltage reference.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_lint_2021_104504_q2_s2",
+          "subNumber": "b",
+          "text": "Explain the steps used for fabrication of integrated diodes with necessary diagrams.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_lint_2021_104504_q3",
+      "number": 3,
+      "title": "Q.3 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_lint_2021_104504_q3_s1",
+          "subNumber": "a",
+          "text": "Sketch the basic circuit using OPAMP to perform the mathematical operation of differentiation and explain its working. What are the limitations of the basic differentiator?",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_lint_2021_104504_q3_s2",
+          "subNumber": "b",
+          "text": "Define output offset voltage. Explain the methods to nullify offset voltage.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_lint_2021_104504_q4",
+      "number": 4,
+      "title": "Q.4 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_lint_2021_104504_q4_s1",
+          "subNumber": "a",
+          "text": "Explain the working of multiplier using suitable OPAMP circuit diagram and supporting equations.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_lint_2021_104504_q4_s2",
+          "subNumber": "b",
+          "text": "Draw the circuit diagram of a phase locked loop (PLL) used as amplitude modulation (AM) detector and explain its operation.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_lint_2021_104504_q5",
+      "number": 5,
+      "title": "Q.5 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_lint_2021_104504_q5_s1",
+          "subNumber": "a",
+          "text": "Draw the block diagram and explain principle of working, characteristic and applications of a frequency synthesizer.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_lint_2021_104504_q5_s2",
+          "subNumber": "b",
+          "text": "Explain the working of a switched capacitor filter with supporting circuit diagram. How can a resistor be realized using switched capacitor?",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_lint_2021_104504_q6",
+      "number": 6,
+      "title": "Q.6 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_lint_2021_104504_q6_s1",
+          "subNumber": "a",
+          "text": "Explain the working of weighted resistor D/A converter with circuit diagram.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_lint_2021_104504_q6_s2",
+          "subNumber": "b",
+          "text": "With a suitable diagram, explain the working of successive approximation type A/D converter.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_lint_2021_104504_q7",
+      "number": 7,
+      "title": "Q.7 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_lint_2021_104504_q7_s1",
+          "subNumber": "a",
+          "text": "Discuss the principle of operation of NE565 PLL circuit.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_lint_2021_104504_q7_s2",
+          "subNumber": "b",
+          "text": "If an IC 555 timer is used to generate a ramp voltage with constant collector current of 1 mA, V_(CC) = 15 V and C = 0.1 μF, what would be the slope of the ramp generated? How much is the peak value of the ramp generated? What is the duration of the ramp?",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_lint_2021_104504_q8",
+      "number": 8,
+      "title": "Q.8 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_lint_2021_104504_q8_s1",
+          "subNumber": "a",
+          "text": "Design a timer which should turn on heater immediately after pressing a push button and should hold heater in ON state for 6 seconds.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_lint_2021_104504_q8_s2",
+          "subNumber": "b",
+          "text": "Explain the monostable operation of 555 timer.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    }
+  ]
+}

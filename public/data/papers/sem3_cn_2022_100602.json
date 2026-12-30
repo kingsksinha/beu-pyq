@@ -1,0 +1,296 @@
+{
+  "id": "sem3_cn_2022_100602",
+  "semester": 3,
+  "subject_code": "cn",
+  "subject_name": "Computer Networks",
+  "year": "2022",
+  "exam_code": "100602",
+  "duration": "3 Hours",
+  "full_marks": "70",
+  "title": "B.Tech 6th Semester Exam., 2022 ( New Course ) Computer Network Time: 3 Hours Code: 100602 Full Marks: 70",
+  "source": "https://www.beuconnect.in/pyq/cse/4th-sem/computer-networks",
+  "question_count": 9,
+  "total_subquestions": 19,
+  "max_freq": 1,
+  "has_mcq": true,
+  "instructions": [
+    "The marks are indicated in the right-hand margin.",
+    "There are NINE questions in this paper.",
+    "Attempt FIVE questions in all.",
+    "Question No. 1 is compulsory."
+  ],
+  "questions": [
+    {
+      "id": "sem3_cn_2022_100602_q1",
+      "number": 1,
+      "title": "Q.1 Choose the correct answer from the following (any seven):",
+      "marks": "[2×7=14]",
+      "subQuestions": [
+        {
+          "id": "sem3_cn_2022_100602_q1_s1",
+          "subNumber": "a",
+          "text": "A proxy server is used as the computer",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "with external access",
+            "acting as a backup",
+            "performing file handling",
+            "accessing user permissions"
+          ]
+        },
+        {
+          "id": "sem3_cn_2022_100602_q1_s2",
+          "subNumber": "b",
+          "text": "The term 'WAN' stands for",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Wide Area Net",
+            "Wide Access Network",
+            "Wide Area Network",
+            "Wide Access Net"
+          ]
+        },
+        {
+          "id": "sem3_cn_2022_100602_q1_s3",
+          "subNumber": "c",
+          "text": "Which layer of the TCP/IP stack corresponds to the OSI model transport layer?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Host-to-host",
+            "Application",
+            "Internet",
+            "Network access"
+          ]
+        },
+        {
+          "id": "sem3_cn_2022_100602_q1_s4",
+          "subNumber": "d",
+          "text": "What is the maximum header size of an IP packet?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "32 bytes",
+            "64 bytes",
+            "30 bytes",
+            "60 bytes"
+          ]
+        },
+        {
+          "id": "sem3_cn_2022_100602_q1_s5",
+          "subNumber": "e",
+          "text": "The address which is used to identify a process on a host is",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "physical address",
+            "port address",
+            "logical address",
+            "specific address"
+          ]
+        },
+        {
+          "id": "sem3_cn_2022_100602_q1_s6",
+          "subNumber": "f",
+          "text": "Which sublayer of the data link layer performs circuit functions that depend on the kind of medium?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Media access control sublayer",
+            "Logical link control sublayer",
+            "Network interface control sublayer",
+            "Both (i) and (ii)"
+          ]
+        },
+        {
+          "id": "sem3_cn_2022_100602_q1_s7",
+          "subNumber": "g",
+          "text": "Transport layer protocol deals with",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "application-to-application communication",
+            "node-to-node communication",
+            "the process-to-process communication",
+            "Both (i) and (iii)"
+          ]
+        },
+        {
+          "id": "sem3_cn_2022_100602_q1_s8",
+          "subNumber": "h",
+          "text": "FTP server",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "maintains state information",
+            "is stateless",
+            "has single TCP connection for a file transfer",
+            "has UDP connection for file transfer"
+          ]
+        },
+        {
+          "id": "sem3_cn_2022_100602_q1_s9",
+          "subNumber": "i",
+          "text": "Which of the following is the multiple access protocol for channel access control?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "CSMA/CD",
+            "CSMA/CA",
+            "Both CSMA/CD and CSMA/CA",
+            "HDLC"
+          ]
+        },
+        {
+          "id": "sem3_cn_2022_100602_q1_s10",
+          "subNumber": "j",
+          "text": "Physical layer provides",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "mechanical specifications of electrical connectors and cables",
+            "electrical specification of transmission line signal level",
+            "specification for IR over optical fiber",
+            "All of the above"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sem3_cn_2022_100602_q2",
+      "number": 2,
+      "title": "Q.2",
+      "marks": "",
+      "subQuestions": [
+        {
+          "id": "sem3_cn_2022_100602_q2_s1",
+          "subNumber": "a",
+          "text": "Explain the duties of different layers in TCP/IP model.",
+          "freq": 1,
+          "stars": "",
+          "marks": "[14]"
+        }
+      ]
+    },
+    {
+      "id": "sem3_cn_2022_100602_q3",
+      "number": 3,
+      "title": "Q.3",
+      "marks": "",
+      "subQuestions": [
+        {
+          "id": "sem3_cn_2022_100602_q3_s1",
+          "subNumber": "a",
+          "text": "What do you mean by the term 'ethernet'? What are the types of cable commonly used for ethernet?",
+          "freq": 1,
+          "stars": "",
+          "marks": "[14]"
+        }
+      ]
+    },
+    {
+      "id": "sem3_cn_2022_100602_q4",
+      "number": 4,
+      "title": "Q.4",
+      "marks": "",
+      "subQuestions": [
+        {
+          "id": "sem3_cn_2022_100602_q4_s1",
+          "subNumber": "a",
+          "text": "Differentiate between pure aloha and slotted aloha with examples.",
+          "freq": 1,
+          "stars": "",
+          "marks": "[14]"
+        }
+      ]
+    },
+    {
+      "id": "sem3_cn_2022_100602_q5",
+      "number": 5,
+      "title": "Q.5",
+      "marks": "",
+      "subQuestions": [
+        {
+          "id": "sem3_cn_2022_100602_q5_s1",
+          "subNumber": "a",
+          "text": "How data link layers provide flow and error control? Explain with examples.",
+          "freq": 1,
+          "stars": "",
+          "marks": "[14]"
+        }
+      ]
+    },
+    {
+      "id": "sem3_cn_2022_100602_q6",
+      "number": 6,
+      "title": "Q.6",
+      "marks": "",
+      "subQuestions": [
+        {
+          "id": "sem3_cn_2022_100602_q6_s1",
+          "subNumber": "a",
+          "text": "Describe RIP routing protocol with an example. Explain count to infinity problem and its countermeasures.",
+          "freq": 1,
+          "stars": "",
+          "marks": "[14]"
+        }
+      ]
+    },
+    {
+      "id": "sem3_cn_2022_100602_q7",
+      "number": 7,
+      "title": "Q.7 An ISP is granted the block 80.70.56.0/21. The ISP needs to allocate addresses for two organizations each with 500 addresses, two organizations each with 250 addresses, and three organizations each with 50 addresses.",
+      "marks": "[14]",
+      "subQuestions": [
+        {
+          "id": "sem3_cn_2022_100602_q7_s1",
+          "subNumber": "a",
+          "text": "Find the number and range of addresses in the ISP block.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_cn_2022_100602_q7_s2",
+          "subNumber": "b",
+          "text": "Find the range of addresses for each organization and the range of unallocated addresses.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_cn_2022_100602_q8",
+      "number": 8,
+      "title": "Q.8",
+      "marks": "",
+      "subQuestions": [
+        {
+          "id": "sem3_cn_2022_100602_q8_s1",
+          "subNumber": "a",
+          "text": "How transport layer provides congestion control? Differentiate between leaky bucket and token bucket algorithms.",
+          "freq": 1,
+          "stars": "",
+          "marks": "[14]"
+        }
+      ]
+    },
+    {
+      "id": "sem3_cn_2022_100602_q9",
+      "number": 9,
+      "title": "Q.9",
+      "marks": "",
+      "subQuestions": [
+        {
+          "id": "sem3_cn_2022_100602_q9_s1",
+          "subNumber": "a",
+          "text": "Explain the difference between TCP and UDP. A client residing on a host with IP address 122.45.12.7 sends a message to the corresponding server residing on a host with IP address 200.112.45.90. If the well-known port is 161 and the ephemeral port is 51000, what are the pair of socket addresses used in this communication?",
+          "freq": 1,
+          "stars": "",
+          "marks": "[14]"
+        }
+      ]
+    }
+  ]
+}

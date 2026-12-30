@@ -9,9 +9,9 @@ Built with **React 19**, **Vite**, **TypeScript**, **Tailwind CSS v4**, **KaTeX*
 ## 🌟 Key Features & Improvements
 
 ### 1. Complete Authentic Dataset (100% Preserved)
-- **459 question papers** covering **4 B.Tech years (semesters 1 to 8)** across **118 engineering subjects**.
+- **508 question papers** covering **4 B.Tech years (semesters 1 to 8)** across **125 engineering subjects**.
 - Spans **15 examination years (2012–2026)**.
-- **11,445 extracted sub-questions** and **4,127 core question blocks** preserved with instructions, marks, and formulas.
+- **12,738 extracted sub-questions** and **4,567 core question blocks** preserved with instructions, marks, and formulas.
 - Zero fabricated data: all data is normalized directly from the original archive.
 
 ### 2. High-Performance Two-Tier Data Architecture
@@ -103,7 +103,7 @@ beu-pyq-modern/
 │       ├── papers_catalog.json       # Metadata for all papers
 │       ├── subjects.json             # 92 subjects catalog
 │       ├── stats.json                # Precomputed platform statistics
-│       └── papers/                   # 459 individual paper JSON files
+│       └── papers/                   # 508 individual paper JSON files
 ├── scripts/
 │   ├── extract_data.cjs             # Data extraction from reference repo
 │   └── verify_app.cjs               # Automated production verification

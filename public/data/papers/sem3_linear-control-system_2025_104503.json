@@ -1,0 +1,350 @@
+{
+  "id": "sem3_linear-control-system_2025_104503",
+  "semester": 3,
+  "subject_code": "linear-control-system",
+  "subject_name": "Linear Control System",
+  "year": "2025",
+  "exam_code": "104503",
+  "duration": "03 Hours",
+  "full_marks": "70",
+  "title": "Bihar Engineering University, Patna B.Tech 5th Semester Exam., 2025 Linear Control System Time: 03 Hours Code: 104503 Semester: V Full Marks: 70",
+  "source": "https://www.beuconnect.in/pyq/ece/5th-sem/linear-control-system",
+  "question_count": 9,
+  "total_subquestions": 26,
+  "max_freq": 1,
+  "has_mcq": true,
+  "instructions": [
+    "The marks are indicated in the right-hand margin.",
+    "There are NINE questions in this paper.",
+    "Attempt FIVE questions in all.",
+    "Question No. 1 is compulsory."
+  ],
+  "questions": [
+    {
+      "id": "sem3_linear-control-system_2025_104503_q1",
+      "number": 1,
+      "title": "Q.1 Choose the correct option / answer the following (Any seven questions only)",
+      "marks": "[2 x 7 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_linear-control-system_2025_104503_q1_s1",
+          "subNumber": "a",
+          "text": "At high frequency, the asymptotic slope of the Bode magnitude plot for the transfer function G(s) = 100/[s(1+0.2s)(1+0.02s)]",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "−30 dB/decade",
+            "+60 dB/decade",
+            "−60 dB/decade",
+            "+20 dB/decade"
+          ]
+        },
+        {
+          "id": "sem3_linear-control-system_2025_104503_q1_s2",
+          "subNumber": "b",
+          "text": "The characteristic equation of a system is s^(3) + 5s^(2) + 8s + K = 0 for marginal stability, the value of K is",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "8",
+            "20",
+            "40",
+            "50"
+          ]
+        },
+        {
+          "id": "sem3_linear-control-system_2025_104503_q1_s3",
+          "subNumber": "c",
+          "text": "For the transfer function G(s) = 1/(s+1) the magnitude at ω = 1 rad/s is",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "0 dB",
+            "−3 dB",
+            "−6 dB",
+            "−10 dB"
+          ]
+        },
+        {
+          "id": "sem3_linear-control-system_2025_104503_q1_s4",
+          "subNumber": "d",
+          "text": "For a system with an open-loop transfer function G(s)H(s) = K/[s(s+2)(s+4)] the number of asymptotes in the root locus is",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "1",
+            "2",
+            "3",
+            "4"
+          ]
+        },
+        {
+          "id": "sem3_linear-control-system_2025_104503_q1_s5",
+          "subNumber": "e",
+          "text": "The root locus technique graphically shows the movement of",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Zeros only",
+            "Closed-loop poles with varying gain",
+            "Poles only",
+            "Open-loop zeros with varying damping"
+          ]
+        },
+        {
+          "id": "sem3_linear-control-system_2025_104503_q1_s6",
+          "subNumber": "f",
+          "text": "A system is completely controllable if",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "The rank of the controllability matrix is less than the system order",
+            "Determinant of the system matrix is zero",
+            "The rank of the controllability matrix equals the system order",
+            "All eigenvalues are positive"
+          ]
+        },
+        {
+          "id": "sem3_linear-control-system_2025_104503_q1_s7",
+          "subNumber": "g",
+          "text": "For a unity feedback system with an open-loop transfer function G(s) = 20/[s(s+4)] the velocity error constant, K_(v)",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "2",
+            "4",
+            "5",
+            "20"
+          ]
+        },
+        {
+          "id": "sem3_linear-control-system_2025_104503_q1_s8",
+          "subNumber": "h",
+          "text": "For a minimum phase system, all zeros lie in",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Right half plane",
+            "Left half plane",
+            "Imaginary axis only",
+            "Origin only"
+          ]
+        },
+        {
+          "id": "sem3_linear-control-system_2025_104503_q1_s9",
+          "subNumber": "i",
+          "text": "Which of the following devices converts shaft angular position into an electrical signal used for error detection in servo systems?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Tacho generator",
+            "Synchro",
+            "Stepper motor",
+            "Magnetic amplifier"
+          ]
+        },
+        {
+          "id": "sem3_linear-control-system_2025_104503_q1_s10",
+          "subNumber": "j",
+          "text": "The steady-state error for a Type-1 system subjected to unit step input is",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Infinite",
+            "Unity",
+            "Zero",
+            "Depends on damping ratio"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sem3_linear-control-system_2025_104503_q2",
+      "number": 2,
+      "title": "Q.2",
+      "marks": "[14]",
+      "subQuestions": [
+        {
+          "id": "sem3_linear-control-system_2025_104503_q2_s1",
+          "subNumber": "a",
+          "text": "The open-loop transfer function of a control system is given below: G(s)H(s) = 30/[s(1+0.5s)(1+0.08s)]. Draw the Bode plot and determine: P.M., G.M., and comment on the closed-loop stability of the system.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_linear-control-system_2025_104503_q3",
+      "number": 3,
+      "title": "Q.3 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_linear-control-system_2025_104503_q3_s1",
+          "subNumber": "a",
+          "text": "Find C/R, C/D, and the total output for the system whose block diagram is shown below",
+          "freq": 1,
+          "stars": "",
+          "images": [
+            "img/beuconnect/EE_104503_2025_3A.jpeg"
+          ]
+        },
+        {
+          "id": "sem3_linear-control-system_2025_104503_q3_s2",
+          "subNumber": "b",
+          "text": "The open-loop transfer function of a control system is given below: G(s)H(s) = K/[s(s+6)(s^(2)+4s+13)]. Sketch the root locus and find the range of K for the system to be stable.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_linear-control-system_2025_104503_q4",
+      "number": 4,
+      "title": "Q.4 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_linear-control-system_2025_104503_q4_s1",
+          "subNumber": "a",
+          "text": "Determine the sensitivity of the overall transfer function at ω = 1 rad/sec w.r.t.\n(i) Forward path transfer function (ii) Feedback path transfer function",
+          "freq": 1,
+          "stars": "",
+          "images": [
+            "img/beuconnect/EE_104503_2025_4A.jpeg"
+          ]
+        },
+        {
+          "id": "sem3_linear-control-system_2025_104503_q4_s2",
+          "subNumber": "b",
+          "text": "Obtain the time response of the system given below: ẋ = Ax, where A = [0 1; −2 0]; x(0) = [1; 1] and y = [1 −1] [x_(1); x_(2)].",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_linear-control-system_2025_104503_q5",
+      "number": 5,
+      "title": "Q.5 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_linear-control-system_2025_104503_q5_s1",
+          "subNumber": "a",
+          "text": "For the given translational mechanical system, find the Force–Voltage (F-V) analogy.",
+          "freq": 1,
+          "stars": "",
+          "images": [
+            "img/beuconnect/EE_104503_2025_5A.jpeg"
+          ]
+        },
+        {
+          "id": "sem3_linear-control-system_2025_104503_q5_s2",
+          "subNumber": "b",
+          "text": "Check the controllability of the system defined by the state matrix A = [0 1 0; 0 0 1; −6 −11 −6], B = [1; 0; 1], C = [10 5 1].",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_linear-control-system_2025_104503_q6",
+      "number": 6,
+      "title": "Q.6",
+      "marks": "[14]",
+      "subQuestions": [
+        {
+          "id": "sem3_linear-control-system_2025_104503_q6_s1",
+          "subNumber": "a",
+          "text": "The open-loop transfer function of a control system is given below: G(s) = K/[s(1+0.2s)]. Design a suitable compensator such that the system will have K_(v) = 10 and P.M. = 50°.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_linear-control-system_2025_104503_q7",
+      "number": 7,
+      "title": "Q.7 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_linear-control-system_2025_104503_q7_s1",
+          "subNumber": "a",
+          "text": "Find the transfer function C/R",
+          "freq": 1,
+          "stars": "",
+          "images": [
+            "img/beuconnect/EE_104503_2025_7A.jpeg"
+          ]
+        },
+        {
+          "id": "sem3_linear-control-system_2025_104503_q7_s2",
+          "subNumber": "b",
+          "text": "Using Nyquist stability criteria, examine the closed-loop stability of a control system whose open-loop transfer function is given below: G(s)H(s) = K/[s(1+sT)].",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_linear-control-system_2025_104503_q8",
+      "number": 8,
+      "title": "Q.8 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_linear-control-system_2025_104503_q8_s1",
+          "subNumber": "a",
+          "text": "The open-loop transfer function of a control system is given by G(s) = K/[s(1+sT_(1))(1+sT_(2))]. Apply Routh-Hurwitz criteria to determine the values of K in terms of T_(1) & T_(2) for the system to be stable.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_linear-control-system_2025_104503_q8_s2",
+          "subNumber": "b",
+          "text": "A second-order system is represented by a transfer function given below θ_(o)(s)/T(s) = 1/(Js^(2)+fs+k), where θ_(o) the proportional output and T is the input torque. A step input of 10 Nm is applied to the system, and the test results are given below: M_(p) = 6 %, t_(p) = 1sec, and steady state output is 0.5 rad. Determine the values of J, f & k.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_linear-control-system_2025_104503_q9",
+      "number": 9,
+      "title": "Q.9 Write short notes on any two of the following:",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_linear-control-system_2025_104503_q9_s1",
+          "subNumber": "a",
+          "text": "Absolute, conditional, and marginal stability with suitable examples",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_linear-control-system_2025_104503_q9_s2",
+          "subNumber": "b",
+          "text": "Nyquist stability criterion",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_linear-control-system_2025_104503_q9_s3",
+          "subNumber": "c",
+          "text": "P, PI, and PID controllers.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_linear-control-system_2025_104503_q9_s4",
+          "subNumber": "d",
+          "text": "Concepts of controllability and observability",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    }
+  ]
+}

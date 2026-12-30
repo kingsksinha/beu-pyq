@@ -86,15 +86,18 @@ for (const file of paperFiles) {
 
   const content = JSON.parse(fs.readFileSync(path.join(papersDir, file), 'utf8'));
   if (content.source) {
-    const matches = catalog.filter(p => p.exam_code === content.exam_code && p.year === content.year);
-    const sem = content.title.match(/(\d)(?:st|nd|rd|th) Semester/i)?.[1];
+    const matches = catalog.filter(p => p.exam_code === content.exam_code && p.year === content.year && p.variant === content.variant);
+    const roman = content.title.match(/Semester:\s*([IV]+)\b/)?.[1];
+    const sem = content.title.match(/(\d)(?:st|nd|rd|th) Semester/i)?.[1] || String(['', 'I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII'].indexOf(roman));
     const code = content.title.match(/Code:\s*(\d{6})\b/)?.[1];
-    if (!content.source.startsWith('https://www.beuconnect.in/pyq/') ||
+    if (!(content.source.startsWith('https://www.beuconnect.in/pyq/') ||
+          content.source.startsWith('https://raw.githubusercontent.com/Beuconnect/beu-pyq-pdfs/main/')) ||
         matches.length !== 1 || matches[0].id !== content.id ||
         matches[0].subject_code !== content.subject_code || matches[0].semester !== content.semester ||
         !sem || code !== content.exam_code || code[3] !== sem ||
         Math.ceil(Number(sem) / 2) !== content.semester || !content.title.includes(content.year) ||
-        content.questions.length !== 9 || content.questions.some((q, i) =>
+        content.questions.length !== content.question_count ||
+        content.questions.length !== (content.instructions.some(i => /EIGHT questions/i.test(i)) ? 8 : 9) || content.questions.some((q, i) =>
           q.number !== i + 1 || !q.subQuestions.length || q.subQuestions.some(s => !s.text.trim()))) {
       throw new Error('Invalid imported paper or mismatched printed code: ' + file);
     }
@@ -129,6 +132,9 @@ for (const file of paperFiles) {
       if (sub.images && Array.isArray(sub.images) && sub.images.length > 0) {
         totalDiagramCount += sub.images.length;
         for (const img of sub.images) {
+          if (img.startsWith('img/beuconnect/') && !fs.existsSync(path.join(targetDir, img))) {
+            throw new Error('Missing imported figure ' + img);
+          }
           if (!/^img\/[a-zA-Z0-9_/.-]+$/i.test(img)) {
             throw new Error(`Suspicious diagram image path in ${file}: ${img}`);
           }

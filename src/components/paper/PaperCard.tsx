@@ -71,7 +71,7 @@ export const PaperCard: React.FC<PaperCardProps> = ({ paper, onBookmarkChange })
               {paper.year}
             </span>
             <span className="px-2 py-0.5 text-[11px] font-mono text-slate-500 dark:text-slate-400 bg-slate-50 dark:bg-slate-800/40 rounded border border-slate-200 dark:border-slate-800">
-              Code: {paper.exam_code}
+              Code: {paper.exam_code}{paper.alternateCode && " / " + paper.alternateCode}
             </span>
             {revisedInfo && (
               <span className="px-1.5 py-0.5 text-[9px] font-bold font-mono rounded bg-emerald-50 dark:bg-emerald-950 text-emerald-700 dark:text-emerald-300 border border-emerald-200 dark:border-emerald-800" title={`For 2024-2026 students, revised course code is ${revisedInfo.revisedCode}`}>
@@ -96,7 +96,7 @@ export const PaperCard: React.FC<PaperCardProps> = ({ paper, onBookmarkChange })
         {/* Paper Title */}
         <Link to={`/paper/${paper.id}`} onClick={recordHistory} className="block">
           <h3 className="font-semibold text-sm sm:text-base text-slate-900 dark:text-white group-hover:text-indigo-600 dark:group-hover:text-indigo-400 transition line-clamp-2 break-words">
-            {paper.subject_name}
+            {paper.subject_name}{paper.variant && " · " + paper.variant}
           </h3>
         </Link>
 

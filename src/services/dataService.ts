@@ -59,6 +59,12 @@ async function fetchWithTransientRetry(url: string, maxRetries = 2, baseDelay = 
   }
 }
 
+// Foundation papers can carry department-specific codes from older sessions.
+export function matchesBranch(p: PaperCatalogItem, branch?: string) {
+  if (branch === 'COMMON') return p.semester === 1;
+  return (p.branch || curriculumService.detectBranch(p.exam_code, p.subject_code)) === branch;
+}
+
 export const dataService = {
   getLastError(): Error | null {
     return lastError;
@@ -111,6 +117,7 @@ export const dataService = {
           subjectBranches.set(p.subject_code, new Set());
         }
         subjectBranches.get(p.subject_code)!.add(b);
+        if (p.semester === 1) subjectBranches.get(p.subject_code)!.add('COMMON');
       });
 
       data.forEach(item => {
@@ -174,8 +181,7 @@ export const dataService = {
       }
       // Branch filter
       if (filters.branch && filters.branch !== 'ALL') {
-        const itemBranch = p.branch || curriculumService.detectBranch(p.exam_code, p.subject_code);
-        if (itemBranch !== filters.branch) {
+        if (!matchesBranch(p, filters.branch)) {
           return false;
         }
       }
@@ -188,7 +194,7 @@ export const dataService = {
         return false;
       }
       // Exam code filter
-      if (filters.examCode && !p.exam_code.toLowerCase().includes(filters.examCode.toLowerCase())) {
+      if (filters.examCode && ![p.exam_code, p.alternateCode].some(code => code?.toLowerCase().includes(filters.examCode.toLowerCase()))) {
         return false;
       }
       // MCQs only
@@ -204,7 +210,7 @@ export const dataService = {
         const q = filters.query.trim().toLowerCase();
         const matchTitle = p.title.toLowerCase().includes(q);
         const matchSubject = p.subject_name.toLowerCase().includes(q);
-        const matchCode = p.exam_code.toLowerCase().includes(q);
+        const matchCode = p.exam_code.toLowerCase().includes(q) || p.alternateCode?.toLowerCase().includes(q);
         const matchYear = p.year.includes(q);
         const matchSubjCode = p.subject_code.toLowerCase().includes(q);
         if (!matchTitle && !matchSubject && !matchCode && !matchYear && !matchSubjCode) {

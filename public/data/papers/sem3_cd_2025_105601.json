@@ -1,0 +1,352 @@
+{
+  "id": "sem3_cd_2025_105601",
+  "semester": 3,
+  "subject_code": "cd",
+  "subject_name": "Compiler Design",
+  "year": "2025",
+  "exam_code": "105601",
+  "duration": "B.Tech",
+  "full_marks": "70",
+  "title": "Bihar Engineering University, Patna B.Tech 6th Semester Examination, 2025 Compiler Design Course: B.Tech Code: 105601 Time: 03 Hours Full Marks: 70",
+  "source": "https://raw.githubusercontent.com/Beuconnect/beu-pyq-pdfs/main/beu-pyq-pdfs/pdfs/105601__Compiler%20Design__2025.pdf",
+  "question_count": 9,
+  "total_subquestions": 28,
+  "max_freq": 1,
+  "has_mcq": true,
+  "instructions": [
+    "The marks are indicated in the right-hand margin.",
+    "There are NINE questions in this paper.",
+    "Attempt FIVE questions in all.",
+    "Question No. 1 is compulsory."
+  ],
+  "questions": [
+    {
+      "id": "sem3_cd_2025_105601_q1",
+      "number": 1,
+      "title": "Q.1 Choose the correct option for the following questions (Answer any seven):",
+      "marks": "[2 x 7 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_cd_2025_105601_q1_s1",
+          "subNumber": "a",
+          "text": "Which phase of the compiler is responsible for removing comments and white spaces?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Syntax Analysis",
+            "Lexical Analysis",
+            "Semantic Analysis",
+            "Intermediate Code Generation"
+          ]
+        },
+        {
+          "id": "sem3_cd_2025_105601_q1_s2",
+          "subNumber": "b",
+          "text": "A lexical analyzer uses which of the following automata?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "PDA",
+            "Turing Machine",
+            "DFA/NFA",
+            "LBA"
+          ]
+        },
+        {
+          "id": "sem3_cd_2025_105601_q1_s3",
+          "subNumber": "c",
+          "text": "LL(1) parsers use which parsing technique?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Bottom-up",
+            "Shift-reduce",
+            "Top-down",
+            "Operator precedence"
+          ]
+        },
+        {
+          "id": "sem3_cd_2025_105601_q1_s4",
+          "subNumber": "d",
+          "text": "Conflicts in LR parsing include",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Shift-shift",
+            "Shift-reduce",
+            "Reduce-reduce",
+            "Both b and c"
+          ]
+        },
+        {
+          "id": "sem3_cd_2025_105601_q1_s5",
+          "subNumber": "e",
+          "text": "Type checking ensures",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Syntax correctness",
+            "Register allocation",
+            "Semantic consistency",
+            "Pipeline optimization"
+          ]
+        },
+        {
+          "id": "sem3_cd_2025_105601_q1_s6",
+          "subNumber": "f",
+          "text": "Pipeline optimization helps reduce",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Syntax errors",
+            "Register conflicts",
+            "Execution stalls",
+            "Semantic errors"
+          ]
+        },
+        {
+          "id": "sem3_cd_2025_105601_q1_s7",
+          "subNumber": "g",
+          "text": "Polymorphism is implemented using",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "NFA",
+            "Heap",
+            "Virtual functions",
+            "Stack frames"
+          ]
+        },
+        {
+          "id": "sem3_cd_2025_105601_q1_s8",
+          "subNumber": "h",
+          "text": "Which parser construction method is used by YACC?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "LL",
+            "LALR",
+            "General LR",
+            "SLR"
+          ]
+        },
+        {
+          "id": "sem3_cd_2025_105601_q1_s9",
+          "subNumber": "i",
+          "text": "DAG stands for",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Directed Applicable Graph",
+            "Directed Acyclic Graph",
+            "Data Analysis Graph",
+            "Data Allocation Graph"
+          ]
+        },
+        {
+          "id": "sem3_cd_2025_105601_q1_s10",
+          "subNumber": "j",
+          "text": "LEX tool is used for",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Parser generation",
+            "Lexical analysis",
+            "Syntax analysis",
+            "Intermediate code generation"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sem3_cd_2025_105601_q2",
+      "number": 2,
+      "title": "Q.2",
+      "marks": "",
+      "subQuestions": [
+        {
+          "id": "sem3_cd_2025_105601_q2_s1",
+          "subNumber": "a",
+          "text": "(a)What are the various phases of a compiler? Explain each phase in detail by processing the input \"a=(b+c)*(b+c)*2\". [7]",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_cd_2025_105601_q2_s2",
+          "subNumber": "b",
+          "text": "(b)What is meant by lexical analysis, token, pattern and lexeme? Identify the lexemes that make up the token in the following program segment. Indicate the corresponding token and pattern.\nvoid swap(int i, int j)\n{\nint t;\nt = i;\ni = j;\nj = t;\n}\n[7]",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_cd_2025_105601_q3",
+      "number": 3,
+      "title": "Q.3",
+      "marks": "",
+      "subQuestions": [
+        {
+          "id": "sem3_cd_2025_105601_q3_s1",
+          "subNumber": "a",
+          "text": "(a)Construct set of LR(1) items for the given grammar and check whether it is SLR, CLR or LALR.\nS → CC\nC → aC\nC → d\n[7]",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_cd_2025_105601_q3_s2",
+          "subNumber": "b",
+          "text": "(b)Consider the grammar\nE → T E1, E1 → +T E1 | ε\nT → F T1, T1 → *F T1 | ε\nF → (E) | id\nFind the FIRST and FOLLOW set of all the variables.\n[7]",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_cd_2025_105601_q4",
+      "number": 4,
+      "title": "Q.4",
+      "marks": "",
+      "subQuestions": [
+        {
+          "id": "sem3_cd_2025_105601_q4_s1",
+          "subNumber": "a",
+          "text": "(a)Consider the following grammar along with translation rules.\nS → S1 # T { S.val = S1.val * T.val }\nS → T { S.val = T.val }\nT → T1 % R { T.val = T1.val + R.val }\nT → R { T.val = R.val }\nR → id { R.val = id.val }\nHere # and % are operators and id is a token that represents an integer, and id.val represents the corresponding integer value. Using this translation scheme, compute the value of S.val for the root of the parse tree for the expression:\n20 # 10 % 5 # 8 % 2 % 2\n[7]",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_cd_2025_105601_q4_s2",
+          "subNumber": "b",
+          "text": "(b)Consider the below grammar, which defines simple arithmetic expressions.\nE → E + T | E - T | T\nT → T * F | T / F | F\nF → (E) | id\nNow modify the above grammar with unconventional rules of precedence and associativity and then rewrite it such that,\nthe expression 3*2+1 will be interpreted as 3*(2+1).\nthe value of 1-2-3 will be 2 rather than -4.\n[7]",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_cd_2025_105601_q5",
+      "number": 5,
+      "title": "Q.5",
+      "marks": "",
+      "subQuestions": [
+        {
+          "id": "sem3_cd_2025_105601_q5_s1",
+          "subNumber": "a",
+          "text": "(a)Convert the regular expression (a|b)*ab into NFA, then convert the NFA into a minimal DFA. [7]",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_cd_2025_105601_q5_s2",
+          "subNumber": "b",
+          "text": "(b)Differentiate between synthesized and inherited attributes with example. [7]",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_cd_2025_105601_q6",
+      "number": 6,
+      "title": "Q.6",
+      "marks": "",
+      "subQuestions": [
+        {
+          "id": "sem3_cd_2025_105601_q6_s1",
+          "subNumber": "a",
+          "text": "(a)What are shift-reduce and reduce-reduce conflicts? Explain with examples. [7]",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_cd_2025_105601_q6_s2",
+          "subNumber": "b",
+          "text": "(b)Differentiate between Top-down and Bottom-up parsing with example. [7]",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_cd_2025_105601_q7",
+      "number": 7,
+      "title": "Q.7",
+      "marks": "",
+      "subQuestions": [
+        {
+          "id": "sem3_cd_2025_105601_q7_s1",
+          "subNumber": "a",
+          "text": "(a)Consider the following C code segment:\na = b + c;\ne = a + 1;\nd = b + c;\nf = d + 1;\ng = e + f;\nIn a compiler, this code segment is represented internally as a directed acyclic graph (DAG). Draw the DAG representation and find the number of nodes in the DAG.\n[7]",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_cd_2025_105601_q7_s2",
+          "subNumber": "b",
+          "text": "(b)Explain architecture dependent code optimization techniques with examples. [7]",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_cd_2025_105601_q8",
+      "number": 8,
+      "title": "Q.8",
+      "marks": "",
+      "subQuestions": [
+        {
+          "id": "sem3_cd_2025_105601_q8_s1",
+          "subNumber": "a",
+          "text": "(a)How are object-oriented features compiled in C++/Java-like languages? [7]",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_cd_2025_105601_q8_s2",
+          "subNumber": "b",
+          "text": "(b)Consider the following pseudo-code.\nL1: t1 = -1 | L6: t6 = t5*M | L11: t3 = t3+1 |\nL2: t2 = 0 | L7: t7 = t4+t6 | L12: if t3 < M goto L4 |\nL3: t3 = 0 | L8: t8 = a[t7] | L13: t2 = t2+1 |\nL4: t4 = 4*t3 | L9: if t8 <= max goto L11 | L14: if t2 < N goto L3 |\nL5: t5 = 4*t2 | L10: t1 = t8 | L15: max = t1 |\nFind the number of basic blocks and the number of instructions in the largest basic block.\n[7]",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_cd_2025_105601_q9",
+      "number": 9,
+      "title": "Q.9 Write short notes on any two of the following:",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_cd_2025_105601_q9_s1",
+          "subNumber": "a",
+          "text": "(a)Symbol Table",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_cd_2025_105601_q9_s2",
+          "subNumber": "b",
+          "text": "(b)Peephole Optimization",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_cd_2025_105601_q9_s3",
+          "subNumber": "c",
+          "text": "(c)Activation Record",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_cd_2025_105601_q9_s4",
+          "subNumber": "d",
+          "text": "(d)Three Address Code",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,364 @@
+{
+  "id": "sem2_signals_2026_103402",
+  "semester": 2,
+  "subject_code": "signals",
+  "subject_name": "Signals and Systems",
+  "year": "2026",
+  "exam_code": "103402",
+  "duration": "03 Hours",
+  "full_marks": "70",
+  "title": "Bihar Engineering University, Patna B.Tech 4th Semester Exam., 2026 SIGNALS AND SYSTEMS Time: 03 Hours Code: 103402 Semester: IV Full Marks: 70",
+  "source": "https://www.beuconnect.in/pyq/electrical/4th-sem/signals-and-systems",
+  "question_count": 9,
+  "total_subquestions": 28,
+  "max_freq": 1,
+  "has_mcq": true,
+  "instructions": [
+    "The marks are indicated in the right-hand margin.",
+    "There are NINE questions in this paper.",
+    "Attempt FIVE questions in all.",
+    "Question No. 1 is compulsory."
+  ],
+  "questions": [
+    {
+      "id": "sem2_signals_2026_103402_q1",
+      "number": 1,
+      "title": "Q.1 Choose the correct option / answer the following (Any seven question only):",
+      "marks": "[2 x 7 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem2_signals_2026_103402_q1_s1",
+          "subNumber": "a",
+          "text": "In the Fourier series, the coefficient a_(o) represents:",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Fundamental frequency",
+            "Peak amplitude",
+            "Average (DC) value of the signal",
+            "Phase of the first harmonic"
+          ]
+        },
+        {
+          "id": "sem2_signals_2026_103402_q1_s2",
+          "subNumber": "b",
+          "text": "The Laplace transform of e^(−3t)u(t) is",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "1/(s − 3)",
+            "1/(s + 3)",
+            "3/(s + 3)",
+            "s/(s + 3)"
+          ]
+        },
+        {
+          "id": "sem2_signals_2026_103402_q1_s3",
+          "subNumber": "c",
+          "text": "The Nyquist rate for x(t) = cos(200πt) + cos(600πt) is",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "300 Hz",
+            "400 Hz",
+            "600 Hz",
+            "1200 Hz"
+          ]
+        },
+        {
+          "id": "sem2_signals_2026_103402_q1_s4",
+          "subNumber": "d",
+          "text": "A signal with half-wave symmetry, Fourier series contains",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Only even harmonics",
+            "Only odd harmonics",
+            "Only DC",
+            "Both, with equal amplitude"
+          ]
+        },
+        {
+          "id": "sem2_signals_2026_103402_q1_s5",
+          "subNumber": "e",
+          "text": "For h[n] = δ[n] + 2δ[n − 1], the system function is",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "1 + 2z",
+            "1 + 2z^(−1)",
+            "2 + z^(−1)",
+            "z + 2"
+          ]
+        },
+        {
+          "id": "sem2_signals_2026_103402_q1_s6",
+          "subNumber": "f",
+          "text": "The Fourier Transform of discrete-time signal is unique in the range",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "−∞ to ∞",
+            "−π to π",
+            "0 to ∞",
+            "0 to π"
+          ]
+        },
+        {
+          "id": "sem2_signals_2026_103402_q1_s7",
+          "subNumber": "g",
+          "text": "An LTI system has h[n] = 2^(n)u[n]. It is",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Causal and stable",
+            "Non-causal and stable",
+            "Causal and unstable",
+            "Non-causal and unstable"
+          ]
+        },
+        {
+          "id": "sem2_signals_2026_103402_q1_s8",
+          "subNumber": "h",
+          "text": "Which of the following systems is linear?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "y(t) = x^(2)(t)",
+            "y(t) = 2x(t) + 3",
+            "y(t) = t · x(t)",
+            "y(t) = |x(t)|"
+          ]
+        },
+        {
+          "id": "sem2_signals_2026_103402_q1_s9",
+          "subNumber": "i",
+          "text": "x(t) = cos(t) is a",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Power signal",
+            "Energy signal",
+            "Neither (i) nor (ii)",
+            "both (i) & (ii)"
+          ]
+        },
+        {
+          "id": "sem2_signals_2026_103402_q1_s10",
+          "subNumber": "j",
+          "text": "The integral ∫_(−∞)^(∞) X(ω)δ(ω − ω_(o))dω = …",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "X(0)",
+            "X(ω)",
+            "X(ω_(o))",
+            "0"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sem2_signals_2026_103402_q2",
+      "number": 2,
+      "title": "Q.2 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem2_signals_2026_103402_q2_s1",
+          "subNumber": "a",
+          "text": "Find the Fourier transform of the signal and plot its magnitude and phase spectrum: x(t) = e^(−a|t|).",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_signals_2026_103402_q2_s2",
+          "subNumber": "b",
+          "text": "A causal discrete-time LTI system is described by y(n) − (3/4)y(n − 1) + (1/8)y(n − 2) = x(n). Where x(n) and y(n) are the input and output of the system, respectively. Determine the system function H(z) and the impulse response h(n).",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem2_signals_2026_103402_q3",
+      "number": 3,
+      "title": "Q.3 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem2_signals_2026_103402_q3_s1",
+          "subNumber": "a",
+          "text": "Find the discrete-time Fourier transform of the signal: x(t) = (0.5)^(n)u(n) + (2)^(−n)u(−n − 1).",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_signals_2026_103402_q3_s2",
+          "subNumber": "b",
+          "text": "Draw the following signals: −u(−t + 3), u(4t + 5), r(−t + 3), r(t) − r(t − 2).",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem2_signals_2026_103402_q4",
+      "number": 4,
+      "title": "Q.4 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem2_signals_2026_103402_q4_s1",
+          "subNumber": "a",
+          "text": "Find the Laplace transform of the shifted pulse shown below",
+          "freq": 1,
+          "stars": "",
+          "images": [
+            "img/beuconnect/EE_103402_2026_4A.jpeg"
+          ]
+        },
+        {
+          "id": "sem2_signals_2026_103402_q4_s2",
+          "subNumber": "b",
+          "text": "State the sampling theorem and define the Nyquist rate and Nyquist interval. Define aliasing and list the conditions to avoid it.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem2_signals_2026_103402_q5",
+      "number": 5,
+      "title": "Q.5 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem2_signals_2026_103402_q5_s1",
+          "subNumber": "a",
+          "text": "Calculate the average power of the triangular wave shown below",
+          "freq": 1,
+          "stars": "",
+          "images": [
+            "img/beuconnect/EE_103402_2026_5A.jpeg"
+          ]
+        },
+        {
+          "id": "sem2_signals_2026_103402_q5_s2",
+          "subNumber": "b",
+          "text": "Compare ideal reconstruction, zero-order hold and first-order hold techniques.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem2_signals_2026_103402_q6",
+      "number": 6,
+      "title": "Q.6 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem2_signals_2026_103402_q6_s1",
+          "subNumber": "a",
+          "text": "Draw the even and odd parts of the signal x(t) = { t, 0 ≤ t ≤ 1; 2 − t, 1 ≤ t ≤ 2 }.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_signals_2026_103402_q6_s2",
+          "subNumber": "b",
+          "text": "Determine the inverse Laplace transform of the function X(s) = 1/(s^(2)+3s+2), ROC: −2 < Re(s) < −1.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem2_signals_2026_103402_q7",
+      "number": 7,
+      "title": "Q.7 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem2_signals_2026_103402_q7_s1",
+          "subNumber": "a",
+          "text": "A discrete-time system is represented by the following difference equation in which x(n) is the input and y(n) is the output: y(n) = 3y^(2)(n − 1) − nx(n) + 4x(n − 1) − 2x(n + 1). Is this system linear, shift-invariant, or causal?",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_signals_2026_103402_q7_s2",
+          "subNumber": "b",
+          "text": "Obtain the trigonometric Fourier series of the waveform shown below",
+          "freq": 1,
+          "stars": "",
+          "images": [
+            "img/beuconnect/EE_103402_2026_7B.jpeg"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sem2_signals_2026_103402_q8",
+      "number": 8,
+      "title": "Q.8 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem2_signals_2026_103402_q8_s1",
+          "subNumber": "a",
+          "text": "Determine the Fourier transform of the signal",
+          "freq": 1,
+          "stars": "",
+          "images": [
+            "img/beuconnect/EE_103402_2026_8A.jpeg"
+          ]
+        },
+        {
+          "id": "sem2_signals_2026_103402_q8_s2",
+          "subNumber": "b",
+          "text": "Find the state-space model of the differential equation: d^(3)y(t)/dt^(3) + 3 d^(2)y(t)/dt^(2) + 5 dy(t)/dt + 2y(t) = u(t). Where y(t) is the input and u(t) is the input to the system.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem2_signals_2026_103402_q9",
+      "number": 9,
+      "title": "Q.9 Write short note on any two of the following:",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem2_signals_2026_103402_q9_s1",
+          "subNumber": "a",
+          "text": "Main properties of the z-transform.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_signals_2026_103402_q9_s2",
+          "subNumber": "b",
+          "text": "Feedback control systems",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_signals_2026_103402_q9_s3",
+          "subNumber": "c",
+          "text": "Amplitude modulation",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_signals_2026_103402_q9_s4",
+          "subNumber": "d",
+          "text": "Classification of signals",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    }
+  ]
+}

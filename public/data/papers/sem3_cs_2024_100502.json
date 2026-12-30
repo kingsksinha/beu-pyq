@@ -1,0 +1,360 @@
+{
+  "id": "sem3_cs_2024_100502",
+  "semester": 3,
+  "subject_code": "cs",
+  "subject_name": "Control Systems",
+  "year": "2024",
+  "exam_code": "100502",
+  "duration": "03 Hours",
+  "full_marks": "70",
+  "title": "Bihar Engineering University, Patna B.Tech 5th Semester Exam., 2024 Control Systems Time: 03 Hours Code: 100502 Semester: V Full Marks: 70",
+  "source": "https://www.beuconnect.in/pyq/electrical/5th-sem/control-systems",
+  "question_count": 9,
+  "total_subquestions": 27,
+  "max_freq": 1,
+  "has_mcq": true,
+  "instructions": [
+    "The marks are indicated in the right-hand margin.",
+    "There are NINE questions in this paper.",
+    "Attempt FIVE questions in all.",
+    "Question No. 1 is compulsory."
+  ],
+  "questions": [
+    {
+      "id": "sem3_cs_2024_100502_q1",
+      "number": 1,
+      "title": "Q.1 Choose the correct option / answer the following (Any seven question only):",
+      "marks": "[2 x 7 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_cs_2024_100502_q1_s1",
+          "subNumber": "a",
+          "text": "A unity feedback system has G(s) = k/[s(s+3)]. What should be the value of k to achieve a steady-state error of 0.1 for a unit ramp input?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "3",
+            "10",
+            "30",
+            "100"
+          ]
+        },
+        {
+          "id": "sem3_cs_2024_100502_q1_s2",
+          "subNumber": "b",
+          "text": "A lead compensator has transfer function G(s) = (s+4)/(s+1). What is the maximum phase lead it can",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "45°",
+            "90°",
+            "60°",
+            "30°"
+          ]
+        },
+        {
+          "id": "sem3_cs_2024_100502_q1_s3",
+          "subNumber": "c",
+          "text": "The state-space model ẋ = [2 1; 0 2] x + [0; 1] u has eigenvalues:",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "−1, −2",
+            "−2, −3",
+            "−1 ± j1",
+            "−1, −1"
+          ]
+        },
+        {
+          "id": "sem3_cs_2024_100502_q1_s4",
+          "subNumber": "d",
+          "text": "If the system is described by C(S)/R(S) = (S+3)/(S^(2)+4S+5), determine if it is stable",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Stable",
+            "Marginally stable",
+            "Unstable",
+            "Cannot determine"
+          ]
+        },
+        {
+          "id": "sem3_cs_2024_100502_q1_s5",
+          "subNumber": "e",
+          "text": "For a second-order system with ζ = 0.5 and ω_(n) = 4 rad/s. Compute the peak time.",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "π/4",
+            "π/2",
+            "π/(2√3)",
+            "π/√3"
+          ]
+        },
+        {
+          "id": "sem3_cs_2024_100502_q1_s6",
+          "subNumber": "f",
+          "text": "Find steady-state value using the final value theorem for Y(S) = 2/(S^(2)+4)",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "0",
+            "∞",
+            "2",
+            "−1 to +1"
+          ]
+        },
+        {
+          "id": "sem3_cs_2024_100502_q1_s7",
+          "subNumber": "g",
+          "text": "A PID controller is used when the system requires:",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "High accuracy and fast response",
+            "Poor robustness",
+            "High overshoot",
+            "Slow correction"
+          ]
+        },
+        {
+          "id": "sem3_cs_2024_100502_q1_s8",
+          "subNumber": "h",
+          "text": "For the characteristic equation s^(4) + 4s^(3) + 6s^(2) + 4s + k = 0, determine the value of k for marginal stability.",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "4",
+            "6",
+            "0",
+            "8"
+          ]
+        },
+        {
+          "id": "sem3_cs_2024_100502_q1_s9",
+          "subNumber": "i",
+          "text": "The breakaway point of the root locus of G(s)H(s) = k/[s(s+1)(s+4)] lies at:",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "−2",
+            "−1.5",
+            "−3",
+            "−2.5"
+          ]
+        },
+        {
+          "id": "sem3_cs_2024_100502_q1_s10",
+          "subNumber": "j",
+          "text": "The Nyquist plot of H(s) = 1/(s+1) encircles the (−1 +j0) point how many times?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "0",
+            "1",
+            "−1",
+            "∞"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sem3_cs_2024_100502_q2",
+      "number": 2,
+      "title": "Q.2 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_cs_2024_100502_q2_s1",
+          "subNumber": "a",
+          "text": "A unity feedback system has open open-loop transfer function\nG(s) = k/[s(s+4)(s^(2)+4s+20)]\nSketch the root locus plot with ‘k’ as a variable parameter.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_cs_2024_100502_q2_s2",
+          "subNumber": "b",
+          "text": "Determine the transfer function from the given SFG",
+          "freq": 1,
+          "stars": "",
+          "images": [
+            "img/beuconnect/EE_100502_2024_2B.jpeg"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sem3_cs_2024_100502_q3",
+      "number": 3,
+      "title": "Q.3",
+      "marks": "[14]",
+      "subQuestions": [
+        {
+          "id": "sem3_cs_2024_100502_q3_s1",
+          "subNumber": "a",
+          "text": "Sketch a Bode plot for a unity-feedback system characterized by the loop transfer function and comment on stability.\nG(s) = 1500(1+0.2s)(1+0.025s)/[s^(3)(1+0.001s)(1+0.005s)]",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_cs_2024_100502_q4",
+      "number": 4,
+      "title": "Q.4 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_cs_2024_100502_q4_s1",
+          "subNumber": "a",
+          "text": "Find the number of poles in the left half-plane, right half-plane, and on the jω-axis for the system having the characteristic equation\np(s) = s^(8) + 3s^(7) + 10s^(6) + 24s^(5) + 48s^(4) + 96s^(3) + 128s^(2) + 192s + 128",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_cs_2024_100502_q4_s2",
+          "subNumber": "b",
+          "text": "A non-unity feedback system is shown below. Determine the steady-state error for a unit step input.",
+          "freq": 1,
+          "stars": "",
+          "images": [
+            "img/beuconnect/EE_100502_2024_4B.jpeg"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sem3_cs_2024_100502_q5",
+      "number": 5,
+      "title": "Q.5 In the mechanical system shown below, the force F is the input to the system and the displacement x, measured from the equilibrium position, is the output of the system, which is initially at rest.",
+      "marks": "[7+7=14]",
+      "subQuestions": [
+        {
+          "id": "sem3_cs_2024_100502_q5_s1",
+          "subNumber": "a",
+          "text": "Obtain the transfer function X(S)/F(S)",
+          "freq": 1,
+          "stars": "",
+          "images": [
+            "img/beuconnect/EE_100502_2024_5.jpeg"
+          ]
+        },
+        {
+          "id": "sem3_cs_2024_100502_q5_s2",
+          "subNumber": "b",
+          "text": "Suppose m=1 kg, k_(1) = 2N/m, k_(2) = 8N/m, b = 5 Ns/m and F = 5 N, find the displacement x(t).",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_cs_2024_100502_q6",
+      "number": 6,
+      "title": "Q.6 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_cs_2024_100502_q6_s1",
+          "subNumber": "a",
+          "text": "Find the sensitivity of the steady-state error to changes in parameter ‘k’ and parameter ‘a’ for the system shown below with a unit step input.",
+          "freq": 1,
+          "stars": "",
+          "images": [
+            "img/beuconnect/EE_100502_2024_6A.jpeg"
+          ]
+        },
+        {
+          "id": "sem3_cs_2024_100502_q6_s2",
+          "subNumber": "b",
+          "text": "Find C/R, C/D, and the total output of the system whose block diagram is shown below",
+          "freq": 1,
+          "stars": "",
+          "images": [
+            "img/beuconnect/EE_100502_2024_6B.jpeg"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sem3_cs_2024_100502_q7",
+      "number": 7,
+      "title": "Q.7 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_cs_2024_100502_q7_s1",
+          "subNumber": "a",
+          "text": "A unity feedback system has an open-loop transfer function G(s) = (s+2)/[(s+1)(s−1)]\nUse the Nyquist criteria to determine the system stability in the closed-loop configuration.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_cs_2024_100502_q7_s2",
+          "subNumber": "b",
+          "text": "A unity feedback system has an open-loop transfer function:\nG(s) = k/[s(s+2)]\nDesign a lead compensator such that the phase margin is increased to 50° and the gain crossover frequency is approximately 4 rad/sec.\nFind:\na) The required phase lead.\nb) The lead compensator transfer function.\nc) The new gain k of the system.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_cs_2024_100502_q8",
+      "number": 8,
+      "title": "Q.8 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_cs_2024_100502_q8_s1",
+          "subNumber": "a",
+          "text": "Check the observability of the system given below\nẋ_(1) = x_(2) ; ẋ_(2) = −2x_(1) − 3x_(2) + u ; and y = x_(1) + x_(2)",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_cs_2024_100502_q8_s2",
+          "subNumber": "b",
+          "text": "Find the transfer function from the below state-space equation\nẋ = [0 1 0; 0 0 1; −1 −2 −3] x + [10; 0; 0] u, and y = [1 0 0] x",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_cs_2024_100502_q9",
+      "number": 9,
+      "title": "Q.9 Write short notes on any two of the following:",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_cs_2024_100502_q9_s1",
+          "subNumber": "a",
+          "text": "Define phase margin and gain margin. How do they relate to system stability?",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_cs_2024_100502_q9_s2",
+          "subNumber": "b",
+          "text": "List and briefly explain the effects of proportional, integral, and derivative controllers on system performance.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_cs_2024_100502_q9_s3",
+          "subNumber": "c",
+          "text": "Define controllability and observability. Why are they important in state-space analysis?",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_cs_2024_100502_q9_s4",
+          "subNumber": "d",
+          "text": "Define time response specifications such as rise time, peak time, and settling time for a second-order system.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    }
+  ]
+}

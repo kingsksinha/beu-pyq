@@ -1,0 +1,355 @@
+{
+  "id": "sem2_daa_2025_105402",
+  "semester": 2,
+  "subject_code": "daa",
+  "subject_name": "Design and Analysis of Algorithms",
+  "year": "2025",
+  "exam_code": "105402",
+  "duration": "03 Hours",
+  "full_marks": "70",
+  "title": "Bihar Engineering University, Patna B.Tech 4th Semester Exam., 2025 Design & Analysis of Algorithms Time: 03 Hours Code: 105402 Semester: IV Full Marks: 70",
+  "source": "https://www.beuconnect.in/pyq/cse/4th-sem/design-and-analysis-of-algorithms",
+  "question_count": 9,
+  "total_subquestions": 28,
+  "max_freq": 1,
+  "has_mcq": true,
+  "instructions": [
+    "The marks are indicated in the right-hand margin.",
+    "There are NINE questions in this paper.",
+    "Attempt FIVE questions in all.",
+    "Question No. 1 is compulsory."
+  ],
+  "questions": [
+    {
+      "id": "sem2_daa_2025_105402_q1",
+      "number": 1,
+      "title": "Q.1 Choose the correct option / answer the following (Any seven questions only):",
+      "marks": "[2 x 7 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem2_daa_2025_105402_q1_s1",
+          "subNumber": "a",
+          "text": "An algorithm is said to be finite if",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "It uses finite memory",
+            "It produces correct output",
+            "It has finite input",
+            "It terminates after a finite number of steps"
+          ]
+        },
+        {
+          "id": "sem2_daa_2025_105402_q1_s2",
+          "subNumber": "b",
+          "text": "In Master’s theorem, if f(n) = Θ(n^(logba)), then the solution of the recurrence is",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Θ(f(n))",
+            "Θ(f(n)logn)",
+            "Θ(n^(logba))",
+            "Θ(logn)"
+          ]
+        },
+        {
+          "id": "sem2_daa_2025_105402_q1_s3",
+          "subNumber": "c",
+          "text": "What is the maximum number of swaps that can be performed in the Selection Sort algorithm?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "n-1",
+            "n",
+            "1",
+            "None of the above"
+          ]
+        },
+        {
+          "id": "sem2_daa_2025_105402_q1_s4",
+          "subNumber": "d",
+          "text": "The time complexity of Strassen’s Matrix Multiplication is approximately",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "O(n^(3))",
+            "O(n^(2))",
+            "O(n^(2.81))",
+            "O(n logn)"
+          ]
+        },
+        {
+          "id": "sem2_daa_2025_105402_q1_s5",
+          "subNumber": "e",
+          "text": "Which of the following problems can not be solved optimally by a greedy approach?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Minimum Cost Spanning Tree",
+            "Fractional Knapsack",
+            "Job Sequencing with Deadlines",
+            "0/1 Knapsack"
+          ]
+        },
+        {
+          "id": "sem2_daa_2025_105402_q1_s6",
+          "subNumber": "f",
+          "text": "In the Branch-and-Bound approach for the Traveling Salesman Problem (TSP), bounding is used to",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Find the exact optimal solution immediately",
+            "Convert TSP into a dynamic programming problem",
+            "Prune paths that cannot yield better solutions",
+            "Sort cities by distance"
+          ]
+        },
+        {
+          "id": "sem2_daa_2025_105402_q1_s7",
+          "subNumber": "g",
+          "text": "In the Matrix Chain Multiplication problem, the DP table stores",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "The sum of matrix elements",
+            "Minimum number of scalar multiplications needed for each subchain",
+            "Maximum determinant of matrix chain",
+            "Sequence of matrices in ascending order"
+          ]
+        },
+        {
+          "id": "sem2_daa_2025_105402_q1_s8",
+          "subNumber": "h",
+          "text": "In 0/1 Knapsack DP solution, the state K[i][w] represents",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Maximum profit using the first i items for weight limit w",
+            "Total number of items used",
+            "Minimum weight required to achieve profit i",
+            "Fraction of items included"
+          ]
+        },
+        {
+          "id": "sem2_daa_2025_105402_q1_s9",
+          "subNumber": "i",
+          "text": "Topological sorting is applicable to",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Any graph",
+            "Directed Acyclic Graph (DAG) only",
+            "Undirected graphs only",
+            "Cyclic graphs only"
+          ]
+        },
+        {
+          "id": "sem2_daa_2025_105402_q1_s10",
+          "subNumber": "j",
+          "text": "An approximation algorithm guarantees",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Exact optimal solution",
+            "Incorrect solution always",
+            "Random solution without bounds",
+            "Solution within a known factor of optimal"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sem2_daa_2025_105402_q2",
+      "number": 2,
+      "title": "Q.2 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem2_daa_2025_105402_q2_s1",
+          "subNumber": "a",
+          "text": "Solve the following recurrence relations using the Substitution Method:\n(i) T(n)= 2T(n/2) + n, T(1)=1\n(ii) T(n)= T(n−1) + n, T(1)=1",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_daa_2025_105402_q2_s2",
+          "subNumber": "b",
+          "text": "State and explain the Master’s Theorem. Apply it to solve the following recurrence relation: T(n)=3T(n/2)+n",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem2_daa_2025_105402_q3",
+      "number": 3,
+      "title": "Q.3 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem2_daa_2025_105402_q3_s1",
+          "subNumber": "a",
+          "text": "Describe the Merge Sort algorithm with a suitable example. Derive its time complexity using recurrence relations.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_daa_2025_105402_q3_s2",
+          "subNumber": "b",
+          "text": "Apply the Binary Search algorithm to find the key 41 in the sorted array [5,12,18,25,33,41,56,63,70]\nAlso analyze its time complexity.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem2_daa_2025_105402_q4",
+      "number": 4,
+      "title": "Q.4 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem2_daa_2025_105402_q4_s1",
+          "subNumber": "a",
+          "text": "Apply the Heap Sort algorithm to the array. [16, 14, 10, 8, 7, 9, 3, 2, 4, 1]. Show the initial heap, each deletion step, and the final sorted array. Also analyse the time complexity.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_daa_2025_105402_q4_s2",
+          "subNumber": "b",
+          "text": "Compare Greedy, Dynamic Programming, and Backtracking approaches with respect to solution strategy, efficiency, and applicability.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem2_daa_2025_105402_q5",
+      "number": 5,
+      "title": "Q.5 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem2_daa_2025_105402_q5_s1",
+          "subNumber": "a",
+          "text": "A thief has a knapsack of capacity 50 kg. The items available are given below. Apply the Fractional Knapsack Algorithm to select items (or fractions) that maximize total value, and compute the total weight and total value in the knapsack.\nItem | Weight (kg) | Value ($) |\n1 | 10 | 60 |\n2 | 20 | 100 |\n3 | 30 | 120 |\n4 | 15 | 75 |\n5 | 25 | 80 |\n6 | 18 | 90 |\n7 | 12 | 48 |\n8 | 8 | 32 |\nExplain why this approach guarantees an optimal solution for the fractional knapsack problem.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_daa_2025_105402_q5_s2",
+          "subNumber": "b",
+          "text": "Apply Bellman Ford’s algorithm step-by-step on the given weighted matrix W to compute single-source shortest paths from node 3. State the time complexity of the algorithm.\n| 1 | 2 | 3 | 4 | 5 |\n1 | 0 | 1 | 8 | 1 | 4 |\n2 | 1 | 0 | 12 | 4 | 9 |\n3 | 8 | 12 | 0 | 7 | 3 |\n4 | 1 | 4 | 7 | 0 | 2 |\n5 | 4 | 9 | 3 | 2 | 0 |",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem2_daa_2025_105402_q6",
+      "number": 6,
+      "title": "Q.6 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem2_daa_2025_105402_q6_s1",
+          "subNumber": "a",
+          "text": "Discuss Dijkstra’s algorithm in detail with the help of an example. Explain why the algorithm fails for graphs containing negative edge weights. Also, state the time complexity of Dijkstra’s algorithm.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_daa_2025_105402_q6_s2",
+          "subNumber": "b",
+          "text": "Discuss the Dynamic Programming approach for solving the Fibonacci series problem. Explain how it improves efficiency over the recursive method.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem2_daa_2025_105402_q7",
+      "number": 7,
+      "title": "Q.7 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem2_daa_2025_105402_q7_s1",
+          "subNumber": "a",
+          "text": "Given the distance matrix for 5 cities shown below, apply the Dynamic Programming approach to solve the Travelling Salesman Problem. Find the minimum cost tour starting and ending at City 1 and list the optimal tour. Show the key steps involved in computing the solution.\n| 1 | 2 | 3 | 4 | 5 |\n1 | 0 | 10 | 15 | 20 | 25 |\n2 | 10 | 0 | 35 | 25 | 30 |\n3 | 15 | 35 | 0 | 30 | 20 |\n4 | 20 | 25 | 30 | 0 | 15 |\n5 | 25 | 30 | 20 | 15 | 0 |",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_daa_2025_105402_q7_s2",
+          "subNumber": "b",
+          "text": "Given the directed graph G(V,E) with vertices V= {1, 2, 3, 4, 5} and edges E= {(1, 2), (1,3),(2,4),(3,4),(4,5)}:\n(i)Represent the graph using an adjacency matrix.\n(ii) Represent the same graph using an adjacency list.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem2_daa_2025_105402_q8",
+      "number": 8,
+      "title": "Q.8 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem2_daa_2025_105402_q8_s1",
+          "subNumber": "a",
+          "text": "What is a strongly connected component? Find all the strongly connected components in the following graph. Show all necessary steps and data structure values of the algorithm.",
+          "freq": 1,
+          "stars": "",
+          "images": [
+            "img/beuconnect/CSE_105402_2025_8A.jpeg"
+          ]
+        },
+        {
+          "id": "sem2_daa_2025_105402_q8_s2",
+          "subNumber": "b",
+          "text": "What is P, NP, NP hard, and NP complete? Write the relationship between all of them.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem2_daa_2025_105402_q9",
+      "number": 9,
+      "title": "Q.9 Write short note on any two of the following:",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem2_daa_2025_105402_q9_s1",
+          "subNumber": "a",
+          "text": "Huffman Coding Algorithm",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_daa_2025_105402_q9_s2",
+          "subNumber": "b",
+          "text": "Heuristics",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_daa_2025_105402_q9_s3",
+          "subNumber": "c",
+          "text": "BFS vs DFS",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_daa_2025_105402_q9_s4",
+          "subNumber": "d",
+          "text": "Cook’s theorem",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    }
+  ]
+}

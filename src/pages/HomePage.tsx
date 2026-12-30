@@ -67,10 +67,10 @@ export const HomePage: React.FC = () => {
   }
 
   const yearCards = [
-    { yearNum: 1, name: '1st Year Foundation', desc: 'Group A & B Cycles: Physics, Chemistry, Maths-1 & 2, BEE, Workshop, English', papers: stats?.semesterDistribution['1'] || 103 },
-    { yearNum: 2, name: '2nd Year Core', desc: 'Department Core: DSA, Digital Electronics, Solid Mechanics, Thermodynamics, Maths-3', papers: stats?.semesterDistribution['2'] || 124 },
-    { yearNum: 3, name: '3rd Year Advanced', desc: 'Advanced Branch Modules: OS, DBMS, Steel Structures, Fluid Machinery, Power Systems', papers: stats?.semesterDistribution['3'] || 125 },
-    { yearNum: 4, name: '4th Year Final Year', desc: 'Specialized Electives: Machine Learning, Cloud Computing, Transportation, Projects', papers: stats?.semesterDistribution['4'] || 107 },
+    { yearNum: 1, name: '1st Year Foundation', desc: 'Group A & B Cycles: Physics, Chemistry, Maths-1 & 2, BEE, Workshop, English', papers: stats?.semesterDistribution['1'] || 106 },
+    { yearNum: 2, name: '2nd Year Core', desc: 'Department Core: DSA, Digital Electronics, Solid Mechanics, Thermodynamics, Maths-3', papers: stats?.semesterDistribution['2'] || 139 },
+    { yearNum: 3, name: '3rd Year Advanced', desc: 'Advanced Branch Modules: OS, DBMS, Steel Structures, Fluid Machinery, Power Systems', papers: stats?.semesterDistribution['3'] || 150 },
+    { yearNum: 4, name: '4th Year Final Year', desc: 'Specialized Electives: Machine Learning, Cloud Computing, Transportation, Projects', papers: stats?.semesterDistribution['4'] || 113 },
   ];
 
   return (
@@ -100,7 +100,7 @@ export const HomePage: React.FC = () => {
           </h1>
 
           <p className="text-xs sm:text-base text-slate-600 dark:text-slate-300 leading-relaxed max-w-2xl">
-            Explore <strong>{stats?.totalPapers ?? 459} past exam papers</strong> across <strong>{stats?.totalSubjects ?? 118} engineering subjects</strong>. Practice questions, check available model answers, and see how often questions appeared in past exams.
+            Explore <strong>{stats?.totalPapers ?? 508} past exam papers</strong> across <strong>{stats?.totalSubjects ?? 125} engineering subjects</strong>. Practice questions, check available model answers, and see how often questions appeared in past exams.
           </p>
 
           {/* Feature Micro-Badges */}
@@ -139,7 +139,7 @@ export const HomePage: React.FC = () => {
                 className="inline-flex items-center justify-center gap-1.5 px-4 py-3 rounded-xl text-xs sm:text-sm font-bold bg-slate-100 hover:bg-slate-200 text-slate-800 dark:bg-slate-800 dark:text-slate-200 dark:hover:bg-slate-700 border border-slate-200 dark:border-slate-700 transition text-center"
               >
                 <Library className="w-4 h-4 shrink-0" />
-                <span className="truncate">{stats?.totalSubjects ?? 118} Subjects</span>
+                <span className="truncate">{stats?.totalSubjects ?? 125} Subjects</span>
               </Link>
 
               <Link
@@ -298,7 +298,7 @@ export const HomePage: React.FC = () => {
             <div className="min-w-0">
               <p className="text-[10px] sm:text-[11px] font-bold uppercase tracking-wider text-slate-400 truncate">Total Papers</p>
               <h3 className="text-lg sm:text-2xl font-black text-slate-900 dark:text-white">
-                {stats?.totalPapers || 459}
+                {stats?.totalPapers || 508}
               </h3>
             </div>
           </div>
@@ -313,7 +313,7 @@ export const HomePage: React.FC = () => {
             <div className="min-w-0">
               <p className="text-[10px] sm:text-[11px] font-bold uppercase tracking-wider text-slate-400 truncate">Total Subjects</p>
               <h3 className="text-lg sm:text-2xl font-black text-slate-900 dark:text-white">
-                {stats?.totalSubjects || 118}
+                {stats?.totalSubjects || 125}
               </h3>
             </div>
           </div>
@@ -328,7 +328,7 @@ export const HomePage: React.FC = () => {
             <div className="min-w-0">
               <p className="text-[10px] sm:text-[11px] font-bold uppercase tracking-wider text-slate-400 truncate">Questions</p>
               <h3 className="text-lg sm:text-2xl font-black text-slate-900 dark:text-white">
-                {stats?.totalSubQuestions.toLocaleString() || '11,445'}
+                {stats?.totalSubQuestions.toLocaleString() || '12,738'}
               </h3>
             </div>
           </div>
@@ -464,7 +464,7 @@ export const HomePage: React.FC = () => {
             to="/subjects"
             className="text-xs font-semibold text-indigo-600 dark:text-indigo-400 hover:underline flex items-center gap-1"
           >
-            <span>All {stats?.totalSubjects ?? 118} Subjects</span>
+            <span>All {stats?.totalSubjects ?? 125} Subjects</span>
             <ArrowRight className="w-3.5 h-3.5" />
           </Link>
         </div>
@@ -567,7 +567,7 @@ export const HomePage: React.FC = () => {
         <div className="flex items-center gap-2">
           <span>Bihar Engineering University (BEU) PYQ Archive</span>
           <span>•</span>
-          <span>{stats?.totalPapers ?? 459} Papers (2012–2026)</span>
+          <span>{stats?.totalPapers ?? 508} Papers (2012–2026)</span>
         </div>
         <div className="flex items-center gap-2 font-bold text-slate-800 dark:text-slate-200">
           <span>Crafted with</span>

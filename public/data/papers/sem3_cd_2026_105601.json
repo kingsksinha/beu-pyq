@@ -1,0 +1,352 @@
+{
+  "id": "sem3_cd_2026_105601",
+  "semester": 3,
+  "subject_code": "cd",
+  "subject_name": "Compiler Design",
+  "year": "2026",
+  "exam_code": "105601",
+  "duration": "03 Hours",
+  "full_marks": "70",
+  "title": "Bihar Engineering University, Patna B.Tech 6th Semester Exam., 2026 Compiler Design Time: 03 Hours Code: 105601 Semester: VI Full Marks: 70",
+  "source": "https://raw.githubusercontent.com/Beuconnect/beu-pyq-pdfs/main/beu-pyq-pdfs/pdfs/105601__Compiler%20Design__2026.pdf",
+  "question_count": 9,
+  "total_subquestions": 28,
+  "max_freq": 1,
+  "has_mcq": true,
+  "instructions": [
+    "The marks are indicated in the right-hand margin.",
+    "There are NINE questions in this paper.",
+    "Attempt FIVE questions in all.",
+    "Question No. 1 is compulsory."
+  ],
+  "questions": [
+    {
+      "id": "sem3_cd_2026_105601_q1",
+      "number": 1,
+      "title": "Q.1 Choose the correct option / answer the following (Any seven question only):",
+      "marks": "[2 x 7 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_cd_2026_105601_q1_s1",
+          "subNumber": "a",
+          "text": "Consider the statement: int total = 25; Which of the following represents a lexeme?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "int",
+            "25",
+            "total",
+            "All of the Above"
+          ]
+        },
+        {
+          "id": "sem3_cd_2026_105601_q1_s2",
+          "subNumber": "b",
+          "text": "The regular expression (a|b)* represents:",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Strings containing only a",
+            "Strings containing only b",
+            "All strings over {a,b}, including ε",
+            "Strings beginning with ab"
+          ]
+        },
+        {
+          "id": "sem3_cd_2026_105601_q1_s3",
+          "subNumber": "c",
+          "text": "Which of the following is a problem for a top-down parser?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Left recursion",
+            "Right recursion",
+            "Ambiguity only",
+            "Bottom-up derivation"
+          ]
+        },
+        {
+          "id": "sem3_cd_2026_105601_q1_s4",
+          "subNumber": "d",
+          "text": "In bottom-up parsing, the parser constructs:",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Leftmost derivation",
+            "Rightmost derivation",
+            "Reverse of a rightmost derivation",
+            "Leftmost derivation in reverse"
+          ]
+        },
+        {
+          "id": "sem3_cd_2026_105601_q1_s5",
+          "subNumber": "e",
+          "text": "Consider a symbol table implemented using hashing with table size 10. For key 27, using h(k) = k mod 10, the initial position is:",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "5",
+            "7",
+            "6",
+            "8"
+          ]
+        },
+        {
+          "id": "sem3_cd_2026_105601_q1_s6",
+          "subNumber": "f",
+          "text": "Under static scoping, the meaning of a variable reference is determined primarily by:",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Runtime call sequence",
+            "CPU register contents",
+            "Heap location",
+            "Lexical program structure"
+          ]
+        },
+        {
+          "id": "sem3_cd_2026_105601_q1_s7",
+          "subNumber": "g",
+          "text": "Which optimization eliminates repeated computation of the same expression?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Loop interchange",
+            "Dead-code elimination only",
+            "Common subexpression elimination",
+            "Register allocation"
+          ]
+        },
+        {
+          "id": "sem3_cd_2026_105601_q1_s8",
+          "subNumber": "h",
+          "text": "Which pipeline hazard occurs when an instruction depends on the result of a previous instruction?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Structural hazard",
+            "Data hazard",
+            "Syntax hazard",
+            "Memory hazard"
+          ]
+        },
+        {
+          "id": "sem3_cd_2026_105601_q1_s9",
+          "subNumber": "i",
+          "text": "Dynamic method dispatch is primarily used to implement:",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Lexical analysis",
+            "Constant folding",
+            "Runtime polymorphism",
+            "Register allocation"
+          ]
+        },
+        {
+          "id": "sem3_cd_2026_105601_q1_s10",
+          "subNumber": "j",
+          "text": "Which statement is true regarding DFA and NFA?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "NFA is strictly more powerful than DFA",
+            "DFA and NFA recognize the same class of languages",
+            "DFA is strictly more powerful than NFA",
+            "Every NFA requires more states than every equivalent DFA"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sem3_cd_2026_105601_q2",
+      "number": 2,
+      "title": "Q.2 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_cd_2026_105601_q2_s1",
+          "subNumber": "a",
+          "text": "Explain the different phases of compilation with a suitable example. Show the input and output produced at each phase.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_cd_2026_105601_q2_s2",
+          "subNumber": "b",
+          "text": "Construct a DFA over {0,1} that accepts all strings containing an even number of 0s and an odd number of 1s. Verify the constructed DFA using suitable accepted and rejected input strings.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_cd_2026_105601_q3",
+      "number": 3,
+      "title": "Q.3 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_cd_2026_105601_q3_s1",
+          "subNumber": "a",
+          "text": "For a lexical analyzer, design regular expressions to recognize the following token classes:\n(i) Identifiers beginning with a letter and containing letters and digits thereafter.\n(ii) Unsigned integer constants.\n(iii) Relational operators <, <=, >, >=, ==, and !=.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_cd_2026_105601_q3_s2",
+          "subNumber": "b",
+          "text": "Consider the grammar:\nS→ABC\nA→aA | ε\nB→bB | ε\nC→cC | d\nCompute the FIRST and FOLLOW sets for all non-terminals. Using these, construct the LL(1) parsing table. Use the parsing table to show the parsing steps for the input string “aabd”.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_cd_2026_105601_q4",
+      "number": 4,
+      "title": "Q.4 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_cd_2026_105601_q4_s1",
+          "subNumber": "a",
+          "text": "Explain ambiguity in context-free grammars. Illustrate how ambiguity can lead to shift-reduce or reduce-reduce conflicts during LR parsing.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_cd_2026_105601_q4_s2",
+          "subNumber": "b",
+          "text": "Construct a transition diagram for the Pushdown Automaton for the language:\nL = {wcw^(R) | w ∈ {a,b}*}",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_cd_2026_105601_q5",
+      "number": 5,
+      "title": "Q.5 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_cd_2026_105601_q5_s1",
+          "subNumber": "a",
+          "text": "Explain the structure of an activation record and its role during procedure execution.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_cd_2026_105601_q5_s2",
+          "subNumber": "b",
+          "text": "Discuss the structure of a symbol table and the information stored for each identifier.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_cd_2026_105601_q6",
+      "number": 6,
+      "title": "Q.6 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_cd_2026_105601_q6_s1",
+          "subNumber": "a",
+          "text": "Generate the three-address code for the following expression. Then represent the generated code using quadruple, triple, and indirect-triple representations.\nx=a*(b+c)−d/e",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_cd_2026_105601_q6_s2",
+          "subNumber": "b",
+          "text": "Explain the construction of basic blocks and control-flow graphs (CFGs) in compiler design using a suitable three-address code example.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_cd_2026_105601_q7",
+      "number": 7,
+      "title": "Q.7 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_cd_2026_105601_q7_s1",
+          "subNumber": "a",
+          "text": "Explain cache locality and its importance in loop optimization.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_cd_2026_105601_q7_s2",
+          "subNumber": "b",
+          "text": "Explain the major stages involved in target code generation in a compiler. Discuss instruction selection, register allocation, and instruction scheduling, and explain how each stage contributes to generating efficient target machine code.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_cd_2026_105601_q8",
+      "number": 8,
+      "title": "Q.8 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_cd_2026_105601_q8_s1",
+          "subNumber": "a",
+          "text": "Discuss the major challenges involved in compiling object-oriented features such as classes, inheritance, and polymorphism.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_cd_2026_105601_q8_s2",
+          "subNumber": "b",
+          "text": "Consider the following grammar:\nE → E + T | T\nT → T * F | F\nF → digit\nDefine suitable synthesized attributes to evaluate an arithmetic expression. Construct the annotated syntax tree and evaluate the following expression:\n3 + 5 * 2",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_cd_2026_105601_q9",
+      "number": 9,
+      "title": "Q.9 Write a short note on any two of the following:",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_cd_2026_105601_q9_s1",
+          "subNumber": "a",
+          "text": "SLR(1) parser",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_cd_2026_105601_q9_s2",
+          "subNumber": "b",
+          "text": "Syntax Directed Definition",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_cd_2026_105601_q9_s3",
+          "subNumber": "c",
+          "text": "peep-hole optimization",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_cd_2026_105601_q9_s4",
+          "subNumber": "d",
+          "text": "Attribute grammar",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    }
+  ]
+}

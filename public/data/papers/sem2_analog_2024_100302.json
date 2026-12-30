@@ -1,0 +1,361 @@
+{
+  "id": "sem2_analog_2024_100302",
+  "semester": 2,
+  "subject_code": "analog",
+  "subject_name": "Analog Circuits",
+  "year": "2024",
+  "exam_code": "100302",
+  "duration": "03 Hours",
+  "full_marks": "70",
+  "title": "Bihar Engineering University, Patna B.Tech 3rd Semester Exam., 2024 ANALOG ELECTRONIC CIRCUITS Time: 03 Hours Code: 100302 Semester: III Full Marks: 70",
+  "source": "https://www.beuconnect.in/pyq/cse/3rd-sem/analog-electronic-circuits",
+  "question_count": 9,
+  "total_subquestions": 28,
+  "max_freq": 1,
+  "has_mcq": true,
+  "instructions": [
+    "The marks are indicated in the right-hand margin.",
+    "There are NINE questions in this paper.",
+    "Attempt FIVE questions in all.",
+    "Question No. 1 is compulsory."
+  ],
+  "questions": [
+    {
+      "id": "sem2_analog_2024_100302_q1",
+      "number": 1,
+      "title": "Q.1 Choose the correct option / answer the following (Any seven questions only):-",
+      "marks": "[2 x 7 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem2_analog_2024_100302_q1_s1",
+          "subNumber": "a",
+          "text": "A Zener diode rated 5.1V is used with a 220Ω resistor. If input is 12V, what is the Zener current?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "31.4 mA",
+            "50 mA",
+            "20 mA",
+            "10 mA"
+          ]
+        },
+        {
+          "id": "sem2_analog_2024_100302_q1_s2",
+          "subNumber": "b",
+          "text": "At room temperature, a transistor has a collector current of 5 mA and V_(BE) = 0.7V. Find g_(m)",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "7.14 S",
+            "194 mS",
+            "5 S",
+            "3.5 S"
+          ]
+        },
+        {
+          "id": "sem2_analog_2024_100302_q1_s3",
+          "subNumber": "c",
+          "text": "Which region does a MOSFET operate in for amplification?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Cutoff",
+            "Triode",
+            "Saturation",
+            "Ohmic"
+          ]
+        },
+        {
+          "id": "sem2_analog_2024_100302_q1_s4",
+          "subNumber": "d",
+          "text": "The trans-conductance (gm) of a MOSFET is a measure of:",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Voltage gain",
+            "Input impedance",
+            "Output conductance",
+            "Change in drain current per unit change in gate voltage"
+          ]
+        },
+        {
+          "id": "sem2_analog_2024_100302_q1_s5",
+          "subNumber": "e",
+          "text": "Which parameter limits the maximum frequency response of an op-amp?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Slew rate",
+            "Offset voltage",
+            "Input bias current",
+            "Common-mode gain"
+          ]
+        },
+        {
+          "id": "sem2_analog_2024_100302_q1_s6",
+          "subNumber": "f",
+          "text": "An inverting amplifier has Rf = 100 kΩ and Rin = 10 kΩ. What is the voltage gain?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "−100",
+            "−10",
+            "10",
+            "1"
+          ]
+        },
+        {
+          "id": "sem2_analog_2024_100302_q1_s7",
+          "subNumber": "g",
+          "text": "Which op-amp circuit converts a sinusoidal input to a square wave output?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Peak detector",
+            "Comparator",
+            "Schmitt trigger",
+            "Integrator"
+          ]
+        },
+        {
+          "id": "sem2_analog_2024_100302_q1_s8",
+          "subNumber": "h",
+          "text": "A MOSFET has I_(D) = 2 mA and V_(GS) = 2.5. If Vth = 1 V and k_(n) = 1 mA/V^(2), what is the value of I_(D).",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "1 mA",
+            "2 mA",
+            "3.5 mA",
+            "4 mA"
+          ]
+        },
+        {
+          "id": "sem2_analog_2024_100302_q1_s9",
+          "subNumber": "i",
+          "text": "Which component is used to maintain a constant voltage across the load?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "P-N junction diode",
+            "Zener diode",
+            "Schottky diode",
+            "Tunnel diode"
+          ]
+        },
+        {
+          "id": "sem2_analog_2024_100302_q1_s10",
+          "subNumber": "j",
+          "text": "Which configuration of BJT offers the highest current gain?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Common Base",
+            "Common Collector",
+            "Common Emitter",
+            "Emitter Follower"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sem2_analog_2024_100302_q2",
+      "number": 2,
+      "title": "Q.2",
+      "marks": "[7+7=14]",
+      "subQuestions": [
+        {
+          "id": "sem2_analog_2024_100302_q2_s1",
+          "subNumber": "a",
+          "text": "Explain the working of a differential amplifier using BJTs. Derive expressions for differential and common-mode gain.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_analog_2024_100302_q2_s2",
+          "subNumber": "b",
+          "text": "Assume the op-amp is ideal, find the output voltage V_(out).",
+          "freq": 1,
+          "stars": "",
+          "images": [
+            "img/beuconnect/ECE_100302_2024_2B.jpeg"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sem2_analog_2024_100302_q3",
+      "number": 3,
+      "title": "Q.3",
+      "marks": "[7+7=14]",
+      "subQuestions": [
+        {
+          "id": "sem2_analog_2024_100302_q3_s1",
+          "subNumber": "a",
+          "text": "Design and analyze a Wein Bridge Oscillator using op-amp. Derive the expression for frequency of oscillation.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_analog_2024_100302_q3_s2",
+          "subNumber": "b",
+          "text": "Explain the operation of a Zener diode as a voltage regulator. Design a circuit to provide 5V regulated output.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem2_analog_2024_100302_q4",
+      "number": 4,
+      "title": "Q.4",
+      "marks": "[7+7=14]",
+      "subQuestions": [
+        {
+          "id": "sem2_analog_2024_100302_q4_s1",
+          "subNumber": "a",
+          "text": "Explain the operation of a hysteretic comparator using op-amp. Draw and analyze the transfer characteristics.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_analog_2024_100302_q4_s2",
+          "subNumber": "b",
+          "text": "Assume the op-amp is ideal, find the output voltage V_(out).",
+          "freq": 1,
+          "stars": "",
+          "images": [
+            "img/beuconnect/ECE_100302_2024_4B.jpeg"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sem2_analog_2024_100302_q5",
+      "number": 5,
+      "title": "Q.5",
+      "marks": "[7+7=14]",
+      "subQuestions": [
+        {
+          "id": "sem2_analog_2024_100302_q5_s1",
+          "subNumber": "a",
+          "text": "Design and analyze a clamping circuit. Explain how it shifts the DC level of an input waveform.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_analog_2024_100302_q5_s2",
+          "subNumber": "b",
+          "text": "Explain the effect of channel length modulation on the performance of a MOSFET amplifier.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem2_analog_2024_100302_q6",
+      "number": 6,
+      "title": "Q.6",
+      "marks": "[7+7=14]",
+      "subQuestions": [
+        {
+          "id": "sem2_analog_2024_100302_q6_s1",
+          "subNumber": "a",
+          "text": "Design a triangular wave generator using op-amps.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_analog_2024_100302_q6_s2",
+          "subNumber": "b",
+          "text": "For the circuit shown below, draw D.C. load line. Assume β is very large.",
+          "freq": 1,
+          "stars": "",
+          "images": [
+            "img/beuconnect/ECE_100302_2024_6B.jpeg"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sem2_analog_2024_100302_q7",
+      "number": 7,
+      "title": "Q.7",
+      "marks": "[7+7=14]",
+      "subQuestions": [
+        {
+          "id": "sem2_analog_2024_100302_q7_s1",
+          "subNumber": "a",
+          "text": "Design a first-order low-pass butter worth filter circuit using op-amp and derive the expression of high cut off frequency and transfer function of the filter.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_analog_2024_100302_q7_s2",
+          "subNumber": "b",
+          "text": "Explain the role of op-amp in waveform shaping circuits with examples.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem2_analog_2024_100302_q8",
+      "number": 8,
+      "title": "Q.8",
+      "marks": "[7+7=14]",
+      "subQuestions": [
+        {
+          "id": "sem2_analog_2024_100302_q8_s1",
+          "subNumber": "a",
+          "text": "Derive the expression for ripple voltage and peak inverse voltage in a full-wave rectifier.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_analog_2024_100302_q8_s2",
+          "subNumber": "b",
+          "text": "Explain the various biasing techniques for a BJT amplifier. Suggest which one is better and why?",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem2_analog_2024_100302_q9",
+      "number": 9,
+      "title": "Q.9 Write short notes on any two of the following:-",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem2_analog_2024_100302_q9_s1",
+          "subNumber": "a",
+          "text": "Current mirror using BJT",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_analog_2024_100302_q9_s2",
+          "subNumber": "b",
+          "text": "Trans-conductance of MOSFET",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_analog_2024_100302_q9_s3",
+          "subNumber": "c",
+          "text": "Junction break-down in Zener diodes",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_analog_2024_100302_q9_s4",
+          "subNumber": "d",
+          "text": "high-frequency equivalent circuit of BJT",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    }
+  ]
+}
