@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="650" height="256" viewBox="0 0 650 256">
+  <title>Partial reconstruction of 100212, 2026, Q2(a)</title>
+  <rect width="650" height="256" fill="white"/>
+  <g stroke="#172554" stroke-width="3" fill="none" stroke-linejoin="round">
+    <path d="M94 90 H556 V203 H94"/>
+    <rect x="199" y="64" width="160" height="52" rx="3" fill="#eff6ff"/>
+    <rect x="410" y="64" width="94" height="52" rx="3" fill="#eff6ff"/>
+    <circle cx="88" cy="90" r="6"/><circle cx="88" cy="203" r="6"/>
+    <path d="M115 90h50m-13-8 13 8-13 8" stroke="#0369a1"/>
+  </g>
+  <g font-family="Arial, sans-serif" fill="#172554" font-size="23" text-anchor="middle">
+    <text x="279" y="98">(5 + j8) Ω</text><text x="457" y="98">Z Ω</text>
+    <text x="155" y="39" fill="#0369a1">I = 2.5∠−15° A</text>
+    <text x="52" y="98">+</text><text x="52" y="210">−</text><text x="82" y="154">V = ?</text>
+  </g>
+</svg>

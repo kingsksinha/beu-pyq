@@ -129,6 +129,18 @@ for (const file of paperFiles) {
           throw new Error(`MCQ ${sub.id} in ${file} has fewer than 2 options`);
         }
       }
+      if (sub.figure) {
+        const { kind, source, description } = sub.figure;
+        const ext = kind === 'partial' ? 'svg' : 'png';
+        const expected = 'img/papers/' + content.exam_code + '_' + content.year + '_' +
+          q.number + sub.subNumber + '.' + ext;
+        if (!['scan', 'partial', 'missing'].includes(kind) || !description ||
+            new URL(source).protocol !== 'https:' ||
+            (kind === 'missing' ? sub.images?.length :
+              sub.images?.length !== 1 || sub.images[0] !== expected || !fs.existsSync(path.join(targetDir, expected)))) {
+          throw new Error('Missing or mismatched question figure: ' + sub.id);
+        }
+      }
       if (sub.images && Array.isArray(sub.images) && sub.images.length > 0) {
         totalDiagramCount += sub.images.length;
         for (const img of sub.images) {

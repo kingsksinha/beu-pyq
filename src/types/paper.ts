@@ -6,6 +6,11 @@ export interface SubQuestion {
   stars?: string;
   marks?: string;
   options?: string[]; // MCQs choices
+  figure?: {
+    kind: 'scan' | 'partial' | 'missing';
+    description: string;
+    source: string;
+  };
   images?: string[];
   schematicSvg?: string;
 }

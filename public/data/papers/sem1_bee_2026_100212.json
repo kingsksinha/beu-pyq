@@ -167,9 +167,17 @@
         {
           "id": "sem1_bee_2026_100212_q2_s1",
           "subNumber": "a",
-          "text": "An unknown impedance of Z Ω is connected in series with (5 + j8) Ω. If the current in the circuit is\nI = 2.5∠−15^(\\)circ A, find the value of Z.\n[Figure unavailable from BEU Connect: 26bee2a.png]",
+          "text": "An unknown impedance of Z Ω is connected in series with (5 + j8) Ω. If the current in the circuit is\nI = 2.5∠−15° A, find the value of Z.",
           "freq": 1,
-          "stars": ""
+          "stars": "",
+          "images": [
+            "img/papers/100212_2026_2a.svg"
+          ],
+          "figure": {
+            "kind": "partial",
+            "description": "Series connection of (5 + j8) Ω and unknown Z with current 2.5∠−15° A. The applied voltage is unknown.",
+            "source": "https://www.beuconnect.in/pyq/first-year/2nd-sem/basic-electrical-engineering"
+          }
         },
         {
           "id": "sem1_bee_2026_100212_q2_s2",
@@ -211,9 +219,14 @@
         {
           "id": "sem1_bee_2026_100212_q4_s1",
           "subNumber": "a",
-          "text": "Apply Thevenin's theorem to calculate the current through the 5 Ω resistor.\n[Figure unavailable from BEU Connect: 26bee4a.png]",
+          "text": "Apply Thevenin's theorem to calculate the current through the 5 Ω resistor.",
           "freq": 1,
-          "stars": ""
+          "stars": "",
+          "figure": {
+            "kind": "missing",
+            "description": "The source circuit and component values are missing. The 5 Ω load alone is insufficient to determine the current.",
+            "source": "https://www.beuconnect.in/pyq/first-year/2nd-sem/basic-electrical-engineering"
+          }
         },
         {
           "id": "sem1_bee_2026_100212_q4_s2",
@@ -240,9 +253,14 @@
         {
           "id": "sem1_bee_2026_100212_q5_s2",
           "subNumber": "b",
-          "text": "Find the equivalent resistance between terminals A-B in the resistance network\n[Figure unavailable from BEU Connect: 26bee5b.png]",
+          "text": "Find the equivalent resistance between terminals A-B in the resistance network",
           "freq": 1,
-          "stars": ""
+          "stars": "",
+          "figure": {
+            "kind": "missing",
+            "description": "The diagram with the resistor values and connections between A and B is missing.",
+            "source": "https://www.beuconnect.in/pyq/first-year/2nd-sem/basic-electrical-engineering"
+          }
         }
       ]
     },
@@ -284,9 +302,14 @@
         {
           "id": "sem1_bee_2026_100212_q7_s2",
           "subNumber": "b",
-          "text": "Obtain a single current source for the network shown below\n[Figure unavailable from BEU Connect: 26bee7b.png]",
+          "text": "Obtain a single current source for the network shown below",
           "freq": 1,
-          "stars": ""
+          "stars": "",
+          "figure": {
+            "kind": "missing",
+            "description": "The network diagram is missing. The source values, polarities and connections are needed for the conversion.",
+            "source": "https://www.beuconnect.in/pyq/first-year/2nd-sem/basic-electrical-engineering"
+          }
         }
       ]
     },

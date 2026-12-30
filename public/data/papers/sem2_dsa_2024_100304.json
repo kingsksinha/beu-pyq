@@ -218,9 +218,17 @@
         {
           "id": "sem2_dsa_2024_100304_q4_s2",
           "subNumber": "b",
-          "text": "Find the shortest path from S to all remaining vertices of graph using Dijikstra\nAlgorithm\n[Figure unavailable from BEU Connect: 24dsa4b.png]",
+          "text": "Find the shortest path from S to all remaining vertices of graph using Dijkstra’s\nAlgorithm",
           "freq": 1,
-          "stars": ""
+          "stars": "",
+          "images": [
+            "img/papers/100304_2024_4b.png"
+          ],
+          "figure": {
+            "kind": "scan",
+            "description": "Weighted graph with source S and vertices 1 to 4 for Dijkstra’s algorithm.",
+            "source": "https://www.akubihar.com/papers/btech-3-sem-data-structure-and-algorithams-100304-2024.pdf#page=2"
+          }
         }
       ]
     },
@@ -255,9 +263,17 @@
         {
           "id": "sem2_dsa_2024_100304_q6_s1",
           "subNumber": "a",
-          "text": "Discuss spanning tree. Write down the Kruskal algorithm to obtain a minimum\ncost spanning tree. Use Kruskal algorithm to find the minimum cost spanning tree\nin the following graph:\n[Figure unavailable from BEU Connect: 24dsa6a.png]",
+          "text": "Discuss spanning tree. Write down the Kruskal algorithm to obtain a minimum\ncost spanning tree. Use Kruskal algorithm to find the minimum cost spanning tree\nin the following graph:",
           "freq": 1,
-          "stars": ""
+          "stars": "",
+          "images": [
+            "img/papers/100304_2024_6a.png"
+          ],
+          "figure": {
+            "kind": "scan",
+            "description": "Nine-vertex weighted graph for the minimum spanning tree problem.",
+            "source": "https://www.akubihar.com/papers/btech-3-sem-data-structure-and-algorithams-100304-2024.pdf#page=2"
+          }
         },
         {
           "id": "sem2_dsa_2024_100304_q6_s2",

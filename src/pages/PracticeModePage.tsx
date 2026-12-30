@@ -458,7 +458,7 @@ const PracticeMode: React.FC<{ id?: string }> = ({ id }) => {
         </div>
 
         {/* Question Diagram / Image Notice */}
-        <QuestionDiagram images={currentItem.sub.images} questionText={currentItem.sub.text} />
+        <QuestionDiagram figure={currentItem.sub.figure} images={currentItem.sub.images} questionText={currentItem.sub.text} />
 
         {/* MCQ Option Choices with Answer Feedback */}
         {isMcq && currentItem.sub.options && (() => {

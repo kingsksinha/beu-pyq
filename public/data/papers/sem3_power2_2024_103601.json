@@ -255,9 +255,17 @@
         {
           "id": "sem3_power2_2024_103601_q6_s1",
           "subNumber": "a",
-          "text": "Calculate the bus admittance matrix for the given system. The impedance values of the branches and the bus numbers are given in the diagram.\n[Figure unavailable from BEU Connect: EEE_103601_2024_6A.jpeg]",
+          "text": "Calculate the bus admittance matrix for the given system. The impedance values of the branches and the bus numbers are given in the diagram.",
           "freq": 1,
-          "stars": ""
+          "stars": "",
+          "images": [
+            "img/papers/103601_2024_6a.png"
+          ],
+          "figure": {
+            "kind": "scan",
+            "description": "Three-bus network with slack bus 1, branches 1–2, 1–3 and 2–3, and loads at buses 2 and 3.",
+            "source": "https://www.akubihar.com/papers/btech-ece-6-sem-power-system-2-operation-and-control-103601-2024.pdf#page=2"
+          }
         },
         {
           "id": "sem3_power2_2024_103601_q6_s2",
@@ -306,9 +314,17 @@
         {
           "id": "sem3_power2_2024_103601_q8_s2",
           "subNumber": "b",
-          "text": "Draw the reactance diagram for the power system shown in figure below. Use a base of 100 MVA, 220KV in the transmission line. The ratings of the generator motor and transformer are: Generator: 40MVA, 25KV, X=20% Motor: 50MVA, 11KV, X=30% Transformer T1: 40MVA, 33/220 KV, X=15% Transformer T2: 30MVA, 11/220 KV, X=15%.\n[Figure unavailable from BEU Connect: EEE_103601_2024_8B.jpeg]",
+          "text": "Draw the reactance diagram for the power system shown in figure below. Use a base of 100 MVA, 220KV in the transmission line. The ratings of the generator motor and transformer are: Generator: 40MVA, 25KV, X=20% Motor: 50MVA, 11KV, X=30% Transformer T1: 40MVA, 33/220 KV, X=15% Transformer T2: 30MVA, 11/220 KV, X=15%.",
           "freq": 1,
-          "stars": ""
+          "stars": "",
+          "images": [
+            "img/papers/103601_2024_8b.png"
+          ],
+          "figure": {
+            "kind": "scan",
+            "description": "Generator connected through transformer T1, the transmission line and transformer T2 to a motor.",
+            "source": "https://www.akubihar.com/papers/btech-ece-6-sem-power-system-2-operation-and-control-103601-2024.pdf#page=2"
+          }
         }
       ]
     },

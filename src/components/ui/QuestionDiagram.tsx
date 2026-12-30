@@ -128,11 +128,37 @@ export const SAWTOOTH_WAVEFORM_SVG = `<svg width="420" height="220" viewBox="0 0
 </svg>`;
 
 interface QuestionDiagramProps {
+  figure?: import('../../types/paper').SubQuestion['figure'];
   images?: string[];
   questionText?: string;
 }
 
-export const QuestionDiagram: React.FC<QuestionDiagramProps> = ({ images, questionText = '' }) => {
+export const QuestionDiagram: React.FC<QuestionDiagramProps> = ({ images, figure, questionText = '' }) => {
+  if (figure) {
+    const { kind, description, source } = figure;
+    const path = images?.[0];
+    const url = path && /^img\/papers\/\d{6}_\d{4}_\d+[a-z]\.(png|svg)$/.test(path)
+      ? import.meta.env.BASE_URL + path : undefined;
+    return (
+      <figure className="my-3 space-y-2 text-xs leading-relaxed text-slate-600 dark:text-slate-300">
+        {url && (
+          <a className="block w-fit max-w-full" href={url} target="_blank" rel="noopener noreferrer"
+            title="Open full-size diagram">
+            <img src={url} alt={description} loading="lazy"
+              className="max-w-full max-h-96 rounded-lg bg-white object-contain p-2" />
+          </a>
+        )}
+        <figcaption>
+          {kind === 'partial' && <strong>Partial reconstruction · The supply voltage is missing from the transcript. </strong>}
+          {kind === 'missing' && <span>{description} </span>}
+          <a href={source} target="_blank" rel="noopener noreferrer"
+            className="text-indigo-700 dark:text-indigo-300 underline underline-offset-2">
+            {kind === 'scan' ? 'View exam scan · page 2' : 'View question transcript'}
+          </a>
+        </figcaption>
+      </figure>
+    );
+  }
   if (!images || images.length === 0) return null;
 
   if (images.every(path => /^img\/beuconnect\/[\w-]+\.(?:png|jpe?g)$/i.test(path))) {

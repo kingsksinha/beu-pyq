@@ -219,7 +219,7 @@ const SubQuestionRow: React.FC<SubQuestionRowProps> = ({
 
       {/* Diagrams / Images if any */}
       <div className="pl-5 sm:pl-6 pt-1">
-        <QuestionDiagram images={sub.images} questionText={sub.text} />
+        <QuestionDiagram figure={sub.figure} images={sub.images} questionText={sub.text} />
       </div>
 
       {/* MCQs Option List */}

@@ -219,9 +219,17 @@
         {
           "id": "sem3_dome_2025_102601_q4_s2",
           "subNumber": "b",
-          "text": "A bolted joint is shown in the figure below. Calculate the maximum shear stress in the bolts at A and B.\n[Figure unavailable from BEU Connect: ME_102601_2025_4B.jpeg]",
+          "text": "A bolted joint is shown in the figure below. Calculate the maximum shear stress in the bolts at A and B.",
           "freq": 1,
-          "stars": ""
+          "stars": "",
+          "images": [
+            "img/papers/102601_2025_4b.png"
+          ],
+          "figure": {
+            "kind": "scan",
+            "description": "Bolts A, B and C are spaced 40 mm apart vertically. The 10 kN load acts downwards 150 mm from the bolt line.",
+            "source": "https://www.akubihar.com/papers/btech-6-sem-design-of-machine-elements-102601-2025.pdf#page=2"
+          }
         }
       ]
     },
