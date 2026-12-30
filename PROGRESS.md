@@ -11,13 +11,13 @@ Run `npm test` (or `node scripts/audit_answers.mjs`) to reproduce:
 | Examination papers | 508 | 508 | 0 |
 | Subjects | 125 | 125 | 0 |
 | Total subquestions | 12,738 | 12,738 | 0 |
-| Total `src/data/solutions.json` entries | **1,138** | 1,138 | 0 |
-| Referenced MCQ answers | **514** | 512 | +2 |
+| Total `src/data/solutions.json` entries | **1,192** | 1,138 | +54 |
+| Referenced MCQ answers | **561** | 514 | +47 |
 | Referenced written answers | **585** | 585 | 0 |
-| Referenced but ungraded MCQs | **39** | 41 | -2 |
+| Referenced but ungraded MCQs | **46** | 39 | +7 |
 | Unverified study notes | **0** | 0 | 0 |
 | Missing question statements | 110 | 110 | 0 |
-| Missing solutions | 11,490 | 11,490 | 0 |
+| Missing solutions | **11,436** | 11,490 | -54 |
 
 Note: Solutions are academically referenced study solutions, not official BEU answer keys.
 
@@ -60,13 +60,18 @@ Downloaded and visually read 7 original PDFs from `Beuconnect/beu-pyq-pdfs` (`10
 - `sem3_lint_2025_104504_q1_s5`: `["2.5V", "5V", "6V", "7.5V"]`
 - `sem3_adcom_2024_110501_q1_s4`: `["1", "5", "2", "0.2"]`
 
+### Batch 7 (current) — 54 EGD & Math-2 MCQs (Phase 1)
+- **Engineering Graphics & Design (`egd`)**: Completed all **24/24** remaining MCQs (21 graded, 3 ungraded: `2025_15_q7_s1` descriptive toolbar question extracted as options, `2024_25_q1_s5` trace of a plane is a straight line not listed, `2024_25_q1_s6` inclined lettering says "left" instead of "right").
+- **Engineering Mathematics-2 (`math2`)**: Completed all **30/30** remaining MCQs across `2025_21`, `2021_64`, and `2026_100202` (26 graded, 4 ungraded: `2021_64_q1_s6` PDE type depends on sign of `x`, `2021_64_q1_s7` singular boundary condition `u(0,y)`, `2021_64_q1_s9` pole `z=-1` lies on `|z|=1`, `2021_64_q1_s10` erroneous leading `Δ` in all options).
+- All 33 Wikipedia/OpenStax URLs verified HTTP 200 before writing.
+
 ## Unresolved Diagram & Stem Issues
 - **Missing `100212` (BEE 2026) diagrams**: `Q2(a)` partial (supply voltage missing), `Q4(a)` missing, `Q5(b)` missing, `Q7(b)` missing. No alternate source found online; no values fabricated.
 - **Legacy diagram references**: **361** total `images` references across all 508 papers; **305** missing local files under `public/` (mostly `img/beu/diagram/...`).
 - **Missing question statements**: **110** empty-text rows, mostly `q9_s1` / `q8_s1` short-note extractor artifacts.
 
 ## Recommended Next Steps
-1. Complete remaining First-Year MCQs (`egd`, `math2`, `che`, `eme`, `wp`, `eng`).
+1. Complete remaining First-Year MCQs (`che` 43, `eme` 45, `wp` 73, `eng` 86).
 2. Audit/clean/restore the 110 empty `q9_s1`/`q8_s1` short-note stems.
 3. Continue recovering or annotating the 305 missing legacy diagram files under `public/img/beu/diagram/`.
 4. Move into remaining written/numerical first-year questions and then 2nd–4th year MCQs.

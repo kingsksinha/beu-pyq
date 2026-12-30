@@ -12930,5 +12930,808 @@
       "label": "Wikipedia · MOSFET",
       "url": "https://en.wikipedia.org/wiki/MOSFET"
     }
+  },
+  "sem1_egd_2025_15_q7_s1": {
+    "text": "Discuss the purpose and functions of the following toolbars in CAD software and give examples of common tools.",
+    "options": [
+      "Standard Toolbar",
+      "Object Properties Toolbar",
+      "Draw Toolbar",
+      "Dimension Toolbar"
+    ],
+    "body": "This is a **descriptive question** whose four sub-topics were extracted as options (not a single-choice MCQ). Summary: **Standard Toolbar** (file operations: New, Open, Save, Print, Undo/Redo, Zoom/Pan), **Object Properties Toolbar** (Layer, Color, Linetype, Lineweight), **Draw Toolbar** (creating geometry: Line, Circle, Arc, Polyline, Rectangle, Hatch), and **Dimension Toolbar** (Linear, Aligned, Angular, Radius, Diameter annotations). Left ungraded.",
+    "citation": {
+      "label": "Wikipedia · AutoCAD",
+      "url": "https://en.wikipedia.org/wiki/AutoCAD"
+    }
+  },
+  "sem1_egd_2024_25_q1_s1": {
+    "text": "What is the most important part of a print?",
+    "options": [
+      "Title Block",
+      "Zones",
+      "Drawing",
+      "Notes"
+    ],
+    "index": 2,
+    "body": "Although the title block conveys essential metadata, the **drawing** itself is the most important part of an engineering print because it defines the geometry, dimensions, and manufacturing specifications.",
+    "citation": {
+      "label": "Wikipedia · Technical drawing",
+      "url": "https://en.wikipedia.org/wiki/Technical_drawing"
+    }
+  },
+  "sem1_egd_2024_25_q1_s2": {
+    "text": "Which set of lead grades has a grade out of sequence?",
+    "options": [
+      "H, HB, B, 3B",
+      "7B, H, F, 3H",
+      "6B, B, H, 4H",
+      "9H, HB, B, 2B"
+    ],
+    "index": 1,
+    "body": "On the graphite pencil grading scale from softest (darkest) to hardest (lightest): `9B ... B, HB, F, H, 2H, 3H ... 9H`. In **`7B, H, F, 3H`**, `H` appears before `F` (out of sequence; `F` lies between `HB` and `H`).",
+    "citation": {
+      "label": "Wikipedia · Pencil (lead grades)",
+      "url": "https://en.wikipedia.org/wiki/Pencil"
+    }
+  },
+  "sem1_egd_2024_25_q1_s5": {
+    "text": "The trace of a hexagonal plane may be",
+    "options": [
+      "A square",
+      "A hexagon",
+      "A point",
+      "An equilateral triangle"
+    ],
+    "body": "The trace of **any plane** (including a hexagonal plane) on a principal reference plane (HP or VP) is always a **straight line**, not a square, hexagon, point, or equilateral triangle. Because the correct answer is not listed, this item is left ungraded.",
+    "citation": {
+      "label": "Wikipedia · Orthographic projection",
+      "url": "https://en.wikipedia.org/wiki/Orthographic_projection"
+    }
+  },
+  "sem1_egd_2024_25_q1_s6": {
+    "text": "In inclined lettering, the stem is inclined to the left at",
+    "options": [
+      "15°",
+      "45°",
+      "35°",
+      "75°"
+    ],
+    "body": "Under BIS/ISO standards for single-stroke inclined lettering, strokes are inclined to the **right** at **$75^\\circ$ to the horizontal** ($15^\\circ$ from vertical). Because the stem prints *“inclined to the left”*, this item is left ungraded.",
+    "citation": {
+      "label": "Wikipedia · Technical drawing",
+      "url": "https://en.wikipedia.org/wiki/Technical_drawing"
+    }
+  },
+  "sem1_egd_2022_71_q1_s9": {
+    "text": "Which of the following is DRAW command?",
+    "options": [
+      "Line",
+      "P line",
+      "Polygon",
+      "All of the above"
+    ],
+    "index": 3,
+    "body": "In AutoCAD, `LINE`, `PLINE` (polyline), and `POLYGON` are all `DRAW` commands; hence **All of the above**.",
+    "citation": {
+      "label": "Wikipedia · AutoCAD",
+      "url": "https://en.wikipedia.org/wiki/AutoCAD"
+    }
+  },
+  "sem1_egd_2022_72_q1_s4": {
+    "text": "The straight line of projection will make an angle with xy line to the angle of plane with the other principal plane.",
+    "options": [
+      "Perpendicular",
+      "Equal",
+      "Right angle",
+      "Zero"
+    ],
+    "index": 1,
+    "body": "In orthographic projection, when a plane is perpendicular to one principal plane and inclined to the other, its line view (trace) makes an **equal** angle with the `xy` reference line as the plane makes with the other principal plane.",
+    "citation": {
+      "label": "Wikipedia · Orthographic projection",
+      "url": "https://en.wikipedia.org/wiki/Orthographic_projection"
+    }
+  },
+  "sem1_egd_2022_72_q1_s7": {
+    "text": "What types of sketch are typically used in the refinement stage of the design process?",
+    "options": [
+      "Isometric",
+      "Document",
+      "Oblique",
+      "Ideation"
+    ],
+    "index": 1,
+    "body": "In the engineering design process, **document** sketches/drawings (formalized, dimensioned orthographic/working drawings) are used during refinement/documentation, whereas ideation sketches are early rough concepts.",
+    "citation": {
+      "label": "Wikipedia · Technical drawing",
+      "url": "https://en.wikipedia.org/wiki/Technical_drawing"
+    }
+  },
+  "sem1_egd_2022_72_q1_s10": {
+    "text": "Which of the following is not a property of an object?",
+    "options": [
+      "Line weight",
+      "Measure",
+      "Hyperlink",
+      "Elevation"
+    ],
+    "index": 1,
+    "body": "In AutoCAD’s Properties palette, `Lineweight`, `Hyperlink`, and `Elevation` are object properties, whereas **`Measure`** is a command/utility rather than a stored object property.",
+    "citation": {
+      "label": "Wikipedia · AutoCAD",
+      "url": "https://en.wikipedia.org/wiki/AutoCAD"
+    }
+  },
+  "sem1_egd_2021_73_q1_s5": {
+    "text": "When the section plane is parallel to the HP, the true shape of the section will be seen in",
+    "options": [
+      "top view",
+      "sectional top view",
+      "front view",
+      "sectional front view"
+    ],
+    "index": 1,
+    "body": "When a section plane is parallel to the horizontal plane (HP), the true shape and size of the cut section appear in the **sectional top view** (plan).",
+    "citation": {
+      "label": "Wikipedia · Cross section (geometry)",
+      "url": "https://en.wikipedia.org/wiki/Cross_section_(geometry)"
+    }
+  },
+  "sem1_egd_2021_73_q1_s7": {
+    "text": "A digitizer falls under which category?",
+    "options": [
+      "Input device",
+      "Output device",
+      "Printing device",
+      "None of the above"
+    ],
+    "index": 0,
+    "body": "A digitizer (graphics tablet) converts hand-drawn coordinates into digital input for a CAD system; it is an **input device**.",
+    "citation": {
+      "label": "Wikipedia · Graphics tablet (digitizer)",
+      "url": "https://en.wikipedia.org/wiki/Graphics_tablet"
+    }
+  },
+  "sem1_egd_2021_73_q1_s8": {
+    "text": "Which of the following is DRAW command?",
+    "options": [
+      "Line",
+      "Plane",
+      "Polygon",
+      "All of the above"
+    ],
+    "index": 3,
+    "body": "In CAD, `Line`, `Polyline` (printed here as *Plane*), and `Polygon` are drawing commands; hence **All of the above** (standard key matches `2022_71_q1_s9`).",
+    "citation": {
+      "label": "Wikipedia · AutoCAD",
+      "url": "https://en.wikipedia.org/wiki/AutoCAD"
+    }
+  },
+  "sem1_egd_2019_75_q1_s8": {
+    "text": "Symbol used showing the diameter in dimensioning is",
+    "options": [
+      "\\( \\phi \\)",
+      "\\( \\rho \\)",
+      "\\( \\theta \\)",
+      "None of the above"
+    ],
+    "index": 0,
+    "body": "Under ISO/BIS dimensioning standards, the symbol **$\\phi$ (Ø)** denotes **diameter**.",
+    "citation": {
+      "label": "Wikipedia · Engineering drawing symbols",
+      "url": "https://en.wikipedia.org/wiki/Engineering_drawing_abbreviations_and_symbols"
+    }
+  },
+  "sem1_egd_2019_75_q1_s9": {
+    "text": "The locus of a point maintaining a constant radial distance from a fixed arc is",
+    "options": [
+      "a parabola",
+      "an ellipse",
+      "a concentric arc",
+      "a circle"
+    ],
+    "index": 2,
+    "body": "The locus of points maintaining a constant radial distance from a fixed circular arc is a **concentric arc** (sharing the same center).",
+    "citation": {
+      "label": "Wikipedia · Conic section",
+      "url": "https://en.wikipedia.org/wiki/Conic_section"
+    }
+  },
+  "sem1_egd_2026_100217_q1_s1": {
+    "text": "The size 420 mm× 594 mm of drawing sheet recommended by the bureau of Indian Standard is for",
+    "options": [
+      "A1",
+      "A3",
+      "A2",
+      "A0"
+    ],
+    "index": 2,
+    "body": "Per ISO 216 / BIS SP 46, drawing sheet size **$420\\text{ mm} \\times 594\\text{ mm}$** is **A2** (`A0 = 841×1189`, `A1 = 594×841`, `A2 = 420×594`, `A3 = 297×420`).",
+    "citation": {
+      "label": "Wikipedia · ISO 216",
+      "url": "https://en.wikipedia.org/wiki/ISO_216"
+    }
+  },
+  "sem1_egd_2026_100217_q1_s2": {
+    "text": "If the distance of moving point from the focus is 8 mm and the distance of moving\npoint from directrix is 2 mm then what is name of conic section?",
+    "options": [
+      "Ellipse",
+      "Hyperbola",
+      "Parabola",
+      "circle"
+    ],
+    "index": 1,
+    "body": "Eccentricity is $e = \\frac{\\text{distance from focus}}{\\text{distance from directrix}} = \\frac{8}{2} = 4 > 1$. A conic section with $e > 1$ is a **hyperbola**.",
+    "citation": {
+      "label": "Wikipedia · Conic section",
+      "url": "https://en.wikipedia.org/wiki/Conic_section"
+    }
+  },
+  "sem1_egd_2026_100217_q1_s3": {
+    "text": "When the front view of line having length equal than the original length then which\nof the following is correct",
+    "options": [
+      "Line is inclined to H.P. and Parallel to V.P.",
+      "Line is parallel to H.P. and inclined to V.P.",
+      "Line is inclined to V.P. and parallel to HP",
+      "Line is inclined to both H.P. and V.P."
+    ],
+    "index": 0,
+    "body": "A line shows its **true length in the front view (VP)** when it is **parallel to the VP** (and either inclined or parallel to the HP).",
+    "citation": {
+      "label": "Wikipedia · Orthographic projection",
+      "url": "https://en.wikipedia.org/wiki/Orthographic_projection"
+    }
+  },
+  "sem1_egd_2026_100217_q1_s4": {
+    "text": "If a point is kept below the H.P. its front view will be",
+    "options": [
+      "above the XY line",
+      "on the XY line",
+      "below the XY line",
+      "None of these"
+    ],
+    "index": 2,
+    "body": "A point located **below the HP** always projects its **front view below the XY reference line** (3rd or 4th quadrant).",
+    "citation": {
+      "label": "Wikipedia · Orthographic projection",
+      "url": "https://en.wikipedia.org/wiki/Orthographic_projection"
+    }
+  },
+  "sem1_egd_2026_100217_q1_s5": {
+    "text": "A square plane is inclined to H.P. and perpendicular to V.P. its elevation appear as",
+    "options": [
+      "rhombus",
+      "straight line",
+      "square",
+      "rectangle"
+    ],
+    "index": 1,
+    "body": "Because the square plane is **perpendicular to the VP**, its front view (elevation) projects as a **straight line** inclined to XY.",
+    "citation": {
+      "label": "Wikipedia · Orthographic projection",
+      "url": "https://en.wikipedia.org/wiki/Orthographic_projection"
+    }
+  },
+  "sem1_egd_2026_100217_q1_s6": {
+    "text": "In orthographic projection, visual rays or line of sight for a given view ......... are\nto each other",
+    "options": [
+      "perpendicular",
+      "normal",
+      "parallel",
+      "oblique"
+    ],
+    "index": 2,
+    "body": "In orthographic projection, all visual rays (projectors) for a given view are **parallel** to each other and perpendicular to the projection plane.",
+    "citation": {
+      "label": "Wikipedia · Orthographic projection",
+      "url": "https://en.wikipedia.org/wiki/Orthographic_projection"
+    }
+  },
+  "sem1_egd_2026_100217_q1_s7": {
+    "text": "Which of the following solids is not a polyhedron",
+    "options": [
+      "cylinder",
+      "prism",
+      "cube",
+      "pyramid"
+    ],
+    "index": 0,
+    "body": "A polyhedron is bounded solely by flat polygonal faces (prism, cube, pyramid). A **cylinder** has a curved lateral surface and is therefore **not** a polyhedron.",
+    "citation": {
+      "label": "Wikipedia · Polyhedron",
+      "url": "https://en.wikipedia.org/wiki/Polyhedron"
+    }
+  },
+  "sem1_egd_2026_100217_q1_s8": {
+    "text": "If an isometric drawing is made use of isometric scale then the drawing are called",
+    "options": [
+      "orthographic view",
+      "isometric view",
+      "isometric perception",
+      "isometric projection"
+    ],
+    "index": 3,
+    "body": "An isometric drawing constructed using the **isometric scale** ($\\approx 0.816$ foreshortening) is called an **isometric projection** (using true scale gives an *isometric view*).",
+    "citation": {
+      "label": "Wikipedia · Isometric projection",
+      "url": "https://en.wikipedia.org/wiki/Isometric_projection"
+    }
+  },
+  "sem1_egd_2026_100217_q1_s9": {
+    "text": "When the section plane is parallel to the H.P., the true shape of the section will be\nseen in",
+    "options": [
+      "sectional front view",
+      "side view",
+      "sectional top view",
+      "isometric view"
+    ],
+    "index": 2,
+    "body": "When a cutting/section plane is parallel to the HP, the true shape of the section is projected in the **sectional top view**.",
+    "citation": {
+      "label": "Wikipedia · Cross section (geometry)",
+      "url": "https://en.wikipedia.org/wiki/Cross_section_(geometry)"
+    }
+  },
+  "sem1_egd_2026_100217_q1_s10": {
+    "text": "TTT command is used for drawing",
+    "options": [
+      "line",
+      "square",
+      "ellipse",
+      "circle"
+    ],
+    "index": 3,
+    "body": "In AutoCAD, `TTT` (**Tan-Tan-Tan**) is an option of the `CIRCLE` command that draws a **circle** tangent to three selected objects.",
+    "citation": {
+      "label": "Wikipedia · AutoCAD",
+      "url": "https://en.wikipedia.org/wiki/AutoCAD"
+    }
+  },
+  "sem1_math2_2025_21_q1_s1": {
+    "text": "For the differential equation, \\( (x-1) \\frac{d^2y}{dx^2} + \\cot(\\pi x) \\frac{dy}{dx} + ( cosec^2 \\pi x)y = 0 \\) which of the following statement is true?",
+    "options": [
+      "0 is regular and 1 is irregular",
+      "0 is irregular and 1 is regular",
+      "Both 0 and 1 are regular",
+      "Both 0 and 1 are irregular"
+    ],
+    "index": 0,
+    "body": "Dividing by $(x-1)$ gives $P(x) = \\frac{\\cot(\\pi x)}{x-1}$ and $Q(x) = \\frac{\\csc^2(\\pi x)}{x-1}$. At $x=0$: $xP(x) \\to -1/\\pi$ and $x^2Q(x) \\to -1/\\pi^2$ (both analytic → **$0$ is regular**). At $x=1$: $(x-1)P(x)=\\cot(\\pi x)$ has a simple pole (not analytic → **$1$ is irregular**).",
+    "citation": {
+      "label": "Wikipedia · Regular singular point",
+      "url": "https://en.wikipedia.org/wiki/Regular_singular_point"
+    }
+  },
+  "sem1_math2_2025_21_q1_s2": {
+    "text": "Let \\( P_n(x) \\) be the Legendre polynomial of degree \\( n \\ge 0 \\). Then \\( \\int_{-1}^{1} P_n(x) dx = 2 \\) if n is",
+    "options": [
+      "0",
+      "1",
+      "2",
+      "None of these"
+    ],
+    "index": 0,
+    "body": "By orthogonality of Legendre polynomials with $P_0(x) = 1$: $\\int_{-1}^1 P_n(x)\\,dx = 0$ for all $n \\ge 1$, and $\\int_{-1}^1 P_0(x)\\,dx = \\int_{-1}^1 1\\,dx = 2$ for **$n = 0$**.",
+    "citation": {
+      "label": "Wikipedia · Legendre polynomials",
+      "url": "https://en.wikipedia.org/wiki/Legendre_polynomials"
+    }
+  },
+  "sem1_math2_2025_21_q1_s3": {
+    "text": "\\( \\int_{0}^{\\pi/2} \\sqrt{\\pi x} J_{1/2}(2x) dx = k \\) then k is",
+    "options": [
+      "0",
+      "1",
+      "2",
+      "\\( \\sqrt{\\pi} \\)"
+    ],
+    "index": 1,
+    "body": "Using $J_{1/2}(z) = \\sqrt{\\frac{2}{\\pi z}}\\sin z$, we get $\\sqrt{\\pi x}\\,J_{1/2}(2x) = \\sin(2x)$. Therefore $\\int_0^{\\pi/2}\\sin(2x)\\,dx = \\left[-\\frac{\\cos(2x)}{2}\\right]_0^{\\pi/2} = \\mathbf{1}$.",
+    "citation": {
+      "label": "Wikipedia · Bessel function",
+      "url": "https://en.wikipedia.org/wiki/Bessel_function"
+    }
+  },
+  "sem1_math2_2025_21_q1_s4": {
+    "text": "The solution of \\( p+q=z \\) is",
+    "options": [
+      "\\( f(xy, y \\log z) = 0 \\)",
+      "\\( f(x+y, y+\\log z) = 0 \\)",
+      "\\( f(x-y, y-\\log z) = 0 \\)",
+      "\\( f(x/y, y/\\log z) = 0 \\)"
+    ],
+    "index": 2,
+    "body": "For Lagrange’s PDE $p + q = z$, the auxiliary equations are $\\frac{dx}{1} = \\frac{dy}{1} = \\frac{dz}{z}$. Integrating yields $x - y = c_1$ and $y - \\log z = c_2$, giving **$f(x - y, y - \\log z) = 0$**.",
+    "citation": {
+      "label": "Wikipedia · Method of characteristics",
+      "url": "https://en.wikipedia.org/wiki/Method_of_characteristics"
+    }
+  },
+  "sem1_math2_2025_21_q1_s5": {
+    "text": "The complementary function of \\( \\frac{\\partial^2 z}{\\partial x^2} - 4 \\frac{\\partial^2 z}{\\partial x \\partial y} + 4 \\frac{\\partial^2 z}{\\partial y^2} = x+y \\) is",
+    "options": [
+      "\\( f(y+2x) + xg(y+2x) \\)",
+      "\\( f(y-2x) + xg(y-2x) \\)",
+      "\\( x f(y+2x) + y g(y+2x) \\)",
+      "\\( x f(y+2x) - y g(y+2x) \\)"
+    ],
+    "index": 0,
+    "body": "The operator factors as $(D - 2D')^2 z = x + y$. The auxiliary equation $(m - 2)^2 = 0$ has repeated root $m = 2, 2$, so the complementary function is **$f(y + 2x) + x\\,g(y + 2x)$**.",
+    "citation": {
+      "label": "Wikipedia · Partial differential equation",
+      "url": "https://en.wikipedia.org/wiki/Partial_differential_equation"
+    }
+  },
+  "sem1_math2_2025_21_q1_s6": {
+    "text": "The transformation \\( w = \\sin z \\) is conformal",
+    "options": [
+      "at all points",
+      "at all points except \\( z = n\\pi + \\frac{\\pi}{2} \\), \\( n=0, \\pm 1, \\pm 2, \\dots \\)",
+      "at all points except \\( z = n\\pi + \\frac{\\pi}{2} \\), \\( n=0, 1, 2, \\dots \\)",
+      "at all points except \\( z = n\\pi + \\frac{\\pi}{2} \\), \\( n=1, 2, 3, \\dots \\)"
+    ],
+    "index": 1,
+    "body": "A holomorphic mapping $w = f(z)$ is conformal wherever $f'(z) \\ne 0$. For $w = \\sin z$, $w'(z) = \\cos z = 0$ at $z = n\\pi + \\frac{\\pi}{2}$ for all integers **$n = 0, \\pm 1, \\pm 2, \\dots$**.",
+    "citation": {
+      "label": "Wikipedia · Conformal map",
+      "url": "https://en.wikipedia.org/wiki/Conformal_map"
+    }
+  },
+  "sem1_math2_2025_21_q1_s7": {
+    "text": "The value of \\( \\int_C \\frac{3z^2 + 7z + 1}{z-4} dz \\), where C is \\( 9x^2 + 4y^2 = 36 \\) is",
+    "options": [
+      "\\( 2\\pi i \\)",
+      "0",
+      "\\( 3\\pi i \\)",
+      "\\( 4\\pi i \\)"
+    ],
+    "index": 1,
+    "body": "The ellipse $C: 9x^2 + 4y^2 = 36$ is $\\frac{x^2}{4} + \\frac{y^2}{9} = 1$, so it extends to $x = \\pm 2$. The pole $z = 4$ lies **outside** $C$, so the integrand is analytic inside and on $C$. By Cauchy’s Integral Theorem, the integral is **$0$**.",
+    "citation": {
+      "label": "Wikipedia · Cauchy's integral theorem",
+      "url": "https://en.wikipedia.org/wiki/Cauchy%27s_integral_theorem"
+    }
+  },
+  "sem1_math2_2025_21_q1_s8": {
+    "text": "Newton's iterative formula to find the value of \\( \\sqrt{N} \\) is",
+    "options": [
+      "\\( x_{n+1} = \\frac{1}{2} (x_n - N/x_n) \\)",
+      "\\( x_{n+1} = \\frac{1}{2} (x_n - Nx_n) \\)",
+      "\\( x_{n+1} = \\frac{1}{2} (x_n + N/x_n) \\)",
+      "\\( x_{n+1} = \\frac{1}{2} (x_n + Nx_n) \\)"
+    ],
+    "index": 2,
+    "body": "Applying Newton’s method to $f(x) = x^2 - N$ gives $x_{n+1} = x_n - \\frac{x_n^2 - N}{2x_n} = \\mathbf{\\frac{1}{2}\\left(x_n + \\frac{N}{x_n}\\right)}$.",
+    "citation": {
+      "label": "Wikipedia · Newton's method",
+      "url": "https://en.wikipedia.org/wiki/Newton%27s_method"
+    }
+  },
+  "sem1_math2_2025_21_q1_s9": {
+    "text": "While applying Simpson's 3/8 rule the number of sub intervals should be",
+    "options": [
+      "Odd",
+      "8",
+      "Even",
+      "Multiple of 3"
+    ],
+    "index": 3,
+    "body": "Simpson’s $3/8$ rule fits cubic polynomials over groups of $3$ consecutive subintervals; therefore the total number of subintervals must be a **multiple of 3**.",
+    "citation": {
+      "label": "Wikipedia · Simpson's rule",
+      "url": "https://en.wikipedia.org/wiki/Simpson%27s_rule"
+    }
+  },
+  "sem1_math2_2025_21_q1_s10": {
+    "text": "In the geometrical meaning of Euler's algorithm, the curve is approximated as a",
+    "options": [
+      "Straight line",
+      "Circle",
+      "Parabola",
+      "Ellipse"
+    ],
+    "index": 0,
+    "body": "Euler’s method takes local tangent steps $y_{n+1} = y_n + h f(x_n, y_n)$, approximating the solution curve locally by a **straight line** segment.",
+    "citation": {
+      "label": "Wikipedia · Euler method",
+      "url": "https://en.wikipedia.org/wiki/Euler_method"
+    }
+  },
+  "sem1_math2_2021_64_q1_s1": {
+    "text": "Integrating factor of the differential equation \\( dy = (e^{x-y})(e^x - e^y) dx \\) is",
+    "options": [
+      "\\( e^{e^x} \\)",
+      "\\( e \\)",
+      "\\( e^x \\)",
+      "\\( e^{2x} \\)"
+    ],
+    "index": 0,
+    "body": "Multiplying $dy = e^{x-y}(e^x - e^y)\\,dx$ by $e^y$ yields $e^y\\frac{dy}{dx} + e^x e^y = e^{2x}$. Substituting $v = e^y$ gives the linear ODE $\\frac{dv}{dx} + e^x v = e^{2x}$, whose integrating factor is $e^{\\int e^x dx} = \\mathbf{e^{e^x}}$.",
+    "citation": {
+      "label": "Wikipedia · Integrating factor",
+      "url": "https://en.wikipedia.org/wiki/Integrating_factor"
+    }
+  },
+  "sem1_math2_2021_64_q1_s2": {
+    "text": "The particular integral (PI) of the differential equation \\( \\frac{d^2 y}{dx^2} + 4y = \\cos 2x \\) is",
+    "options": [
+      "\\( \\frac{\\sin 2x}{2} \\)",
+      "\\( \\frac{x \\sin 2x}{2} \\)",
+      "\\( \\frac{x \\sin 2x}{4} \\)",
+      "\\( \\frac{x \\cos 2x}{2} \\)"
+    ],
+    "index": 2,
+    "body": "In $(D^2 + 4)y = \\cos 2x$, replacing $D^2$ with $-4$ gives zero (resonance). Using the resonance rule: $\\text{PI} = \\frac{x}{2D}\\cos 2x = \\frac{x\\sin 2x}{4}$.",
+    "citation": {
+      "label": "Wikipedia · Method of undetermined coefficients",
+      "url": "https://en.wikipedia.org/wiki/Method_of_undetermined_coefficients"
+    }
+  },
+  "sem1_math2_2021_64_q1_s3": {
+    "text": "The differential equation whose auxiliary equation has the roots 0, -1, -1 is",
+    "options": [
+      "\\( \\frac{d^3 y}{dx^3} - 2\\frac{d^2 y}{dx^2} + \\frac{dy}{dx} = 0 \\)",
+      "\\( \\frac{d^3 y}{dx^3} + 2\\frac{d^2 y}{dx^2} + \\frac{dy}{dx} = 0 \\)",
+      "\\( \\frac{d^2 y}{dx^2} + 2\\frac{dy}{dx} + y = 0 \\)",
+      "\\( \\frac{d^3 y}{dx^3} + 2\\frac{d^2 y}{dx^2} + y = 0 \\)"
+    ],
+    "index": 1,
+    "body": "Roots $0, -1, -1$ correspond to $D(D + 1)^2 y = (D^3 + 2D^2 + D)y = 0$, i.e. **$\\frac{d^3y}{dx^3} + 2\\frac{d^2y}{dx^2} + \\frac{dy}{dx} = 0$**.",
+    "citation": {
+      "label": "Wikipedia · Method of undetermined coefficients",
+      "url": "https://en.wikipedia.org/wiki/Method_of_undetermined_coefficients"
+    }
+  },
+  "sem1_math2_2021_64_q1_s4": {
+    "text": "If \\( J_0(x) \\) and \\( J_1(x) \\) are Bessel functions, then \\( J_1'(x) \\) is given by",
+    "options": [
+      "\\( -J_0(x) \\)",
+      "\\( J_0(x) - \\frac{1}{x} J_1(x) \\)",
+      "\\( J_0(x) + \\frac{1}{x} J_1(x) \\)",
+      "\\( J_0(x) \\)"
+    ],
+    "index": 1,
+    "body": "From the Bessel recurrence $\\frac{d}{dx}[x J_1(x)] = x J_0(x)$, expanding the left side gives $J_1(x) + x J_1'(x) = x J_0(x) \\implies J_1'(x) = \\mathbf{J_0(x) - \\frac{1}{x}J_1(x)}$.",
+    "citation": {
+      "label": "Wikipedia · Bessel function",
+      "url": "https://en.wikipedia.org/wiki/Bessel_function"
+    }
+  },
+  "sem1_math2_2021_64_q1_s5": {
+    "text": "The complete solution of the partial differential equation \\( p^2 + q^2 = 2 \\) is",
+    "options": [
+      "\\( z = ax + \\sqrt{2 - a^2} y + c \\)",
+      "\\( z = ax - \\sqrt{2 - a^2} y + c \\)",
+      "Either (i) or (ii) true",
+      "(i) and (ii) both true"
+    ],
+    "index": 3,
+    "body": "Setting $p = a$ in $p^2 + q^2 = 2$ gives $q = \\pm\\sqrt{2 - a^2}$. Integrating $dz = p\\,dx + q\\,dy$ yields both $z = ax + \\sqrt{2 - a^2}\\,y + c$ and $z = ax - \\sqrt{2 - a^2}\\,y + c$ as complete integrals (**both (i) and (ii) are true**).",
+    "citation": {
+      "label": "Wikipedia · Partial differential equation",
+      "url": "https://en.wikipedia.org/wiki/Partial_differential_equation"
+    }
+  },
+  "sem1_math2_2021_64_q1_s6": {
+    "text": "The partial differential equation \\( 5 \\frac{\\partial^2 z}{\\partial x^2} - 5 \\left( \\frac{\\partial z}{\\partial x} \\right)^2 + 6 \\frac{\\partial^2 z}{\\partial y^2} x = xy \\) is classified as",
+    "options": [
+      "parabolic",
+      "hyperbolic",
+      "elliptic",
+      "None of the above"
+    ],
+    "body": "The second-order coefficients are $A = 5$, $B = 0$, $C = 6x$. The discriminant is $B^2 - 4AC = -120x$, which is negative (elliptic) for $x > 0$, positive (hyperbolic) for $x < 0$, and zero (parabolic) for $x = 0$. Because the sign of $x$ is not specified, this item is left ungraded.",
+    "citation": {
+      "label": "Wikipedia · Partial differential equation",
+      "url": "https://en.wikipedia.org/wiki/Partial_differential_equation"
+    }
+  },
+  "sem1_math2_2021_64_q1_s7": {
+    "text": "The solution of the partial differential equation \\( x^3 \\frac{\\partial u}{\\partial x} + y^2 \\frac{\\partial u}{\\partial y} = 0 \\) if \\( u(0, y) = 10 e^{5/y} \\) using method of separation of variable is",
+    "options": [
+      "\\( 10 e^{5/2x^2} e^{5/y} \\)",
+      "\\( 10 e^{-5/2y^2} e^{5/x} \\)",
+      "\\( 10 e^{-5/2y^2} e^{-5/x} \\)",
+      "\\( 10 e^{-5/2x^2} e^{5/y} \\)"
+    ],
+    "body": "Separation of variables gives $u(x, y) = c\\,e^{-k/(2x^2)} e^{k/y}$. However, the printed condition $u(0, y) = 10e^{5/y}$ is singular at $x = 0$ (likely a typo for $u(\\infty, y) = 10e^{5/y}$, which yields $10e^{-5/(2x^2)} e^{5/y}$, option d). Left ungraded due to the boundary-condition typo.",
+    "citation": {
+      "label": "Wikipedia · Partial differential equation",
+      "url": "https://en.wikipedia.org/wiki/Partial_differential_equation"
+    }
+  },
+  "sem1_math2_2021_64_q1_s8": {
+    "text": "If \\( f(z) = u(x, y) + iv(x, y) \\) is an analytic function, then \\( f'(z) = \\)",
+    "options": [
+      "\\( \\frac{\\partial u}{\\partial x} - i \\frac{\\partial v}{\\partial x} \\)",
+      "\\( \\frac{\\partial u}{\\partial x} - i \\frac{\\partial u}{\\partial y} \\)",
+      "\\( \\frac{\\partial v}{\\partial y} - i \\frac{\\partial v}{\\partial x} \\)",
+      "\\( \\frac{\\partial u}{\\partial x} + i \\frac{\\partial u}{\\partial y} \\)"
+    ],
+    "index": 1,
+    "body": "For an analytic function $f(z) = u + iv$, $f'(z) = u_x + i v_x$. By the Cauchy–Riemann equation $v_x = -u_y$, this becomes **$f'(z) = \\frac{\\partial u}{\\partial x} - i\\frac{\\partial u}{\\partial y}$**.",
+    "citation": {
+      "label": "Wikipedia · Cauchy–Riemann equations",
+      "url": "https://en.wikipedia.org/wiki/Cauchy%E2%80%93Riemann_equations"
+    }
+  },
+  "sem1_math2_2021_64_q1_s9": {
+    "text": "The value of \\( \\int_C \\frac{3z^2 + 7z + 1}{z + 1} dz \\) where \\( C \\) is \\( |z| = 1 \\) is",
+    "options": [
+      "2πi",
+      "0",
+      "πi",
+      "πi/2"
+    ],
+    "body": "The pole $z = -1$ lies **directly on the unit circle** $C: |z| = 1$, so the standard Cauchy integral formula does not apply (the contour must avoid the singularity; even the Cauchy principal value is $-3\\pi i$, not among the printed options). Left ungraded.",
+    "citation": {
+      "label": "Wikipedia · Cauchy's integral formula",
+      "url": "https://en.wikipedia.org/wiki/Cauchy%27s_integral_formula"
+    }
+  },
+  "sem1_math2_2021_64_q1_s10": {
+    "text": "The value of \\( \\Delta \\tan^{-1}x \\) is",
+    "options": [
+      "\\( \\Delta \\tan^{-1} \\left( \\frac{h}{1 + hx + x^2} \\right) \\)",
+      "\\( \\Delta \\tan^{-1} \\left( \\frac{h + 2x}{1 + hx + x^2} \\right) \\)",
+      "\\( \\Delta \\tan^{-1} \\left( \\frac{h - 2x}{1 + hx + x^2} \\right) \\)",
+      "\\( \\Delta \\tan^{-1} \\left( \\frac{h + 2x}{1 - hx - x^2} \\right) \\)"
+    ],
+    "body": "By definition, $\\Delta\\tan^{-1}x = \\tan^{-1}(x+h) - \\tan^{-1}x = \\tan^{-1}\\!\\left(\\frac{h}{1 + hx + x^2}\\right)$. All four printed options include an erroneous extra leading $\\Delta$ operator before $\\tan^{-1}$. Left ungraded due to the typo.",
+    "citation": {
+      "label": "Wikipedia · Finite difference",
+      "url": "https://en.wikipedia.org/wiki/Finite_difference"
+    }
+  },
+  "sem1_math2_2026_100202_q1_s1": {
+    "text": "The harmonic conjugate of the function u(x, y) = x² − y² is",
+    "options": [
+      "2xy",
+      "−2xy",
+      "x² + y²",
+      "xy"
+    ],
+    "index": 0,
+    "body": "The analytic function $f(z) = z^2 = (x^2 - y^2) + i(2xy)$ has real part $u = x^2 - y^2$ and harmonic conjugate **$v = 2xy$** (up to an additive constant).",
+    "citation": {
+      "label": "Wikipedia · Harmonic conjugate",
+      "url": "https://en.wikipedia.org/wiki/Harmonic_conjugate"
+    }
+  },
+  "sem1_math2_2026_100202_q1_s2": {
+    "text": "If a function is analytic inside and on a simple closed contour C, then ∮_(C) f(z) dz",
+    "options": [
+      "2πi",
+      "0",
+      "∞",
+      "Depends on the contour"
+    ],
+    "index": 1,
+    "body": "By **Cauchy’s Integral Theorem**, if $f(z)$ is analytic inside and on a simple closed contour $C$, then $\\oint_C f(z)\\,dz = \\mathbf{0}$.",
+    "citation": {
+      "label": "Wikipedia · Cauchy's integral theorem",
+      "url": "https://en.wikipedia.org/wiki/Cauchy%27s_integral_theorem"
+    }
+  },
+  "sem1_math2_2026_100202_q1_s3": {
+    "text": "The residue of the function f(z) = e^(z)/z at z = 0 is",
+    "options": [
+      "0",
+      "e",
+      "1",
+      "2πi"
+    ],
+    "index": 2,
+    "body": "Expanding $\\frac{e^z}{z} = \\frac{1}{z} + 1 + \\frac{z}{2!} + \\dots$, the coefficient of $z^{-1}$ (residue at the simple pole $z = 0$) is **$1$**.",
+    "citation": {
+      "label": "Wikipedia · Residue (complex analysis)",
+      "url": "https://en.wikipedia.org/wiki/Residue_(complex_analysis)"
+    }
+  },
+  "sem1_math2_2026_100202_q1_s4": {
+    "text": "The auxiliary equation of y'' − 5y' + 6y = 0 is",
+    "options": [
+      "m² + 5m + 6 = 0",
+      "m² − 5m + 6 = 0",
+      "m² − 6m + 5 = 0",
+      "m² + 6m − 5 = 0"
+    ],
+    "index": 1,
+    "body": "Substituting $y = e^{mx}$ into $y'' - 5y' + 6y = 0$ yields the auxiliary (characteristic) equation **$m^2 - 5m + 6 = 0$**.",
+    "citation": {
+      "label": "Wikipedia · Method of undetermined coefficients",
+      "url": "https://en.wikipedia.org/wiki/Method_of_undetermined_coefficients"
+    }
+  },
+  "sem1_math2_2026_100202_q1_s5": {
+    "text": "The standard form of a Cauchy–Euler differential equation is",
+    "options": [
+      "y'' + py' + qy = r(x)",
+      "x²y'' + axy' + by = 0",
+      "y'' + x²y = 0",
+      "y' + xy = 0"
+    ],
+    "index": 1,
+    "body": "The standard second-order **Cauchy–Euler (equidimensional) ODE** is **$x^2 y'' + axy' + by = 0$** (the power of $x$ matches the order of each derivative).",
+    "citation": {
+      "label": "Wikipedia · Cauchy–Euler equation",
+      "url": "https://en.wikipedia.org/wiki/Cauchy%E2%80%93Euler_equation"
+    }
+  },
+  "sem1_math2_2026_100202_q1_s6": {
+    "text": "The series Σ_(n=1)^(∞) 1/n^(p) converges if",
+    "options": [
+      "p < 1",
+      "p = 1",
+      "p > 1",
+      "p ≤ 1"
+    ],
+    "index": 2,
+    "body": "By the $p$-series test, $\\sum_{n=1}^{\\infty} \\frac{1}{n^p}$ converges if and only if **$p > 1$**.",
+    "citation": {
+      "label": "5.3 The Divergence and Integral Tests - Calculus Volume 2 | OpenStax",
+      "url": "https://openstax.org/books/calculus-volume-2/pages/5-3-the-divergence-and-integral-tests"
+    }
+  },
+  "sem1_math2_2026_100202_q1_s7": {
+    "text": "Cauchy's Condensation Test can be applied to",
+    "options": [
+      "Any alternating series",
+      "Any finite series",
+      "Positive, decreasing series",
+      "Oscillating series"
+    ],
+    "index": 2,
+    "body": "Cauchy’s Condensation Test applies to **non-negative (positive), monotonically decreasing** series $\\sum a_n$, comparing it with $\\sum 2^k a_{2^k}$.",
+    "citation": {
+      "label": "Wikipedia · Cauchy condensation test",
+      "url": "https://en.wikipedia.org/wiki/Cauchy_condensation_test"
+    }
+  },
+  "sem1_math2_2026_100202_q1_s8": {
+    "text": "The Laplace Transform of 2^(t) is",
+    "options": [
+      "ln 2",
+      "1/(s − 2)",
+      "1/(s − ln 2)",
+      "1/s"
+    ],
+    "index": 2,
+    "body": "Writing $2^t = e^{t\\ln 2}$ and using $\\mathcal{L}\\{e^{at}\\} = \\frac{1}{s - a}$ gives **$\\frac{1}{s - \\ln 2}$** (for $s > \\ln 2$).",
+    "citation": {
+      "label": "Wikipedia · Laplace transform",
+      "url": "https://en.wikipedia.org/wiki/Laplace_transform"
+    }
+  },
+  "sem1_math2_2026_100202_q1_s9": {
+    "text": "The inverse Laplace Transform of 1/(s² + 9) is",
+    "options": [
+      "sin 3t",
+      "(1/3) sin 3t",
+      "3 sin 3t",
+      "cos 3t"
+    ],
+    "index": 1,
+    "body": "Since $\\mathcal{L}\\{\\sin(3t)\\} = \\frac{3}{s^2 + 9}$, we have $\\mathcal{L}^{-1}\\left\\{\\frac{1}{s^2 + 9}\\right\\} = \\mathbf{\\frac{1}{3}\\sin 3t}$.",
+    "citation": {
+      "label": "Wikipedia · Laplace transform",
+      "url": "https://en.wikipedia.org/wiki/Laplace_transform"
+    }
+  },
+  "sem1_math2_2026_100202_q1_s10": {
+    "text": "The half-range cosine series is used when the function is extended as a",
+    "options": [
+      "Periodic function",
+      "Odd function",
+      "Even function",
+      "Constant function"
+    ],
+    "index": 2,
+    "body": "A half-range Fourier **cosine** series contains only even cosine terms, obtained by extending the function on $[0, L]$ to $[-L, L]$ as an **even function**.",
+    "citation": {
+      "label": "Wikipedia · Fourier series",
+      "url": "https://en.wikipedia.org/wiki/Fourier_series"
+    }
   }
 }
