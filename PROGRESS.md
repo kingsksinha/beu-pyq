@@ -11,13 +11,13 @@ Run `npm test` (or `node scripts/audit_answers.mjs`) to reproduce:
 | Examination papers | 508 | 508 | 0 |
 | Subjects | 125 | 125 | 0 |
 | Total subquestions | 12,738 | 12,738 | 0 |
-| Total `src/data/solutions.json` entries | **1,280** | 1,192 | +88 |
-| Referenced MCQ answers | **645** | 561 | +84 |
+| Total `src/data/solutions.json` entries | **1,353** | 1,280 | +73 |
+| Referenced MCQ answers | **715** | 645 | +70 |
 | Referenced written answers | **585** | 585 | 0 |
-| Referenced but ungraded MCQs | **50** | 46 | +4 |
+| Referenced but ungraded MCQs | **53** | 50 | +3 |
 | Unverified study notes | **0** | 0 | 0 |
 | Missing question statements | 110 | 110 | 0 |
-| Missing solutions | **11,348** | 11,436 | -88 |
+| Missing solutions | **11,275** | 11,348 | -73 |
 
 Note: Solutions are academically referenced study solutions, not official BEU answer keys.
 
@@ -70,13 +70,17 @@ Downloaded and visually read 7 original PDFs from `Beuconnect/beu-pyq-pdfs` (`10
 - **Elements of Mechanical Engineering (`eme`)**: Completed all **45/45** remaining MCQs across `2016_90`, `2015_91`, `2015_92`, `2014_93`, and `2026_100204` (44 graded, 1 ungraded: `2015_92_q1_s4` U-235 "fusion" typo & coal-grade ambiguity).
 - All 77 Wikipedia citation URLs verified HTTP 200 before writing.
 
+### Batch 9 (current) — 73 Workshop + Workshop Practices MCQs (Phase 1)
+- **Workshop + Workshop Practices (`wp`)**: Completed all **73/73** remaining MCQs across `2025_7`, `2025_18`, `2024_28`, `2024_38`, `2023_80`, `2022_81`, `2019_83`, `2026_100206`, and `2026_100211` (70 graded, 3 ungraded: `2024_28_q1_s1` all four materials are sheet metals, `2024_28_q1_s3` missing syllabus reference, `2024_38_q1_s7` ambiguous wood frame joint options).
+- All 46 Wikipedia citation URLs verified HTTP 200 before writing.
+
 ## Unresolved Diagram & Stem Issues
 - **Missing `100212` (BEE 2026) diagrams**: `Q2(a)` partial (supply voltage missing), `Q4(a)` missing, `Q5(b)` missing, `Q7(b)` missing. No alternate source found online; no values fabricated.
 - **Legacy diagram references**: **361** total `images` references across all 508 papers; **305** missing local files under `public/` (mostly `img/beu/diagram/...`).
 - **Missing question statements**: **110** empty-text rows, mostly `q9_s1` / `q8_s1` short-note extractor artifacts.
 
 ## Recommended Next Steps
-1. Complete final 2 First-Year MCQ subjects (`wp` 73, `eng` 86).
+1. Complete the **final First-Year MCQ subject**: `eng` (86 unsolved MCQs).
 2. Audit/clean/restore the 110 empty `q9_s1`/`q8_s1` short-note stems.
 3. Continue recovering or annotating the 305 missing legacy diagram files under `public/img/beu/diagram/`.
 4. Move into remaining written/numerical first-year questions and then 2nd–4th year MCQs.
