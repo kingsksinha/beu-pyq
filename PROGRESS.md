@@ -11,13 +11,13 @@ Run `npm test` (or `node scripts/audit_answers.mjs`) to reproduce:
 | Examination papers | 508 | 508 | 0 |
 | Subjects | 125 | 125 | 0 |
 | Total subquestions | 12,738 | 12,738 | 0 |
-| Total `src/data/solutions.json` entries | **1,353** | 1,280 | +73 |
-| Referenced MCQ answers | **715** | 645 | +70 |
+| Total `src/data/solutions.json` entries | **1,439** | 1,353 | +86 |
+| Referenced MCQ answers | **765** | 715 | +50 |
 | Referenced written answers | **585** | 585 | 0 |
-| Referenced but ungraded MCQs | **53** | 50 | +3 |
+| Referenced but ungraded MCQs | **89** | 53 | +36 |
 | Unverified study notes | **0** | 0 | 0 |
 | Missing question statements | 110 | 110 | 0 |
-| Missing solutions | **11,275** | 11,348 | -73 |
+| Missing solutions | **11,189** | 11,275 | -86 |
 
 Note: Solutions are academically referenced study solutions, not official BEU answer keys.
 
@@ -74,13 +74,21 @@ Downloaded and visually read 7 original PDFs from `Beuconnect/beu-pyq-pdfs` (`10
 - **Workshop + Workshop Practices (`wp`)**: Completed all **73/73** remaining MCQs across `2025_7`, `2025_18`, `2024_28`, `2024_38`, `2023_80`, `2022_81`, `2019_83`, `2026_100206`, and `2026_100211` (70 graded, 3 ungraded: `2024_28_q1_s1` all four materials are sheet metals, `2024_28_q1_s3` missing syllabus reference, `2024_38_q1_s7` ambiguous wood frame joint options).
 - All 46 Wikipedia citation URLs verified HTTP 200 before writing.
 
+### Batch 10 (current) — 86 Communicative English Items (**Phase 1 COMPLETE!**)
+- **Communicative English (`eng`)**: Completed all **86/86** remaining items across `2025_19`, `2024_24`, `2024_35`, `2023_66`, `2022_67`, `2022_68`, `2021_69`, `2021_70`, and `2026_100216`:
+  - **50 graded MCQs** (`2025_19`, `2024_24`, `2024_35`, `2023_66`, `2026_100216`).
+  - **36 written exercises** (`2022_67`, `2022_68`, `2021_69`, `2021_70`) whose sub-items were stored inside `options[]` — left ungraded with complete answers for every sub-item in `body`.
+- All 31 Wikipedia citation URLs verified HTTP 200 before writing.
+- **Milestone:** 100% of non-empty First-Year MCQs across all 15 subjects are now covered!
+
 ## Unresolved Diagram & Stem Issues
 - **Missing `100212` (BEE 2026) diagrams**: `Q2(a)` partial (supply voltage missing), `Q4(a)` missing, `Q5(b)` missing, `Q7(b)` missing. No alternate source found online; no values fabricated.
 - **Legacy diagram references**: **361** total `images` references across all 508 papers; **305** missing local files under `public/` (mostly `img/beu/diagram/...`).
 - **Missing question statements**: **110** empty-text rows, mostly `q9_s1` / `q8_s1` short-note extractor artifacts.
 
 ## Recommended Next Steps
-1. Complete the **final First-Year MCQ subject**: `eng` (86 unsolved MCQs).
+1. **Phase 2**: Audit remaining BEU Connect PDFs for truncated options & recover the **110 empty `q9_s1`/`q8_s1` short-note stems**.
+2. **Phase 3**: Begin Upper-Year MCQs (`dsa`, `dbms`, `os`, `cn`, `coa`, `cd`, `daa`, `se`, `ai`, `java`, `cpp`, etc.).
 2. Audit/clean/restore the 110 empty `q9_s1`/`q8_s1` short-note stems.
 3. Continue recovering or annotating the 305 missing legacy diagram files under `public/img/beu/diagram/`.
 4. Move into remaining written/numerical first-year questions and then 2nd–4th year MCQs.
