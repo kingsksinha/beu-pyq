@@ -11,13 +11,13 @@ Run `npm test` (or `node scripts/audit_answers.mjs`) to reproduce:
 | Examination papers | 508 | 508 | 0 |
 | Subjects | 125 | 125 | 0 |
 | Total subquestions | 12,738 | 12,738 | 0 |
-| Total `src/data/solutions.json` entries | **1,654** | 1,568 | +86 |
-| Referenced MCQ answers | **973** | 888 | +85 |
+| Total `src/data/solutions.json` entries | **1,711** | 1,654 | +57 |
+| Referenced MCQ answers | **1,028** | 973 | +55 |
 | Referenced written answers | **585** | 585 | 0 |
-| Referenced but ungraded MCQs | **96** | 95 | +1 |
+| Referenced but ungraded MCQs | **98** | 96 | +2 |
 | Unverified study notes | **0** | 0 | 0 |
 | Missing question statements | 110 | 110 | 0 |
-| Missing solutions | **10,974** | 11,060 | -86 |
+| Missing solutions | **10,917** | 10,974 | -57 |
 
 Note: Solutions are academically referenced study solutions, not official BEU answer keys.
 
@@ -100,13 +100,17 @@ Downloaded and visually read 7 original PDFs from `Beuconnect/beu-pyq-pdfs` (`10
 - **Software Engineering (`se`)**: Completed all **56/56** remaining MCQs across `2022_55`, `2021_56`, `2020_57`, `2019_58`, `2018_59`, and `2025_105504` (55 graded, 1 ungraded: `2018_59_q1_s7` static verification option missing). COCOMO calculation numerically verified (`2.8 * 40^1.20 = 234.22`).
 - All 45 Wikipedia citation URLs verified HTTP 200 before writing.
 
+### Batch 14 (current) — 57 Java MCQs (Phase 3 · **Crossed 1,000+ Referenced MCQs!**)
+- **Java Programming (`java`)**: Completed all **57/57** remaining MCQs across `2018_84`, `2017_85`, `2016_86`, `2025_105303`, `2026_105606`, and `2023_105606` (55 graded, 2 ungraded: `2018_84_q1_s4` two valid declarations, `2023_105606_q1_s2` two valid array declarations).
+- All 28 Wikipedia citation URLs verified HTTP 200 before writing.
+
 ## Unresolved Diagram & Stem Issues
 - **Missing `100212` (BEE 2026) diagrams**: `Q2(a)` partial (supply voltage missing), `Q4(a)` missing, `Q5(b)` missing, `Q7(b)` missing. No alternate source found online; no values fabricated.
 - **Legacy diagram references**: **361** total `images` references across all 508 papers; **305** missing local files under `public/` (mostly `img/beu/diagram/...`).
 - **Missing question statements**: **110** empty-text rows, mostly `q9_s1` / `q8_s1` short-note extractor artifacts.
 
 ## Recommended Next Steps
-1. **Phase 3 (CS/IT MCQs)**: `java` (57), `daa` (65), `cd` (70), `cn` (70), `coa` (70).
+1. **Phase 3 (CS/IT MCQs)**: `daa` (65), `cd` (70), `cn` (70), `coa` (70).
 2. **Phase 2**: Audit remaining BEU Connect PDFs for truncated options & recover the **110 empty `q9_s1`/`q8_s1` short-note stems**.
 2. Audit/clean/restore the 110 empty `q9_s1`/`q8_s1` short-note stems.
 3. Continue recovering or annotating the 305 missing legacy diagram files under `public/img/beu/diagram/`.

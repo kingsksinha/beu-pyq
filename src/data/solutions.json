@@ -20581,5 +20581,855 @@
       "label": "Wikipedia · Cause–effect graph",
       "url": "https://en.wikipedia.org/wiki/Cause%E2%80%93effect_graph"
     }
+  },
+  "sem3_java_2018_84_q1_s1": {
+    "text": "Java is an example of ________ language.",
+    "options": [
+      "compiled",
+      "interpreted",
+      "hybrid",
+      "script"
+    ],
+    "index": 2,
+    "body": "Java is **both compiled** (`javac` compiles source to platform-independent bytecode) and **interpreted/JIT-executed** by the JVM — making it a **hybrid** language.",
+    "citation": {
+      "label": "Wikipedia · Java (programming language)",
+      "url": "https://en.wikipedia.org/wiki/Java_(programming_language)"
+    }
+  },
+  "sem3_java_2018_84_q1_s2": {
+    "text": "The mother tongue of a computer is:",
+    "options": [
+      "assembly language",
+      "machine language",
+      "BASIC language",
+      "None of the above"
+    ],
+    "index": 1,
+    "body": "A computer CPU directly executes binary **machine language** (native instruction set) — the “mother tongue” of a computer.",
+    "citation": {
+      "label": "Wikipedia · Machine code",
+      "url": "https://en.wikipedia.org/wiki/Machine_code"
+    }
+  },
+  "sem3_java_2018_84_q1_s3": {
+    "text": "You have the following code in a file called Test.java:<br/> <pre style=\"font-size: 10px;\">class Base{ public static void main(String[] args){ System.out.println(\"Hello\"); } } public class Test extends Base{}</pre> What will happen if you try to compile and run this?",
+    "options": [
+      "It will fail to compile",
+      "Runtime error",
+      "Compiles and runs with no output",
+      "Compiles and runs printing \"Hello\""
+    ],
+    "index": 3,
+    "body": "`Test` inherits the `public static void main(String[] args)` method from `Base`. Compiling `Test.java` and running `java Test` **compiles and runs printing `\"Hello\"`**.",
+    "citation": {
+      "label": "Wikipedia · Java virtual machine",
+      "url": "https://en.wikipedia.org/wiki/Java_virtual_machine"
+    }
+  },
+  "sem3_java_2018_84_q1_s4": {
+    "text": "Which of the following are valid declarations? (Note: None of the literals used here contain the character O, they are all zeroes.)",
+    "options": [
+      "int i = 0XCAFE;",
+      "boolean b = 0;",
+      "byte b = 128;",
+      "char c = 'A';"
+    ],
+    "body": "Both **`int i = 0XCAFE;`** (option a, valid hexadecimal literal) and **`char c = 'A';`** (option d, valid char literal) are legal Java declarations. (`boolean b = 0` and `byte b = 128` are invalid.) Left ungraded because two options are valid.",
+    "citation": {
+      "label": "Wikipedia · Primitive data type",
+      "url": "https://en.wikipedia.org/wiki/Primitive_data_type"
+    }
+  },
+  "sem3_java_2018_84_q1_s5": {
+    "text": "What is the result of trying to compile and run this program?<br/> <pre style=\"font-size: 10px;\">public class Test{ public static void main(String[] args){ int[] a = {1}; Test t = new Test(); t.increment(a); System.out.println(a[a.length-1]); } void increment(int[] i){ i[i.length - 1]++; } }</pre>",
+    "options": [
+      "Compiler error",
+      "Compiles and runs printing out 2",
+      "Compiles and runs printing out 1",
+      "An ArrayIndexOutOfBoundsException at runtime"
+    ],
+    "index": 1,
+    "body": "Java passes the array reference by value, so `i[0]++` mutates `a[0]` from `1` to `2`. Output: **compiles and runs printing out `2`**.",
+    "citation": {
+      "label": "Wikipedia · Array data type",
+      "url": "https://en.wikipedia.org/wiki/Array_data_type"
+    }
+  },
+  "sem3_java_2018_84_q1_s6": {
+    "text": "Is this legal?<br/> <pre style=\"font-size: 10px;\">long longArr[]; int intArr[] = {7, 8, 9}; longArr = intArr;</pre>",
+    "options": [
+      "Yes",
+      "No"
+    ],
+    "index": 1,
+    "body": "**No.** In Java, primitive array types are invariant and distinct (`int[]` is not assignable to `long[]`).",
+    "citation": {
+      "label": "Wikipedia · Array data type",
+      "url": "https://en.wikipedia.org/wiki/Array_data_type"
+    }
+  },
+  "sem3_java_2018_84_q1_s7": {
+    "text": "What is the result of attempting to compile and run this?<br/> <pre style=\"font-size: 10px;\">interface A{ void aMethod(); } public class Test implements A{ void aMethod(){ System.out.println(\"hello\"); } public static void main(String[] args){ Test t = new Test(); t.aMethod(); } }</pre>",
+    "options": [
+      "The code will not compile",
+      "Runtime exception",
+      "Compiles and runs printing out \"hello\""
+    ],
+    "index": 0,
+    "body": "Interface methods are implicitly `public`. Defining `void aMethod()` without `public` in `Test` reduces visibility (to package-private), so **the code will not compile**.",
+    "citation": {
+      "label": "Wikipedia · Interface (Java)",
+      "url": "https://en.wikipedia.org/wiki/Interface_(Java)"
+    }
+  },
+  "sem3_java_2017_85_q1_s1": {
+    "text": "Size (in bytes) of float and double in Java is:",
+    "options": [
+      "4 and 8",
+      "8 and 8",
+      "4 and 4",
+      "8 and 4"
+    ],
+    "index": 0,
+    "body": "In Java, `float` is a 32-bit IEEE 754 number (**4 bytes**) and `double` is 64-bit (**8 bytes**).",
+    "citation": {
+      "label": "Wikipedia · Primitive data type",
+      "url": "https://en.wikipedia.org/wiki/Primitive_data_type"
+    }
+  },
+  "sem3_java_2017_85_q1_s2": {
+    "text": "Which of the following operators is used to allocate memory to array variable in Java?",
+    "options": [
+      "malloc",
+      "alloc",
+      "new",
+      "new malloc"
+    ],
+    "index": 2,
+    "body": "Java allocates memory for arrays and objects using the **`new`** operator (e.g., `int[] a = new int[5];`).",
+    "citation": {
+      "label": "Wikipedia · Array data type",
+      "url": "https://en.wikipedia.org/wiki/Array_data_type"
+    }
+  },
+  "sem3_java_2017_85_q1_s3": {
+    "text": "Which of the following is an incorrect array declaration?",
+    "options": [
+      "int arr[] = new int[5]",
+      "int [] arr = new int[5]",
+      "int arr[] = int[5] new",
+      "None of the above"
+    ],
+    "index": 2,
+    "body": "**`int arr[] = int[5] new`** is invalid syntax; the `new` keyword must precede the type and size (`new int[5]`).",
+    "citation": {
+      "label": "Wikipedia · Array data type",
+      "url": "https://en.wikipedia.org/wiki/Array_data_type"
+    }
+  },
+  "sem3_java_2017_85_q1_s4": {
+    "text": "Which of the following is used as default for a member of a class if no access specifier is used for it?",
+    "options": [
+      "private",
+      "public",
+      "protected",
+      "None of the above (default/package-private)"
+    ],
+    "index": 3,
+    "body": "When no access modifier is specified in Java, a class member gets **default (package-private)** access — not `private`, `public`, or `protected`. Hence **None of the above**.",
+    "citation": {
+      "label": "Wikipedia · Access modifiers",
+      "url": "https://en.wikipedia.org/wiki/Access_modifiers"
+    }
+  },
+  "sem3_java_2017_85_q1_s5": {
+    "text": "Which of the following methods of string class is used to obtain character at specified index?",
+    "options": [
+      "char()",
+      "Charat()",
+      "charat()",
+      "charAt()"
+    ],
+    "index": 3,
+    "body": "In Java’s `String` class, **`charAt(int index)`** (case-sensitive camelCase) returns the character at the specified index.",
+    "citation": {
+      "label": "Wikipedia · Java syntax",
+      "url": "https://en.wikipedia.org/wiki/Java_syntax"
+    }
+  },
+  "sem3_java_2017_85_q1_s6": {
+    "text": "What does AWT stand for?",
+    "options": [
+      "All Window Tools",
+      "All Writing Tools",
+      "Abstract Window Toolkit",
+      "Abstract Writing Toolkit"
+    ],
+    "index": 2,
+    "body": "AWT stands for **Abstract Window Toolkit**, Java’s original platform-dependent GUI widget toolkit.",
+    "citation": {
+      "label": "Wikipedia · Abstract Window Toolkit",
+      "url": "https://en.wikipedia.org/wiki/Abstract_Window_Toolkit"
+    }
+  },
+  "sem3_java_2017_85_q1_s7": {
+    "text": "Which of the following keywords is used to prevent the content of a variable from being modified?",
+    "options": [
+      "final",
+      "last",
+      "constant",
+      "static"
+    ],
+    "index": 0,
+    "body": "The **`final`** keyword prevents a variable from being reassigned (and prevents methods from being overridden or classes from being extended).",
+    "citation": {
+      "label": "Wikipedia · final (Java)",
+      "url": "https://en.wikipedia.org/wiki/Final_(Java)"
+    }
+  },
+  "sem3_java_2017_85_q1_s8": {
+    "text": "Which of the following functions is used to perform some actions when the object is to be destroyed?",
+    "options": [
+      "finalize()",
+      "delete()",
+      "main()",
+      "None of the above"
+    ],
+    "index": 0,
+    "body": "Historically in Java, **`finalize()`** was invoked by the garbage collector before reclaiming an object (deprecated in Java 9+).",
+    "citation": {
+      "label": "Wikipedia · Finalizer",
+      "url": "https://en.wikipedia.org/wiki/Finalizer"
+    }
+  },
+  "sem3_java_2017_85_q1_s9": {
+    "text": "What is the order of precedence (highest to lowest) of the following operators?<br/>1. &amp;&amp;<br/>2. ==<br/>3. ?:",
+    "options": [
+      "1 -&gt; 2 -&gt; 3",
+      "2 -&gt; 1 -&gt; 3",
+      "3 -&gt; 2 -&gt; 1",
+      "2 -&gt; 3 -&gt; 1"
+    ],
+    "index": 1,
+    "body": "In Java operator precedence (highest → lowest): equality **`==`** (2) > logical AND **`&&`** (1) > ternary **`?:`** (3) → **`2 -> 1 -> 3`**.",
+    "citation": {
+      "label": "Wikipedia · Order of operations",
+      "url": "https://en.wikipedia.org/wiki/Order_of_operations"
+    }
+  },
+  "sem3_java_2017_85_q1_s10": {
+    "text": "Which of the following classes is related to all the exceptions that can be caught by using catch?",
+    "options": [
+      "Error",
+      "Exception",
+      "RuntimeException",
+      "All of the above"
+    ],
+    "index": 3,
+    "body": "`Error`, `Exception`, and `RuntimeException` are all subclasses of `java.lang.Throwable`, which can be caught by a `catch` block; hence **All of the above**.",
+    "citation": {
+      "label": "Wikipedia · Exception handling",
+      "url": "https://en.wikipedia.org/wiki/Exception_handling"
+    }
+  },
+  "sem3_java_2016_86_q1_s1": {
+    "text": "What is the output of this program?<br/> <pre style=\"font-size: 10px;\">class bitwise_operator { public static void main (String args[]) { int var1 = 42; int var2 = ~var1; System.out.print(var1 + \" \" + var2); } }</pre>",
+    "options": [
+      "42 42",
+      "43 43",
+      "42 -43",
+      "42 -42"
+    ],
+    "index": 2,
+    "body": "In two’s complement, bitwise NOT satisfies `~n = -(n + 1)`. For `var1 = 42`, `var2 = ~42 = -43`. Output: **`42 -43`**.",
+    "citation": {
+      "label": "Wikipedia · Bitwise operation",
+      "url": "https://en.wikipedia.org/wiki/Bitwise_operation"
+    }
+  },
+  "sem3_java_2016_86_q1_s2": {
+    "text": "Which of these have highest precedence?",
+    "options": [
+      "()",
+      "++",
+      "*",
+      "&gt;&gt;"
+    ],
+    "index": 0,
+    "body": "Parentheses **`()`** have the **highest precedence** among the listed operators.",
+    "citation": {
+      "label": "Wikipedia · Order of operations",
+      "url": "https://en.wikipedia.org/wiki/Order_of_operations"
+    }
+  },
+  "sem3_java_2016_86_q1_s3": {
+    "text": "What is the output of this program?<br/> <pre style=\"font-size: 10px;\">class operators { public static void main(String args[]) { int var1 = 5; int var2 = 6; int var3; var3 = ++var2 * var1 / var2 + var2; System.out.print(var3); } }</pre>",
+    "options": [
+      "10",
+      "11",
+      "12",
+      "56"
+    ],
+    "index": 2,
+    "body": "Evaluated left to right: `++var2` increments `var2` to `7`; `7 * 5 = 35`; `35 / 7 = 5`; `5 + 7 =` **`12`**.",
+    "citation": {
+      "label": "Wikipedia · Order of operations",
+      "url": "https://en.wikipedia.org/wiki/Order_of_operations"
+    }
+  },
+  "sem3_java_2016_86_q1_s4": {
+    "text": "What is the output of this program?<br/> <pre style=\"font-size: 10px;\">class output { public static void main(String args[]) { int x, y; x = 10; x++; --x; y = x++; System.out.println(x + \" \" + y); } }</pre>",
+    "options": [
+      "11 11",
+      "11 10",
+      "10 10",
+      "10 11"
+    ],
+    "index": 1,
+    "body": "`x = 10` → `x++` (`11`) → `--x` (`10`) → `y = x++` assigns `y = 10` then increments `x` to `11`. Output: **`11 10`**.",
+    "citation": {
+      "label": "Wikipedia · Order of operations",
+      "url": "https://en.wikipedia.org/wiki/Order_of_operations"
+    }
+  },
+  "sem3_java_2016_86_q1_s5": {
+    "text": "What is the output of this program?<br/> <pre style=\"font-size: 10px;\">class conversion { public static void main(String args[]) { double a = 295.04; int b = 300; byte c = (byte) a; byte d = (byte) b; System.out.println(c + \" \" + d); } }</pre>",
+    "options": [
+      "38 -43",
+      "39 44",
+      "295 300",
+      "295.04 300"
+    ],
+    "index": 1,
+    "body": "Narrowing to signed 8-bit `byte` takes value mod 256: `(byte) 295.04 → 295 - 256 = 39`; `(byte) 300 → 300 - 256 = 44`. Output: **`39 44`**.",
+    "citation": {
+      "label": "Wikipedia · Primitive data type",
+      "url": "https://en.wikipedia.org/wiki/Primitive_data_type"
+    }
+  },
+  "sem3_java_2016_86_q1_s6": {
+    "text": "What is the default value of Boolean variable?",
+    "options": [
+      "true",
+      "false",
+      "null",
+      "not defined"
+    ],
+    "index": 1,
+    "body": "The default value of a `boolean` instance/static field in Java is **`false`**.",
+    "citation": {
+      "label": "Wikipedia · Primitive data type",
+      "url": "https://en.wikipedia.org/wiki/Primitive_data_type"
+    }
+  },
+  "sem3_java_2016_86_q1_s7": {
+    "text": "What is the output of this program?<br/> <pre style=\"font-size: 10px;\">class array_output { public static void main(String args[]) { char array_variable[] = new char[10]; for (int i=0; i&lt;10; ++i) { array_variable[i] = '1'; System.out.print(array_variable[i] + \" \"); i++; } } }</pre>",
+    "options": [
+      "1 1 1 1 1",
+      "1 1 1 1 1 1 1 1 1 1",
+      "0 1 2 3 4",
+      "None of the mentioned"
+    ],
+    "index": 0,
+    "body": "`i` is incremented **twice** per loop iteration (`i++` inside body and `++i` in header), so the loop runs for `i = 0, 2, 4, 6, 8` (5 times). Output: **`1 1 1 1 1`**.",
+    "citation": {
+      "label": "Wikipedia · Java syntax",
+      "url": "https://en.wikipedia.org/wiki/Java_syntax"
+    }
+  },
+  "sem3_java_2016_86_q1_s8": {
+    "text": "What is the output of this program?<br/> <pre style=\"font-size: 10px;\">class exception_handling { public static void main(String args[]) { try { System.out.print(\"Hello\" + \" \" + 1/0); } catch (ArithmeticException e) { System.out.print(\"World\"); } } }</pre>",
+    "options": [
+      "Hello",
+      "World",
+      "Hello world",
+      "Hello world (with Exception thrown)"
+    ],
+    "index": 1,
+    "body": "`1/0` is evaluated before `System.out.print` runs, throwing `ArithmeticException`. The `catch` block executes and prints **`World`**.",
+    "citation": {
+      "label": "Wikipedia · Exception handling",
+      "url": "https://en.wikipedia.org/wiki/Exception_handling"
+    }
+  },
+  "sem3_java_2016_86_q1_s9": {
+    "text": "What is the output of this program?<br/> <pre style=\"font-size: 10px;\">class overload { int y; int x; void add(int a) { x = a + 1; } void add(int a, int b) { x = a + 2; } } class overload_methods { public static void main(String args[]) { overload obj = new overload(); int a = 0; obj.add(6, 7); System.out.println(obj.x); } }</pre>",
+    "options": [
+      "6",
+      "7",
+      "8",
+      "9"
+    ],
+    "index": 2,
+    "body": "`obj.add(6, 7)` invokes the two-parameter overload `x = a + 2 = 6 + 2 =` **`8`**.",
+    "citation": {
+      "label": "Wikipedia · Method overloading",
+      "url": "https://en.wikipedia.org/wiki/Method_overloading"
+    }
+  },
+  "sem3_java_2016_86_q1_s10": {
+    "text": "What is the output of this program?<br/> <pre style=\"font-size: 10px;\">class A { public int i; private int j; } class B extends A { void display() { super.j = super.i + 1; System.out.println(super.i + \" \" + super.j); } } class inheritance { public static void main(String args[]) { B obj = new B(); obj.i = 1; obj.j = 2; obj.display(); } }</pre>",
+    "options": [
+      "2 2",
+      "3 3",
+      "Runtime Error",
+      "Compilation Error"
+    ],
+    "index": 3,
+    "body": "`j` is declared `private` in class `A`, so neither `B.display()` nor `main()` can access `j`. Result: **`Compilation Error`**.",
+    "citation": {
+      "label": "Wikipedia · Access modifiers",
+      "url": "https://en.wikipedia.org/wiki/Access_modifiers"
+    }
+  },
+  "sem2_java_2025_105303_q1_s1": {
+    "text": "Which of the following is not a core feature of Object-Oriented Programming?",
+    "options": [
+      "Inheritance",
+      "Encapsulation",
+      "Polymorphism",
+      "Compilation"
+    ],
+    "index": 3,
+    "body": "Inheritance, encapsulation, and polymorphism (with abstraction) are the four pillars of OOP. **`Compilation`** is a language translation step, not an OOP pillar.",
+    "citation": {
+      "label": "Wikipedia · Object-oriented programming",
+      "url": "https://en.wikipedia.org/wiki/Object-oriented_programming"
+    }
+  },
+  "sem2_java_2025_105303_q1_s2": {
+    "text": "What is the main purpose of a class in Java?",
+    "options": [
+      "To create objects",
+      "To store data only",
+      "To execute the program",
+      "To handle exceptions"
+    ],
+    "index": 0,
+    "body": "A class is a blueprint/template used **to create objects** (instances) with shared structure and behavior.",
+    "citation": {
+      "label": "Wikipedia · Object-oriented programming",
+      "url": "https://en.wikipedia.org/wiki/Object-oriented_programming"
+    }
+  },
+  "sem2_java_2025_105303_q1_s3": {
+    "text": "Which access modifier provides the highest visibility in Java?",
+    "options": [
+      "Private",
+      "Protected",
+      "Public",
+      "Default"
+    ],
+    "index": 2,
+    "body": "The **`public`** modifier provides the highest visibility — accessible from any class in any package.",
+    "citation": {
+      "label": "Wikipedia · Access modifiers",
+      "url": "https://en.wikipedia.org/wiki/Access_modifiers"
+    }
+  },
+  "sem2_java_2025_105303_q1_s4": {
+    "text": "Method overloading is an example of",
+    "options": [
+      "Compile-time polymorphism",
+      "Runtime polymorphism",
+      "Inheritance",
+      "Abstraction"
+    ],
+    "index": 0,
+    "body": "**Method overloading** is resolved by the compiler based on argument types/counts — **compile-time polymorphism**.",
+    "citation": {
+      "label": "Wikipedia · Method overloading",
+      "url": "https://en.wikipedia.org/wiki/Method_overloading"
+    }
+  },
+  "sem2_java_2025_105303_q1_s5": {
+    "text": "Method overriding demonstrates",
+    "options": [
+      "Compile-time polymorphism",
+      "Runtime polymorphism",
+      "Encapsulation",
+      "Abstraction"
+    ],
+    "index": 1,
+    "body": "**Method overriding** uses dynamic method dispatch at runtime based on the actual object type — **runtime polymorphism**.",
+    "citation": {
+      "label": "Wikipedia · Method overriding",
+      "url": "https://en.wikipedia.org/wiki/Method_overriding"
+    }
+  },
+  "sem2_java_2025_105303_q1_s6": {
+    "text": "Which of the following is used to achieve 100% abstraction in Java?",
+    "options": [
+      "Abstract class",
+      "Interface",
+      "Final class",
+      "Static class"
+    ],
+    "index": 1,
+    "body": "In classic Java OOP, an **`interface`** achieves **100% abstraction** (all contract methods are abstract by default; modern Java also permits `default`/`static` methods).",
+    "citation": {
+      "label": "Wikipedia · Interface (Java)",
+      "url": "https://en.wikipedia.org/wiki/Interface_(Java)"
+    }
+  },
+  "sem2_java_2025_105303_q1_s7": {
+    "text": "A class can implement",
+    "options": [
+      "Only one interface",
+      "Multiple interfaces",
+      "Only one abstract class",
+      "Multiple abstract classes"
+    ],
+    "index": 1,
+    "body": "Java supports multiple inheritance of type: a class can **`implement` multiple interfaces** (while extending only one superclass).",
+    "citation": {
+      "label": "Wikipedia · Interface (Java)",
+      "url": "https://en.wikipedia.org/wiki/Interface_(Java)"
+    }
+  },
+  "sem2_java_2025_105303_q1_s8": {
+    "text": "The Object class is",
+    "options": [
+      "The root of all classes in Java",
+      "A user-defined class",
+      "An interface",
+      "A final class only"
+    ],
+    "index": 0,
+    "body": "`java.lang.Object` is **the root of the entire class hierarchy** in Java.",
+    "citation": {
+      "label": "Wikipedia · Java (programming language)",
+      "url": "https://en.wikipedia.org/wiki/Java_(programming_language)"
+    }
+  },
+  "sem2_java_2025_105303_q1_s9": {
+    "text": "Which keyword is used to import a package?",
+    "options": [
+      "package",
+      "import",
+      "include",
+      "using"
+    ],
+    "index": 1,
+    "body": "The **`import`** keyword brings classes or entire packages into scope in a Java source file.",
+    "citation": {
+      "label": "Wikipedia · Java package",
+      "url": "https://en.wikipedia.org/wiki/Java_package"
+    }
+  },
+  "sem2_java_2025_105303_q1_s10": {
+    "text": "String class in Java is",
+    "options": [
+      "Mutable",
+      "Immutable",
+      "Abstract",
+      "Final but mutable"
+    ],
+    "index": 1,
+    "body": "Java’s `String` class is **`immutable`** (once created, its character sequence cannot be modified).",
+    "citation": {
+      "label": "Wikipedia · Immutable object",
+      "url": "https://en.wikipedia.org/wiki/Immutable_object"
+    }
+  },
+  "sem3_java_2026_105606_q1_s1": {
+    "text": "Which component makes Java bytecode executable on a particular operating system?",
+    "options": [
+      "JVM",
+      "Javadoc",
+      "JDK",
+      "Java compiler"
+    ],
+    "index": 0,
+    "body": "The **JVM (Java Virtual Machine)** executes compiled `.class` bytecode on each specific operating system and hardware platform.",
+    "citation": {
+      "label": "Wikipedia · Java virtual machine",
+      "url": "https://en.wikipedia.org/wiki/Java_virtual_machine"
+    }
+  },
+  "sem3_java_2026_105606_q1_s2": {
+    "text": "A constructor is automatically invoked when",
+    "options": [
+      "A method is called",
+      "A package is imported",
+      "An object is created",
+      "A class is inherited"
+    ],
+    "index": 2,
+    "body": "A **constructor** is automatically invoked whenever **an object is created** (instantiated with `new`).",
+    "citation": {
+      "label": "Wikipedia · Constructor (OOP)",
+      "url": "https://en.wikipedia.org/wiki/Constructor_(object-oriented_programming)"
+    }
+  },
+  "sem3_java_2026_105606_q1_s3": {
+    "text": "Which statement terminates the current iteration of a loop and proceeds with the next iteration?",
+    "options": [
+      "break",
+      "return",
+      "continue",
+      "exit"
+    ],
+    "index": 2,
+    "body": "The **`continue`** statement skips the remainder of the current loop iteration and jumps to the next iteration.",
+    "citation": {
+      "label": "Wikipedia · Java syntax",
+      "url": "https://en.wikipedia.org/wiki/Java_syntax"
+    }
+  },
+  "sem3_java_2026_105606_q1_s4": {
+    "text": "Which keyword refers to the current object?",
+    "options": [
+      "super",
+      "current",
+      "this",
+      "self"
+    ],
+    "index": 2,
+    "body": "In Java, **`this`** is a reference to the **current object** on which the instance method/constructor was invoked.",
+    "citation": {
+      "label": "Wikipedia · Java syntax",
+      "url": "https://en.wikipedia.org/wiki/Java_syntax"
+    }
+  },
+  "sem3_java_2026_105606_q1_s5": {
+    "text": "Runtime polymorphism in Java is primarily achieved through",
+    "options": [
+      "Method overriding",
+      "Constructor overloading",
+      "Method overloading",
+      "Static variables"
+    ],
+    "index": 0,
+    "body": "Runtime polymorphism (dynamic dispatch) in Java is achieved through **method overriding**.",
+    "citation": {
+      "label": "Wikipedia · Method overriding",
+      "url": "https://en.wikipedia.org/wiki/Method_overriding"
+    }
+  },
+  "sem3_java_2026_105606_q1_s6": {
+    "text": "Which keyword explicitly generates an exception?",
+    "options": [
+      "throws",
+      "exception",
+      "throw",
+      "catch"
+    ],
+    "index": 2,
+    "body": "The **`throw`** keyword explicitly throws a single exception instance (`throws` declares exceptions in a method signature).",
+    "citation": {
+      "label": "Wikipedia · Exception handling",
+      "url": "https://en.wikipedia.org/wiki/Exception_handling"
+    }
+  },
+  "sem3_java_2026_105606_q1_s7": {
+    "text": "Event handling in Java commonly follows the",
+    "options": [
+      "Delegation event model",
+      "Sequential event model",
+      "Inheritance event model",
+      "Compilation event model"
+    ],
+    "index": 0,
+    "body": "Java AWT/Swing event handling follows the **Delegation Event Model** (event sources delegate handling to registered listener objects).",
+    "citation": {
+      "label": "Wikipedia · Event-driven programming",
+      "url": "https://en.wikipedia.org/wiki/Event-driven_programming"
+    }
+  },
+  "sem3_java_2026_105606_q1_s8": {
+    "text": "JDBC is primarily used for",
+    "options": [
+      "Network routing",
+      "Thread synchronization",
+      "Database connectivity",
+      "Graphics programming"
+    ],
+    "index": 2,
+    "body": "**JDBC (Java Database Connectivity)** is Java’s standard API for **database connectivity** and executing SQL queries.",
+    "citation": {
+      "label": "Wikipedia · JDBC",
+      "url": "https://en.wikipedia.org/wiki/Java_Database_Connectivity"
+    }
+  },
+  "sem3_java_2026_105606_q1_s9": {
+    "text": "AWT stands for",
+    "options": [
+      "Advanced Window Technology",
+      "Application Window Tool",
+      "Abstract Window Toolkit",
+      "Abstract Web Toolkit"
+    ],
+    "index": 2,
+    "body": "AWT stands for **Abstract Window Toolkit**.",
+    "citation": {
+      "label": "Wikipedia · Abstract Window Toolkit",
+      "url": "https://en.wikipedia.org/wiki/Abstract_Window_Toolkit"
+    }
+  },
+  "sem3_java_2026_105606_q1_s10": {
+    "text": "Which JDBC driver type is commonly called the thin driver?",
+    "options": [
+      "Type 1",
+      "Type 2",
+      "Type 3",
+      "Type 4"
+    ],
+    "index": 3,
+    "body": "The **Type 4** JDBC driver (pure Java, direct database protocol over sockets with no native library) is called the **thin driver**.",
+    "citation": {
+      "label": "Wikipedia · JDBC driver",
+      "url": "https://en.wikipedia.org/wiki/JDBC_driver"
+    }
+  },
+  "sem3_java_2023_105606_q1_s1": {
+    "text": "Which of the following provides a reusable mechanism?",
+    "options": [
+      "Abstraction",
+      "Inheritance",
+      "Dynamic binding",
+      "Encapsulation"
+    ],
+    "index": 1,
+    "body": "**Inheritance** is the OOP mechanism that enables **code reuse** by allowing subclasses to inherit fields and methods from a superclass.",
+    "citation": {
+      "label": "Wikipedia · Inheritance (OOP)",
+      "url": "https://en.wikipedia.org/wiki/Inheritance_(object-oriented_programming)"
+    }
+  },
+  "sem3_java_2023_105606_q1_s2": {
+    "text": "Which will legally declare, construct and initialize an array?",
+    "options": [
+      "int [ ] myList = {'1', '2', '3'};",
+      "int { myList = (5,8,2);",
+      "int myList [ ] = {4,9,7,0};",
+      "int myList [ ] = {4,3,7};"
+    ],
+    "body": "Both **`int myList[] = {4,9,7,0};`** (option c) and **`int myList[] = {4,3,7};`** (option d) are valid Java array declarations and initializations. Left ungraded because two printed options are correct.",
+    "citation": {
+      "label": "Wikipedia · Array data type",
+      "url": "https://en.wikipedia.org/wiki/Array_data_type"
+    }
+  },
+  "sem3_java_2023_105606_q1_s3": {
+    "text": "What is the correct signature of the main method?",
+    "options": [
+      "Public static void main (String[ ]args)",
+      "Static public void main (String[ ]args)",
+      "Public void main (String[ ]args)",
+      "Both (i) and (ii)"
+    ],
+    "index": 3,
+    "body": "In Java, the order of `public` and `static` modifiers may be swapped, so both `public static void main(String[] args)` and `static public void main(String[] args)` are valid (**Both (i) and (ii)**, ignoring title-case print capitalization).",
+    "citation": {
+      "label": "Wikipedia · Java virtual machine",
+      "url": "https://en.wikipedia.org/wiki/Java_virtual_machine"
+    }
+  },
+  "sem3_java_2023_105606_q1_s4": {
+    "text": "Which keyword is used to inherit class?",
+    "options": [
+      "Inherit",
+      "Extends",
+      "Inheritance",
+      "Extend"
+    ],
+    "index": 1,
+    "body": "Java uses the **`extends`** keyword for class inheritance.",
+    "citation": {
+      "label": "Wikipedia · Inheritance (OOP)",
+      "url": "https://en.wikipedia.org/wiki/Inheritance_(object-oriented_programming)"
+    }
+  },
+  "sem3_java_2023_105606_q1_s5": {
+    "text": "Which of these methods of thread class is used to suspend a thread for a period of time?",
+    "options": [
+      "Sleep",
+      "terminate",
+      "Suspend",
+      "Stop"
+    ],
+    "index": 0,
+    "body": "`Thread.sleep(long millis)` pauses (**sleeps**) the currently executing thread for the specified duration.",
+    "citation": {
+      "label": "Wikipedia · Thread (computing)",
+      "url": "https://en.wikipedia.org/wiki/Thread_(computing)"
+    }
+  },
+  "sem3_java_2023_105606_q1_s6": {
+    "text": "Identify the corrected definition of a package",
+    "options": [
+      "A package is a collection of editing tools",
+      "A package is a collection of classes",
+      "A package is a collection of classes and interfaces",
+      "A package is a collection of interfaces"
+    ],
+    "index": 2,
+    "body": "A Java **package** is a namespace that groups a **collection of related classes and interfaces** (and sub-packages).",
+    "citation": {
+      "label": "Wikipedia · Java package",
+      "url": "https://en.wikipedia.org/wiki/Java_package"
+    }
+  },
+  "sem3_java_2023_105606_q1_s7": {
+    "text": "Which of the following is true about the anonymous inner class?",
+    "options": [
+      "It has only methods",
+      "Object can't be created",
+      "It has a fixed class name",
+      "It has no class name"
+    ],
+    "index": 3,
+    "body": "An **anonymous inner class** is declared and instantiated in a single expression and **has no class name**.",
+    "citation": {
+      "label": "Wikipedia · Inner class",
+      "url": "https://en.wikipedia.org/wiki/Inner_class"
+    }
+  },
+  "sem3_java_2023_105606_q1_s8": {
+    "text": "Which option is false about the final keyword?",
+    "options": [
+      "A final method cannot be overridden in its subclasses.",
+      "A final class cannot be extended.",
+      "A final class cannot extend other classes.",
+      "A final method can be inherited."
+    ],
+    "index": 2,
+    "body": "A `final` class cannot be subclassed, **but it CAN extend another non-final class** (e.g., `String extends Object`). Thus *“A final class cannot extend other classes”* is **false**.",
+    "citation": {
+      "label": "Wikipedia · final (Java)",
+      "url": "https://en.wikipedia.org/wiki/Final_(Java)"
+    }
+  },
+  "sem3_java_2023_105606_q1_s9": {
+    "text": "In java, jar stands for ___________.",
+    "options": [
+      "Java archive runner",
+      "Java Application Resource",
+      "Java Application Runner",
+      "None of the above"
+    ],
+    "index": 3,
+    "body": "**JAR** stands for **Java ARchive** (a ZIP-based packaging format). None of the printed options gives *Java Archive*, so **None of the above**.",
+    "citation": {
+      "label": "Wikipedia · JAR (file format)",
+      "url": "https://en.wikipedia.org/wiki/JAR_(file_format)"
+    }
+  },
+  "sem3_java_2023_105606_q1_s10": {
+    "text": "What is the use of the intern() method?",
+    "options": [
+      "It return the existing string from memory.",
+      "It creates a new string in the database",
+      "It modifies the existing in the database",
+      "None of the above"
+    ],
+    "index": 0,
+    "body": "`String.intern()` checks the JVM’s string pool and **returns the existing canonical string reference** if an equal string is already pooled (otherwise adds it).",
+    "citation": {
+      "label": "Wikipedia · String interning",
+      "url": "https://en.wikipedia.org/wiki/String_interning"
+    }
   }
 }
