@@ -19293,5 +19293,1293 @@
       "label": "Wikipedia · Two-phase locking",
       "url": "https://en.wikipedia.org/wiki/Two-phase_locking"
     }
+  },
+  "sem2_cpp_2022_55_q1_s1": {
+    "text": "Which of the following is not a type of class?",
+    "options": [
+      "Abstract class",
+      "Final class",
+      "Start class",
+      "String class"
+    ],
+    "index": 2,
+    "body": "Abstract classes, final classes, and string classes are standard OOP concepts. **`Start class`** is not a recognized type of class.",
+    "citation": {
+      "label": "Wikipedia · C++",
+      "url": "https://en.wikipedia.org/wiki/C%2B%2B"
+    }
+  },
+  "sem2_cpp_2022_55_q1_s2": {
+    "text": "Which among the following best describes the inheritance?",
+    "options": [
+      "copying the code already written",
+      "using the code already written once.",
+      "using already defined functions in programming language",
+      "using the data and functions into derived segment."
+    ],
+    "index": 1,
+    "body": "Inheritance promotes code reusability by **using the code already written once** in a base class within derived classes.",
+    "citation": {
+      "label": "Wikipedia · Inheritance (OOP)",
+      "url": "https://en.wikipedia.org/wiki/Inheritance_(object-oriented_programming)"
+    }
+  },
+  "sem2_cpp_2022_55_q1_s3": {
+    "text": "What is the default access specifier for data members or member functions within a class without any specifier in C++?",
+    "options": [
+      "Private",
+      "Protected",
+      "Public",
+      "Depends on compiler"
+    ],
+    "index": 0,
+    "body": "In C++, members of a `class` without an explicit access specifier default to **`private`** (for `struct`, they default to `public`).",
+    "citation": {
+      "label": "Wikipedia · Access modifiers",
+      "url": "https://en.wikipedia.org/wiki/Access_modifiers"
+    }
+  },
+  "sem2_cpp_2022_55_q1_s4": {
+    "text": "Which of the following is not the member of class?",
+    "options": [
+      "Static function",
+      "Friend function",
+      "Constant function",
+      "Virtual function"
+    ],
+    "index": 1,
+    "body": "A **`friend` function** is granted access to private/protected members of a class, but it is **not** a member function of that class.",
+    "citation": {
+      "label": "Wikipedia · Friend function",
+      "url": "https://en.wikipedia.org/wiki/Friend_function"
+    }
+  },
+  "sem2_cpp_2022_55_q1_s5": {
+    "text": "Which constructor will be called from the object created in the code below?\nClass A { int i; A() { \\( i=0 \\); } A (int \\( x=0 \\)) { \\( i=x; \\) } }; A obj1;",
+    "options": [
+      "Default constructor",
+      "Parameterized constructor",
+      "Compile time error",
+      "Run-time error"
+    ],
+    "index": 2,
+    "body": "Both constructors can be called with zero arguments (`A()` and `A(int x = 0)`), so instantiating `A obj1;` causes an **ambiguous overload compile-time error** (and `Class` is also capitalized).",
+    "citation": {
+      "label": "Wikipedia · Constructor (OOP)",
+      "url": "https://en.wikipedia.org/wiki/Constructor_(object-oriented_programming)"
+    }
+  },
+  "sem2_cpp_2022_55_q1_s6": {
+    "text": "To prevent any method from overriding, we declare the method as",
+    "options": [
+      "Static",
+      "const",
+      "final",
+      "None of the above"
+    ],
+    "index": 2,
+    "body": "In modern C++ (C++11+) and Java, declaring a virtual method **`final`** prevents derived classes from overriding it.",
+    "citation": {
+      "label": "Wikipedia · Virtual function",
+      "url": "https://en.wikipedia.org/wiki/Virtual_function"
+    }
+  },
+  "sem2_cpp_2022_55_q1_s7": {
+    "text": "In C++ dynamic memory allocation is accomplished with the operator:",
+    "options": [
+      "new",
+      "this",
+      "malloc",
+      "delete"
+    ],
+    "index": 0,
+    "body": "In C++, dynamic memory allocation is performed using the **`new`** operator (and deallocated using `delete`).",
+    "citation": {
+      "label": "Wikipedia · new and delete (C++)",
+      "url": "https://en.wikipedia.org/wiki/New_and_delete_(C%2B%2B)"
+    }
+  },
+  "sem2_cpp_2022_55_q1_s8": {
+    "text": "When a class serves as base class for many derived classes, the situation is called",
+    "options": [
+      "polymorphism",
+      "hierarchical inheritance",
+      "hybrid inheritance",
+      "multipath inheritance"
+    ],
+    "index": 1,
+    "body": "When a single base class is inherited by multiple derived classes, it is called **hierarchical inheritance**.",
+    "citation": {
+      "label": "Wikipedia · Inheritance (OOP)",
+      "url": "https://en.wikipedia.org/wiki/Inheritance_(object-oriented_programming)"
+    }
+  },
+  "sem2_cpp_2022_55_q1_s9": {
+    "text": "For a method to be an interface between the outside world and a class, it must be declared",
+    "options": [
+      "private",
+      "protected",
+      "public",
+      "external"
+    ],
+    "index": 2,
+    "body": "Methods that form the external interface of a class to outside callers must be declared **`public`**.",
+    "citation": {
+      "label": "Wikipedia · Access modifiers",
+      "url": "https://en.wikipedia.org/wiki/Access_modifiers"
+    }
+  },
+  "sem2_cpp_2022_55_q1_s10": {
+    "text": "Which of the following statement is correct?",
+    "options": [
+      "Base class pointer cannot point to derived class",
+      "Derived class pointer cannot point to base class.",
+      "Pointer to derived class cannot be created",
+      "Pointer to base class cannot be created."
+    ],
+    "index": 1,
+    "body": "A base-class pointer can point to a derived-class object (upcasting), whereas a **derived-class pointer cannot implicitly point to a base-class object**.",
+    "citation": {
+      "label": "Wikipedia · Subtyping",
+      "url": "https://en.wikipedia.org/wiki/Subtyping"
+    }
+  },
+  "sem2_cpp_2013_58_q1_s1": {
+    "text": "Which of the following statements is correct?",
+    "options": [
+      "A reference is stored on heap",
+      "A reference is stored on stack",
+      "A reference is stored in a queue",
+      "A reference is stored in a binary tree"
+    ],
+    "index": 1,
+    "body": "In classic C++ MCQ banks, local references/variables are described as residing on the **stack** (in practice, a reference is an alias that the compiler may optimize away or store in a register).",
+    "citation": {
+      "label": "Wikipedia · Reference (C++)",
+      "url": "https://en.wikipedia.org/wiki/Reference_(C%2B%2B)"
+    }
+  },
+  "sem2_cpp_2013_58_q1_s2": {
+    "text": "How many parameters does a Default Constructor accept?",
+    "options": [
+      "0",
+      "1",
+      "2",
+      "3"
+    ],
+    "index": 0,
+    "body": "A standard **default constructor** can be invoked with **`0` parameters** (zero arguments).",
+    "citation": {
+      "label": "Wikipedia · Constructor (OOP)",
+      "url": "https://en.wikipedia.org/wiki/Constructor_(object-oriented_programming)"
+    }
+  },
+  "sem2_cpp_2013_58_q1_s3": {
+    "text": "Destructor has the same name as the constructor and it is preceded by",
+    "options": [
+      "~",
+      "!",
+      "&amp;",
+      "?"
+    ],
+    "index": 0,
+    "body": "In C++, a destructor has the same name as the class preceded by a tilde **`~`** (e.g., `~Demo()`).",
+    "citation": {
+      "label": "Wikipedia · Destructor (computer programming)",
+      "url": "https://en.wikipedia.org/wiki/Destructor_(computer_programming)"
+    }
+  },
+  "sem2_cpp_2013_58_q1_s4": {
+    "text": "Which of the following types of class allows only one object of it to be created?",
+    "options": [
+      "Virtual class",
+      "Abstract class",
+      "Singleton class",
+      "Friend class"
+    ],
+    "index": 2,
+    "body": "A **Singleton class** restricts instantiation so that **only one object/instance** of the class can exist.",
+    "citation": {
+      "label": "Wikipedia · Singleton pattern",
+      "url": "https://en.wikipedia.org/wiki/Singleton_pattern"
+    }
+  },
+  "sem2_cpp_2013_58_q1_s5": {
+    "text": "Which of the following statements is correct?",
+    "options": [
+      "Two functions having same number of argument, order and type of argument can be overloaded if both functions do not have any default argument",
+      "Overloaded function must have default arguments",
+      "Overloaded function must have default arguments starting from the left of argument list",
+      "A function can be overloaded more than once"
+    ],
+    "index": 3,
+    "body": "In C++, **a function can be overloaded more than once** as long as each overload has a distinct parameter signature (number, types, or order of parameters).",
+    "citation": {
+      "label": "Wikipedia · Function overloading",
+      "url": "https://en.wikipedia.org/wiki/Function_overloading"
+    }
+  },
+  "sem2_cpp_2013_58_q1_s6": {
+    "text": "Which of the following statements is incorrect?",
+    "options": [
+      "Default arguments can be provided for pointers to functions",
+      "A function can have all its arguments as default",
+      "Default argument cannot be provided for pointers to functions",
+      "A default argument cannot be redefined in later declaration"
+    ],
+    "index": 0,
+    "body": "In C++, default arguments are **not** allowed on function pointer declarations; therefore *“Default arguments can be provided for pointers to functions”* is **incorrect**.",
+    "citation": {
+      "label": "Wikipedia · Default argument",
+      "url": "https://en.wikipedia.org/wiki/Default_argument"
+    }
+  },
+  "sem2_cpp_2013_58_q1_s7": {
+    "text": "Which of the following is not a type of constructor?",
+    "options": [
+      "Copy constructor",
+      "Friend constructor",
+      "Default constructor",
+      "Parameterized constructor"
+    ],
+    "index": 1,
+    "body": "C++ defines default, parameterized, and copy constructors. **`Friend constructor`** is not a type of constructor.",
+    "citation": {
+      "label": "Wikipedia · Constructor (OOP)",
+      "url": "https://en.wikipedia.org/wiki/Constructor_(object-oriented_programming)"
+    }
+  },
+  "sem2_cpp_2013_58_q1_s8": {
+    "text": "Which of the following access specifies is used in a class definition by default?",
+    "options": [
+      "Protected",
+      "Public",
+      "Private",
+      "Friend"
+    ],
+    "index": 2,
+    "body": "The default access specifier for a C++ `class` definition is **`private`**.",
+    "citation": {
+      "label": "Wikipedia · Access modifiers",
+      "url": "https://en.wikipedia.org/wiki/Access_modifiers"
+    }
+  },
+  "sem2_cpp_2013_58_q1_s9": {
+    "text": "Which of the following statements is correct with respect to the use of friend keyword inside a class?",
+    "options": [
+      "A private data member can be declared as a friend",
+      "A class may be declared as a friend",
+      "An object may be declared as a friend",
+      "We can use friend keyword as a class name"
+    ],
+    "index": 1,
+    "body": "In C++, **a class may be declared as a `friend`** of another class (`friend class Helper;`), granting all its member functions access to private/protected members.",
+    "citation": {
+      "label": "Wikipedia · Friend function",
+      "url": "https://en.wikipedia.org/wiki/Friend_function"
+    }
+  },
+  "sem2_cpp_2013_58_q1_s10": {
+    "text": "How many types of polymorphisms are supported by C++?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "index": 1,
+    "body": "C++ supports **`2`** main types of polymorphism: **compile-time** (function/operator overloading, templates) and **run-time** (virtual functions).",
+    "citation": {
+      "label": "Wikipedia · Polymorphism (CS)",
+      "url": "https://en.wikipedia.org/wiki/Polymorphism_(computer_science)"
+    }
+  },
+  "sem2_cpp_2024_100313_q1_s1": {
+    "text": "What is the default access specifier for class members in C++?",
+    "options": [
+      "public",
+      "protected",
+      "private",
+      "internal"
+    ],
+    "index": 2,
+    "body": "In C++, class members default to **`private`** access unless specified otherwise.",
+    "citation": {
+      "label": "Wikipedia · Access modifiers",
+      "url": "https://en.wikipedia.org/wiki/Access_modifiers"
+    }
+  },
+  "sem2_cpp_2024_100313_q1_s2": {
+    "text": "What will be the output of the following code?\n#include <iostream>\nclass Test {\npublic:\nTest() { std::cout << \"Constructor\"; }\n~Test() { std::cout << \"Destructor\"; }\n};\nint main() {\nTest t;\nreturn 0;\n}",
+    "options": [
+      "Constructor",
+      "ConstructorDestructor",
+      "Destructor",
+      "DestructorConstructor"
+    ],
+    "index": 1,
+    "body": "When `Test t` is constructed at the start of `main()`, `Test()` prints `Constructor`; when `main()` returns and `t` goes out of scope, `~Test()` prints `Destructor`. Compiled & verified with `g++ -std=c++17`: **`ConstructorDestructor`**.",
+    "citation": {
+      "label": "Wikipedia · Destructor (computer programming)",
+      "url": "https://en.wikipedia.org/wiki/Destructor_(computer_programming)"
+    }
+  },
+  "sem2_cpp_2024_100313_q1_s3": {
+    "text": "What will be the output of the following code?\n#include <iostream>\nvoid display(int x) { std::cout << \"Int\"; }\nvoid display(double x) { std::cout << \"Double\"; }\nint main() {\ndisplay(5.5f);\n}",
+    "options": [
+      "Int",
+      "Float",
+      "Double",
+      "Error"
+    ],
+    "index": 2,
+    "body": "Passing `5.5f` (`float`) triggers floating-point promotion to `double` (preferred over narrowing conversion to `int`), calling `display(double)`. Compiled & verified with `g++ -std=c++17`: **`Double`**.",
+    "citation": {
+      "label": "Wikipedia · Function overloading",
+      "url": "https://en.wikipedia.org/wiki/Function_overloading"
+    }
+  },
+  "sem2_cpp_2024_100313_q1_s4": {
+    "text": "What is the output of the following code snippet?\nint arr[] = {1, 2, 3};\nint* p = arr;\ncout << *(p + 1);",
+    "options": [
+      "1",
+      "3",
+      "2",
+      "Error"
+    ],
+    "index": 2,
+    "body": "`p` points to `arr[0]`; `*(p + 1)` dereferences `arr[1]`, which is **`2`**. Compiled & verified with `g++ -std=c++17`.",
+    "citation": {
+      "label": "Wikipedia · C++",
+      "url": "https://en.wikipedia.org/wiki/C%2B%2B"
+    }
+  },
+  "sem2_cpp_2024_100313_q1_s5": {
+    "text": "What is the output of the following code snippet?\nstring s = \"C++\";\ns += \" Rocks\";\ncout << s;",
+    "options": [
+      "C++",
+      "C++ Rocks",
+      "Rocks",
+      "Error"
+    ],
+    "index": 1,
+    "body": "`s += \" Rocks\"` appends `\" Rocks\"` to `\"C++\"`. Compiled & verified with `g++ -std=c++17`: **`C++ Rocks`**.",
+    "citation": {
+      "label": "Wikipedia · C++",
+      "url": "https://en.wikipedia.org/wiki/C%2B%2B"
+    }
+  },
+  "sem2_cpp_2024_100313_q1_s6": {
+    "text": "Which of the following statement is incorrect?",
+    "options": [
+      "A static member function cannot be declared as virtual function",
+      "Static and non-static functions with identical signatures cannot coexist in the same class in C++.",
+      "A static member function cannot access the “this pointer”",
+      "A non static member function can access only non static data members of a class."
+    ],
+    "index": 3,
+    "body": "A non-static member function **can access both static and non-static** data members of its class. Therefore statement (d) is **incorrect**.",
+    "citation": {
+      "label": "Wikipedia · C++",
+      "url": "https://en.wikipedia.org/wiki/C%2B%2B"
+    }
+  },
+  "sem2_cpp_2024_100313_q1_s7": {
+    "text": "Identify the correct function template syntax.",
+    "options": [
+      "template function<T> void show(T t);",
+      "function template<T> show(T t);",
+      "template<class> show(T t);",
+      "template<typename T> void show(T t);"
+    ],
+    "index": 3,
+    "body": "The valid C++ function template syntax is **`template<typename T> void show(T t);`**.",
+    "citation": {
+      "label": "Wikipedia · Template (C++)",
+      "url": "https://en.wikipedia.org/wiki/Template_(C%2B%2B)"
+    }
+  },
+  "sem2_cpp_2024_100313_q1_s8": {
+    "text": "What will be the output of this code?\n#include <iostream>\nclass Demo {\npublic:\nvoid show() { std::cout << \"Hello\"; }\n};\nint main() {\nDemo d, *ptr = &d;\nptr->show();\n}",
+    "options": [
+      "Hello",
+      "Error",
+      "show",
+      "None"
+    ],
+    "index": 0,
+    "body": "`ptr` points to `Demo d`, so `ptr->show()` invokes `Demo::show()`. Compiled & verified with `g++ -std=c++17`: **`Hello`**.",
+    "citation": {
+      "label": "Wikipedia · C++",
+      "url": "https://en.wikipedia.org/wiki/C%2B%2B"
+    }
+  },
+  "sem2_cpp_2024_100313_q1_s9": {
+    "text": "What happens when a derived class object is assigned to a base class pointer?\nclass Base { };\nclass Derived : public Base { };\nint main() {\nDerived d;\nBase* b = &d;\n}",
+    "options": [
+      "Error",
+      "Not allowed",
+      "Requires template",
+      "Upcasting; allowed"
+    ],
+    "index": 3,
+    "body": "Assigning the address of a publicly derived object to a base-class pointer (`Base* b = &d;`) is safe implicit **upcasting; allowed**.",
+    "citation": {
+      "label": "Wikipedia · Subtyping",
+      "url": "https://en.wikipedia.org/wiki/Subtyping"
+    }
+  },
+  "sem2_cpp_2024_100313_q1_s10": {
+    "text": "What is the output of this code?\n#include <iostream>\nclass A {\npublic:\n~A() { std::cout << \"Destructor \"; }\n};\nint main() {\ntry {\nA a;\nthrow 1;\n} catch (...) {\nstd::cout << \"Caught\";\n}\n}",
+    "options": [
+      "Caught Destructor",
+      "Destructor Caught",
+      "Caught",
+      "Error"
+    ],
+    "index": 1,
+    "body": "When `throw 1;` unwinds the `try` block stack, local object `a` is destroyed first (printing `Destructor `), and then the `catch (...)` handler runs (printing `Caught`). Compiled & verified with `g++ -std=c++17`: **`Destructor Caught`**.",
+    "citation": {
+      "label": "Wikipedia · Exception handling",
+      "url": "https://en.wikipedia.org/wiki/Exception_handling"
+    }
+  },
+  "sem4_se_2022_55_q1_s1": {
+    "text": "The spiral model was originally proposed by",
+    "options": [
+      "IBM",
+      "Barry Boehm",
+      "Pressman",
+      "Royce"
+    ],
+    "index": 1,
+    "body": "The **spiral model** of software development (combining iterative prototyping with risk analysis) was proposed by **Barry Boehm** in 1986.",
+    "citation": {
+      "label": "Wikipedia · Spiral model",
+      "url": "https://en.wikipedia.org/wiki/Spiral_model"
+    }
+  },
+  "sem4_se_2022_55_q1_s2": {
+    "text": "Measure of reliability is given by",
+    "options": [
+      "mean time between success",
+      "MTBF",
+      "mean reliable",
+      "MTTR"
+    ],
+    "index": 1,
+    "body": "Software/system reliability is commonly measured by **MTBF (Mean Time Between Failures)**.",
+    "citation": {
+      "label": "Wikipedia · Mean time between failures",
+      "url": "https://en.wikipedia.org/wiki/Mean_time_between_failures"
+    }
+  },
+  "sem4_se_2022_55_q1_s3": {
+    "text": "Which of the following is not a use of a CASE tool?",
+    "options": [
+      "It supports structured analysis and design (SA/SD)",
+      "It maintains the data dictionary",
+      "It checks whether DFDs are balanced or not",
+      "It compiles with the available system"
+    ],
+    "index": 3,
+    "body": "CASE tools support SA/SD, maintain data dictionaries, and check DFD balancing. *“It compiles with the available system”* is **not** a standard use of a CASE tool.",
+    "citation": {
+      "label": "Wikipedia · CASE tools",
+      "url": "https://en.wikipedia.org/wiki/Computer-aided_software_engineering"
+    }
+  },
+  "sem4_se_2022_55_q1_s4": {
+    "text": "Name of an evaluation technique to assess the quality of test cases is",
+    "options": [
+      "mutation analysis",
+      "validation",
+      "verification",
+      "performance analysis"
+    ],
+    "index": 0,
+    "body": "**Mutation analysis (testing)** evaluates the quality/adequacy of a test suite by introducing small faults (mutants) and measuring how many the tests detect.",
+    "citation": {
+      "label": "Wikipedia · Mutation testing",
+      "url": "https://en.wikipedia.org/wiki/Mutation_testing"
+    }
+  },
+  "sem4_se_2022_55_q1_s5": {
+    "text": "What is the most popular model for student program?",
+    "options": [
+      "Waterfall model",
+      "Built-and-fix model",
+      "Spiral model",
+      "Rational unified model"
+    ],
+    "index": 1,
+    "body": "The informal **build-and-fix model** (code first, debug later with little planning) is the most common approach used for small student programs.",
+    "citation": {
+      "label": "Wikipedia · Waterfall model",
+      "url": "https://en.wikipedia.org/wiki/Waterfall_model"
+    }
+  },
+  "sem4_se_2022_55_q1_s6": {
+    "text": "Which of the following is not a part of bug report?",
+    "options": [
+      "Test case",
+      "Output",
+      "Software version",
+      "LOC"
+    ],
+    "index": 3,
+    "body": "A bug report includes the test case/steps to reproduce, actual/expected output, and software version — **LOC (Lines of Code)** is a size metric, not part of a bug report.",
+    "citation": {
+      "label": "Wikipedia · Software bug",
+      "url": "https://en.wikipedia.org/wiki/Software_bug"
+    }
+  },
+  "sem4_se_2022_55_q1_s7": {
+    "text": "Independent modules are easier to maintain and test because of",
+    "options": [
+      "code modification is limited",
+      "reusable modules are possible",
+      "error propagation is reduced",
+      "All of the above"
+    ],
+    "index": 3,
+    "body": "Independent (low-coupling, high-cohesion) modules limit code modifications, enable reuse, and reduce error propagation; hence **All of the above**.",
+    "citation": {
+      "label": "Wikipedia · Modularity",
+      "url": "https://en.wikipedia.org/wiki/Modularity"
+    }
+  },
+  "sem4_se_2022_55_q1_s8": {
+    "text": "In size-oriented metrics, metrics are developed based on the",
+    "options": [
+      "number of functions",
+      "number of user inputs",
+      "number of lines of code",
+      "amount of memory usage"
+    ],
+    "index": 2,
+    "body": "**Size-oriented metrics** normalize project data (cost, defects, effort) by the **number of lines of code (LOC / KLOC)**.",
+    "citation": {
+      "label": "Wikipedia · Software metric",
+      "url": "https://en.wikipedia.org/wiki/Software_metric"
+    }
+  },
+  "sem4_se_2022_55_q1_s9": {
+    "text": "Classes communicate with one another via",
+    "options": [
+      "processed information",
+      "interfaces",
+      "messages",
+      "coupling"
+    ],
+    "index": 2,
+    "body": "In object-oriented systems, objects/classes communicate with one another by passing **messages** (method calls).",
+    "citation": {
+      "label": "Wikipedia · Message passing",
+      "url": "https://en.wikipedia.org/wiki/Message_passing"
+    }
+  },
+  "sem4_se_2022_55_q1_s10": {
+    "text": "Software is not considered to be collection of executable programming code, associated libraries and documentations.",
+    "options": [
+      "Statement is true",
+      "Software is only data structures with algorithms",
+      "Statement is false",
+      "Statement underestimates software"
+    ],
+    "index": 2,
+    "body": "Software explicitly **includes** executable programs, associated libraries, data structures, and documentation — so the negated statement is **false**.",
+    "citation": {
+      "label": "Wikipedia · Software",
+      "url": "https://en.wikipedia.org/wiki/Software"
+    }
+  },
+  "sem4_se_2021_56_q1_s1": {
+    "text": "The incremental model is a result of combination of elements of which two models?",
+    "options": [
+      "Build and FIX model and waterfall model",
+      "Linear model and RAD model",
+      "Waterfall model and RAD model",
+      "Linear model and Prototyping model"
+    ],
+    "index": 2,
+    "body": "The **incremental model** combines the linear sequential phases of the **waterfall model** with the iterative philosophy of the **RAD / prototyping model**.",
+    "citation": {
+      "label": "Wikipedia · Incremental build model",
+      "url": "https://en.wikipedia.org/wiki/Incremental_build_model"
+    }
+  },
+  "sem4_se_2021_56_q1_s2": {
+    "text": "The CMM model is a technique to",
+    "options": [
+      "automatically maintain software reliability",
+      "improve the software process",
+      "test the software",
+      "All of the mentioned"
+    ],
+    "index": 1,
+    "body": "The **Capability Maturity Model (CMM)** is a framework to assess and **improve the software development process** across five maturity levels.",
+    "citation": {
+      "label": "Wikipedia · Capability Maturity Model",
+      "url": "https://en.wikipedia.org/wiki/Capability_Maturity_Model"
+    }
+  },
+  "sem4_se_2021_56_q1_s3": {
+    "text": "Maintenance testing is performed using which methodology?",
+    "options": [
+      "Retesting",
+      "Sanity testing",
+      "Breadth test and depth test",
+      "Confirmation testing"
+    ],
+    "index": 2,
+    "body": "In Pressman’s software engineering framework, **maintenance (regression) testing** uses **breadth tests and depth tests** to re-exercise both modified and unchanged parts of the system.",
+    "citation": {
+      "label": "Wikipedia · Regression testing",
+      "url": "https://en.wikipedia.org/wiki/Regression_testing"
+    }
+  },
+  "sem4_se_2021_56_q1_s4": {
+    "text": "Boundary value analysis belongs to",
+    "options": [
+      "white box testing",
+      "black box testing",
+      "white box and black box testing",
+      "None of the mentioned"
+    ],
+    "index": 1,
+    "body": "**Boundary value analysis (BVA)** designs tests around input/output domain boundaries without inspecting internal code, making it a **black-box testing** technique.",
+    "citation": {
+      "label": "Wikipedia · Boundary-value analysis",
+      "url": "https://en.wikipedia.org/wiki/Boundary-value_analysis"
+    }
+  },
+  "sem4_se_2021_56_q1_s5": {
+    "text": "\"An ordering system may be adapted to cope with a centralized ordering process in one company and a distributed process in another.\" Which category the example belongs to?",
+    "options": [
+      "Process specialization",
+      "Platform specialization",
+      "Environment specialization",
+      "Functional specialization"
+    ],
+    "index": 0,
+    "body": "Adapting an ordering system between a *centralized* business workflow and a *distributed* workflow is an example of **process specialization**.",
+    "citation": {
+      "label": "Wikipedia · Requirements analysis",
+      "url": "https://en.wikipedia.org/wiki/Requirements_analysis"
+    }
+  },
+  "sem4_se_2021_56_q1_s6": {
+    "text": "... is a measure of the degree of interdependence between modules.",
+    "options": [
+      "Cohesion",
+      "Coupling",
+      "None of the mentioned",
+      "All of the mentioned"
+    ],
+    "index": 1,
+    "body": "**Coupling** measures the degree of **interdependence between software modules** (low coupling is desirable).",
+    "citation": {
+      "label": "Wikipedia · Coupling (computer programming)",
+      "url": "https://en.wikipedia.org/wiki/Coupling_(computer_programming)"
+    }
+  },
+  "sem4_se_2021_56_q1_s7": {
+    "text": "... and ... are the two issues of requirement analysis.",
+    "options": [
+      "Performance, design",
+      "Stakeholder, developer",
+      "Functional, non-functional",
+      "None of the mentioned"
+    ],
+    "index": 2,
+    "body": "Requirements analysis primarily classifies and balances **functional** and **non-functional** requirements.",
+    "citation": {
+      "label": "Wikipedia · Requirements analysis",
+      "url": "https://en.wikipedia.org/wiki/Requirements_analysis"
+    }
+  },
+  "sem4_se_2021_56_q1_s8": {
+    "text": "Which granularity level of testing checks the behavior of module cooperation?",
+    "options": [
+      "Unit testing",
+      "Integration testing",
+      "Acceptance testing",
+      "Regression testing"
+    ],
+    "index": 1,
+    "body": "**Integration testing** verifies interfaces and **cooperation between combined modules**.",
+    "citation": {
+      "label": "Wikipedia · Integration testing",
+      "url": "https://en.wikipedia.org/wiki/Integration_testing"
+    }
+  },
+  "sem4_se_2021_56_q1_s9": {
+    "text": "Which of the following states that work expands to fill the time available?",
+    "options": [
+      "CASE tool",
+      "Pricing to win",
+      "Parkinson's law",
+      "Expert judgment"
+    ],
+    "index": 2,
+    "body": "**Parkinson’s law** states: *“Work expands so as to fill the time available for its completion.”*",
+    "citation": {
+      "label": "Wikipedia · Parkinson's law",
+      "url": "https://en.wikipedia.org/wiki/Parkinson%27s_law"
+    }
+  },
+  "sem4_se_2021_56_q1_s10": {
+    "text": "A company needs to develop digital signal processing software for one of its newest inventions. The software is expected to have 40000 lines of code. The company needs to determine the effort in person-months needed to develop this software using the basic COCOMO model. The multiplicative factor for this model is given as 2.8 for the software development on embedded systems, while the exponentiation factor is given as 1.20. What is the estimated effort in person-months?",
+    "options": [
+      "234.25",
+      "932.50",
+      "287.80",
+      "122.40"
+    ],
+    "index": 0,
+    "body": "Basic COCOMO embedded mode: $E = a (\\text{KLOC})^b = 2.8 \\times (40)^{1.20} = 2.8 \\times 83.65 \\approx 234.22\\text{ person-months}$ (closest printed choice: **`234.25`**).",
+    "citation": {
+      "label": "Wikipedia · COCOMO",
+      "url": "https://en.wikipedia.org/wiki/COCOMO"
+    }
+  },
+  "sem4_se_2020_57_q1_s1": {
+    "text": "A characteristic of a software system that can lead to a system error is known as",
+    "options": [
+      "human error or mistake",
+      "system fault",
+      "system error",
+      "system failure"
+    ],
+    "index": 1,
+    "body": "A **system fault** (defect/bug) is a static characteristic in software that can trigger an erroneous state (error) and ultimately a system failure.",
+    "citation": {
+      "label": "Wikipedia · Software bug",
+      "url": "https://en.wikipedia.org/wiki/Software_bug"
+    }
+  },
+  "sem4_se_2020_57_q1_s2": {
+    "text": "Which of the following is a complementary approach to function-oriented approach?",
+    "options": [
+      "Object-oriented analysis",
+      "Object-oriented design",
+      "Structured approach",
+      "Both object-oriented analysis and design"
+    ],
+    "index": 3,
+    "body": "The **object-oriented approach** (**both object-oriented analysis and design**) complements the traditional function-oriented/structured approach.",
+    "citation": {
+      "label": "Wikipedia · Unified Modeling Language",
+      "url": "https://en.wikipedia.org/wiki/Unified_Modeling_Language"
+    }
+  },
+  "sem4_se_2020_57_q1_s3": {
+    "text": "Which of the following is not a use of a CASE tool?",
+    "options": [
+      "It supports structured analysis and design (SA/SD)",
+      "It maintains the data dictionary",
+      "It checks whether DFDs are balanced or not",
+      "It complies with the available system"
+    ],
+    "index": 3,
+    "body": "CASE tools support SA/SD, data dictionaries, and DFD balancing. *“It complies with the available system”* is **not** a standard use of a CASE tool.",
+    "citation": {
+      "label": "Wikipedia · CASE tools",
+      "url": "https://en.wikipedia.org/wiki/Computer-aided_software_engineering"
+    }
+  },
+  "sem4_se_2020_57_q1_s4": {
+    "text": "Name of an evaluation technique to assess the quality of test cases is",
+    "options": [
+      "mutation analysis",
+      "validation",
+      "verification",
+      "performance analysis"
+    ],
+    "index": 0,
+    "body": "**Mutation analysis** evaluates the effectiveness of test cases by injecting synthetic faults (mutants).",
+    "citation": {
+      "label": "Wikipedia · Mutation testing",
+      "url": "https://en.wikipedia.org/wiki/Mutation_testing"
+    }
+  },
+  "sem4_se_2020_57_q1_s5": {
+    "text": "Which of the following is not a part of bug report?",
+    "options": [
+      "Test case",
+      "Output",
+      "Software version",
+      "LOC"
+    ],
+    "index": 3,
+    "body": "**LOC (Lines of Code)** is a size metric, **not** part of a bug report.",
+    "citation": {
+      "label": "Wikipedia · Software bug",
+      "url": "https://en.wikipedia.org/wiki/Software_bug"
+    }
+  },
+  "sem4_se_2020_57_q1_s6": {
+    "text": "Cyclomatic complexity method comes under which testing method?",
+    "options": [
+      "Yellow box",
+      "White box",
+      "Grey box",
+      "Black box"
+    ],
+    "index": 1,
+    "body": "McCabe’s **cyclomatic complexity** is computed from the program’s control-flow graph to guide basis-path testing — a **white-box testing** technique.",
+    "citation": {
+      "label": "Wikipedia · Cyclomatic complexity",
+      "url": "https://en.wikipedia.org/wiki/Cyclomatic_complexity"
+    }
+  },
+  "sem4_se_2020_57_q1_s7": {
+    "text": "In size-oriented metrics, metrics are developed based on the",
+    "options": [
+      "number of functions",
+      "number of user inputs",
+      "number of lines of code",
+      "amount of memory usage"
+    ],
+    "index": 2,
+    "body": "**Size-oriented metrics** are derived from the **number of lines of code (LOC)**.",
+    "citation": {
+      "label": "Wikipedia · Software metric",
+      "url": "https://en.wikipedia.org/wiki/Software_metric"
+    }
+  },
+  "sem4_se_2020_57_q1_s8": {
+    "text": "Which one of the following is not desired in a good Software Requirement Specifications (SRS) document?",
+    "options": [
+      "Functional requirements",
+      "Non-functional requirements",
+      "Goals of implementation",
+      "Algorithms for software implementation"
+    ],
+    "index": 3,
+    "body": "An SRS specifies *what* the software must do, **not *how*** it is implemented. **Algorithms for software implementation** belong in design, not in an SRS.",
+    "citation": {
+      "label": "Wikipedia · Software requirements specification",
+      "url": "https://en.wikipedia.org/wiki/Software_requirements_specification"
+    }
+  },
+  "sem4_se_2020_57_q1_s9": {
+    "text": "A software organization has been assessed at SEI CMM Level 4. Which of the following does the organization need to practice beside Process Change Management and Technology Change Management in order to achieve Level 5?",
+    "options": [
+      "Defect detection",
+      "Defect prevention",
+      "Defect isolation",
+      "Defect propagation"
+    ],
+    "index": 1,
+    "body": "To move from **CMM Level 4 (Managed)** to **Level 5 (Optimizing)**, key process areas include **Defect Prevention**, Technology Change Management, and Process Change Management.",
+    "citation": {
+      "label": "Wikipedia · Capability Maturity Model",
+      "url": "https://en.wikipedia.org/wiki/Capability_Maturity_Model"
+    }
+  },
+  "sem4_se_2020_57_q1_s10": {
+    "text": "...... is a measure of the degree of interdependence between modules.",
+    "options": [
+      "Cohesion",
+      "Coupling",
+      "None of the above",
+      "All of the above"
+    ],
+    "index": 1,
+    "body": "**Coupling** measures the degree of **interdependence between modules**.",
+    "citation": {
+      "label": "Wikipedia · Coupling (computer programming)",
+      "url": "https://en.wikipedia.org/wiki/Coupling_(computer_programming)"
+    }
+  },
+  "sem4_se_2019_58_q1_s1": {
+    "text": "The spiral model was originally proposed by",
+    "options": [
+      "IBM",
+      "Barry Boehm",
+      "Pressman",
+      "Royce"
+    ],
+    "index": 1,
+    "body": "The **spiral model** was proposed by **Barry Boehm**.",
+    "citation": {
+      "label": "Wikipedia · Spiral model",
+      "url": "https://en.wikipedia.org/wiki/Spiral_model"
+    }
+  },
+  "sem4_se_2019_58_q1_s2": {
+    "text": "In what type of coupling, the complete data structure is passed from one module to another?",
+    "options": [
+      "Control coupling",
+      "External coupling",
+      "Stamp coupling",
+      "Content coupling"
+    ],
+    "index": 2,
+    "body": "In **stamp coupling**, modules share a **complete composite data structure** (e.g., struct/record) even when only a subset of its fields is used.",
+    "citation": {
+      "label": "Wikipedia · Coupling (computer programming)",
+      "url": "https://en.wikipedia.org/wiki/Coupling_(computer_programming)"
+    }
+  },
+  "sem4_se_2019_58_q1_s3": {
+    "text": "Measure of reliability is given by",
+    "options": [
+      "mean time between success",
+      "MTBF",
+      "mean reliable",
+      "MTTR"
+    ],
+    "index": 1,
+    "body": "Reliability is commonly measured using **MTBF (Mean Time Between Failures)**.",
+    "citation": {
+      "label": "Wikipedia · Mean time between failures",
+      "url": "https://en.wikipedia.org/wiki/Mean_time_between_failures"
+    }
+  },
+  "sem4_se_2019_58_q1_s4": {
+    "text": "Which one of the following is not desired in a good Software Requirement Specifications (SRS) document?",
+    "options": [
+      "Functional requirements",
+      "Goals of implementation",
+      "Non-functional requirements",
+      "Algorithms for software implementation"
+    ],
+    "index": 3,
+    "body": "**Algorithms for software implementation** are design details and are **not** desired inside an SRS.",
+    "citation": {
+      "label": "Wikipedia · Software requirements specification",
+      "url": "https://en.wikipedia.org/wiki/Software_requirements_specification"
+    }
+  },
+  "sem4_se_2019_58_q1_s5": {
+    "text": "... is a measure of the degree of interdependence between modules.",
+    "options": [
+      "Cohesion",
+      "Global variable",
+      "Coupling",
+      "Call sequence"
+    ],
+    "index": 2,
+    "body": "**Coupling** measures the degree of **interdependence between modules**.",
+    "citation": {
+      "label": "Wikipedia · Coupling (computer programming)",
+      "url": "https://en.wikipedia.org/wiki/Coupling_(computer_programming)"
+    }
+  },
+  "sem4_se_2019_58_q1_s6": {
+    "text": "If all tasks must be executed in the same time-span, what type of cohesion is being exhibited?",
+    "options": [
+      "Functional",
+      "Spatial",
+      "Temporal",
+      "Sequential"
+    ],
+    "index": 2,
+    "body": "**Temporal cohesion** groups tasks that must execute during the **same time span** (e.g., system startup or shutdown routines).",
+    "citation": {
+      "label": "Wikipedia · Cohesion (computer science)",
+      "url": "https://en.wikipedia.org/wiki/Cohesion_(computer_science)"
+    }
+  },
+  "sem4_se_2019_58_q1_s7": {
+    "text": "Independent modules are easier to maintain and test because of",
+    "options": [
+      "code modification is limited",
+      "reusable modules are possible",
+      "error propagation is reduced",
+      "All of the above"
+    ],
+    "index": 3,
+    "body": "Independent modules limit code edits, support reuse, and curb error propagation; hence **All of the above**.",
+    "citation": {
+      "label": "Wikipedia · Modularity",
+      "url": "https://en.wikipedia.org/wiki/Modularity"
+    }
+  },
+  "sem4_se_2019_58_q1_s8": {
+    "text": "From the following, which quality deals with maintaining the quality of the software product?",
+    "options": [
+      "Quality assurance",
+      "Quality efficiency",
+      "Quality control",
+      "Quality calculation"
+    ],
+    "index": 0,
+    "body": "**Software Quality Assurance (SQA)** establishes and monitors processes to **maintain software quality** throughout development.",
+    "citation": {
+      "label": "Wikipedia · Software quality assurance",
+      "url": "https://en.wikipedia.org/wiki/Software_quality_assurance"
+    }
+  },
+  "sem4_se_2019_58_q1_s9": {
+    "text": "Classes communicate with one another via",
+    "options": [
+      "processed information",
+      "interfaces",
+      "messages",
+      "coupling"
+    ],
+    "index": 2,
+    "body": "Classes/objects communicate with each other via **messages**.",
+    "citation": {
+      "label": "Wikipedia · Message passing",
+      "url": "https://en.wikipedia.org/wiki/Message_passing"
+    }
+  },
+  "sem4_se_2019_58_q1_s10": {
+    "text": "Software is not considered to be collection of executable programming code, associated libraries and documentations.",
+    "options": [
+      "Statement is true",
+      "Software is only data structures with algorithms",
+      "Statement is false",
+      "Statement underestimates software"
+    ],
+    "index": 2,
+    "body": "Software includes executable code, libraries, and documentation — so the given statement is **false**.",
+    "citation": {
+      "label": "Wikipedia · Software",
+      "url": "https://en.wikipedia.org/wiki/Software"
+    }
+  },
+  "sem4_se_2018_59_q1_s2": {
+    "text": "What is the most popular model for student program?",
+    "options": [
+      "Waterfall model",
+      "Built-and-fix model",
+      "Spiral model",
+      "Rational unified model"
+    ],
+    "index": 1,
+    "body": "The **build-and-fix model** is the most common informal approach for small student programs.",
+    "citation": {
+      "label": "Wikipedia · Waterfall model",
+      "url": "https://en.wikipedia.org/wiki/Waterfall_model"
+    }
+  },
+  "sem4_se_2018_59_q1_s3": {
+    "text": "Which model is suitable for stable and known requirements?",
+    "options": [
+      "Spiral model",
+      "Prototyping model",
+      "Waterfall model",
+      "Iterative enhancement model"
+    ],
+    "index": 2,
+    "body": "The **waterfall model** works best when requirements are **stable, clear, and well known** upfront.",
+    "citation": {
+      "label": "Wikipedia · Waterfall model",
+      "url": "https://en.wikipedia.org/wiki/Waterfall_model"
+    }
+  },
+  "sem4_se_2018_59_q1_s7": {
+    "text": "All verification activities are ... testing.",
+    "options": [
+      "dynamic testing",
+      "functional testing",
+      "structural testing"
+    ],
+    "body": "Verification encompasses **static** activities (reviews, walkthroughs, inspections, formal proofs) — **not** dynamic, functional, or structural testing alone. Because *static testing* is absent from the options, this item is left ungraded.",
+    "citation": {
+      "label": "Wikipedia · Software quality assurance",
+      "url": "https://en.wikipedia.org/wiki/Software_quality_assurance"
+    }
+  },
+  "sem4_se_2018_59_q1_s8": {
+    "text": "Boundary value analysis generates x test cases for n variables. The value of x is",
+    "options": [
+      "\\( 8n+1 \\)",
+      "\\( 4n+1 \\)",
+      "\\( 6n+1 \\)",
+      "\\( 2n+1 \\)"
+    ],
+    "index": 1,
+    "body": "Standard **Boundary Value Analysis (BVA)** selects 4 boundary values plus 1 nominal value per variable, producing **`4n + 1`** test cases for $n$ independent variables (`6n + 1` is for *robust* BVA).",
+    "citation": {
+      "label": "Wikipedia · Boundary-value analysis",
+      "url": "https://en.wikipedia.org/wiki/Boundary-value_analysis"
+    }
+  },
+  "sem4_se_2018_59_q1_s9": {
+    "text": "Risk is defined as",
+    "options": [
+      "probability x priority",
+      "probability x size",
+      "priority x size",
+      "probability x impact"
+    ],
+    "index": 3,
+    "body": "Risk exposure is classically defined as **`probability × impact`** (likelihood of occurrence multiplied by severity of loss).",
+    "citation": {
+      "label": "Wikipedia · Risk management",
+      "url": "https://en.wikipedia.org/wiki/Risk_management"
+    }
+  },
+  "sem4_se_2018_59_q1_s10": {
+    "text": "A fault is nothing but a/an",
+    "options": [
+      "error",
+      "defect",
+      "mistake",
+      "All of the above"
+    ],
+    "index": 1,
+    "body": "In IEEE/ISTQB software testing terminology, a **fault** is synonymous with a **defect** (bug) in the software.",
+    "citation": {
+      "label": "Wikipedia · Software bug",
+      "url": "https://en.wikipedia.org/wiki/Software_bug"
+    }
+  },
+  "sem3_se_2025_105504_q1_s1": {
+    "text": "Which model is most suitable for high-risk projects?",
+    "options": [
+      "Spiral Model",
+      "Waterfall Model",
+      "Prototyping",
+      "Incremental Model"
+    ],
+    "index": 0,
+    "body": "The **Spiral Model** explicitly integrates risk analysis into every iteration, making it most suitable for **high-risk projects**.",
+    "citation": {
+      "label": "Wikipedia · Spiral model",
+      "url": "https://en.wikipedia.org/wiki/Spiral_model"
+    }
+  },
+  "sem3_se_2025_105504_q1_s2": {
+    "text": "Which model is also known as the linear sequential model?",
+    "options": [
+      "Agile Model",
+      "Spiral Model",
+      "Waterfall Model",
+      "RAD Model"
+    ],
+    "index": 2,
+    "body": "The **Waterfall Model** is also called the **linear sequential model** because each phase flows sequentially into the next.",
+    "citation": {
+      "label": "Wikipedia · Waterfall model",
+      "url": "https://en.wikipedia.org/wiki/Waterfall_model"
+    }
+  },
+  "sem3_se_2025_105504_q1_s3": {
+    "text": "Which of the following is the primary goal of requirement analysis?",
+    "options": [
+      "Coding the software",
+      "Understanding and documenting user needs and requirements",
+      "Testing the software",
+      "Designing the software architecture"
+    ],
+    "index": 1,
+    "body": "The primary goal of requirement analysis is **understanding and documenting user needs and requirements** clearly and unambiguously.",
+    "citation": {
+      "label": "Wikipedia · Requirements analysis",
+      "url": "https://en.wikipedia.org/wiki/Requirements_analysis"
+    }
+  },
+  "sem3_se_2025_105504_q1_s4": {
+    "text": "Requirement elicitation techniques include",
+    "options": [
+      "Interviews",
+      "Observation",
+      "Questionnaires",
+      "All of these"
+    ],
+    "index": 3,
+    "body": "Interviews, observation, and questionnaires are all standard requirement elicitation techniques; hence **All of these**.",
+    "citation": {
+      "label": "Wikipedia · Requirements analysis",
+      "url": "https://en.wikipedia.org/wiki/Requirements_analysis"
+    }
+  },
+  "sem3_se_2025_105504_q1_s5": {
+    "text": "Cohesion refers to",
+    "options": [
+      "Inter-module dependency",
+      "Internal strength of a module",
+      "Testing quality",
+      "User interaction"
+    ],
+    "index": 1,
+    "body": "**Cohesion** measures the **internal functional strength** of a single module (how closely related its elements are).",
+    "citation": {
+      "label": "Wikipedia · Cohesion (computer science)",
+      "url": "https://en.wikipedia.org/wiki/Cohesion_(computer_science)"
+    }
+  },
+  "sem3_se_2025_105504_q1_s6": {
+    "text": "Which UML diagram represents dynamic behavior?",
+    "options": [
+      "Sequence diagram",
+      "Class diagram",
+      "Component diagram",
+      "Package diagram"
+    ],
+    "index": 0,
+    "body": "A UML **sequence diagram** models time-ordered object interactions (**dynamic behavior**). Class, component, and package diagrams are structural (static).",
+    "citation": {
+      "label": "Wikipedia · Sequence diagram",
+      "url": "https://en.wikipedia.org/wiki/Sequence_diagram"
+    }
+  },
+  "sem3_se_2025_105504_q1_s7": {
+    "text": "Function Point Analysis is used to measure",
+    "options": [
+      "The number of lines of code in a software project",
+      "The functionality delivered to the user",
+      "The performance of the code",
+      "The user interface complexity"
+    ],
+    "index": 1,
+    "body": "**Function Point Analysis (FPA)** measures software size by quantifying the **functionality delivered to the user** (independent of programming language).",
+    "citation": {
+      "label": "Wikipedia · Function point",
+      "url": "https://en.wikipedia.org/wiki/Function_point"
+    }
+  },
+  "sem3_se_2025_105504_q1_s8": {
+    "text": "COCOMO is used for",
+    "options": [
+      "Testing",
+      "Cost estimation",
+      "Requirement analysis",
+      "Debugging"
+    ],
+    "index": 1,
+    "body": "**COCOMO** (Constructive Cost Model) is an algorithmic model used for software **effort, schedule, and cost estimation**.",
+    "citation": {
+      "label": "Wikipedia · COCOMO",
+      "url": "https://en.wikipedia.org/wiki/COCOMO"
+    }
+  },
+  "sem3_se_2025_105504_q1_s9": {
+    "text": "White-box testing is also called",
+    "options": [
+      "Functional testing",
+      "Acceptance testing",
+      "Structural testing",
+      "Black-box testing"
+    ],
+    "index": 2,
+    "body": "**White-box testing** examines internal code paths and structure, so it is also called **structural testing** (black-box is *functional*).",
+    "citation": {
+      "label": "Wikipedia · White-box testing",
+      "url": "https://en.wikipedia.org/wiki/White-box_testing"
+    }
+  },
+  "sem3_se_2025_105504_q1_s10": {
+    "text": "Which testing technique uses cause-effect relationships?",
+    "options": [
+      "Cause-effect graphing",
+      "Mutation testing",
+      "Path testing",
+      "Unit testing"
+    ],
+    "index": 0,
+    "body": "**Cause–effect graphing** systematically maps logical combinations of input conditions (*causes*) to output actions (*effects*) to derive black-box test cases.",
+    "citation": {
+      "label": "Wikipedia · Cause–effect graph",
+      "url": "https://en.wikipedia.org/wiki/Cause%E2%80%93effect_graph"
+    }
   }
 }
