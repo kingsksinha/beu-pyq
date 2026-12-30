@@ -11,13 +11,13 @@ Run `npm test` (or `node scripts/audit_answers.mjs`) to reproduce:
 | Examination papers | 508 | 508 | 0 |
 | Subjects | 125 | 125 | 0 |
 | Total subquestions | 12,738 | 12,738 | 0 |
-| Total `src/data/solutions.json` entries | **1,504** | 1,439 | +65 |
-| Referenced MCQ answers | **826** | 765 | +61 |
+| Total `src/data/solutions.json` entries | **1,568** | 1,504 | +64 |
+| Referenced MCQ answers | **888** | 826 | +62 |
 | Referenced written answers | **585** | 585 | 0 |
-| Referenced but ungraded MCQs | **93** | 89 | +4 |
+| Referenced but ungraded MCQs | **95** | 93 | +2 |
 | Unverified study notes | **0** | 0 | 0 |
 | Missing question statements | 110 | 110 | 0 |
-| Missing solutions | **11,124** | 11,189 | -65 |
+| Missing solutions | **11,060** | 11,124 | -64 |
 
 Note: Solutions are academically referenced study solutions, not official BEU answer keys.
 
@@ -86,13 +86,22 @@ Downloaded and visually read 7 original PDFs from `Beuconnect/beu-pyq-pdfs` (`10
 - **Data Structures & Algorithms (`dsa`)**: Completed all **54/54** remaining MCQs across `2023_6`, `2020_8`, `2020_9`, `2019_10`, `2025_105302`, and `2024_100304` (50 graded, 4 ungraded: `2023_6_q1_s1` missing code snippet, `2023_6_q1_s3` reversed `FRONT`/`REAR` condition typo, `2020_9_q1_s9` missing Quicksort option, `2025_105302_q1_s8` B+-tree internal vs leaf ambiguity).
 - All 36 Wikipedia citation URLs verified HTTP 200 before writing.
 
+### Bug Fixes (`c51c4cd` & `21cf333`)
+- Fixed 1-year `immutable` `Cache-Control` on `/data/*` and `index.html` in `vercel.json` (switched to `public, max-age=0, must-revalidate`) so returning tabs revalidate updated paper JSONs/solutions instead of showing stale `Ungraded` keys.
+- Locked MCQ option selection after first click in `PracticeModePage.tsx` (`disabled={hasAnswered}`, `cursor-default`) so scores cannot be changed after seeing the answer.
+
+### Batch 12 (current) — 64 OS & DBMS MCQs (Phase 3)
+- **Operating Systems (`os`)**: Completed all **26/26** remaining MCQs across `2024_24`, `2025_105403`, and `2025_105305` (all 26 graded).
+- **Database Management Systems (`dbms`)**: Completed all **38/38** remaining MCQs across `2020_65`, `2019_66`, `2026_105404`, and `2025_105502` (36 graded, 2 ungraded: `2019_66_q1_s6` and `s7` missing relation instance tables).
+- All 42 Wikipedia citation URLs verified HTTP 200 before writing.
+
 ## Unresolved Diagram & Stem Issues
 - **Missing `100212` (BEE 2026) diagrams**: `Q2(a)` partial (supply voltage missing), `Q4(a)` missing, `Q5(b)` missing, `Q7(b)` missing. No alternate source found online; no values fabricated.
 - **Legacy diagram references**: **361** total `images` references across all 508 papers; **305** missing local files under `public/` (mostly `img/beu/diagram/...`).
 - **Missing question statements**: **110** empty-text rows, mostly `q9_s1` / `q8_s1` short-note extractor artifacts.
 
 ## Recommended Next Steps
-1. **Phase 3 (CS/IT MCQs)**: `os` (26), `cpp` (30), `dbms` (38), `se` (56), `java` (57), `daa` (65), `cd` (70), `cn` (70), `coa` (70).
+1. **Phase 3 (CS/IT MCQs)**: `cpp` (30), `se` (56), `java` (57), `daa` (65), `cd` (70), `cn` (70), `coa` (70).
 2. **Phase 2**: Audit remaining BEU Connect PDFs for truncated options & recover the **110 empty `q9_s1`/`q8_s1` short-note stems**.
 2. Audit/clean/restore the 110 empty `q9_s1`/`q8_s1` short-note stems.
 3. Continue recovering or annotating the 305 missing legacy diagram files under `public/img/beu/diagram/`.

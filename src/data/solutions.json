@@ -18335,5 +18335,963 @@
       "label": "Wikipedia · Merge sort",
       "url": "https://en.wikipedia.org/wiki/Merge_sort"
     }
+  },
+  "sem4_os_2024_24_q1_s1": {
+    "text": "A _____ process is moved to the ready state when its time quantum expires.",
+    "options": [
+      "Blocked",
+      "New",
+      "Running",
+      "Suspended"
+    ],
+    "index": 2,
+    "body": "In preemptive scheduling (such as Round Robin), a **running** process is preempted and returned to the **ready** queue when its time quantum expires.",
+    "citation": {
+      "label": "Wikipedia · Process state",
+      "url": "https://en.wikipedia.org/wiki/Process_state"
+    }
+  },
+  "sem4_os_2024_24_q1_s2": {
+    "text": "Which of the following is also called job scheduler?",
+    "options": [
+      "DMA controller",
+      "Short-term scheduler",
+      "CPU scheduler",
+      "Long-term scheduler"
+    ],
+    "index": 3,
+    "body": "The **long-term scheduler** is also called the **job scheduler** because it selects processes from the job pool on disk and loads them into main memory for execution.",
+    "citation": {
+      "label": "Wikipedia · Scheduling (computing)",
+      "url": "https://en.wikipedia.org/wiki/Scheduling_(computing)"
+    }
+  },
+  "sem4_os_2024_24_q1_s3": {
+    "text": "Compaction is used to solve the problem of",
+    "options": [
+      "External fragmentation",
+      "Internal fragmentation",
+      "both (i) and (ii)",
+      "None of these"
+    ],
+    "index": 0,
+    "body": "Memory **compaction** shuffles allocated blocks together to combine scattered free holes into one contiguous block, solving **external fragmentation**.",
+    "citation": {
+      "label": "Wikipedia · Fragmentation (computing)",
+      "url": "https://en.wikipedia.org/wiki/Fragmentation_(computing)"
+    }
+  },
+  "sem4_os_2024_24_q1_s4": {
+    "text": "Which process can be affected by other processes executing in the system?",
+    "options": [
+      "Independent process",
+      "Co-operative process",
+      "Dependent Process",
+      "child process"
+    ],
+    "index": 1,
+    "body": "A **cooperating (co-operative) process** can affect or be affected by other concurrently executing processes through shared memory or message passing.",
+    "citation": {
+      "label": "Wikipedia · Inter-process communication",
+      "url": "https://en.wikipedia.org/wiki/Inter-process_communication"
+    }
+  },
+  "sem4_os_2024_24_q1_s5": {
+    "text": "What is the drawback of banker's algorithm?",
+    "options": [
+      "in advance processes rarely know how much resource they will need",
+      "the number of processes changes as time progresses",
+      "resource once available can disappear",
+      "all of the mentioned"
+    ],
+    "index": 3,
+    "body": "Practical drawbacks of the Banker’s algorithm include: processes rarely know maximum resource needs in advance, the number of processes changes dynamically, and available resources can fail/disappear; hence **all of the mentioned**.",
+    "citation": {
+      "label": "Wikipedia · Banker's algorithm",
+      "url": "https://en.wikipedia.org/wiki/Banker%27s_algorithm"
+    }
+  },
+  "sem4_os_2024_24_q1_s6": {
+    "text": "An I/O port typically consists of four registers- status, control, _____ and _____ registers.",
+    "options": [
+      "system in, system out",
+      "flow in, flow out",
+      "data in, data out",
+      "input, output"
+    ],
+    "index": 2,
+    "body": "A standard hardware I/O port typically contains four registers: **status**, **control**, **data-in**, and **data-out** registers.",
+    "citation": {
+      "label": "Wikipedia · Memory-mapped I/O",
+      "url": "https://en.wikipedia.org/wiki/Memory-mapped_I/O"
+    }
+  },
+  "sem2_os_2025_105403_q1_s1": {
+    "text": "How many times will the string \"OS\" be printed?\n#include <stdio.h>\n#include <unistd.h>\nmain() {\nfork();\nfork();\nprintf(\"OS\\n\");\n}",
+    "options": [
+      "2",
+      "4",
+      "3",
+      "5"
+    ],
+    "index": 1,
+    "body": "Each `fork()` doubles the number of processes. Two consecutive `fork()` calls create $2^2 = \\mathbf{4}$ total processes, so `\"OS\"` is printed **4** times.",
+    "citation": {
+      "label": "Wikipedia · Fork (system call)",
+      "url": "https://en.wikipedia.org/wiki/Fork_(system_call)"
+    }
+  },
+  "sem2_os_2025_105403_q1_s2": {
+    "text": "Which scheduling algorithm may cause starvation?",
+    "options": [
+      "FCFS",
+      "Round Robin",
+      "SJF",
+      "FIFO"
+    ],
+    "index": 2,
+    "body": "**Shortest Job First (SJF)** can starve long processes indefinitely if shorter jobs keep arriving continuously. FCFS and Round Robin are starvation-free.",
+    "citation": {
+      "label": "Wikipedia · Shortest job next",
+      "url": "https://en.wikipedia.org/wiki/Shortest_job_next"
+    }
+  },
+  "sem2_os_2025_105403_q1_s3": {
+    "text": "A binary semaphore mutex is initialized to 1. Three processes P1, P2, and P3 request entry into the critical section in the order P1 → P3 → P2.\nEach process executes:\nwait(mutex);\ncritical section;\nsignal(mutex);\nWhich process will enter the critical section second?",
+    "options": [
+      "P1",
+      "P3",
+      "P2",
+      "Depends on scheduler"
+    ],
+    "index": 3,
+    "body": "P1 enters first (mutex drops 1 → 0). When P3 and P2 block waiting on `mutex`, after P1 calls `signal(mutex)` which blocked process wakes up next depends on the semaphore’s **waiting-queue/scheduler policy** (FIFO gives P3, non-FIFO may give P2). Hence **Depends on scheduler**.",
+    "citation": {
+      "label": "Wikipedia · Semaphore (programming)",
+      "url": "https://en.wikipedia.org/wiki/Semaphore_(programming)"
+    }
+  },
+  "sem2_os_2025_105403_q1_s4": {
+    "text": "A race condition occurs when:",
+    "options": [
+      "Processes execute sequentially",
+      "Shared data is accessed concurrently",
+      "CPU speed is low",
+      "Deadlock occurs"
+    ],
+    "index": 1,
+    "body": "A **race condition** occurs when multiple processes/threads **access and manipulate shared data concurrently** and the outcome depends on the order of execution.",
+    "citation": {
+      "label": "Wikipedia · Race condition",
+      "url": "https://en.wikipedia.org/wiki/Race_condition"
+    }
+  },
+  "sem2_os_2025_105403_q1_s5": {
+    "text": "External fragmentation occurs in:",
+    "options": [
+      "Paging",
+      "Fixed partition",
+      "Variable partition",
+      "Segmentation only"
+    ],
+    "index": 2,
+    "body": "External fragmentation occurs in contiguous dynamic (**variable-sized**) partitioning (and segmentation) when total free memory suffices but is scattered into non-contiguous chunks.",
+    "citation": {
+      "label": "Wikipedia · Fragmentation (computing)",
+      "url": "https://en.wikipedia.org/wiki/Fragmentation_(computing)"
+    }
+  },
+  "sem2_os_2025_105403_q1_s6": {
+    "text": "Page size = 1 KB, logical address = 2500. Page number =?",
+    "options": [
+      "1",
+      "3",
+      "2",
+      "4"
+    ],
+    "index": 2,
+    "body": "With page size $1\\text{ KB} = 1024\\text{ bytes}$, logical address $2500$ gives page number $\\lfloor 2500 / 1024 \\rfloor = \\mathbf{2}$ (offset $2500 - 2048 = 452$).",
+    "citation": {
+      "label": "Wikipedia · Memory paging",
+      "url": "https://en.wikipedia.org/wiki/Memory_paging"
+    }
+  },
+  "sem2_os_2025_105403_q1_s7": {
+    "text": "Thrashing occurs due to ________",
+    "options": [
+      "High CPU speed",
+      "Disk failure",
+      "Large memory",
+      "Insufficient frames"
+    ],
+    "index": 3,
+    "body": "**Thrashing** occurs when processes have **insufficient physical frames** to hold their working sets, causing excessive paging and near-zero CPU utilization.",
+    "citation": {
+      "label": "Wikipedia · Thrashing (computer science)",
+      "url": "https://en.wikipedia.org/wiki/Thrashing_(computer_science)"
+    }
+  },
+  "sem2_os_2025_105403_q1_s8": {
+    "text": "Which disk scheduling algorithm moves head in one direction only?",
+    "options": [
+      "FCFS",
+      "SCAN",
+      "SSTF",
+      "C-SCAN"
+    ],
+    "index": 3,
+    "body": "**C-SCAN (Circular SCAN)** services disk requests while moving the head in **one direction only**; upon reaching the end it jumps back to the start without servicing requests on the return sweep.",
+    "citation": {
+      "label": "Wikipedia · I/O scheduling",
+      "url": "https://en.wikipedia.org/wiki/I/O_scheduling"
+    }
+  },
+  "sem2_os_2025_105403_q1_s9": {
+    "text": "Virtual machines mainly provide:",
+    "options": [
+      "Faster execution",
+      "Memory compaction",
+      "Hardware abstraction",
+      "Scheduling"
+    ],
+    "index": 2,
+    "body": "**Virtual machines** primarily provide **hardware abstraction** and isolation, allowing multiple independent OS environments to share physical hardware.",
+    "citation": {
+      "label": "Wikipedia · Virtual machine",
+      "url": "https://en.wikipedia.org/wiki/Virtual_machine"
+    }
+  },
+  "sem2_os_2025_105403_q1_s10": {
+    "text": "Dirty bit indicates:",
+    "options": [
+      "Page hit",
+      "Free frame",
+      "Modified page",
+      "Page fault"
+    ],
+    "index": 2,
+    "body": "A **dirty (modified) bit** in a page table entry indicates that the page has been **modified** in RAM since it was loaded from disk and must be written back before eviction.",
+    "citation": {
+      "label": "Wikipedia · Dirty bit",
+      "url": "https://en.wikipedia.org/wiki/Dirty_bit"
+    }
+  },
+  "sem2_os_2025_105305_q1_s1": {
+    "text": "What is the ready state of a process?",
+    "options": [
+      "When process waits for the scheduler to do a context switch",
+      "When process is using the CPU",
+      "When process is unable to run until some task has been completed",
+      "None of the mentioned"
+    ],
+    "index": 0,
+    "body": "A process is in the **ready** state when it has all required resources and is **waiting in the ready queue for the scheduler to assign the CPU**.",
+    "citation": {
+      "label": "Wikipedia · Process state",
+      "url": "https://en.wikipedia.org/wiki/Process_state"
+    }
+  },
+  "sem2_os_2025_105305_q1_s2": {
+    "text": "The total number of processes completed per unit time is known as",
+    "options": [
+      "Output",
+      "Throughput",
+      "Efficiency",
+      "Capacity"
+    ],
+    "index": 1,
+    "body": "**Throughput** is the number of processes completed per unit time.",
+    "citation": {
+      "label": "Wikipedia · Scheduling (computing)",
+      "url": "https://en.wikipedia.org/wiki/Scheduling_(computing)"
+    }
+  },
+  "sem2_os_2025_105305_q1_s3": {
+    "text": "Physical memory is broken into fixed-sized blocks called",
+    "options": [
+      "Frames",
+      "Backing store",
+      "Pages",
+      "None"
+    ],
+    "index": 0,
+    "body": "In paging, physical memory (RAM) is divided into fixed-size blocks called **frames** (logical memory is divided into *pages* of the same size).",
+    "citation": {
+      "label": "Wikipedia · Memory paging",
+      "url": "https://en.wikipedia.org/wiki/Memory_paging"
+    }
+  },
+  "sem2_os_2025_105305_q1_s4": {
+    "text": "The First Fit, Best Fit and Worst Fit are partitioning algorithms to select a ____",
+    "options": [
+      "Process from a queue to put in memory",
+      "Free Hole from a set of available Hole",
+      "Processor to run the next process",
+      "All of the mentioned"
+    ],
+    "index": 1,
+    "body": "First Fit, Best Fit, and Worst Fit are contiguous memory-allocation strategies used to select a **free hole from the set of available holes**.",
+    "citation": {
+      "label": "Wikipedia · Fragmentation (computing)",
+      "url": "https://en.wikipedia.org/wiki/Fragmentation_(computing)"
+    }
+  },
+  "sem2_os_2025_105305_q1_s5": {
+    "text": "In Paging, every logical address generated by the CPU is divided into two parts. They are ____",
+    "options": [
+      "Page Number and Frame Bit",
+      "Page Offset and Frame Bit",
+      "Page Number and Page Offset",
+      "Frame Offset and Page Offset"
+    ],
+    "index": 2,
+    "body": "In paging, every logical address generated by the CPU is split into a **page number ($p$)** and a **page offset ($d$)**.",
+    "citation": {
+      "label": "Wikipedia · Memory paging",
+      "url": "https://en.wikipedia.org/wiki/Memory_paging"
+    }
+  },
+  "sem2_os_2025_105305_q1_s6": {
+    "text": "Page fault occurs when",
+    "options": [
+      "Page is not in cache",
+      "CPU idle",
+      "Page not in main memory",
+      "Page is modified"
+    ],
+    "index": 2,
+    "body": "A **page fault** occurs when a process references a valid virtual page that is **not currently loaded in main memory (RAM)**.",
+    "citation": {
+      "label": "Wikipedia · Page fault",
+      "url": "https://en.wikipedia.org/wiki/Page_fault"
+    }
+  },
+  "sem2_os_2025_105305_q1_s7": {
+    "text": "Deadlock prevention ensures",
+    "options": [
+      "Deadlock never occurs",
+      "Deadlock recovery is easy",
+      "Deadlock is detected after occurrence",
+      "System ignores deadlocks"
+    ],
+    "index": 0,
+    "body": "**Deadlock prevention** invalidates at least one of the four Coffman conditions so that **deadlock can never occur**.",
+    "citation": {
+      "label": "Wikipedia · Deadlock",
+      "url": "https://en.wikipedia.org/wiki/Deadlock"
+    }
+  },
+  "sem2_os_2025_105305_q1_s8": {
+    "text": "Which IPC mechanism requires synchronization between processes?",
+    "options": [
+      "Shared memory",
+      "Pipes",
+      "Message passing",
+      "Signals"
+    ],
+    "index": 0,
+    "body": "**Shared memory** lets processes directly read/write the same memory region, so explicit **synchronization** (mutexes/semaphores) is required to prevent race conditions.",
+    "citation": {
+      "label": "Wikipedia · Inter-process communication",
+      "url": "https://en.wikipedia.org/wiki/Inter-process_communication"
+    }
+  },
+  "sem2_os_2025_105305_q1_s9": {
+    "text": "User-level threads are managed by",
+    "options": [
+      "Kernel",
+      "Hardware",
+      "Thread library",
+      "Compiler"
+    ],
+    "index": 2,
+    "body": "**User-level threads** are created, scheduled, and managed in user space by a **thread library** without kernel involvement.",
+    "citation": {
+      "label": "Wikipedia · Thread (computing)",
+      "url": "https://en.wikipedia.org/wiki/Thread_(computing)"
+    }
+  },
+  "sem2_os_2025_105305_q1_s10": {
+    "text": "A process moves from Running to Ready state due to",
+    "options": [
+      "I/O request",
+      "Time quantum expiry",
+      "Process termination",
+      "Waiting for signal"
+    ],
+    "index": 1,
+    "body": "A process transitions from **Running → Ready** when preempted, such as on **time quantum expiry** (an I/O request moves Running → Waiting/Blocked).",
+    "citation": {
+      "label": "Wikipedia · Process state",
+      "url": "https://en.wikipedia.org/wiki/Process_state"
+    }
+  },
+  "sem2_dbms_2020_65_q1_s1": {
+    "text": "The way a particular application views the data from the database that the application uses is a",
+    "options": [
+      "module",
+      "relational model",
+      "schema",
+      "subschema"
+    ],
+    "index": 3,
+    "body": "A **subschema** (external view) defines the subset/view of the database seen by a particular application or user group.",
+    "citation": {
+      "label": "Wikipedia · Database schema",
+      "url": "https://en.wikipedia.org/wiki/Database_schema"
+    }
+  },
+  "sem2_dbms_2020_65_q1_s2": {
+    "text": "A relational database developer refers to a record as",
+    "options": [
+      "a criterion",
+      "a relation",
+      "a tuple",
+      "an attribute"
+    ],
+    "index": 2,
+    "body": "In the relational model, a row/record is formally called a **tuple** (a table is a *relation*, a column is an *attribute*).",
+    "citation": {
+      "label": "Wikipedia · Relational model",
+      "url": "https://en.wikipedia.org/wiki/Relational_model"
+    }
+  },
+  "sem2_dbms_2020_65_q1_s3": {
+    "text": "Key to represent relationship between tables is called",
+    "options": [
+      "primary key",
+      "secondary key",
+      "foreign key",
+      "None of the above"
+    ],
+    "index": 2,
+    "body": "A **foreign key** links rows in one table to the primary key of another, representing **relationships between tables**.",
+    "citation": {
+      "label": "Wikipedia · Foreign key",
+      "url": "https://en.wikipedia.org/wiki/Foreign_key"
+    }
+  },
+  "sem2_dbms_2020_65_q1_s4": {
+    "text": "It is better to use files than a DBMS when there are",
+    "options": [
+      "stringent real-time requirements",
+      "multiple users wish to access the data",
+      "complex relationships among data",
+      "All of the above"
+    ],
+    "index": 0,
+    "body": "Traditional file systems can outperform a DBMS when there are **stringent real-time requirements** where DBMS overhead is unacceptable (multiple users and complex relationships strongly favor a DBMS).",
+    "citation": {
+      "label": "Wikipedia · Database management system",
+      "url": "https://en.wikipedia.org/wiki/Database_management_system"
+    }
+  },
+  "sem2_dbms_2020_65_q1_s5": {
+    "text": "Which of the following are the five built-in functions provided by SQL?",
+    "options": [
+      "COUNT, SUM, AVG, MAX, MIN",
+      "SUM, AVG, MIN, MAX, MULT",
+      "SUM, AVG, MULT, DIV, MIN",
+      "SUM, AVG, MIN, MAX, NAME"
+    ],
+    "index": 0,
+    "body": "The five standard SQL aggregate functions are **`COUNT`, `SUM`, `AVG`, `MAX`, and `MIN`**.",
+    "citation": {
+      "label": "Wikipedia · Aggregate function",
+      "url": "https://en.wikipedia.org/wiki/Aggregate_function"
+    }
+  },
+  "sem2_dbms_2020_65_q1_s6": {
+    "text": "A B-tree of order 4 and of height 3 will have a maximum of keys.",
+    "options": [
+      "255",
+      "63",
+      "127",
+      "188"
+    ],
+    "index": 0,
+    "body": "For a B-tree of order $m = 4$ (max $3$ keys and $4$ children per node) and edge-height $h = 3$ ($4$ levels: $0, 1, 2, 3$), the maximum number of keys is $m^{h+1} - 1 = 4^4 - 1 = \\mathbf{255}$.",
+    "citation": {
+      "label": "Wikipedia · B-tree",
+      "url": "https://en.wikipedia.org/wiki/B-tree"
+    }
+  },
+  "sem2_dbms_2020_65_q1_s7": {
+    "text": "Consider the following action: TRANSACTION..... Commit; ROLLBACK; What does rollback do?",
+    "options": [
+      "Undoes the transactions before commit",
+      "Clears all transactions",
+      "Redoes the transactions before commit",
+      "No action"
+    ],
+    "index": 0,
+    "body": "`ROLLBACK` **undoes uncommitted transactions** made since the last `COMMIT` (changes already committed remain permanent).",
+    "citation": {
+      "label": "Wikipedia · Rollback (data management)",
+      "url": "https://en.wikipedia.org/wiki/Rollback_(data_management)"
+    }
+  },
+  "sem2_dbms_2020_65_q1_s8": {
+    "text": "Which of the following is used to get back all the transactions back after rollback?",
+    "options": [
+      "Commit",
+      "Rollback",
+      "Flashback",
+      "Redo"
+    ],
+    "index": 2,
+    "body": "Oracle **Flashback** features allow recovering committed data/transactions back to a prior point in time after a commit or rollback.",
+    "citation": {
+      "label": "Wikipedia · Rollback (data management)",
+      "url": "https://en.wikipedia.org/wiki/Rollback_(data_management)"
+    }
+  },
+  "sem2_dbms_2020_65_q1_s9": {
+    "text": "_____ is an attack which forces an end user to execute unwanted actions on a Web application in which he/she is currently authenticated.",
+    "options": [
+      "Two-factor authentication",
+      "Cross-site request forgery",
+      "Cross-site scripting",
+      "Cross-site scoring scripting"
+    ],
+    "index": 1,
+    "body": "**Cross-site request forgery (CSRF)** tricks an authenticated user’s browser into submitting unwanted requests to a web application.",
+    "citation": {
+      "label": "Wikipedia · Cross-site request forgery",
+      "url": "https://en.wikipedia.org/wiki/Cross-site_request_forgery"
+    }
+  },
+  "sem2_dbms_2020_65_q1_s10": {
+    "text": "_____ allows a system administrator to associate a function with a relation; the function returns a predicate that must be added to any query that uses the relation.",
+    "options": [
+      "OpenID",
+      "Single-site System",
+      "Security Assertion Markup Language (SAML)",
+      "Virtual Private Database (VPD)"
+    ],
+    "index": 3,
+    "body": "A **Virtual Private Database (VPD)** dynamically attaches a policy function to a relation that returns a predicate (`WHERE` clause) appended to every query on it.",
+    "citation": {
+      "label": "Wikipedia · Database security",
+      "url": "https://en.wikipedia.org/wiki/Database_security"
+    }
+  },
+  "sem2_dbms_2019_66_q1_s3": {
+    "text": "A level that describes how a record is stored is",
+    "options": [
+      "physical",
+      "logical",
+      "user",
+      "view"
+    ],
+    "index": 0,
+    "body": "The **physical (internal) level** of database abstraction describes **how** records are actually stored on disk.",
+    "citation": {
+      "label": "Wikipedia · Data independence",
+      "url": "https://en.wikipedia.org/wiki/Data_independence"
+    }
+  },
+  "sem2_dbms_2019_66_q1_s4": {
+    "text": "Which of the following is true?",
+    "options": [
+      "Every relation in 3NF is also in BCNF",
+      "A relation R is in 3NF if very non-prime attribute of R is fully functionally dependent on every key of R",
+      "Every relation in BCNF is also in 3NF",
+      "No relation can be in both BCNF and 3NF"
+    ],
+    "index": 2,
+    "body": "BCNF is strictly stronger than 3NF: **every relation in BCNF is also in 3NF** (the converse is false).",
+    "citation": {
+      "label": "Wikipedia · Boyce–Codd normal form",
+      "url": "https://en.wikipedia.org/wiki/Boyce%E2%80%93Codd_normal_form"
+    }
+  },
+  "sem2_dbms_2019_66_q1_s5": {
+    "text": "Consider the relation scheme R={E,F,G,H,I,J,K,L,M,N} and the set of functional dependencies \\( \\{E,F\\} \\rightarrow \\{G\\} \\), \\( \\{F\\} \\rightarrow \\{I,J\\} \\), \\( \\{E,H\\} \\rightarrow \\{K, L\\} \\), \\( \\{K\\} \\rightarrow \\{M\\} \\), \\( \\{L\\} \\rightarrow \\{N\\} \\) on R. What is the key for R?",
+    "options": [
+      "{E, F}",
+      "{E, F, H}",
+      "{E, F, H, K, L}",
+      "{E}"
+    ],
+    "index": 1,
+    "body": "Attributes never appearing on the right-hand side of any FD are `E`, `F`, and `H`, so any candidate key must contain **`{E, F, H}`**. Closure: `{E,F}→G`, `{F}→I,J`, `{E,H}→K,L`, `K→M`, `L→N` covers all 10 attributes. Thus the key is **`{E, F, H}`**.",
+    "citation": {
+      "label": "Wikipedia · Functional dependency",
+      "url": "https://en.wikipedia.org/wiki/Functional_dependency"
+    }
+  },
+  "sem2_dbms_2019_66_q1_s6": {
+    "text": "Given the Students' relation as shown below (StudentName, StudentAge) to be the key for this instance, the value X should not be equal to",
+    "options": [
+      "18",
+      "19",
+      "15",
+      "20"
+    ],
+    "body": "The *Students* relation instance referenced by *“shown below”* is **missing** from the question stem. Without the table rows, the forbidden value of `X` cannot be determined. Left ungraded.",
+    "citation": {
+      "label": "Wikipedia · Functional dependency",
+      "url": "https://en.wikipedia.org/wiki/Functional_dependency"
+    }
+  },
+  "sem2_dbms_2019_66_q1_s7": {
+    "text": "From the instance of a relation scheme R (A, B, C) we can conclude that",
+    "options": [
+      "A functionally determines B and B does not functionally determine C",
+      "B does not functionally determine C",
+      "A does not functionally determine B and B does not functionally determine C",
+      "A functionally determines B and B functionally determines C"
+    ],
+    "body": "The relation instance of $R(A, B, C)$ is **missing** from the question stem. Without the instance rows, functional dependencies cannot be verified. Left ungraded.",
+    "citation": {
+      "label": "Wikipedia · Functional dependency",
+      "url": "https://en.wikipedia.org/wiki/Functional_dependency"
+    }
+  },
+  "sem2_dbms_2019_66_q1_s8": {
+    "text": "Date base is generally",
+    "options": [
+      "system centered",
+      "user centered",
+      "company centered",
+      "data centered"
+    ],
+    "index": 3,
+    "body": "A database is fundamentally **data-centered** (shared, structured data independent of individual applications).",
+    "citation": {
+      "label": "Wikipedia · Database management system",
+      "url": "https://en.wikipedia.org/wiki/Database_management_system"
+    }
+  },
+  "sem2_dbms_2019_66_q1_s9": {
+    "text": "The restriction placed on data is said to be",
+    "options": [
+      "relation",
+      "attribute",
+      "parameter",
+      "constraint"
+    ],
+    "index": 3,
+    "body": "A rule or restriction placed on stored data (e.g., `NOT NULL`, `UNIQUE`, `CHECK`) is called a **constraint**.",
+    "citation": {
+      "label": "Wikipedia · Data integrity",
+      "url": "https://en.wikipedia.org/wiki/Data_integrity"
+    }
+  },
+  "sem2_dbms_2019_66_q1_s10": {
+    "text": "An object in databases is equal to _____ + relationships.",
+    "options": [
+      "data",
+      "attribute",
+      "entity",
+      "constraint"
+    ],
+    "index": 1,
+    "body": "In object/ER database terminology, an object/entity is characterized by its **attributes + relationships**.",
+    "citation": {
+      "label": "Wikipedia · Entity–relationship model",
+      "url": "https://en.wikipedia.org/wiki/Entity%E2%80%93relationship_model"
+    }
+  },
+  "sem2_dbms_2026_105404_q1_s1": {
+    "text": "A change in the internal schema without requiring a change in the conceptual schema demonstrates",
+    "options": [
+      "Logical data independence",
+      "Physical data independence",
+      "Data redundancy",
+      "Referential integrity"
+    ],
+    "index": 1,
+    "body": "Modifying the internal (physical) schema without changing the conceptual (logical) schema demonstrates **physical data independence**.",
+    "citation": {
+      "label": "Wikipedia · Data independence",
+      "url": "https://en.wikipedia.org/wiki/Data_independence"
+    }
+  },
+  "sem2_dbms_2026_105404_q1_s2": {
+    "text": "In an entity-relationship diagram, a rectangle generally represents",
+    "options": [
+      "An entity set",
+      "A relationship set",
+      "An attribute",
+      "A constraint"
+    ],
+    "index": 0,
+    "body": "In a standard Chen ER diagram, a **rectangle** represents an **entity set** (diamonds represent relationships; ovals represent attributes).",
+    "citation": {
+      "label": "Wikipedia · Entity–relationship model",
+      "url": "https://en.wikipedia.org/wiki/Entity%E2%80%93relationship_model"
+    }
+  },
+  "sem2_dbms_2026_105404_q1_s3": {
+    "text": "The primary purpose of a foreign key is to maintain",
+    "options": [
+      "Domain independence",
+      "Physical data independence",
+      "Referential integrity",
+      "Data compression"
+    ],
+    "index": 2,
+    "body": "A **foreign key** enforces **referential integrity** by ensuring referenced values exist in the parent table.",
+    "citation": {
+      "label": "Wikipedia · Foreign key",
+      "url": "https://en.wikipedia.org/wiki/Foreign_key"
+    }
+  },
+  "sem2_dbms_2026_105404_q1_s4": {
+    "text": "The relational algebra operation that selects rows satisfying a specified condition is",
+    "options": [
+      "Projection",
+      "Selection",
+      "Union",
+      "Cartesian product"
+    ],
+    "index": 1,
+    "body": "**Selection ($\\sigma$)** filters rows (tuples) satisfying a predicate. *Projection* ($\\pi$) selects columns.",
+    "citation": {
+      "label": "Wikipedia · Relational algebra",
+      "url": "https://en.wikipedia.org/wiki/Relational_algebra"
+    }
+  },
+  "sem2_dbms_2026_105404_q1_s5": {
+    "text": "Armstrong's axioms are primarily used to derive",
+    "options": [
+      "Functional dependencies",
+      "Physical storage addresses",
+      "Transaction timestamps",
+      "Encryption keys"
+    ],
+    "index": 0,
+    "body": "**Armstrong’s axioms** (reflexivity, augmentation, transitivity) are sound and complete inference rules used to derive **functional dependencies**.",
+    "citation": {
+      "label": "Wikipedia · Armstrong's axioms",
+      "url": "https://en.wikipedia.org/wiki/Armstrong%27s_axioms"
+    }
+  },
+  "sem2_dbms_2026_105404_q1_s6": {
+    "text": "An index that stores entries in the same order as the underlying data records is commonly called a",
+    "options": [
+      "Clustered index",
+      "Hash collision",
+      "Timestamp index",
+      "Transaction log"
+    ],
+    "index": 0,
+    "body": "A **clustered index** sorts and stores the actual data records in the same physical order as the index key.",
+    "citation": {
+      "label": "Wikipedia · Database index",
+      "url": "https://en.wikipedia.org/wiki/Database_index"
+    }
+  },
+  "sem2_dbms_2026_105404_q1_s7": {
+    "text": "The ACID property that ensures a transaction is treated as an indivisible unit is",
+    "options": [
+      "Consistency",
+      "Isolation",
+      "Atomicity",
+      "Durability"
+    ],
+    "index": 2,
+    "body": "**Atomicity** (“all or nothing”) ensures a transaction executes as a single **indivisible unit**.",
+    "citation": {
+      "label": "Wikipedia · ACID",
+      "url": "https://en.wikipedia.org/wiki/ACID"
+    }
+  },
+  "sem2_dbms_2026_105404_q1_s8": {
+    "text": "A schedule is conflict-serializable if its precedence graph is",
+    "options": [
+      "Complete",
+      "Cyclic",
+      "Acyclic",
+      "Disconnected"
+    ],
+    "index": 2,
+    "body": "A schedule is **conflict-serializable** if and only if its precedence (serialization) graph is **acyclic** (contains no cycles).",
+    "citation": {
+      "label": "Wikipedia · Serializability",
+      "url": "https://en.wikipedia.org/wiki/Serializability"
+    }
+  },
+  "sem2_dbms_2026_105404_q1_s9": {
+    "text": "The main purpose of a transaction log is to support",
+    "options": [
+      "Database recovery",
+      "Query parsing only",
+      "Password generation",
+      "Schema normalization"
+    ],
+    "index": 0,
+    "body": "A **transaction log** (write-ahead log) records changes sequentially to support **database recovery** (undo/redo after crashes).",
+    "citation": {
+      "label": "Wikipedia · Transaction log",
+      "url": "https://en.wikipedia.org/wiki/Transaction_log"
+    }
+  },
+  "sem2_dbms_2026_105404_q1_s10": {
+    "text": "OLAP is commonly associated with",
+    "options": [
+      "Multidimensional analysis of data",
+      "Database password encryption",
+      "Hash collision resolution",
+      "Transaction rollback"
+    ],
+    "index": 0,
+    "body": "**OLAP** (Online Analytical Processing) is associated with **multidimensional analysis** of aggregated historical data (cubes, slice/dice, roll-up/drill-down).",
+    "citation": {
+      "label": "Wikipedia · OLAP",
+      "url": "https://en.wikipedia.org/wiki/Online_analytical_processing"
+    }
+  },
+  "sem3_dbms_2025_105502_q1_s1": {
+    "text": "Which statement is FALSE?",
+    "options": [
+      "Every weak entity depends on a strong entity",
+      "A weak entity can have a partial key",
+      "Every many-to-many relationship becomes a separate relation",
+      "Every relation generated from ER always has a single candidate key"
+    ],
+    "index": 3,
+    "body": "A relation generated from an ER diagram can easily have **multiple candidate keys** (for example, an entity with both `RollNo` and `Email` unique). Thus statement (d) is **FALSE**.",
+    "citation": {
+      "label": "Wikipedia · Weak entity",
+      "url": "https://en.wikipedia.org/wiki/Weak_entity"
+    }
+  },
+  "sem3_dbms_2025_105502_q1_s2": {
+    "text": "For relation: R(A,B,C); FDs={A→B, B→A}, Which statement is true?",
+    "options": [
+      "A and B both are candidate keys",
+      "Only A is key",
+      "Only B is key",
+      "Neither A nor B is key"
+    ],
+    "index": 3,
+    "body": "For $R(A, B, C)$ with $\\{A \\to B, B \\to A\\}$, attribute `C` does not appear on any RHS, so it must be in every candidate key. Thus the candidate keys are `AC` and `BC` — **neither `A` nor `B` alone is a key**.",
+    "citation": {
+      "label": "Wikipedia · Functional dependency",
+      "url": "https://en.wikipedia.org/wiki/Functional_dependency"
+    }
+  },
+  "sem3_dbms_2025_105502_q1_s3": {
+    "text": "The relational algebra expression π_(A)(R)−π_(A)((π_(A)(R)×S)−R) is equivalent to:",
+    "options": [
+      "Selection",
+      "Join",
+      "Division",
+      "Projection"
+    ],
+    "index": 2,
+    "body": "$\\pi_A(R) - \\pi_A((\\pi_A(R) \\times S) - R)$ is the exact relational algebra definition of **division ($R \\div S$)**.",
+    "citation": {
+      "label": "Wikipedia · Relational algebra",
+      "url": "https://en.wikipedia.org/wiki/Relational_algebra"
+    }
+  },
+  "sem3_dbms_2025_105502_q1_s4": {
+    "text": "Which query is best solved using division operation?",
+    "options": [
+      "Find students enrolled in DBMS",
+      "Find students enrolled in all courses",
+      "Find students with marks >80",
+      "Find students from CSE"
+    ],
+    "index": 1,
+    "body": "Relational **division** solves universal-quantifier (“for all”) queries such as **“Find students enrolled in all courses.”**",
+    "citation": {
+      "label": "Wikipedia · Relational algebra",
+      "url": "https://en.wikipedia.org/wiki/Relational_algebra"
+    }
+  },
+  "sem3_dbms_2025_105502_q1_s5": {
+    "text": "A relation is in BCNF if:",
+    "options": [
+      "Every non-prime attribute depends on key",
+      "Every FD is trivial",
+      "Every determinant is a superkey",
+      "Every attribute is atomic"
+    ],
+    "index": 2,
+    "body": "A relation is in **Boyce–Codd Normal Form (BCNF)** if for every non-trivial functional dependency $X \\to Y$, **$X$ (every determinant) is a superkey**.",
+    "citation": {
+      "label": "Wikipedia · Boyce–Codd normal form",
+      "url": "https://en.wikipedia.org/wiki/Boyce%E2%80%93Codd_normal_form"
+    }
+  },
+  "sem3_dbms_2025_105502_q1_s6": {
+    "text": "Suppose relation R(A,B,C) is decomposed into: R1(A,B) and R2(B,C)\nThe decomposition is lossless if:",
+    "options": [
+      "B→A or B→C",
+      "A→B",
+      "A→C",
+      "C→B"
+    ],
+    "index": 0,
+    "body": "Decomposing $R(A, B, C)$ into $R_1(A, B)$ and $R_2(B, C)$ is **lossless** if and only if the common attribute $R_1 \\cap R_2 = \\{B\\}$ is a superkey for $R_1$ or $R_2$ — i.e. **`B → A` or `B → C`**.",
+    "citation": {
+      "label": "Wikipedia · Lossless join decomposition",
+      "url": "https://en.wikipedia.org/wiki/Lossless_join_decomposition"
+    }
+  },
+  "sem3_dbms_2025_105502_q1_s7": {
+    "text": "Compared with B-tree indexing, hashing is preferred when queries mainly involve:",
+    "options": [
+      "Range searches",
+      "Ordered traversal",
+      "Exact match search",
+      "Sorting"
+    ],
+    "index": 2,
+    "body": "Hashing achieves $O(1)$ average lookup for **exact-match (equality) searches**, while B-trees excel at range queries and ordered traversal.",
+    "citation": {
+      "label": "Wikipedia · Database index",
+      "url": "https://en.wikipedia.org/wiki/Database_index"
+    }
+  },
+  "sem3_dbms_2025_105502_q1_s8": {
+    "text": "For a B-tree of order m, every non-root internal node must have at least:",
+    "options": [
+      "m/2 children",
+      "⌈m/2⌉ children",
+      "⌊m/2⌋−1 children",
+      "m−1 children"
+    ],
+    "index": 1,
+    "body": "In a Knuth B-tree of order $m$ (max $m$ children), every non-root internal node must have at least **`⌈m/2⌉` children**.",
+    "citation": {
+      "label": "Wikipedia · B-tree",
+      "url": "https://en.wikipedia.org/wiki/B-tree"
+    }
+  },
+  "sem3_dbms_2025_105502_q1_s9": {
+    "text": "Consider the schedule: R1(X), R2(X), W1(X), W2(X). The schedule is:",
+    "options": [
+      "View serializable only",
+      "Conflict serializable",
+      "Not serializable",
+      "Recoverable"
+    ],
+    "index": 2,
+    "body": "In `R1(X), R2(X), W1(X), W2(X)`: precedence edges `T1→T2` (`R1-W2`) and `T2→T1` (`R2-W1`) form a cycle (not conflict-serializable). In `T1,T2`, `R2` would read `W1` instead of initial `X`; in `T2,T1`, `W1` would be the final write instead of `W2`. Hence **Not serializable**.",
+    "citation": {
+      "label": "Wikipedia · Serializability",
+      "url": "https://en.wikipedia.org/wiki/Serializability"
+    }
+  },
+  "sem3_dbms_2025_105502_q1_s10": {
+    "text": "Under strict two-phase locking:",
+    "options": [
+      "Exclusive locks are held until commit/abort",
+      "Deadlocks are impossible",
+      "Locks can be released anytime",
+      "Transactions become serial"
+    ],
+    "index": 0,
+    "body": "Under **strict two-phase locking (Strict 2PL)**, all **exclusive (write) locks are held until the transaction commits or aborts**, preventing cascading rollbacks.",
+    "citation": {
+      "label": "Wikipedia · Two-phase locking",
+      "url": "https://en.wikipedia.org/wiki/Two-phase_locking"
+    }
   }
 }
