@@ -9961,12 +9961,13 @@
   "sem1_pps_2026_100203_q1_s8": {
     "text": "What would be the output of the following program?\nint main()\n{\nfloat a = 3.15529;\nprintf(\"\\n%6.2f\", a);\n}",
     "options": [
-      "16",
-      "15",
-      "15529",
+      "3.16",
+      "3.15",
+      "3.15529",
       "Compilation error"
     ],
-    "body": "Compiling and running with GCC 16.2 (`-std=c11`) prints `  3.16` (field width 6, rounded to 2 decimal places). None of the printed options (`16`, `15`, `15529`, `Compilation error`) matches `3.16`—likely the leading `3.` was lost during printing or transcription. Left ungraded.",
+    "index": 0,
+    "body": "The format specifier `%6.2f` prints a floating-point value in a field of width 6 rounded to 2 decimal places. Rounding `3.15529` to 2 decimal places gives **`3.16`**. Verified by compiling and running with GCC 16.2 (`-std=c11`): output is `  3.16`. (Options restored from the original BEU Connect PDF for code 100203, 2026.)",
     "citation": {
       "label": "WG14 · C11 committee draft N1570",
       "url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf"
@@ -12783,12 +12784,13 @@
   "sem1_electronics_2026_100209_q1_s1": {
     "text": "For a half-wave rectifier, if the peak secondary voltage is 20 V, the average DC output voltage (ideal diode, no filter) is approximately",
     "options": [
-      "37 V",
+      "6.37 V",
       "9 V",
       "12.74 V",
       "20 V"
     ],
-    "body": "For an ideal half-wave rectifier with peak voltage $V_m = 20\\text{ V}$, the average DC output voltage is $V_{\\text{dc}} = \\frac{V_m}{\\pi} = \\frac{20}{3.1416} \\approx \\mathbf{6.37\\text{ V}}$. Option (a) prints `37 V` (likely `6.37 V` truncated), while `12.74 V` is for a *full-wave* rectifier ($2V_m/\\pi$). Left ungraded due to the truncated option.",
+    "index": 0,
+    "body": "For an ideal half-wave rectifier with peak voltage $V_m = 20\\text{ V}$, the average DC output voltage is $V_{\\text{dc}} = \\frac{V_m}{\\pi} = \\frac{20}{3.1416} \\approx \\mathbf{6.37\\text{ V}}$. (Options restored from the original BEU Connect PDF for code 100209, 2026.)",
     "citation": {
       "label": "Wikipedia · Rectifier",
       "url": "https://en.wikipedia.org/wiki/Rectifier"

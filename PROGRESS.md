@@ -12,10 +12,10 @@ Run `npm test` (or `node scripts/audit_answers.mjs`) to reproduce:
 | Subjects | 125 | 125 | 0 |
 | Total subquestions | 12,738 | 12,738 | 0 |
 | Total `src/data/solutions.json` entries | **1,138** | 1,138 | 0 |
-| Referenced MCQ answers | **512** | 510 | +2 |
-| Referenced written answers | **585** | 583 | +2 |
-| Referenced but ungraded MCQs | **41** | 40 | +1 |
-| Unverified study notes | **0** | 5 | -5 |
+| Referenced MCQ answers | **514** | 512 | +2 |
+| Referenced written answers | **585** | 585 | 0 |
+| Referenced but ungraded MCQs | **39** | 41 | -2 |
+| Unverified study notes | **0** | 0 | 0 |
 | Missing question statements | 110 | 110 | 0 |
 | Missing solutions | 11,490 | 11,490 | 0 |
 
@@ -48,6 +48,17 @@ Note: Solutions are academically referenced study solutions, not official BEU an
 - Added verified **HTTP 200** citations to all **5 remaining unverified study notes** (`sem1_bee_2022_87_q2_s2`, `sem1_bee_2022_87_q3_s1`, `sem1_bee_2021_88_q1_s10`, `sem2_ai_2022_7_q1_s4`, `sem2_ai_2022_7_q1_s5`), bringing **unverified study notes to 0**.
 - Confirmed `stats.json` matches all 508 paper JSON files (`0` catalog mismatches, `0` empty papers, `0` duplicate titles, `0` invalid `index` values, `0` unbalanced LaTeX delimiters).
 - Confirmed `QuestionDiagram.tsx` renders a clean fallback card for missing legacy `img/beu/diagram/...` files (no broken `<img>` icons).
+
+### Batch 6 (current) — Restored 8 Truncated MCQs from Original BEU Connect PDFs
+Downloaded and visually read 7 original PDFs from `Beuconnect/beu-pyq-pdfs` (`101403__Geotechnical Engineering-I__2026.pdf` is 0 bytes in the upstream repo). Restored exact printed options for:
+- `sem1_pps_2026_100203_q1_s8`: `["3.16", "3.15", "3.15529", "Compilation error"]` — **now graded: index 0 (`3.16`)**, GCC 16.2 verified
+- `sem1_electronics_2026_100209_q1_s1`: `["6.37 V", "9 V", "12.74 V", "20 V"]` — **now graded: index 0 (`6.37 V`)**
+- `sem3_image-and-video-processing_2025_153603_q1_s5`: `["9.55x10^(-34)", "8.55x10^(-34)", "7.55x10^(-34)", "6.55x10^(-34)"]`
+- `sem2_ath_2026_102401_q1_s6`: `["5", "6", "3.5", "2.5"]`
+- `sem2_ath_2026_102401_q1_s8`: `["0.5", "1.0", "2.0", "zero"]`
+- `sem3_heat_2021_102502_q1_s4`: `["0.1 m", "0.2 m", "1.0 m", "2.0 m"]`
+- `sem3_lint_2025_104504_q1_s5`: `["2.5V", "5V", "6V", "7.5V"]`
+- `sem3_adcom_2024_110501_q1_s4`: `["1", "5", "2", "0.2"]`
 
 ## Unresolved Diagram & Stem Issues
 - **Missing `100212` (BEE 2026) diagrams**: `Q2(a)` partial (supply voltage missing), `Q4(a)` missing, `Q5(b)` missing, `Q7(b)` missing. No alternate source found online; no values fabricated.
