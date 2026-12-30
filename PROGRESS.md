@@ -11,13 +11,13 @@ Run `npm test` (or `node scripts/audit_answers.mjs`) to reproduce:
 | Examination papers | 508 | 508 | 0 |
 | Subjects | 125 | 125 | 0 |
 | Total subquestions | 12,738 | 12,738 | 0 |
-| Total `src/data/solutions.json` entries | **1,192** | 1,138 | +54 |
-| Referenced MCQ answers | **561** | 514 | +47 |
+| Total `src/data/solutions.json` entries | **1,280** | 1,192 | +88 |
+| Referenced MCQ answers | **645** | 561 | +84 |
 | Referenced written answers | **585** | 585 | 0 |
-| Referenced but ungraded MCQs | **46** | 39 | +7 |
+| Referenced but ungraded MCQs | **50** | 46 | +4 |
 | Unverified study notes | **0** | 0 | 0 |
 | Missing question statements | 110 | 110 | 0 |
-| Missing solutions | **11,436** | 11,490 | -54 |
+| Missing solutions | **11,348** | 11,436 | -88 |
 
 Note: Solutions are academically referenced study solutions, not official BEU answer keys.
 
@@ -65,13 +65,18 @@ Downloaded and visually read 7 original PDFs from `Beuconnect/beu-pyq-pdfs` (`10
 - **Engineering Mathematics-2 (`math2`)**: Completed all **30/30** remaining MCQs across `2025_21`, `2021_64`, and `2026_100202` (26 graded, 4 ungraded: `2021_64_q1_s6` PDE type depends on sign of `x`, `2021_64_q1_s7` singular boundary condition `u(0,y)`, `2021_64_q1_s9` pole `z=-1` lies on `|z|=1`, `2021_64_q1_s10` erroneous leading `Δ` in all options).
 - All 33 Wikipedia/OpenStax URLs verified HTTP 200 before writing.
 
+### Batch 8 (current) — 88 Chemistry & EME MCQs (Phase 1)
+- **Engineering Chemistry (`che`)**: Completed all **43/43** remaining MCQs across `2025_16`, `2024_23`, `2024_34`, `2024_59`, and `2026_100215` (40 graded, 3 ungraded: `2025_16_q1_s8` Mg(OH)₂ solubility ambiguity, `2024_59_q1_s6` NMR peak pairs distorted as decimals, `2026_100215_q1_s2` both `Fe(CO)₅` and `Ni(CO)₄` obey the 18-electron rule).
+- **Elements of Mechanical Engineering (`eme`)**: Completed all **45/45** remaining MCQs across `2016_90`, `2015_91`, `2015_92`, `2014_93`, and `2026_100204` (44 graded, 1 ungraded: `2015_92_q1_s4` U-235 "fusion" typo & coal-grade ambiguity).
+- All 77 Wikipedia citation URLs verified HTTP 200 before writing.
+
 ## Unresolved Diagram & Stem Issues
 - **Missing `100212` (BEE 2026) diagrams**: `Q2(a)` partial (supply voltage missing), `Q4(a)` missing, `Q5(b)` missing, `Q7(b)` missing. No alternate source found online; no values fabricated.
 - **Legacy diagram references**: **361** total `images` references across all 508 papers; **305** missing local files under `public/` (mostly `img/beu/diagram/...`).
 - **Missing question statements**: **110** empty-text rows, mostly `q9_s1` / `q8_s1` short-note extractor artifacts.
 
 ## Recommended Next Steps
-1. Complete remaining First-Year MCQs (`che` 43, `eme` 45, `wp` 73, `eng` 86).
+1. Complete final 2 First-Year MCQ subjects (`wp` 73, `eng` 86).
 2. Audit/clean/restore the 110 empty `q9_s1`/`q8_s1` short-note stems.
 3. Continue recovering or annotating the 305 missing legacy diagram files under `public/img/beu/diagram/`.
 4. Move into remaining written/numerical first-year questions and then 2nd–4th year MCQs.
