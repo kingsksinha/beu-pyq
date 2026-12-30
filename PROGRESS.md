@@ -11,13 +11,13 @@ Run `npm test` (or `node scripts/audit_answers.mjs`) to reproduce:
 | Examination papers | 508 | 508 | 0 |
 | Subjects | 125 | 125 | 0 |
 | Total subquestions | 12,738 | 12,738 | 0 |
-| Total `src/data/solutions.json` entries | **1,846** | 1,776 | +70 |
-| Referenced MCQ answers | **1,158** | 1,092 | +66 |
+| Total `src/data/solutions.json` entries | **1,986** | 1,846 | +140 |
+| Referenced MCQ answers | **1,296** | 1,158 | +138 |
 | Referenced written answers | **585** | 585 | 0 |
-| Referenced but ungraded MCQs | **103** | 99 | +4 |
+| Referenced but ungraded MCQs | **105** | 103 | +2 |
 | Unverified study notes | **0** | 0 | 0 |
 | Missing question statements | 110 | 110 | 0 |
-| Missing solutions | **10,782** | 10,852 | -70 |
+| Missing solutions | **10,642** | 10,782 | -140 |
 
 Note: Solutions are academically referenced study solutions, not official BEU answer keys.
 
@@ -109,10 +109,17 @@ Downloaded and visually read 7 original PDFs from `Beuconnect/beu-pyq-pdfs` (`10
 - Verified max-heap insertion (`10, 8, 7, 3, 2, 1, 5`), expected triangles (`7`), and optimal Huffman average length (`2.16`) numerically.
 - All 41 Wikipedia citation URLs verified HTTP 200 before writing.
 
-### Batch 16 (current) — 70 Compiler Design MCQs (Phase 3)
+### Batch 16 (`900055d`) — 70 Compiler Design MCQs (Phase 3)
 - **Compiler Design (`cd`)**: Completed all **70/70** remaining MCQs (**66 graded**, **4 ungraded** due to ambiguous/defective options).
 - Verified `ababab` parse tree count (`5`) via dynamic programming.
 - All 33 Wikipedia citation URLs verified HTTP 200 before writing.
+
+### Batch 17 & 18 (current) — 140 CN & COA MCQs (**Core CS/IT MCQs COMPLETE!**)
+- **Computer Networks (`cn`)**: Completed all **70/70** remaining MCQs (**69 graded**, **1 ungraded**: `sem3_cn_2022_100602_q1_s7` ambiguous wording between application-to-application and process-to-process).
+- **Computer Organization & Architecture (`coa`)**: Completed all **70/70** remaining MCQs (**69 graded**, **1 ungraded**: `sem2_coa_2023_47_q1_s4` cache lookup model not specified, both 190 ns and 200 ns listed).
+- Verified all numerical calculations in Node (`0.0032 ms`, `12,000 B`, `16 kbps`, `28 links`, `1024 chips`, `19 ns`, `208 ns`, `30 ns`, `24 cycles`).
+- All 86 Wikipedia citation URLs verified HTTP 200 before writing.
+- **Milestone:** 100% of Core CS/IT MCQs (`ai`, `dsa`, `os`, `dbms`, `cpp`, `se`, `java`, `daa`, `cd`, `cn`, `coa`) are now complete!
 
 ## Unresolved Diagram & Stem Issues
 - **Missing `100212` (BEE 2026) diagrams**: `Q2(a)` partial (supply voltage missing), `Q4(a)` missing, `Q5(b)` missing, `Q7(b)` missing. No alternate source found online; no values fabricated.
@@ -120,7 +127,7 @@ Downloaded and visually read 7 original PDFs from `Beuconnect/beu-pyq-pdfs` (`10
 - **Missing question statements**: **110** empty-text rows, mostly `q9_s1` / `q8_s1` short-note extractor artifacts.
 
 ## Recommended Next Steps
-1. **Phase 3 (final 2 Core CS/IT MCQ subjects)**: `cn` (70), `coa` (70).
+1. **Phase 3 (Common / CS-adjacent & Core Engineering MCQs)**: `bio` (80), `discrete` (80), `formal` (68), `math3` (75), `fluid` (80).
 2. **Phase 2**: Audit remaining BEU Connect PDFs for truncated options & recover the **110 empty `q9_s1`/`q8_s1` short-note stems**.
 2. Audit/clean/restore the 110 empty `q9_s1`/`q8_s1` short-note stems.
 3. Continue recovering or annotating the 305 missing legacy diagram files under `public/img/beu/diagram/`.

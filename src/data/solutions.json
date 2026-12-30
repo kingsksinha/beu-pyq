@@ -23451,5 +23451,2103 @@
       "label": "Wikipedia · Finite-state machine",
       "url": "https://en.wikipedia.org/wiki/Finite-state_machine"
     }
+  },
+  "sem2_cn_2019_41_q1_s1": {
+    "text": "This layer is an addition to OSI model when compared with TCP IP model:",
+    "options": [
+      "Application layer",
+      "Presentation layer",
+      "Session layer",
+      "Both session layer and presentation layer"
+    ],
+    "body": "The TCP/IP model combines the OSI Application, Presentation, and Session layers into a single Application layer, so both the Session and Presentation layers are separate additions in the OSI model.",
+    "citation": {
+      "label": "Wikipedia — OSI model",
+      "url": "https://en.wikipedia.org/wiki/OSI_model"
+    },
+    "index": 3
+  },
+  "sem2_cn_2019_41_q1_s2": {
+    "text": "Application layer is implemented on:",
+    "options": [
+      "end systems",
+      "NIC",
+      "ethernet",
+      "route"
+    ],
+    "body": "The application layer executes on end systems (hosts) where user applications run; intermediate routers and NICs operate at lower layers.",
+    "citation": {
+      "label": "Wikipedia — Application layer",
+      "url": "https://en.wikipedia.org/wiki/Application_layer"
+    },
+    "index": 0
+  },
+  "sem2_cn_2019_41_q1_s3": {
+    "text": "Which of the following is not applicable for IP?",
+    "options": [
+      "Error reporting",
+      "Handle addressing conventions",
+      "Datagram format",
+      "Packet handling conventions"
+    ],
+    "body": "IP is a best-effort delivery protocol and does not perform error reporting itself; error reporting is handled by ICMP.",
+    "citation": {
+      "label": "Wikipedia — Internet Protocol",
+      "url": "https://en.wikipedia.org/wiki/Internet_Protocol"
+    },
+    "index": 0
+  },
+  "sem2_cn_2019_41_q1_s4": {
+    "text": "Which one of the following is not a function of network layer?",
+    "options": [
+      "Routing",
+      "Inter-networking",
+      "Congestion control",
+      "None of the above"
+    ],
+    "body": "Routing, inter-networking, and congestion control are all standard functions associated with the network layer.",
+    "citation": {
+      "label": "Wikipedia — Network layer",
+      "url": "https://en.wikipedia.org/wiki/Network_layer"
+    },
+    "index": 3
+  },
+  "sem2_cn_2019_41_q1_s5": {
+    "text": "For a 10 Mbps Ethernet link, if the length of the packet is 32 bits, the transmission delay is (in milliseconds):",
+    "options": [
+      "3.2",
+      "32",
+      "0.32",
+      "None of the above"
+    ],
+    "body": "Transmission delay is \\(L/R = \\frac{32\\text{ bits}}{10 \\times 10^6\\text{ bps}} = 3.2\\ \\mu\\text{s} = 0.0032\\text{ ms}\\). Since 0.0032 ms is not listed, None of the above is correct.",
+    "citation": {
+      "label": "Wikipedia — Transmission delay",
+      "url": "https://en.wikipedia.org/wiki/Transmission_delay"
+    },
+    "index": 3
+  },
+  "sem2_cn_2019_41_q1_s6": {
+    "text": "Transmission delay does not depend on:",
+    "options": [
+      "packet length",
+      "distance between the routers",
+      "transmission rate",
+      "None of the above"
+    ],
+    "body": "Transmission delay \\(L/R\\) depends only on packet length \\(L\\) and link transmission rate \\(R\\); distance between routers determines propagation delay.",
+    "citation": {
+      "label": "Wikipedia — Transmission delay",
+      "url": "https://en.wikipedia.org/wiki/Transmission_delay"
+    },
+    "index": 1
+  },
+  "sem2_cn_2019_41_q1_s7": {
+    "text": "In TCP, sending and receiving data is done as:",
+    "options": [
+      "stream of bytes",
+      "sequence of characters",
+      "lines of data",
+      "packets"
+    ],
+    "body": "TCP provides a reliable, ordered, unstructured byte-stream service between sender and receiver applications.",
+    "citation": {
+      "label": "Wikipedia — Transmission Control Protocol",
+      "url": "https://en.wikipedia.org/wiki/Transmission_Control_Protocol"
+    },
+    "index": 0
+  },
+  "sem2_cn_2019_41_q1_s8": {
+    "text": "Suppose a TCP connection is transferring a file of 1000 bytes. The first byte is numbered 10001. What is the sequence number of the segment if all data is sent in only one segment?",
+    "options": [
+      "10000",
+      "10001",
+      "12001",
+      "11001"
+    ],
+    "body": "In TCP, a segment's sequence number is the byte number of the first data byte in that segment, which is 10001.",
+    "citation": {
+      "label": "Wikipedia — Transmission Control Protocol",
+      "url": "https://en.wikipedia.org/wiki/Transmission_Control_Protocol"
+    },
+    "index": 1
+  },
+  "sem2_cn_2019_41_q1_s9": {
+    "text": "The protocol on which DNS application run is:",
+    "options": [
+      "Telnet",
+      "UDP",
+      "HTTP",
+      "None of the above"
+    ],
+    "body": "DNS queries primarily run over UDP (port 53) for low-overhead request/response resolution (with TCP also used for zone transfers and large responses).",
+    "citation": {
+      "label": "Wikipedia — Domain Name System",
+      "url": "https://en.wikipedia.org/wiki/Domain_Name_System"
+    },
+    "index": 1
+  },
+  "sem2_cn_2019_41_q1_s10": {
+    "text": "____ allows you to connect and login to a remote computer.",
+    "options": [
+      "Telnet",
+      "FTP",
+      "HTTP",
+      "None of the above"
+    ],
+    "body": "Telnet is an application-layer protocol used to connect and log in remotely to another computer over TCP/IP.",
+    "citation": {
+      "label": "Wikipedia — Telnet",
+      "url": "https://en.wikipedia.org/wiki/Telnet"
+    },
+    "index": 0
+  },
+  "sem2_cn_2018_42_q1_s1": {
+    "text": "The IETF standard documents are called",
+    "options": [
+      "RFC",
+      "RCF",
+      "ID",
+      "None of the above"
+    ],
+    "body": "IETF technical standards and specifications are published as Request for Comments (RFC) documents.",
+    "citation": {
+      "label": "Wikipedia — Request for Comments",
+      "url": "https://en.wikipedia.org/wiki/Request_for_Comments"
+    },
+    "index": 0
+  },
+  "sem2_cn_2018_42_q1_s2": {
+    "text": "The ____ is the physical path over which a message travels.",
+    "options": [
+      "path",
+      "medium",
+      "protocol",
+      "route"
+    ],
+    "body": "The transmission medium is the physical path (such as twisted pair, coaxial cable, optical fiber, or air) over which a signal travels.",
+    "citation": {
+      "label": "Wikipedia — Transmission medium",
+      "url": "https://en.wikipedia.org/wiki/Transmission_medium"
+    },
+    "index": 1
+  },
+  "sem2_cn_2018_42_q1_s3": {
+    "text": "The structure or format of data is called",
+    "options": [
+      "syntax",
+      "semantics",
+      "struct",
+      "None of the above"
+    ],
+    "body": "In protocol specification, syntax defines the structure or format of the data, whereas semantics defines its meaning.",
+    "citation": {
+      "label": "Wikipedia — Communication protocol",
+      "url": "https://en.wikipedia.org/wiki/Communication_protocol"
+    },
+    "index": 0
+  },
+  "sem2_cn_2018_42_q1_s4": {
+    "text": "Transport layer is implemented in",
+    "options": [
+      "end system",
+      "NIC",
+      "ethernet",
+      "None of the above"
+    ],
+    "body": "The transport layer is implemented on end systems (hosts) to provide end-to-end process-to-process communication.",
+    "citation": {
+      "label": "Wikipedia — Transport layer",
+      "url": "https://en.wikipedia.org/wiki/Transport_layer"
+    },
+    "index": 0
+  },
+  "sem2_cn_2018_42_q1_s5": {
+    "text": "The functionalities of presentation layer includes",
+    "options": [
+      "data compression",
+      "data encryption",
+      "data description",
+      "All of the above"
+    ],
+    "body": "The presentation layer handles data translation/description, compression, and encryption/decryption.",
+    "citation": {
+      "label": "Wikipedia — Presentation layer",
+      "url": "https://en.wikipedia.org/wiki/Presentation_layer"
+    },
+    "index": 3
+  },
+  "sem2_cn_2018_42_q1_s6": {
+    "text": "Header of a frame generally contains",
+    "options": [
+      "synchronization bytes",
+      "addresses",
+      "frame identifier",
+      "All of the above"
+    ],
+    "body": "A data-link frame header typically includes synchronization bytes, source/destination addresses, and frame identifiers/control fields.",
+    "citation": {
+      "label": "Wikipedia — Frame (networking)",
+      "url": "https://en.wikipedia.org/wiki/Frame_(networking)"
+    },
+    "index": 3
+  },
+  "sem2_cn_2018_42_q1_s7": {
+    "text": "Which one of the following is the multiple access protocol for channel access control?",
+    "options": [
+      "CSMA/CD",
+      "CSMA/CA",
+      "Both CSMA/CD and CSMA/CA",
+      "None of the above"
+    ],
+    "body": "Both CSMA/CD (wired Ethernet) and CSMA/CA (Wi-Fi) are random multiple access protocols for channel access control.",
+    "citation": {
+      "label": "Wikipedia — CSMA/CD",
+      "url": "https://en.wikipedia.org/wiki/Carrier-sense_multiple_access_with_collision_detection"
+    },
+    "index": 2
+  },
+  "sem2_cn_2018_42_q1_s8": {
+    "text": "User datagram protocol is called connectionless because",
+    "options": [
+      "all UDP packets are treated independently by transport layer",
+      "it sends data as a stream of related packets",
+      "it is received in the same order as sent order",
+      "None of the above"
+    ],
+    "body": "UDP is connectionless because each datagram is handled independently with no prior handshake, sequencing, or connection state.",
+    "citation": {
+      "label": "Wikipedia — User Datagram Protocol",
+      "url": "https://en.wikipedia.org/wiki/User_Datagram_Protocol"
+    },
+    "index": 0
+  },
+  "sem2_cn_2018_42_q1_s9": {
+    "text": "Transport layer protocols deals with",
+    "options": [
+      "application to application communication",
+      "process to process communication",
+      "node to node communication",
+      "None of the above"
+    ],
+    "body": "Transport-layer protocols provide logical process-to-process communication across hosts using port numbers.",
+    "citation": {
+      "label": "Wikipedia — Transport layer",
+      "url": "https://en.wikipedia.org/wiki/Transport_layer"
+    },
+    "index": 1
+  },
+  "sem2_cn_2018_42_q1_s10": {
+    "text": "Which one of the following is not a function of network layer?",
+    "options": [
+      "Routing",
+      "Internetworking",
+      "Congestion control",
+      "None of the above"
+    ],
+    "body": "Routing, internetworking, and congestion control are all recognized functions of the network layer.",
+    "citation": {
+      "label": "Wikipedia — Network layer",
+      "url": "https://en.wikipedia.org/wiki/Network_layer"
+    },
+    "index": 3
+  },
+  "sem2_cn_2016_44_q1_s1": {
+    "text": "In the following pairs of OSI protocol layer/sub-layer and its functionality, the INCORRECT pair is:",
+    "options": [
+      "(A) Network layer and Routing",
+      "(B) Data Link Layer and Bit synchronization",
+      "(C) Transport layer and End-to-end process communication",
+      "(D) Medium Access Control sub-layer and Channel sharing"
+    ],
+    "body": "Bit synchronization is a Physical layer function, not a Data Link Layer function. The other pairs are correctly matched.",
+    "citation": {
+      "label": "Wikipedia — Data link layer",
+      "url": "https://en.wikipedia.org/wiki/Data_link_layer"
+    },
+    "index": 1
+  },
+  "sem2_cn_2016_44_q1_s2": {
+    "text": "Which of the following is NOT true with respect to a transparent bridge and a router?",
+    "options": [
+      "(A) Both bridge and router selectively forward data packets",
+      "(B) A bridge uses IP addresses while a router uses MAC addresses",
+      "(C) A bridge builds up its routing table by inspecting incoming packets",
+      "(D) A router can connect between a LAN and WAN"
+    ],
+    "body": "Statement (B) is reversed: a transparent bridge operates at Layer 2 using MAC addresses, while a router operates at Layer 3 using IP addresses.",
+    "citation": {
+      "label": "Wikipedia — Network bridge",
+      "url": "https://en.wikipedia.org/wiki/Network_bridge"
+    },
+    "index": 1
+  },
+  "sem2_cn_2016_44_q1_s3": {
+    "text": "Which one of the following statements is FALSE?",
+    "options": [
+      "(A) TCP guarantees a minimum communication rate",
+      "(B) TCP ensures in-order delivery",
+      "(C) TCP reacts to congestion by reducing sender window size",
+      "(D) TCP employs retransmission to compensate for packet loss"
+    ],
+    "body": "TCP provides reliable, in-order delivery with congestion control and retransmission, but it does not guarantee a minimum bandwidth or communication rate.",
+    "citation": {
+      "label": "Wikipedia — Transmission Control Protocol",
+      "url": "https://en.wikipedia.org/wiki/Transmission_Control_Protocol"
+    },
+    "index": 0
+  },
+  "sem2_cn_2016_44_q1_s4": {
+    "text": "Which one of the following statements is FALSE?",
+    "options": [
+      "(A) HTTP runs over TCP.",
+      "(B) HTTP describes the structure of web pages.",
+      "(C) HTTP allows information to be stored in a URL",
+      "(D) HTTP can be used to test the validity of a hypertext link."
+    ],
+    "body": "HTTP is an application-layer transfer protocol; HTML (not HTTP) describes the structure of web pages.",
+    "citation": {
+      "label": "Wikipedia — HTTP",
+      "url": "https://en.wikipedia.org/wiki/HTTP"
+    },
+    "index": 1
+  },
+  "sem2_cn_2016_44_q1_s5": {
+    "text": "In a sliding window ARQ scheme, the transmitter's window size is N and the receiver's window size is M. The minimum number of distinct sequence numbers required to ensure correct operation of the ARQ scheme is",
+    "options": [
+      "(A) \\( \\min (M,N) \\)",
+      "(B) \\( \\max (M,N) \\)",
+      "(C) \\( M+N \\)",
+      "(D) \\( M \\cdot N \\)"
+    ],
+    "body": "For a sliding window ARQ scheme with sender window \\(N\\) and receiver window \\(M\\), at least \\(M + N\\) distinct sequence numbers are required to avoid wrap-around ambiguity.",
+    "citation": {
+      "label": "Wikipedia — Sliding window protocol",
+      "url": "https://en.wikipedia.org/wiki/Sliding_window_protocol"
+    },
+    "index": 2
+  },
+  "sem2_cn_2016_44_q1_s6": {
+    "text": "Which one of the following protocols is NOT used to resolve one form of address to another one?",
+    "options": [
+      "(A) DNS",
+      "(B) ARP",
+      "(C) DHCP",
+      "(D) RARP"
+    ],
+    "body": "DHCP dynamically assigns IP configuration parameters to hosts; it does not translate/resolve one address format to another (unlike DNS, ARP, and RARP).",
+    "citation": {
+      "label": "Wikipedia — DHCP",
+      "url": "https://en.wikipedia.org/wiki/Dynamic_Host_Configuration_Protocol"
+    },
+    "index": 2
+  },
+  "sem2_cn_2016_44_q1_s7": {
+    "text": "Identify the correct sequence in which the following packets are transmitted on the network by a host when a browser requests a webpage from a remote server, assuming that the host has just been restarted.",
+    "options": [
+      "(A) HTTP GET request, DNS query, TCP SYN",
+      "(B) DNS query, HTTP GET request, TCP SYN",
+      "(C) DNS query, TCP SYN, HTTP GET request",
+      "(D) TCP SYN, DNS query, HTTP GET request"
+    ],
+    "body": "After a restart with empty caches, the host first sends a DNS query to resolve the server IP, then initiates a TCP SYN handshake, and finally sends the HTTP GET request.",
+    "citation": {
+      "label": "Wikipedia — HTTP",
+      "url": "https://en.wikipedia.org/wiki/HTTP"
+    },
+    "index": 2
+  },
+  "sem2_cn_2016_44_q1_s8": {
+    "text": "How many bytes of data can be sent in 15 seconds over a serial link with baud rate of 9600 in asynchronous mode with odd parity and two stop bits in the frame?",
+    "options": [
+      "(A) 10,000 bytes",
+      "(B) 12,000 bytes",
+      "(C) 15,000 bytes",
+      "(D) 27,000 bytes"
+    ],
+    "body": "Asynchronous framing uses 1 start bit + 8 data bits + 1 odd parity bit + 2 stop bits = 12 bits per byte. At 9600 baud (bits/s), throughput is \\(9600/12 = 800\\) bytes/s. In 15 s: \\(800 \\times 15 = 12{,}000\\) bytes.",
+    "citation": {
+      "label": "Wikipedia — Asynchronous serial communication",
+      "url": "https://en.wikipedia.org/wiki/Asynchronous_serial_communication"
+    },
+    "index": 1
+  },
+  "sem2_cn_2016_44_q1_s9": {
+    "text": "Which one of the following is TRUE interior Gateway routing protocols - Routing Information protocol(RIP) and Open Shortest Path First (OSPF)?",
+    "options": [
+      "(A) RIP uses distance vector routing and OSPF uses link state routing",
+      "(B) OSPF uses distance vector routing and RIP uses link state routing",
+      "(C) Both RIP and OSPF use link state routing",
+      "(D) Both RIP and OSPF use distance vector routing"
+    ],
+    "body": "RIP is a distance-vector interior gateway protocol (Bellman–Ford), whereas OSPF is a link-state interior gateway protocol (Dijkstra).",
+    "citation": {
+      "label": "Wikipedia — Routing Information Protocol",
+      "url": "https://en.wikipedia.org/wiki/Routing_Information_Protocol"
+    },
+    "index": 0
+  },
+  "sem2_cn_2016_44_q1_s10": {
+    "text": "In the slow start phase of the TCP congestion control algorithm, the size of the congestion window:",
+    "options": [
+      "(A) does not increase",
+      "(B) increases linearly",
+      "(C) increases quadratically",
+      "(D) increases exponentially"
+    ],
+    "body": "During TCP slow start, the congestion window (cwnd) doubles each RTT—an exponential increase—until it reaches ssthresh or loss occurs.",
+    "citation": {
+      "label": "Wikipedia — TCP congestion control",
+      "url": "https://en.wikipedia.org/wiki/TCP_congestion_control"
+    },
+    "index": 3
+  },
+  "sem2_cn_2026_105406_q1_s1": {
+    "text": "Which layer of the OSI model is responsible for end-to-end delivery and process-to-process communication?",
+    "options": [
+      "Network Layer",
+      "Transport Layer",
+      "Data Link Layer",
+      "Session Layer"
+    ],
+    "body": "The Transport layer provides end-to-end delivery and process-to-process communication using port numbers.",
+    "citation": {
+      "label": "Wikipedia — Transport layer",
+      "url": "https://en.wikipedia.org/wiki/Transport_layer"
+    },
+    "index": 1
+  },
+  "sem2_cn_2026_105406_q1_s2": {
+    "text": "Which protocol retransmits only the lost or damaged frames rather than retransmitting all subsequent frames in a window?",
+    "options": [
+      "Stop-and-Wait ARQ",
+      "Go-Back-N ARQ",
+      "Selective Repeat ARQ",
+      "Pure ALOHA"
+    ],
+    "body": "Selective Repeat ARQ buffers out-of-order frames and retransmits only the specific lost or damaged frames.",
+    "citation": {
+      "label": "Wikipedia — Selective Repeat ARQ",
+      "url": "https://en.wikipedia.org/wiki/Selective_Repeat_ARQ"
+    },
+    "index": 2
+  },
+  "sem2_cn_2026_105406_q1_s3": {
+    "text": "Which protocol translates a domain name, such as www.example.com, into its corresponding IP address?",
+    "options": [
+      "FTP",
+      "SMTP",
+      "HTTP",
+      "DNS"
+    ],
+    "body": "DNS (Domain Name System) translates human-readable domain names into IP addresses.",
+    "citation": {
+      "label": "Wikipedia — Domain Name System",
+      "url": "https://en.wikipedia.org/wiki/Domain_Name_System"
+    },
+    "index": 3
+  },
+  "sem2_cn_2026_105406_q1_s4": {
+    "text": "A noiseless communication channel has a bandwidth of 4 kHz and uses 4 distinct signal levels. What is its maximum data rate according to the Nyquist formula?",
+    "options": [
+      "16 kbps",
+      "8 kbps",
+      "24 kbps",
+      "32 kbps"
+    ],
+    "body": "By Nyquist's formula, \\(C = 2B\\log_2 L = 2 \\times 4000 \\times \\log_2(4) = 8000 \\times 2 = 16{,}000\\text{ bps} = 16\\text{ kbps}\\).",
+    "citation": {
+      "label": "Wikipedia — Nyquist rate",
+      "url": "https://en.wikipedia.org/wiki/Nyquist_rate"
+    },
+    "index": 0
+  },
+  "sem2_cn_2026_105406_q1_s5": {
+    "text": "Which sequence correctly represents the main steps involved in analog-to-digital conversion?",
+    "options": [
+      "Encoding → Sampling → Quantization",
+      "Sampling → Quantization → Encoding",
+      "Quantization → Encoding → Sampling",
+      "Sampling → Encoding → Modulation"
+    ],
+    "body": "In PCM analog-to-digital conversion, the analog signal is first sampled, then quantized into discrete levels, and finally encoded into binary bits.",
+    "citation": {
+      "label": "Wikipedia — Pulse-code modulation",
+      "url": "https://en.wikipedia.org/wiki/Pulse-code_modulation"
+    },
+    "index": 1
+  },
+  "sem2_cn_2026_105406_q1_s6": {
+    "text": "Which statement correctly describes Selective Repeat ARQ?",
+    "options": [
+      "It retransmits all frames from the lost frame onward",
+      "It does not use acknowledgements",
+      "It retransmits only the specific lost or damaged frames",
+      "It allows transmission only after every frame is acknowledged"
+    ],
+    "body": "Selective Repeat ARQ retransmits only the individual frames that were lost or corrupted rather than resending the entire window.",
+    "citation": {
+      "label": "Wikipedia — Selective Repeat ARQ",
+      "url": "https://en.wikipedia.org/wiki/Selective_Repeat_ARQ"
+    },
+    "index": 2
+  },
+  "sem2_cn_2026_105406_q1_s7": {
+    "text": "Which statement best describes a link-state routing algorithm?",
+    "options": [
+      "Each router builds a network topology map and calculates shortest paths",
+      "Each router shares its complete routing table only with its immediate neighbors",
+      "Routers forward packets without maintaining routing information",
+      "Routing decisions are based only on MAC addresses"
+    ],
+    "body": "In link-state routing (e.g., OSPF), each router floods link-state advertisements, builds a complete topology map, and runs Dijkstra's shortest-path algorithm.",
+    "citation": {
+      "label": "Wikipedia — Link-state routing protocol",
+      "url": "https://en.wikipedia.org/wiki/Link-state_routing_protocol"
+    },
+    "index": 0
+  },
+  "sem2_cn_2026_105406_q1_s8": {
+    "text": "Which statement correctly distinguishes TCP from UDP?",
+    "options": [
+      "TCP is connectionless, whereas UDP is connection-oriented",
+      "TCP provides reliable, connection-oriented communication, whereas UDP provides connectionless communication without guaranteed delivery",
+      "Both TCP and UDP guarantee delivery of every packet",
+      "UDP always provides lower delay than TCP in every network condition"
+    ],
+    "body": "TCP is connection-oriented and guarantees reliable, ordered delivery, whereas UDP is connectionless with best-effort delivery.",
+    "citation": {
+      "label": "Wikipedia — Transmission Control Protocol",
+      "url": "https://en.wikipedia.org/wiki/Transmission_Control_Protocol"
+    },
+    "index": 1
+  },
+  "sem2_cn_2026_105406_q1_s9": {
+    "text": "In a shared Ethernet network using CSMA/CD, what happens when two stations transmit simultaneously and detect a collision?",
+    "options": [
+      "Both stations continue transmitting until the frames are complete",
+      "Both stations stop transmitting, send a jam signal, and retry after a random backoff interval",
+      "The station with the lower MAC address continues transmitting",
+      "The switch stores both frames and retransmits them later"
+    ],
+    "body": "When a collision is detected in CSMA/CD, colliding stations abort transmission, send a jam signal, and wait a random binary exponential backoff time before retrying.",
+    "citation": {
+      "label": "Wikipedia — CSMA/CD",
+      "url": "https://en.wikipedia.org/wiki/Carrier-sense_multiple_access_with_collision_detection"
+    },
+    "index": 1
+  },
+  "sem2_cn_2026_105406_q1_s10": {
+    "text": "A user can access a website using its IP address but cannot access it using its domain name. Which is the most likely cause?",
+    "options": [
+      "The TCP protocol is unable to establish any connection",
+      "The Ethernet interface has stopped transmitting frames",
+      "DNS resolution is failing or returning an incorrect address",
+      "The HTTP protocol cannot use domain names"
+    ],
+    "body": "If connectivity succeeds by IP address but fails by domain name, name resolution via DNS is failing or returning an incorrect record.",
+    "citation": {
+      "label": "Wikipedia — Domain Name System",
+      "url": "https://en.wikipedia.org/wiki/Domain_Name_System"
+    },
+    "index": 2
+  },
+  "sem3_cn_2025_100602_q1_s1": {
+    "text": "Which layer of the OSI model is responsible for data representation and encryption?",
+    "options": [
+      "Session",
+      "Data Link",
+      "Presentation",
+      "Application"
+    ],
+    "body": "The Presentation layer (Layer 6) handles data representation, translation, compression, and encryption.",
+    "citation": {
+      "label": "Wikipedia — Presentation layer",
+      "url": "https://en.wikipedia.org/wiki/Presentation_layer"
+    },
+    "index": 2
+  },
+  "sem3_cn_2025_100602_q1_s2": {
+    "text": "Which of the following topology provides the highest reliability?",
+    "options": [
+      "Mesh",
+      "Star",
+      "Ring",
+      "Bus"
+    ],
+    "body": "A mesh topology offers the highest reliability and fault tolerance because redundant paths exist between nodes.",
+    "citation": {
+      "label": "Wikipedia — Network topology",
+      "url": "https://en.wikipedia.org/wiki/Network_topology"
+    },
+    "index": 0
+  },
+  "sem3_cn_2025_100602_q1_s3": {
+    "text": "In Stop-and-Wait ARQ, sender retransmits a frame when:",
+    "options": [
+      "ACK is received",
+      "Window is full",
+      "Timeout occurs",
+      "Buffer is empty"
+    ],
+    "body": "In Stop-and-Wait ARQ, the sender holds one frame and retransmits it if the timer expires (timeout) before an ACK arrives.",
+    "citation": {
+      "label": "Wikipedia — Stop-and-wait ARQ",
+      "url": "https://en.wikipedia.org/wiki/Stop-and-wait_ARQ"
+    },
+    "index": 2
+  },
+  "sem3_cn_2025_100602_q1_s4": {
+    "text": "Which access method listens before transmitting?",
+    "options": [
+      "Slotted-ALOHA",
+      "CSMA/CA",
+      "Token passing",
+      "ALOHA"
+    ],
+    "body": "CSMA/CA (Carrier-Sense Multiple Access with Collision Avoidance) senses the channel before transmitting to avoid collisions.",
+    "citation": {
+      "label": "Wikipedia — CSMA/CA",
+      "url": "https://en.wikipedia.org/wiki/Carrier-sense_multiple_access_with_collision_avoidance"
+    },
+    "index": 1
+  },
+  "sem3_cn_2025_100602_q1_s5": {
+    "text": "ARP protocol is used for:",
+    "options": [
+      "Mapping MAC to IP",
+      "Mapping port to process",
+      "Mapping IP to MAC",
+      "Mapping host to domain"
+    ],
+    "body": "ARP (Address Resolution Protocol) maps a known IPv4 logical address to its corresponding MAC physical address on a local link.",
+    "citation": {
+      "label": "Wikipedia — Address Resolution Protocol",
+      "url": "https://en.wikipedia.org/wiki/Address_Resolution_Protocol"
+    },
+    "index": 2
+  },
+  "sem3_cn_2025_100602_q1_s6": {
+    "text": "Which protocol is used for remote login?",
+    "options": [
+      "SMTP",
+      "HTTP",
+      "FTP",
+      "TELNET"
+    ],
+    "body": "TELNET is used for interactive remote login to a host over a network.",
+    "citation": {
+      "label": "Wikipedia — Telnet",
+      "url": "https://en.wikipedia.org/wiki/Telnet"
+    },
+    "index": 3
+  },
+  "sem3_cn_2025_100602_q1_s7": {
+    "text": "The length of an IPv6 address is:",
+    "options": [
+      "32 bits",
+      "64 bits",
+      "128 bits",
+      "256 bits"
+    ],
+    "body": "An IPv6 address is 128 bits long, written as eight 16-bit hexadecimal groups.",
+    "citation": {
+      "label": "Wikipedia — IPv6 address",
+      "url": "https://en.wikipedia.org/wiki/IPv6_address"
+    },
+    "index": 2
+  },
+  "sem3_cn_2025_100602_q1_s8": {
+    "text": "A firewall is used for:",
+    "options": [
+      "Error correction",
+      "Network security",
+      "Data encryption",
+      "Traffic shaping"
+    ],
+    "body": "A firewall enforces network security policies by filtering incoming and outgoing traffic.",
+    "citation": {
+      "label": "Wikipedia — Firewall (computing)",
+      "url": "https://en.wikipedia.org/wiki/Firewall_(computing)"
+    },
+    "index": 1
+  },
+  "sem3_cn_2025_100602_q1_s9": {
+    "text": "The full form of OSI is:",
+    "options": [
+      "Open service Internet",
+      "Open service Implementation",
+      "Operating system interface",
+      "Open systems interconnection"
+    ],
+    "body": "OSI stands for Open Systems Interconnection, the seven-layer reference model standardized by ISO.",
+    "citation": {
+      "label": "Wikipedia — OSI model",
+      "url": "https://en.wikipedia.org/wiki/OSI_model"
+    },
+    "index": 3
+  },
+  "sem3_cn_2025_100602_q1_s10": {
+    "text": "Which of the following devices is not a networking device?",
+    "options": [
+      "Hub",
+      "Bridge",
+      "Switch",
+      "None of these"
+    ],
+    "body": "Hubs, bridges, and switches are all networking devices, so None of these is correct.",
+    "citation": {
+      "label": "Wikipedia — Networking hardware",
+      "url": "https://en.wikipedia.org/wiki/Networking_hardware"
+    },
+    "index": 3
+  },
+  "sem3_cn_2026_100602_q1_s1": {
+    "text": "A fully connected mesh network contains 8 nodes. Every pair of nodes requires a dedicated point-to-point link. How many links are required?",
+    "options": [
+      "16",
+      "28",
+      "32",
+      "56"
+    ],
+    "body": "A fully connected mesh of \\(n\\) nodes requires \\(\\frac{n(n-1)}{2} = \\frac{8 \\times 7}{2} = 28\\) dedicated point-to-point links.",
+    "citation": {
+      "label": "Wikipedia — Mesh networking",
+      "url": "https://en.wikipedia.org/wiki/Mesh_networking"
+    },
+    "index": 1
+  },
+  "sem3_cn_2026_100602_q1_s2": {
+    "text": "Wavelength Division Multiplexing is primarily associated with",
+    "options": [
+      "Copper cables",
+      "Radio communication only",
+      "Optical fiber communication",
+      "Coaxial cable only"
+    ],
+    "body": "Wavelength-Division Multiplexing (WDM) combines multiple optical carrier wavelengths onto a single optical fiber.",
+    "citation": {
+      "label": "Wikipedia — Wavelength-division multiplexing",
+      "url": "https://en.wikipedia.org/wiki/Wavelength-division_multiplexing"
+    },
+    "index": 2
+  },
+  "sem3_cn_2026_100602_q1_s3": {
+    "text": "A communication code has minimum Hamming distance d_(min) = 5. What is the maximum number of errors that can be detected?",
+    "options": [
+      "2",
+      "3",
+      "5",
+      "4"
+    ],
+    "body": "A code with minimum Hamming distance \\(d_{\\min}\\) can detect up to \\(d_{\\min} - 1 = 5 - 1 = 4\\) bit errors.",
+    "citation": {
+      "label": "Wikipedia — Hamming distance",
+      "url": "https://en.wikipedia.org/wiki/Hamming_distance"
+    },
+    "index": 3
+  },
+  "sem3_cn_2026_100602_q1_s4": {
+    "text": "A sender transmits frame 5 but does not receive its acknowledgement within the timeout interval. Assume the frame or its acknowledgement has been lost. What should the sender do?",
+    "options": [
+      "Retransmit frame 5",
+      "Move directly to frame 6",
+      "Discard all previously transmitted frames",
+      "Restart the entire connection"
+    ],
+    "body": "When no ACK is received before the timeout expires, the sender assumes loss and retransmits frame 5.",
+    "citation": {
+      "label": "Wikipedia — Stop-and-wait ARQ",
+      "url": "https://en.wikipedia.org/wiki/Stop-and-wait_ARQ"
+    },
+    "index": 0
+  },
+  "sem3_cn_2026_100602_q1_s5": {
+    "text": "Which statement correctly distinguishes IPv6 from IPv4?",
+    "options": [
+      "IPv6 uses 32-bit addresses, while IPv4 uses 128-bit addresses",
+      "Both use 32-bit addresses",
+      "IPv6 uses 128-bit addresses, while IPv4 uses 32-bit addresses",
+      "Both use 128-bit addresses"
+    ],
+    "body": "IPv6 uses 128-bit addresses to expand the address space far beyond IPv4's 32-bit addresses.",
+    "citation": {
+      "label": "Wikipedia — IPv6 address",
+      "url": "https://en.wikipedia.org/wiki/IPv6_address"
+    },
+    "index": 2
+  },
+  "sem3_cn_2026_100602_q1_s6": {
+    "text": "Host A knows the IP address of Host B, and both hosts are on the same LAN. Host A does not have Host B's MAC address in its ARP cache. What happens first?",
+    "options": [
+      "Host A broadcasts an ARP request asking for the MAC address corresponding to Host B's IP address.",
+      "Host A unicasts the IP packet directly to Host B.",
+      "Host B broadcasts its MAC address.",
+      "The router assigns a new IP address to Host A."
+    ],
+    "body": "Host A first broadcasts an ARP request on the LAN asking which device owns Host B's IP address so Host B replies with its MAC address.",
+    "citation": {
+      "label": "Wikipedia — Address Resolution Protocol",
+      "url": "https://en.wikipedia.org/wiki/Address_Resolution_Protocol"
+    },
+    "index": 0
+  },
+  "sem3_cn_2026_100602_q1_s7": {
+    "text": "An application requires reliable, ordered delivery with retransmission of lost data. Which transport protocol is more appropriate?",
+    "options": [
+      "UDP",
+      "TCP",
+      "ARP",
+      "DHCP"
+    ],
+    "body": "TCP provides reliable, ordered, connection-oriented delivery with retransmissions for lost segments.",
+    "citation": {
+      "label": "Wikipedia — Transmission Control Protocol",
+      "url": "https://en.wikipedia.org/wiki/Transmission_Control_Protocol"
+    },
+    "index": 1
+  },
+  "sem3_cn_2026_100602_q1_s8": {
+    "text": "A client wants to access www.example.com but does not know its IP address. Which application-layer service is responsible for resolving the domain name?",
+    "options": [
+      "FTP",
+      "DNS",
+      "TELNET",
+      "SNMP"
+    ],
+    "body": "DNS resolves human-readable domain names like www.example.com into their corresponding IP addresses.",
+    "citation": {
+      "label": "Wikipedia — Domain Name System",
+      "url": "https://en.wikipedia.org/wiki/Domain_Name_System"
+    },
+    "index": 1
+  },
+  "sem3_cn_2026_100602_q1_s9": {
+    "text": "Consider the following TCP exchange:\n(i) Client → Server: SYN\n(ii) Server → Client: SYN + ACK\n(iii) Client → Server: ACK\nWhat is the purpose of this exchange?",
+    "options": [
+      "IP fragmentation",
+      "TCP connection termination",
+      "UDP connection establishment",
+      "TCP connection establishment"
+    ],
+    "body": "The SYN → SYN+ACK → ACK sequence is TCP's three-way handshake used for connection establishment.",
+    "citation": {
+      "label": "Wikipedia — Transmission Control Protocol",
+      "url": "https://en.wikipedia.org/wiki/Transmission_Control_Protocol"
+    },
+    "index": 3
+  },
+  "sem3_cn_2026_100602_q1_s10": {
+    "text": "A web browser sends a request to a web server and receives a response containing the requested resource. Which communication model is primarily illustrated?",
+    "options": [
+      "Request-response",
+      "Token passing",
+      "Broadcast",
+      "Error correction"
+    ],
+    "body": "A browser sending a request and receiving a resource from a web server illustrates the client-server request-response communication model.",
+    "citation": {
+      "label": "Wikipedia — HTTP",
+      "url": "https://en.wikipedia.org/wiki/HTTP"
+    },
+    "index": 0
+  },
+  "sem3_cn_2022_100602_q1_s1": {
+    "text": "A proxy server is used as the computer",
+    "options": [
+      "with external access",
+      "acting as a backup",
+      "performing file handling",
+      "accessing user permissions"
+    ],
+    "body": "A proxy server acts as an intermediary for clients seeking resources from external servers, so it is a computer with external access.",
+    "citation": {
+      "label": "Wikipedia — Proxy server",
+      "url": "https://en.wikipedia.org/wiki/Proxy_server"
+    },
+    "index": 0
+  },
+  "sem3_cn_2022_100602_q1_s2": {
+    "text": "The term 'WAN' stands for",
+    "options": [
+      "Wide Area Net",
+      "Wide Access Network",
+      "Wide Area Network",
+      "Wide Access Net"
+    ],
+    "body": "WAN stands for Wide Area Network, spanning large geographical areas such as cities, countries, or continents.",
+    "citation": {
+      "label": "Wikipedia — Wide area network",
+      "url": "https://en.wikipedia.org/wiki/Wide_area_network"
+    },
+    "index": 2
+  },
+  "sem3_cn_2022_100602_q1_s3": {
+    "text": "Which layer of the TCP/IP stack corresponds to the OSI model transport layer?",
+    "options": [
+      "Host-to-host",
+      "Application",
+      "Internet",
+      "Network access"
+    ],
+    "body": "In the original four-layer TCP/IP model, the Host-to-Host layer corresponds to the OSI Transport layer.",
+    "citation": {
+      "label": "Wikipedia — Internet protocol suite",
+      "url": "https://en.wikipedia.org/wiki/Internet_protocol_suite"
+    },
+    "index": 0
+  },
+  "sem3_cn_2022_100602_q1_s4": {
+    "text": "What is the maximum header size of an IP packet?",
+    "options": [
+      "32 bytes",
+      "64 bytes",
+      "30 bytes",
+      "60 bytes"
+    ],
+    "body": "An IPv4 header has a 4-bit IHL field counting 32-bit words; the maximum value is \\(15 \\times 4 = 60\\) bytes.",
+    "citation": {
+      "label": "Wikipedia — IPv4",
+      "url": "https://en.wikipedia.org/wiki/IPv4"
+    },
+    "index": 3
+  },
+  "sem3_cn_2022_100602_q1_s5": {
+    "text": "The address which is used to identify a process on a host is",
+    "options": [
+      "physical address",
+      "port address",
+      "logical address",
+      "specific address"
+    ],
+    "body": "A port address (16-bit port number in TCP/UDP) identifies a specific process or service on a host.",
+    "citation": {
+      "label": "Wikipedia — Port (computer networking)",
+      "url": "https://en.wikipedia.org/wiki/Port_(computer_networking)"
+    },
+    "index": 1
+  },
+  "sem3_cn_2022_100602_q1_s6": {
+    "text": "Which sublayer of the data link layer performs circuit functions that depend on the kind of medium?",
+    "options": [
+      "Media access control sublayer",
+      "Logical link control sublayer",
+      "Network interface control sublayer",
+      "Both (i) and (ii)"
+    ],
+    "body": "The Media Access Control (MAC) sublayer handles medium-dependent channel access and framing functions.",
+    "citation": {
+      "label": "Wikipedia — Medium access control",
+      "url": "https://en.wikipedia.org/wiki/Medium_access_control"
+    },
+    "index": 0
+  },
+  "sem3_cn_2022_100602_q1_s7": {
+    "text": "Transport layer protocol deals with",
+    "options": [
+      "application-to-application communication",
+      "node-to-node communication",
+      "the process-to-process communication",
+      "Both (i) and (iii)"
+    ],
+    "body": "Ungraded due to ambiguous phrasing: formally, the Transport layer provides process-to-process communication (iii) while the Application layer provides application-to-application services (i), but many textbooks and MCQ banks treat (i) and (iii) as synonymous and select \"Both (i) and (iii)\".",
+    "citation": {
+      "label": "Wikipedia — Transport layer",
+      "url": "https://en.wikipedia.org/wiki/Transport_layer"
+    }
+  },
+  "sem3_cn_2022_100602_q1_s8": {
+    "text": "FTP server",
+    "options": [
+      "maintains state information",
+      "is stateless",
+      "has single TCP connection for a file transfer",
+      "has UDP connection for file transfer"
+    ],
+    "body": "FTP is a stateful protocol: the server maintains session/state information (such as current directory and authentication) across the control connection, and opens separate TCP connections for control and data.",
+    "citation": {
+      "label": "Wikipedia — File Transfer Protocol",
+      "url": "https://en.wikipedia.org/wiki/File_Transfer_Protocol"
+    },
+    "index": 0
+  },
+  "sem3_cn_2022_100602_q1_s9": {
+    "text": "Which of the following is the multiple access protocol for channel access control?",
+    "options": [
+      "CSMA/CD",
+      "CSMA/CA",
+      "Both CSMA/CD and CSMA/CA",
+      "HDLC"
+    ],
+    "body": "Both CSMA/CD and CSMA/CA are multiple access protocols for channel access control; HDLC is a point-to-point/data-link framing protocol.",
+    "citation": {
+      "label": "Wikipedia — CSMA/CD",
+      "url": "https://en.wikipedia.org/wiki/Carrier-sense_multiple_access_with_collision_detection"
+    },
+    "index": 2
+  },
+  "sem3_cn_2022_100602_q1_s10": {
+    "text": "Physical layer provides",
+    "options": [
+      "mechanical specifications of electrical connectors and cables",
+      "electrical specification of transmission line signal level",
+      "specification for IR over optical fiber",
+      "All of the above"
+    ],
+    "body": "The Physical layer specifies mechanical connectors/cables, electrical signal levels, and optical/infrared transmission characteristics.",
+    "citation": {
+      "label": "Wikipedia — Physical layer",
+      "url": "https://en.wikipedia.org/wiki/Physical_layer"
+    },
+    "index": 3
+  },
+  "sem2_coa_2024_46_q1_s1": {
+    "text": "What is the first step in the instruction execution cycle?",
+    "options": [
+      "Decode",
+      "Execute",
+      "Fetch",
+      "Store"
+    ],
+    "body": "Every instruction cycle begins with fetching the next instruction from memory using the Program Counter (PC).",
+    "citation": {
+      "label": "Wikipedia — Instruction cycle",
+      "url": "https://en.wikipedia.org/wiki/Instruction_cycle"
+    },
+    "index": 2
+  },
+  "sem2_coa_2024_46_q1_s2": {
+    "text": "What is the advantage of carry look-ahead adders over ripple carry adders?",
+    "options": [
+      "Simplicity in design",
+      "Increased latency",
+      "Reduced power consumption",
+      "Faster addition by reducing carry propagation delay"
+    ],
+    "body": "Carry look-ahead adders compute carry bits in parallel using generate and propagate signals, greatly reducing carry propagation delay compared to ripple-carry adders.",
+    "citation": {
+      "label": "Wikipedia — Carry-lookahead adder",
+      "url": "https://en.wikipedia.org/wiki/Carry-lookahead_adder"
+    },
+    "index": 3
+  },
+  "sem2_coa_2024_46_q1_s3": {
+    "text": "Which type of control unit is faster but more difficult to modify?",
+    "options": [
+      "Hardwired Control Unit",
+      "Microprogrammed Control Unit",
+      "Cache Control Unit",
+      "Memory Management Unit"
+    ],
+    "body": "A hardwired control unit uses fixed combinational logic circuits, making it faster than microprogrammed control but harder to modify when instructions change.",
+    "citation": {
+      "label": "Wikipedia — Control unit",
+      "url": "https://en.wikipedia.org/wiki/Control_unit"
+    },
+    "index": 0
+  },
+  "sem2_coa_2024_46_q1_s4": {
+    "text": "Which of the following I/O transfer methods involves the CPU polling the device until data is ready?",
+    "options": [
+      "DMA",
+      "Interrupt-driven I/O",
+      "Program-controlled I/O",
+      "Asynchronous I/O"
+    ],
+    "body": "In program-controlled (programmed) I/O, the CPU repeatedly polls the device status register until data is ready.",
+    "citation": {
+      "label": "Wikipedia — Programmed I/O",
+      "url": "https://en.wikipedia.org/wiki/Programmed_input%E2%80%93output"
+    },
+    "index": 2
+  },
+  "sem2_coa_2024_46_q1_s5": {
+    "text": "What does a branch prediction mechanism in a CPU help reduce?",
+    "options": [
+      "Data hazards",
+      "Structural hazards",
+      "Control hazards",
+      "Clock cycle delays"
+    ],
+    "body": "Branch prediction guesses the outcome of branch instructions early to minimize pipeline stalls caused by control hazards.",
+    "citation": {
+      "label": "Wikipedia — Branch predictor",
+      "url": "https://en.wikipedia.org/wiki/Branch_predictor"
+    },
+    "index": 2
+  },
+  "sem2_coa_2024_46_q1_s6": {
+    "text": "Which of the following is NOT a type of parallel processor architecture?",
+    "options": [
+      "SIMD",
+      "MIMD",
+      "SISO",
+      "Multi-core"
+    ],
+    "body": "SIMD, MIMD, and multi-core processors exploit parallelism, whereas SISO (Single-Input Single-Output) is not a parallel processor architecture in Flynn's taxonomy.",
+    "citation": {
+      "label": "Wikipedia — Flynn's taxonomy",
+      "url": "https://en.wikipedia.org/wiki/Flynn%27s_taxonomy"
+    },
+    "index": 2
+  },
+  "sem2_coa_2024_46_q1_s7": {
+    "text": "Which cache replacement algorithm removes the least recently used block?",
+    "options": [
+      "FIFO",
+      "LFU",
+      "LRU",
+      "Random Replacement"
+    ],
+    "body": "LRU (Least Recently Used) evicts the cache block that has not been accessed for the longest time.",
+    "citation": {
+      "label": "Wikipedia — Cache replacement policies",
+      "url": "https://en.wikipedia.org/wiki/Cache_replacement_policies"
+    },
+    "index": 2
+  },
+  "sem2_coa_2024_46_q1_s8": {
+    "text": "Which technique is used to handle data hazards in pipelining?",
+    "options": [
+      "Increasing memory size",
+      "Instruction scheduling",
+      "Parallel processing",
+      "Increasing clock speed"
+    ],
+    "body": "Instruction scheduling reorders independent instructions to eliminate or reduce stalls caused by data hazards.",
+    "citation": {
+      "label": "Wikipedia — Hazard (computer architecture)",
+      "url": "https://en.wikipedia.org/wiki/Hazard_(computer_architecture)"
+    },
+    "index": 1
+  },
+  "sem2_coa_2024_46_q1_s9": {
+    "text": "Which addressing mode directly specifies the operand within the instruction?",
+    "options": [
+      "Direct Addressing",
+      "Immediate Addressing",
+      "Indirect Addressing",
+      "Indexed Addressing"
+    ],
+    "body": "In immediate addressing mode, the operand value is encoded directly inside the instruction itself.",
+    "citation": {
+      "label": "Wikipedia — Addressing mode",
+      "url": "https://en.wikipedia.org/wiki/Addressing_mode"
+    },
+    "index": 1
+  },
+  "sem2_coa_2024_46_q1_s10": {
+    "text": "A computer with 32 bit wide data bus uses \\( 1K \\times 8 \\) static RAM memory chips. What is smallest memory that this computer have?",
+    "options": [
+      "32K",
+      "8K",
+      "16K",
+      "24K"
+    ],
+    "body": "A 32-bit data bus requires \\(32/8 = 4\\) parallel \\(1K \\times 8\\)-bit SRAM chips, forming a minimum memory of \\(1K \\times 32 = 32K\\) bits (4 KB). Among the listed options, 32K is the matching figure (in bits).",
+    "citation": {
+      "label": "Wikipedia — Static RAM",
+      "url": "https://en.wikipedia.org/wiki/Static_random-access_memory"
+    },
+    "index": 0
+  },
+  "sem2_coa_2023_47_q1_s1": {
+    "text": "A pipeline stage",
+    "options": [
+      "Is sequential circuit",
+      "Is combination circuit",
+      "Consists of both sequential and combinational circuit",
+      "None of these"
+    ],
+    "body": "Each pipeline stage combines combinational logic (for computation) with sequential registers/latches (to hold intermediate results between clock edges).",
+    "citation": {
+      "label": "Wikipedia — Instruction pipelining",
+      "url": "https://en.wikipedia.org/wiki/Instruction_pipelining"
+    },
+    "index": 2
+  },
+  "sem2_coa_2023_47_q1_s2": {
+    "text": "A direct mapped cache memory with n blocks is nothing but which of the following set associative cache memory originations",
+    "options": [
+      "0-way set associative",
+      "1-way set associative",
+      "2-way set associative",
+      "n-way set associative"
+    ],
+    "body": "A direct-mapped cache allows each memory block to map to only one cache line, which is equivalent to a 1-way set-associative cache.",
+    "citation": {
+      "label": "Wikipedia — CPU cache",
+      "url": "https://en.wikipedia.org/wiki/CPU_cache"
+    },
+    "index": 1
+  },
+  "sem2_coa_2023_47_q1_s3": {
+    "text": "The performance of a pipelined processor suffers if",
+    "options": [
+      "The pipeline stages have different delays",
+      "Consecutive instruction are dependent on each other",
+      "The pipeline stages share hardware resources",
+      "All of these"
+    ],
+    "body": "Unbalanced stage delays, data dependencies between consecutive instructions, and shared hardware resources (structural hazards) all degrade pipeline performance.",
+    "citation": {
+      "label": "Wikipedia — Hazard (computer architecture)",
+      "url": "https://en.wikipedia.org/wiki/Hazard_(computer_architecture)"
+    },
+    "index": 3
+  },
+  "sem2_coa_2023_47_q1_s4": {
+    "text": "A computer with cache access time of 100 ns, a main memory access time of 1000 ns, and a hit ratio of 0.9 produces an average access time of",
+    "options": [
+      "250 ns",
+      "200 ns",
+      "190 ns",
+      "None of these"
+    ],
+    "body": "Ungraded due to ambiguous cache-lookup convention: with simultaneous (parallel) access, \\(\\text{AMAT} = 0.9(100) + 0.1(1000) = 190\\text{ ns}\\); with sequential (hierarchical) access, \\(\\text{AMAT} = 100 + 0.1(1000) = 200\\text{ ns}\\). Both 190 ns and 200 ns appear in the options without specifying the lookup model.",
+    "citation": {
+      "label": "Wikipedia — Average memory access time",
+      "url": "https://en.wikipedia.org/wiki/Average_memory_access_time"
+    }
+  },
+  "sem2_coa_2023_47_q1_s5": {
+    "text": "Which of the following has no practical usage?",
+    "options": [
+      "SISD",
+      "SIMD",
+      "MISD",
+      "MIMD"
+    ],
+    "body": "In Flynn's taxonomy, MISD (Multiple Instruction, Single Data) has virtually no general-purpose practical usage compared to SISD, SIMD, and MIMD.",
+    "citation": {
+      "label": "Wikipedia — Flynn's taxonomy",
+      "url": "https://en.wikipedia.org/wiki/Flynn%27s_taxonomy"
+    },
+    "index": 2
+  },
+  "sem2_coa_2023_47_q1_s6": {
+    "text": "A micro programmed control unit",
+    "options": [
+      "Is faster than a hardwired control unit",
+      "Facilitates easy implementation of new instructions",
+      "Is useful when every small program is to be run",
+      "Usually refers to the control unit of the microprocessor"
+    ],
+    "body": "A microprogrammed control unit stores control signals in control memory, making it easy to add or modify instructions by updating microcode.",
+    "citation": {
+      "label": "Wikipedia — Microcode",
+      "url": "https://en.wikipedia.org/wiki/Microcode"
+    },
+    "index": 1
+  },
+  "sem2_coa_2023_47_q1_s7": {
+    "text": "In memory- mapped I/O...",
+    "options": [
+      "The I/O devices and the memory share the same address space.",
+      "The I/O device have a separate address space",
+      "The memory and I/O device have an associated address space",
+      "A part of the memory is specifically set aside for the I/O operation"
+    ],
+    "body": "In memory-mapped I/O, I/O device registers share the same address space as main memory and are accessed with regular load/store instructions.",
+    "citation": {
+      "label": "Wikipedia — Memory-mapped I/O",
+      "url": "https://en.wikipedia.org/wiki/Memory-mapped_I/O_and_port-mapped_I/O"
+    },
+    "index": 0
+  },
+  "sem2_coa_2023_47_q1_s8": {
+    "text": "How many \\( 128 \\times 8 \\) bit RAMs are required to design \\( 32k \\times 32 \\) bit RAM?",
+    "options": [
+      "512",
+      "128",
+      "1024",
+      "32"
+    ],
+    "body": "Required chips = \\(\\frac{32K \\times 32}{128 \\times 8} = \\frac{32 \\times 1024}{128} \\times \\frac{32}{8} = 256 \\times 4 = 1024\\).",
+    "citation": {
+      "label": "Wikipedia — Random-access memory",
+      "url": "https://en.wikipedia.org/wiki/Random-access_memory"
+    },
+    "index": 2
+  },
+  "sem2_coa_2023_47_q1_s9": {
+    "text": "The stalling of the processor due to the unavailability of the instruction is",
+    "options": [
+      "Control hazard",
+      "Structural hazard",
+      "Input hazard",
+      "None of the above"
+    ],
+    "body": "When the pipeline stalls because the next instruction is unavailable (e.g., due to a branch), it is classified as a control hazard.",
+    "citation": {
+      "label": "Wikipedia — Hazard (computer architecture)",
+      "url": "https://en.wikipedia.org/wiki/Hazard_(computer_architecture)"
+    },
+    "index": 0
+  },
+  "sem2_coa_2023_47_q1_s10": {
+    "text": "The addressing mode, where you directly specify the operand value is called as",
+    "options": [
+      "Immediate",
+      "Direct",
+      "Definite",
+      "Relative"
+    ],
+    "body": "Immediate addressing encodes the operand value directly in the instruction.",
+    "citation": {
+      "label": "Wikipedia — Addressing mode",
+      "url": "https://en.wikipedia.org/wiki/Addressing_mode"
+    },
+    "index": 0
+  },
+  "sem2_coa_2022_48_q1_s1": {
+    "text": "The 8-bit encoding format used to store data in a computer is",
+    "options": [
+      "ASCII",
+      "EBCDIC",
+      "ANCI",
+      "USCII"
+    ],
+    "body": "Standard ASCII is a 7-bit character encoding, whereas EBCDIC (Extended Binary Coded Decimal Interchange Code) is an 8-bit character encoding.",
+    "citation": {
+      "label": "Wikipedia — EBCDIC",
+      "url": "https://en.wikipedia.org/wiki/EBCDIC"
+    },
+    "index": 1
+  },
+  "sem2_coa_2022_48_q1_s2": {
+    "text": "The bus used to connect the monitor to the CPU is",
+    "options": [
+      "PCI bus",
+      "SCSI bus",
+      "memory bus",
+      "ram bus"
+    ],
+    "body": "Among the given options, the PCI bus (historically PCI/AGP, now PCIe) is used to connect display/graphics hardware to the CPU.",
+    "citation": {
+      "label": "Wikipedia — PCI Express",
+      "url": "https://en.wikipedia.org/wiki/PCI_Express"
+    },
+    "index": 0
+  },
+  "sem2_coa_2022_48_q1_s3": {
+    "text": "The alternate way of writing the instruction, ADD #5, R1 is",
+    "options": [
+      "ADD [5],[R1];",
+      "ADDI 5,R1;",
+      "ADDIME 5, [R1];",
+      "There is no other way"
+    ],
+    "body": "ADD #5, R1 uses an immediate operand (#5), which in MIPS/RISC-style assembly is written as ADDI 5, R1.",
+    "citation": {
+      "label": "Wikipedia — Addressing mode",
+      "url": "https://en.wikipedia.org/wiki/Addressing_mode"
+    },
+    "index": 1
+  },
+  "sem2_coa_2022_48_q1_s4": {
+    "text": "The instruction fetch phase ends with",
+    "options": [
+      "placing the data from the address in MAR into MDR",
+      "placing the address of the data into MAR",
+      "completing the execution of the data and placing its storage address into MAR",
+      "decoding the data in MDR and placing it in IR"
+    ],
+    "body": "In this standard textbook MCQ, the fetch phase concludes when the instruction fetched into MDR is transferred into the Instruction Register (IR) for decoding (formally, decoding begins the next phase).",
+    "citation": {
+      "label": "Wikipedia — Memory address register",
+      "url": "https://en.wikipedia.org/wiki/Memory_address_register"
+    },
+    "index": 3
+  },
+  "sem2_coa_2022_48_q1_s5": {
+    "text": "For converting a virtual address into the physical address, the programs are divided into",
+    "options": [
+      "pages",
+      "frames",
+      "segments",
+      "blocks"
+    ],
+    "body": "In paged virtual memory, logical programs/address spaces are divided into fixed-size pages, while physical memory is divided into frames.",
+    "citation": {
+      "label": "Wikipedia — Paging",
+      "url": "https://en.wikipedia.org/wiki/Paging"
+    },
+    "index": 0
+  },
+  "sem2_coa_2022_48_q1_s6": {
+    "text": "The transfer of large chunks of data with the involvement of the processor is done by",
+    "options": [
+      "DMA controller",
+      "arbitrator",
+      "user system programs",
+      "None of the above"
+    ],
+    "body": "Large block transfers between I/O and memory are handled by a DMA controller (with minimal CPU involvement; the printed stem omits \"minimal\"/\"without\").",
+    "citation": {
+      "label": "Wikipedia — Direct memory access",
+      "url": "https://en.wikipedia.org/wiki/Direct_memory_access"
+    },
+    "index": 0
+  },
+  "sem2_coa_2022_48_q1_s7": {
+    "text": "The computer architecture aimed at reducing the time of execution of instructions is",
+    "options": [
+      "CISC",
+      "RISC",
+      "ISA",
+      "ANNA"
+    ],
+    "body": "RISC (Reduced Instruction Set Computer) simplifies instructions to reduce per-instruction execution time and improve pipelining.",
+    "citation": {
+      "label": "Wikipedia — RISC",
+      "url": "https://en.wikipedia.org/wiki/Reduced_instruction_set_computer"
+    },
+    "index": 1
+  },
+  "sem2_coa_2022_48_q1_s8": {
+    "text": "Which table handle stores the addresses of the interrupt handling sub-routines?",
+    "options": [
+      "Interrupt-vector table",
+      "Vector table",
+      "Symbol link table",
+      "None of the above"
+    ],
+    "body": "The interrupt-vector table (IVT) stores the starting addresses of interrupt service routines (ISRs).",
+    "citation": {
+      "label": "Wikipedia — Interrupt vector table",
+      "url": "https://en.wikipedia.org/wiki/Interrupt_vector_table"
+    },
+    "index": 0
+  },
+  "sem2_coa_2022_48_q1_s9": {
+    "text": "The situation wherein the data of operands are not available is called",
+    "options": [
+      "data hazard",
+      "stock",
+      "deadlock",
+      "structural hazard"
+    ],
+    "body": "A data hazard occurs when an instruction needs operand data that has not yet been produced or written back by a prior instruction.",
+    "citation": {
+      "label": "Wikipedia — Hazard (computer architecture)",
+      "url": "https://en.wikipedia.org/wiki/Hazard_(computer_architecture)"
+    },
+    "index": 0
+  },
+  "sem2_coa_2022_48_q1_s10": {
+    "text": "The DMA controller has ___ registers.",
+    "options": [
+      "4",
+      "2",
+      "3",
+      "1"
+    ],
+    "body": "A basic DMA controller has 3 core registers per channel/interface: an address register, a word/byte count register, and a control/status register.",
+    "citation": {
+      "label": "Wikipedia — Intel 8237 DMA controller",
+      "url": "https://en.wikipedia.org/wiki/Intel_8237"
+    },
+    "index": 2
+  },
+  "sem2_coa_2019_49_q1_s1": {
+    "text": "How many \\( 128 \\times 8 \\) bit RAMs are required to design \\( 32k \\times 32 \\) bit RAM?",
+    "options": [
+      "512",
+      "128",
+      "1024",
+      "32"
+    ],
+    "body": "Required chips = \\(\\frac{32K \\times 32}{128 \\times 8} = 256 \\times 4 = 1024\\).",
+    "citation": {
+      "label": "Wikipedia — Random-access memory",
+      "url": "https://en.wikipedia.org/wiki/Random-access_memory"
+    },
+    "index": 2
+  },
+  "sem2_coa_2019_49_q1_s2": {
+    "text": "The sequence of events that happen during a typical fetch operation is",
+    "options": [
+      "PC \\( \\rightarrow \\) MAR \\( \\rightarrow \\) Memory \\( \\rightarrow \\) MDR \\( \\rightarrow \\) IR",
+      "PC \\( \\rightarrow \\) Memory \\( \\rightarrow \\) MDR \\( \\rightarrow \\) IR",
+      "PC \\( \\rightarrow \\) Memory \\( \\rightarrow \\) IR",
+      "PC \\( \\rightarrow \\) MAR \\( \\rightarrow \\) Memory \\( \\rightarrow \\) IR"
+    ],
+    "body": "During fetch, PC loads MAR, Memory reads the addressed word into MDR, and MDR transfers the instruction into IR: PC → MAR → Memory → MDR → IR.",
+    "citation": {
+      "label": "Wikipedia — Memory address register",
+      "url": "https://en.wikipedia.org/wiki/Memory_address_register"
+    },
+    "index": 0
+  },
+  "sem2_coa_2019_49_q1_s3": {
+    "text": "in case of pipelining processor, loop buffer is",
+    "options": [
+      "very high speed memory maintained by the instruction fetch stage",
+      "very high speed memory maintained by the instruction decode stage",
+      "very high speed memory maintained by the instruction execute stage",
+      "None of the above"
+    ],
+    "body": "A loop buffer is a small, very high-speed buffer maintained in the instruction-fetch stage to store recently fetched loop instructions.",
+    "citation": {
+      "label": "Wikipedia — Instruction pipelining",
+      "url": "https://en.wikipedia.org/wiki/Instruction_pipelining"
+    },
+    "index": 0
+  },
+  "sem2_coa_2019_49_q1_s4": {
+    "text": "The intradata transfer techniques are implemented using",
+    "options": [
+      "serial I/O",
+      "parallel I/O",
+      "Both (i) and (ii)",
+      "Neither (i) nor (ii)"
+    ],
+    "body": "Data transfer techniques can be implemented using either serial I/O or parallel I/O depending on speed, distance, and pin constraints.",
+    "citation": {
+      "label": "Wikipedia — Programmed I/O",
+      "url": "https://en.wikipedia.org/wiki/Programmed_input%E2%80%93output"
+    },
+    "index": 2
+  },
+  "sem2_coa_2019_49_q1_s5": {
+    "text": "The average memory access time for a machine with a cache hit rate of 90% where the cache access time is 10 ns and the memory access time is 100 ns is",
+    "options": [
+      "55 ns",
+      "45 ns",
+      "90 ns",
+      "19 ns"
+    ],
+    "body": "With hit ratio \\(h = 0.9\\), cache access \\(10\\text{ ns}\\), and memory access \\(100\\text{ ns}\\): \\(\\text{AMAT} = 0.9(10) + 0.1(100) = 9 + 10 = 19\\text{ ns}\\).",
+    "citation": {
+      "label": "Wikipedia — Average memory access time",
+      "url": "https://en.wikipedia.org/wiki/Average_memory_access_time"
+    },
+    "index": 3
+  },
+  "sem2_coa_2019_49_q1_s6": {
+    "text": "The minimum time delay between the initiations of two independent memory operations is called",
+    "options": [
+      "access time",
+      "cycle time",
+      "transfer rate",
+      "latency time"
+    ],
+    "body": "Memory cycle time is the minimum time delay required between the initiation of two successive independent memory operations.",
+    "citation": {
+      "label": "Wikipedia — Random-access memory",
+      "url": "https://en.wikipedia.org/wiki/Random-access_memory"
+    },
+    "index": 1
+  },
+  "sem2_coa_2019_49_q1_s7": {
+    "text": "In case of vectored interrupt, interrupt vector means",
+    "options": [
+      "the branch information from the source which interrupts the system",
+      "an address that points to a location in memory where the beginning address of the I/O service routine is stored",
+      "Both (i) and (ii)",
+      "None of the above"
+    ],
+    "body": "In vectored interrupts, the interrupt vector is the address (or pointer) locating the beginning of the corresponding interrupt service routine.",
+    "citation": {
+      "label": "Wikipedia — Interrupt vector table",
+      "url": "https://en.wikipedia.org/wiki/Interrupt_vector_table"
+    },
+    "index": 1
+  },
+  "sem2_coa_2019_49_q1_s8": {
+    "text": "A microprogrammed control unit",
+    "options": [
+      "is faster than a hardwired control unit",
+      "facilitates easy implementation of new instructions",
+      "is useful when every small program is to be run",
+      "usually refers to the control unit of the microprocessor"
+    ],
+    "body": "A microprogrammed control unit facilitates easy implementation and modification of instructions via control memory.",
+    "citation": {
+      "label": "Wikipedia — Microcode",
+      "url": "https://en.wikipedia.org/wiki/Microcode"
+    },
+    "index": 1
+  },
+  "sem2_coa_2019_49_q1_s9": {
+    "text": "Relative addressing mode is used to write position independent code because",
+    "options": [
+      "the code in this mode is easy to atomize",
+      "the code in this mode is easy to relocate in the memory",
+      "the code in this mode is easy to make resident",
+      "the code execution faster in this mode"
+    ],
+    "body": "PC-relative addressing uses offsets relative to the current program counter, allowing the code to be relocated easily in memory (position-independent code).",
+    "citation": {
+      "label": "Wikipedia — Position-independent code",
+      "url": "https://en.wikipedia.org/wiki/Position-independent_code"
+    },
+    "index": 1
+  },
+  "sem2_coa_2019_49_q1_s10": {
+    "text": "Which of the following holds data and processing instructions temporarily until the CPU needs it?",
+    "options": [
+      "ROM",
+      "Control unit",
+      "Main memory",
+      "Coprocessor chip"
+    ],
+    "body": "Main memory (RAM) holds active programs and data temporarily for fast CPU access during execution.",
+    "citation": {
+      "label": "Wikipedia — Random-access memory",
+      "url": "https://en.wikipedia.org/wiki/Random-access_memory"
+    },
+    "index": 2
+  },
+  "sem2_coa_2025_105401_q1_s1": {
+    "text": "The unit responsible for fetching, decoding, and executing instructions is",
+    "options": [
+      "ALU",
+      "Control Unit",
+      "Memory Unit",
+      "I/O Unit"
+    ],
+    "body": "The Control Unit coordinates and directs the fetch, decode, and execute cycle across the CPU.",
+    "citation": {
+      "label": "Wikipedia — Control unit",
+      "url": "https://en.wikipedia.org/wiki/Control_unit"
+    },
+    "index": 1
+  },
+  "sem2_coa_2025_105401_q1_s2": {
+    "text": "Which addressing mode uses the contents of a register to determine the effective address?",
+    "options": [
+      "Signed integers",
+      "Indirect addressing",
+      "Direct addressing",
+      "Register addressing"
+    ],
+    "body": "In register indirect addressing, the contents of the specified register hold the effective memory address of the operand.",
+    "citation": {
+      "label": "Wikipedia — Addressing mode",
+      "url": "https://en.wikipedia.org/wiki/Addressing_mode"
+    },
+    "index": 1
+  },
+  "sem2_coa_2025_105401_q1_s3": {
+    "text": "Two’s complement representation is primarily used for",
+    "options": [
+      "Signed integers",
+      "ASCII characters",
+      "Instruction opcodes",
+      "Floating point numbers"
+    ],
+    "body": "Two's complement is the standard binary representation for signed integers because addition and subtraction use the same hardware.",
+    "citation": {
+      "label": "Wikipedia — Two's complement",
+      "url": "https://en.wikipedia.org/wiki/Two%27s_complement"
+    },
+    "index": 0
+  },
+  "sem2_coa_2025_105401_q1_s4": {
+    "text": "Booth’s algorithm is used for",
+    "options": [
+      "Floating point operations",
+      "Division",
+      "Character coding",
+      "Multiplication"
+    ],
+    "body": "Booth's algorithm is used for multiplying signed binary numbers in two's complement form.",
+    "citation": {
+      "label": "Wikipedia — Booth's multiplication algorithm",
+      "url": "https://en.wikipedia.org/wiki/Booth%27s_multiplication_algorithm"
+    },
+    "index": 3
+  },
+  "sem2_coa_2025_105401_q1_s5": {
+    "text": "In floating point representation, the part representing significant digits is called",
+    "options": [
+      "Mantissa",
+      "Exponent",
+      "Sign bit",
+      "Bias"
+    ],
+    "body": "In floating-point representation, the mantissa (or significand) stores the significant digits of the number.",
+    "citation": {
+      "label": "Wikipedia — Significand",
+      "url": "https://en.wikipedia.org/wiki/Significand"
+    },
+    "index": 0
+  },
+  "sem2_coa_2025_105401_q1_s6": {
+    "text": "x86 architecture belongs to which processor family?",
+    "options": [
+      "RISC",
+      "EPIC",
+      "CISC",
+      "ARM"
+    ],
+    "body": "The x86 processor family is the classic example of a CISC (Complex Instruction Set Computer) architecture.",
+    "citation": {
+      "label": "Wikipedia — CISC",
+      "url": "https://en.wikipedia.org/wiki/Complex_instruction_set_computer"
+    },
+    "index": 2
+  },
+  "sem2_coa_2025_105401_q1_s7": {
+    "text": "Memory chips used in main memory are typically",
+    "options": [
+      "Optical memory",
+      "Magnetic tapes",
+      "Flash",
+      "DRAM"
+    ],
+    "body": "Main memory in modern computers is typically implemented using DRAM (Dynamic Random-Access Memory).",
+    "citation": {
+      "label": "Wikipedia — Dynamic RAM",
+      "url": "https://en.wikipedia.org/wiki/Dynamic_random-access_memory"
+    },
+    "index": 3
+  },
+  "sem2_coa_2025_105401_q1_s8": {
+    "text": "USB is an example of",
+    "options": [
+      "Networking device",
+      "Standard I/O interface",
+      "Storage device only",
+      "Wireless protocol"
+    ],
+    "body": "USB (Universal Serial Bus) is a standard serial I/O interface for connecting peripherals to a host system.",
+    "citation": {
+      "label": "Wikipedia — USB",
+      "url": "https://en.wikipedia.org/wiki/USB"
+    },
+    "index": 1
+  },
+  "sem2_coa_2025_105401_q1_s9": {
+    "text": "Pipeline speedup ideally increases with",
+    "options": [
+      "Number of control units",
+      "Number of pipeline stages",
+      "Size of RAM",
+      "Size of cache"
+    ],
+    "body": "Ideally, the speedup of a \\(k\\)-stage balanced pipeline approaches \\(k\\), increasing with the number of pipeline stages.",
+    "citation": {
+      "label": "Wikipedia — Instruction pipelining",
+      "url": "https://en.wikipedia.org/wiki/Instruction_pipelining"
+    },
+    "index": 1
+  },
+  "sem2_coa_2025_105401_q1_s10": {
+    "text": "In cache memory, FIFO and LRU are examples of",
+    "options": [
+      "Mapping techniques",
+      "Replacement algorithms",
+      "Addressing techniques",
+      "Write policies"
+    ],
+    "body": "FIFO (First-In First-Out) and LRU (Least Recently Used) are cache block replacement algorithms.",
+    "citation": {
+      "label": "Wikipedia — Cache replacement policies",
+      "url": "https://en.wikipedia.org/wiki/Cache_replacement_policies"
+    },
+    "index": 1
+  },
+  "sem2_coa_2026_105401_q1_s1": {
+    "text": "Which of the following registers holds the address of the next instruction to be executed?",
+    "options": [
+      "Instruction Register",
+      "Program Counter",
+      "Memory Data Register",
+      "Accumulator"
+    ],
+    "body": "The Program Counter (PC) holds the memory address of the next instruction to be fetched and executed.",
+    "citation": {
+      "label": "Wikipedia — Program counter",
+      "url": "https://en.wikipedia.org/wiki/Program_counter"
+    },
+    "index": 1
+  },
+  "sem2_coa_2026_105401_q1_s2": {
+    "text": "Consider the RTL statement R_(1) ← R_(2) + R_(3). Which statement is correct?",
+    "options": [
+      "The contents of R_(1) are added to R_(2)",
+      "The contents of R_(2) are transferred to R_(3)",
+      "The sum of R_(2) and R_(3) is stored in R_(1)",
+      "The contents of R_(1) are transferred to memory"
+    ],
+    "body": "In Register Transfer Language, \\(R_1 \\leftarrow R_2 + R_3\\) means the contents of \\(R_2\\) and \\(R_3\\) are added and the sum is stored into \\(R_1\\).",
+    "citation": {
+      "label": "Wikipedia — Register transfer language",
+      "url": "https://en.wikipedia.org/wiki/Register_transfer_language"
+    },
+    "index": 2
+  },
+  "sem2_coa_2026_105401_q1_s3": {
+    "text": "What is the 2's complement representation of -5 using 8 bits?",
+    "options": [
+      "00000101",
+      "11111010",
+      "10000101",
+      "11111011"
+    ],
+    "body": "In 8-bit binary, \\(+5 = 00000101\\). Inverting all bits gives \\(11111010\\); adding 1 gives \\(11111011\\).",
+    "citation": {
+      "label": "Wikipedia — Two's complement",
+      "url": "https://en.wikipedia.org/wiki/Two%27s_complement"
+    },
+    "index": 3
+  },
+  "sem2_coa_2026_105401_q1_s4": {
+    "text": "Using 4-bit unsigned binary numbers, what are the quotients and remainder when 1101_(2) is divided by 0011_(2)?",
+    "options": [
+      "Quotient = 0100_(2), remainder = 0001_(2)",
+      "Quotient = 0101_(2), remainder = 0000_(2)",
+      "Quotient = 0011_(2), remainder = 0100_(2)",
+      "Quotient = 0100_(2), remainder = 0010_(2)"
+    ],
+    "body": "\\(1101_2 = 13\\) and \\(0011_2 = 3\\). Dividing 13 by 3 gives quotient \\(4 = 0100_2\\) and remainder \\(1 = 0001_2\\).",
+    "citation": {
+      "label": "Wikipedia — Division algorithm",
+      "url": "https://en.wikipedia.org/wiki/Division_algorithm"
+    },
+    "index": 0
+  },
+  "sem2_coa_2026_105401_q1_s5": {
+    "text": "Which type of control unit generally uses a control memory containing microinstructions?",
+    "options": [
+      "Hardwired control unit",
+      "Microprogrammed control unit",
+      "Arithmetic logic unit",
+      "Cache controller"
+    ],
+    "body": "A microprogrammed control unit stores microinstructions inside a dedicated control memory (ROM/RAM).",
+    "citation": {
+      "label": "Wikipedia — Microcode",
+      "url": "https://en.wikipedia.org/wiki/Microcode"
+    },
+    "index": 1
+  },
+  "sem2_coa_2026_105401_q1_s6": {
+    "text": "A memory system has 16 address lines, and each address identifies one byte. What is the maximum memory capacity?",
+    "options": [
+      "16 KB",
+      "32 KB",
+      "64 KB",
+      "128 KB"
+    ],
+    "body": "With 16 address lines and byte-addressable memory, maximum capacity is \\(2^{16} = 65{,}536\\text{ bytes} = 64\\text{ KB}\\).",
+    "citation": {
+      "label": "Wikipedia — Memory address",
+      "url": "https://en.wikipedia.org/wiki/Memory_address"
+    },
+    "index": 2
+  },
+  "sem2_coa_2026_105401_q1_s7": {
+    "text": "Which statement best describes Direct Memory Access?",
+    "options": [
+      "The CPU transfers every data item between the device and memory",
+      "The I/O device transfers data only through CPU registers",
+      "DMA prevents the CPU from executing any instruction during data transfer",
+      "A DMA controller transfers blocks of data between an I/O device and memory with limited CPU intervention"
+    ],
+    "body": "In DMA, a dedicated DMA controller transfers blocks of data directly between an I/O device and main memory with minimal CPU intervention.",
+    "citation": {
+      "label": "Wikipedia — Direct memory access",
+      "url": "https://en.wikipedia.org/wiki/Direct_memory_access"
+    },
+    "index": 3
+  },
+  "sem2_coa_2026_105401_q1_s8": {
+    "text": "A five-stage pipeline has a clock cycle time of 2 ns. Assuming ideal execution with no pipeline hazards, how long does it take to execute 100 instructions?",
+    "options": [
+      "100 ns",
+      "200 ns",
+      "208 ns",
+      "500 ns"
+    ],
+    "body": "For a \\(k=5\\)-stage pipeline executing \\(n=100\\) instructions with \\(\\tau=2\\text{ ns}\\): \\(T = (k + n - 1)\\tau = (5 + 100 - 1)\\times 2 = 208\\text{ ns}\\).",
+    "citation": {
+      "label": "Wikipedia — Instruction pipelining",
+      "url": "https://en.wikipedia.org/wiki/Instruction_pipelining"
+    },
+    "index": 2
+  },
+  "sem2_coa_2026_105401_q1_s9": {
+    "text": "Which principle explains why recently accessed data is likely to be accessed again soon?",
+    "options": [
+      "Spatial locality",
+      "Temporal locality",
+      "Memory interleaving",
+      "Associative mapping"
+    ],
+    "body": "Temporal locality states that recently accessed memory items are likely to be accessed again in the near future.",
+    "citation": {
+      "label": "Wikipedia — Locality of reference",
+      "url": "https://en.wikipedia.org/wiki/Locality_of_reference"
+    },
+    "index": 1
+  },
+  "sem2_coa_2026_105401_q1_s10": {
+    "text": "A computer has a cache access time of 10 ns, a main memory access time of 100 ns and a cache hit ratio of 0.8. Assuming a cache miss requires an additional main memory access, what is the average memory access time?",
+    "options": [
+      "30 ns",
+      "20 ns",
+      "18 ns",
+      "28 ns"
+    ],
+    "body": "Because a miss requires an additional main memory access after checking cache: \\(\\text{AMAT} = t_c + (1 - h)t_m = 10 + 0.2(100) = 30\\text{ ns}\\).",
+    "citation": {
+      "label": "Wikipedia — Average memory access time",
+      "url": "https://en.wikipedia.org/wiki/Average_memory_access_time"
+    },
+    "index": 0
+  },
+  "sem3_coa_2026_104601_q1_s1": {
+    "text": "Consider a microprogrammed control unit in which the next microinstruction address can be obtained from the current address, an external condition, or an instruction opcode. This mechanism is primarily associated with:",
+    "options": [
+      "Data path design",
+      "Address sequencing",
+      "Cache mapping",
+      "Instruction pipelining"
+    ],
+    "body": "Determining the next microinstruction address from the current address, branch conditions, or instruction opcode is called address sequencing.",
+    "citation": {
+      "label": "Wikipedia — Microcode",
+      "url": "https://en.wikipedia.org/wiki/Microcode"
+    },
+    "index": 1
+  },
+  "sem3_coa_2026_104601_q1_s2": {
+    "text": "Which of the following best describes the role of microprogramming?",
+    "options": [
+      "It specifies the sequence of control signals needed to execute instructions",
+      "It increases cache capacity",
+      "It converts physical addresses into logical addresses",
+      "It schedules I/O interrupts"
+    ],
+    "body": "Microprogramming specifies the sequence of micro-operations and control signals required to execute each machine instruction.",
+    "citation": {
+      "label": "Wikipedia — Microcode",
+      "url": "https://en.wikipedia.org/wiki/Microcode"
+    },
+    "index": 0
+  },
+  "sem3_coa_2026_104601_q1_s3": {
+    "text": "Which statement correctly distinguishes segmentation from paging?",
+    "options": [
+      "Paging uses variable-sized blocks, whereas segmentation uses fixed-sized blocks",
+      "Both always use fixed-sized blocks",
+      "Paging uses fixed-sized pages, whereas segmentation uses logically defined segments",
+      "Neither requires address translation"
+    ],
+    "body": "Paging divides memory into fixed-size pages, whereas segmentation divides memory into variable-length, logically defined segments.",
+    "citation": {
+      "label": "Wikipedia — Memory segmentation",
+      "url": "https://en.wikipedia.org/wiki/Memory_segmentation"
+    },
+    "index": 2
+  },
+  "sem3_coa_2026_104601_q1_s4": {
+    "text": "The main disadvantage of programmed I/O compared with DMA is",
+    "options": [
+      "It requires no CPU involvement",
+      "It requires virtual memory",
+      "It cannot transfer data",
+      "It increases CPU involvement during data transfer"
+    ],
+    "body": "Programmed I/O ties up the CPU in polling loops during data transfer, significantly increasing CPU overhead compared to DMA.",
+    "citation": {
+      "label": "Wikipedia — Programmed I/O",
+      "url": "https://en.wikipedia.org/wiki/Programmed_input%E2%80%93output"
+    },
+    "index": 3
+  },
+  "sem3_coa_2026_104601_q1_s5": {
+    "text": "During DMA, which sequence most accurately represents the major data-transfer path?",
+    "options": [
+      "I/O device → CPU → memory",
+      "Memory → CPU → I/O device",
+      "I/O device ↔ memory, with DMA controller coordinating the transfer",
+      "CPU ↔ cache only"
+    ],
+    "body": "During DMA, data flows directly between the I/O device and memory under the coordination of the DMA controller.",
+    "citation": {
+      "label": "Wikipedia — Direct memory access",
+      "url": "https://en.wikipedia.org/wiki/Direct_memory_access"
+    },
+    "index": 2
+  },
+  "sem3_coa_2026_104601_q1_s6": {
+    "text": "Which of the following is an example of instruction-level parallelism within a uniprocessor?",
+    "options": [
+      "Executing independent instructions concurrently",
+      "Connecting multiple computers through a network",
+      "Increasing disk capacity",
+      "Increasing memory address width"
+    ],
+    "body": "Instruction-level parallelism (ILP) executes multiple independent instructions from a single thread concurrently within a processor.",
+    "citation": {
+      "label": "Wikipedia — Instruction-level parallelism",
+      "url": "https://en.wikipedia.org/wiki/Instruction-level_parallelism"
+    },
+    "index": 0
+  },
+  "sem3_coa_2026_104601_q1_s7": {
+    "text": "Which of the following best characterizes a CISC architecture compared with a typical RISC architecture?",
+    "options": [
+      "Simplified instruction set",
+      "More complex and varied instructions",
+      "No memory operands",
+      "Uniform instruction formats only"
+    ],
+    "body": "CISC architectures feature larger, more complex, and varied instruction sets than typical streamlined RISC architectures.",
+    "citation": {
+      "label": "Wikipedia — CISC",
+      "url": "https://en.wikipedia.org/wiki/Complex_instruction_set_computer"
+    },
+    "index": 1
+  },
+  "sem3_coa_2026_104601_q1_s8": {
+    "text": "A 4-stage pipeline has a clock cycle time of 10 ns. Ignoring pipeline fill and drain effects, the approximate throughput after the pipeline is full is",
+    "options": [
+      "5 ns per instruction",
+      "4 ns per instruction",
+      "10 ns per instruction",
+      "40 ns per instruction"
+    ],
+    "body": "Once a synchronous pipeline is full, it completes approximately one instruction per clock cycle, giving a throughput of 10 ns per instruction.",
+    "citation": {
+      "label": "Wikipedia — Instruction pipelining",
+      "url": "https://en.wikipedia.org/wiki/Instruction_pipelining"
+    },
+    "index": 2
+  },
+  "sem3_coa_2026_104601_q1_s9": {
+    "text": "A pipeline has 5 stages, and each stage requires one clock cycle. Ignoring stalls, the number of cycles required to execute 20 instructions is",
+    "options": [
+      "20",
+      "24",
+      "25",
+      "100"
+    ],
+    "body": "Total clock cycles = \\(k + n - 1 = 5 + 20 - 1 = 24\\) cycles.",
+    "citation": {
+      "label": "Wikipedia — Instruction pipelining",
+      "url": "https://en.wikipedia.org/wiki/Instruction_pipelining"
+    },
+    "index": 1
+  },
+  "sem3_coa_2026_104601_q1_s10": {
+    "text": "A vector processor operates on vectors containing 64 elements. If one vector instruction performs the same arithmetic operation on all 64 elements, the main advantage is",
+    "options": [
+      "Reduced need for repeated instruction specification",
+      "Elimination of registers",
+      "Elimination of all memory accesses",
+      "Elimination of the control unit"
+    ],
+    "body": "A single vector instruction replaces an entire loop of scalar instructions, reducing repeated instruction fetching and decoding overhead.",
+    "citation": {
+      "label": "Wikipedia — Vector processor",
+      "url": "https://en.wikipedia.org/wiki/Vector_processor"
+    },
+    "index": 0
   }
 }
