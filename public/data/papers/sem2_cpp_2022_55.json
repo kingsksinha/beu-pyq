@@ -80,7 +80,7 @@
         {
           "id": "sem2_cpp_2022_55_q1_s5",
           "subNumber": "e",
-          "text": "Which constructor will be called from the object created in the code below?<br/> <p>Class A { int i; A() { \\( i=0 \\); } A (int \\( x=0 \\)) { \\( i=x; \\) } }; A obj1;",
+          "text": "Which constructor will be called from the object created in the code below?\nClass A { int i; A() { \\( i=0 \\); } A (int \\( x=0 \\)) { \\( i=x; \\) } }; A obj1;",
           "freq": 1,
           "stars": "",
           "options": [

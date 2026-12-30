@@ -11,13 +11,13 @@ Run `npm test` (or `node scripts/audit_answers.mjs`) to reproduce:
 | Examination papers | 508 | 508 | 0 |
 | Subjects | 125 | 125 | 0 |
 | Total subquestions | 12,738 | 12,738 | 0 |
-| Total `src/data/solutions.json` entries | **1,138** | 1,097 | +41 |
-| Referenced MCQ answers | **510** | 472 | +38 |
-| Referenced written answers | **583** | 583 | 0 |
-| Referenced but ungraded MCQs | **40** | 37 | +3 |
-| Unverified study notes | 5 | 5 | 0 |
+| Total `src/data/solutions.json` entries | **1,138** | 1,138 | 0 |
+| Referenced MCQ answers | **512** | 510 | +2 |
+| Referenced written answers | **585** | 583 | +2 |
+| Referenced but ungraded MCQs | **41** | 40 | +1 |
+| Unverified study notes | **0** | 5 | -5 |
 | Missing question statements | 110 | 110 | 0 |
-| Missing solutions | **11,490** | 11,531 | -41 |
+| Missing solutions | 11,490 | 11,490 | 0 |
 
 Note: Solutions are academically referenced study solutions, not official BEU answer keys.
 
@@ -42,6 +42,12 @@ Note: Solutions are academically referenced study solutions, not official BEU an
 ### Batch 4 (current) — 41 IWD & Basic Electronics MCQs
 - **Introduction to Web Design 2026 (`100219`)**: Completed all **10/10** MCQs (8 graded, 2 ungraded: `s8` both `let` and `const` are block-scoped; `s9` both `<canvas>` and `<svg>` draw HTML5 graphics). All MDN URLs verified HTTP 200.
 - **Basic Electronics (2020–2026)**: Completed all **31/31** remaining MCQs across `sem1_electronics_2025_6`, `sem1_electronics_2024_54`, `sem1_electronics_2020_56`, and `sem1_electronics_2026_100209` (30 graded, 1 ungraded: `2026_100209_q1_s1` half-wave rectifier DC voltage is `6.37 V`, options print truncated `37 V`). All Wikipedia URLs verified HTTP 200.
+
+### Batch 5 (current) — Deep Audit & Zero Unverified Study Notes
+- Fixed **2 stray `<p>` HTML tags** in non-HTML papers (`sem2_cd_2017_29_q8_s1`, `sem2_cpp_2022_55_q1_s5`).
+- Added verified **HTTP 200** citations to all **5 remaining unverified study notes** (`sem1_bee_2022_87_q2_s2`, `sem1_bee_2022_87_q3_s1`, `sem1_bee_2021_88_q1_s10`, `sem2_ai_2022_7_q1_s4`, `sem2_ai_2022_7_q1_s5`), bringing **unverified study notes to 0**.
+- Confirmed `stats.json` matches all 508 paper JSON files (`0` catalog mismatches, `0` empty papers, `0` duplicate titles, `0` invalid `index` values, `0` unbalanced LaTeX delimiters).
+- Confirmed `QuestionDiagram.tsx` renders a clean fallback card for missing legacy `img/beu/diagram/...` files (no broken `<img>` icons).
 
 ## Unresolved Diagram & Stem Issues
 - **Missing `100212` (BEE 2026) diagrams**: `Q2(a)` partial (supply voltage missing), `Q4(a)` missing, `Q5(b)` missing, `Q7(b)` missing. No alternate source found online; no values fabricated.

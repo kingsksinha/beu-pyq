@@ -379,11 +379,19 @@
   },
   "sem1_bee_2022_87_q2_s2": {
     "text": "Calculate the resistance between A and B from the figure given below:",
-    "reference": "bridge_resistance_ab"
+    "reference": "bridge_resistance_ab",
+    "citation": {
+      "label": "Wikipedia · Wheatstone bridge",
+      "url": "https://en.wikipedia.org/wiki/Wheatstone_bridge"
+    }
   },
   "sem1_bee_2022_87_q3_s1": {
     "text": "Explain the r.m.s. value. Solve the \\(V_{\\text{rms}}\\) value of given waveform in the figure.",
-    "reference": "rms_waveform_calculation"
+    "reference": "rms_waveform_calculation",
+    "citation": {
+      "label": "15.2 Simple AC Circuits - University Physics Volume 2 | OpenStax",
+      "url": "https://openstax.org/books/university-physics-volume-2/pages/15-2-simple-ac-circuits"
+    }
   },
   "sem1_bee_2022_87_q3_s2": {
     "text": "Two coils, connected in series-adding fashion, have a total inductance of 250 mH. When connected in a series-opposing configuration, the coils have a total inductance of 150 mH. If the inductance of one coil (\\(L_1\\)) is three times the other, then find \\(L_1, L_2\\) and M. What is the coupling coefficient?",
@@ -577,7 +585,11 @@
       "reduce iron weight"
     ],
     "reference": "bee_dc_laminated_pole",
-    "index": 0
+    "index": 0,
+    "citation": {
+      "label": "13.5 Eddy Currents - University Physics Volume 2 | OpenStax",
+      "url": "https://openstax.org/books/university-physics-volume-2/pages/13-5-eddy-currents"
+    }
   },
   "sem2_ai_2022_7_q1_s1": {
     "text": "In LISP, the function returns the list that result after the first element is removed (the rest of the list), is",
@@ -632,7 +644,11 @@
       "Cognitive AI approach",
       "Strong AI approach"
     ],
-    "body": "Face recognition is a task-specific application of AI. It can be described both as narrow or weak AI and as applied AI. The question does not distinguish these classifications."
+    "body": "Face recognition is a task-specific application of AI. It can be described both as narrow or weak AI and as applied AI. The question does not distinguish these classifications.",
+    "citation": {
+      "label": "Wikipedia · Weak artificial intelligence",
+      "url": "https://en.wikipedia.org/wiki/Weak_artificial_intelligence"
+    }
   },
   "sem2_ai_2022_7_q1_s5": {
     "text": "Which is not the commonly used programming language for AI?",
@@ -643,7 +659,11 @@
       "Perl"
     ],
     "reference": "ai_programming_language",
-    "index": 3
+    "index": 3,
+    "citation": {
+      "label": "Wikipedia · Artificial intelligence",
+      "url": "https://en.wikipedia.org/wiki/Artificial_intelligence"
+    }
   },
   "sem2_ai_2022_7_q1_s6": {
     "text": "What are not represented by using propositional logic?",
