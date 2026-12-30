@@ -11,13 +11,13 @@ Run `npm test` (or `node scripts/audit_answers.mjs`) to reproduce:
 | Examination papers | 508 | 508 | 0 |
 | Subjects | 125 | 125 | 0 |
 | Total subquestions | 12,738 | 12,738 | 0 |
-| Total `src/data/solutions.json` entries | **2,214** | 2,146 | +68 |
-| Referenced MCQ answers | **1,510** | 1,445 | +65 |
+| Total `src/data/solutions.json` entries | **2,289** | 2,214 | +75 |
+| Referenced MCQ answers | **1,576** | 1,510 | +66 |
 | Referenced written answers | **585** | 585 | 0 |
-| Referenced but ungraded MCQs | **119** | 116 | +3 |
+| Referenced but ungraded MCQs | **128** | 119 | +9 |
 | Unverified study notes | **0** | 0 | 0 |
 | Missing question statements | 110 | 110 | 0 |
-| Missing solutions | **10,414** | 10,482 | -68 |
+| Missing solutions | **10,339** | 10,414 | -75 |
 
 Note: Solutions are academically referenced study solutions, not official BEU answer keys.
 
@@ -126,9 +126,13 @@ Downloaded and visually read 7 original PDFs from `Beuconnect/beu-pyq-pdfs` (`10
 - **Discrete Mathematics (`discrete`)**: Completed all **80/80** remaining MCQs (**74 graded**, **6 ungraded** due to ring-theory MSQ, composition sign typo, missing symbolic option, glb/lub typo, contradictory degree sum, two non-congruent mod 7 pairs).
 - All 107 Wikipedia citation URLs verified HTTP 200 before writing.
 
-### Batch 21 (current) — 68 Formal Languages & Automata Theory MCQs (**Crossed 1,500+ Referenced MCQs!**)
+### Batch 21 (`47a53bb`) — 68 Formal Languages & Automata Theory MCQs (**Crossed 1,500+ Referenced MCQs!**)
 - **Formal Languages & Automata Theory (`formal`)**: Completed all **68/68** remaining MCQs (**65 graded**, **3 ungraded**: `2019_58_q1_s3` two equivalent regex pairs, `2019_58_q1_s7` contradictory recursive/RE typo, `2021_56_q1_s1` malformed option array).
 - All 37 Wikipedia citation URLs verified HTTP 200 before writing.
+
+### Batch 22 (current) — 75 Engineering Mathematics-3 MCQs
+- **Engineering Mathematics-3 (`math3`)**: Completed all **75/75** remaining MCQs (**66 graded**, **9 ungraded** due to printed typos, missing decimals, all-four-true dispersion options, missing degree `3`, missing curl value, missing separable ODE solution, corrupted Legendre symbols, open-vs-closed bracket).
+- All 46 Wikipedia citation URLs verified HTTP 200 before writing.
 
 ## Unresolved Diagram & Stem Issues
 - **Missing `100212` (BEE 2026) diagrams**: `Q2(a)` partial (supply voltage missing), `Q4(a)` missing, `Q5(b)` missing, `Q7(b)` missing. No alternate source found online; no values fabricated.
@@ -136,7 +140,7 @@ Downloaded and visually read 7 original PDFs from `Beuconnect/beu-pyq-pdfs` (`10
 - **Missing question statements**: **110** empty-text rows, mostly `q9_s1` / `q8_s1` short-note extractor artifacts.
 
 ## Recommended Next Steps
-1. **Phase 3 (Common & Core Engineering MCQs)**: `math3` (75), `fluid` (80), `geology` (70), `hydraulic` (70).
+1. **Phase 3 (Core Engineering MCQs)**: `fluid` (80), `geology` (70), `hydraulic` (70), `hydro` (70), `em` (60).
 2. **Phase 2**: Audit remaining BEU Connect PDFs for truncated options & recover the **110 empty `q9_s1`/`q8_s1` short-note stems**.
 2. Audit/clean/restore the 110 empty `q9_s1`/`q8_s1` short-note stems.
 3. Continue recovering or annotating the 305 missing legacy diagram files under `public/img/beu/diagram/`.

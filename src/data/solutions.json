@@ -28954,5 +28954,1121 @@
       "url": "https://en.wikipedia.org/wiki/Rice%27s_theorem"
     },
     "index": 1
+  },
+  "sem2_math3_2024_100311_q1_s1": {
+    "text": "The solution of the differential equation y″ − 3y′ + 2y = e^(3x)",
+    "options": [
+      "C_(1)e^(x) + C_(2)e^(2x) + e^(3x)/2",
+      "C_(1)e^(−x) + C_(2)e^(−2x) + e^(3x)/2",
+      "C_(1)e^(−x) + C_(2)e^(2x) + e^(3x)/2",
+      "None of these"
+    ],
+    "body": "Auxiliary equation: \\(m^2 - 3m + 2 = (m-1)(m-2) = 0 \\implies y_c = C_1 e^x + C_2 e^{2x}\\). Particular integral: \\(y_p = \\frac{e^{3x}}{3^2 - 3(3) + 2} = \\frac{e^{3x}}{2}\\).",
+    "citation": {
+      "label": "Wikipedia — Linear differential equation",
+      "url": "https://en.wikipedia.org/wiki/Linear_differential_equation"
+    },
+    "index": 0
+  },
+  "sem2_math3_2024_100311_q1_s2": {
+    "text": "The solution of p + q = z is",
+    "options": [
+      "f(xy, y log z) = 0",
+      "f(x + y, y + log z) = 0",
+      "f(x − y, y − log z) = 0",
+      "None of these"
+    ],
+    "body": "By Lagrange's auxiliary equations, \\(\\frac{dx}{1} = \\frac{dy}{1} = \\frac{dz}{z}\\). Integrating yields \\(x - y = c_1\\) and \\(y - \\log z = c_2\\), so \\(f(x - y,\\ y - \\log z) = 0\\).",
+    "citation": {
+      "label": "Wikipedia — Method of characteristics",
+      "url": "https://en.wikipedia.org/wiki/Method_of_characteristics"
+    },
+    "index": 2
+  },
+  "sem2_math3_2024_100311_q1_s3": {
+    "text": "The series 1 − (1/(1!)^(2))(x/2)^(2) + (1/(2!)^(2))(x/2)^(4) − (1/(3!)^(2))(x/2)^(6) + … is",
+    "options": [
+      "J_(1/2)(x)",
+      "xJ_(1/2)(x)",
+      "xJ_(0)(x)",
+      "None of these"
+    ],
+    "body": "The given power series is \\(J_0(x) = \\sum_{k=0}^{\\infty} \\frac{(-1)^k}{(k!)^2}(x/2)^{2k}\\), which is not listed (option c prints \\(xJ_0(x)\\)). Hence None of these.",
+    "citation": {
+      "label": "Wikipedia — Bessel function",
+      "url": "https://en.wikipedia.org/wiki/Bessel_function"
+    },
+    "index": 3
+  },
+  "sem2_math3_2024_100311_q1_s4": {
+    "text": "If ∫_(−1)^(1) P_(n)(x) dx = 2, then n is",
+    "options": [
+      "0",
+      "1",
+      "2",
+      "None of these"
+    ],
+    "body": "By orthogonality of Legendre polynomials with \\(P_0(x)=1\\), \\(\\int_{-1}^1 P_n(x)\\,dx = 0\\) for all \\(n \\ge 1\\) and equals 2 only for \\(n = 0\\).",
+    "citation": {
+      "label": "Wikipedia — Legendre polynomials",
+      "url": "https://en.wikipedia.org/wiki/Legendre_polynomials"
+    },
+    "index": 0
+  },
+  "sem2_math3_2024_100311_q1_s5": {
+    "text": "The particular solution of y″ + 9y′ = sin 3x is",
+    "options": [
+      "−(x/6) cos 3x",
+      "(x/6) cos 3x",
+      "−(3x/2) cos 3x",
+      "(3x/2) cos 3x"
+    ],
+    "body": "Ungraded due to a printed typo: the stem writes \\(y'' + 9y' = \\sin 3x\\) instead of \\(y'' + 9y = \\sin 3x\\). For \\(y'' + 9y = \\sin 3x\\), the particular solution is \\(-\\frac{x}{6}\\cos 3x\\); for the printed \\(y'' + 9y' = \\sin 3x\\), \\(y_p = -\\frac{1}{90}\\sin 3x - \\frac{1}{30}\\cos 3x\\).",
+    "citation": {
+      "label": "Wikipedia — Linear differential equation",
+      "url": "https://en.wikipedia.org/wiki/Linear_differential_equation"
+    }
+  },
+  "sem2_math3_2024_100311_q1_s6": {
+    "text": "The differential equation y″ + (s^(3) sin x)^(5)y′ + y = cos x^(3) is",
+    "options": [
+      "Homogeneous",
+      "Non-linear",
+      "Second order linear",
+      "Non-homogeneous with constant coefficient"
+    ],
+    "body": "The equation is linear in \\(y, y', y''\\) of order 2 (non-homogeneous with variable coefficients), so it is a second-order linear ODE.",
+    "citation": {
+      "label": "Wikipedia — Linear differential equation",
+      "url": "https://en.wikipedia.org/wiki/Linear_differential_equation"
+    },
+    "index": 2
+  },
+  "sem2_math3_2024_100311_q1_s7": {
+    "text": "The magnitude of the directional derivative of the function f(x, y) = x^(2) + 3y^(2) in a direction normal to the circle x^(2) + y^(2) = 2, at the point (1,1) is",
+    "options": [
+      "4√2",
+      "5√2",
+      "7√2",
+      "9√2"
+    ],
+    "body": "\\(\\nabla f = (2x, 6y) = (2, 6)\\) at \\((1,1)\\). The unit normal to \\(x^2 + y^2 = 2\\) at \\((1,1)\\) is \\(\\hat{n} = \\frac{(1,1)}{\\sqrt{2}}\\). Thus \\(D_{\\hat{n}}f = \\frac{2 + 6}{\\sqrt{2}} = 4\\sqrt{2}\\).",
+    "citation": {
+      "label": "Wikipedia — Directional derivative",
+      "url": "https://en.wikipedia.org/wiki/Directional_derivative"
+    },
+    "index": 0
+  },
+  "sem2_math3_2024_100311_q1_s8": {
+    "text": "If R = xi + yj + zk is the position vector, then div R is",
+    "options": [
+      "1",
+      "3",
+      "−3",
+      "−2"
+    ],
+    "body": "\\(\\operatorname{div}\\mathbf{R} = \\frac{\\partial x}{\\partial x} + \\frac{\\partial y}{\\partial y} + \\frac{\\partial z}{\\partial z} = 1 + 1 + 1 = 3\\).",
+    "citation": {
+      "label": "Wikipedia — Divergence",
+      "url": "https://en.wikipedia.org/wiki/Divergence"
+    },
+    "index": 1
+  },
+  "sem2_math3_2024_100311_q1_s9": {
+    "text": "The degree of the homogeneous function f(x, y) = (x^(7/3) + y^(7/3))/(x + y) is",
+    "options": [
+      "4/5",
+      "4/3",
+      "7/3",
+      "None of these"
+    ],
+    "body": "Scaling \\((x,y) \\mapsto (tx,ty)\\) factors out \\(\\frac{t^{7/3}}{t^1} = t^{4/3}\\), so the degree of homogeneity is \\(4/3\\).",
+    "citation": {
+      "label": "Wikipedia — Homogeneous function",
+      "url": "https://en.wikipedia.org/wiki/Homogeneous_function"
+    },
+    "index": 1
+  },
+  "sem2_math3_2024_100311_q1_s10": {
+    "text": "If f(x, y) = tan^(−1) y/x + sin^(−1) x/y, then x∂f/∂x + y∂f/∂y =",
+    "options": [
+      "2",
+      "1",
+      "0",
+      "−1"
+    ],
+    "body": "Both \\(\\tan^{-1}(y/x)\\) and \\(\\sin^{-1}(x/y)\\) are homogeneous of degree 0, so by Euler's theorem \\(x\\frac{\\partial f}{\\partial x} + y\\frac{\\partial f}{\\partial y} = 0\\).",
+    "citation": {
+      "label": "Wikipedia — Homogeneous function",
+      "url": "https://en.wikipedia.org/wiki/Homogeneous_function"
+    },
+    "index": 2
+  },
+  "sem2_math3_2024_103403_q1_s1": {
+    "text": "In a bulb factory, machines A, B and C manufactures 60%, 30% and 10% bulbs respectively. 1%, 2% and 3% of the bulbs produced respectively by A, B and C are found to be defective. A bulb is picked up at random from the total production and found to be defective. Find the probability that this bulb was produced by the machine A.",
+    "options": [
+      "1/3",
+      "2/5",
+      "1/5",
+      "3/4"
+    ],
+    "body": "By Bayes' theorem, \\(P(A\\mid D) = \\frac{0.6(0.01)}{0.6(0.01)+0.3(0.02)+0.1(0.03)} = \\frac{0.006}{0.015} = \\frac{2}{5}\\).",
+    "citation": {
+      "label": "Wikipedia — Bayes' theorem",
+      "url": "https://en.wikipedia.org/wiki/Bayes%27_theorem"
+    },
+    "index": 1
+  },
+  "sem2_math3_2024_103403_q1_s2": {
+    "text": "A random variable X has the following probability distribution:\nx | −2 | −1 | 0 | 1 | 2 | 3 |\nP(x) | 0.1 | k | 0.2 | 2k | 0.3 | k |\nThe value of k is:",
+    "options": [
+      "001",
+      "05",
+      "1",
+      "02"
+    ],
+    "body": "Ungraded due to missing decimal points in the extracted options (`001, 05, 1, 02`). Using \\(\\sum P(x) = 1\\): \\(0.1 + k + 0.2 + 2k + 0.3 + k = 1 \\implies 4k = 0.4 \\implies k = 0.1\\).",
+    "citation": {
+      "label": "Wikipedia — Probability mass function",
+      "url": "https://en.wikipedia.org/wiki/Probability_mass_function"
+    }
+  },
+  "sem2_math3_2024_103403_q1_s3": {
+    "text": "Which of the following is not a measure of Dispersion?",
+    "options": [
+      "Mean Deviation",
+      "Standard Deviation",
+      "Quartile Deviation",
+      "Average Deviation from mean"
+    ],
+    "body": "Ungraded because all four listed quantities (Mean Deviation, Standard Deviation, Quartile Deviation, and Average Deviation from mean) are standard measures of statistical dispersion.",
+    "citation": {
+      "label": "Wikipedia — Statistical dispersion",
+      "url": "https://en.wikipedia.org/wiki/Statistical_dispersion"
+    }
+  },
+  "sem2_math3_2024_103403_q1_s4": {
+    "text": "The value of variance of a discrete random variable X is given by:",
+    "options": [
+      "V(X) = E(X^(2)) − {E(X)}^(2)",
+      "V(X) = ∫ x^(2) f(x) dx",
+      "V(X) = P(X = x)",
+      "V(X) = Σ x^(3) P(X = x)"
+    ],
+    "body": "For any random variable \\(X\\), \\(\\operatorname{Var}(X) = E(X^2) - \\{E(X)\\}^2\\).",
+    "citation": {
+      "label": "Wikipedia — Variance",
+      "url": "https://en.wikipedia.org/wiki/Variance"
+    },
+    "index": 0
+  },
+  "sem2_math3_2024_103403_q1_s5": {
+    "text": "For a Negative skewed frequency distribution curve, the third central moment:",
+    "options": [
+      "μ_(3) > 0",
+      "μ_(3) < 0",
+      "μ_(3) = 0",
+      "μ_(3) does not exist"
+    ],
+    "body": "A negatively (left-) skewed distribution has a longer left tail and a negative third central moment: \\(\\mu_3 < 0\\).",
+    "citation": {
+      "label": "Wikipedia — Skewness",
+      "url": "https://en.wikipedia.org/wiki/Skewness"
+    },
+    "index": 1
+  },
+  "sem2_math3_2024_103403_q1_s6": {
+    "text": "For a symmetrical distribution, the coefficient of Skewness:",
+    "options": [
+      "α_(3) = 1",
+      "α_(3) = 3",
+      "α_(3) = 0",
+      "α_(3) = −1"
+    ],
+    "body": "For any symmetrical distribution with finite third moment, skewness is zero: \\(\\alpha_3 = 0\\).",
+    "citation": {
+      "label": "Wikipedia — Skewness",
+      "url": "https://en.wikipedia.org/wiki/Skewness"
+    },
+    "index": 2
+  },
+  "sem2_math3_2024_103403_q1_s7": {
+    "text": "If X and Y are two variates, these can be at most:",
+    "options": [
+      "One regression line",
+      "Two regression lines",
+      "Three regression lines",
+      "an infinite number of regression lines"
+    ],
+    "body": "For two variates \\(X\\) and \\(Y\\), there are at most two distinct regression lines: the regression of \\(Y\\) on \\(X\\) and the regression of \\(X\\) on \\(Y\\).",
+    "citation": {
+      "label": "Wikipedia — Linear regression",
+      "url": "https://en.wikipedia.org/wiki/Linear_regression"
+    },
+    "index": 1
+  },
+  "sem2_math3_2024_103403_q1_s8": {
+    "text": "If X follows a binomial distribution with parameters n=20 and p=0.4, what is the expected value E(X)?",
+    "options": [
+      "8",
+      "10",
+      "12",
+      "6"
+    ],
+    "body": "For \\(X \\sim \\operatorname{Bin}(n, p)\\), \\(E(X) = np = 20 \\times 0.4 = 8\\).",
+    "citation": {
+      "label": "Wikipedia — Binomial distribution",
+      "url": "https://en.wikipedia.org/wiki/Binomial_distribution"
+    },
+    "index": 0
+  },
+  "sem2_math3_2024_103403_q1_s9": {
+    "text": "Probability mass function for a binomial distribution with usual notations is:",
+    "options": [
+      "^(n)C_(k) p^(k−1) q",
+      "^(n)C_(k) p^(k) q",
+      "^(n)C_(k) p^(k) q",
+      "^(n)C_(k) p^(k) q^(n−k)"
+    ],
+    "body": "The binomial PMF is \\(P(X = k) = \\binom{n}{k} p^k q^{n-k}\\), where \\(q = 1 - p\\).",
+    "citation": {
+      "label": "Wikipedia — Binomial distribution",
+      "url": "https://en.wikipedia.org/wiki/Binomial_distribution"
+    },
+    "index": 3
+  },
+  "sem2_math3_2024_103403_q1_s10": {
+    "text": "The T-test is used to compare:",
+    "options": [
+      "The means of two groups",
+      "The medians of two groups",
+      "The variances of two groups",
+      "The standard deviations of two groups"
+    ],
+    "body": "Student's t-test is primarily used to compare the means of two groups (or a sample mean against a known value).",
+    "citation": {
+      "label": "Wikipedia — Student's t-test",
+      "url": "https://en.wikipedia.org/wiki/Student%27s_t-test"
+    },
+    "index": 0
+  },
+  "sem4_math3_2018_6_q1_s1": {
+    "text": "If \\( P_n \\) is the Legendre polynomial of first kind, then the value of \\( \\int_{-1}^1 P_{n+1}^2 dx \\) is",
+    "options": [
+      "\\( \\frac{2}{(2n+1)} \\)",
+      "\\( \\frac{2}{(2n+2)} \\)",
+      "\\( \\frac{2}{(2n+3)} \\)",
+      "\\( \\frac{2}{(2n+4)} \\)"
+    ],
+    "body": "By Legendre orthogonality, \\(\\int_{-1}^1 P_m^2(x)\\,dx = \\frac{2}{2m+1}\\). Setting \\(m = n + 1\\) gives \\(\\frac{2}{2n+3}\\).",
+    "citation": {
+      "label": "Wikipedia — Legendre polynomials",
+      "url": "https://en.wikipedia.org/wiki/Legendre_polynomials"
+    },
+    "index": 2
+  },
+  "sem4_math3_2018_6_q1_s2": {
+    "text": "If \\( J_n \\) the Bessel's function of first kind, then the value of \\( J_{3/2} \\) is",
+    "options": [
+      "\\( \\sqrt{\\frac{2}{\\pi x}}\\left(\\frac{\\cos x}{x} - \\sin x\\right) \\)",
+      "\\( \\sqrt{\\frac{2}{\\pi x}}\\left(\\frac{\\sin x}{x} - \\cos x\\right) \\)",
+      "\\( \\sqrt{\\frac{2}{\\pi x}}\\sin x \\)",
+      "\\( \\sqrt{\\frac{2}{\\pi x}}\\cos x \\)"
+    ],
+    "body": "The half-integer Bessel function of order \\(3/2\\) is \\(J_{3/2}(x) = \\sqrt{\\frac{2}{\\pi x}}\\left(\\frac{\\sin x}{x} - \\cos x\\right)\\).",
+    "citation": {
+      "label": "Wikipedia — Bessel function",
+      "url": "https://en.wikipedia.org/wiki/Bessel_function"
+    },
+    "index": 1
+  },
+  "sem4_math3_2018_6_q1_s3": {
+    "text": "The general solution of \\( \\frac{d^2y}{dx^2} + 9y = \\sin^3 x \\) is",
+    "options": [
+      "\\( y = A \\cos(3x+B) + \\frac{1}{24}\\sin x - \\sin 3x \\)",
+      "\\( y = A e^{3x} + Be^{-3x} + \\frac{1}{32}\\sin x + \\frac{1}{2}\\cos 3x \\)",
+      "\\( y = A + Be^{3x} + 2\\sin x - \\frac{5}{13}\\sin 3x \\)",
+      "\\( y = A \\sin(3x+B) + \\frac{3}{32}\\sin x + \\frac{x}{24}\\cos 3x \\)"
+    ],
+    "body": "Using \\(\\sin^3 x = \\frac{3}{4}\\sin x - \\frac{1}{4}\\sin 3x\\): \\(y_c = A\\sin(3x+B)\\), \\(y_{p1} = \\frac{3/4}{9-1}\\sin x = \\frac{3}{32}\\sin x\\), and \\(y_{p2} = -\\frac{1}{4}\\left(-\\frac{x}{6}\\cos 3x\\right) = \\frac{x}{24}\\cos 3x\\).",
+    "citation": {
+      "label": "Wikipedia — Linear differential equation",
+      "url": "https://en.wikipedia.org/wiki/Linear_differential_equation"
+    },
+    "index": 3
+  },
+  "sem4_math3_2018_6_q1_s4": {
+    "text": "The general solution of \\( \\frac{\\partial^2 u}{\\partial x^2} + \\frac{\\partial^2 u}{\\partial y^2} = 0 \\) is",
+    "options": [
+      "\\( u = f(x+iy) + g(x-iy) \\)",
+      "\\( u = f(x+y) + g(x-y) \\)",
+      "\\( u = cf(x-iy) \\)",
+      "\\( u = cg(x+iy) \\)"
+    ],
+    "body": "The general solution of the 2D Laplace equation \\(u_{xx} + u_{yy} = 0\\) is \\(u = f(x+iy) + g(x-iy)\\).",
+    "citation": {
+      "label": "Wikipedia — Laplace's equation",
+      "url": "https://en.wikipedia.org/wiki/Laplace%27s_equation"
+    },
+    "index": 0
+  },
+  "sem4_math3_2018_6_q1_s5": {
+    "text": "The radius of convergence of the series \\( \\sum_{n=0}^\\infty (3+4i)^n z^n \\) is",
+    "options": [
+      "5",
+      "\\( \\frac{1}{5} \\)",
+      "\\( 3+4i \\)",
+      "None of the above"
+    ],
+    "body": "The series is geometric in \\((3+4i)z\\), which converges for \\(|(3+4i)z| < 1 \\implies |z| < \\frac{1}{\\sqrt{9+16}} = \\frac{1}{5}\\).",
+    "citation": {
+      "label": "Wikipedia — Radius of convergence",
+      "url": "https://en.wikipedia.org/wiki/Radius_of_convergence"
+    },
+    "index": 1
+  },
+  "sem4_math3_2018_6_q1_s6": {
+    "text": "The value of the integral \\( \\oint_{|z|=2} \\frac{e^{2z}}{(z+1)^4} dz \\) is",
+    "options": [
+      "\\( 2\\pi ie^{-1} \\)",
+      "\\( \\frac{8\\pi i}{3}e^{-2} \\)",
+      "\\( \\frac{2\\pi i}{3}e^{-2} \\)",
+      "0"
+    ],
+    "body": "By Cauchy's integral formula (pole \\(z=-1\\) lies inside \\(|z|=2\\)): \\(\\frac{2\\pi i}{3!}\\left.\\frac{d^3}{dz^3}(e^{2z})\\right|_{z=-1} = \\frac{2\\pi i}{6}(8e^{-2}) = \\frac{8\\pi i}{3}e^{-2}\\).",
+    "citation": {
+      "label": "Wikipedia — Cauchy's integral formula",
+      "url": "https://en.wikipedia.org/wiki/Cauchy%27s_integral_formula"
+    },
+    "index": 1
+  },
+  "sem4_math3_2018_6_q1_s7": {
+    "text": "Let A, B and C be any three independent events. Which one of the following is incorrect statement?",
+    "options": [
+      "\\( P(A/B) = P(A) \\)",
+      "\\( P(B/A) = P(B) \\)",
+      "\\( P(A \\cap B) = P(A)P(B) \\)",
+      "\\( P(A \\cup B) = P(A) + P(B) \\)"
+    ],
+    "body": "For independent events, \\(P(A \\cup B) = P(A) + P(B) - P(A)P(B)\\), not \\(P(A) + P(B)\\) (which applies only to mutually exclusive events).",
+    "citation": {
+      "label": "Wikipedia — Independence (probability theory)",
+      "url": "https://en.wikipedia.org/wiki/Independence_(probability_theory)"
+    },
+    "index": 3
+  },
+  "sem4_math3_2018_6_q1_s8": {
+    "text": "A random variable X has a Poisson distribution. If \\( 4P(X=2) = P(X=1) + P(X=0) \\) then the variance of X is",
+    "options": [
+      "3",
+      "2",
+      "1",
+      "4"
+    ],
+    "body": "For Poisson(\\(\\lambda\\)), \\(4\\frac{\\lambda^2}{2} = \\lambda + 1 \\implies 2\\lambda^2 - \\lambda - 1 = 0 \\implies (2\\lambda + 1)(\\lambda - 1) = 0\\). Since \\(\\lambda > 0\\), \\(\\operatorname{Var}(X) = \\lambda = 1\\).",
+    "citation": {
+      "label": "Wikipedia — Poisson distribution",
+      "url": "https://en.wikipedia.org/wiki/Poisson_distribution"
+    },
+    "index": 2
+  },
+  "sem4_math3_2018_6_q1_s9": {
+    "text": "The moment-generating function of a continuous random variable X be given as, \\( M_X(t) = (1-t)^{-9}, |t|&lt;1 \\). Then its mean and variance are",
+    "options": [
+      "(9, 1/9)",
+      "(9, 9)",
+      "(3, 3)",
+      "(1/9, 1/9)"
+    ],
+    "body": "\\(M_X(t) = (1 - t)^{-9}\\) is the MGF of a Gamma distribution with shape \\(\\alpha = 9\\) and scale \\(\\beta = 1\\), so mean \\(= \\alpha\\beta = 9\\) and variance \\(= \\alpha\\beta^2 = 9\\).",
+    "citation": {
+      "label": "Wikipedia — Moment-generating function",
+      "url": "https://en.wikipedia.org/wiki/Moment-generating_function"
+    },
+    "index": 1
+  },
+  "sem4_math3_2018_6_q1_s10": {
+    "text": "For the differential equation \\( t(t-2)^2y'' + ty' + y = 0 \\), \\( t=0 \\) is",
+    "options": [
+      "an ordinary point",
+      "a branch point",
+      "an irregular point",
+      "a regular singular point"
+    ],
+    "body": "Writing \\(y'' + \\frac{1}{(t-2)^2}y' + \\frac{1}{t(t-2)^2}y = 0\\), \\(t=0\\) is a singularity where both \\(t p(t)\\) and \\(t^2 q(t)\\) are analytic—so \\(t=0\\) is a regular singular point.",
+    "citation": {
+      "label": "Wikipedia — Regular singular point",
+      "url": "https://en.wikipedia.org/wiki/Regular_singular_point"
+    },
+    "index": 3
+  },
+  "sem4_math3_2020_4_q1_s1": {
+    "text": "The value of \\( \\lim_{x\\rightarrow0}\\left(\\frac{\\sin x}{x}\\right)^{1/x} \\) is",
+    "options": [
+      "0",
+      "1",
+      "e",
+      "\\( 1/e \\)"
+    ],
+    "body": "Taking logs: \\(\\lim_{x\\to 0}\\frac{\\ln(\\sin x/x)}{x} = \\lim_{x\\to 0}\\frac{\\ln(1 - x^2/6 + \\cdots)}{x} = 0\\). Exponentiating gives \\(e^0 = 1\\).",
+    "citation": {
+      "label": "Wikipedia — L'Hôpital's rule",
+      "url": "https://en.wikipedia.org/wiki/L%27H%C3%B4pital%27s_rule"
+    },
+    "index": 1
+  },
+  "sem4_math3_2020_4_q1_s2": {
+    "text": "Let \\( f(x)=|x| \\) and \\( g(x)=|x^3| \\), then",
+    "options": [
+      "\\( f(x) \\) and \\( g(x) \\) both are continuous at \\( x=0 \\)",
+      "\\( f(x) \\) and \\( g(x) \\) both are differentiable at \\( x=0 \\)",
+      "\\( f(x) \\) is differentiable but \\( g(x) \\) is not differentiable at \\( x=0 \\)",
+      "\\( f(x) \\) and \\( g(x) \\) both are not differentiable at \\( x=0 \\)"
+    ],
+    "body": "Both \\(|x|\\) and \\(|x^3|\\) are continuous at \\(x = 0\\) (while \\(|x|\\) is not differentiable at 0 and \\(|x^3|\\) is differentiable at 0).",
+    "citation": {
+      "label": "Wikipedia — Absolute value",
+      "url": "https://en.wikipedia.org/wiki/Absolute_value"
+    },
+    "index": 0
+  },
+  "sem4_math3_2020_4_q1_s3": {
+    "text": "The value of \\( \\nabla^2[(1-x)(1-2x)] \\) is equal to",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "6"
+    ],
+    "body": "\\((1-x)(1-2x) = 1 - 3x + 2x^2\\), so \\(\\nabla^2 f = \\frac{d^2 f}{dx^2} = 4\\).",
+    "citation": {
+      "label": "Wikipedia — Laplace operator",
+      "url": "https://en.wikipedia.org/wiki/Laplace_operator"
+    },
+    "index": 2
+  },
+  "sem4_math3_2020_4_q1_s4": {
+    "text": "If \\( \\vec{v} = xy^2\\hat{i} - 2x^2yz\\hat{j} - 3yz^2\\hat{k} \\), then the value of curl \\( \\vec{v} \\) at (1,1,1) is equal to",
+    "options": [
+      "\\( -(\\hat{j}-2\\hat{k}) \\)",
+      "\\( -(\\hat{i}-3\\hat{k}) \\)",
+      "\\( -(\\hat{i}-2\\hat{k}) \\)",
+      "\\( (\\hat{i}-2\\hat{j}-\\hat{k}) \\)"
+    ],
+    "body": "Ungraded because the computed value is missing from the options: \\(\\nabla \\times \\mathbf{v} = (-3z^2 + 2x^2y)\\hat{i} + 0\\hat{j} + (-4xyz - 2xy)\\hat{k}\\). At \\((1,1,1)\\), this equals \\(-\\hat{i} - 6\\hat{k}\\).",
+    "citation": {
+      "label": "Wikipedia — Curl (mathematics)",
+      "url": "https://en.wikipedia.org/wiki/Curl_(mathematics)"
+    }
+  },
+  "sem4_math3_2020_4_q1_s5": {
+    "text": "The degree of the differential equation \\( y\\frac{dx}{dy} + \\left(\\frac{dx}{dy}\\right)^2 + \\sin y \\left(\\frac{dx}{dy}\\right)^3 - \\cos x = 0 \\) is",
+    "options": [
+      "0",
+      "1",
+      "2",
+      "Cannot be determined"
+    ],
+    "body": "Ungraded because the equation is a polynomial in \\(\\frac{dx}{dy}\\) of degree 3 (highest power of the highest-order derivative), and 3 is not listed among the printed options.",
+    "citation": {
+      "label": "Wikipedia — Linear differential equation",
+      "url": "https://en.wikipedia.org/wiki/Linear_differential_equation"
+    }
+  },
+  "sem4_math3_2020_4_q1_s6": {
+    "text": "The solution of the boundary value problem \\( (x-y^2x)dx - (x^2y-y)dy = 0 \\), \\( y(0)=0 \\) is",
+    "options": [
+      "\\( x^2-y^2=0 \\)",
+      "\\( 2x-y=0 \\)",
+      "\\( x-2y=0 \\)",
+      "None of the above"
+    ],
+    "body": "Ungraded because separating variables yields \\((x^2 - 1)(1 - y^2) = C\\); imposing \\(y(0)=0\\) gives \\(C = -1\\), i.e., \\(x^2 + y^2 - x^2y^2 = 0\\), which is not listed among the options.",
+    "citation": {
+      "label": "Wikipedia — Separable differential equation",
+      "url": "https://en.wikipedia.org/wiki/Separable_differential_equation"
+    }
+  },
+  "sem4_math3_2020_4_q1_s7": {
+    "text": "Let \\( P_n(x) \\) be the Legendre polynomial of degree \\( n \\ge 0 \\). If \\( \\int_{-1}^1 P_{n-1}^2(x)dx = \\frac{2}{4n-1} \\) then the value of (k, l) is",
+    "options": [
+      "(1, 1)",
+      "(1, 2)",
+      "(2, 1)",
+      "(2, 2)"
+    ],
+    "body": "Ungraded due to missing/corrupted symbols in the printed stem: the variables \\(k\\) and \\(l\\) do not appear in the displayed equation.",
+    "citation": {
+      "label": "Wikipedia — Legendre polynomials",
+      "url": "https://en.wikipedia.org/wiki/Legendre_polynomials"
+    }
+  },
+  "sem4_math3_2020_4_q1_s8": {
+    "text": "The general solution of Bessel differential equation \\( x^2y''(x) + xy'(x) + (x^2-64)y(x) = 0 \\) is",
+    "options": [
+      "\\( y = AJ_8(x) + BJ_{-8}(x) \\), where A and B are arbitrary constants",
+      "\\( y = AJ_8(x) + BY_{-8}(x) \\), where A and B are arbitrary constants",
+      "\\( y = AJ_8(x) + J_{-8}(x) \\), where A is arbitrary constant",
+      "\\( y = J_{3/4}(x) + Y_{3/4}(x) \\)"
+    ],
+    "body": "For integer order \\(n = 8\\), \\(J_8(x)\\) and \\(J_{-8}(x)\\) are linearly dependent; the general solution uses a Bessel function of the second kind, \\(y = AJ_8(x) + BY_{-8}(x)\\) (since \\(Y_{-8} = Y_8\\)).",
+    "citation": {
+      "label": "Wikipedia — Bessel function",
+      "url": "https://en.wikipedia.org/wiki/Bessel_function"
+    },
+    "index": 1
+  },
+  "sem4_math3_2020_4_q1_s9": {
+    "text": "The equation \\( p \\tan y + q \\tan x = \\sec^2 z \\) is of order",
+    "options": [
+      "1",
+      "2",
+      "0",
+      "None of the above"
+    ],
+    "body": "The equation contains only first-order partial derivatives \\(p = z_x\\) and \\(q = z_y\\), so its order is 1.",
+    "citation": {
+      "label": "Wikipedia — First-order PDE",
+      "url": "https://en.wikipedia.org/wiki/First-order_partial_differential_equation"
+    },
+    "index": 0
+  },
+  "sem4_math3_2020_4_q1_s10": {
+    "text": "The solution of \\( p \\tan x + q \\tan y = \\tan z \\) is",
+    "options": [
+      "\\( \\sin x / \\sin y = \\varphi(\\sin y / \\sin z) \\)",
+      "\\( \\sin x \\cdot \\sin y = \\varphi(\\sin y / \\sin z) \\)",
+      "\\( \\sin x / \\sin y = \\phi(\\sin y, \\sin z) \\)",
+      "\\( \\sin x / \\sin y = \\varphi(\\sin y \\cdot \\sin z) \\)"
+    ],
+    "body": "From \\(\\frac{dx}{\\tan x} = \\frac{dy}{\\tan y} = \\frac{dz}{\\tan z}\\), integrating yields \\(\\sin x / \\sin y = c_1\\) and \\(\\sin y / \\sin z = c_2\\), so \\(\\sin x/\\sin y = \\varphi(\\sin y/\\sin z)\\).",
+    "citation": {
+      "label": "Wikipedia — Method of characteristics",
+      "url": "https://en.wikipedia.org/wiki/Method_of_characteristics"
+    },
+    "index": 0
+  },
+  "sem4_math3_2020_5_q1_s1": {
+    "text": "The value of Chebyshev polynomials \\( T_3(x) \\) is",
+    "options": [
+      "\\( 2x^2 - 1 \\)",
+      "\\( 2x^2 + 1 \\)",
+      "\\( 4x^3 + 3x \\)",
+      "\\( 4x^3 - 3x \\)"
+    ],
+    "body": "The third Chebyshev polynomial of the first kind is \\(T_3(x) = \\cos(3\\arccos x) = 4x^3 - 3x\\).",
+    "citation": {
+      "label": "Wikipedia — Chebyshev polynomials",
+      "url": "https://en.wikipedia.org/wiki/Chebyshev_polynomials"
+    },
+    "index": 3
+  },
+  "sem4_math3_2020_5_q1_s2": {
+    "text": "The value of \\( \\frac{d}{dx}(x \\text{ bei}' x) \\) is",
+    "options": [
+      "\\( -x \\text{ ber } x \\)",
+      "\\( -\\text{bet } x \\)",
+      "\\( x \\text{ ber } x \\)",
+      "\\( -x \\text{ ber } x \\)"
+    ],
+    "body": "From Kelvin's differential equation, \\(\\frac{d}{dx}(x\\,\\operatorname{bei}' x) = x\\,\\operatorname{ber}\\,x\\).",
+    "citation": {
+      "label": "Wikipedia — Kelvin functions",
+      "url": "https://en.wikipedia.org/wiki/Kelvin_functions"
+    },
+    "index": 2
+  },
+  "sem4_math3_2020_5_q1_s3": {
+    "text": "Which of the following functions is inverse of itself?",
+    "options": [
+      "\\( f(x) = \\frac{1-x}{1+x} \\)",
+      "\\( f(x) = 5^{\\log x} \\)",
+      "\\( f(x) = 2^{x(x-1)} \\)",
+      "None of the above"
+    ],
+    "body": "For \\(f(x) = \\frac{1-x}{1+x}\\), \\(f(f(x)) = \\frac{1 - (1-x)/(1+x)}{1 + (1-x)/(1+x)} = \\frac{2x}{2} = x\\), so \\(f\\) is its own inverse.",
+    "citation": {
+      "label": "Wikipedia — Involution (mathematics)",
+      "url": "https://en.wikipedia.org/wiki/Involution_(mathematics)"
+    },
+    "index": 0
+  },
+  "sem4_math3_2020_5_q1_s4": {
+    "text": "Given \\( f(x) = \\log\\left(\\frac{1+x}{1-x}\\right) \\) and \\( g(x) = \\frac{3x+x^3}{1-3x^2} \\). Then \\( f \\circ g(x) \\) equals",
+    "options": [
+      "\\( -f(x) \\)",
+      "\\( 3f(x) \\)",
+      "\\( |f(x)|^3 \\)",
+      "None of the above"
+    ],
+    "body": "\\(\\frac{1 + g(x)}{1 - g(x)} = \\frac{1 + 3x - 3x^2 + x^3}{1 - 3x - 3x^2 - x^3} = \\left(\\frac{1+x}{1-x}\\right)^3\\), so \\(f(g(x)) = 3\\log\\left(\\frac{1+x}{1-x}\\right) = 3f(x)\\).",
+    "citation": {
+      "label": "Wikipedia — Function composition",
+      "url": "https://en.wikipedia.org/wiki/Function_composition"
+    },
+    "index": 1
+  },
+  "sem4_math3_2020_5_q1_s5": {
+    "text": "If a function \\( f: (2,\\infty) \\rightarrow B \\) defined by \\( f(x) = x^2 - 4x + 5 \\) is a bijection, then B =",
+    "options": [
+      "R",
+      "\\( [1, \\infty) \\)",
+      "\\( [4, -1] \\)",
+      "\\( [5, \\infty) \\)"
+    ],
+    "body": "Ungraded due to an endpoint bracket issue: \\(f(x) = (x-2)^2 + 1\\) on the open domain \\((2, \\infty)\\) has exact range \\((1, \\infty)\\), whereas the closest printed option is the closed interval \\([1, \\infty)\\).",
+    "citation": {
+      "label": "Wikipedia — Bijection",
+      "url": "https://en.wikipedia.org/wiki/Bijection"
+    }
+  },
+  "sem4_math3_2020_5_q1_s8": {
+    "text": "The SD of the binomial distribution is",
+    "options": [
+      "\\( \\sqrt{npq} \\)",
+      "\\( \\sqrt{np} \\)",
+      "\\( npq \\)",
+      "\\( pq \\)"
+    ],
+    "body": "The variance of a binomial distribution is \\(npq\\), so its standard deviation is \\(\\sqrt{npq}\\).",
+    "citation": {
+      "label": "Wikipedia — Binomial distribution",
+      "url": "https://en.wikipedia.org/wiki/Binomial_distribution"
+    },
+    "index": 0
+  },
+  "sem4_math3_2022_3_q1_s1": {
+    "text": "The value of \\( \\lim_{x \\to 0} \\left(\\frac{\\sin x}{x}\\right)^{1/x} \\) is",
+    "options": [
+      "0",
+      "1",
+      "e",
+      "\\( 1/e \\)"
+    ],
+    "body": "Taking logs: \\(\\lim_{x\\to 0}\\frac{\\ln(\\sin x/x)}{x} = 0\\), so the limit is \\(e^0 = 1\\).",
+    "citation": {
+      "label": "Wikipedia — L'Hôpital's rule",
+      "url": "https://en.wikipedia.org/wiki/L%27H%C3%B4pital%27s_rule"
+    },
+    "index": 1
+  },
+  "sem4_math3_2022_3_q1_s2": {
+    "text": "The value of the integral \\( \\int_c \\{yz dx + (xz+1)dy + xy dz\\} \\) where C is any path from (1, 0, 0) to (2, 1, 4) is",
+    "options": [
+      "6",
+      "7",
+      "8",
+      "9"
+    ],
+    "body": "The integrand is the exact differential \\(d(xyz + y)\\). Evaluating from \\((1,0,0)\\) to \\((2,1,4)\\): \\((8 + 1) - (0 + 0) = 9\\).",
+    "citation": {
+      "label": "Wikipedia — Conservative vector field",
+      "url": "https://en.wikipedia.org/wiki/Conservative_vector_field"
+    },
+    "index": 3
+  },
+  "sem4_math3_2022_3_q1_s3": {
+    "text": "The maximum value of \\( \\sin x + \\cos x \\) is",
+    "options": [
+      "1",
+      "2",
+      "\\( \\sqrt{2} \\)",
+      "0"
+    ],
+    "body": "\\(\\sin x + \\cos x = \\sqrt{2}\\sin(x + \\pi/4)\\), whose maximum value is \\(\\sqrt{2}\\).",
+    "citation": {
+      "label": "Wikipedia — Absolute value",
+      "url": "https://en.wikipedia.org/wiki/Absolute_value"
+    },
+    "index": 2
+  },
+  "sem4_math3_2022_3_q1_s4": {
+    "text": "The value of \\( \\nabla^2 [(1-x)(1-2x)] \\) is equal to",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "6"
+    ],
+    "body": "\\((1-x)(1-2x) = 1 - 3x + 2x^2 \\implies \\nabla^2 f = 4\\).",
+    "citation": {
+      "label": "Wikipedia — Laplace operator",
+      "url": "https://en.wikipedia.org/wiki/Laplace_operator"
+    },
+    "index": 2
+  },
+  "sem4_math3_2022_3_q1_s5": {
+    "text": "The degree of the differential equation \\( y\\frac{dx}{dy} - \\left(\\frac{dx}{dy}\\right)^2 - \\sin y \\left(\\frac{dx}{dy}\\right)^3 - \\cos x = 0 \\) is",
+    "options": [
+      "0",
+      "1",
+      "2",
+      "Cannot be determined"
+    ],
+    "body": "Ungraded because the equation is a polynomial in \\(\\frac{dx}{dy}\\) of degree 3, and 3 is not listed among the printed options.",
+    "citation": {
+      "label": "Wikipedia — Linear differential equation",
+      "url": "https://en.wikipedia.org/wiki/Linear_differential_equation"
+    }
+  },
+  "sem4_math3_2022_3_q1_s6": {
+    "text": "If \\( f = \\tan^{-1}\\left(\\frac{y}{x}\\right) \\), then div (grad \\( f \\)) is equal to",
+    "options": [
+      "1",
+      "-1",
+      "0",
+      "2"
+    ],
+    "body": "\\(f = \\tan^{-1}(y/x) = \\theta\\) is harmonic (away from the origin), so \\(\\operatorname{div}(\\operatorname{grad} f) = \\nabla^2 f = 0\\).",
+    "citation": {
+      "label": "Wikipedia — Harmonic function",
+      "url": "https://en.wikipedia.org/wiki/Harmonic_function"
+    },
+    "index": 2
+  },
+  "sem4_math3_2022_3_q1_s7": {
+    "text": "If \\( P_n \\) is the Legendre polynomial of first kind, then the value of \\( \\int_{-1}^1 x P_n P_n' dx \\) is",
+    "options": [
+      "\\( \\frac{2}{(2n+1)} \\)",
+      "\\( \\frac{2n}{(2n+1)} \\)",
+      "\\( \\frac{2}{(2n+3)} \\)",
+      "\\( \\frac{2n}{(2n+3)} \\)"
+    ],
+    "body": "Integrating by parts: \\(\\int_{-1}^1 x P_n P_n'\\,dx = \\frac{1}{2}\\left([x P_n^2]_{-1}^1 - \\int_{-1}^1 P_n^2\\,dx\\right) = \\frac{1}{2}\\left(2 - \\frac{2}{2n+1}\\right) = \\frac{2n}{2n+1}\\).",
+    "citation": {
+      "label": "Wikipedia — Legendre polynomials",
+      "url": "https://en.wikipedia.org/wiki/Legendre_polynomials"
+    },
+    "index": 1
+  },
+  "sem4_math3_2022_3_q1_s8": {
+    "text": "If \\( J_n \\) is the Bessel's function of first kind, then the value of \\( J_{-1/2} \\) is",
+    "options": [
+      "\\( \\sqrt{\\frac{2}{\\pi x}}\\left(\\frac{\\cos x}{x} - \\sin x\\right) \\)",
+      "\\( \\sqrt{\\frac{2}{\\pi x}}\\left(\\frac{\\sin x}{x} - \\cos x\\right) \\)",
+      "\\( \\sqrt{\\frac{2}{\\pi x}}\\sin x \\)",
+      "\\( \\sqrt{\\frac{2}{\\pi x}}\\cos x \\)"
+    ],
+    "body": "The Bessel function of order \\(-1/2\\) is \\(J_{-1/2}(x) = \\sqrt{\\frac{2}{\\pi x}}\\cos x\\).",
+    "citation": {
+      "label": "Wikipedia — Bessel function",
+      "url": "https://en.wikipedia.org/wiki/Bessel_function"
+    },
+    "index": 3
+  },
+  "sem4_math3_2022_3_q1_s9": {
+    "text": "The solution of \\( p \\tan x + q \\tan y = \\tan z \\) is",
+    "options": [
+      "\\( \\sin x / \\sin y = \\varphi(\\sin y/\\sin z) \\)",
+      "\\( \\sin x \\cdot \\sin y = \\varphi(\\sin y/\\sin z) \\)",
+      "\\( \\sin x / \\sin y = \\varphi(\\sin y, \\sin z) \\)",
+      "\\( \\sin x / \\sin y = \\varphi(\\sin y \\cdot \\sin z) \\)"
+    ],
+    "body": "From \\(\\frac{dx}{\\tan x} = \\frac{dy}{\\tan y} = \\frac{dz}{\\tan z}\\), the general solution is \\(\\sin x/\\sin y = \\varphi(\\sin y/\\sin z)\\).",
+    "citation": {
+      "label": "Wikipedia — Method of characteristics",
+      "url": "https://en.wikipedia.org/wiki/Method_of_characteristics"
+    },
+    "index": 0
+  },
+  "sem4_math3_2022_3_q1_s10": {
+    "text": "The vector \\( \\vec{v} = e^x \\sin y \\hat{i} + e^x \\cos y \\hat{j} \\) is",
+    "options": [
+      "Solenoidal",
+      "irrational",
+      "rotational",
+      "cannot be found"
+    ],
+    "body": "\\(\\operatorname{div}\\mathbf{v} = e^x\\sin y - e^x\\sin y = 0\\), so \\(\\mathbf{v}\\) is solenoidal. (It is also irrotational, though option b misspells this as \"irrational\".)",
+    "citation": {
+      "label": "Wikipedia — Divergence",
+      "url": "https://en.wikipedia.org/wiki/Divergence"
+    },
+    "index": 0
+  },
+  "sem4_math3_2023_1_q1_s1": {
+    "text": "The order of the PDE obtained by eliminating \\( f \\) from \\( z = f(x^2 + y^2) \\) is",
+    "options": [
+      "First",
+      "Second",
+      "Third",
+      "Fourth"
+    ],
+    "body": "Eliminating one arbitrary function \\(f\\) from \\(z = f(x^2+y^2)\\) yields the first-order PDE \\(y p - x q = 0\\).",
+    "citation": {
+      "label": "Wikipedia — First-order PDE",
+      "url": "https://en.wikipedia.org/wiki/First-order_partial_differential_equation"
+    },
+    "index": 0
+  },
+  "sem4_math3_2023_1_q1_s2": {
+    "text": "Who was the first person to develop the heat equation?",
+    "options": [
+      "Galileo Galilee",
+      "Joseph Fourier",
+      "Daniel Gabriel",
+      "none of these"
+    ],
+    "body": "Joseph Fourier first formulated and studied the heat equation in 1822.",
+    "citation": {
+      "label": "Wikipedia — Heat equation",
+      "url": "https://en.wikipedia.org/wiki/Heat_equation"
+    },
+    "index": 1
+  },
+  "sem4_math3_2023_1_q1_s3": {
+    "text": "The linear partial differential equation of order one is known as",
+    "options": [
+      "Lagrange's linear PDE",
+      "Cauchy's linear PDE",
+      "Charpit's linear PDE",
+      "none of the above"
+    ],
+    "body": "A first-order quasi-linear/linear PDE of the form \\(Pp + Qq = R\\) is called Lagrange's linear PDE.",
+    "citation": {
+      "label": "Wikipedia — First-order PDE",
+      "url": "https://en.wikipedia.org/wiki/First-order_partial_differential_equation"
+    },
+    "index": 0
+  },
+  "sem4_math3_2023_1_q1_s4": {
+    "text": "Poisson distribution is",
+    "options": [
+      "Discrete",
+      "Continuous",
+      "Normal",
+      "None of these"
+    ],
+    "body": "The Poisson distribution is a discrete probability distribution defined on non-negative integers \\(\\{0, 1, 2, \\dots\\}\\).",
+    "citation": {
+      "label": "Wikipedia — Poisson distribution",
+      "url": "https://en.wikipedia.org/wiki/Poisson_distribution"
+    },
+    "index": 0
+  },
+  "sem4_math3_2023_1_q1_s5": {
+    "text": "The total area under the normal curve above the x-axis is",
+    "options": [
+      "0",
+      "1",
+      "0.5",
+      "-1"
+    ],
+    "body": "Like every probability density function, the total area under the normal curve is 1.",
+    "citation": {
+      "label": "Wikipedia — Normal distribution",
+      "url": "https://en.wikipedia.org/wiki/Normal_distribution"
+    },
+    "index": 1
+  },
+  "sem4_math3_2023_1_q1_s6": {
+    "text": "Two unbiased coins are tossed simultaneously. The probability of getting less than 3 tails is",
+    "options": [
+      "0",
+      "1",
+      "1/2",
+      "1/4"
+    ],
+    "body": "When two coins are tossed, at most 2 tails can occur, so the probability of getting fewer than 3 tails is certain: 1.",
+    "citation": {
+      "label": "Wikipedia — Expected value",
+      "url": "https://en.wikipedia.org/wiki/Expected_value"
+    },
+    "index": 1
+  },
+  "sem4_math3_2023_1_q1_s7": {
+    "text": "The median for the series: 4, 6, 9, 4, 10 is",
+    "options": [
+      "4",
+      "5",
+      "6",
+      "1.5"
+    ],
+    "body": "Sorting the data gives 4, 4, 6, 9, 10. The middle value (median) is 6.",
+    "citation": {
+      "label": "Wikipedia — Median",
+      "url": "https://en.wikipedia.org/wiki/Median"
+    },
+    "index": 2
+  },
+  "sem4_math3_2023_1_q1_s8": {
+    "text": "The relation between mean, median and mode is",
+    "options": [
+      "Mode = 3 Median - 2 Mean",
+      "Mode = 2 Median - 3 Mean",
+      "Mean = 3 Median - Mode",
+      "none of these"
+    ],
+    "body": "For moderately skewed distributions, Pearson's empirical relation is \\(\\text{Mode} = 3\\,\\text{Median} - 2\\,\\text{Mean}\\).",
+    "citation": {
+      "label": "Wikipedia — Mode (statistics)",
+      "url": "https://en.wikipedia.org/wiki/Mode_(statistics)"
+    },
+    "index": 0
+  },
+  "sem4_math3_2023_1_q1_s9": {
+    "text": "If the regression coefficients are 0.8 &amp; 0.2, what would be the value of coefficient of correlation?",
+    "options": [
+      "0.6",
+      "0.5",
+      "0.4",
+      "0.3"
+    ],
+    "body": "Since both regression coefficients are positive, \\(r = +\\sqrt{b_{yx} b_{xy}} = \\sqrt{0.8 \\times 0.2} = \\sqrt{0.16} = 0.4\\).",
+    "citation": {
+      "label": "Wikipedia — Pearson correlation coefficient",
+      "url": "https://en.wikipedia.org/wiki/Pearson_correlation_coefficient"
+    },
+    "index": 2
+  },
+  "sem4_math3_2023_1_q1_s10": {
+    "text": "The expected value of the number of heads in 15 tosses of a coin is",
+    "options": [
+      "15",
+      "30",
+      "7.5",
+      "8.5"
+    ],
+    "body": "For 15 tosses of a fair coin, \\(E(X) = np = 15 \\times 0.5 = 7.5\\).",
+    "citation": {
+      "label": "Wikipedia — Expected value",
+      "url": "https://en.wikipedia.org/wiki/Expected_value"
+    },
+    "index": 2
+  },
+  "sem4_math3_2023_2_q1_s1": {
+    "text": "The value of Chebyshev polynomials \\( T_2(x) \\) is",
+    "options": [
+      "\\( 2x^2 - 1 \\)",
+      "\\( 2x^2 + 1 \\)",
+      "\\( 4x^3 + 3x \\)",
+      "\\( 4x^3 - 3x \\)"
+    ],
+    "body": "The second Chebyshev polynomial of the first kind is \\(T_2(x) = \\cos(2\\arccos x) = 2x^2 - 1\\).",
+    "citation": {
+      "label": "Wikipedia — Chebyshev polynomials",
+      "url": "https://en.wikipedia.org/wiki/Chebyshev_polynomials"
+    },
+    "index": 0
+  },
+  "sem4_math3_2023_2_q1_s2": {
+    "text": "The maximum number of edges in a simple graph with n vertices is",
+    "options": [
+      "\\( \\frac{n(n-1)}{2} \\)",
+      "\\( 2^n \\)",
+      "\\( n^2 \\)",
+      "None of the above"
+    ],
+    "body": "A simple graph on \\(n\\) vertices has at most \\(\\frac{n(n-1)}{2}\\) edges (attained by \\(K_n\\)).",
+    "citation": {
+      "label": "Wikipedia — Complete graph",
+      "url": "https://en.wikipedia.org/wiki/Complete_graph"
+    },
+    "index": 0
+  },
+  "sem4_math3_2023_2_q1_s3": {
+    "text": "If R is a relation on a finite set having n elements, then the number of relations on A is",
+    "options": [
+      "\\( 2^n \\)",
+      "\\( 2^{n^2} \\)",
+      "\\( n^2 \\)",
+      "None of these"
+    ],
+    "body": "A binary relation on a finite set of \\(n\\) elements is a subset of \\(A \\times A\\) (size \\(n^2\\)), giving \\(2^{n^2}\\) relations.",
+    "citation": {
+      "label": "Wikipedia — Binary relation",
+      "url": "https://en.wikipedia.org/wiki/Binary_relation"
+    },
+    "index": 1
+  },
+  "sem4_math3_2023_2_q1_s4": {
+    "text": "Let R be a relation on a set A such that \\( R = R^{-1} \\), then R is",
+    "options": [
+      "reflexive",
+      "transitive",
+      "symmetric",
+      "None of these"
+    ],
+    "body": "If \\(R = R^{-1}\\), then \\((a,b) \\in R \\iff (b,a) \\in R\\), which means \\(R\\) is symmetric.",
+    "citation": {
+      "label": "Wikipedia — Symmetric relation",
+      "url": "https://en.wikipedia.org/wiki/Symmetric_relation"
+    },
+    "index": 2
+  },
+  "sem4_math3_2023_2_q1_s5": {
+    "text": "Let \\( f(x) = \\frac{ax+b}{cx+d} \\), then \\( fof(x) = x \\) provided",
+    "options": [
+      "\\( d = -a \\)",
+      "\\( d = a \\)",
+      "\\( a = b = c = d = 1 \\)",
+      "\\( a = b = 1 \\)"
+    ],
+    "body": "Computing \\(f(f(x)) = \\frac{(a^2+bc)x + b(a+d)}{c(a+d)x + (bc+d^2)}\\); setting \\(d = -a\\) makes \\(a + d = 0\\) and reduces \\(f(f(x))\\) to \\(x\\).",
+    "citation": {
+      "label": "Wikipedia — Involution (mathematics)",
+      "url": "https://en.wikipedia.org/wiki/Involution_(mathematics)"
+    },
+    "index": 0
+  },
+  "sem4_math3_2023_2_q1_s6": {
+    "text": "SD is defined as",
+    "options": [
+      "\\( \\sqrt{\\frac{\\sum f(x-\\bar{x})^2}{\\sum f}} \\)",
+      "\\( \\frac{\\sum f(x-\\bar{x})}{\\sum f} \\)",
+      "\\( \\frac{\\sum f(x-\\bar{x})^2}{\\sum f} \\)",
+      "None of the above"
+    ],
+    "body": "Population standard deviation for grouped data is \\(\\sigma = \\sqrt{\\frac{\\sum f(x - \\bar{x})^2}{\\sum f}}\\).",
+    "citation": {
+      "label": "Wikipedia — Standard deviation",
+      "url": "https://en.wikipedia.org/wiki/Standard_deviation"
+    },
+    "index": 0
+  },
+  "sem4_math3_2023_2_q1_s7": {
+    "text": "Let A and B are two possible outcomes of an experiment and suppose \\( P(A) = 0.3 \\), \\( P(B) = K \\), \\( P(A \\cup B) = 0.6 \\). If A and B are mutually exclusive events then the value of K is",
+    "options": [
+      "0.1",
+      "0.2",
+      "0.3",
+      "0.4"
+    ],
+    "body": "For mutually exclusive events, \\(P(A \\cup B) = P(A) + P(B) \\implies 0.6 = 0.3 + K \\implies K = 0.3\\).",
+    "citation": {
+      "label": "Wikipedia — Mutual exclusivity",
+      "url": "https://en.wikipedia.org/wiki/Mutual_exclusivity"
+    },
+    "index": 2
+  },
+  "sem4_math3_2023_2_q1_s8": {
+    "text": "If the mean of poisson distribution is m, then SD of this distribution is",
+    "options": [
+      "\\( m^2 \\)",
+      "\\( \\sqrt{m} \\)",
+      "m",
+      "None of the above"
+    ],
+    "body": "For a Poisson distribution with mean \\(m\\), the variance is also \\(m\\), so the standard deviation is \\(\\sqrt{m}\\).",
+    "citation": {
+      "label": "Wikipedia — Poisson distribution",
+      "url": "https://en.wikipedia.org/wiki/Poisson_distribution"
+    },
+    "index": 1
+  },
+  "sem4_math3_2023_2_q1_s9": {
+    "text": "The median of the numbers 11, 10, 12, 13, 9 is",
+    "options": [
+      "12.5",
+      "12",
+      "10.5",
+      "11"
+    ],
+    "body": "Sorting the numbers gives 9, 10, 11, 12, 13. The median is 11.",
+    "citation": {
+      "label": "Wikipedia — Median",
+      "url": "https://en.wikipedia.org/wiki/Median"
+    },
+    "index": 3
   }
 }
