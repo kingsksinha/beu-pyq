@@ -17364,5 +17364,976 @@
       "label": "Wikipedia · Technical report",
       "url": "https://en.wikipedia.org/wiki/Technical_report"
     }
+  },
+  "sem2_ai_2020_8_q1_s8": {
+    "text": "What are the two basic types of inference?",
+    "options": [
+      "Reduction to propositional logic, manipulate rules directly",
+      "Reduction to propositional logic, apply modus ponen",
+      "Apply modus ponen, manipulate rules directly",
+      "Convert every rule of horn clause, reduction to propositional logic"
+    ],
+    "index": 0,
+    "body": "In standard rule-based AI textbooks, the two basic approaches to logical inference in knowledge-based systems are **reduction to propositional logic** and **manipulating rules directly** (forward/backward chaining).",
+    "citation": {
+      "label": "Wikipedia · Inference engine",
+      "url": "https://en.wikipedia.org/wiki/Inference_engine"
+    }
+  },
+  "sem3_ai_2025_105501_q1_s1": {
+    "text": "The Turing Test was proposed by",
+    "options": [
+      "John McCarthy",
+      "Alan Turing",
+      "Marvin Minsky",
+      "Herbert Simon"
+    ],
+    "index": 1,
+    "body": "The **Turing Test** (originally the *imitation game*) was proposed by **Alan Turing** in 1950.",
+    "citation": {
+      "label": "Wikipedia · Turing test",
+      "url": "https://en.wikipedia.org/wiki/Turing_test"
+    }
+  },
+  "sem3_ai_2025_105501_q1_s2": {
+    "text": "Weak AI is also known as",
+    "options": [
+      "Narrow AI",
+      "General AI",
+      "Strong AI",
+      "Super AI"
+    ],
+    "index": 0,
+    "body": "**Weak AI** (designed and trained for a specific, limited task) is also known as **Narrow AI**.",
+    "citation": {
+      "label": "Wikipedia · Weak artificial intelligence",
+      "url": "https://en.wikipedia.org/wiki/Weak_artificial_intelligence"
+    }
+  },
+  "sem3_ai_2025_105501_q1_s3": {
+    "text": "Breadth First Search is an example of",
+    "options": [
+      "Informed Search",
+      "Uninformed Search",
+      "Heuristic Search",
+      "Local Search"
+    ],
+    "index": 1,
+    "body": "**Breadth-First Search (BFS)** explores nodes level by level without any domain-specific heuristic estimate — it is an **uninformed (blind) search** algorithm.",
+    "citation": {
+      "label": "Wikipedia · Breadth-first search",
+      "url": "https://en.wikipedia.org/wiki/Breadth-first_search"
+    }
+  },
+  "sem3_ai_2025_105501_q1_s4": {
+    "text": "Which algorithm is optimal and complete?",
+    "options": [
+      "Depth First Search",
+      "Hill Climbing",
+      "A* Search",
+      "Simulated Annealing"
+    ],
+    "index": 2,
+    "body": "With an admissible (and consistent for graph search) heuristic and positive step costs, **A\\* search** is both **complete and optimal**.",
+    "citation": {
+      "label": "Wikipedia · A* search algorithm",
+      "url": "https://en.wikipedia.org/wiki/A*_search_algorithm"
+    }
+  },
+  "sem3_ai_2025_105501_q1_s5": {
+    "text": "Heuristic function h(n) is used in",
+    "options": [
+      "Random Search",
+      "Brute Force Search",
+      "Uninformed Search",
+      "Informed Search"
+    ],
+    "index": 3,
+    "body": "A heuristic estimate function $h(n)$ guides **informed (heuristic) search** strategies such as Greedy Best-First Search and A\\*.",
+    "citation": {
+      "label": "Wikipedia · Heuristic (computer science)",
+      "url": "https://en.wikipedia.org/wiki/Heuristic_(computer_science)"
+    }
+  },
+  "sem3_ai_2025_105501_q1_s6": {
+    "text": "AO* algorithm is used for solving",
+    "options": [
+      "AND-OR graphs",
+      "Game trees",
+      "Decision trees",
+      "Neural networks"
+    ],
+    "index": 0,
+    "body": "The **AO\\* algorithm** performs heuristic search on **AND–OR graphs** (problem decomposition graphs).",
+    "citation": {
+      "label": "Wikipedia · And–or tree",
+      "url": "https://en.wikipedia.org/wiki/And%E2%80%93or_tree"
+    }
+  },
+  "sem3_ai_2025_105501_q1_s7": {
+    "text": "Constraint Satisfaction Problems are usually solved using",
+    "options": [
+      "Backtracking",
+      "Breadth First Search",
+      "A* Search",
+      "Alpha-Beta Pruning"
+    ],
+    "index": 0,
+    "body": "Constraint Satisfaction Problems (CSPs) are classically solved using **backtracking search** (enhanced with constraint propagation and heuristics like MRV/LCV).",
+    "citation": {
+      "label": "Wikipedia · Constraint satisfaction problem",
+      "url": "https://en.wikipedia.org/wiki/Constraint_satisfaction_problem"
+    }
+  },
+  "sem3_ai_2025_105501_q1_s8": {
+    "text": "Which of the following is a stochastic search method?",
+    "options": [
+      "Breadth First Search",
+      "Particle Swarm Optimization",
+      "Depth First Search",
+      "A* Search"
+    ],
+    "index": 1,
+    "body": "**Particle Swarm Optimization (PSO)** is a population-based **stochastic metaheuristic** search algorithm. BFS, DFS, and A\\* are deterministic.",
+    "citation": {
+      "label": "Wikipedia · Particle swarm optimization",
+      "url": "https://en.wikipedia.org/wiki/Particle_swarm_optimization"
+    }
+  },
+  "sem3_ai_2025_105501_q1_s9": {
+    "text": "Bayesian Networks are used to handle",
+    "options": [
+      "Certain knowledge",
+      "Uncertain knowledge",
+      "Deterministic knowledge",
+      "Syntax only"
+    ],
+    "index": 1,
+    "body": "**Bayesian networks** model probabilistic dependencies among random variables using directed acyclic graphs (DAGs) to reason under **uncertain knowledge**.",
+    "citation": {
+      "label": "Wikipedia · Bayesian network",
+      "url": "https://en.wikipedia.org/wiki/Bayesian_network"
+    }
+  },
+  "sem3_ai_2025_105501_q1_s10": {
+    "text": "Neural Networks are inspired by",
+    "options": [
+      "Genetic evolution",
+      "Human brain",
+      "Particle movement",
+      "Graph theory"
+    ],
+    "index": 1,
+    "body": "Artificial **Neural Networks** are loosely inspired by the structure and interconnected neurons of the **human brain**.",
+    "citation": {
+      "label": "Wikipedia · Artificial neural network",
+      "url": "https://en.wikipedia.org/wiki/Artificial_neural_network"
+    }
+  },
+  "sem3_dsa_2023_6_q1_s1": {
+    "text": "What is the time complexity of the following code snippet?",
+    "options": [
+      "\\( O(n) \\)",
+      "\\( O(n^2) \\)",
+      "\\( O(log n) \\)",
+      "\\( O(1) \\)"
+    ],
+    "body": "The code snippet referenced by *“the following code snippet”* is **missing** from the question stem. Without the code, the time complexity cannot be determined. Left ungraded.",
+    "citation": {
+      "label": "Wikipedia · Time complexity",
+      "url": "https://en.wikipedia.org/wiki/Time_complexity"
+    }
+  },
+  "sem3_dsa_2023_6_q1_s3": {
+    "text": "Suppose a circular queue of capacity \\( (n-1) \\) elements is implemented with an array of n elements. Assume that the insertion and deletion operations are carried out using REAR and FRONT as array index variables, respectively. Initially, REAR=FRONT=0. The conditions to detect queue full and queue empty are",
+    "options": [
+      "Full: FRONT = (REAR-1) mod n. Empty: REAR=FRONT",
+      "Full: FRONT = (REAR+1) mod n. Empty: REAR=(FRONT+1) mod n",
+      "Full: REAR = FRONT. Empty: FRONT = (REAR+1) mod n",
+      "Full: REAR = (FRONT+1) mod n. Empty: REAR=FRONT"
+    ],
+    "body": "Using a circular array of size $n$ holding at most $n - 1$ elements with `REAR = FRONT = 0`: the queue is **empty** when `REAR == FRONT`, and **full** when advancing `REAR` by 1 meets `FRONT`, i.e. **`FRONT == (REAR + 1) mod n`**. Option (d) prints `REAR = (FRONT+1) mod n` (reversing `FRONT` and `REAR`). Left ungraded due to the reversed variable typo.",
+    "citation": {
+      "label": "Wikipedia · Circular buffer",
+      "url": "https://en.wikipedia.org/wiki/Circular_buffer"
+    }
+  },
+  "sem3_dsa_2023_6_q1_s4": {
+    "text": "Which of the following data structures can be used for parentheses matching?",
+    "options": [
+      "Tree",
+      "Queue",
+      "Stack",
+      "Priority queue"
+    ],
+    "index": 2,
+    "body": "A **stack** (LIFO) naturally matches nested opening and closing parentheses in a single linear pass.",
+    "citation": {
+      "label": "Wikipedia · Stack (abstract data type)",
+      "url": "https://en.wikipedia.org/wiki/Stack_(abstract_data_type)"
+    }
+  },
+  "sem3_dsa_2023_6_q1_s6": {
+    "text": "What will be the postfix expression for the given infix expression: \\( (a+b)*c-d \\)",
+    "options": [
+      "*+abcd",
+      "ab+c*d-",
+      "ab+cd-*",
+      "abc*+d-"
+    ],
+    "index": 1,
+    "body": "Converting $(a + b) \\times c - d$ to postfix: $(a + b) \\to ab+$; multiply by $c \\to ab+c*$; subtract $d \\to$ **`ab+c*d-`**.",
+    "citation": {
+      "label": "Wikipedia · Reverse Polish notation (postfix)",
+      "url": "https://en.wikipedia.org/wiki/Reverse_Polish_notation"
+    }
+  },
+  "sem3_dsa_2023_6_q1_s7": {
+    "text": "What is the outcome of the prefix expression + - * 3 2 / 8 4 1 ?",
+    "options": [
+      "12",
+      "11",
+      "5",
+      "4"
+    ],
+    "index": 2,
+    "body": "Evaluating prefix `+ - * 3 2 / 8 4 1`: `* 3 2 = 6`, `/ 8 4 = 2`, `- 6 2 = 4`, `+ 4 1 =` **`5`**.",
+    "citation": {
+      "label": "Wikipedia · Polish notation (prefix)",
+      "url": "https://en.wikipedia.org/wiki/Polish_notation"
+    }
+  },
+  "sem3_dsa_2023_6_q1_s8": {
+    "text": "Where will the new element be inserted in the linked list implementation of the queue?",
+    "options": [
+      "At the middle position of the linked list",
+      "At the head position of the linked list",
+      "At the tail position of the linked list",
+      "None of the above"
+    ],
+    "index": 2,
+    "body": "In a FIFO queue implemented using a linked list, enqueue inserts a new element **at the tail (rear) position** (and dequeue removes from the head).",
+    "citation": {
+      "label": "Wikipedia · Queue (abstract data type)",
+      "url": "https://en.wikipedia.org/wiki/Queue_(abstract_data_type)"
+    }
+  },
+  "sem3_dsa_2023_6_q1_s9": {
+    "text": "Let us consider a list of numbers (34, 16, 2, 93, 80, 77, 51) and a hash table size of 10. What is the order of elements (from index 0 to size-1) in the hash table?",
+    "options": [
+      "null, null, 77, 16, null, 34, 93, 2, 51, 80",
+      "80, 51, 2, 93, 34, null, 16, 77, null, null",
+      "77, 16, 34, 93, 2, 51, 80",
+      "80, 51, 2, 93, 34, 16, 77"
+    ],
+    "index": 1,
+    "body": "Hashing `(34, 16, 2, 93, 80, 77, 51)` with $h(k) = k \\bmod 10$: `34→4`, `16→6`, `2→2`, `93→3`, `80→0`, `77→7`, `51→1` (no collisions). Reading indices `0..9`: **`80, 51, 2, 93, 34, null, 16, 77, null, null`**.",
+    "citation": {
+      "label": "Wikipedia · Hash table",
+      "url": "https://en.wikipedia.org/wiki/Hash_table"
+    }
+  },
+  "sem3_dsa_2023_6_q1_s10": {
+    "text": "The height of a binary tree is the maximum number of edges in any root to leaf path. The maximum number of nodes in a binary tree of height h is:",
+    "options": [
+      "\\( 2^h-1 \\)",
+      "\\( 2^{h-1}-1 \\)",
+      "\\( 2^{h+1}-1 \\)",
+      "\\( 2^{h+1} \\)"
+    ],
+    "index": 2,
+    "body": "When height $h$ is counted in **edges** (single root has height $h = 0$), the maximum number of nodes in a binary tree is $1 + 2 + 4 + \\dots + 2^h =$ **$2^{h+1} - 1$**.",
+    "citation": {
+      "label": "Wikipedia · Binary tree",
+      "url": "https://en.wikipedia.org/wiki/Binary_tree"
+    }
+  },
+  "sem3_dsa_2020_8_q1_s1": {
+    "text": "Which of the following is time complexity of the given code?<br/> \\( int\\ a=0; \\)<br/> \\( for(i=0; i&lt; N; i++) \\{ \\)<br/> \\( \\quad for(j=N; j&gt;i; j--) \\{ \\)<br/> \\( \\quad \\quad a = a + i + j; \\)<br/> \\( \\quad \\} \\)<br/> \\( \\} \\)",
+    "options": [
+      "\\( O(N) \\)",
+      "\\( O(N * \\log(N)) \\)",
+      "\\( O(N * \\sqrt{N}) \\)",
+      "\\( O(N * N) \\)"
+    ],
+    "index": 3,
+    "body": "The inner loop executes $N + (N-1) + \\dots + 1 = \\frac{N(N+1)}{2}$ times, giving time complexity **$O(N^2)$** (`O(N * N)`).",
+    "citation": {
+      "label": "Wikipedia · Time complexity",
+      "url": "https://en.wikipedia.org/wiki/Time_complexity"
+    }
+  },
+  "sem3_dsa_2020_8_q1_s2": {
+    "text": "Which of the following is time complexity of the given code?<br/> \\( int\\ i,\\ j,\\ k=0; \\)<br/> \\( for(i=n/2; i&lt;=n; i++) \\{ \\)<br/> \\( \\quad for(j=2; j&lt;=n; j=j*2) \\{ \\)<br/> \\( \\quad \\quad k = k + n/2; \\)<br/> \\( \\quad \\} \\)<br/> \\( \\} \\)",
+    "options": [
+      "\\( O(N) \\)",
+      "\\( O(N * \\log(N)) \\)",
+      "\\( O(N * \\sqrt{N}) \\)",
+      "\\( O(N * N) \\)"
+    ],
+    "index": 1,
+    "body": "The outer loop runs $\\approx n/2$ times ($O(n)$) and the inner loop doubles `j` each iteration ($O(\\log n)$). Total time complexity is **$O(n \\log n)$**.",
+    "citation": {
+      "label": "Wikipedia · Time complexity",
+      "url": "https://en.wikipedia.org/wiki/Time_complexity"
+    }
+  },
+  "sem3_dsa_2020_8_q1_s3": {
+    "text": "Which of the following cases does not exist in complexity theory?",
+    "options": [
+      "Best case",
+      "Worst case",
+      "Average case",
+      "Null case"
+    ],
+    "index": 3,
+    "body": "Asymptotic complexity analyzes **best**, **worst**, and **average** cases. **Null case** does not exist.",
+    "citation": {
+      "label": "Wikipedia · Big O notation",
+      "url": "https://en.wikipedia.org/wiki/Big_O_notation"
+    }
+  },
+  "sem3_dsa_2020_8_q1_s4": {
+    "text": "The operation of processing each element in the list is known as",
+    "options": [
+      "sorting",
+      "merging",
+      "inserting",
+      "traversal"
+    ],
+    "index": 3,
+    "body": "Visiting and processing every element in a list/data structure is called **traversal**.",
+    "citation": {
+      "label": "Wikipedia · Graph traversal",
+      "url": "https://en.wikipedia.org/wiki/Graph_traversal"
+    }
+  },
+  "sem3_dsa_2020_8_q1_s5": {
+    "text": "Arrays are best data structures",
+    "options": [
+      "for relatively permanent collections of data",
+      "for the size of the structure and the data in the structure are constantly changing",
+      "Both (i) and (ii)",
+      "None of the above"
+    ],
+    "index": 0,
+    "body": "Because arrays have fixed contiguous size (expensive resizing/insertion in the middle), they are best suited **for relatively permanent collections of data**.",
+    "citation": {
+      "label": "Wikipedia · Array (data structure)",
+      "url": "https://en.wikipedia.org/wiki/Array_(data_structure)"
+    }
+  },
+  "sem3_dsa_2020_8_q1_s6": {
+    "text": "Each array declaration needs not give, implicitly or explicitly the information about",
+    "options": [
+      "the name of array",
+      "the data type of array",
+      "the first data from the set to be stored",
+      "the index set of the array"
+    ],
+    "index": 2,
+    "body": "An array declaration specifies its name, data type, and index bounds/size — it does **not** need to specify **the first data value** to be stored.",
+    "citation": {
+      "label": "Wikipedia · Array (data structure)",
+      "url": "https://en.wikipedia.org/wiki/Array_(data_structure)"
+    }
+  },
+  "sem3_dsa_2020_8_q1_s9": {
+    "text": "Which of the following is non-linear data structure?",
+    "options": [
+      "Stack",
+      "Linked list",
+      "String",
+      "Tree"
+    ],
+    "index": 3,
+    "body": "Stacks, linked lists, and strings are linear data structures. A **tree** is hierarchical and therefore **non-linear**.",
+    "citation": {
+      "label": "Wikipedia · Tree (data structure)",
+      "url": "https://en.wikipedia.org/wiki/Tree_(data_structure)"
+    }
+  },
+  "sem3_dsa_2020_8_q1_s10": {
+    "text": "Which is the correct output for the following sequence of operations? push(5), push(8), pop, push(2), push(5), pop, pop, pop, push(1), pop",
+    "options": [
+      "85251",
+      "85521",
+      "82551",
+      "81255"
+    ],
+    "index": 0,
+    "body": "Trace stack (LIFO): `push(5)→[5]`, `push(8)→[5,8]`, `pop→8`, `push(2)→[5,2]`, `push(5)→[5,2,5]`, `pop→5`, `pop→2`, `pop→5`, `push(1)→[1]`, `pop→1`. Popped output: **`85251`**.",
+    "citation": {
+      "label": "Wikipedia · Stack (abstract data type)",
+      "url": "https://en.wikipedia.org/wiki/Stack_(abstract_data_type)"
+    }
+  },
+  "sem3_dsa_2020_9_q1_s1": {
+    "text": "If the number of records to be sorted is small, then ______ sorting can be efficient.",
+    "options": [
+      "merge",
+      "heap",
+      "selection",
+      "bubble"
+    ],
+    "index": 2,
+    "body": "Among the printed choices (`merge`, `heap`, `selection`, `bubble`), **`selection` sort** has minimal swaps and very low overhead for small arrays (insertion sort is even better in practice, though not listed).",
+    "citation": {
+      "label": "Wikipedia · Selection sort",
+      "url": "https://en.wikipedia.org/wiki/Selection_sort"
+    }
+  },
+  "sem3_dsa_2020_9_q1_s4": {
+    "text": "Which of the following is a hash function?",
+    "options": [
+      "A function has allocated memory to keys",
+      "A function that computes the location of the key in the array",
+      "A function that creates an array",
+      "A function that computes the location of the values in the array"
+    ],
+    "index": 1,
+    "body": "A **hash function** maps a key to an array index (bucket location): **a function that computes the location of the key in the array**.",
+    "citation": {
+      "label": "Wikipedia · Hash table",
+      "url": "https://en.wikipedia.org/wiki/Hash_table"
+    }
+  },
+  "sem3_dsa_2020_9_q1_s5": {
+    "text": "In simple hashing, what is the search complexity?",
+    "options": [
+      "\\( O(n) \\)",
+      "\\( O(\\log n) \\)",
+      "\\( O(n\\log n) \\)",
+      "\\( O(1) \\)"
+    ],
+    "index": 3,
+    "body": "In hashing, average/expected search time with a good hash function and bounded load factor is **$O(1)$** constant time.",
+    "citation": {
+      "label": "Wikipedia · Hash table",
+      "url": "https://en.wikipedia.org/wiki/Hash_table"
+    }
+  },
+  "sem3_dsa_2020_9_q1_s6": {
+    "text": "In simple chaining, what data structure is appropriate?",
+    "options": [
+      "Singly linked list",
+      "Doubly linked list",
+      "Circular linked list",
+      "Binary tree"
+    ],
+    "index": 0,
+    "body": "In separate chaining, each hash table bucket typically stores colliding entries in a **singly linked list** (minimal memory overhead per node).",
+    "citation": {
+      "label": "Wikipedia · Hash table",
+      "url": "https://en.wikipedia.org/wiki/Hash_table"
+    }
+  },
+  "sem3_dsa_2020_9_q1_s7": {
+    "text": "Which is not true about insertion sort?",
+    "options": [
+      "Exhibits the worst case performance when the initial array is sorted in reverse order",
+      "Worst case and average case performance is \\( O(n^2) \\)",
+      "Can be compared to the way a card player arranges his card from a card deck",
+      "None of the above"
+    ],
+    "index": 3,
+    "body": "All three statements about **insertion sort** are true (worst case on reverse-sorted input, $O(n^2)$ average/worst time, analogous to sorting playing cards). Hence **None of the above**.",
+    "citation": {
+      "label": "Wikipedia · Insertion sort",
+      "url": "https://en.wikipedia.org/wiki/Insertion_sort"
+    }
+  },
+  "sem3_dsa_2020_9_q1_s8": {
+    "text": "Which of the below mentioned sorting algorithms is not stable?",
+    "options": [
+      "Selection sort",
+      "Bubble sort",
+      "Merge sort",
+      "Insertion sort"
+    ],
+    "index": 0,
+    "body": "Standard **selection sort** swaps non-adjacent elements and is **not stable**. Bubble, merge, and insertion sort are stable.",
+    "citation": {
+      "label": "Wikipedia · Selection sort",
+      "url": "https://en.wikipedia.org/wiki/Selection_sort"
+    }
+  },
+  "sem3_dsa_2020_9_q1_s9": {
+    "text": "A pivot element to partition unsorted list is used in",
+    "options": [
+      "merge sort",
+      "bubble sort",
+      "selection sort",
+      "insertion sort"
+    ],
+    "body": "A **pivot element** is used to partition an unsorted list in **Quicksort**, which is missing from the printed options (`merge sort`, `bubble sort`, `selection sort`, `insertion sort`). Left ungraded.",
+    "citation": {
+      "label": "Wikipedia · Quicksort",
+      "url": "https://en.wikipedia.org/wiki/Quicksort"
+    }
+  },
+  "sem3_dsa_2020_9_q1_s10": {
+    "text": "Which one of the following is divide and conquer approach?",
+    "options": [
+      "Insertion sort",
+      "Merge sort",
+      "Shell sort",
+      "Heapsort"
+    ],
+    "index": 1,
+    "body": "**Merge sort** recursively divides the array in half, sorts each half, and merges them — the textbook **divide-and-conquer** sorting algorithm.",
+    "citation": {
+      "label": "Wikipedia · Merge sort",
+      "url": "https://en.wikipedia.org/wiki/Merge_sort"
+    }
+  },
+  "sem3_dsa_2019_10_q1_s1": {
+    "text": "Which of the following points is/are true about linked list data structure when it is compared with array?",
+    "options": [
+      "Arrays have better cache locality that can make them better in terms of performance.",
+      "It is easy to insert and delete elements in linked list.",
+      "The size of array has to be pre-decided, linked lists can change their size any time.",
+      "All of the above"
+    ],
+    "index": 3,
+    "body": "Arrays have better cache locality, linked lists allow easy insertion/deletion, and linked lists grow dynamically without fixed pre-allocated size; hence **All of the above**.",
+    "citation": {
+      "label": "Wikipedia · Linked list",
+      "url": "https://en.wikipedia.org/wiki/Linked_list"
+    }
+  },
+  "sem3_dsa_2019_10_q1_s2": {
+    "text": "What is the functionality of the following code?<br/> \\( public\\ void\\ function(Node\\ node)\\ \\{ \\)<br/> \\( \\quad if(size==0)\\ head=node; \\)<br/> \\( \\quad else\\ \\{ \\)<br/> \\( \\quad \\quad Node\\ temp,\\ cur; \\)<br/> \\( \\quad \\quad for(cur=head; (temp=cur.getNext())! \\) \\(=null; cur=temp); \\)<br/> \\( \\quad \\quad cur.setNext(node); \\)<br/> \\( \\quad \\} \\)<br/> \\( \\quad size++; \\)<br/> \\( \\} \\)",
+    "options": [
+      "Inserting a node at the beginning of the list",
+      "Deleting a node at the beginning of the list",
+      "Inserting a node at the end of the list",
+      "Deleting a node at the end of the list"
+    ],
+    "index": 2,
+    "body": "The loop walks `cur` from `head` until `cur.getNext() == null` (the last node), then links `cur.setNext(node)` and increments `size` — **inserting a node at the end of the list**.",
+    "citation": {
+      "label": "Wikipedia · Linked list",
+      "url": "https://en.wikipedia.org/wiki/Linked_list"
+    }
+  },
+  "sem3_dsa_2019_10_q1_s3": {
+    "text": "What is the space complexity for deleting a linked list?",
+    "options": [
+      "\\( O(1) \\)",
+      "\\( O(n) \\)",
+      "Either \\( O(1) \\) or \\( O(n) \\)",
+      "\\( O(\\log n) \\)"
+    ],
+    "index": 0,
+    "body": "Deleting a linked list iteratively requires only a constant number of temporary pointers (`cur`, `next`), giving **$O(1)$ auxiliary space complexity**.",
+    "citation": {
+      "label": "Wikipedia · Linked list",
+      "url": "https://en.wikipedia.org/wiki/Linked_list"
+    }
+  },
+  "sem3_dsa_2019_10_q1_s4": {
+    "text": "The situation when in a linked list START=NULL is",
+    "options": [
+      "underflow",
+      "overflow",
+      "housefull",
+      "saturated"
+    ],
+    "index": 0,
+    "body": "When `START == NULL`, the linked list is empty; attempting to delete from it is an **underflow** condition.",
+    "citation": {
+      "label": "Wikipedia · Linked list",
+      "url": "https://en.wikipedia.org/wiki/Linked_list"
+    }
+  },
+  "sem3_dsa_2019_10_q1_s5": {
+    "text": "What would be the asymptotic time complexity to add a node at the end of singly linked list, if the pointer is initially pointing to the head of the list?",
+    "options": [
+      "\\( O(1) \\)",
+      "\\( O(n) \\)",
+      "\\( \\Theta(n) \\)",
+      "\\( \\Theta(1) \\)"
+    ],
+    "index": 2,
+    "body": "Without a tail pointer, adding a node at the end requires traversing all $n$ nodes from `head` every time — **$\\Theta(n)$** (tight bound; `$O(n)$` is also true as an upper bound, so note both in review).",
+    "citation": {
+      "label": "Wikipedia · Linked list",
+      "url": "https://en.wikipedia.org/wiki/Linked_list"
+    }
+  },
+  "sem3_dsa_2019_10_q1_s6": {
+    "text": "What kind of linked list is best to answer question like \"What is the item at position n\"?",
+    "options": [
+      "Singly linked list",
+      "Doubly linked list",
+      "Circular linked list",
+      "Array implementation of linked list"
+    ],
+    "index": 3,
+    "body": "Accessing the $n$-th item directly in $O(1)$ time requires random indexing, which is supported by an **array implementation** (standard linked lists require $O(n)$ traversal).",
+    "citation": {
+      "label": "Wikipedia · Array (data structure)",
+      "url": "https://en.wikipedia.org/wiki/Array_(data_structure)"
+    }
+  },
+  "sem3_dsa_2019_10_q1_s7": {
+    "text": "A variation of linked list is circular linked list, in which the last node in the list points to first node of the list. One problem with this type of list is",
+    "options": [
+      "it wastes memory space since the pointer head already points to the first node and thus the list node does not need to point to the first node",
+      "it is not possible to add a node at the end of the list",
+      "it is difficult to traverse the list as the pointer of the last node is now not NULL",
+      "All of the above"
+    ],
+    "index": 2,
+    "body": "In a circular linked list, no node has a `NULL` next pointer, so traversal must check back against `head` (instead of `!= NULL`) — **option (c)** is the classic textbook drawback.",
+    "citation": {
+      "label": "Wikipedia · Linked list",
+      "url": "https://en.wikipedia.org/wiki/Linked_list"
+    }
+  },
+  "sem3_dsa_2019_10_q1_s8": {
+    "text": "Each node in a linked list must contain at least",
+    "options": [
+      "three fields",
+      "two fields",
+      "four fields",
+      "five fields"
+    ],
+    "index": 1,
+    "body": "Every node in a singly linked list must contain at least **two fields**: a **data** field and a **next pointer/link** field.",
+    "citation": {
+      "label": "Wikipedia · Linked list",
+      "url": "https://en.wikipedia.org/wiki/Linked_list"
+    }
+  },
+  "sem3_dsa_2019_10_q1_s9": {
+    "text": "A linear list in which the last node points to the first node is",
+    "options": [
+      "singly linked list",
+      "circular linked list",
+      "doubly linked list",
+      "None of the above"
+    ],
+    "index": 1,
+    "body": "A linear linked list whose last node points back to the first node is a **circular linked list**.",
+    "citation": {
+      "label": "Wikipedia · Linked list",
+      "url": "https://en.wikipedia.org/wiki/Linked_list"
+    }
+  },
+  "sem3_dsa_2019_10_q1_s10": {
+    "text": "In a linked list, insertion can be done at",
+    "options": [
+      "beginning",
+      "end",
+      "middle",
+      "All of the above"
+    ],
+    "index": 3,
+    "body": "In a linked list, insertion can be performed at the **beginning**, **end**, or **middle**; hence **All of the above**.",
+    "citation": {
+      "label": "Wikipedia · Linked list",
+      "url": "https://en.wikipedia.org/wiki/Linked_list"
+    }
+  },
+  "sem2_dsa_2025_105302_q1_s1": {
+    "text": "What is the time complexity of deleting a linked list?",
+    "options": [
+      "O(1)",
+      "O(n)",
+      "O(log n)",
+      "O(n2)"
+    ],
+    "index": 1,
+    "body": "Deleting an entire linked list requires visiting and freeing each of the $n$ nodes once — time complexity **$O(n)$**.",
+    "citation": {
+      "label": "Wikipedia · Linked list",
+      "url": "https://en.wikipedia.org/wiki/Linked_list"
+    }
+  },
+  "sem2_dsa_2025_105302_q1_s2": {
+    "text": "Let T be a binary search tree with 15 nodes. The minimum and maximum possible heights of T are",
+    "options": [
+      "4 and 15 respectively",
+      "3 and 14 respectively",
+      "4 and 14 respectively",
+      "3 and 15 respectively"
+    ],
+    "index": 1,
+    "body": "Measuring height in **edges**: for $n = 15$ nodes, minimum height is $\\lfloor \\log_2(15) \\rfloor = \\mathbf{3}$ (perfect 4-level tree), and maximum height (skewed tree) is $n - 1 = \\mathbf{14}$. Hence **`3 and 14 respectively`**.",
+    "citation": {
+      "label": "Wikipedia · Binary search tree",
+      "url": "https://en.wikipedia.org/wiki/Binary_search_tree"
+    }
+  },
+  "sem2_dsa_2025_105302_q1_s3": {
+    "text": "Which sorting algorithm is stable and works efficiently for small or nearly sorted datasets?",
+    "options": [
+      "Quick Sort",
+      "Heap Sort",
+      "Insertion Sort",
+      "Selection Sort"
+    ],
+    "index": 2,
+    "body": "**Insertion sort** is **stable**, in-place, and runs in $O(n)$ on nearly sorted inputs — ideal for small or nearly sorted datasets.",
+    "citation": {
+      "label": "Wikipedia · Insertion sort",
+      "url": "https://en.wikipedia.org/wiki/Insertion_sort"
+    }
+  },
+  "sem2_dsa_2025_105302_q1_s4": {
+    "text": "In a BST, deletion of a node with two children uses",
+    "options": [
+      "Random node",
+      "Inorder successor",
+      "Any one of leaf nodes",
+      "Root node"
+    ],
+    "index": 1,
+    "body": "When deleting a BST node with two children, it is replaced by its **inorder successor** (smallest node in the right subtree) or inorder predecessor to preserve the BST property.",
+    "citation": {
+      "label": "Wikipedia · Binary search tree",
+      "url": "https://en.wikipedia.org/wiki/Binary_search_tree"
+    }
+  },
+  "sem2_dsa_2025_105302_q1_s5": {
+    "text": "In a doubly linked list, what is the minimum pointer updates required to delete a node (not head/tail)",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "index": 1,
+    "body": "Deleting a non-head, non-tail node `x` in a doubly linked list requires **2 pointer updates**: `x->prev->next = x->next` and `x->next->prev = x->prev`.",
+    "citation": {
+      "label": "Wikipedia · Doubly linked list",
+      "url": "https://en.wikipedia.org/wiki/Doubly_linked_list"
+    }
+  },
+  "sem2_dsa_2025_105302_q1_s6": {
+    "text": "Which of the following pairs of traversals is not sufficient to build a binary tree from the given traversals?",
+    "options": [
+      "Preorder and Inorder",
+      "Inorder and Postorder",
+      "Preorder and Postorder",
+      "None of the above"
+    ],
+    "index": 2,
+    "body": "**Preorder and Postorder** traversals alone cannot uniquely reconstruct a general binary tree (an **inorder** traversal is required).",
+    "citation": {
+      "label": "Wikipedia · Binary tree",
+      "url": "https://en.wikipedia.org/wiki/Binary_tree"
+    }
+  },
+  "sem2_dsa_2025_105302_q1_s7": {
+    "text": "The number of edges in a complete graph with 'n' vertices is?",
+    "options": [
+      "n(n+1)",
+      "n^(2)",
+      "n(n − 1)/2",
+      "2n − 1"
+    ],
+    "index": 2,
+    "body": "A simple complete graph $K_n$ connects every pair of distinct vertices, giving $\\binom{n}{2} =$ **`n(n − 1)/2`** edges.",
+    "citation": {
+      "label": "Wikipedia · Complete graph",
+      "url": "https://en.wikipedia.org/wiki/Complete_graph"
+    }
+  },
+  "sem2_dsa_2025_105302_q1_s8": {
+    "text": "Consider a B+-tree in which the maximum number of keys in a node is 5. What is the minimum number of keys in any non-root node?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "body": "For a B$^+$-tree with max $5$ keys per node (order $m = 6$ pointers), the minimum number of keys in a non-root **internal node** is $\\lceil 6/2 \\rceil - 1 = 2$, while in a non-root **leaf node** it is $\\lceil 5/2 \\rceil = 3$ (or $\\lfloor 5/2 \\rfloor = 2$). Because the stem does not specify internal vs. leaf node, this item is left ungraded.",
+    "citation": {
+      "label": "Wikipedia · B+ tree",
+      "url": "https://en.wikipedia.org/wiki/B%2B_tree"
+    }
+  },
+  "sem2_dsa_2025_105302_q1_s9": {
+    "text": "Given a hash table T with 25 slots that stores 2000 elements, the load factor α for T is",
+    "options": [
+      "80",
+      "0125",
+      "8000",
+      "25"
+    ],
+    "index": 0,
+    "body": "Load factor is $\\alpha = \\frac{n}{m} = \\frac{2000}{25} = \\mathbf{80}$.",
+    "citation": {
+      "label": "Wikipedia · Hash table",
+      "url": "https://en.wikipedia.org/wiki/Hash_table"
+    }
+  },
+  "sem2_dsa_2025_105302_q1_s10": {
+    "text": "Binary search",
+    "options": [
+      "is divide and conquer method",
+      "can be implemented using recursive function",
+      "is better than linear search in worst case",
+      "all of these"
+    ],
+    "index": 3,
+    "body": "Binary search uses divide and conquer, can be implemented recursively, and beats linear search in the worst case ($O(\\log n)$ vs. $O(n)$); hence **all of these**.",
+    "citation": {
+      "label": "Wikipedia · Binary search",
+      "url": "https://en.wikipedia.org/wiki/Binary_search"
+    }
+  },
+  "sem2_dsa_2024_100304_q1_s1": {
+    "text": "Which of the following is not a linear data structure?",
+    "options": [
+      "Stack",
+      "Array",
+      "Queue",
+      "Tree"
+    ],
+    "index": 3,
+    "body": "Stack, array, and queue are linear data structures. A **tree** is non-linear.",
+    "citation": {
+      "label": "Wikipedia · Tree (data structure)",
+      "url": "https://en.wikipedia.org/wiki/Tree_(data_structure)"
+    }
+  },
+  "sem2_dsa_2024_100304_q1_s2": {
+    "text": "Which asymptotic notation gives the best case complexity?",
+    "options": [
+      "Big Theta",
+      "Big Omega",
+      "Big O",
+      "Little o"
+    ],
+    "index": 1,
+    "body": "Among the printed choices, **Big Omega ($\\Omega$)** denotes a lower bound (commonly used to express best-case time complexity in exams).",
+    "citation": {
+      "label": "Wikipedia · Big O notation",
+      "url": "https://en.wikipedia.org/wiki/Big_O_notation"
+    }
+  },
+  "sem2_dsa_2024_100304_q1_s3": {
+    "text": "In stack, which operation is not allowed directly?",
+    "options": [
+      "Push",
+      "Peek",
+      "Pop",
+      "Deletion from bottom"
+    ],
+    "index": 3,
+    "body": "A stack only allows insertion (`push`), removal (`pop`), and inspection (`peek`) at the top — **deletion from bottom** is not directly allowed.",
+    "citation": {
+      "label": "Wikipedia · Stack (abstract data type)",
+      "url": "https://en.wikipedia.org/wiki/Stack_(abstract_data_type)"
+    }
+  },
+  "sem2_dsa_2024_100304_q1_s4": {
+    "text": "Which data structure is used in recursive function calls?",
+    "options": [
+      "Queue",
+      "Linked List",
+      "Stack",
+      "Array"
+    ],
+    "index": 2,
+    "body": "The runtime **call stack** stores activation records (return addresses, parameters, local variables) for recursive function calls.",
+    "citation": {
+      "label": "Wikipedia · Stack (abstract data type)",
+      "url": "https://en.wikipedia.org/wiki/Stack_(abstract_data_type)"
+    }
+  },
+  "sem2_dsa_2024_100304_q1_s5": {
+    "text": "Which queue allows insertion and deletion at both ends?",
+    "options": [
+      "Circular queue",
+      "Deque",
+      "Simple queue",
+      "Priority queue"
+    ],
+    "index": 1,
+    "body": "A **deque** (double-ended queue) supports insertion and deletion at **both** the front and rear ends.",
+    "citation": {
+      "label": "Wikipedia · Double-ended queue",
+      "url": "https://en.wikipedia.org/wiki/Double-ended_queue"
+    }
+  },
+  "sem2_dsa_2024_100304_q1_s6": {
+    "text": "Which of the following expression is in postfix form?",
+    "options": [
+      "A + B",
+      "A B C * +",
+      "A + B * C",
+      "(A + B) * C"
+    ],
+    "index": 1,
+    "body": "In **`A B C * +`**, operators follow their operands (Reverse Polish / **postfix** notation), equivalent to $A + (B \\times C)$.",
+    "citation": {
+      "label": "Wikipedia · Reverse Polish notation (postfix)",
+      "url": "https://en.wikipedia.org/wiki/Reverse_Polish_notation"
+    }
+  },
+  "sem2_dsa_2024_100304_q1_s7": {
+    "text": "Which of the following has both forward and backward traversal?",
+    "options": [
+      "Singly Linked List",
+      "Doubly Linked List",
+      "Circular Queue",
+      "Simple Queue"
+    ],
+    "index": 1,
+    "body": "Each node in a **doubly linked list** stores both `prev` and `next` pointers, enabling both **forward and backward traversal**.",
+    "citation": {
+      "label": "Wikipedia · Doubly linked list",
+      "url": "https://en.wikipedia.org/wiki/Doubly_linked_list"
+    }
+  },
+  "sem2_dsa_2024_100304_q1_s8": {
+    "text": "Which of the following trees is height-balanced?",
+    "options": [
+      "Binary Tree",
+      "AVL Tree",
+      "B-Tree",
+      "Threaded Tree"
+    ],
+    "index": 1,
+    "body": "An **AVL tree** is a self-balancing binary search tree maintaining a balance factor in $\\{-1, 0, +1\\}$ (strictly height-balanced).",
+    "citation": {
+      "label": "Wikipedia · AVL tree",
+      "url": "https://en.wikipedia.org/wiki/AVL_tree"
+    }
+  },
+  "sem2_dsa_2024_100304_q1_s9": {
+    "text": "What is the time complexity for insertion at the beginning of a singly linked list?",
+    "options": [
+      "O(1)",
+      "O(n)",
+      "O(log n)",
+      "O(n log n)"
+    ],
+    "index": 0,
+    "body": "Inserting at the head of a singly linked list only allocates a node and updates `head` — constant time **$O(1)$**.",
+    "citation": {
+      "label": "Wikipedia · Linked list",
+      "url": "https://en.wikipedia.org/wiki/Linked_list"
+    }
+  },
+  "sem2_dsa_2024_100304_q1_s10": {
+    "text": "Which of the following uses divide and conquer strategy?",
+    "options": [
+      "Insertion Sort",
+      "Merge Sort",
+      "Bubble Sort",
+      "Linear Search"
+    ],
+    "index": 1,
+    "body": "**Merge sort** uses the **divide-and-conquer** strategy to sort in $O(n \\log n)$ time.",
+    "citation": {
+      "label": "Wikipedia · Merge sort",
+      "url": "https://en.wikipedia.org/wiki/Merge_sort"
+    }
   }
 }
