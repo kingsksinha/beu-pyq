@@ -34414,5 +34414,1799 @@
       "url": "https://en.wikipedia.org/wiki/Waterlogging_(agriculture)"
     },
     "index": 2
+  },
+  "sem2_em_2024_100310_q1_s1": {
+    "text": "Which of the following is a second-order tensor?",
+    "options": [
+      "Scalar",
+      "Stress tensor",
+      "Vector",
+      "Displacement"
+    ],
+    "body": "The Cauchy stress tensor has 9 components transforming with two indices, making it a second-order tensor. Scalars are order 0 and vectors/displacements are order 1.",
+    "citation": {
+      "label": "Wikipedia — Cauchy stress tensor",
+      "url": "https://en.wikipedia.org/wiki/Cauchy_stress_tensor"
+    },
+    "index": 1
+  },
+  "sem2_em_2024_100310_q1_s2": {
+    "text": "The principal axes of a tensor correspond to:",
+    "options": [
+      "Directions of zero stress",
+      "Eigenvectors of the tensor",
+      "Directions where the tensor is anti-symmetric",
+      "Directions perpendicular to force"
+    ],
+    "body": "For a symmetric second-order tensor (such as stress or inertia), the principal axes lie along the mutually orthogonal eigenvectors of the tensor.",
+    "citation": {
+      "label": "Wikipedia — Cauchy stress tensor",
+      "url": "https://en.wikipedia.org/wiki/Cauchy_stress_tensor"
+    },
+    "index": 1
+  },
+  "sem2_em_2024_100310_q1_s3": {
+    "text": "In a simply supported beam with a central point load, the maximum bending moment occurs",
+    "options": [
+      "At the supports",
+      "At the point of load application",
+      "At the mid-span",
+      "At quarter-span"
+    ],
+    "body": "Ungraded because two options identify the exact same location: for a central point load on a simply supported beam, the maximum bending moment occurs at the mid-span, which is also the point of load application.",
+    "citation": {
+      "label": "Wikipedia — Bending moment",
+      "url": "https://en.wikipedia.org/wiki/Bending_moment"
+    }
+  },
+  "sem2_em_2024_100310_q1_s4": {
+    "text": "In a cantilever beam with a point load at the free end, the maximum bending moment occurs at",
+    "options": [
+      "Free end",
+      "Mid-point",
+      "Fixed end",
+      "Quarter-span"
+    ],
+    "body": "For a cantilever beam with a point load \\(P\\) at the free end, bending moment increases linearly from 0 at the free end to its maximum \\(PL\\) at the fixed end.",
+    "citation": {
+      "label": "Wikipedia — Bending moment",
+      "url": "https://en.wikipedia.org/wiki/Bending_moment"
+    },
+    "index": 2
+  },
+  "sem2_em_2024_100310_q1_s5": {
+    "text": "In a shear force diagram (SFD), a sudden jump indicates",
+    "options": [
+      "A uniformly distributed load",
+      "A uniformly varying load",
+      "A point load",
+      "No loading"
+    ],
+    "body": "A concentrated point load produces a sudden vertical jump (discontinuity) in the shear force diagram equal in magnitude to the load.",
+    "citation": {
+      "label": "Wikipedia — Shear and moment diagram",
+      "url": "https://en.wikipedia.org/wiki/Shear_and_moment_diagram"
+    },
+    "index": 2
+  },
+  "sem2_em_2024_100310_q1_s6": {
+    "text": "The unit of the modulus of rigidity G in SI system is",
+    "options": [
+      "Pascal (Pa)",
+      "Meter (m)",
+      "Newton (N)",
+      "Joule (J)"
+    ],
+    "body": "Modulus of rigidity (shear modulus \\(G\\)) is the ratio of shear stress to shear strain, so its SI unit is the Pascal (Pa = N/m²).",
+    "citation": {
+      "label": "Wikipedia — Shear modulus",
+      "url": "https://en.wikipedia.org/wiki/Shear_modulus"
+    },
+    "index": 0
+  },
+  "sem2_em_2024_100310_q1_s7": {
+    "text": "In a solid circular shaft under torsion, where does the maximum shear stress occur?",
+    "options": [
+      "At the center",
+      "At the axis",
+      "At the outer surface",
+      "Uniformly throughout"
+    ],
+    "body": "In a solid circular shaft under torsion, shear stress varies linearly with radius (\\(\\tau = Tr/J\\)), reaching its maximum at the outer surface.",
+    "citation": {
+      "label": "Wikipedia — Torsion (mechanics)",
+      "url": "https://en.wikipedia.org/wiki/Torsion_(mechanics)"
+    },
+    "index": 2
+  },
+  "sem2_em_2024_100310_q1_s8": {
+    "text": "Which property is considered when designing a shaft based on strength?",
+    "options": [
+      "Torsional rigidity",
+      "Lateral rigidity",
+      "Yield strength",
+      "Flexibility"
+    ],
+    "body": "Strength-based shaft design limits the maximum induced stress relative to the material's yield (or allowable) strength; torsional rigidity governs stiffness-based design.",
+    "citation": {
+      "label": "Wikipedia — Yield (engineering)",
+      "url": "https://en.wikipedia.org/wiki/Yield_(engineering)"
+    },
+    "index": 2
+  },
+  "sem2_em_2024_100310_q1_s9": {
+    "text": "The force of friction always acts",
+    "options": [
+      "In the direction of motion",
+      "Perpendicular to the surface",
+      "Opposite to the direction of motion or tendency of motion",
+      "Along the normal to the surface"
+    ],
+    "body": "Dry friction always acts tangent to the contact surface, opposing the actual motion or impending tendency of relative motion.",
+    "citation": {
+      "label": "Wikipedia — Friction",
+      "url": "https://en.wikipedia.org/wiki/Friction"
+    },
+    "index": 2
+  },
+  "sem2_em_2024_100310_q1_s10": {
+    "text": "Angle of repose is the angle at which",
+    "options": [
+      "The body starts rotating",
+      "A body just begins to slide down an inclined plane",
+      "The friction becomes zero",
+      "Normal force equals weight"
+    ],
+    "body": "The angle of repose is the maximum inclination of a rough plane at which a body placed on it just begins to slide down under its own weight (\\(\\tan\\alpha = \\mu_s\\)).",
+    "citation": {
+      "label": "Wikipedia — Angle of repose",
+      "url": "https://en.wikipedia.org/wiki/Angle_of_repose"
+    },
+    "index": 1
+  },
+  "sem3_em_2020_25_q1_s1": {
+    "text": "The coefficient of friction depends upon",
+    "options": [
+      "area of contact only",
+      "nature of surface only",
+      "Both (i) and (ii)",
+      "None of the above"
+    ],
+    "body": "In Amontons–Coulomb friction, the coefficient of friction depends on the nature/roughness of the contacting surfaces, not on the apparent area of contact.",
+    "citation": {
+      "label": "Wikipedia — Friction",
+      "url": "https://en.wikipedia.org/wiki/Friction"
+    },
+    "index": 1
+  },
+  "sem3_em_2020_25_q1_s2": {
+    "text": "Which of the following is a vector quantity?",
+    "options": [
+      "Energy",
+      "Mass",
+      "Momentum",
+      "Angle"
+    ],
+    "body": "Momentum (\\(\\mathbf{p} = m\\mathbf{v}\\)) has both magnitude and direction, making it a vector quantity.",
+    "citation": {
+      "label": "Wikipedia — Vector",
+      "url": "https://en.wikipedia.org/wiki/Vector_(mathematics_and_physics)"
+    },
+    "index": 2
+  },
+  "sem3_em_2020_25_q1_s3": {
+    "text": "Moment of inertia of a hollow rectangular section as shown in the figure below about X-X axis is",
+    "options": [
+      "\\( (DB^3/12) - (db^3/12) \\)",
+      "\\( (BD^3/12) - (bd^3/12) \\)",
+      "\\( (BD^3/36) - (bd^3/36) \\)",
+      "\\( (DB^3/36) - (db^3/36) \\)"
+    ],
+    "body": "By standard convention (width \\(B, b\\) parallel to X-X and depth \\(D, d\\) perpendicular to X-X), the second moment of area of a hollow rectangle about X-X is \\(\\frac{BD^3}{12} - \\frac{bd^3}{12}\\).",
+    "citation": {
+      "label": "Wikipedia — Second moment of area",
+      "url": "https://en.wikipedia.org/wiki/Second_moment_of_area"
+    },
+    "index": 1
+  },
+  "sem3_em_2020_25_q1_s4": {
+    "text": "The moment of a force",
+    "options": [
+      "is the turning effect produced by a force on the body on which it acts",
+      "is equal to the product of force acting on the body and the perpendicular distance of a point and the line of action of the force",
+      "is equal to twice the area of the triangle, whose base is the line representing the force and whose vertex is the point, about which the moment is taken",
+      "All of the above"
+    ],
+    "body": "All three statements correctly describe the moment of a force (turning effect, \\(F\\cdot d\\), and Varignon's geometric interpretation as twice the triangle area).",
+    "citation": {
+      "label": "Wikipedia — Torque",
+      "url": "https://en.wikipedia.org/wiki/Torque"
+    },
+    "index": 3
+  },
+  "sem3_em_2020_25_q1_s5": {
+    "text": "A heavy string attached at two ends at same horizontal level and when central dip is very small approaches",
+    "options": [
+      "circular arc",
+      "parabola",
+      "hyperbola",
+      "ellipse"
+    ],
+    "body": "A hanging uniform cable forms a catenary, which closely approximates a parabola when the central sag (dip) is very small compared to the span.",
+    "citation": {
+      "label": "Wikipedia — Catenary",
+      "url": "https://en.wikipedia.org/wiki/Catenary"
+    },
+    "index": 1
+  },
+  "sem3_em_2020_25_q1_s6": {
+    "text": "The centre of gravity, a T-section \\( 100\\text{ mm} \\times 150\\text{ mm} \\times 50\\text{ mm} \\) from its bottom is",
+    "options": [
+      "50 mm",
+      "75 mm",
+      "87.5 mm",
+      "125 mm"
+    ],
+    "body": "Taking a T-section of top flange \\(100 \\times 50\\text{ mm}\\) and vertical web \\(50 \\times 100\\text{ mm}\\) (total height 150 mm): \\(\\bar{y} = \\frac{5000(50) + 5000(125)}{10000} = 87.5\\text{ mm}\\) from the bottom.",
+    "citation": {
+      "label": "Wikipedia — Center of mass",
+      "url": "https://en.wikipedia.org/wiki/Center_of_mass"
+    },
+    "index": 2
+  },
+  "sem3_em_2020_25_q1_s7": {
+    "text": "Kinetic friction is the",
+    "options": [
+      "tangent of angle between normal reaction and the resultant of normal reaction and the limiting friction",
+      "ratio of limiting friction and normal reaction",
+      "friction force acting when the body is just about to move",
+      "friction force acting when the body is in motion"
+    ],
+    "body": "Kinetic (dynamic) friction is the resistive force acting between surfaces that are in relative motion.",
+    "citation": {
+      "label": "Wikipedia — Friction",
+      "url": "https://en.wikipedia.org/wiki/Friction"
+    },
+    "index": 3
+  },
+  "sem3_em_2020_25_q1_s8": {
+    "text": "The mechanical advantage of a lifting machine is the ratio of",
+    "options": [
+      "distance moved by effort to the distance moved by load",
+      "load lifted to the effort applied",
+      "output to the input",
+      "All of the above"
+    ],
+    "body": "Mechanical advantage (MA) is defined as the ratio of load lifted (\\(W\\)) to effort applied (\\(P\\)): \\(\\text{MA} = W/P\\).",
+    "citation": {
+      "label": "Wikipedia — Mechanical advantage",
+      "url": "https://en.wikipedia.org/wiki/Mechanical_advantage"
+    },
+    "index": 1
+  },
+  "sem3_em_2020_25_q1_s9": {
+    "text": "In ideal machines, mechanical advantage is velocity ratio.",
+    "options": [
+      "equal to",
+      "less than",
+      "greater than",
+      "None of the above"
+    ],
+    "body": "For an ideal (frictionless, 100% efficient) machine, \\(\\eta = \\text{MA}/\\text{VR} = 1\\), so mechanical advantage equals velocity ratio.",
+    "citation": {
+      "label": "Wikipedia — Mechanical advantage",
+      "url": "https://en.wikipedia.org/wiki/Mechanical_advantage"
+    },
+    "index": 0
+  },
+  "sem3_em_2020_25_q1_s10": {
+    "text": "Frictional force encountered after commencement of motion is called",
+    "options": [
+      "limiting friction",
+      "kinematic friction",
+      "frictional resistance",
+      "dynamic friction"
+    ],
+    "body": "The frictional force acting after motion begins is called dynamic (or kinetic) friction.",
+    "citation": {
+      "label": "Wikipedia — Friction",
+      "url": "https://en.wikipedia.org/wiki/Friction"
+    },
+    "index": 3
+  },
+  "sem3_em_2020_26_q1_s1": {
+    "text": "The resultant of two forces P and Q acting at an angle \\( \\theta \\) is equal to",
+    "options": [
+      "\\( \\sqrt{(P^2+Q^2+2PQ\\sin\\theta)} \\)",
+      "\\( \\sqrt{(P^2+Q^2+2PQ\\cos\\theta)} \\)",
+      "\\( \\sqrt{(P^2+Q^2-2PQ\\sin\\theta)} \\)",
+      "\\( \\sqrt{(P^2+Q^2-2PQ\\cos\\theta)} \\)"
+    ],
+    "body": "By the parallelogram law of forces, the resultant magnitude is \\(R = \\sqrt{P^2 + Q^2 + 2PQ\\cos\\theta}\\).",
+    "citation": {
+      "label": "Wikipedia — Parallelogram of force",
+      "url": "https://en.wikipedia.org/wiki/Parallelogram_of_force"
+    },
+    "index": 1
+  },
+  "sem3_em_2020_26_q1_s2": {
+    "text": "The moment of a force about any point is geometrically equal to ___ area of the triangle whose base is the line representing the force and vertex is the point about which the moment is taken.",
+    "options": [
+      "half",
+      "same",
+      "twice",
+      "None of the above"
+    ],
+    "body": "Geometrically, the magnitude of the moment \\(F \\cdot d\\) equals twice the area (\\(2 \\times \\frac{1}{2} F d\\)) of the triangle formed by the force vector and the moment centre.",
+    "citation": {
+      "label": "Wikipedia — Torque",
+      "url": "https://en.wikipedia.org/wiki/Torque"
+    },
+    "index": 2
+  },
+  "sem3_em_2020_26_q1_s3": {
+    "text": "A circular hole of radius (r) is cut out from a circular disc of radius (2r) in such a way that the diagonal of the hole is the radius of the disc. The centre of gravity of the section lies at",
+    "options": [
+      "the centre of a disc",
+      "the centre of the hole",
+      "somewhere in the disc",
+      "somewhere in the hole"
+    ],
+    "body": "Removing a circular hole centered at distance \\(r\\) from the disc's centre shifts the CG away from the hole by \\(\\frac{r^2 \\cdot r}{4r^2 - r^2} = \\frac{r}{3}\\), so the CG still lies inside (somewhere in) the disc.",
+    "citation": {
+      "label": "Wikipedia — Center of mass",
+      "url": "https://en.wikipedia.org/wiki/Center_of_mass"
+    },
+    "index": 2
+  },
+  "sem3_em_2020_26_q1_s4": {
+    "text": "The moment of inertia of a triangular section of base (b) and height (h) about an axis passing through its vertex and parallel to the base is ___ as that passing through its CG and parallel to the base.",
+    "options": [
+      "twelve times",
+      "nine times",
+      "six times",
+      "four times"
+    ],
+    "body": "By the parallel axis theorem, \\(I_{\\text{vertex}} = \\frac{bh^3}{36} + \\frac{bh}{2}\\left(\\frac{2h}{3}\\right)^2 = \\frac{bh^3}{36} + \\frac{8bh^3}{36} = \\frac{9bh^3}{36} = 9 I_G\\).",
+    "citation": {
+      "label": "Wikipedia — Second moment of area",
+      "url": "https://en.wikipedia.org/wiki/Second_moment_of_area"
+    },
+    "index": 1
+  },
+  "sem3_em_2020_26_q1_s5": {
+    "text": "Which of the following statements is correct?",
+    "options": [
+      "The force of friction does not depend upon the area of contact.",
+      "The magnitude of limiting friction bears a constant ratio to the normal reaction between the two surfaces.",
+      "The static friction is slightly less than the limiting friction.",
+      "All of the above"
+    ],
+    "body": "All three statements are standard laws/properties of dry Coulomb friction.",
+    "citation": {
+      "label": "Wikipedia — Friction",
+      "url": "https://en.wikipedia.org/wiki/Friction"
+    },
+    "index": 3
+  },
+  "sem3_em_2020_26_q1_s6": {
+    "text": "The efficiency of a screw jack is maximum when the helix angle is equal to",
+    "options": [
+      "\\( 45^{\\circ} + \\frac{\\phi}{2} \\)",
+      "\\( 45^{\\circ} - \\frac{\\phi}{2} \\)",
+      "\\( \\frac{\\phi}{2} + 30^{\\circ} \\)",
+      "\\( \\frac{\\phi}{2} - 30^{\\circ} \\)"
+    ],
+    "body": "For a square-threaded screw jack, efficiency \\(\\eta = \\frac{\\tan\\alpha}{\\tan(\\alpha + \\phi)}\\) is maximized at helix angle \\(\\alpha = 45^\\circ - \\frac{\\phi}{2}\\).",
+    "citation": {
+      "label": "Wikipedia — Screw (simple machine)",
+      "url": "https://en.wikipedia.org/wiki/Screw_(simple_machine)"
+    },
+    "index": 1
+  },
+  "sem3_em_2020_26_q1_s7": {
+    "text": "The time of flight of a projectile on an upward inclined plane depends upon",
+    "options": [
+      "angle of projection",
+      "angle of inclination of the plane",
+      "Both (i) and (ii)",
+      "None of the above"
+    ],
+    "body": "For a projectile launched onto an inclined plane, time of flight \\(T = \\frac{2u\\sin(\\alpha - \\beta)}{g\\cos\\beta}\\) depends on both the projection angle \\(\\alpha\\) and plane inclination \\(\\beta\\).",
+    "citation": {
+      "label": "Wikipedia — Projectile motion",
+      "url": "https://en.wikipedia.org/wiki/Projectile_motion"
+    },
+    "index": 2
+  },
+  "sem3_em_2020_26_q1_s8": {
+    "text": "The relationship between linear velocity and angular velocity of a cycle",
+    "options": [
+      "exists under all conditions",
+      "does not exist under all conditions",
+      "exists only when it does not slip",
+      "exists only when it moves on horizontal plane"
+    ],
+    "body": "The pure rolling relation \\(v = \\omega r\\) holds only when the wheel rolls without slipping.",
+    "citation": {
+      "label": "Wikipedia — Rolling",
+      "url": "https://en.wikipedia.org/wiki/Rolling"
+    },
+    "index": 2
+  },
+  "sem3_em_2020_26_q1_s9": {
+    "text": "The loss of kinetic energy due to direct impact of two bodies depends on",
+    "options": [
+      "the mass of two bodies",
+      "the initial velocities of two bodies",
+      "the final velocities of two bodies",
+      "Both (i) and (ii)"
+    ],
+    "body": "For direct central impact with restitution \\(e\\), kinetic energy loss is \\(\\Delta KE = \\frac{m_1 m_2}{2(m_1+m_2)}(1-e^2)(u_1 - u_2)^2\\), depending on both masses and initial velocities (and \\(e\\)).",
+    "citation": {
+      "label": "Wikipedia — Inelastic collision",
+      "url": "https://en.wikipedia.org/wiki/Inelastic_collision"
+    },
+    "index": 3
+  },
+  "sem3_em_2020_26_q1_s10": {
+    "text": "In order to increase the acceleration of a mass rolling down on a rough inclined plane (without slipping), we have to",
+    "options": [
+      "increase the mass of the rolling body",
+      "increase the inclination of the plane",
+      "Both (i) and (ii)",
+      "None of the above"
+    ],
+    "body": "For rolling without slipping, \\(a = \\frac{g\\sin\\theta}{1 + I/(mR^2)}\\), which is independent of total mass for a given shape and increases with inclination angle \\(\\theta\\).",
+    "citation": {
+      "label": "Wikipedia — Rolling",
+      "url": "https://en.wikipedia.org/wiki/Rolling"
+    },
+    "index": 1
+  },
+  "sem3_em_2021_23_q1_s1": {
+    "text": "The CG of a plane lamina will not be at its geometrical centre in the case of",
+    "options": [
+      "right-angled triangle",
+      "equilateral triangle",
+      "square",
+      "circle"
+    ],
+    "body": "A right-angled triangle lacks symmetry about its centroidal axes, so its centroid lies at \\((b/3, h/3)\\) from the right angle rather than at a geometric centre.",
+    "citation": {
+      "label": "Wikipedia — Centroid",
+      "url": "https://en.wikipedia.org/wiki/Centroid"
+    },
+    "index": 0
+  },
+  "sem3_em_2021_23_q1_s2": {
+    "text": "The coefficient of friction depends upon",
+    "options": [
+      "nature of surfaces",
+      "area of contact",
+      "shape of the surfaces",
+      "All of the above"
+    ],
+    "body": "The coefficient of friction depends primarily on the nature and condition of the contacting surfaces.",
+    "citation": {
+      "label": "Wikipedia — Friction",
+      "url": "https://en.wikipedia.org/wiki/Friction"
+    },
+    "index": 0
+  },
+  "sem3_em_2021_23_q1_s3": {
+    "text": "A body moves from rest with a constant acceleration of \\( 5\\text{ m/sec}^2 \\). The distance covered in 5 sec is most nearly",
+    "options": [
+      "38 m",
+      "62.5 m",
+      "96 m",
+      "124 m"
+    ],
+    "body": "Starting from rest (\\(u=0\\)): \\(s = \\frac{1}{2}at^2 = \\frac{1}{2}(5)(5^2) = 62.5\\text{ m}\\).",
+    "citation": {
+      "label": "Wikipedia — Equations of motion",
+      "url": "https://en.wikipedia.org/wiki/Equations_of_motion"
+    },
+    "index": 1
+  },
+  "sem3_em_2021_23_q1_s4": {
+    "text": "A cable with a uniformly distributed load per horizontal meter run will take which of the following shapes?",
+    "options": [
+      "Straight line",
+      "Parabola",
+      "Hyperbola",
+      "Elliptical"
+    ],
+    "body": "A flexible cable supporting a load distributed uniformly per unit horizontal length takes the shape of a parabola.",
+    "citation": {
+      "label": "Wikipedia — Catenary",
+      "url": "https://en.wikipedia.org/wiki/Catenary"
+    },
+    "index": 1
+  },
+  "sem3_em_2021_23_q1_s5": {
+    "text": "The momentum of an isolated system",
+    "options": [
+      "always remains constant",
+      "zero",
+      "high",
+      "low"
+    ],
+    "body": "By Newton's law of conservation of linear momentum, the total momentum of an isolated system remains constant.",
+    "citation": {
+      "label": "Wikipedia — Conservation of momentum",
+      "url": "https://en.wikipedia.org/wiki/Conservation_of_momentum"
+    },
+    "index": 0
+  },
+  "sem3_em_2021_23_q1_s6": {
+    "text": "When a body of mass moment of inertia I (about a given axis) is rotated about that axis with an angular velocity \\( \\omega \\), then the kinetic energy of rotation is",
+    "options": [
+      "\\( 0.5 I / \\omega \\)",
+      "\\( I \\omega \\)",
+      "\\( 0.5 I \\cdot \\omega^2 \\)",
+      "\\( I \\cdot \\omega^2 \\)"
+    ],
+    "body": "Rotational kinetic energy of a rigid body is \\(KE_{\\text{rot}} = \\frac{1}{2}I\\omega^2 = 0.5 I\\omega^2\\).",
+    "citation": {
+      "label": "Wikipedia — Rotational energy",
+      "url": "https://en.wikipedia.org/wiki/Rotational_energy"
+    },
+    "index": 2
+  },
+  "sem3_em_2021_23_q1_s7": {
+    "text": "Point of contra-flexure is defined as the point where",
+    "options": [
+      "bending moment changes its sign",
+      "shear force changes its sign",
+      "bending moment is maximum",
+      "None of the above"
+    ],
+    "body": "A point of contraflexure (inflection) on a beam is where the bending moment is zero and changes sign.",
+    "citation": {
+      "label": "Wikipedia — Inflection point",
+      "url": "https://en.wikipedia.org/wiki/Inflection_point"
+    },
+    "index": 0
+  },
+  "sem3_em_2021_23_q1_s8": {
+    "text": "A particle is moving along a straight line through a fluid medium such that its speed is measured as \\( v = 2t\\text{ m/s} \\), where t is in seconds. If it is released from rest at \\( s=0 \\), determine its position (s) and acceleration (a), when \\( t=3 \\) sec.",
+    "options": [
+      "\\( s=9\\text{ m} \\), \\( a=2\\text{ m/s}^2 \\)",
+      "\\( s=2\\text{ m} \\), \\( a=18\\text{ m/s}^2 \\)",
+      "\\( s=18\\text{ m} \\), \\( a=9\\text{ m/s}^2 \\)",
+      "\\( s=2\\text{ m} \\), \\( a=9\\text{ m/s}^2 \\)"
+    ],
+    "body": "From \\(v = 2t\\): position \\(s = \\int_0^3 2t\\,dt = [t^2]_0^3 = 9\\text{ m}\\), and acceleration \\(a = dv/dt = 2\\text{ m/s}^2\\).",
+    "citation": {
+      "label": "Wikipedia — Equations of motion",
+      "url": "https://en.wikipedia.org/wiki/Equations_of_motion"
+    },
+    "index": 0
+  },
+  "sem3_em_2021_23_q1_s9": {
+    "text": "The angle of twist in case of torsion can be written as",
+    "options": [
+      "TL/J",
+      "GJ/TL",
+      "TL/GJ",
+      "T/J"
+    ],
+    "body": "From the torsion equation \\(T/J = G\\theta/L\\), the angle of twist is \\(\\theta = \\frac{TL}{GJ}\\).",
+    "citation": {
+      "label": "Wikipedia — Torsion (mechanics)",
+      "url": "https://en.wikipedia.org/wiki/Torsion_(mechanics)"
+    },
+    "index": 2
+  },
+  "sem3_em_2021_23_q1_s10": {
+    "text": "The possible loading in various members of framed structures are",
+    "options": [
+      "compression or tension",
+      "buckling or shear",
+      "shear or tension",
+      "All of the above"
+    ],
+    "body": "Members of framed structures can be subjected to tension, compression, shear, and buckling depending on support and loading conditions.",
+    "citation": {
+      "label": "Wikipedia — Truss",
+      "url": "https://en.wikipedia.org/wiki/Truss"
+    },
+    "index": 3
+  },
+  "sem3_em_2021_24_q1_s1": {
+    "text": "A body of mass m moving with a constant velocity v strikes another body of same mass moving with same velocity but in opposite direction. The common velocity of both the bodies after collision is",
+    "options": [
+      "v",
+      "2v",
+      "4v",
+      "zero"
+    ],
+    "body": "By conservation of momentum, \\(mv + m(-v) = 2mv_c \\implies v_c = 0\\).",
+    "citation": {
+      "label": "Wikipedia — Conservation of momentum",
+      "url": "https://en.wikipedia.org/wiki/Conservation_of_momentum"
+    },
+    "index": 3
+  },
+  "sem3_em_2021_24_q1_s2": {
+    "text": "The centre of percussion of the homogeneous rod of length L suspended at the top will be",
+    "options": [
+      "L/2",
+      "L/3",
+      "3L/4",
+      "2L/3"
+    ],
+    "body": "For a uniform rod of length \\(L\\) pivoted at one end, \\(I_O = \\frac{1}{3}mL^2\\) and \\(d = L/2\\), so centre of percussion is at \\(\\frac{I_O}{md} = \\frac{2L}{3}\\) below the pivot.",
+    "citation": {
+      "label": "Wikipedia — Center of percussion",
+      "url": "https://en.wikipedia.org/wiki/Center_of_percussion"
+    },
+    "index": 3
+  },
+  "sem3_em_2021_24_q1_s3": {
+    "text": "The figure given below shows the three coplanar forces P, Q and R acting at a point O. If these forces are in equilibrium, then",
+    "options": [
+      "\\( P/\\sin\\beta = Q/\\sin\\alpha = R/\\sin\\gamma \\)",
+      "\\( P/\\sin\\alpha = Q/\\sin\\beta = R/\\sin\\gamma \\)",
+      "\\( P/\\sin\\gamma = Q/\\sin\\alpha = R/\\sin\\beta \\)",
+      "\\( P/\\sin\\alpha = Q/\\sin\\gamma = R/\\sin\\beta \\)"
+    ],
+    "body": "Ungraded because the referenced figure showing which angles (\\(\\alpha, \\beta, \\gamma\\)) lie opposite forces \\(P, Q, R\\) is missing. By Lami's theorem, each force is proportional to the sine of the angle between the other two.",
+    "citation": {
+      "label": "Wikipedia — Lami's theorem",
+      "url": "https://en.wikipedia.org/wiki/Lami%27s_theorem"
+    }
+  },
+  "sem3_em_2021_24_q1_s4": {
+    "text": "The angle of inclination of the plane at which the body begins to move down the plane, is called",
+    "options": [
+      "angle of friction",
+      "angle of repose",
+      "angle of projection",
+      "None of the above"
+    ],
+    "body": "The inclination angle at which a body just begins to slide down a rough plane is the angle of repose.",
+    "citation": {
+      "label": "Wikipedia — Angle of repose",
+      "url": "https://en.wikipedia.org/wiki/Angle_of_repose"
+    },
+    "index": 1
+  },
+  "sem3_em_2021_24_q1_s5": {
+    "text": "Pick up wrong statement about friction force for dry surfaces. Friction force is",
+    "options": [
+      "proportional to normal load between the surfaces",
+      "dependent on the materials of contact surface",
+      "proportional to velocity of sliding",
+      "independent of the area of contact surfaces"
+    ],
+    "body": "Coulomb dry friction is approximately independent of sliding velocity (not proportional to it).",
+    "citation": {
+      "label": "Wikipedia — Friction",
+      "url": "https://en.wikipedia.org/wiki/Friction"
+    },
+    "index": 2
+  },
+  "sem3_em_2021_24_q1_s6": {
+    "text": "The term 'centroid' is",
+    "options": [
+      "the same as centre of gravity",
+      "the point of suspension",
+      "the point of application of the resultant of all the forces tending to cause a body to rotate about a certain axis",
+      "None of the above"
+    ],
+    "body": "For a uniform homogeneous body of constant density, the centroid coincides with the centre of gravity.",
+    "citation": {
+      "label": "Wikipedia — Centroid",
+      "url": "https://en.wikipedia.org/wiki/Centroid"
+    },
+    "index": 0
+  },
+  "sem3_em_2021_24_q1_s7": {
+    "text": "The CG of a plane lamina will not be at its geometrical centre in the case of a",
+    "options": [
+      "right-angled triangle",
+      "equilateral triangle",
+      "square",
+      "circle"
+    ],
+    "body": "A right-angled triangle's CG is not at a symmetric geometrical centre.",
+    "citation": {
+      "label": "Wikipedia — Centroid",
+      "url": "https://en.wikipedia.org/wiki/Centroid"
+    },
+    "index": 0
+  },
+  "sem3_em_2021_24_q1_s8": {
+    "text": "If the masses of both the bodies, as shown in the figure below are reduced to 50 percent then tension in the string will be",
+    "options": [
+      "same",
+      "half",
+      "double",
+      "None of the above"
+    ],
+    "body": "In connected pulley/body systems with uniform mass scaling, acceleration remains unchanged and string tension scales proportionally with mass—so halving both masses halves the tension.",
+    "citation": {
+      "label": "Wikipedia — Equations of motion",
+      "url": "https://en.wikipedia.org/wiki/Equations_of_motion"
+    },
+    "index": 1
+  },
+  "sem3_em_2021_24_q1_s9": {
+    "text": "Forces are called coplanar when all of them acting on body lie in",
+    "options": [
+      "one point",
+      "one plane",
+      "different planes",
+      "perpendicular planes"
+    ],
+    "body": "Forces whose lines of action all lie in the same plane are called coplanar forces.",
+    "citation": {
+      "label": "Wikipedia — Coplanarity",
+      "url": "https://en.wikipedia.org/wiki/Coplanarity"
+    },
+    "index": 1
+  },
+  "sem3_em_2021_24_q1_s10": {
+    "text": "A weight of 1000 N can be lifted by an effort of 80 N. If the velocity ratio is 20, then the machine is",
+    "options": [
+      "reversible",
+      "non-reversible",
+      "ideal",
+      "None of the above"
+    ],
+    "body": "\\(\\text{MA} = 1000/80 = 12.5\\), \\(\\text{VR} = 20\\), efficiency \\(\\eta = 12.5/20 = 62.5\\%\\). Since \\(\\eta > 50\\%\\), the machine is reversible.",
+    "citation": {
+      "label": "Wikipedia — Simple machine",
+      "url": "https://en.wikipedia.org/wiki/Simple_machine"
+    },
+    "index": 0
+  },
+  "sem3_em_2023_22_q1_s1": {
+    "text": "\\( C_1 = \\begin{bmatrix} 1 &amp; 0 &amp; 0 \\ 0 &amp; 1 &amp; 0 \\ 0 &amp; 0 &amp; 1 \\end{bmatrix} \\) is an identity matrix then it is equivalent to perform rotation",
+    "options": [
+      "3",
+      "1",
+      "2",
+      "0"
+    ],
+    "body": "An identity rotation matrix leaves every vector unchanged, corresponding to a rotation of 0.",
+    "citation": {
+      "label": "Wikipedia — Identity matrix",
+      "url": "https://en.wikipedia.org/wiki/Identity_matrix"
+    },
+    "index": 3
+  },
+  "sem3_em_2023_22_q1_s2": {
+    "text": "Two cylinders have the same mass and radius. One is hollow and the other is solid. Which one will have the greater moment of inertia about the central axis?",
+    "options": [
+      "Hollow cylinder",
+      "Solid cylinder",
+      "Same for both",
+      "Depends on length"
+    ],
+    "body": "For equal mass \\(M\\) and outer radius \\(R\\), a hollow thin-walled cylinder has \\(I = MR^2\\), which is larger than a solid cylinder's \\(I = \\frac{1}{2}MR^2\\).",
+    "citation": {
+      "label": "Wikipedia — Moment of inertia",
+      "url": "https://en.wikipedia.org/wiki/Moment_of_inertia"
+    },
+    "index": 0
+  },
+  "sem3_em_2023_22_q1_s3": {
+    "text": "Single force and a couple acting in the same plane upon a rigid body",
+    "options": [
+      "balance each other",
+      "cannot balance each other",
+      "produce moment of a couple",
+      "are other"
+    ],
+    "body": "A single force has a nonzero net resultant force, whereas a couple has zero net force; therefore they cannot balance each other.",
+    "citation": {
+      "label": "Wikipedia — Couple (mechanics)",
+      "url": "https://en.wikipedia.org/wiki/Couple_(mechanics)"
+    },
+    "index": 1
+  },
+  "sem3_em_2023_22_q1_s4": {
+    "text": "If the masses of both the bodies, as shown in the figure, are doubled, then the acceleration in the string will be",
+    "options": [
+      "same",
+      "half of",
+      "double",
+      "zero"
+    ],
+    "body": "Scaling both masses by the same factor leaves the net-force-to-total-mass ratio unchanged (\\(a = \\frac{m_1 - m_2}{m_1 + m_2}g\\)), so the acceleration remains the same.",
+    "citation": {
+      "label": "Wikipedia — Equations of motion",
+      "url": "https://en.wikipedia.org/wiki/Equations_of_motion"
+    },
+    "index": 0
+  },
+  "sem3_em_2023_22_q1_s5": {
+    "text": "The total energy possessed by a system of moving bodies",
+    "options": [
+      "is minimum in the start and maximum at the end",
+      "varies from point to point",
+      "is maximum in the start and minimum at the end",
+      "is constant at every instant"
+    ],
+    "body": "By conservation of energy (for an isolated conservative system), total mechanical energy remains constant at every instant.",
+    "citation": {
+      "label": "Wikipedia — Conservation of energy",
+      "url": "https://en.wikipedia.org/wiki/Conservation_of_energy"
+    },
+    "index": 3
+  },
+  "sem3_em_2023_22_q1_s6": {
+    "text": "Principle of transmissibility for free body diagrams is:",
+    "options": [
+      "It states that the force acting on the body is a sliding vector",
+      "It states that the force acting on the body is a rolling vector",
+      "It states that the force acting on the body is a wedging vector",
+      "It states that the force acting on the body is a unit vector"
+    ],
+    "body": "The principle of transmissibility treats a force acting on a rigid body as a sliding vector along its line of action.",
+    "citation": {
+      "label": "Wikipedia — Torque",
+      "url": "https://en.wikipedia.org/wiki/Torque"
+    },
+    "index": 0
+  },
+  "sem3_em_2023_22_q1_s7": {
+    "text": "The maximum frictional force which comes into play when a body just begins to slide over another surface is called",
+    "options": [
+      "dynamic friction",
+      "sliding friction",
+      "limiting friction",
+      "kinematic friction"
+    ],
+    "body": "The maximum static friction force developed just as a body is on the verge of sliding is limiting friction.",
+    "citation": {
+      "label": "Wikipedia — Friction",
+      "url": "https://en.wikipedia.org/wiki/Friction"
+    },
+    "index": 2
+  },
+  "sem3_em_2023_22_q1_s8": {
+    "text": "The motion of a particle (distance in metres and time in seconds) is given by the equation \\( S = 2t^3 + 3t \\). The distance of starting from \\( t=0 \\), to attain a velocity of \\( 9\\text{ m/s} \\), the particle will have to travel a",
+    "options": [
+      "15 m",
+      "10 m",
+      "5 m",
+      "zero"
+    ],
+    "body": "Velocity \\(v = dS/dt = 6t^2 + 3\\). Setting \\(v = 9\\) gives \\(t = 1\\text{ s}\\), so distance traveled is \\(S(1) = 2(1)^3 + 3(1) = 5\\text{ m}\\).",
+    "citation": {
+      "label": "Wikipedia — Equations of motion",
+      "url": "https://en.wikipedia.org/wiki/Equations_of_motion"
+    },
+    "index": 2
+  },
+  "sem3_em_2023_22_q1_s9": {
+    "text": "A body of weight W is placed on an inclined plane. The angle made by the inclined horizontal, when the body is on the point of moving down is called",
+    "options": [
+      "angle of inclination",
+      "angle of repose",
+      "angle of friction",
+      "angle of limiting friction"
+    ],
+    "body": "The angle of inclination at which a body is just about to slide down is the angle of repose.",
+    "citation": {
+      "label": "Wikipedia — Angle of repose",
+      "url": "https://en.wikipedia.org/wiki/Angle_of_repose"
+    },
+    "index": 1
+  },
+  "sem3_em_2023_22_q1_s10": {
+    "text": "When the car moves on road its wheel has",
+    "options": [
+      "Purely rotational motion",
+      "Purely translational motion",
+      "Rotational and translational motion",
+      "None of the above"
+    ],
+    "body": "A moving car's wheel undergoes combined rotational and translational (rolling) motion.",
+    "citation": {
+      "label": "Wikipedia — Rolling",
+      "url": "https://en.wikipedia.org/wiki/Rolling"
+    },
+    "index": 2
+  },
+  "sem2_geotech1_2026_101403_q1_s1": {
+    "text": "When drainage is permitted under initially applied normal stress only and full primarily consolidation is allowed to take place, the test is known as",
+    "options": [
+      "quick test",
+      "drained test",
+      "consolidated undrained test",
+      "none of these"
+    ],
+    "body": "In a consolidated undrained (CU) triaxial test, drainage is allowed during the initial consolidation stage under confining stress, then closed during shearing.",
+    "citation": {
+      "label": "Wikipedia — Triaxial shear test",
+      "url": "https://en.wikipedia.org/wiki/Triaxial_shear_test"
+    },
+    "index": 2
+  },
+  "sem2_geotech1_2026_101403_q1_s2": {
+    "text": "The minimum water content at which the soil retains its liquid state and also possesses a small shearing strength against flowing, is known",
+    "options": [
+      "liquid limit",
+      "plastic limit",
+      "shrinkage limit",
+      "permeability limit"
+    ],
+    "body": "The liquid limit is the minimum water content at which soil behaves as a liquid with a very small shearing strength against flowing.",
+    "citation": {
+      "label": "Wikipedia — Atterberg limits",
+      "url": "https://en.wikipedia.org/wiki/Atterberg_limits"
+    },
+    "index": 0
+  },
+  "sem2_geotech1_2026_101403_q1_s3": {
+    "text": "Minimum size of the particles of silt soil, is",
+    "options": [
+      "002 mm",
+      "04 mm",
+      "06 mm",
+      "08 mm"
+    ],
+    "body": "Ungraded due to missing decimal points in the extracted options (`002 mm, 04 mm, 06 mm, 08 mm`). Under IS/standard classification, the minimum particle size of silt is 0.002 mm (2 µm).",
+    "citation": {
+      "label": "Wikipedia — Silt",
+      "url": "https://en.wikipedia.org/wiki/Silt"
+    }
+  },
+  "sem2_geotech1_2026_101403_q1_s4": {
+    "text": "A flow line makes angles θ_(1) and θ_(2) with the normal to the interface of the soils having permeabilities k_(1), k_(2) before and after deflection. According to the law of deflection of the flow lines at the interface of the dissimilar soils",
+    "options": [
+      "sin θ_(1) / sin θ_(2) = k_(1) / k_(2)",
+      "cos θ_(1) / cos θ_(2) = k_(1) / k_(2)",
+      "tan θ_(1) / tan θ_(2) = k_(1) / k_(2)",
+      "tan θ_(2) / tan θ_(1) = k_(1) / k_(2)"
+    ],
+    "body": "By Casagrande's law of refraction of flow lines across an interface of dissimilar soils, \\(\\frac{\\tan\\theta_1}{\\tan\\theta_2} = \\frac{k_1}{k_2}\\).",
+    "citation": {
+      "label": "Wikipedia — Flow net",
+      "url": "https://en.wikipedia.org/wiki/Flow_net"
+    },
+    "index": 2
+  },
+  "sem2_geotech1_2026_101403_q1_s5": {
+    "text": "Factor of safety against sliding of a slope, is the ratio of",
+    "options": [
+      "actual cohesion to that required to maintain stability of slope",
+      "neither (a) nor (b)",
+      "shear strength to shear stress along the surface",
+      "both (a) and (b)"
+    ],
+    "body": "Factor of safety against sliding of a slope is defined as the ratio of available shear strength to mobilized shear stress along the potential slip surface.",
+    "citation": {
+      "label": "Wikipedia — Slope stability",
+      "url": "https://en.wikipedia.org/wiki/Slope_stability"
+    },
+    "index": 2
+  },
+  "sem2_geotech1_2026_101403_q1_s6": {
+    "text": "The ratio of the volume of voids to the volume of soil solids in a given soil mass, is known",
+    "options": [
+      "porosity",
+      "specific gravity",
+      "void ratio",
+      "water content"
+    ],
+    "body": "Void ratio \\(e = V_v / V_s\\) is the ratio of volume of voids to volume of soil solids.",
+    "citation": {
+      "label": "Wikipedia — Void ratio",
+      "url": "https://en.wikipedia.org/wiki/Void_ratio"
+    },
+    "index": 2
+  },
+  "sem2_geotech1_2026_101403_q1_s7": {
+    "text": "A compacted soil sample using 10% moisture content has a weight of 200 g and mass unit weight of 2.0 g/cm^(3). If the specific gravity of soil particles and water are 2.7 and 1.0, the degree of saturation of the soil is",
+    "options": [
+      "11.1 %",
+      "55.6 %",
+      "69.6 %",
+      "34.2 %"
+    ],
+    "body": "\\(\\rho_d = \\frac{2.0}{1 + 0.10} = 1.818\\text{ g/cm}^3\\), \\(e = \\frac{G_s\\rho_w}{\\rho_d} - 1 = \\frac{2.7}{1.818} - 1 = 0.485\\). Thus \\(S = \\frac{w G_s}{e} = \\frac{0.10 \\times 2.7}{0.485} = 55.67\\% \\approx 55.6\\%\\).",
+    "citation": {
+      "label": "Wikipedia — Void ratio",
+      "url": "https://en.wikipedia.org/wiki/Void_ratio"
+    },
+    "index": 1
+  },
+  "sem2_geotech1_2026_101403_q1_s8": {
+    "text": "Back fill with a sloping surface exerts a total active pressure P_(a) on the wall of height H and acts at",
+    "options": [
+      "H/4 above the base parallel to base",
+      "H/2 above the base parallel to base",
+      "H/3 above the base parallel to base",
+      "H/5 above the base parallel to base"
+    ],
+    "body": "For a triangular hydrostatic earth pressure distribution on a wall of height \\(H\\), the resultant active thrust \\(P_a\\) acts at \\(H/3\\) above the base.",
+    "citation": {
+      "label": "Wikipedia — Lateral earth pressure",
+      "url": "https://en.wikipedia.org/wiki/Lateral_earth_pressure"
+    },
+    "index": 2
+  },
+  "sem2_geotech1_2026_101403_q1_s9": {
+    "text": "A soil has bulk density 2.30 g/cm^(3) and water content 15 per cent, the dry density of the sample, is",
+    "options": [
+      "0 g/cm^(2)",
+      "5 g/cm^(3)",
+      "0 g/cm^(3)",
+      "5 g/cm^(3)"
+    ],
+    "body": "Ungraded due to truncated options (`0 g/cm^(2), 5 g/cm^(3), 0 g/cm^(3), 5 g/cm^(3)`). Dry density is \\(\\rho_d = \\frac{\\rho}{1 + w} = \\frac{2.30}{1 + 0.15} = 2.0\\text{ g/cm}^3\\).",
+    "citation": {
+      "label": "Wikipedia — Bulk density",
+      "url": "https://en.wikipedia.org/wiki/Bulk_density"
+    }
+  },
+  "sem2_geotech1_2026_101403_q1_s10": {
+    "text": "A coarse-grained soil has a voids ratio 0.75, and specific gravity as 2.75. The critical gradient at which quick sand condition occurs, is",
+    "options": [
+      "25",
+      "50",
+      "75",
+      "0"
+    ],
+    "body": "Ungraded due to truncated options (`25, 50, 75, 0`). Critical hydraulic gradient is \\(i_c = \\frac{G_s - 1}{1 + e} = \\frac{2.75 - 1}{1 + 0.75} = \\frac{1.75}{1.75} = 1.0\\).",
+    "citation": {
+      "label": "Wikipedia — Quicksand",
+      "url": "https://en.wikipedia.org/wiki/Quicksand"
+    }
+  },
+  "sem3_geotech1_2020_69_q1_s1": {
+    "text": "Water transported soils are termed as",
+    "options": [
+      "alluvial",
+      "aeoline",
+      "talus",
+      "loess"
+    ],
+    "body": "Soils transported and deposited by running water (rivers/streams) are termed alluvial soils.",
+    "citation": {
+      "label": "Wikipedia — Alluvium",
+      "url": "https://en.wikipedia.org/wiki/Alluvium"
+    },
+    "index": 0
+  },
+  "sem3_geotech1_2020_69_q1_s2": {
+    "text": "The three-phase soil system consists of",
+    "options": [
+      "soil, water and air",
+      "soil, semi-solid and air",
+      "solids, water and air",
+      "solids, semi-solids and water"
+    ],
+    "body": "A partially saturated soil is represented by a three-phase system consisting of solids, water, and air.",
+    "citation": {
+      "label": "Wikipedia — Soil",
+      "url": "https://en.wikipedia.org/wiki/Soil"
+    },
+    "index": 2
+  },
+  "sem3_geotech1_2020_69_q1_s3": {
+    "text": "The standard and most accurate method for determination of water content is",
+    "options": [
+      "calcium carbide method",
+      "torsion balance method",
+      "oven drying method",
+      "alcohol method"
+    ],
+    "body": "The oven-drying method (105–110 °C for ~24 h) is the standard and most accurate laboratory method for determining soil water content.",
+    "citation": {
+      "label": "Wikipedia — Water content",
+      "url": "https://en.wikipedia.org/wiki/Water_content"
+    },
+    "index": 2
+  },
+  "sem3_geotech1_2020_69_q1_s4": {
+    "text": "The property of fine grained soils to change from liquid state to plastic state with decrease of water content is known as",
+    "options": [
+      "liquidity",
+      "plasticity",
+      "shrinkage",
+      "consistency"
+    ],
+    "body": "Plasticity is the property of fine-grained soils allowing them to deform without cracking and transition between liquid and plastic states with changing moisture content.",
+    "citation": {
+      "label": "Wikipedia — Plasticity",
+      "url": "https://en.wikipedia.org/wiki/Plasticity_(physics)"
+    },
+    "index": 1
+  },
+  "sem3_geotech1_2020_69_q1_s5": {
+    "text": "The meniscus and dispersing agent corrections to hydrometer reading are respectively",
+    "options": [
+      "positive and positive",
+      "positive and negative",
+      "negative and negative",
+      "negative and positive"
+    ],
+    "body": "In hydrometer analysis, the meniscus correction is always positive (added to reading), while the dispersing agent correction is negative (subtracted).",
+    "citation": {
+      "label": "Wikipedia — Hydrometer",
+      "url": "https://en.wikipedia.org/wiki/Hydrometer"
+    },
+    "index": 1
+  },
+  "sem3_geotech1_2020_69_q1_s6": {
+    "text": "The maximum particle size for which Darcy's law is applicable is",
+    "options": [
+      "75 µm",
+      "0.2 mm",
+      "0.5 mm",
+      "0.1 mm"
+    ],
+    "body": "Darcy's law assumes laminar seepage flow and generally remains valid up to fine/medium sand with maximum particle size around 0.5 mm (where grain \\(Re \\le 1\\)).",
+    "citation": {
+      "label": "Wikipedia — Darcy's law",
+      "url": "https://en.wikipedia.org/wiki/Darcy%27s_law"
+    },
+    "index": 2
+  },
+  "sem3_geotech1_2020_69_q1_s7": {
+    "text": "A soil has a discharge velocity of \\( 6 \\times 10^{-6} \\text{ m/s} \\) and the porosity of 0.40. Its seepage velocity is",
+    "options": [
+      "\\( 15 \\times 10^{-6} \\text{ m/s} \\)",
+      "\\( 1.5 \\times 10^{-6} \\text{ m/s} \\)",
+      "\\( 2.4 \\times 10^{-6} \\text{ m/s} \\)",
+      "\\( 6 \\times 10^{-6} \\text{ m/s} \\)"
+    ],
+    "body": "Seepage velocity \\(v_s = \\frac{v}{n} = \\frac{6 \\times 10^{-6}}{0.40} = 15 \\times 10^{-6}\\text{ m/s}\\).",
+    "citation": {
+      "label": "Wikipedia — Darcy's law",
+      "url": "https://en.wikipedia.org/wiki/Darcy%27s_law"
+    },
+    "index": 0
+  },
+  "sem3_geotech1_2020_69_q1_s8": {
+    "text": "If water rises (unit weight of water = \\( \\gamma_w \\)) by a height h above the groundwater table by capillary action, the pore water pressure the height at h above groundwater table is",
+    "options": [
+      "zero",
+      "\\( \\gamma_w h \\)",
+      "\\( -\\gamma_w h \\)",
+      "\\( \\gamma_w h^2 \\)"
+    ],
+    "body": "Above the groundwater table in the capillary zone, pore water is under tension (suction), so pore water pressure at height \\(h\\) is \\(-\\gamma_w h\\).",
+    "citation": {
+      "label": "Wikipedia — Capillary action",
+      "url": "https://en.wikipedia.org/wiki/Capillary_action"
+    },
+    "index": 2
+  },
+  "sem3_geotech1_2020_69_q1_s9": {
+    "text": "The number of blows used for compacting each layer in modified proctor test is",
+    "options": [
+      "25 blows",
+      "56 blows",
+      "55 blows",
+      "76 blows"
+    ],
+    "body": "In the Modified Proctor compaction test (ASTM D1557 / large mold), each of the 5 layers is compacted with 56 blows of the rammer (25 blows in the 4-in mold).",
+    "citation": {
+      "label": "Wikipedia — Proctor compaction test",
+      "url": "https://en.wikipedia.org/wiki/Proctor_compaction_test"
+    },
+    "index": 1
+  },
+  "sem3_geotech1_2020_69_q1_s10": {
+    "text": "In which of the following footings of equal width, the vertical stress extends to larger depth below its base?",
+    "options": [
+      "Square footing",
+      "Strip footing",
+      "Circular footing",
+      "Rectangular footing"
+    ],
+    "body": "For equal footing width \\(B\\), the pressure bulb (e.g., 0.1\\(q\\) isobar) extends deepest below a strip footing (~4B to 6B) compared to square or circular footings (~2B).",
+    "citation": {
+      "label": "Wikipedia — Soil mechanics",
+      "url": "https://en.wikipedia.org/wiki/Soil_mechanics"
+    },
+    "index": 1
+  },
+  "sem3_geotech1_2021_68_q1_s1": {
+    "text": "Chemical weathering of rocks is characterized by: 1. change in chemical and mineralogical composition 2. disappearance of some minerals 3. formation of new secondary minerals. Correct answer is",
+    "options": [
+      "1 only",
+      "1 and 2 only",
+      "2 and 3 only",
+      "1, 2 and 3"
+    ],
+    "body": "Chemical weathering alters chemical/mineralogical composition, dissolves/removes some minerals, and produces new secondary minerals (such as clays).",
+    "citation": {
+      "label": "Wikipedia — Weathering",
+      "url": "https://en.wikipedia.org/wiki/Weathering"
+    },
+    "index": 3
+  },
+  "sem3_geotech1_2021_68_q1_s2": {
+    "text": "The bulk density of a soil mass below ground water table is equal to",
+    "options": [
+      "saturated density",
+      "submerged density",
+      "dry density",
+      "relative density"
+    ],
+    "body": "Below the groundwater table, soil voids are completely filled with water, so its bulk density equals its saturated density (\\(\\rho_{\\text{sat}}\\)).",
+    "citation": {
+      "label": "Wikipedia — Bulk density",
+      "url": "https://en.wikipedia.org/wiki/Bulk_density"
+    },
+    "index": 0
+  },
+  "sem3_geotech1_2021_68_q1_s3": {
+    "text": "The volume of a density bottle is usually",
+    "options": [
+      "25 ml",
+      "50 ml",
+      "900 ml",
+      "1000 ml"
+    ],
+    "body": "A standard laboratory density bottle used to determine specific gravity of fine-grained soils typically has a capacity of 50 ml.",
+    "citation": {
+      "label": "Wikipedia — Pycnometer",
+      "url": "https://en.wikipedia.org/wiki/Pycnometer"
+    },
+    "index": 1
+  },
+  "sem3_geotech1_2021_68_q1_s4": {
+    "text": "Soil is in plastic state when the water content is between",
+    "options": [
+      "liquid limit and plastic limit",
+      "plastic limit and shrinkage limit",
+      "liquid limit and shrinkage limit",
+      "shrinkage limit and zero"
+    ],
+    "body": "Soil exhibits plastic behavior when its water content lies between the plastic limit and the liquid limit.",
+    "citation": {
+      "label": "Wikipedia — Atterberg limits",
+      "url": "https://en.wikipedia.org/wiki/Atterberg_limits"
+    },
+    "index": 0
+  },
+  "sem3_geotech1_2021_68_q1_s5": {
+    "text": "Wet sieve analysis is done for the soil passing",
+    "options": [
+      "75 µm",
+      "4.75 µm",
+      "10 mm",
+      "20 mm"
+    ],
+    "body": "Wet sieve analysis is performed on the fine fraction passing the 75 µm IS sieve (to remove adhering silt/clay).",
+    "citation": {
+      "label": "Wikipedia — Sieve analysis",
+      "url": "https://en.wikipedia.org/wiki/Sieve_analysis"
+    },
+    "index": 0
+  },
+  "sem3_geotech1_2021_68_q1_s6": {
+    "text": "The maximum particle size for which Darcy's law is applicable is",
+    "options": [
+      "75 µm",
+      "0.2 mm",
+      "0.5 mm",
+      "1.0 mm"
+    ],
+    "body": "Darcy's law is typically valid for laminar flow through soils up to approximately 0.5 mm maximum particle size.",
+    "citation": {
+      "label": "Wikipedia — Darcy's law",
+      "url": "https://en.wikipedia.org/wiki/Darcy%27s_law"
+    },
+    "index": 2
+  },
+  "sem3_geotech1_2021_68_q1_s7": {
+    "text": "A soil has a discharge velocity of \\( 6 \\times 10^{-6} \\text{ m/s} \\) and the porosity of 0.40. Its seepage velocity is",
+    "options": [
+      "\\( 0.150 \\times 10^{-6} \\text{ m/s} \\)",
+      "\\( 1.5 \\times 10^{-6} \\text{ m/s} \\)",
+      "\\( 2.4 \\times 10^{-6} \\text{ m/s} \\)",
+      "\\( 6 \\times 10^{-6} \\text{ m/s} \\)"
+    ],
+    "body": "Ungraded because the exact value is missing from the options: \\(v_s = v/n = \\frac{6 \\times 10^{-6}}{0.40} = 15 \\times 10^{-6}\\text{ m/s}\\) (printed options show `0.150`, `1.5`, `2.4`, `6 × 10⁻⁶`).",
+    "citation": {
+      "label": "Wikipedia — Darcy's law",
+      "url": "https://en.wikipedia.org/wiki/Darcy%27s_law"
+    }
+  },
+  "sem3_geotech1_2021_68_q1_s8": {
+    "text": "Quick sand is",
+    "options": [
+      "a type of sand",
+      "a condition in which a cohesionless soil losses its strength because of upward flow of water",
+      "a condition in which a cohesive soil losses its strength",
+      "None of the above"
+    ],
+    "body": "Quicksand is a hydraulic condition (not a distinct sand type) in which cohesionless soil loses effective stress and shear strength due to upward seepage flow.",
+    "citation": {
+      "label": "Wikipedia — Quicksand",
+      "url": "https://en.wikipedia.org/wiki/Quicksand"
+    },
+    "index": 1
+  },
+  "sem3_geotech1_2021_68_q1_s9": {
+    "text": "The soil sample taken for IS light compaction test usually should pass through",
+    "options": [
+      "4.75 mm IS sieve",
+      "10 mm IS sieve",
+      "20 mm IS sieve",
+      "40 mm IS sieve"
+    ],
+    "body": "Under IS 2720 (Part 7) light compaction test, soil passing the 20 mm IS sieve is typically used (with 1000 ml or 2250 ml mold rules).",
+    "citation": {
+      "label": "Wikipedia — Proctor compaction test",
+      "url": "https://en.wikipedia.org/wiki/Proctor_compaction_test"
+    },
+    "index": 2
+  },
+  "sem3_geotech1_2021_68_q1_s10": {
+    "text": "A point load of 700 kN is applied on the surface of a thick layer of saturated clay. Using Boussinesq's equation, the estimated vertical stress at a depth of 2 m and a radial distance of 1.0 m from the point of application of the load is",
+    "options": [
+      "47.5 kPa",
+      "47.7 kPa",
+      "47.6 kPa",
+      "47.8 kPa"
+    ],
+    "body": "By Boussinesq's equation, \\(\\sigma_z = \\frac{3Q}{2\\pi z^2}\\left[\\frac{1}{1 + (r/z)^2}\\right]^{5/2} = \\frac{3(700)}{2\\pi(4)}\\left[\\frac{1}{1.25}\\right]^{2.5} = 47.83\\text{ kPa} \\approx 47.8\\text{ kPa}\\).",
+    "citation": {
+      "label": "Wikipedia — Soil mechanics",
+      "url": "https://en.wikipedia.org/wiki/Soil_mechanics"
+    },
+    "index": 3
+  },
+  "sem3_geotech1_2022_67_q1_s1": {
+    "text": "Lacustrine soil is a",
+    "options": [
+      "soil deposited in sea",
+      "wind borne soil",
+      "soil deposited in lake",
+      "None of the above"
+    ],
+    "body": "Lacustrine soils are sediments deposited at the bottom of freshwater lakes.",
+    "citation": {
+      "label": "Wikipedia — Lacustrine deposits",
+      "url": "https://en.wikipedia.org/wiki/Lacustrine_deposits"
+    },
+    "index": 2
+  },
+  "sem3_geotech1_2022_67_q1_s2": {
+    "text": "The hydraulic head that would produce a quick sand condition in a sand stratum of thickness 1.5 m having specific gravity as 2.67 and voids ratio as 0.67 is equal to.",
+    "options": [
+      "1 m",
+      "1.5 m",
+      "2.0 m",
+      "3.0 m"
+    ],
+    "body": "Critical gradient \\(i_c = \\frac{G_s - 1}{1 + e} = \\frac{2.67 - 1}{1 + 0.67} = 1.0\\). Required hydraulic head \\(h = i_c L = 1.0 \\times 1.5 = 1.5\\text{ m}\\).",
+    "citation": {
+      "label": "Wikipedia — Quicksand",
+      "url": "https://en.wikipedia.org/wiki/Quicksand"
+    },
+    "index": 1
+  },
+  "sem3_geotech1_2022_67_q1_s3": {
+    "text": "Which of the following statement are true about quick sand condition?",
+    "options": [
+      "It is only a condition but not a type of sand.",
+      "It is condition and type of sand too.",
+      "Quick sand condition occurs more commonly in fine grained.",
+      "Quick sand condition reaches when critical hydraulic gradient is less than unity."
+    ],
+    "body": "Quicksand is strictly a hydraulic condition caused by upward seepage reducing effective stress to zero—not a special type of sand.",
+    "citation": {
+      "label": "Wikipedia — Quicksand",
+      "url": "https://en.wikipedia.org/wiki/Quicksand"
+    },
+    "index": 0
+  },
+  "sem3_geotech1_2022_67_q1_s4": {
+    "text": "The void ratio of a soil mass can",
+    "options": [
+      "Never be greater than 1",
+      "Be zero",
+      "Any value greater than zero",
+      "0 to 1"
+    ],
+    "body": "Because void volume can exceed solid volume in loose/organic soils, void ratio \\(e = V_v/V_s\\) can take any positive value greater than zero (it can exceed 1).",
+    "citation": {
+      "label": "Wikipedia — Void ratio",
+      "url": "https://en.wikipedia.org/wiki/Void_ratio"
+    },
+    "index": 2
+  },
+  "sem3_geotech1_2022_67_q1_s5": {
+    "text": "In hydrometer analysis for a soil mass",
+    "options": [
+      "Both meniscus correction and dispersing agent correction are negative.",
+      "Both meniscus correction and dispersing agent correction are positive.",
+      "Meniscus correction is positive while dispersing agent correction is negative.",
+      "Meniscus correction is negative while dispersing agent correction is positive."
+    ],
+    "body": "In hydrometer analysis, the meniscus correction is positive and the dispersing agent correction is negative.",
+    "citation": {
+      "label": "Wikipedia — Hydrometer",
+      "url": "https://en.wikipedia.org/wiki/Hydrometer"
+    },
+    "index": 2
+  },
+  "sem3_geotech1_2022_67_q1_s6": {
+    "text": "The Westergaard's analysis is used for",
+    "options": [
+      "Homogeneous soils",
+      "Cohesive soils",
+      "Sandy soil",
+      "Stratified soils"
+    ],
+    "body": "Westergaard's stress distribution theory models horizontally stratified (layered) soils with rigid horizontal reinforcement.",
+    "citation": {
+      "label": "Wikipedia — Soil mechanics",
+      "url": "https://en.wikipedia.org/wiki/Soil_mechanics"
+    },
+    "index": 3
+  },
+  "sem3_geotech1_2022_67_q1_s7": {
+    "text": "Group symbols assigned to silty sand and clayey sand are respectively",
+    "options": [
+      "SS &amp; CS",
+      "SM &amp; CS",
+      "SM &amp; SC",
+      "MS &amp; CS"
+    ],
+    "body": "In the Unified Soil Classification System (USCS), silty sand is denoted SM and clayey sand is denoted SC.",
+    "citation": {
+      "label": "Wikipedia — USCS",
+      "url": "https://en.wikipedia.org/wiki/Unified_Soil_Classification_System"
+    },
+    "index": 2
+  },
+  "sem3_geotech1_2022_67_q1_s8": {
+    "text": "Toughness Index of a soil is the ratio of",
+    "options": [
+      "Plasticity index to the flow index",
+      "Liquidity index to the flow index",
+      "Consistency index to the flow index",
+      "Shrinkage index to the flow index"
+    ],
+    "body": "Toughness index is defined as \\(I_T = I_P / I_F\\), the ratio of plasticity index to flow index.",
+    "citation": {
+      "label": "Wikipedia — Atterberg limits",
+      "url": "https://en.wikipedia.org/wiki/Atterberg_limits"
+    },
+    "index": 0
+  },
+  "sem3_geotech1_2022_67_q1_s9": {
+    "text": "An isobar is a curve which",
+    "options": [
+      "Joins points of equal horizontal stress",
+      "Joins points of equal vertical stress",
+      "Joins points of zero vertical stress",
+      "Joins points of maximum vertical stress"
+    ],
+    "body": "In soil mechanics, an isobar (stress contour) joins points of equal vertical stress increment beneath a loaded area.",
+    "citation": {
+      "label": "Wikipedia — Isobar",
+      "url": "https://en.wikipedia.org/wiki/Isobar"
+    },
+    "index": 1
+  },
+  "sem3_geotech1_2022_67_q1_s10": {
+    "text": "The water of a highly organic soil is determined in an over a temperature of:",
+    "options": [
+      "105°C",
+      "80°C",
+      "60°C",
+      "27°C"
+    ],
+    "body": "For highly organic soils, oven-drying is performed at a lower temperature of about 60 °C to prevent oxidation and burning of organic matter.",
+    "citation": {
+      "label": "Wikipedia — Water content",
+      "url": "https://en.wikipedia.org/wiki/Water_content"
+    },
+    "index": 2
+  },
+  "sem3_geotech1_2024_101503_q1_s1": {
+    "text": "Specific gravity refers to the ratio of the weight of soil solids to",
+    "options": [
+      "Weight of equal volume of water",
+      "Unit weight of wet soil",
+      "Weight of dry air",
+      "Volume of air voids"
+    ],
+    "body": "Specific gravity of soil solids is the ratio of the weight of a given volume of solids to the weight of an equal volume of distilled water.",
+    "citation": {
+      "label": "Wikipedia — Specific gravity",
+      "url": "https://en.wikipedia.org/wiki/Specific_gravity"
+    },
+    "index": 0
+  },
+  "sem3_geotech1_2024_101503_q1_s2": {
+    "text": "If the moisture content of a soil is 20% and the dry weight is 100g, what is the\nweight of water?",
+    "options": [
+      "10g",
+      "20g",
+      "25g",
+      "30g"
+    ],
+    "body": "Water weight \\(W_w = w \\times W_s = 0.20 \\times 100\\text{ g} = 20\\text{ g}\\).",
+    "citation": {
+      "label": "Wikipedia — Water content",
+      "url": "https://en.wikipedia.org/wiki/Water_content"
+    },
+    "index": 1
+  },
+  "sem3_geotech1_2024_101503_q1_s3": {
+    "text": "Plasticity of soil refers to the",
+    "options": [
+      "Soil's ability to retain moisture",
+      "Soil's ability to undergo deformation without cracking",
+      "Soil's resistance to deformation",
+      "Soil's permeability"
+    ],
+    "body": "Plasticity is the ability of a fine-grained soil to undergo deformation (molding) without cracking or crumbling.",
+    "citation": {
+      "label": "Wikipedia — Plasticity",
+      "url": "https://en.wikipedia.org/wiki/Plasticity_(physics)"
+    },
+    "index": 1
+  },
+  "sem3_geotech1_2024_101503_q1_s4": {
+    "text": "A soil sample has a shrinkage limit of 10% and specific gravity of soil solids of\n2.7. The porosity of the soil at shrinkage limit is",
+    "options": [
+      "21.2%",
+      "52.7%",
+      "30%",
+      "70%"
+    ],
+    "body": "At the shrinkage limit, soil is still saturated (\\(S = 1\\)): \\(e = w_s G_s = 0.10 \\times 2.7 = 0.27\\). Porosity \\(n = \\frac{e}{1 + e} = \\frac{0.27}{1.27} = 21.26\\% \\approx 21.2\\%\\).",
+    "citation": {
+      "label": "Wikipedia — Porosity",
+      "url": "https://en.wikipedia.org/wiki/Porosity"
+    },
+    "index": 0
+  },
+  "sem3_geotech1_2024_101503_q1_s5": {
+    "text": "Which instrument is commonly used to determine liquid limit?",
+    "options": [
+      "Proctor apparatus",
+      "CBR apparatus",
+      "Casagrande apparatus",
+      "Core cutter"
+    ],
+    "body": "Casagrande's liquid limit apparatus is the standard instrument for determining the liquid limit of fine-grained soils.",
+    "citation": {
+      "label": "Wikipedia — Atterberg limits",
+      "url": "https://en.wikipedia.org/wiki/Atterberg_limits"
+    },
+    "index": 2
+  },
+  "sem3_geotech1_2024_101503_q1_s6": {
+    "text": "Darcy's law states that the velocity of flow is directly proportional to",
+    "options": [
+      "Area",
+      "Hydraulic gradient",
+      "Time",
+      "Soil weight"
+    ],
+    "body": "Darcy's law states \\(v = k i\\), so superficial flow velocity is directly proportional to the hydraulic gradient \\(i\\).",
+    "citation": {
+      "label": "Wikipedia — Darcy's law",
+      "url": "https://en.wikipedia.org/wiki/Darcy%27s_law"
+    },
+    "index": 1
+  },
+  "sem3_geotech1_2024_101503_q1_s7": {
+    "text": "Maximum dry density is achieved at",
+    "options": [
+      "Zero moisture",
+      "Optimum moisture",
+      "Air-dried condition",
+      "High moisture"
+    ],
+    "body": "In a compaction test, maximum dry density (MDD) is reached at the optimum moisture content (OMC).",
+    "citation": {
+      "label": "Wikipedia — Proctor compaction test",
+      "url": "https://en.wikipedia.org/wiki/Proctor_compaction_test"
+    },
+    "index": 1
+  },
+  "sem3_geotech1_2024_101503_q1_s8": {
+    "text": "Contact pressure under a rigid footing is generally",
+    "options": [
+      "Parabolic",
+      "Uneven",
+      "Sinusoidal",
+      "Uniform"
+    ],
+    "body": "Contact pressure beneath a rigid footing is non-uniform (uneven): higher at the edges in cohesive soils and higher at the center in cohesionless sands.",
+    "citation": {
+      "label": "Wikipedia — Soil mechanics",
+      "url": "https://en.wikipedia.org/wiki/Soil_mechanics"
+    },
+    "index": 1
+  },
+  "sem3_geotech1_2024_101503_q1_s9": {
+    "text": "The ratio of volume of water present in a given soil mass to the total volume of\nits void is known as",
+    "options": [
+      "Porosity",
+      "Percentage voids",
+      "Void ratio",
+      "Degree of saturation"
+    ],
+    "body": "Degree of saturation \\(S = V_w / V_v\\) is the ratio of water volume to total void volume.",
+    "citation": {
+      "label": "Wikipedia — Soil",
+      "url": "https://en.wikipedia.org/wiki/Soil"
+    },
+    "index": 3
+  },
+  "sem3_geotech1_2024_101503_q1_s10": {
+    "text": "Permeability is highest in",
+    "options": [
+      "Clay",
+      "Silt",
+      "Silty clay",
+      "Gravel"
+    ],
+    "body": "Coarse gravel has the largest interconnected pore spaces and therefore the highest hydraulic conductivity (permeability) among the listed soils.",
+    "citation": {
+      "label": "Wikipedia — Permeability (earth sciences)",
+      "url": "https://en.wikipedia.org/wiki/Permeability_(earth_sciences)"
+    },
+    "index": 3
+  },
+  "sem3_geotech1_2025_101503_q1_s1": {
+    "text": "Soil mechanics mainly deals with the study of",
+    "options": [
+      "Steel structures",
+      "Fluid flow only",
+      "Behaviour of soils under loads",
+      "Rock blasting"
+    ],
+    "body": "Soil mechanics studies the mechanical behavior, strength, deformation, and stability of soils under applied loads.",
+    "citation": {
+      "label": "Wikipedia — Soil mechanics",
+      "url": "https://en.wikipedia.org/wiki/Soil_mechanics"
+    },
+    "index": 2
+  },
+  "sem3_geotech1_2025_101503_q1_s2": {
+    "text": "Void ratio is defined as",
+    "options": [
+      "Volume of solids/volume of voids",
+      "Total volume/volume of solids",
+      "Volume of voids/volume of solids",
+      "Volume of water/volume of air"
+    ],
+    "body": "Void ratio is defined as the volume of voids divided by the volume of soil solids (\\(e = V_v / V_s\\)).",
+    "citation": {
+      "label": "Wikipedia — Void ratio",
+      "url": "https://en.wikipedia.org/wiki/Void_ratio"
+    },
+    "index": 2
+  },
+  "sem3_geotech1_2025_101503_q1_s3": {
+    "text": "The water content of soil is commonly determined by",
+    "options": [
+      "Pycnometer method",
+      "Oven drying method",
+      "Core cutter method",
+      "Sand replacement method"
+    ],
+    "body": "Soil water content is most commonly determined in the laboratory using the oven-drying method.",
+    "citation": {
+      "label": "Wikipedia — Water content",
+      "url": "https://en.wikipedia.org/wiki/Water_content"
+    },
+    "index": 1
+  },
+  "sem3_geotech1_2025_101503_q1_s4": {
+    "text": "Liquid limit of soil is determined using",
+    "options": [
+      "Proctor apparatus",
+      "Direct shear apparatus",
+      "Triaxial apparatus",
+      "Casagrande apparatus"
+    ],
+    "body": "Casagrande's apparatus is used to determine the liquid limit of cohesive soils.",
+    "citation": {
+      "label": "Wikipedia — Atterberg limits",
+      "url": "https://en.wikipedia.org/wiki/Atterberg_limits"
+    },
+    "index": 3
+  },
+  "sem3_geotech1_2025_101503_q1_s5": {
+    "text": "Darcy's law is valid for",
+    "options": [
+      "Turbulent flow",
+      "Compressible flow",
+      "Unsteady flow",
+      "Laminar flow"
+    ],
+    "body": "Darcy's law is valid only for laminar seepage flow through saturated porous media.",
+    "citation": {
+      "label": "Wikipedia — Darcy's law",
+      "url": "https://en.wikipedia.org/wiki/Darcy%27s_law"
+    },
+    "index": 3
+  },
+  "sem3_geotech1_2025_101503_q1_s6": {
+    "text": "The coefficient of permeability is expressed in",
+    "options": [
+      "m/s",
+      "m^(2)/s",
+      "kg/m^(3)",
+      "N/m^(2)"
+    ],
+    "body": "Coefficient of permeability (hydraulic conductivity \\(k\\)) has SI units of velocity: m/s.",
+    "citation": {
+      "label": "Wikipedia — Permeability (earth sciences)",
+      "url": "https://en.wikipedia.org/wiki/Permeability_(earth_sciences)"
+    },
+    "index": 0
+  },
+  "sem3_geotech1_2025_101503_q1_s7": {
+    "text": "Effective stress principle was proposed by",
+    "options": [
+      "Rankine",
+      "Boussinesq",
+      "Terzaghi",
+      "Coulomb"
+    ],
+    "body": "Karl Terzaghi formulated the effective stress principle (\\(\\sigma' = \\sigma - u\\)), foundational to modern soil mechanics.",
+    "citation": {
+      "label": "Wikipedia — Effective stress",
+      "url": "https://en.wikipedia.org/wiki/Effective_stress"
+    },
+    "index": 2
+  },
+  "sem3_geotech1_2025_101503_q1_s8": {
+    "text": "Quick sand condition occurs when",
+    "options": [
+      "Effective stress becomes zero",
+      "Soil becomes dry",
+      "Water content becomes zero",
+      "Unit weight increases"
+    ],
+    "body": "Quicksand condition occurs when upward seepage pressure balances submerged soil weight, reducing effective stress to zero.",
+    "citation": {
+      "label": "Wikipedia — Quicksand",
+      "url": "https://en.wikipedia.org/wiki/Quicksand"
+    },
+    "index": 0
+  },
+  "sem3_geotech1_2025_101503_q1_s9": {
+    "text": "Optimum moisture content is obtained from",
+    "options": [
+      "Consolidation test",
+      "Permeability test",
+      "Shear test",
+      "Compaction test"
+    ],
+    "body": "Optimum moisture content (OMC) is obtained from a Proctor compaction test.",
+    "citation": {
+      "label": "Wikipedia — Proctor compaction test",
+      "url": "https://en.wikipedia.org/wiki/Proctor_compaction_test"
+    },
+    "index": 3
+  },
+  "sem3_geotech1_2025_101503_q1_s10": {
+    "text": "Newmark's influence chart is used for",
+    "options": [
+      "Soil classification",
+      "Flow net construction",
+      "Stress distribution analysis",
+      "Compaction control"
+    ],
+    "body": "Newmark's influence chart is a graphical tool used to compute vertical stress increments under irregularly shaped loaded areas.",
+    "citation": {
+      "label": "Wikipedia — Newmark's influence chart",
+      "url": "https://en.wikipedia.org/wiki/Newmark%27s_influence_chart"
+    },
+    "index": 2
   }
 }

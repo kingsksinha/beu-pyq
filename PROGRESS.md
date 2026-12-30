@@ -11,13 +11,13 @@ Run `npm test` (or `node scripts/audit_answers.mjs`) to reproduce:
 | Examination papers | 508 | 508 | 0 |
 | Subjects | 125 | 125 | 0 |
 | Total subquestions | 12,738 | 12,738 | 0 |
-| Total `src/data/solutions.json` entries | **2,579** | 2,439 | +140 |
-| Referenced MCQ answers | **1,857** | 1,722 | +135 |
+| Total `src/data/solutions.json` entries | **2,699** | 2,579 | +120 |
+| Referenced MCQ answers | **1,971** | 1,857 | +114 |
 | Referenced written answers | **585** | 585 | 0 |
-| Referenced but ungraded MCQs | **137** | 132 | +5 |
+| Referenced but ungraded MCQs | **143** | 137 | +6 |
 | Unverified study notes | **0** | 0 | 0 |
 | Missing question statements | 110 | 110 | 0 |
-| Missing solutions | **10,049** | 10,189 | -140 |
+| Missing solutions | **9,929** | 10,049 | -120 |
 
 Note: Solutions are academically referenced study solutions, not official BEU answer keys.
 
@@ -140,11 +140,17 @@ Downloaded and visually read 7 original PDFs from `Beuconnect/beu-pyq-pdfs` (`10
 - Verified all numericals in Node (`6 units`, `7.2 g/cm³`, `0.0252 N·s/m²`, `80%`, `0.2`).
 - All 96 Wikipedia citation URLs verified HTTP 200 before writing.
 
-### Batch 25 & 26 (current) — 140 Hydraulic Engineering & Hydrology MCQs (**Crossed 2,500+ Total Solutions!**)
+### Batch 25 & 26 (`6aaa886`) — 140 Hydraulic Engineering & Hydrology MCQs (**Crossed 2,500+ Total Solutions!**)
 - **Hydraulic Engineering (`hydraulic`)**: Completed all **70/70** remaining MCQs (**68 graded**, **2 ungraded**: `2026_101404_q1_s4` missing decimal points in specific energy options, `2021_76_q1_s8` missing discharge/velocity).
 - **Hydrology (`hydro`)**: Completed all **70/70** remaining MCQs (**67 graded**, **3 ungraded**: `2022_79_q1_s6` and `2023_78_q1_s3` runoff exponent typo, `2023_78_q1_s6` `46.86%` not listed).
 - Verified all numericals in Node (`10.83 m³/s`, `1.66 m`, `0.8 m`, `1.087 m`, `1.65 m`, `2.32 m`, `2.95 m`, `100 cm`, `56 cm`, `50 h`, `46.86%`).
 - All 53 Wikipedia citation URLs verified HTTP 200 before writing.
+
+### Batch 27 & 28 (current) — 120 Engineering Mechanics & Geotechnical Eng-1 MCQs (**Missing < 10,000!**)
+- **Engineering Mechanics (`em`)**: Completed all **60/60** remaining MCQs (**58 graded**, **2 ungraded**: `2024_100310_q1_s3` identical options mid-span / point of load application, `2021_24_q1_s3` missing Lami's theorem figure).
+- **Geotechnical Engineering-1 (`geotech1`)**: Completed all **60/60** remaining MCQs (**56 graded**, **4 ungraded**: `2026_101403_q1_s3/s9/s10` truncated options, `2021_68_q1_s7` missing `15×10⁻⁶ m/s`).
+- Verified all numericals in Node (`62.5 m`, `s=9 m / a=2`, `η=62.5%`, `5 m`, `S=55.67%`, `ρ_d=2.0`, `i_c=1.0`, `47.83 kPa`, `1.5 m`, `n=21.26%`).
+- All 62 Wikipedia citation URLs verified HTTP 200 before writing.
 
 ## Unresolved Diagram & Stem Issues
 - **Missing `100212` (BEE 2026) diagrams**: `Q2(a)` partial (supply voltage missing), `Q4(a)` missing, `Q5(b)` missing, `Q7(b)` missing. No alternate source found online; no values fabricated.
@@ -152,7 +158,7 @@ Downloaded and visually read 7 original PDFs from `Beuconnect/beu-pyq-pdfs` (`10
 - **Missing question statements**: **110** empty-text rows, mostly `q9_s1` / `q8_s1` short-note extractor artifacts.
 
 ## Recommended Next Steps
-1. **Phase 3 (Core Engineering MCQs)**: `em` (60), `geotech1` (60), `structure` (60), `env1` (60), `dome` (52).
+1. **Phase 3 (Core Engineering MCQs)**: `structure` (60), `env1` (60), `dome` (52), `solid` (50), `doss` (50).
 2. **Phase 2**: Audit remaining BEU Connect PDFs for truncated options & recover the **110 empty `q9_s1`/`q8_s1` short-note stems**.
 2. Audit/clean/restore the 110 empty `q9_s1`/`q8_s1` short-note stems.
 3. Continue recovering or annotating the 305 missing legacy diagram files under `public/img/beu/diagram/`.
