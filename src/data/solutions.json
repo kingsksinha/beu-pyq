@@ -9685,6 +9685,691 @@
       "url": "https://support.mozilla.org/en-US/kb/pop-blocker-settings-exceptions-troubleshooting"
     }
   },
+  "sem1_bee_2026_100212_q1_s1": {
+    "text": "The RMS value of alternating current is the value of DC current that produces",
+    "options": [
+      "Same magnetic field only",
+      "Same peak value",
+      "Same heating effect",
+      "Same frequency"
+    ],
+    "index": 2,
+    "body": "The RMS (root-mean-square) value of an alternating current is the equivalent steady DC value that delivers the **same average heating effect (power dissipation)** in a given resistor over one complete cycle: $I_{\\text{rms}} = I_0 / \\sqrt{2}$.",
+    "citation": {
+      "label": "15.2 Simple AC Circuits - University Physics Volume 2 | OpenStax",
+      "url": "https://openstax.org/books/university-physics-volume-2/pages/15-2-simple-ac-circuits"
+    }
+  },
+  "sem1_bee_2026_100212_q1_s2": {
+    "text": "In a DC motor, the function of commutator is to",
+    "options": [
+      "Reduce losses",
+      "Convert AC armature current into unidirectional torque-producing current",
+      "Increase field flux",
+      "Act as load"
+    ],
+    "index": 1,
+    "body": "In a DC motor, the split-ring commutator reverses the direction of current in each armature coil as it crosses the magnetic neutral axis, keeping the electromagnetic torque **unidirectional**.",
+    "citation": {
+      "label": "Annamacharya University · DC machines",
+      "url": "https://annamacharyauniversity.edu.in/wp-content/uploads/2025/10/1.-Basic-Electrical-and-Electronics-Engineering.pdf"
+    }
+  },
+  "sem1_bee_2026_100212_q1_s3": {
+    "text": "The power factor of a purely resistive circuit is",
+    "options": [
+      "0",
+      "0.5 lagging",
+      "1",
+      "0.8 leading"
+    ],
+    "index": 2,
+    "body": "In a purely resistive AC circuit, voltage and current are in phase ($\\phi = 0^\\circ$). Hence the power factor is $\\cos \\phi = \\cos 0^\\circ = 1$ (unity).",
+    "citation": {
+      "label": "15.4 Power in an AC Circuit - University Physics Volume 2 | OpenStax",
+      "url": "https://openstax.org/books/university-physics-volume-2/pages/15-4-power-in-an-ac-circuit"
+    }
+  },
+  "sem1_bee_2026_100212_q1_s4": {
+    "text": "A commonly used solder in electrical work is an alloy of",
+    "options": [
+      "Copper and zinc",
+      "Tin and lead",
+      "Iron and carbon",
+      "Aluminium and nickel"
+    ],
+    "index": 1,
+    "body": "Conventional electrical solder is an alloy of **tin and lead** (commonly 60/40 or 63/37 Sn-Pb eutectic alloy) due to its low melting point and good wetting properties.",
+    "citation": {
+      "label": "University of Colorado · Soldering",
+      "url": "https://physicslabs.colorado.edu/courses/phys-3330/resources/soldering/"
+    }
+  },
+  "sem1_bee_2026_100212_q1_s5": {
+    "text": "In a three phase star connection, the line voltage is",
+    "options": [
+      "Equal to phase voltage",
+      "Less than phase voltage",
+      "√3 times phase voltage",
+      "3 times phase voltage"
+    ],
+    "index": 2,
+    "body": "In a balanced three-phase star (Y) connection, the line current equals the phase current ($I_L = I_{ph}$), while the line voltage is $V_L = \\sqrt{3}\\, V_{ph}$.",
+    "citation": {
+      "label": "Three-phase Y and Delta Configurations | Polyphase AC Circuits | Electronics Textbook",
+      "url": "https://www.allaboutcircuits.com/textbook/alternating-current/chpt-10/three-phase-y-delta-configurations/"
+    }
+  },
+  "sem1_bee_2026_100212_q1_s6": {
+    "text": "A star-connected network has arms 3 Ω, 3 Ω and 3 Ω. The equivalent delta resistance of each side is",
+    "options": [
+      "3 Ω",
+      "6 Ω",
+      "9 Ω",
+      "12 Ω"
+    ],
+    "index": 2,
+    "body": "For a balanced star network with each arm $R_Y = 3\\,\\Omega$, each side of the equivalent delta network is $R_\\Delta = 3 R_Y = 3 \\times 3 = 9\\,\\Omega$.",
+    "citation": {
+      "label": "Star and delta",
+      "url": "https://www.electronics-tutorials.ws/dccircuits/dcp_10.html"
+    }
+  },
+  "sem1_bee_2026_100212_q1_s7": {
+    "text": "A 12 V DC source feeds two series resistors of 2 Ω and 4 Ω. The voltage across the 4 Ω resistor is",
+    "options": [
+      "4 V",
+      "6 V",
+      "8 V",
+      "12 V"
+    ],
+    "index": 2,
+    "body": "By the voltage divider rule, $V_{4\\Omega} = V \\cdot \\frac{R_2}{R_1 + R_2} = 12 \\times \\frac{4}{2 + 4} = 12 \\times \\frac{4}{6} = 8\\text{ V}$.",
+    "citation": {
+      "label": "10.3 Kirchhoff's Rules - University Physics Volume 2 | OpenStax",
+      "url": "https://openstax.org/books/university-physics-volume-2/pages/10-3-kirchhoffs-rules"
+    }
+  },
+  "sem1_bee_2026_100212_q1_s8": {
+    "text": "Eddy current loss can be reduced by",
+    "options": [
+      "Using solid thick core",
+      "Laminating the core",
+      "Increasing current",
+      "Reducing number of turns to zero"
+    ],
+    "index": 1,
+    "body": "Eddy current losses are proportional to the square of the thickness of the conducting path ($P_e \\propto t^2$). **Laminating the core** with thin insulated steel sheets increases the resistance to eddy currents and drastically reduces loss.",
+    "citation": {
+      "label": "13.5 Eddy Currents - University Physics Volume 2 | OpenStax",
+      "url": "https://openstax.org/books/university-physics-volume-2/pages/13-5-eddy-currents"
+    }
+  },
+  "sem1_bee_2026_100212_q1_s9": {
+    "text": "A balanced three-phase load takes line voltage 400 V and line current 10 A at 0.8 pf. Total power is",
+    "options": [
+      "3200 W",
+      "4000 W",
+      "5542 W",
+      "6928 W"
+    ],
+    "index": 2,
+    "body": "For a balanced three-phase load, total active power is $P = \\sqrt{3}\\, V_L I_L \\cos\\phi = \\sqrt{3} \\times 400 \\times 10 \\times 0.8 = 5542.56\\text{ W} \\approx 5542\\text{ W}$.",
+    "citation": {
+      "label": "Three-phase Y and Delta Configurations | Polyphase AC Circuits | Electronics Textbook",
+      "url": "https://www.allaboutcircuits.com/textbook/alternating-current/chpt-10/three-phase-y-delta-configurations/"
+    }
+  },
+  "sem1_bee_2026_100212_q1_s10": {
+    "text": "Magnetomotive force is analogous to",
+    "options": [
+      "Electric current",
+      "Resistance",
+      "Voltage",
+      "Conductance"
+    ],
+    "index": 2,
+    "body": "In the magnetic-to-electric circuit analogy, magnetomotive force (MMF, $\\mathcal{F} = NI$) drives magnetic flux just as **voltage (EMF)** drives electric current ($\\Phi = \\text{MMF}/\\mathcal{R}$ vs. $I = V/R$).",
+    "citation": {
+      "label": "Annamacharya University · DC machines",
+      "url": "https://annamacharyauniversity.edu.in/wp-content/uploads/2025/10/1.-Basic-Electrical-and-Electronics-Engineering.pdf"
+    }
+  },
+  "sem1_pps_2026_100203_q1_s1": {
+    "text": "What is the output of the following C-code?\nmain()\n{\nint j = 4;\n(!j != 1 ? printf(\"\\nWelcome\") : printf(\"\\nGood Bye\"));\n}",
+    "options": [
+      "Welcome",
+      "Good Bye",
+      "Welcome Good Bye",
+      "Compilation Error"
+    ],
+    "index": 0,
+    "body": "With `j = 4`, logical NOT gives `!j = 0`. Then `0 != 1` evaluates to true (`1`), so the ternary operator executes the first branch and prints `Welcome` (preceded by a newline). Verified by compiling and running with GCC 16.2 (`-std=c11`, adding `#include <stdio.h>` and `int main(void)`): output is `Welcome`.",
+    "citation": {
+      "label": "WG14 · C11 committee draft N1570",
+      "url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf"
+    }
+  },
+  "sem1_pps_2026_100203_q1_s2": {
+    "text": "The purpose of \"r+\" mode is to",
+    "options": [
+      "Open file only for reading",
+      "Open file only for writing",
+      "Open file for both reading and writing",
+      "None of these"
+    ],
+    "index": 2,
+    "body": "In `fopen(filename, \"r+\")`, the `\"r+\"` mode opens an **existing** file for **both reading and writing** (update mode) without truncating its contents (ISO/IEC 9899:2011 §7.21.5.3).",
+    "citation": {
+      "label": "WG14 · C11 committee draft N1570",
+      "url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf"
+    }
+  },
+  "sem1_pps_2026_100203_q1_s3": {
+    "text": "Which of the following is a bitwise operator?",
+    "options": [
+      "<",
+      "<=",
+      "<<",
+      "&&"
+    ],
+    "index": 2,
+    "body": "`<<` is the **bitwise left-shift operator**. The others are relational (`<`, `<=`) and logical AND (`&&`) operators.",
+    "citation": {
+      "label": "WG14 · C11 committee draft N1570",
+      "url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf"
+    }
+  },
+  "sem1_pps_2026_100203_q1_s4": {
+    "text": "Members of a union use",
+    "options": [
+      "Different storage locations",
+      "No storage locations",
+      "Same storage locations",
+      "None of these"
+    ],
+    "index": 2,
+    "body": "All members of a `union` overlap at the **same starting memory location**; the union’s size is at least the size of its largest member (plus any required padding).",
+    "citation": {
+      "label": "WG14 · C11 committee draft N1570",
+      "url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf"
+    }
+  },
+  "sem1_pps_2026_100203_q1_s5": {
+    "text": "Consider the following function implemented in C:\nvoid printxy(int x, int y)\n{\nint *ptr;\nx = 0;\nptr = &x;\ny = *ptr;\n*ptr = 1;\nprintf(\"%d,%d\", x, y);\n}",
+    "options": [
+      "0, 0",
+      "0, 1",
+      "1, 0",
+      "1, 1"
+    ],
+    "index": 2,
+    "body": "Step-by-step trace: `x = 0`; `ptr = &x`; `y = *ptr` assigns `y = 0`; `*ptr = 1` sets `x = 1` while `y` stays `0`. Therefore `printf(\"%d,%d\", x, y)` outputs **`1,0`**. Verified with GCC 16.2 (`-std=c11`).",
+    "citation": {
+      "label": "WG14 · C11 committee draft N1570",
+      "url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf"
+    }
+  },
+  "sem1_pps_2026_100203_q1_s6": {
+    "text": "The size of a pointer to a float array of size 10 is",
+    "options": [
+      "40 bytes",
+      "4 bytes",
+      "20 bytes",
+      "Can't be determined"
+    ],
+    "body": "In ISO C, the size of a pointer (`sizeof(float (*)[10])` or `sizeof(float *)`) is **implementation-defined**—typically 4 bytes on 32-bit platforms and 8 bytes on 64-bit platforms (not 40 bytes, which is the size of the array itself). Because the paper does not specify the target architecture, option (b) `4 bytes` assumes a 32-bit system while option (d) `Can't be determined` reflects the general C standard. Left ungraded.",
+    "citation": {
+      "label": "WG14 · C11 committee draft N1570",
+      "url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf"
+    }
+  },
+  "sem1_pps_2026_100203_q1_s7": {
+    "text": "A function may contain",
+    "options": [
+      "One return statement",
+      "More than two return statements",
+      "Two return statements",
+      "None of these"
+    ],
+    "body": "In C, a function may contain zero, one, two, or more than two `return` statements (e.g., inside `if`/`else` branches). Since options (a), (b), and (c) are all individually valid in C, the question is ambiguous as a single-choice MCQ and is left ungraded.",
+    "citation": {
+      "label": "WG14 · C11 committee draft N1570",
+      "url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf"
+    }
+  },
+  "sem1_pps_2026_100203_q1_s8": {
+    "text": "What would be the output of the following program?\nint main()\n{\nfloat a = 3.15529;\nprintf(\"\\n%6.2f\", a);\n}",
+    "options": [
+      "16",
+      "15",
+      "15529",
+      "Compilation error"
+    ],
+    "body": "Compiling and running with GCC 16.2 (`-std=c11`) prints `  3.16` (field width 6, rounded to 2 decimal places). None of the printed options (`16`, `15`, `15529`, `Compilation error`) matches `3.16`—likely the leading `3.` was lost during printing or transcription. Left ungraded.",
+    "citation": {
+      "label": "WG14 · C11 committee draft N1570",
+      "url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf"
+    }
+  },
+  "sem1_pps_2026_100203_q1_s9": {
+    "text": "Determine the output for the given program:\n#include<stdio.h>\n#define mul(x) x*8\nint main()\n{\nint y = mul(10/3);\nprintf(\"%d\", y);\n}",
+    "options": [
+      "0",
+      "24",
+      "24.33",
+      "26.64"
+    ],
+    "index": 1,
+    "body": "Macro substitution performs textual replacement without parentheses: `mul(10/3)` expands to `10/3*8`. Because `/` and `*` are left-associative with equal precedence, integer division evaluates `(10/3)` to `3`, and `3 * 8 = 24`. Verified with GCC 16.2 (`-std=c11`): output is **`24`**.",
+    "citation": {
+      "label": "WG14 · C11 committee draft N1570",
+      "url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf"
+    }
+  },
+  "sem1_pps_2026_100203_q1_s10": {
+    "text": "In C, if you pass an array as an argument to a function, what actually gets passed?",
+    "options": [
+      "Value of elements in array",
+      "Base address of the array",
+      "First element of the array",
+      "Address of the last element of array"
+    ],
+    "index": 1,
+    "body": "When an array is passed to a function in C, it decays to a pointer to its first element—that is, the **base address of the array** is passed (ISO/IEC 9899:2011 §6.3.2.1).",
+    "citation": {
+      "label": "WG14 · C11 committee draft N1570",
+      "url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf"
+    }
+  },
+  "sem1_phy_2025_20_q1_s1": {
+    "text": "Source for Optical fibre communication can be",
+    "options": [
+      "LED",
+      "Ordinary light",
+      "LASER",
+      "Both (i) &amp; (ii)"
+    ],
+    "body": "Both **LED** (i) and **LASER** (iii) are standard optical sources used in fibre-optic communication. Option (d) prints `Both (i) & (ii)` (LED and Ordinary light), which appears to be a typo for `(i) & (iii)`. Because no single printed option is unambiguously right, this item is left ungraded.",
+    "citation": {
+      "label": "1.4 Total Internal Reflection - University Physics Volume 3 | OpenStax",
+      "url": "https://openstax.org/books/university-physics-volume-3/pages/1-4-total-internal-reflection"
+    }
+  },
+  "sem1_phy_2025_20_q1_s2": {
+    "text": "A light emitting diode is",
+    "options": [
+      "Lightly doped",
+      "Heavily doped",
+      "Zener Diode",
+      "Intrinsic Semiconductor"
+    ],
+    "index": 1,
+    "body": "A light-emitting diode (LED) is a **heavily doped** p-n junction diode (commonly using direct-bandgap III–V semiconductors) operated in forward bias to emit photons via radiative electron–hole recombination.",
+    "citation": {
+      "label": "9.5 Semiconductor Devices - University Physics Volume 3 | OpenStax",
+      "url": "https://openstax.org/books/university-physics-volume-3/pages/9-5-semiconductor-devices"
+    }
+  },
+  "sem1_phy_2025_22_q1_s1": {
+    "text": "Which phenomenon explains the wave nature of light?",
+    "options": [
+      "Interference",
+      "Diffraction",
+      "Polarization",
+      "All the above"
+    ],
+    "index": 3,
+    "body": "Interference, diffraction, and polarization are all wave phenomena that cannot be explained by geometric rays alone; hence **All the above** demonstrate the wave nature of light.",
+    "citation": {
+      "label": "3.1 Young’s Double-Slit Interference - University Physics Volume 3 | OpenStax",
+      "url": "https://openstax.org/books/university-physics-volume-3/pages/3-1-youngs-double-slit-interference"
+    }
+  },
+  "sem1_phy_2025_22_q1_s3": {
+    "text": "On reflection from denser medium what is the phase change in light wave?",
+    "options": [
+      "180°",
+      "90°",
+      "135°",
+      "0°"
+    ],
+    "index": 0,
+    "body": "When a light wave reflects from a boundary into a medium of higher refractive index (optically denser medium), it undergoes a phase reversal of **$\\pi$ radians ($180^\\circ$)**.",
+    "citation": {
+      "label": "3.2 Mathematics of Interference - University Physics Volume 3 | OpenStax",
+      "url": "https://openstax.org/books/university-physics-volume-3/pages/3-2-mathematics-of-interference"
+    }
+  },
+  "sem1_phy_2024_43_q1_s1": {
+    "text": "Which of the following principle explains that electrons do not exist inside the nucleus?",
+    "options": [
+      "Heisenberg’s uncertainty principle",
+      "Einstein’s photo-electric effect",
+      "Huygen’s principle",
+      "All the above"
+    ],
+    "index": 0,
+    "body": "Confining an electron within nuclear dimensions ($\\Delta x \\sim 10^{-14}\\text{ m}$) implies by **Heisenberg’s uncertainty principle** ($\\Delta x\\,\\Delta p \\ge \\hbar/2$) a kinetic energy far larger than observed beta-particle energies, showing electrons cannot reside inside the nucleus.",
+    "citation": {
+      "label": "7.2 The Heisenberg Uncertainty Principle - University Physics Volume 3 | OpenStax",
+      "url": "https://openstax.org/books/university-physics-volume-3/pages/7-2-the-heisenberg-uncertainty-principle"
+    }
+  },
+  "sem1_phy_2024_43_q1_s3": {
+    "text": "Which phenomenon explains the particle nature of light?",
+    "options": [
+      "Photoelectric effect",
+      "Pair production",
+      "Blackbody radiation",
+      "All the above"
+    ],
+    "index": 3,
+    "body": "The photoelectric effect, pair production, and blackbody radiation are all quantum phenomena explained by the particle (photon) nature of light; hence **All the above**.",
+    "citation": {
+      "label": "6.2 Photoelectric Effect - University Physics Volume 3 | OpenStax",
+      "url": "https://openstax.org/books/university-physics-volume-3/pages/6-2-photoelectric-effect"
+    }
+  },
+  "sem1_phy_2023_44_q1_s1": {
+    "text": "The curl of electric field is",
+    "options": [
+      "always zero",
+      "never zero",
+      "sometimes zero",
+      "undefined"
+    ],
+    "index": 2,
+    "body": "By Faraday’s law in differential form, $\\nabla \\times \\vec{E} = -\\frac{\\partial \\vec{B}}{\\partial t}$. It is zero in electrostatics ($\\partial \\vec{B}/\\partial t = 0$) and nonzero when the magnetic field varies with time. Therefore, the curl of $\\vec{E}$ is **sometimes zero**.",
+    "citation": {
+      "label": "13.1 Faraday’s Law - University Physics Volume 2 | OpenStax",
+      "url": "https://openstax.org/books/university-physics-volume-2/pages/13-1-faradays-law"
+    }
+  },
+  "sem1_phy_2023_44_q1_s2": {
+    "text": "Faraday cage protects from lightning strike because the cage material is",
+    "options": [
+      "very strong",
+      "conducting so it grounds the electricity",
+      "conducting so it shields electromagnetic waves",
+      "none of the above"
+    ],
+    "body": "A conducting enclosure shields its interior from external electric fields by redistributing charge on its outer surface (and routes lightning current around the exterior to ground). Options (b) \"grounds the electricity\" and (c) \"shields electromagnetic waves\" are both loosely phrased without matching the exact textbook statement cleanly, so this item is left ungraded.",
+    "citation": {
+      "label": "5.7 Conductors in Electrostatic Equilibrium - University Physics Volume 2 | OpenStax",
+      "url": "https://openstax.org/books/university-physics-volume-2/pages/5-7-conductors-in-electrostatic-equilibrium"
+    }
+  },
+  "sem1_phy_2023_44_q1_s3": {
+    "text": "Magnetic monopoles do not exist because",
+    "options": [
+      "they are extremely difficult to find",
+      "the magnetic field is solenoidal",
+      "monopoles become stable at extremely low temperatures",
+      "electric field is much stronger than magnetic field"
+    ],
+    "index": 1,
+    "body": "Gauss’s law for magnetism states $\\nabla \\cdot \\vec{B} = 0$, meaning the magnetic field is **solenoidal** (divergence-free) with closed field lines and no isolated magnetic monopoles.",
+    "citation": {
+      "label": "16.1 Maxwell’s Equations and Electromagnetic Waves - University Physics Volume 2 | OpenStax",
+      "url": "https://openstax.org/books/university-physics-volume-2/pages/16-1-maxwells-equations-and-electromagnetic-waves"
+    }
+  },
+  "sem1_phy_2023_44_q1_s4": {
+    "text": "Ampere’s law is incomplete because",
+    "options": [
+      "it was discovered many years ago",
+      "it is incompatible with the law of conservation of charge",
+      "it is valid only for time dependent currents",
+      "it is incompatible with the solenoidal nature of magnetic field"
+    ],
+    "index": 1,
+    "body": "For time-varying fields, taking the divergence of the original Ampère’s law yields $\\nabla \\cdot (\\nabla \\times \\vec{B}) = 0 = \\mu_0 \\nabla \\cdot \\vec{J}$, which contradicts the continuity equation $\\nabla \\cdot \\vec{J} = -\\partial\\rho/\\partial t$ (conservation of charge). Maxwell added the displacement current term $\\mu_0 \\varepsilon_0 \\partial\\vec{E}/\\partial t$ to resolve this.",
+    "citation": {
+      "label": "16.1 Maxwell’s Equations and Electromagnetic Waves - University Physics Volume 2 | OpenStax",
+      "url": "https://openstax.org/books/university-physics-volume-2/pages/16-1-maxwells-equations-and-electromagnetic-waves"
+    }
+  },
+  "sem1_phy_2023_44_q1_s5": {
+    "text": "Which of the following is true",
+    "options": [
+      "Maxwell’s equations are valid only for electrostatics",
+      "The divergence of magnetic field is zero only in magnetostatics",
+      "Maxwell’s equations hold only in empty space",
+      "Maxwell’s equations are valid under all circumstances"
+    ],
+    "index": 3,
+    "body": "Within classical electromagnetism, **Maxwell’s equations are valid under all circumstances** (both static and dynamic fields, in vacuum and in media). The other three statements restrict them incorrectly.",
+    "citation": {
+      "label": "16.1 Maxwell’s Equations and Electromagnetic Waves - University Physics Volume 2 | OpenStax",
+      "url": "https://openstax.org/books/university-physics-volume-2/pages/16-1-maxwells-equations-and-electromagnetic-waves"
+    }
+  },
+  "sem1_phy_2023_44_q1_s6": {
+    "text": "For a constant magnetic field \\( \\vec{B} = B_0 \\vec{k} \\) the vector potential \\( \\vec{A} \\) is",
+    "options": [
+      "0",
+      "\\( B_0 (-y \\hat{i} + x \\hat{j})/2 \\)",
+      "\\( B_0 (y \\hat{i} + x \\hat{j})/2 \\)",
+      "\\( B_0 (x \\hat{i} + y \\hat{j})/2 \\)"
+    ],
+    "index": 1,
+    "body": "Compute the curl of $\\vec{A} = \\frac{B_0}{2}(-y\\hat{i} + x\\hat{j})$: $\\nabla \\times \\vec{A} = \\left(\\frac{\\partial A_y}{\\partial x} - \\frac{\\partial A_x}{\\partial y}\\right)\\hat{k} = \\left(\\frac{B_0}{2} - \\left(-\\frac{B_0}{2}\\right)\\right)\\hat{k} = B_0\\hat{k}$.",
+    "citation": {
+      "label": "12.1 The Biot-Savart Law - University Physics Volume 2 | OpenStax",
+      "url": "https://openstax.org/books/university-physics-volume-2/pages/12-1-the-biot-savart-law"
+    }
+  },
+  "sem1_phy_2023_44_q1_s7": {
+    "text": "If you put a Dielectric slab between the plates of a parallel plate capacitor",
+    "options": [
+      "The electric field inside increases",
+      "The capacitance increases",
+      "The capacitance decreases",
+      "The potential difference between plates increases"
+    ],
+    "index": 1,
+    "body": "Inserting a dielectric slab with dielectric constant $\\kappa > 1$ increases capacitance by a factor of $\\kappa$: $C = \\kappa C_0$.",
+    "citation": {
+      "label": "8.4 Capacitor with a Dielectric - University Physics Volume 2 | OpenStax",
+      "url": "https://openstax.org/books/university-physics-volume-2/pages/8-4-capacitor-with-a-dielectric"
+    }
+  },
+  "sem1_phy_2023_44_q1_s8": {
+    "text": "Magnetic susceptibility of diamagnetic material is",
+    "options": [
+      "Positive",
+      "Negative",
+      "Zero",
+      "None of above"
+    ],
+    "index": 1,
+    "body": "Diamagnetic materials are weakly repelled by an applied magnetic field and have a small, **negative** magnetic susceptibility ($\\chi_m < 0$).",
+    "citation": {
+      "label": "12.7 Magnetism in Matter - University Physics Volume 2 | OpenStax",
+      "url": "https://openstax.org/books/university-physics-volume-2/pages/12-7-magnetism-in-matter"
+    }
+  },
+  "sem1_phy_2023_44_q1_s9": {
+    "text": "Lenz’s law is consequence of the law of conservation of",
+    "options": [
+      "Charge",
+      "Energy",
+      "Momentum",
+      "Mass"
+    ],
+    "index": 1,
+    "body": "Lenz’s law states that the induced current opposes the change in magnetic flux that produces it. This opposition ensures mechanical work is required to generate electrical energy, directly expressing the law of **conservation of energy**.",
+    "citation": {
+      "label": "13.1 Faraday’s Law - University Physics Volume 2 | OpenStax",
+      "url": "https://openstax.org/books/university-physics-volume-2/pages/13-1-faradays-law"
+    }
+  },
+  "sem1_phy_2023_44_q1_s10": {
+    "text": "Which of the following is not true about the electromagnetic waves",
+    "options": [
+      "They are transverse in nature",
+      "Electric field is perpendicular to magnetic field",
+      "Electric field is parallel to propagation vector \\(\\mathbf{K}\\)",
+      "Magnetic field is perpendicular to propagation vector \\(\\mathbf{K}\\)"
+    ],
+    "index": 2,
+    "body": "Electromagnetic waves in free space are transverse: $\\vec{E} \\perp \\vec{B}$, $\\vec{E} \\perp \\vec{k}$, and $\\vec{B} \\perp \\vec{k}$. Therefore, the statement that the electric field is **parallel** to the propagation vector $\\mathbf{K}$ is false.",
+    "citation": {
+      "label": "16.1 Maxwell’s Equations and Electromagnetic Waves - University Physics Volume 2 | OpenStax",
+      "url": "https://openstax.org/books/university-physics-volume-2/pages/16-1-maxwells-equations-and-electromagnetic-waves"
+    }
+  },
+  "sem1_phy_2026_100201_q1_s1": {
+    "text": "A glass window may be broken by a distant explosion due to __________",
+    "options": [
+      "Interference",
+      "Resonance",
+      "Diffraction",
+      "Polarization"
+    ],
+    "index": 1,
+    "body": "When the frequency of the shock/pressure wave from a distant explosion matches the natural frequency of the glass pane, **resonance** transfers large energy and builds up amplitude until the glass shatters.",
+    "citation": {
+      "label": "15.6 Forced Oscillations - University Physics Volume 1 | OpenStax",
+      "url": "https://openstax.org/books/university-physics-volume-1/pages/15-6-forced-oscillations"
+    }
+  },
+  "sem1_phy_2026_100201_q1_s2": {
+    "text": "Displacement and velocity graph of SHM is __________",
+    "options": [
+      "Parabolic",
+      "Circular",
+      "Elliptical",
+      "Linear"
+    ],
+    "index": 2,
+    "body": "In SHM, $x = A\\cos(\\omega t)$ and $v = -\\omega A\\sin(\\omega t)$. Eliminating $t$ gives $\\frac{x^2}{A^2} + \\frac{v^2}{(\\omega A)^2} = 1$, which is the equation of an **ellipse**.",
+    "citation": {
+      "label": "15.1 Simple Harmonic Motion - University Physics Volume 1 | OpenStax",
+      "url": "https://openstax.org/books/university-physics-volume-1/pages/15-1-simple-harmonic-motion"
+    }
+  },
+  "sem1_phy_2026_100201_q1_s3": {
+    "text": "For which angle of scattering is the Compton shift maximum?",
+    "options": [
+      "90°",
+      "180°",
+      "0°",
+      "None of the above"
+    ],
+    "index": 1,
+    "body": "The Compton wavelength shift is $\\Delta\\lambda = \\frac{h}{m_e c}(1 - \\cos\\theta)$. It attains its maximum value $\\Delta\\lambda_{\\max} = \\frac{2h}{m_e c}$ when $\\cos\\theta = -1$, i.e., at scattering angle **$\\theta = 180^\\circ$**.",
+    "citation": {
+      "label": "6.3 The Compton Effect - University Physics Volume 3 | OpenStax",
+      "url": "https://openstax.org/books/university-physics-volume-3/pages/6-3-the-compton-effect"
+    }
+  },
+  "sem1_phy_2026_100201_q1_s4": {
+    "text": "Which characterizes a photon?",
+    "options": [
+      "Both energy and momentum",
+      "Momentum, but not energy",
+      "Energy, but not momentum",
+      "Neither energy nor momentum"
+    ],
+    "index": 0,
+    "body": "A photon is a quantum of electromagnetic radiation possessing **both energy and momentum**: $E = hf$ and $p = h/\\lambda = E/c$.",
+    "citation": {
+      "label": "6.2 Photoelectric Effect - University Physics Volume 3 | OpenStax",
+      "url": "https://openstax.org/books/university-physics-volume-3/pages/6-2-photoelectric-effect"
+    }
+  },
+  "sem1_phy_2026_100201_q1_s5": {
+    "text": "Write the name of the particles produced in pair production?",
+    "options": [
+      "Electron and proton",
+      "Positron and electron",
+      "Proton and neutron",
+      "Neutrino and neutron"
+    ],
+    "index": 1,
+    "body": "In pair production, a high-energy gamma photon ($E \\ge 2m_e c^2 = 1.022\\text{ MeV}$) near a nucleus converts into an **electron ($e^-$) and a positron ($e^+$)**.",
+    "citation": {
+      "label": "6.1 Blackbody Radiation - University Physics Volume 3 | OpenStax",
+      "url": "https://openstax.org/books/university-physics-volume-3/pages/6-1-blackbody-radiation"
+    }
+  },
+  "sem1_phy_2026_100201_q1_s6": {
+    "text": "Ruby LASER is a",
+    "options": [
+      "3 level gas laser",
+      "4 level solid state laser",
+      "Semiconductor laser",
+      "3 level solid state laser"
+    ],
+    "index": 3,
+    "body": "The ruby laser ($\\text{Cr}^{3+}$ ions in an $\\text{Al}_2\\text{O}_3$ crystal) is the classic **3-level solid-state laser**, emitting red light at $694.3\\text{ nm}$.",
+    "citation": {
+      "label": "8.6 Lasers - University Physics Volume 3 | OpenStax",
+      "url": "https://openstax.org/books/university-physics-volume-3/pages/8-6-lasers"
+    }
+  },
+  "sem1_phy_2026_100201_q1_s7": {
+    "text": "Gauss divergence theorem converts __________",
+    "options": [
+      "Line integral to volume integral",
+      "Surface integral to volume integral",
+      "Surface integral to line integral",
+      "Surface integral to volume integral & vice versa"
+    ],
+    "index": 3,
+    "body": "Gauss’s divergence theorem, $\\iint_S \\vec{F}\\cdot d\\vec{S} = \\iiint_V (\\nabla \\cdot \\vec{F})\\,dV$, converts a closed **surface integral to a volume integral & vice versa**.",
+    "citation": {
+      "label": "6.2 Explaining Gauss’s Law - University Physics Volume 2 | OpenStax",
+      "url": "https://openstax.org/books/university-physics-volume-2/pages/6-2-explaining-gauss-s-law"
+    }
+  },
+  "sem1_phy_2026_100201_q1_s8": {
+    "text": "Which of the following laws do not form a Maxwell equation?",
+    "options": [
+      "Gauss's Law of electrostatics",
+      "Faraday's law of electromagnetic induction",
+      "Ampere's circuital Law",
+      "None of the above"
+    ],
+    "index": 3,
+    "body": "Gauss’s law of electrostatics, Faraday’s law of induction, and Ampère’s circuital law (with Maxwell’s displacement current term) are all part of Maxwell’s equations (along with Gauss’s law for magnetism). Hence **None of the above**.",
+    "citation": {
+      "label": "16.1 Maxwell’s Equations and Electromagnetic Waves - University Physics Volume 2 | OpenStax",
+      "url": "https://openstax.org/books/university-physics-volume-2/pages/16-1-maxwells-equations-and-electromagnetic-waves"
+    }
+  },
+  "sem1_phy_2026_100201_q1_s9": {
+    "text": "The relationship describing the angle at which a beam of X-rays of a particular wavelength diffracts from a crystalline surface is __________",
+    "options": [
+      "Snell's law",
+      "Fresnel's law",
+      "Bragg's law",
+      "None of the above"
+    ],
+    "index": 2,
+    "body": "**Bragg’s law**, $2d\\sin\\theta = n\\lambda$, gives the condition for constructive interference (diffraction) of X-rays reflected from parallel crystal lattice planes.",
+    "citation": {
+      "label": "4.5 Diffraction Gratings - University Physics Volume 3 | OpenStax",
+      "url": "https://openstax.org/books/university-physics-volume-3/pages/4-5-diffraction-gratings"
+    }
+  },
+  "sem1_phy_2026_100201_q1_s10": {
+    "text": "In single slit diffraction the ratio of intensities of first secondary maximum to the central maximum is __________",
+    "options": [
+      "1/28",
+      "1/22",
+      "1/121",
+      "1/5"
+    ],
+    "index": 1,
+    "body": "In Fraunhofer single-slit diffraction, the first secondary maximum occurs near $\\beta = \\frac{3\\pi}{2}$, giving $\\frac{I_1}{I_0} \\approx \\left(\\frac{\\sin(3\\pi/2)}{3\\pi/2}\\right)^2 = \\frac{4}{9\\pi^2} \\approx 0.045 \\approx \\frac{1}{22}$.",
+    "citation": {
+      "label": "4.2 Intensity in Single-Slit Diffraction - University Physics Volume 3 | OpenStax",
+      "url": "https://openstax.org/books/university-physics-volume-3/pages/4-2-intensity-in-single-slit-diffraction"
+    }
+  },
   "sem1_pp_2026_100218_q1_s1": {
     "text": "Python uses __________ to define blocks of code",
     "options": [
