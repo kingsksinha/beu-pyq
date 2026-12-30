@@ -34,7 +34,7 @@ interface FlatPracticeItem {
   totalSubQuestions: number;
 }
 
-// Official answer keys are strictly resolved via answerKeyService using stable question IDs.
+// Only sourced, unambiguous choices are graded.
 // No pseudo-random hashing or unverified guessing is permitted.
 
 export const PracticeModePage: React.FC = () => {
@@ -88,6 +88,7 @@ const PracticeMode: React.FC<{ id?: string }> = ({ id }) => {
     paper.questions.forEach(q => {
       const totalSubs = q.subQuestions.length;
       q.subQuestions.forEach((sub, subIdx) => {
+        if (!sub.text.trim()) return;
         flat.push({
           id: sub.id,
           questionNumber: q.number,
@@ -197,19 +198,18 @@ const PracticeMode: React.FC<{ id?: string }> = ({ id }) => {
         isMcq,
         item.questionTitle
       );
-      totalPossibleMarks += questionMarks;
+      if (!isMcq) totalPossibleMarks += questionMarks;
 
       if (isMcq) {
         mcqTotal++;
         const chosen = userAnswers[item.id];
         const key = answerKeyService.resolveAnswerKey(item.id, item.sub.options, item.sub.text, item.sub.subNumber);
-        if (chosen !== undefined) {
+        if (key) totalPossibleMarks += questionMarks;
+        if (key && chosen !== undefined) {
           mcqAttempted++;
-          if (key !== null) {
-            if (chosen === key.correctOptionIndex) {
-              mcqCorrect++;
-              totalMarksEarned += questionMarks;
-            }
+          if (chosen === key.correctOptionIndex) {
+            mcqCorrect++;
+            totalMarksEarned += questionMarks;
           }
         }
       } else {
@@ -478,11 +478,11 @@ const PracticeMode: React.FC<{ id?: string }> = ({ id }) => {
                 {hasAnswered && (
                   key !== null ? (
                     <span className={isCorrect ? 'text-emerald-500 font-bold' : 'text-rose-500 font-bold'}>
-                      {isCorrect ? '✓ Correct Option (+2 Marks)' : `✗ Incorrect Option · Correct: (${String.fromCharCode(97 + key.correctOptionIndex)})`}
+                      {isCorrect ? '✓ Correct option' : `✗ Incorrect Option · Correct: (${String.fromCharCode(97 + key.correctOptionIndex)})`}
                     </span>
                   ) : (
                     <span className="text-amber-500 font-medium normal-case">
-                      Answer recorded • Key under academic review
+                      Answer recorded • Ungraded
                     </span>
                   )
                 )}
@@ -547,7 +547,7 @@ const PracticeMode: React.FC<{ id?: string }> = ({ id }) => {
 
               {hasAnswered && key === null && (
                 <div className="p-3 rounded-xl bg-amber-500/10 border border-amber-500/20 text-xs text-amber-600 dark:text-amber-400">
-                  Note: Official answer key for this question is currently under academic review. Your response is recorded without penalization.
+                  Note: No supported key is available for grading. Your response is recorded without penalization.
                 </div>
               )}
             </div>
@@ -586,7 +586,7 @@ const PracticeMode: React.FC<{ id?: string }> = ({ id }) => {
           );
         })()}
 
-        {/* Official Model Answer & Marking Scheme */}
+        {/* Study solution */}
         <div className="pt-4 mt-2 border-t border-slate-100 dark:border-slate-800/80 w-full min-w-0">
           {(() => {
             const resolvedMarks = resolveSubQuestionMarks(
@@ -600,6 +600,7 @@ const PracticeMode: React.FC<{ id?: string }> = ({ id }) => {
             );
             return (
               <ModelAnswerCard
+                questionId={currentItem.id}
                 questionText={currentItem.sub.text}
                 marks={resolvedMarks}
                 options={currentItem.sub.options}
@@ -673,9 +674,9 @@ const PracticeMode: React.FC<{ id?: string }> = ({ id }) => {
             if (isCurrent) {
               btnStyle = 'bg-indigo-600 text-white ring-2 ring-indigo-400';
             } else if (itemIsMcq && chosen !== undefined) {
-              const verifiedKey = answerKeyService.resolveAnswerKey(item.id, item.sub.options, item.sub.text, item.sub.subNumber);
-              if (verifiedKey !== null) {
-                const isCorr = chosen === verifiedKey.correctOptionIndex;
+              const gradedKey = answerKeyService.resolveAnswerKey(item.id, item.sub.options, item.sub.text, item.sub.subNumber);
+              if (gradedKey !== null) {
+                const isCorr = chosen === gradedKey.correctOptionIndex;
                 btnStyle = isCorr 
                   ? 'bg-emerald-500/20 text-emerald-600 dark:text-emerald-400 border border-emerald-500/30'
                   : 'bg-rose-500/20 text-rose-600 dark:text-rose-400 border border-rose-500/30';
@@ -736,7 +737,7 @@ const PracticeMode: React.FC<{ id?: string }> = ({ id }) => {
                 <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-semibold bg-slate-800 dark:bg-slate-800/80 text-slate-200 mt-2">
                   <Award className="w-3.5 h-3.5 text-amber-400" />
                   <span>
-                    {scoreStats.percentage >= 80 ? 'Outstanding Performance!' : scoreStats.percentage >= 50 ? 'Good Effort — Passed!' : 'Needs Revision'}
+                    {scoreStats.totalPossibleMarks === 0 ? 'No graded questions' : scoreStats.percentage >= 80 ? 'Outstanding Performance!' : scoreStats.percentage >= 50 ? 'Good effort' : 'Needs Revision'}
                   </span>
                 </div>
               </div>
@@ -758,7 +759,7 @@ const PracticeMode: React.FC<{ id?: string }> = ({ id }) => {
                 </div>
 
                 <div className="p-3.5 rounded-xl bg-slate-50 dark:bg-slate-800/40 border border-slate-200 dark:border-slate-800 col-span-2 sm:col-span-1">
-                  <p className="text-[11px] font-bold text-slate-400 uppercase">Accuracy</p>
+                  <p className="text-[11px] font-bold text-slate-400 uppercase">Graded MCQ accuracy</p>
                   <p className="text-lg font-bold text-slate-900 dark:text-white font-mono mt-0.5">
                     {scoreStats.accuracy !== null ? `${scoreStats.accuracy}%` : 'N/A'}
                   </p>

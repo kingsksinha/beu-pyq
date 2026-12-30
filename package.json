@@ -10,7 +10,7 @@
     "preview": "vite preview",
     "extract": "node scripts/extract_data.cjs",
     "verify": "node scripts/verify_app.cjs",
-    "test": "node scripts/test_academic_integrity.cjs"
+    "test": "node scripts/test_academic_integrity.cjs && node scripts/audit_answers.mjs"
   },
   "dependencies": {
     "@vercel/analytics": "^2.0.1",
