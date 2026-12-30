@@ -21431,5 +21431,979 @@
       "label": "Wikipedia · String interning",
       "url": "https://en.wikipedia.org/wiki/String_interning"
     }
+  },
+  "sem2_daa_2023_59_q1_s1": {
+    "text": "The fractional Knapsack problem can be solved by using",
+    "options": [
+      "Greedy method",
+      "Divided and conquer method",
+      "Dynamic programming",
+      "None of these"
+    ],
+    "index": 0,
+    "body": "The **fractional knapsack** problem exhibits the greedy-choice property and is solved optimally by the **greedy method** (picking items in decreasing order of value-to-weight ratio).",
+    "citation": {
+      "label": "Wikipedia · Fractional knapsack problem",
+      "url": "https://en.wikipedia.org/wiki/Continuous_knapsack_problem"
+    }
+  },
+  "sem2_daa_2023_59_q1_s2": {
+    "text": "BFS on a graph \\( G=(V,E) \\) has running time",
+    "options": [
+      "\\( O(|V|+|E|) \\)",
+      "\\( O(|V|) \\)",
+      "\\( O(|E|) \\)",
+      "None of the above"
+    ],
+    "index": 0,
+    "body": "Using an adjacency list, BFS visits each vertex and scans each edge once (twice if undirected), giving running time **$O(|V| + |E|)$**.",
+    "citation": {
+      "label": "Wikipedia · Breadth-first search",
+      "url": "https://en.wikipedia.org/wiki/Breadth-first_search"
+    }
+  },
+  "sem2_daa_2023_59_q1_s3": {
+    "text": "The minimum number of colors needed to color a graph having \\( n&gt;3 \\) vertices and 2 edges is",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "1"
+    ],
+    "index": 0,
+    "body": "Any graph with only $2$ edges is acyclic (a forest of isolated vertices, either two disjoint $K_2$ or one $P_3$), which is bipartite and therefore **2-colorable** ($\\chi(G) = 2$).",
+    "citation": {
+      "label": "Wikipedia · Graph coloring",
+      "url": "https://en.wikipedia.org/wiki/Graph_coloring"
+    }
+  },
+  "sem2_daa_2023_59_q1_s4": {
+    "text": "Complexity the recurrence relation \\( T(n)=8T(\\frac{n}{2})+n^2 \\) is",
+    "options": [
+      "\\( O(n) \\)",
+      "\\( O(n^2) \\)",
+      "\\( O(\\log_2 n) \\)",
+      "\\( O(n^3) \\)"
+    ],
+    "index": 3,
+    "body": "In $T(n) = 8T(n/2) + n^2$: $a = 8, b = 2 \\implies n^{\\log_2 8} = n^3$. Since $f(n) = n^2 = O(n^{3-1})$, Master Theorem Case 1 gives **$T(n) = \\Theta(n^3) = O(n^3)$**.",
+    "citation": {
+      "label": "Wikipedia · Master theorem",
+      "url": "https://en.wikipedia.org/wiki/Master_theorem_(analysis_of_algorithms)"
+    }
+  },
+  "sem2_daa_2023_59_q1_s5": {
+    "text": "Travelling salesman problem belongs to",
+    "options": [
+      "P class",
+      "NP class",
+      "NP- hard",
+      "NP- complete class"
+    ],
+    "index": 2,
+    "body": "The **optimization** version of the Travelling Salesman Problem (find the minimum-weight tour) is **NP-hard** (the decision version is NP-complete).",
+    "citation": {
+      "label": "Wikipedia · Travelling salesman problem",
+      "url": "https://en.wikipedia.org/wiki/Travelling_salesman_problem"
+    }
+  },
+  "sem2_daa_2023_59_q1_s6": {
+    "text": "Kruskal's algorithm uses ___ and Prism' algorithm uses ___ in determining the MST",
+    "options": [
+      "Edges, vertex",
+      "Vertex, edges",
+      "Edges, edges",
+      "Vertex, vertex"
+    ],
+    "index": 0,
+    "body": "**Kruskal’s algorithm** grows the MST by sorting and selecting **edges**, while **Prim’s algorithm** grows a single tree by adding the cheapest crossing **vertex** at each step.",
+    "citation": {
+      "label": "Wikipedia · Minimum spanning tree",
+      "url": "https://en.wikipedia.org/wiki/Minimum_spanning_tree"
+    }
+  },
+  "sem2_daa_2023_59_q1_s7": {
+    "text": "Level order traversal of a rooted tree can be done by starting from root and performing",
+    "options": [
+      "Depth first search",
+      "Breadth first search",
+      "Pre-order traversal",
+      "In-order traversal"
+    ],
+    "index": 1,
+    "body": "**Level-order traversal** of a rooted tree visits nodes level by level using a queue — identical to **Breadth-First Search (BFS)**.",
+    "citation": {
+      "label": "Wikipedia · Tree traversal",
+      "url": "https://en.wikipedia.org/wiki/Tree_traversal"
+    }
+  },
+  "sem2_daa_2023_59_q1_s8": {
+    "text": "An algorithm is made up of two independent time complexities \\( f(n) \\) and \\( g(n) \\). Then the complexities of the algorithm is in order of",
+    "options": [
+      "\\( f(n) \\times g(n) \\)",
+      "\\( \\max(f(n), g(n)) \\)",
+      "\\( \\min(f(n), g(n)) \\)",
+      "\\( f(n)+g(n) \\)"
+    ],
+    "index": 1,
+    "body": "For two sequential/independent phases with costs $f(n)$ and $g(n)$, the total cost $f(n) + g(n) = \\Theta(\\max(f(n), g(n)))$ — dominated by the larger term **`max(f(n), g(n))`**.",
+    "citation": {
+      "label": "Wikipedia · Big O notation",
+      "url": "https://en.wikipedia.org/wiki/Big_O_notation"
+    }
+  },
+  "sem2_daa_2023_59_q1_s9": {
+    "text": "Which of the following standard algorithms is not a greedy algorithm?",
+    "options": [
+      "Dijkstra's shortest path algorithm",
+      "Kruskal algorithm",
+      "Bellman ford shortest path algorithm",
+      "Prim's algorithm"
+    ],
+    "index": 2,
+    "body": "**Bellman–Ford** uses **dynamic programming** (relaxing all edges $|V|-1$ times) and handles negative edge weights; Dijkstra, Kruskal, and Prim are greedy.",
+    "citation": {
+      "label": "Wikipedia · Bellman–Ford algorithm",
+      "url": "https://en.wikipedia.org/wiki/Bellman%E2%80%93Ford_algorithm"
+    }
+  },
+  "sem2_daa_2023_59_q1_s10": {
+    "text": "The node removal of which makes a graph disconnected is called",
+    "options": [
+      "Pendant vertex",
+      "Bridge",
+      "Articulation point",
+      "Coloured vertex"
+    ],
+    "index": 2,
+    "body": "A vertex whose removal increases the number of connected components (disconnects the graph) is called an **articulation point** (cut vertex).",
+    "citation": {
+      "label": "Wikipedia · Biconnected component (articulation point)",
+      "url": "https://en.wikipedia.org/wiki/Biconnected_component"
+    }
+  },
+  "sem2_daa_2022_60_q1_s1": {
+    "text": "Any decision trees that sorts elements has height",
+    "options": [
+      "\\( \\Omega(\\lg n) \\)",
+      "\\( \\Omega(n) \\)",
+      "\\( \\Omega(n \\lg n) \\)",
+      "\\( \\Omega(n^2) \\)"
+    ],
+    "index": 2,
+    "body": "A comparison-sort decision tree for $n$ elements has at least $n!$ leaves; by Stirling’s approximation its height is at least $\\log_2(n!) =$ **$\\Omega(n \\lg n)$**.",
+    "citation": {
+      "label": "Wikipedia · Comparison sort",
+      "url": "https://en.wikipedia.org/wiki/Comparison_sort"
+    }
+  },
+  "sem2_daa_2022_60_q1_s2": {
+    "text": "Which one of the following is an application of Queue Data Structure?",
+    "options": [
+      "When a resource is shared among multiple consumers",
+      "When data is transferred asynchronously between two processes",
+      "Load balancing",
+      "All of the above"
+    ],
+    "index": 3,
+    "body": "Queues are used for shared resource scheduling, asynchronous IPC buffers, and request load balancing; hence **All of the above**.",
+    "citation": {
+      "label": "Wikipedia · Queue (abstract data type)",
+      "url": "https://en.wikipedia.org/wiki/Queue_(abstract_data_type)"
+    }
+  },
+  "sem2_daa_2022_60_q1_s4": {
+    "text": "In linear search algorithm the worst case occurs when",
+    "options": [
+      "the item is somewhere in the middle of the array",
+      "the item is not in the array at all",
+      "the item is the last element in the array",
+      "the item is the last element in the array or is not there at all"
+    ],
+    "index": 3,
+    "body": "In linear search, all $n$ elements must be inspected when **the target is the last element or is not present at all**.",
+    "citation": {
+      "label": "Wikipedia · Linear search",
+      "url": "https://en.wikipedia.org/wiki/Linear_search"
+    }
+  },
+  "sem2_daa_2022_60_q1_s5": {
+    "text": "Given an unsorted array. The array has this property that every element in array is at most k distance from its position in sorted array where k is a positive integer smaller than size of array. Which sorting algorithm can be easily modified for sorting this array and what is the obtainable time complexity?",
+    "options": [
+      "Insertion sort with time complexity \\( O(kn) \\)",
+      "Heap sort with time complexity \\( O(n \\log k) \\)",
+      "Quick sort with time complexity \\( O(k \\log k) \\)",
+      "Merge sort with time complexity \\( O(k \\log k) \\)"
+    ],
+    "index": 1,
+    "body": "For a $k$-sorted array (each element at most $k$ positions from its sorted index), a **min-heap** of size $k + 1$ sorts the array in **$O(n \\log k)$** time.",
+    "citation": {
+      "label": "Wikipedia · Heapsort",
+      "url": "https://en.wikipedia.org/wiki/Heapsort"
+    }
+  },
+  "sem2_daa_2022_60_q1_s6": {
+    "text": "Approach of dynamic programming is similar to",
+    "options": [
+      "parsing",
+      "hash table",
+      "divide and conquer algorithm",
+      "greedy algorithm"
+    ],
+    "index": 2,
+    "body": "Dynamic programming breaks a problem into smaller subproblems like **divide and conquer**, except DP stores subproblem results to avoid recomputing overlapping subproblems.",
+    "citation": {
+      "label": "Wikipedia · Dynamic programming",
+      "url": "https://en.wikipedia.org/wiki/Dynamic_programming"
+    }
+  },
+  "sem2_daa_2022_60_q1_s7": {
+    "text": "In the divide and conquer process, breaking the problem into smaller sub-problems is the responsibility of",
+    "options": [
+      "divide/break",
+      "sorting/divide",
+      "conquer/solve",
+      "merge/combine"
+    ],
+    "index": 0,
+    "body": "In divide-and-conquer, breaking the problem into smaller independent subproblems is the **`divide/break`** step.",
+    "citation": {
+      "label": "Wikipedia · Divide-and-conquer algorithm",
+      "url": "https://en.wikipedia.org/wiki/Divide-and-conquer_algorithm"
+    }
+  },
+  "sem2_daa_2022_60_q1_s8": {
+    "text": "A priority queue is implemented as a Max-heap. Initially it has 5 elements. The level order traversal of the heap is 10, 8, 5, 3, 2. Two new elements '1' and '7' are inserted into the heap in that order. The level order traversal of the heap after the insertion of the elements is",
+    "options": [
+      "10, 8, 7, 5, 3, 2, 1",
+      "10, 8, 7, 2, 3, 1, 5",
+      "10, 8, 7, 1, 2, 3, 5",
+      "10, 8, 7, 3, 2, 1, 5"
+    ],
+    "index": 3,
+    "body": "Start with `[10, 8, 5, 3, 2]`. Insert `1` → `[10, 8, 5, 3, 2, 1]` (already $\\le$ parent `5`). Insert `7` at index 6 (parent index 2 has `5`) → swap `7` and `5` → **`10, 8, 7, 3, 2, 1, 5`**.",
+    "citation": {
+      "label": "Wikipedia · Binary heap",
+      "url": "https://en.wikipedia.org/wiki/Binary_heap"
+    }
+  },
+  "sem2_daa_2022_60_q1_s9": {
+    "text": "If a problem can be solved by combining optimal solutions to non-overlapping problems, the strategy is called",
+    "options": [
+      "dynamic programming",
+      "greedy",
+      "divide and conquer",
+      "recursion"
+    ],
+    "index": 2,
+    "body": "Combining optimal solutions to **non-overlapping** subproblems is the **divide-and-conquer** strategy (overlapping subproblems → dynamic programming).",
+    "citation": {
+      "label": "Wikipedia · Divide-and-conquer algorithm",
+      "url": "https://en.wikipedia.org/wiki/Divide-and-conquer_algorithm"
+    }
+  },
+  "sem2_daa_2022_60_q1_s10": {
+    "text": "The choice of polynomial class has led to the development of an extensive theory called",
+    "options": [
+      "computational complexity",
+      "time complexity",
+      "problem complexity",
+      "decision complexity"
+    ],
+    "index": 0,
+    "body": "Classifying problems by polynomial-time solvability (P, NP, NP-complete) forms the core of **computational complexity** theory.",
+    "citation": {
+      "label": "Wikipedia · Complexity class",
+      "url": "https://en.wikipedia.org/wiki/Complexity_class"
+    }
+  },
+  "sem2_daa_2020_61_q1_s1": {
+    "text": "Find the complexity of the below program:<br/> void function(int n) { int i=1, s=1; while(s&lt;=n) { i++; s+=i; printf(\"*\"); } }",
+    "options": [
+      "\\( \\Omega(n) \\)",
+      "\\( O(\\sqrt{n}) \\)",
+      "\\( \\Theta(loglogn) \\)",
+      "\\( \\Theta(sqrt(n)) \\)"
+    ],
+    "index": 3,
+    "body": "After $k$ iterations, $s = 1 + 2 + \\dots + (k+1) = \\frac{(k+1)(k+2)}{2}$. The loop terminates when $s > n$, giving $k =$ **$\\Theta(\\sqrt{n})$**.",
+    "citation": {
+      "label": "Wikipedia · Time complexity",
+      "url": "https://en.wikipedia.org/wiki/Time_complexity"
+    }
+  },
+  "sem2_daa_2020_61_q1_s2": {
+    "text": "How many undirected graphs (not necessarily connected) can be constructed out of a given set \\( V = \\{V_1, V_2, \\dots, V_n\\} \\) of n vertices?",
+    "options": [
+      "\\( n(n-1)/2 \\)",
+      "\\( 2^n \\)",
+      "\\( n! \\)",
+      "\\( 2^{n(n-1)/2} \\)"
+    ],
+    "index": 3,
+    "body": "A simple undirected graph on $n$ labeled vertices has $\\binom{n}{2} = \\frac{n(n-1)}{2}$ possible edges, each either present or absent → **$2^{n(n-1)/2}$** graphs.",
+    "citation": {
+      "label": "Wikipedia · Graph (discrete mathematics)",
+      "url": "https://en.wikipedia.org/wiki/Graph_(discrete_mathematics)"
+    }
+  },
+  "sem2_daa_2020_61_q1_s3": {
+    "text": "The recurrence relation capturing the optimal time of the Tower of Hanoi problem with n discs is",
+    "options": [
+      "\\( T(n)=2T(n-2)+2 \\)",
+      "\\( T(n)=2T(n-1)+n \\)",
+      "\\( T(n)=2T(n/2)+1 \\)",
+      "\\( T(n)=2T(n-1)+1 \\)"
+    ],
+    "index": 3,
+    "body": "Moving $n$ discs requires moving $n-1$ discs to the auxiliary peg, moving the largest disc ($1$ step), and moving $n-1$ discs onto it: **$T(n) = 2T(n - 1) + 1$**.",
+    "citation": {
+      "label": "Wikipedia · Tower of Hanoi",
+      "url": "https://en.wikipedia.org/wiki/Tower_of_Hanoi"
+    }
+  },
+  "sem2_daa_2020_61_q1_s4": {
+    "text": "Dijkstra's algorithm is based on",
+    "options": [
+      "dynamic programming",
+      "divide and conquer",
+      "greedy programming",
+      "None of the above"
+    ],
+    "index": 2,
+    "body": "**Dijkstra’s shortest-path algorithm** is a **greedy** algorithm (repeatedly finalizes the unvisited vertex with smallest tentative distance).",
+    "citation": {
+      "label": "Wikipedia · Dijkstra's algorithm",
+      "url": "https://en.wikipedia.org/wiki/Dijkstra%27s_algorithm"
+    }
+  },
+  "sem2_daa_2020_61_q1_s5": {
+    "text": "Randomized quicksort is an extension of quicksort where the pivot is chosen randomly. What is the worst case complexity of sorting n numbers using randomized quicksort?",
+    "options": [
+      "\\( O(n) \\)",
+      "\\( O(n^2) \\)",
+      "\\( O(n \\log n) \\)",
+      "\\( O(n!) \\)"
+    ],
+    "index": 1,
+    "body": "Randomizing the pivot makes bad partitions extremely unlikely (expected $O(n \\log n)$), **but the worst-case time complexity remains $O(n^2)$**.",
+    "citation": {
+      "label": "Wikipedia · Quicksort",
+      "url": "https://en.wikipedia.org/wiki/Quicksort"
+    }
+  },
+  "sem2_daa_2020_61_q1_s6": {
+    "text": "Name three sorting algorithms which are stable by nature.",
+    "options": [
+      "Bubble sort, Insertion sort, Merge sort",
+      "Bubble sort, Quick sort, Heap sort",
+      "Insertion sort, Radix sort, Heap sort",
+      "Count sort, Radix sort, Quick sort"
+    ],
+    "index": 0,
+    "body": "**Bubble sort, Insertion sort, and Merge sort** are all inherently **stable** sorting algorithms. Quicksort and heapsort are not stable.",
+    "citation": {
+      "label": "Wikipedia · Sorting algorithm",
+      "url": "https://en.wikipedia.org/wiki/Sorting_algorithm"
+    }
+  },
+  "sem2_daa_2020_61_q1_s8": {
+    "text": "The most efficient algorithm for finding the number of connected components in an undirected graph of n vertices and m edges has the time complexity",
+    "options": [
+      "\\( O(n) \\)",
+      "\\( O(m) \\)",
+      "\\( O(m+n) \\)",
+      "\\( O(mn) \\)"
+    ],
+    "index": 2,
+    "body": "Running BFS or DFS across all vertices using an adjacency list finds all connected components in **$O(m + n)$** time.",
+    "citation": {
+      "label": "Wikipedia · Connected component",
+      "url": "https://en.wikipedia.org/wiki/Connected_component"
+    }
+  },
+  "sem2_daa_2020_61_q1_s10": {
+    "text": "Finding the location of the element with a given value is",
+    "options": [
+      "traversal",
+      "search",
+      "sort",
+      "None of the above"
+    ],
+    "index": 1,
+    "body": "Finding the location of a target element in a collection is called **searching** (`search`).",
+    "citation": {
+      "label": "Wikipedia · Linear search",
+      "url": "https://en.wikipedia.org/wiki/Linear_search"
+    }
+  },
+  "sem2_daa_2019_62_q1_s1": {
+    "text": "In the following C++ function, let \\( n \\ge m \\). What is the time complexity of the above function assuming \\( n &gt; m \\)?<br/> int gcd(int n, int m) { if(n%m==0) return m; if(n &lt; m) swap(n, m); while(m&gt;0) { n=n%m; swap(n, m); } return n; }",
+    "options": [
+      "\\( \\Theta(\\log n) \\)",
+      "\\( \\Omega(n) \\)",
+      "\\( \\Theta(loglogn) \\)",
+      "\\( \\Theta(sqrt(n)) \\)"
+    ],
+    "index": 0,
+    "body": "The Euclidean GCD algorithm reduces the larger operand by at least half every two iterations (Lamé’s theorem), giving worst-case time complexity **$\\Theta(\\log n)$**.",
+    "citation": {
+      "label": "Wikipedia · Euclidean algorithm",
+      "url": "https://en.wikipedia.org/wiki/Euclidean_algorithm"
+    }
+  },
+  "sem2_daa_2019_62_q1_s2": {
+    "text": "Time complexity of Kadane's Algorithm is",
+    "options": [
+      "\\( O(n) \\)",
+      "\\( O(n^2) \\)",
+      "\\( O(n \\log n) \\)",
+      "\\( O(n(\\log n)^2) \\)"
+    ],
+    "index": 0,
+    "body": "**Kadane’s algorithm** finds the maximum-sum contiguous subarray in a single linear pass — **$O(n)$** time and $O(1)$ space.",
+    "citation": {
+      "label": "Wikipedia · Maximum subarray problem",
+      "url": "https://en.wikipedia.org/wiki/Maximum_subarray_problem"
+    }
+  },
+  "sem2_daa_2019_62_q1_s3": {
+    "text": "Consider an undirected random graph of eight vertices. The probability that there is an edge between a pair of vertices is 1/2. What is the expected number of unordered cycles of length three?",
+    "options": [
+      "\\( 1/8 \\)",
+      "\\( 1 \\)",
+      "\\( 7 \\)",
+      "\\( 8 \\)"
+    ],
+    "index": 2,
+    "body": "In $G(8, 1/2)$, there are $\\binom{8}{3} = 56$ unordered triples of vertices, each forming a triangle with probability $(1/2)^3 = 1/8$. By linearity of expectation: $56 \\times \\frac{1}{8} = \\mathbf{7}$.",
+    "citation": {
+      "label": "Wikipedia · Random graph",
+      "url": "https://en.wikipedia.org/wiki/Random_graph"
+    }
+  },
+  "sem2_daa_2019_62_q1_s4": {
+    "text": "Any decision tree that sorts 'n' elements has height",
+    "options": [
+      "\\( \\Omega(\\lg n) \\)",
+      "\\( \\Omega(n) \\)",
+      "\\( \\Omega(n \\lg n) \\)",
+      "\\( \\Omega(n^2) \\)"
+    ],
+    "index": 2,
+    "body": "Any comparison-based sorting decision tree on $n$ elements has height **$\\Omega(n \\lg n)$**.",
+    "citation": {
+      "label": "Wikipedia · Comparison sort",
+      "url": "https://en.wikipedia.org/wiki/Comparison_sort"
+    }
+  },
+  "sem2_daa_2019_62_q1_s5": {
+    "text": "An all-pairs shortest-paths problem is efficiently solved using",
+    "options": [
+      "Dijkstra's algorithm",
+      "Bellman-Ford algorithm",
+      "Kruskal algorithm",
+      "Floyd-Warshall algorithm"
+    ],
+    "index": 3,
+    "body": "The **Floyd–Warshall algorithm** solves the **all-pairs shortest paths** problem in $O(V^3)$ time using dynamic programming.",
+    "citation": {
+      "label": "Wikipedia · Floyd–Warshall algorithm",
+      "url": "https://en.wikipedia.org/wiki/Floyd%E2%80%93Warshall_algorithm"
+    }
+  },
+  "sem2_daa_2019_62_q1_s6": {
+    "text": "Which of the following is an advantage of adjacency list representation over adjacency matrix representation of a graph?",
+    "options": [
+      "In adjacency list representation, space is saved for sparse graphs.",
+      "DFS and BFS can be done in \\( O(V+E) \\) time for adjacency list representation.",
+      "Adding a vertex in adjacency list representation is easier than adjacency matrix representation.",
+      "All of the above"
+    ],
+    "index": 3,
+    "body": "Adjacency lists save space for sparse graphs, support $O(V + E)$ BFS/DFS, and make adding a vertex easier; hence **All of the above**.",
+    "citation": {
+      "label": "Wikipedia · Adjacency list",
+      "url": "https://en.wikipedia.org/wiki/Adjacency_list"
+    }
+  },
+  "sem2_daa_2019_62_q1_s7": {
+    "text": "Which of the following is true about Huffman Coding?",
+    "options": [
+      "Huffman coding may become lossy in some cases.",
+      "Huffman codes may not be optimal lossless codes in some cases.",
+      "In Huffman coding, no code is prefix of any other code.",
+      "All of the above"
+    ],
+    "index": 2,
+    "body": "**Huffman coding** produces optimal lossless **prefix-free codes** — no codeword is a prefix of any other codeword.",
+    "citation": {
+      "label": "Wikipedia · Huffman coding",
+      "url": "https://en.wikipedia.org/wiki/Huffman_coding"
+    }
+  },
+  "sem2_daa_2019_62_q1_s8": {
+    "text": "Which one of the following is an application of Queue Data Structure?",
+    "options": [
+      "When a resource is shared among multiple consumers",
+      "When data is transferred asynchronously between two processes",
+      "Load balancing",
+      "All of the above"
+    ],
+    "index": 3,
+    "body": "Queues support resource sharing, asynchronous transfer buffers, and load balancing; hence **All of the above**.",
+    "citation": {
+      "label": "Wikipedia · Queue (abstract data type)",
+      "url": "https://en.wikipedia.org/wiki/Queue_(abstract_data_type)"
+    }
+  },
+  "sem2_daa_2019_62_q1_s9": {
+    "text": "In linear search algorithm the worst case occurs when",
+    "options": [
+      "the item is somewhere in the middle of the array",
+      "the item is not in the array at all",
+      "the item is the last element in the array",
+      "the item is the last element in the array or is not there at all"
+    ],
+    "index": 3,
+    "body": "In linear search, worst case occurs when **the item is the last element or is not in the array at all**.",
+    "citation": {
+      "label": "Wikipedia · Linear search",
+      "url": "https://en.wikipedia.org/wiki/Linear_search"
+    }
+  },
+  "sem2_daa_2018_63_q1_s1": {
+    "text": "Which algorithm is better for sorting between bubble sort and quicksort?",
+    "options": [
+      "Bubble sort",
+      "Quicksort",
+      "Both are equally good",
+      "These cannot be compared"
+    ],
+    "index": 1,
+    "body": "**Quicksort** ($O(n \\log n)$ average) vastly outperforms Bubble sort ($O(n^2)$ average) for general sorting.",
+    "citation": {
+      "label": "Wikipedia · Quicksort",
+      "url": "https://en.wikipedia.org/wiki/Quicksort"
+    }
+  },
+  "sem2_daa_2018_63_q1_s2": {
+    "text": "An algorithm which uses the past results and uses them to find the new results is",
+    "options": [
+      "brute force",
+      "divide and conquer",
+      "dynamic programming algorithm",
+      "None of the mentioned"
+    ],
+    "index": 2,
+    "body": "A **dynamic programming** algorithm stores and reuses past subproblem results (memoization/tabulation) to compute new results without redundant work.",
+    "citation": {
+      "label": "Wikipedia · Dynamic programming",
+      "url": "https://en.wikipedia.org/wiki/Dynamic_programming"
+    }
+  },
+  "sem2_daa_2018_63_q1_s3": {
+    "text": "Out of the following which property of algorithm does not share?",
+    "options": [
+      "Input",
+      "Finiteness",
+      "Generality",
+      "Constancy"
+    ],
+    "index": 3,
+    "body": "Classic properties of an algorithm include input, output, definiteness, finiteness, effectiveness, and generality. **Constancy** is not a property of an algorithm.",
+    "citation": {
+      "label": "Wikipedia · Time complexity",
+      "url": "https://en.wikipedia.org/wiki/Time_complexity"
+    }
+  },
+  "sem2_daa_2018_63_q1_s4": {
+    "text": "Which of the following standard algorithms is not a greedy algorithm?",
+    "options": [
+      "Dijkstra's shortest path algorithm",
+      "Kruskal algorithm",
+      "Bellmen Ford shortest path algorithm",
+      "Prim's algorithm"
+    ],
+    "index": 2,
+    "body": "**Bellman–Ford** uses dynamic programming (not a greedy choice).",
+    "citation": {
+      "label": "Wikipedia · Bellman–Ford algorithm",
+      "url": "https://en.wikipedia.org/wiki/Bellman%E2%80%93Ford_algorithm"
+    }
+  },
+  "sem2_daa_2018_63_q1_s5": {
+    "text": "What is the time complexity of Huffman coding?",
+    "options": [
+      "\\( O(N) \\)",
+      "\\( O(N \\log N) \\)",
+      "\\( O(N(\\log N)^2) \\)",
+      "\\( O(N^2) \\)"
+    ],
+    "index": 1,
+    "body": "Using a binary min-heap priority queue, **Huffman coding** runs in **$O(N \\log N)$** time for $N$ symbols.",
+    "citation": {
+      "label": "Wikipedia · Huffman coding",
+      "url": "https://en.wikipedia.org/wiki/Huffman_coding"
+    }
+  },
+  "sem2_daa_2018_63_q1_s6": {
+    "text": "How many comparisons are required to sort the list 1, 2, 3... n using insertion sort?",
+    "options": [
+      "\\( (n^2+n+2)/2 \\)",
+      "\\( (n^3+n-2)/2 \\)",
+      "\\( (n^2+n-2)/2 \\)",
+      "\\( (n^2-n-2)/2 \\)"
+    ],
+    "body": "For the **already sorted** list `1, 2, 3, ..., n`, insertion sort performs only **$n - 1$ comparisons** (best case). None of the printed options gives $n - 1$; option (c), $(n^2+n-2)/2 = n(n+1)/2 - 1$, is for the *reverse-sorted* worst case. Left ungraded.",
+    "citation": {
+      "label": "Wikipedia · Insertion sort",
+      "url": "https://en.wikipedia.org/wiki/Insertion_sort"
+    }
+  },
+  "sem2_daa_2018_63_q1_s7": {
+    "text": "Which of the following is true about Huffman coding?",
+    "options": [
+      "Huffman coding may become lossy in some cases",
+      "Huffman codes may not be optimal lossless codes in some cases",
+      "In Huffman coding, no code is prefix of any other code",
+      "All of the above"
+    ],
+    "index": 2,
+    "body": "In **Huffman coding**, no codeword is a prefix of any other codeword (prefix-free optimal lossless code).",
+    "citation": {
+      "label": "Wikipedia · Huffman coding",
+      "url": "https://en.wikipedia.org/wiki/Huffman_coding"
+    }
+  },
+  "sem2_daa_2018_63_q1_s8": {
+    "text": "A complexity of algorithm depends upon",
+    "options": [
+      "time only",
+      "space only",
+      "both time and space",
+      "None of the mentioned"
+    ],
+    "index": 2,
+    "body": "Algorithmic complexity measures resource usage in **both time and space**.",
+    "citation": {
+      "label": "Wikipedia · Time complexity",
+      "url": "https://en.wikipedia.org/wiki/Time_complexity"
+    }
+  },
+  "sem2_daa_2018_63_q1_s9": {
+    "text": "A text is made up of the characters a, b, c, d, e each occurring with the probability 0.11, 0.40, 0.16, 0.09 and 0.24 respectively. The optimal Huffman coding technique will have the average length of",
+    "options": [
+      "2.40",
+      "2.16",
+      "2.26",
+      "2.15"
+    ],
+    "index": 1,
+    "body": "Merging lowest probabilities `[0.09, 0.11, 0.16, 0.24, 0.40]`: `(0.09+0.11)=0.20`, `(0.16+0.20)=0.36`, `(0.24+0.36)=0.60`, `(0.40+0.60)=1.00`. Codeword lengths: `0.40→1`, `0.24→2`, `0.16→3`, `0.11→4`, `0.09→4`. Average length $= 0.40(1) + 0.24(2) + 0.16(3) + 0.11(4) + 0.09(4) =$ **`2.16`** bits/symbol.",
+    "citation": {
+      "label": "Wikipedia · Huffman coding",
+      "url": "https://en.wikipedia.org/wiki/Huffman_coding"
+    }
+  },
+  "sem2_daa_2026_105403_q1_s1": {
+    "text": "Which of the following represents the tightest asymptotic bound for f(n) = 3n^(2) + 7n + 10?",
+    "options": [
+      "O(n)",
+      "Ω(n^(3))",
+      "Θ(n^(2))",
+      "Θ(nlogn)"
+    ],
+    "index": 2,
+    "body": "The dominant term of $f(n) = 3n^2 + 7n + 10$ is $3n^2$, giving the tight asymptotic bound **$\\Theta(n^2)$**.",
+    "citation": {
+      "label": "Wikipedia · Big O notation",
+      "url": "https://en.wikipedia.org/wiki/Big_O_notation"
+    }
+  },
+  "sem2_daa_2026_105403_q1_s2": {
+    "text": "An algorithm uses O(n) auxiliary space to reduce its running time from O(n^(2)) to O(nlogn). This illustrates",
+    "options": [
+      "Time-space trade-off",
+      "NP-completeness",
+      "Randomization",
+      "None of these"
+    ],
+    "index": 0,
+    "body": "Using extra $O(n)$ memory to cut runtime from $O(n^2)$ to $O(n \\log n)$ is a classic **time–space trade-off**.",
+    "citation": {
+      "label": "Wikipedia · Time complexity",
+      "url": "https://en.wikipedia.org/wiki/Time_complexity"
+    }
+  },
+  "sem2_daa_2026_105403_q1_s3": {
+    "text": "Which sorting algorithm guarantees O(nlogn) time in the worst case among the following?",
+    "options": [
+      "Quick sort",
+      "Merge sort",
+      "Bubble sort",
+      "Insertion sort"
+    ],
+    "index": 1,
+    "body": "**Merge sort** guarantees **$O(n \\log n)$** time even in the **worst case** (Quicksort can degrade to $O(n^2)$).",
+    "citation": {
+      "label": "Wikipedia · Sorting algorithm",
+      "url": "https://en.wikipedia.org/wiki/Sorting_algorithm"
+    }
+  },
+  "sem2_daa_2026_105403_q1_s4": {
+    "text": "In standard fractional knapsack problem, items are selected according to",
+    "options": [
+      "Increasing value-to-weight ratio",
+      "Decreasing item value only",
+      "Decreasing value-to-weight ratio",
+      "Increasing item weight only"
+    ],
+    "index": 2,
+    "body": "The greedy fractional knapsack algorithm selects items in **decreasing order of value-to-weight ratio** ($v_i / w_i$).",
+    "citation": {
+      "label": "Wikipedia · Fractional knapsack problem",
+      "url": "https://en.wikipedia.org/wiki/Continuous_knapsack_problem"
+    }
+  },
+  "sem2_daa_2026_105403_q1_s5": {
+    "text": "Which graph traversal algorithm uses queue to explore vertices level by level?",
+    "options": [
+      "DFS",
+      "BFS",
+      "Dijkstra's algorithm",
+      "Topological sorting"
+    ],
+    "index": 1,
+    "body": "**BFS (Breadth-First Search)** uses a FIFO **queue** to explore vertices level by level.",
+    "citation": {
+      "label": "Wikipedia · Breadth-first search",
+      "url": "https://en.wikipedia.org/wiki/Breadth-first_search"
+    }
+  },
+  "sem2_daa_2026_105403_q1_s6": {
+    "text": "The Floyd–Warshall algorithm computes",
+    "options": [
+      "A minimum spanning tree",
+      "A single-source shortest path only",
+      "All-pairs shortest paths",
+      "A maximum flow only"
+    ],
+    "index": 2,
+    "body": "**Floyd–Warshall** computes **all-pairs shortest paths** in a weighted directed graph.",
+    "citation": {
+      "label": "Wikipedia · Floyd–Warshall algorithm",
+      "url": "https://en.wikipedia.org/wiki/Floyd%E2%80%93Warshall_algorithm"
+    }
+  },
+  "sem2_daa_2026_105403_q1_s7": {
+    "text": "Which algorithm is commonly used to construct a minimum spanning tree by repeatedly selecting the minimum-weight edge that does not form a cycle?",
+    "options": [
+      "Dijkstra's algorithm",
+      "Bellman–Ford algorithm",
+      "Kruskal's algorithm",
+      "Floyd–Warshall algorithm"
+    ],
+    "index": 2,
+    "body": "**Kruskal’s algorithm** sorts edges by weight and adds the minimum-weight edge that does not create a cycle (tracked with Disjoint Set Union / Union-Find).",
+    "citation": {
+      "label": "Wikipedia · Minimum spanning tree",
+      "url": "https://en.wikipedia.org/wiki/Minimum_spanning_tree"
+    }
+  },
+  "sem2_daa_2026_105403_q1_s8": {
+    "text": "A directed acyclic graph admits",
+    "options": [
+      "A negative cycle by definition",
+      "A topological ordering",
+      "Exactly one spanning tree in every case",
+      "No valid vertex ordering"
+    ],
+    "index": 1,
+    "body": "Every **directed acyclic graph (DAG)** admits at least one valid **topological ordering** of its vertices.",
+    "citation": {
+      "label": "Wikipedia · Topological sorting",
+      "url": "https://en.wikipedia.org/wiki/Topological_sorting"
+    }
+  },
+  "sem2_daa_2026_105403_q1_s9": {
+    "text": "Which complexity class contains decision problems solvable by a deterministic algorithm in polynomial time?",
+    "options": [
+      "NP",
+      "NP-hard",
+      "P",
+      "None of these"
+    ],
+    "index": 2,
+    "body": "Complexity class **`P`** contains all decision problems solvable by a deterministic Turing machine in **polynomial time**.",
+    "citation": {
+      "label": "Wikipedia · P (complexity)",
+      "url": "https://en.wikipedia.org/wiki/P_(complexity)"
+    }
+  },
+  "sem2_daa_2026_105403_q1_s10": {
+    "text": "Which statement correctly describes an NP-complete problem?",
+    "options": [
+      "It belongs to P and cannot belong to NP",
+      "It belongs to NP and is NP-hard",
+      "It must have an exponential-time solution only",
+      "It cannot be reduced to another problem"
+    ],
+    "index": 1,
+    "body": "A problem is **NP-complete** if and only if **it belongs to NP and is NP-hard**.",
+    "citation": {
+      "label": "Wikipedia · NP-completeness",
+      "url": "https://en.wikipedia.org/wiki/NP-completeness"
+    }
+  },
+  "sem2_daa_2025_105402_q1_s1": {
+    "text": "An algorithm is said to be finite if",
+    "options": [
+      "It uses finite memory",
+      "It produces correct output",
+      "It has finite input",
+      "It terminates after a finite number of steps"
+    ],
+    "index": 3,
+    "body": "An algorithm is **finite** if **it terminates after a finite number of steps** for every valid input.",
+    "citation": {
+      "label": "Wikipedia · Time complexity",
+      "url": "https://en.wikipedia.org/wiki/Time_complexity"
+    }
+  },
+  "sem2_daa_2025_105402_q1_s2": {
+    "text": "In Master’s theorem, if f(n) = Θ(n^(logba)), then the solution of the recurrence is",
+    "options": [
+      "Θ(f(n))",
+      "Θ(f(n)logn)",
+      "Θ(n^(logba))",
+      "Θ(logn)"
+    ],
+    "index": 1,
+    "body": "By **Master Theorem Case 2**, when $f(n) = \\Theta(n^{\\log_b a})$, the recurrence resolves to **`Θ(f(n) log n)`**.",
+    "citation": {
+      "label": "Wikipedia · Master theorem",
+      "url": "https://en.wikipedia.org/wiki/Master_theorem_(analysis_of_algorithms)"
+    }
+  },
+  "sem2_daa_2025_105402_q1_s3": {
+    "text": "What is the maximum number of swaps that can be performed in the Selection Sort algorithm?",
+    "options": [
+      "n-1",
+      "n",
+      "1",
+      "None of the above"
+    ],
+    "index": 0,
+    "body": "**Selection sort** performs at most one swap per outer iteration, giving a maximum of **`n - 1` swaps**.",
+    "citation": {
+      "label": "Wikipedia · Selection sort",
+      "url": "https://en.wikipedia.org/wiki/Selection_sort"
+    }
+  },
+  "sem2_daa_2025_105402_q1_s4": {
+    "text": "The time complexity of Strassen’s Matrix Multiplication is approximately",
+    "options": [
+      "O(n^(3))",
+      "O(n^(2))",
+      "O(n^(2.81))",
+      "O(n logn)"
+    ],
+    "index": 2,
+    "body": "**Strassen’s matrix multiplication** reduces recursive sub-multiplications from $8$ to $7$, achieving $O(n^{\\log_2 7}) \\approx$ **`O(n^2.81)`**.",
+    "citation": {
+      "label": "Wikipedia · Strassen algorithm",
+      "url": "https://en.wikipedia.org/wiki/Strassen_algorithm"
+    }
+  },
+  "sem2_daa_2025_105402_q1_s5": {
+    "text": "Which of the following problems can not be solved optimally by a greedy approach?",
+    "options": [
+      "Minimum Cost Spanning Tree",
+      "Fractional Knapsack",
+      "Job Sequencing with Deadlines",
+      "0/1 Knapsack"
+    ],
+    "index": 3,
+    "body": "The **0/1 Knapsack problem** does **not** have the greedy-choice property and cannot be solved optimally by a greedy algorithm (it requires dynamic programming or branch-and-bound).",
+    "citation": {
+      "label": "Wikipedia · Knapsack problem",
+      "url": "https://en.wikipedia.org/wiki/Knapsack_problem"
+    }
+  },
+  "sem2_daa_2025_105402_q1_s6": {
+    "text": "In the Branch-and-Bound approach for the Traveling Salesman Problem (TSP), bounding is used to",
+    "options": [
+      "Find the exact optimal solution immediately",
+      "Convert TSP into a dynamic programming problem",
+      "Prune paths that cannot yield better solutions",
+      "Sort cities by distance"
+    ],
+    "index": 2,
+    "body": "In **Branch-and-Bound**, lower bounds are used to **prune partial paths whose bound cannot beat the best solution found so far**.",
+    "citation": {
+      "label": "Wikipedia · Branch and bound",
+      "url": "https://en.wikipedia.org/wiki/Branch_and_bound"
+    }
+  },
+  "sem2_daa_2025_105402_q1_s7": {
+    "text": "In the Matrix Chain Multiplication problem, the DP table stores",
+    "options": [
+      "The sum of matrix elements",
+      "Minimum number of scalar multiplications needed for each subchain",
+      "Maximum determinant of matrix chain",
+      "Sequence of matrices in ascending order"
+    ],
+    "index": 1,
+    "body": "In **Matrix Chain Multiplication**, DP entry `m[i][j]` stores the **minimum number of scalar multiplications** needed to multiply matrices $A_i \\dots A_j$.",
+    "citation": {
+      "label": "Wikipedia · Matrix chain multiplication",
+      "url": "https://en.wikipedia.org/wiki/Matrix_chain_multiplication"
+    }
+  },
+  "sem2_daa_2025_105402_q1_s8": {
+    "text": "In 0/1 Knapsack DP solution, the state K[i][w] represents",
+    "options": [
+      "Maximum profit using the first i items for weight limit w",
+      "Total number of items used",
+      "Minimum weight required to achieve profit i",
+      "Fraction of items included"
+    ],
+    "index": 0,
+    "body": "In the 0/1 Knapsack DP table, `K[i][w]` stores the **maximum profit using the first `i` items within weight capacity `w`**.",
+    "citation": {
+      "label": "Wikipedia · Knapsack problem",
+      "url": "https://en.wikipedia.org/wiki/Knapsack_problem"
+    }
+  },
+  "sem2_daa_2025_105402_q1_s9": {
+    "text": "Topological sorting is applicable to",
+    "options": [
+      "Any graph",
+      "Directed Acyclic Graph (DAG) only",
+      "Undirected graphs only",
+      "Cyclic graphs only"
+    ],
+    "index": 1,
+    "body": "**Topological sorting** is defined and possible for **Directed Acyclic Graphs (DAGs) only**.",
+    "citation": {
+      "label": "Wikipedia · Topological sorting",
+      "url": "https://en.wikipedia.org/wiki/Topological_sorting"
+    }
+  },
+  "sem2_daa_2025_105402_q1_s10": {
+    "text": "An approximation algorithm guarantees",
+    "options": [
+      "Exact optimal solution",
+      "Incorrect solution always",
+      "Random solution without bounds",
+      "Solution within a known factor of optimal"
+    ],
+    "index": 3,
+    "body": "An **approximation algorithm** runs in polynomial time and guarantees a **solution within a known approximation factor of the optimal**.",
+    "citation": {
+      "label": "Wikipedia · Approximation algorithm",
+      "url": "https://en.wikipedia.org/wiki/Approximation_algorithm"
+    }
   }
 }
