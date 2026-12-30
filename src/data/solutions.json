@@ -10956,5 +10956,452 @@
       "url": "https://numpy.org/doc/stable/user/whatisnumpy.html",
       "label": "NumPy — What is NumPy?"
     }
+  },
+  "sem1_mechanics_2024_26_q1_s1": {
+    "text": "In order to determine the effects of a force acting on a body, we must know",
+    "options": [
+      "Its magnitude and direction of the line along which it acts.",
+      "Its nature (whether push or pull).",
+      "Point through which it acts on the body.",
+      "All of the above."
+    ],
+    "index": 3,
+    "body": "A force acting on a rigid body is completely specified by its **magnitude**, **direction / line of action**, **sense** (push or pull), and **point of application**; therefore **All of the above** are required.",
+    "citation": {
+      "label": "5.1 Forces - University Physics Volume 1 | OpenStax",
+      "url": "https://openstax.org/books/university-physics-volume-1/pages/5-1-forces"
+    }
+  },
+  "sem1_mechanics_2024_26_q1_s2": {
+    "text": "A rigid body is in equilibrium if sum of all the",
+    "options": [
+      "forces and moments acting on it is zero",
+      "moments acting on it zero",
+      "forces acting on it is zero only",
+      "couple moment acting on it is zero"
+    ],
+    "index": 0,
+    "body": "Static equilibrium of a rigid body requires both translational and rotational equilibrium: $\\sum \\vec{F} = \\mathbf{0}$ and $\\sum \\vec{M} = \\mathbf{0}$.",
+    "citation": {
+      "label": "12.1 Conditions for Static Equilibrium - University Physics Volume 1 | OpenStax",
+      "url": "https://openstax.org/books/university-physics-volume-1/pages/12-1-conditions-for-static-equilibrium"
+    }
+  },
+  "sem1_mechanics_2024_26_q1_s3": {
+    "text": "Free-body diagram means",
+    "options": [
+      "the diagram of a body with applied forces",
+      "the diagram drawn with free hand",
+      "the diagram of a freely suspended body",
+      "the diagram of a body with applied forces, self-weight and reactions."
+    ],
+    "index": 3,
+    "body": "A free-body diagram isolates the body from its surroundings and shows **all external forces acting on it**—applied loads, self-weight, and support reactions.",
+    "citation": {
+      "label": "5.7 Drawing Free-Body Diagrams - University Physics Volume 1 | OpenStax",
+      "url": "https://openstax.org/books/university-physics-volume-1/pages/5-7-drawing-free-body-diagrams"
+    }
+  },
+  "sem1_mechanics_2024_26_q1_s4": {
+    "text": "The unit of power in S.I. units",
+    "options": [
+      "Joule",
+      "Watt",
+      "Horsepower",
+      "kg-m"
+    ],
+    "index": 1,
+    "body": "The SI unit of power (rate of doing work) is the **watt** ($1\\text{ W} = 1\\text{ J/s}$). Joule is work/energy; horsepower is a non-SI unit.",
+    "citation": {
+      "label": "7.4 Power - University Physics Volume 1 | OpenStax",
+      "url": "https://openstax.org/books/university-physics-volume-1/pages/7-4-power"
+    }
+  },
+  "sem1_mechanics_2024_26_q1_s5": {
+    "text": "The coefficient of friction depends upon",
+    "options": [
+      "Area of contact",
+      "Nature of surfaces",
+      "Shape of the surfaces",
+      "All of the above"
+    ],
+    "index": 1,
+    "body": "In the classical Coulomb friction model ($f_s \\le \\mu_s N$, $f_k = \\mu_k N$), the coefficient of friction depends on the **nature and materials of the surfaces in contact**, not on the apparent area or shape of contact.",
+    "citation": {
+      "label": "6.2 Friction - University Physics Volume 1 | OpenStax",
+      "url": "https://openstax.org/books/university-physics-volume-1/pages/6-2-friction"
+    }
+  },
+  "sem1_mechanics_2024_26_q1_s6": {
+    "text": "A propped cantilever will have _____ redundant reaction.",
+    "options": [
+      "2",
+      "1",
+      "3",
+      "4"
+    ],
+    "index": 1,
+    "body": "A propped cantilever beam has $4$ unknown support reactions ($3$ at the fixed end + $1$ vertical reaction at the roller prop) and $3$ planar equilibrium equations ($\\sum F_x=0, \\sum F_y=0, \\sum M=0$). Thus the number of redundant reactions is $4 - 3 = 1$.",
+    "citation": {
+      "label": "12.1 Conditions for Static Equilibrium - University Physics Volume 1 | OpenStax",
+      "url": "https://openstax.org/books/university-physics-volume-1/pages/12-1-conditions-for-static-equilibrium"
+    }
+  },
+  "sem1_mechanics_2024_26_q1_s7": {
+    "text": "According to Lami's theorem, the three forces",
+    "options": [
+      "must be equal",
+      "must be at 120° to each other",
+      "must be both of the above",
+      "may not be any of the above"
+    ],
+    "index": 3,
+    "body": "Lami’s theorem applies to any three coplanar, concurrent forces in equilibrium: $\\frac{F_1}{\\sin\\alpha} = \\frac{F_2}{\\sin\\beta} = \\frac{F_3}{\\sin\\gamma}$. The forces do **not** have to be equal or mutually at $120^\\circ$ (that is only one special case).",
+    "citation": {
+      "label": "12.1 Conditions for Static Equilibrium - University Physics Volume 1 | OpenStax",
+      "url": "https://openstax.org/books/university-physics-volume-1/pages/12-1-conditions-for-static-equilibrium"
+    }
+  },
+  "sem1_mechanics_2024_26_q1_s8": {
+    "text": "The term 'virtual work' refers to",
+    "options": [
+      "actual work done by virtual forces",
+      "virtual work done by actual forces",
+      "virtual work done by virtual forces",
+      "actual work done by actual forces"
+    ],
+    "index": 1,
+    "body": "Virtual work is defined as $\\delta W = \\vec{F} \\cdot \\delta\\vec{r}$: the **virtual work done by actual forces** moving through an infinitesimal, kinematically admissible virtual displacement.",
+    "citation": {
+      "label": "7.1 Work - University Physics Volume 1 | OpenStax",
+      "url": "https://openstax.org/books/university-physics-volume-1/pages/7-1-work"
+    }
+  },
+  "sem1_mechanics_2024_26_q1_s9": {
+    "text": "Theorem of perpendicular axis is used in obtaining the moment of inertia of a",
+    "options": [
+      "triangular lamina",
+      "circular lamina",
+      "square lamina",
+      "semicircular lamina (or any plane lamina)"
+    ],
+    "index": 3,
+    "body": "The perpendicular axis theorem, $I_z = I_x + I_y$, holds for **any plane lamina** (triangular, circular, square, or semicircular) lying in the $xy$-plane with the $z$-axis perpendicular to it. Option (d) explicitly includes *(or any plane lamina)*.",
+    "citation": {
+      "label": "10.5 Calculating Moments of Inertia - University Physics Volume 1 | OpenStax",
+      "url": "https://openstax.org/books/university-physics-volume-1/pages/10-5-calculating-moments-of-inertia"
+    }
+  },
+  "sem1_mechanics_2024_26_q1_s10": {
+    "text": "Which of the following statements is false about trusses?",
+    "options": [
+      "Bent members are never used in a truss",
+      "All members in the truss are two force members",
+      "Internal hinges are used to connect members in a truss",
+      "Wooden members can be used in trusses"
+    ],
+    "body": "All four printed statements are true in standard statics contexts: ideal trusses use straight two-force members connected by pin joints (internal hinges), and real roof/bridge trusses commonly use wooden members. Because no printed statement is unambiguously false, this question is left ungraded.",
+    "citation": {
+      "label": "12.1 Conditions for Static Equilibrium - University Physics Volume 1 | OpenStax",
+      "url": "https://openstax.org/books/university-physics-volume-1/pages/12-1-conditions-for-static-equilibrium"
+    }
+  },
+  "sem1_mechanics_2023_76_q1_s1": {
+    "text": "The moment of inertia of an arbitrarily shaped rigid body is a",
+    "options": [
+      "Scalar",
+      "Vector",
+      "Tensor",
+      "Dimensionless number"
+    ],
+    "index": 2,
+    "body": "For a general three-dimensional rigid body rotating about an arbitrary axis, the relationship $\\vec{L} = \\mathbf{I}\\,\\vec{\\omega}$ requires a symmetric second-order **inertia tensor** $\\mathbf{I}$ (scalar only for a fixed axis).",
+    "citation": {
+      "label": "10.4 Moment of Inertia and Rotational Kinetic Energy - University Physics Volume 1 | OpenStax",
+      "url": "https://openstax.org/books/university-physics-volume-1/pages/10-4-moment-of-inertia-and-rotational-kinetic-energy"
+    }
+  },
+  "sem1_mechanics_2023_76_q1_s2": {
+    "text": "The curl of a gradient is",
+    "options": [
+      "Zero",
+      "Non-zero",
+      "Undefined",
+      "Infinite"
+    ],
+    "index": 0,
+    "body": "For any twice continuously differentiable scalar field $\\phi$, the vector calculus identity gives $\\nabla \\times (\\nabla \\phi) = \\mathbf{0}$ identically.",
+    "citation": {
+      "label": "8.2 Conservative and Non-Conservative Forces - University Physics Volume 1 | OpenStax",
+      "url": "https://openstax.org/books/university-physics-volume-1/pages/8-2-conservative-and-non-conservative-forces"
+    }
+  },
+  "sem1_mechanics_2023_76_q1_s3": {
+    "text": "In a lightly damped oscillator the frequency",
+    "options": [
+      "Depends on the square of amplitude",
+      "Does not depend on the amplitude",
+      "Depends on the damping constant",
+      "Does not depend on the damping"
+    ],
+    "index": 2,
+    "body": "In a lightly damped harmonic oscillator, the angular frequency of free oscillation is $\\omega_d = \\sqrt{\\omega_0^2 - (b/2m)^2}$, which **depends on the damping constant** $b$ (and is independent of amplitude).",
+    "citation": {
+      "label": "15.5 Damped Oscillations - University Physics Volume 1 | OpenStax",
+      "url": "https://openstax.org/books/university-physics-volume-1/pages/15-5-damped-oscillations"
+    }
+  },
+  "sem1_mechanics_2023_76_q1_s4": {
+    "text": "As opposed to a standing bicycle a moving bicycle does not fall easily because",
+    "options": [
+      "The cyclist keeps moving slightly left and right to maintain the C.G in the plane of the bicycle",
+      "The cycle is balanced by air resistance",
+      "The angular momentum in the wheels stabilizes the cycle",
+      "The cyclist leans forward to lower the CG"
+    ],
+    "body": "Both gyroscopic angular momentum of the wheels (option c) and active steering to keep the center of mass over the tire contact patch (option a) contribute to bicycle stability, with trail/steering geometry playing a major role. Because more than one option reflects a real physical mechanism, this item is left ungraded.",
+    "citation": {
+      "label": "11.4 Precession of a Gyroscope - University Physics Volume 1 | OpenStax",
+      "url": "https://openstax.org/books/university-physics-volume-1/pages/11-4-precession-of-a-gyroscope"
+    }
+  },
+  "sem1_mechanics_2023_76_q1_s5": {
+    "text": "The Foucault pendulum undergoes precession because of",
+    "options": [
+      "Gravitational force of the earth",
+      "Coriolis force on the earth",
+      "Magnetic field of the earth",
+      "The orbiting of the moon around the earth"
+    ],
+    "index": 1,
+    "body": "In Earth’s rotating (non-inertial) frame, the apparent **Coriolis force** slowly rotates the plane of oscillation of a Foucault pendulum.",
+    "citation": {
+      "label": "5.3 Newton's Second Law - University Physics Volume 1 | OpenStax",
+      "url": "https://openstax.org/books/university-physics-volume-1/pages/5-3-newtons-second-law"
+    }
+  },
+  "sem1_mechanics_2023_76_q1_s6": {
+    "text": "Which of the following is NOT Kepler's law",
+    "options": [
+      "Each planet moves in an ellipse with the Sun at one focus *",
+      "Planet's period of revolution \\( T \\) is related to the major axis of the ellipse \\( A \\) by \\( T^2 = kA^3 \\)",
+      "Planet's period of revolution \\( T \\) is related to the major axis of the ellipse \\( A \\) by \\( T^3 = kA^2 \\)",
+      "The radius vector from the Sun to the planet sweeps equal areas in equal times"
+    ],
+    "index": 2,
+    "body": "Kepler’s third law states $T^2 \\propto a^3$ (square of orbital period proportional to the cube of the semi-major axis). Therefore $T^3 = kA^2$ is **not** Kepler’s law.",
+    "citation": {
+      "label": "13.5 Kepler's Laws of Planetary Motion - University Physics Volume 1 | OpenStax",
+      "url": "https://openstax.org/books/university-physics-volume-1/pages/13-5-keplers-laws-of-planetary-motion"
+    }
+  },
+  "sem1_mechanics_2023_76_q1_s7": {
+    "text": "Which of the following is not true for conservative force",
+    "options": [
+      "Curl of the force is zero",
+      "Gravitational force is conservative in nature",
+      "Work done is independent of the path",
+      "Curl of the force is non zero"
+    ],
+    "index": 3,
+    "body": "A conservative force satisfies $\\nabla \\times \\vec{F} = \\mathbf{0}$ and has path-independent work. Therefore “Curl of the force is non zero” is **not true**.",
+    "citation": {
+      "label": "8.2 Conservative and Non-Conservative Forces - University Physics Volume 1 | OpenStax",
+      "url": "https://openstax.org/books/university-physics-volume-1/pages/8-2-conservative-and-non-conservative-forces"
+    }
+  },
+  "sem1_mechanics_2023_76_q1_s8": {
+    "text": "The Newton's law gives the relationship between force, mass and",
+    "options": [
+      "Time",
+      "Velocity",
+      "Acceleration",
+      "Impulse"
+    ],
+    "index": 2,
+    "body": "Newton’s second law states $\\vec{F}_{\\text{net}} = m\\vec{a}$, relating net force, mass, and **acceleration**.",
+    "citation": {
+      "label": "5.3 Newton's Second Law - University Physics Volume 1 | OpenStax",
+      "url": "https://openstax.org/books/university-physics-volume-1/pages/5-3-newtons-second-law"
+    }
+  },
+  "sem1_mechanics_2023_76_q1_s9": {
+    "text": "Velocity or energy resonance in the forced oscillator take place when",
+    "options": [
+      "\\( \\omega = \\sqrt{\\omega_0^2 - 2b^2} \\)",
+      "\\( \\omega = \\omega_0 \\)",
+      "\\( \\omega = 2b \\)",
+      "\\( \\omega = 2\\omega_0 \\)"
+    ],
+    "index": 1,
+    "body": "For a damped forced harmonic oscillator, displacement amplitude resonance occurs at $\\omega = \\sqrt{\\omega_0^2 - 2b^2}$, while **velocity (and average power/energy) resonance** occurs strictly at the natural frequency $\\omega = \\omega_0$.",
+    "citation": {
+      "label": "15.6 Forced Oscillations - University Physics Volume 1 | OpenStax",
+      "url": "https://openstax.org/books/university-physics-volume-1/pages/15-6-forced-oscillations"
+    }
+  },
+  "sem1_mechanics_2023_76_q1_s10": {
+    "text": "A spinning top is an example of",
+    "options": [
+      "Two dimensional rigid body motion",
+      "Linear motion",
+      "Three dimensional rigid body motion",
+      "One dimensional rigid body motion"
+    ],
+    "index": 2,
+    "body": "A spinning top simultaneously spins about its symmetry axis and precesses/nutates in space, making it a classic example of **three-dimensional rigid body motion**.",
+    "citation": {
+      "label": "11.4 Precession of a Gyroscope - University Physics Volume 1 | OpenStax",
+      "url": "https://openstax.org/books/university-physics-volume-1/pages/11-4-precession-of-a-gyroscope"
+    }
+  },
+  "sem1_mechanics_2022_77_q1_s1": {
+    "text": "The angular velocity of rotating body is expressed in terms of",
+    "options": [
+      "revolution per minute",
+      "radians per second",
+      "metre per second",
+      "None of these"
+    ],
+    "index": 1,
+    "body": "The SI unit of angular velocity $\\omega = d\\theta/dt$ is **radians per second** ($\\text{rad/s}$).",
+    "citation": {
+      "label": "10.1 Rotational Variables - University Physics Volume 1 | OpenStax",
+      "url": "https://openstax.org/books/university-physics-volume-1/pages/10-1-rotational-variables"
+    }
+  },
+  "sem1_mechanics_2022_77_q1_s2": {
+    "text": "Which of the following statements is wrong?",
+    "options": [
+      "The matter contained in a body is called mass",
+      "The force with which a body is attracted towards the centre of the earth is called weight",
+      "The total motion possessed by a moving body is called impulsive force",
+      "None of the above"
+    ],
+    "index": 2,
+    "body": "The “total motion possessed by a moving body” is linear **momentum** ($\\vec{p} = m\\vec{v}$), not impulsive force (impulse is $\\int \\vec{F}\\,dt = \\Delta\\vec{p}$). Hence statement (c) is wrong.",
+    "citation": {
+      "label": "5.3 Newton's Second Law - University Physics Volume 1 | OpenStax",
+      "url": "https://openstax.org/books/university-physics-volume-1/pages/5-3-newtons-second-law"
+    }
+  },
+  "sem1_mechanics_2022_77_q1_s3": {
+    "text": "Which type of vibration is also known as transient vibrations?",
+    "options": [
+      "Undamped vibration",
+      "Damped vibration",
+      "Torsional vibration",
+      "Transverse vibration"
+    ],
+    "index": 1,
+    "body": "**Damped vibrations** decay exponentially with time as energy is dissipated and are therefore called **transient vibrations**.",
+    "citation": {
+      "label": "15.5 Damped Oscillations - University Physics Volume 1 | OpenStax",
+      "url": "https://openstax.org/books/university-physics-volume-1/pages/15-5-damped-oscillations"
+    }
+  },
+  "sem1_mechanics_2022_77_q1_s4": {
+    "text": "Transmissibility is the ratio of",
+    "options": [
+      "force transmitted to the supporting structure and force impressed upon the system",
+      "displacement amplitude of mass and displacement amplitude of supporting structure",
+      "Both (i) and (ii)"
+    ],
+    "index": 2,
+    "body": "In single-degree-of-freedom harmonic vibration isolation, force transmissibility ($F_T/F_0$) and displacement transmissibility ($X/Y$) are given by the exact same ratio $\\sqrt{\\frac{1 + (2\\zeta r)^2}{(1 - r^2)^2 + (2\\zeta r)^2}}$; hence **Both (i) and (ii)**.",
+    "citation": {
+      "label": "15.6 Forced Oscillations - University Physics Volume 1 | OpenStax",
+      "url": "https://openstax.org/books/university-physics-volume-1/pages/15-6-forced-oscillations"
+    }
+  },
+  "sem1_mechanics_2022_77_q1_s5": {
+    "text": "A non-inertial reference frame is a frame of reference that is undergoing ______ with respect to an inertial frame.",
+    "options": [
+      "velocity",
+      "acceleration",
+      "Both (i) and (ii)",
+      "None of these"
+    ],
+    "index": 1,
+    "body": "A **non-inertial reference frame** is any frame undergoing **acceleration** relative to an inertial frame (linear acceleration or rotation).",
+    "citation": {
+      "label": "5.3 Newton's Second Law - University Physics Volume 1 | OpenStax",
+      "url": "https://openstax.org/books/university-physics-volume-1/pages/5-3-newtons-second-law"
+    }
+  },
+  "sem1_mechanics_2022_77_q1_s6": {
+    "text": "A turning car with constant speed is the example of",
+    "options": [
+      "inertial reference frame",
+      "non-inertial reference frame",
+      "Both (i) and (ii)",
+      "None of these"
+    ],
+    "index": 1,
+    "body": "A car turning at constant speed continuously changes its velocity direction, experiencing centripetal acceleration; therefore it is a **non-inertial reference frame**.",
+    "citation": {
+      "label": "4.4 Uniform Circular Motion - University Physics Volume 1 | OpenStax",
+      "url": "https://openstax.org/books/university-physics-volume-1/pages/4-4-uniform-circular-motion"
+    }
+  },
+  "sem1_mechanics_2022_77_q1_s7": {
+    "text": "When a particle moves with a uniform velocity along a circular path, then the particle has",
+    "options": [
+      "tangential acceleration only",
+      "centripetal acceleration only",
+      "both tangential and centripetal acceleration",
+      "None of these"
+    ],
+    "index": 1,
+    "body": "For uniform circular motion (constant speed along a circle), tangential acceleration is zero ($a_t = dv/dt = 0$) and the particle has **centripetal acceleration only** ($a_c = v^2/r$, directed toward the center).",
+    "citation": {
+      "label": "4.4 Uniform Circular Motion - University Physics Volume 1 | OpenStax",
+      "url": "https://openstax.org/books/university-physics-volume-1/pages/4-4-uniform-circular-motion"
+    }
+  },
+  "sem1_mechanics_2022_77_q1_s8": {
+    "text": "Gradient of scalar field is ______ to the equipotential surface.",
+    "options": [
+      "parallel",
+      "perpendicular",
+      "inclined",
+      "None of these"
+    ],
+    "index": 1,
+    "body": "For any scalar potential field $V$, the gradient $\\nabla V$ points in the direction of steepest increase and is always **perpendicular (normal)** to the equipotential surface $V = \\text{const}$.",
+    "citation": {
+      "label": "7.5 Equipotential Surfaces and Conductors - University Physics Volume 2 | OpenStax",
+      "url": "https://openstax.org/books/university-physics-volume-2/pages/7-5-equipotential-surfaces-and-conductors"
+    }
+  },
+  "sem1_mechanics_2022_77_q1_s9": {
+    "text": "Example of non-conservative force is",
+    "options": [
+      "gravity",
+      "ideal spring (Hooke's law)",
+      "electrostatic force",
+      "human pushes and pulls"
+    ],
+    "index": 3,
+    "body": "Gravity, ideal Hooke’s-law spring forces, and electrostatic forces are conservative. Applied **human pushes and pulls** (like friction and drag) depend on the path taken and are **non-conservative**.",
+    "citation": {
+      "label": "8.2 Conservative and Non-Conservative Forces - University Physics Volume 1 | OpenStax",
+      "url": "https://openstax.org/books/university-physics-volume-1/pages/8-2-conservative-and-non-conservative-forces"
+    }
+  },
+  "sem1_mechanics_2022_77_q1_s10": {
+    "text": "Pooja spins a ball of mass \\( m \\) attached to a string of length \\( r \\) around her head with a velocity \\( v_i \\). If the ball splits in half, losing exactly one-half of its mass instantaneously, what is its new velocity, \\( v_f \\)?",
+    "options": [
+      "\\( v_i \\)",
+      "\\( v_i/4 \\)",
+      "\\( 2v_i \\)",
+      "\\( 4v_i \\)"
+    ],
+    "index": 0,
+    "body": "If the ball simply splits cleanly in half without any internal tangential impulse pushing one half forward, the detached half carries away half of the initial angular momentum ($\\frac{1}{2}m v_i r$). The remaining half still has mass $\\frac{m}{2}$ and angular momentum $\\frac{1}{2}m v_i r$, so its speed remains **$v_f = v_i$**.",
+    "citation": {
+      "label": "11.3 Conservation of Angular Momentum - University Physics Volume 1 | OpenStax",
+      "url": "https://openstax.org/books/university-physics-volume-1/pages/11-3-conservation-of-angular-momentum"
+    }
   }
 }
