@@ -11,13 +11,13 @@ Run `npm test` (or `node scripts/audit_answers.mjs`) to reproduce:
 | Examination papers | 508 | 508 | 0 |
 | Subjects | 125 | 125 | 0 |
 | Total subquestions | 12,738 | 12,738 | 0 |
-| Total `src/data/solutions.json` entries | **1,097** | 1,037 | +60 |
-| Referenced MCQ answers | **472** | 419 | +53 |
+| Total `src/data/solutions.json` entries | **1,138** | 1,097 | +41 |
+| Referenced MCQ answers | **510** | 472 | +38 |
 | Referenced written answers | **583** | 583 | 0 |
-| Referenced but ungraded MCQs | **37** | 30 | +7 |
+| Referenced but ungraded MCQs | **40** | 37 | +3 |
 | Unverified study notes | 5 | 5 | 0 |
 | Missing question statements | 110 | 110 | 0 |
-| Missing solutions | **11,531** | 11,591 | -60 |
+| Missing solutions | **11,490** | 11,531 | -41 |
 
 Note: Solutions are academically referenced study solutions, not official BEU answer keys.
 
@@ -39,13 +39,17 @@ Note: Solutions are academically referenced study solutions, not official BEU an
 - Every determinant, eigenvalue, dot product, and integral was verified numerically before writing; every new citation URL was verified HTTP 200 before writing.
 - Note: `sem1_math1_2024_30_q9_s1` has an empty question stem and remains skipped.
 
+### Batch 4 (current) — 41 IWD & Basic Electronics MCQs
+- **Introduction to Web Design 2026 (`100219`)**: Completed all **10/10** MCQs (8 graded, 2 ungraded: `s8` both `let` and `const` are block-scoped; `s9` both `<canvas>` and `<svg>` draw HTML5 graphics). All MDN URLs verified HTTP 200.
+- **Basic Electronics (2020–2026)**: Completed all **31/31** remaining MCQs across `sem1_electronics_2025_6`, `sem1_electronics_2024_54`, `sem1_electronics_2020_56`, and `sem1_electronics_2026_100209` (30 graded, 1 ungraded: `2026_100209_q1_s1` half-wave rectifier DC voltage is `6.37 V`, options print truncated `37 V`). All Wikipedia URLs verified HTTP 200.
+
 ## Unresolved Diagram & Stem Issues
 - **Missing `100212` (BEE 2026) diagrams**: `Q2(a)` partial (supply voltage missing), `Q4(a)` missing, `Q5(b)` missing, `Q7(b)` missing. No alternate source found online; no values fabricated.
 - **Legacy diagram references**: **361** total `images` references across all 508 papers; **305** missing local files under `public/` (mostly `img/beu/diagram/...`).
 - **Missing question statements**: **110** empty-text rows, mostly `q9_s1` / `q8_s1` short-note extractor artifacts.
 
 ## Recommended Next Steps
-1. Complete remaining First-Year MCQs (`wp`, `che`, `eng`, `math2`, `eme`, `electronics`, `egd`).
+1. Complete remaining First-Year MCQs (`egd`, `math2`, `che`, `eme`, `wp`, `eng`).
 2. Audit/clean/restore the 110 empty `q9_s1`/`q8_s1` short-note stems.
 3. Continue recovering or annotating the 305 missing legacy diagram files under `public/img/beu/diagram/`.
 4. Move into remaining written/numerical first-year questions and then 2nd–4th year MCQs.

@@ -12295,5 +12295,618 @@
       "label": "9.6 Solving Systems with Gaussian Elimination - Precalculus 2e | OpenStax",
       "url": "https://openstax.org/books/precalculus-2e/pages/9-6-solving-systems-with-gaussian-elimination"
     }
+  },
+  "sem1_iwd_2026_100219_q1_s1": {
+    "text": "Which protocol is used to send e-mails?",
+    "options": [
+      "HTTP",
+      "SMTP",
+      "FTP",
+      "DNS"
+    ],
+    "index": 1,
+    "body": "**SMTP** (Simple Mail Transfer Protocol) is the standard protocol used to send/relay email messages across networks. HTTP serves web pages, FTP transfers files, and DNS resolves domain names.",
+    "citation": {
+      "label": "MDN · SMTP",
+      "url": "https://developer.mozilla.org/en-US/docs/Glossary/SMTP"
+    }
+  },
+  "sem1_iwd_2026_100219_q1_s2": {
+    "text": "Which part of a URL identifies the website name?",
+    "options": [
+      "Domain Name",
+      "MIME",
+      "Browser",
+      "Protocol"
+    ],
+    "index": 0,
+    "body": "In a URL such as `https://example.com/page`, the **domain name** (`example.com`) identifies the website/host being requested.",
+    "citation": {
+      "label": "MDN · What is a URL?",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Howto/Web_mechanics/What_is_a_URL"
+    }
+  },
+  "sem1_iwd_2026_100219_q1_s3": {
+    "text": "Which HTML tag inserts an image?",
+    "options": [
+      "<image>",
+      "<picture>",
+      "<img>",
+      "<src>"
+    ],
+    "index": 2,
+    "body": "The HTML **`<img>`** element embeds an image into a web document using its `src` and `alt` attributes.",
+    "citation": {
+      "label": "MDN · <img> element",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/img"
+    }
+  },
+  "sem1_iwd_2026_100219_q1_s4": {
+    "text": "Which attribute specifies the destination of a hyperlink?",
+    "options": [
+      "src",
+      "href",
+      "target",
+      "link"
+    ],
+    "index": 1,
+    "body": "On an anchor (`<a>`) element, the **`href`** attribute specifies the destination URL of the hyperlink.",
+    "citation": {
+      "label": "MDN · <a> element",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/a"
+    }
+  },
+  "sem1_iwd_2026_100219_q1_s5": {
+    "text": "Which CSS property changes the background color?",
+    "options": [
+      "color",
+      "background-color",
+      "bgcolor",
+      "background-image"
+    ],
+    "index": 1,
+    "body": "The CSS **`background-color`** property sets the background color of an element (`color` sets foreground text color; `bgcolor` is a deprecated HTML attribute).",
+    "citation": {
+      "label": "MDN · background-color (CSS)",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/background-color"
+    }
+  },
+  "sem1_iwd_2026_100219_q1_s6": {
+    "text": "Which JavaScript statement is used for decision making?",
+    "options": [
+      "while",
+      "break",
+      "if...else",
+      "for"
+    ],
+    "index": 2,
+    "body": "**`if...else`** is a conditional statement used for decision making (branching). `while` and `for` are loops; `break` exits a loop or `switch`.",
+    "citation": {
+      "label": "MDN · if...else (JavaScript)",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/if...else"
+    }
+  },
+  "sem1_iwd_2026_100219_q1_s7": {
+    "text": "Which JavaScript event is triggered when a form is submitted?",
+    "options": [
+      "onclick",
+      "onmouseover",
+      "onsubmit",
+      "onload"
+    ],
+    "index": 2,
+    "body": "The **`onsubmit`** event handler fires when an HTML `<form>` is submitted.",
+    "citation": {
+      "label": "MDN · HTMLFormElement submit event",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/HTMLFormElement/submit_event"
+    }
+  },
+  "sem1_iwd_2026_100219_q1_s8": {
+    "text": "Which JavaScript keyword declares a block-scoped variable?",
+    "options": [
+      "var",
+      "let",
+      "static",
+      "const"
+    ],
+    "body": "Both **`let`** (option b) and **`const`** (option d) declare **block-scoped** variables in modern JavaScript (ES6+). `var` is function-scoped. Because two printed options are correct, this item is left ungraded.",
+    "citation": {
+      "label": "MDN · let (JavaScript)",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/let"
+    }
+  },
+  "sem1_iwd_2026_100219_q1_s9": {
+    "text": "Which HTML5 element is used to draw graphics?",
+    "options": [
+      "<canvas>",
+      "<svg>",
+      "<img>",
+      "<video>"
+    ],
+    "body": "Both **`<canvas>`** (option a, scriptable 2D/3D raster graphics) and **`<svg>`** (option b, declarative vector graphics) are HTML5 elements used to draw graphics. Because both are valid answers, this item is left ungraded.",
+    "citation": {
+      "label": "MDN · <canvas> element",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/canvas"
+    }
+  },
+  "sem1_iwd_2026_100219_q1_s10": {
+    "text": "Which CSS model defines content, padding, border, and margin?",
+    "options": [
+      "Flexbox",
+      "Grid",
+      "Box Model",
+      "Float"
+    ],
+    "index": 2,
+    "body": "The **CSS Box Model** describes every HTML element as a rectangular box composed of four concentric layers: **content**, **padding**, **border**, and **margin**.",
+    "citation": {
+      "label": "MDN · CSS Box Model",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics/Box_model"
+    }
+  },
+  "sem1_electronics_2025_6_q1_s2": {
+    "text": "The random motion of holes and free electrons due to thermal agitation is called",
+    "options": [
+      "Diffusion",
+      "Ionisation",
+      "Pressure",
+      "None of these"
+    ],
+    "index": 0,
+    "body": "Random thermal motion of charge carriers (holes and free electrons) causing net movement from regions of higher concentration to lower concentration is called **diffusion**.",
+    "citation": {
+      "label": "Wikipedia · Diffusion current",
+      "url": "https://en.wikipedia.org/wiki/Diffusion_current"
+    }
+  },
+  "sem1_electronics_2024_54_q1_s1": {
+    "text": "Which of these is used for amplification?",
+    "options": [
+      "BJT in cutoff",
+      "BJT in saturation",
+      "BJT in active mode",
+      "BJT in reverse active mode"
+    ],
+    "index": 2,
+    "body": "For linear signal amplification, a BJT must be biased in the **active mode** (emitter–base junction forward biased, collector–base junction reverse biased).",
+    "citation": {
+      "label": "Wikipedia · Bipolar junction transistor",
+      "url": "https://en.wikipedia.org/wiki/Bipolar_junction_transistor"
+    }
+  },
+  "sem1_electronics_2024_54_q1_s2": {
+    "text": "Which terminal in JFET controls the current?",
+    "options": [
+      "Gate",
+      "Source",
+      "Drain",
+      "Substrate"
+    ],
+    "index": 0,
+    "body": "In a JFET, the **gate** terminal controls the width of the depletion region and therefore regulates the drain-to-source current.",
+    "citation": {
+      "label": "Wikipedia · JFET",
+      "url": "https://en.wikipedia.org/wiki/JFET"
+    }
+  },
+  "sem1_electronics_2024_54_q1_s3": {
+    "text": "BJT used as a switch operates in:",
+    "options": [
+      "Active region",
+      "Reverse active",
+      "Cutoff and Saturation",
+      "Linear region"
+    ],
+    "index": 2,
+    "body": "When used as an electronic switch, a BJT operates between **cutoff** (OFF, open switch) and **saturation** (ON, closed switch).",
+    "citation": {
+      "label": "Wikipedia · Bipolar junction transistor",
+      "url": "https://en.wikipedia.org/wiki/Bipolar_junction_transistor"
+    }
+  },
+  "sem1_electronics_2024_54_q1_s4": {
+    "text": "What is the built-in potential typically across a silicon p-n junction?",
+    "options": [
+      "0.3 V",
+      "0.7 V",
+      "1.1 V",
+      "2.0 V"
+    ],
+    "index": 1,
+    "body": "At room temperature ($300\\text{ K}$), the typical built-in potential (barrier voltage) of a **silicon** p–n junction is approximately **$0.7\\text{ V}$** (germanium is $\\approx 0.3\\text{ V}$).",
+    "citation": {
+      "label": "Wikipedia · p–n junction",
+      "url": "https://en.wikipedia.org/wiki/p%E2%80%93n_junction"
+    }
+  },
+  "sem1_electronics_2024_54_q1_s5": {
+    "text": "What is the peak inverse voltage for a center-tap full-wave rectifier?",
+    "options": [
+      "\\(V_m\\)",
+      "\\(V_m/2\\)",
+      "\\(2V_m\\)",
+      "\\(\\sqrt{2}V_m\\)"
+    ],
+    "index": 2,
+    "body": "In a center-tapped full-wave rectifier, the non-conducting diode experiences the full secondary end-to-end peak voltage, so its peak inverse voltage (PIV) is **$2V_m$**.",
+    "citation": {
+      "label": "Wikipedia · Rectifier",
+      "url": "https://en.wikipedia.org/wiki/Rectifier"
+    }
+  },
+  "sem1_electronics_2024_54_q1_s6": {
+    "text": "Zener diode is mostly used in:",
+    "options": [
+      "Amplification",
+      "Rectification",
+      "Voltage regulation",
+      "Oscillation"
+    ],
+    "index": 2,
+    "body": "A Zener diode is designed to operate reliably in reverse breakdown, maintaining a nearly constant voltage across itself; hence it is mainly used for **voltage regulation**.",
+    "citation": {
+      "label": "Wikipedia · Zener diode",
+      "url": "https://en.wikipedia.org/wiki/Zener_diode"
+    }
+  },
+  "sem1_electronics_2024_54_q1_s7": {
+    "text": "In MOSFET, the gate terminal is:",
+    "options": [
+      "Conductive",
+      "Directly connected to the source",
+      "Insulated from the channel",
+      "Connected to the drain"
+    ],
+    "index": 2,
+    "body": "In a MOSFET (Metal-Oxide-Semiconductor FET), the gate is **insulated from the channel** by a thin oxide layer ($\\text{SiO}_2$), giving extremely high input impedance.",
+    "citation": {
+      "label": "Wikipedia · MOSFET",
+      "url": "https://en.wikipedia.org/wiki/MOSFET"
+    }
+  },
+  "sem1_electronics_2024_54_q1_s8": {
+    "text": "The voltage gain of a voltage follower (buffer amplifier) is:",
+    "options": [
+      "Zero",
+      "Infinity",
+      "Unity",
+      "Negative"
+    ],
+    "index": 2,
+    "body": "A voltage follower (unity-gain buffer) feeds $100\\%$ of the output back to the inverting input ($v_{\\text{out}} = v_{\\text{in}}$), so its closed-loop voltage gain is **unity ($1$)**.",
+    "citation": {
+      "label": "Wikipedia · Operational amplifier",
+      "url": "https://en.wikipedia.org/wiki/Operational_amplifier"
+    }
+  },
+  "sem1_electronics_2024_54_q1_s9": {
+    "text": "In 2's complement method, what is the 2's complement of binary number 0101?",
+    "options": [
+      "1011",
+      "1101",
+      "1111",
+      "1010"
+    ],
+    "index": 0,
+    "body": "To take the 2’s complement of `0101`: invert all bits to get the 1’s complement `1010`, then add `1`: `1010 + 1 = 1011`.",
+    "citation": {
+      "label": "Wikipedia · Two's complement",
+      "url": "https://en.wikipedia.org/wiki/Two%27s_complement"
+    }
+  },
+  "sem1_electronics_2024_54_q1_s10": {
+    "text": "Which of the following is a universal gate?",
+    "options": [
+      "AND",
+      "OR",
+      "NAND",
+      "NOT"
+    ],
+    "index": 2,
+    "body": "**NAND** (along with NOR) is a **universal gate** because any Boolean function or logic gate (AND, OR, NOT) can be implemented using only NAND gates.",
+    "citation": {
+      "label": "Wikipedia · NAND gate",
+      "url": "https://en.wikipedia.org/wiki/NAND_gate"
+    }
+  },
+  "sem1_electronics_2020_56_q1_s1": {
+    "text": "Which of the following expressions represents the correct formula for the density of electrons occupying the donor level?",
+    "options": [
+      "\\(n_{d}=N_{d}-N_{d}^{+}\\)",
+      "\\(n_{d}=N_{d}-N_{d}\\)",
+      "\\(n_{d}=N_{d}+N_{d}^{+}\\)",
+      "\\(n_{d}=N_{d}+N_{d}^{-}\\)"
+    ],
+    "index": 0,
+    "body": "In an n-type semiconductor, total donor density $N_d$ splits between ionized donors $N_d^+$ (which have donated an electron to the conduction band) and unionized (occupied) donor states $n_d$. Therefore $n_d = N_d - N_d^+$.",
+    "citation": {
+      "label": "Wikipedia · Extrinsic semiconductor",
+      "url": "https://en.wikipedia.org/wiki/Extrinsic_semiconductor"
+    }
+  },
+  "sem1_electronics_2020_56_q1_s2": {
+    "text": "What is the ripple factor of a half-wave rectifier?",
+    "options": [
+      "0.31",
+      "0.48",
+      "0.707",
+      "1.21"
+    ],
+    "index": 3,
+    "body": "The ripple factor of an unfiltered half-wave rectifier is $\\gamma = \\sqrt{(I_{\\text{rms}}/I_{\\text{dc}})^2 - 1} = \\sqrt{(\\pi/2)^2 - 1} \\approx \\mathbf{1.21}$ ($0.48$ is for a full-wave rectifier).",
+    "citation": {
+      "label": "Wikipedia · Rectifier",
+      "url": "https://en.wikipedia.org/wiki/Rectifier"
+    }
+  },
+  "sem1_electronics_2020_56_q1_s3": {
+    "text": "Which of the following is true about the resistance of a Zener diode?",
+    "options": [
+      "It has an incremental resistance",
+      "It has dynamic resistance",
+      "The value of the resistance is the inverse of the slope of the i-v characteristics of the Zener diode",
+      "All of the above"
+    ],
+    "index": 3,
+    "body": "In breakdown, a Zener diode exhibits a small incremental/dynamic resistance $r_z = \\Delta V_Z / \\Delta I_Z$, which is the reciprocal of the slope of its $I$–$V$ curve. Thus **All of the above** are true.",
+    "citation": {
+      "label": "Wikipedia · Zener diode",
+      "url": "https://en.wikipedia.org/wiki/Zener_diode"
+    }
+  },
+  "sem1_electronics_2020_56_q1_s4": {
+    "text": "Which of the following is true in construction of a transistor?",
+    "options": [
+      "The collector dissipates lesser power",
+      "The emitter supplies minority carriers",
+      "The collector is made physically larger than the emitter region",
+      "The collector collects minority charge carriers"
+    ],
+    "index": 2,
+    "body": "The **collector region is made physically larger than the emitter** so it can safely dissipate the heat generated at the reverse-biased collector–base junction.",
+    "citation": {
+      "label": "Wikipedia · Bipolar junction transistor",
+      "url": "https://en.wikipedia.org/wiki/Bipolar_junction_transistor"
+    }
+  },
+  "sem1_electronics_2020_56_q1_s5": {
+    "text": "Consider the following statements: A clamper circuit<br/>1. adds or subtracts a d.c. voltage to a waveform<br/>2. does not change the waveform<br/>3. amplifies the waveform<br/>Which are correct?",
+    "options": [
+      "1, 2",
+      "1, 3",
+      "1, 2, 3",
+      "2, 3",
+      "None of the above"
+    ],
+    "index": 0,
+    "body": "A clamper (DC restorer) shifts the DC level of a periodic waveform up or down (statement 1) **without changing its shape** (statement 2) and does **not** amplify it. Hence **1, 2**.",
+    "citation": {
+      "label": "Wikipedia · Clamper (electronics)",
+      "url": "https://en.wikipedia.org/wiki/Clamper_(electronics)"
+    }
+  },
+  "sem1_electronics_2020_56_q1_s6": {
+    "text": "For what kind of amplifications can the active region of the common-emitter configuration be used?",
+    "options": [
+      "Voltage",
+      "Current",
+      "Power",
+      "All of the above"
+    ],
+    "index": 3,
+    "body": "In the active region, a common-emitter (CE) amplifier provides **voltage**, **current**, and **power** gain; hence **All of the above**.",
+    "citation": {
+      "label": "Wikipedia · Common emitter",
+      "url": "https://en.wikipedia.org/wiki/Common_emitter"
+    }
+  },
+  "sem1_electronics_2020_56_q1_s7": {
+    "text": "How does the FET operate before the pinch-off region with small value of drain-to-source voltage in accordance to the control of drain-to-source resistance by the bias voltage?",
+    "options": [
+      "As a voltage controlled resistor",
+      "As a voltage dependent resistor",
+      "As a voltage variable resistor",
+      "All of the above"
+    ],
+    "index": 3,
+    "body": "In the ohmic (triode/linear) region before pinch-off at small $V_{DS}$, a FET acts as a **voltage-controlled / voltage-dependent / voltage-variable resistor** controlled by $V_{GS}$. Hence **All of the above**.",
+    "citation": {
+      "label": "Wikipedia · JFET",
+      "url": "https://en.wikipedia.org/wiki/JFET"
+    }
+  },
+  "sem1_electronics_2020_56_q1_s8": {
+    "text": "A Junction FET can operate in",
+    "options": [
+      "depletion mode only",
+      "enhancement mode only",
+      "depletion and enhancement modes",
+      "neither depletion nor enhancement mode"
+    ],
+    "index": 0,
+    "body": "A Junction FET (JFET) has a reverse-biased p–n gate–channel junction and can operate in **depletion mode only**.",
+    "citation": {
+      "label": "Wikipedia · JFET",
+      "url": "https://en.wikipedia.org/wiki/JFET"
+    }
+  },
+  "sem1_electronics_2020_56_q1_s9": {
+    "text": "Which of the following is not a property of an ideal operational amplifier?",
+    "options": [
+      "Zero input impedance",
+      "Infinite bandwidth",
+      "Infinite open-loop gain",
+      "Zero common-mode gain or conversely infinite common mode-rejection"
+    ],
+    "index": 0,
+    "body": "An ideal op-amp has **infinite** input impedance (not zero), infinite open-loop gain, infinite bandwidth, zero output impedance, and infinite CMRR. Therefore **Zero input impedance** is not a property.",
+    "citation": {
+      "label": "Wikipedia · Operational amplifier",
+      "url": "https://en.wikipedia.org/wiki/Operational_amplifier"
+    }
+  },
+  "sem1_electronics_2020_56_q1_s10": {
+    "text": "Which among the following is the major responsible reason for the cause of 'slew rate'?",
+    "options": [
+      "Current limiting",
+      "Saturation of internal stages due to application of high frequency and amplitude signal",
+      "Both (i) and (ii)",
+      "None of the above"
+    ],
+    "index": 2,
+    "body": "Op-amp slew rate ($\\text{SR} = \\max |dV_{\\text{out}}/dt|$) is primarily caused by internal **current limiting** charging the compensation capacitor and **saturation of internal stages** under large, high-frequency inputs. Hence **Both (i) and (ii)**.",
+    "citation": {
+      "label": "Wikipedia · Slew rate",
+      "url": "https://en.wikipedia.org/wiki/Slew_rate"
+    }
+  },
+  "sem1_electronics_2026_100209_q1_s1": {
+    "text": "For a half-wave rectifier, if the peak secondary voltage is 20 V, the average DC output voltage (ideal diode, no filter) is approximately",
+    "options": [
+      "37 V",
+      "9 V",
+      "12.74 V",
+      "20 V"
+    ],
+    "body": "For an ideal half-wave rectifier with peak voltage $V_m = 20\\text{ V}$, the average DC output voltage is $V_{\\text{dc}} = \\frac{V_m}{\\pi} = \\frac{20}{3.1416} \\approx \\mathbf{6.37\\text{ V}}$. Option (a) prints `37 V` (likely `6.37 V` truncated), while `12.74 V` is for a *full-wave* rectifier ($2V_m/\\pi$). Left ungraded due to the truncated option.",
+    "citation": {
+      "label": "Wikipedia · Rectifier",
+      "url": "https://en.wikipedia.org/wiki/Rectifier"
+    }
+  },
+  "sem1_electronics_2026_100209_q1_s2": {
+    "text": "An inverting amplifier has R1 = 10 kΩ and Rf = 100 kΩ. The gain is",
+    "options": [
+      "10",
+      "11",
+      "−10",
+      "−11"
+    ],
+    "index": 2,
+    "body": "For an inverting op-amp amplifier, the closed-loop voltage gain is $A_v = -\\frac{R_f}{R_1} = -\\frac{100\\text{ k}\\Omega}{10\\text{ k}\\Omega} = \\mathbf{-10}$.",
+    "citation": {
+      "label": "Wikipedia · Operational amplifier",
+      "url": "https://en.wikipedia.org/wiki/Operational_amplifier"
+    }
+  },
+  "sem1_electronics_2026_100209_q1_s3": {
+    "text": "The maximum rectification efficiency of an ideal full-wave rectifier is approximately",
+    "options": [
+      "40.6%",
+      "57.6%",
+      "81.2%",
+      "100%"
+    ],
+    "index": 2,
+    "body": "The maximum theoretical rectification efficiency of an ideal full-wave rectifier is $\\eta = \\frac{8}{\\pi^2} \\times 100\\% \\approx \\mathbf{81.2\\%}$ ($40.6\\%$ is for a half-wave rectifier).",
+    "citation": {
+      "label": "Wikipedia · Rectifier",
+      "url": "https://en.wikipedia.org/wiki/Rectifier"
+    }
+  },
+  "sem1_electronics_2026_100209_q1_s4": {
+    "text": "A capacitor filter connected across load in a rectifier tends to",
+    "options": [
+      "Increase ripple content",
+      "Decrease average output voltage",
+      "Reduce ripple and smooth output",
+      "Reverse the polarity"
+    ],
+    "index": 2,
+    "body": "A shunt capacitor filter charges to the peak voltage and slowly discharges through the load during off-intervals, which **reduces ripple and smooths the DC output**.",
+    "citation": {
+      "label": "Wikipedia · Electronic filter",
+      "url": "https://en.wikipedia.org/wiki/Electronic_filter"
+    }
+  },
+  "sem1_electronics_2026_100209_q1_s5": {
+    "text": "A JFET has I_(DSS) = 10 mA, V_(P) = −5 V. If I_(D) = 3.6 mA, the approximate V_(GS) is",
+    "options": [
+      "−1",
+      "−3",
+      "−2",
+      "−4"
+    ],
+    "index": 2,
+    "body": "By Shockley’s equation, $I_D = I_{DSS}\\left(1 - \\frac{V_{GS}}{V_P}\\right)^2$. Substituting $3.6 = 10\\left(1 - \\frac{V_{GS}}{-5}\\right)^2 \\implies 0.36 = \\left(1 + \\frac{V_{GS}}{5}\\right)^2 \\implies 1 + \\frac{V_{GS}}{5} = 0.6 \\implies V_{GS} = \\mathbf{-2\\text{ V}}$.",
+    "citation": {
+      "label": "Wikipedia · JFET",
+      "url": "https://en.wikipedia.org/wiki/JFET"
+    }
+  },
+  "sem1_electronics_2026_100209_q1_s6": {
+    "text": "For a BJT, which biasing method generally provides better thermal stability?",
+    "options": [
+      "Fixed bias",
+      "Voltage divider bias",
+      "Collector-to-base bias",
+      "No bias"
+    ],
+    "index": 1,
+    "body": "**Voltage divider bias** (with an emitter resistor $R_E$) provides the best operating-point (Q-point) and thermal stability against variations in $\\beta$ and temperature.",
+    "citation": {
+      "label": "Wikipedia · Bipolar transistor biasing",
+      "url": "https://en.wikipedia.org/wiki/Bipolar_transistor_biasing"
+    }
+  },
+  "sem1_electronics_2026_100209_q1_s7": {
+    "text": "Compared to BJT, a FET generally has",
+    "options": [
+      "Lower input impedance",
+      "Higher input impedance",
+      "Zero output resistance",
+      "No control terminal"
+    ],
+    "index": 1,
+    "body": "Because its gate is either reverse-biased (JFET) or oxide-insulated (MOSFET), a FET draws negligible gate current and has a much **higher input impedance** than a BJT.",
+    "citation": {
+      "label": "Wikipedia · JFET",
+      "url": "https://en.wikipedia.org/wiki/JFET"
+    }
+  },
+  "sem1_electronics_2026_100209_q1_s8": {
+    "text": "In an intrinsic semiconductor, the number of free electrons is",
+    "options": [
+      "Greater than the number of holes",
+      "Less than the number of holes",
+      "Equal to the number of holes",
+      "Zero"
+    ],
+    "index": 2,
+    "body": "In a pure (intrinsic) semiconductor, electrons and holes are always generated in equal pairs by thermal excitation, so $n = p = n_i$: the number of free electrons is **equal to the number of holes**.",
+    "citation": {
+      "label": "Wikipedia · Intrinsic semiconductor",
+      "url": "https://en.wikipedia.org/wiki/Intrinsic_semiconductor"
+    }
+  },
+  "sem1_electronics_2026_100209_q1_s9": {
+    "text": "Which one of the following is a direct band-gap semiconductor commonly used in LEDs?",
+    "options": [
+      "Silicon",
+      "Germanium",
+      "Gallium Arsenide",
+      "Carbon"
+    ],
+    "index": 2,
+    "body": "**Gallium arsenide (GaAs)** is a **direct band-gap** III–V semiconductor widely used in LEDs and laser diodes. Silicon and germanium have indirect band gaps.",
+    "citation": {
+      "label": "Wikipedia · Direct and indirect band gaps",
+      "url": "https://en.wikipedia.org/wiki/Direct_and_indirect_band_gaps"
+    }
+  },
+  "sem1_electronics_2026_100209_q1_s10": {
+    "text": "In an n-channel enhancement MOSFET, drain current starts increasing significantly when",
+    "options": [
+      "V_(DS) = 0 always",
+      "V_(GS) becomes more negative than threshold",
+      "V_(GS) exceeds threshold voltage",
+      "Gate current becomes very large"
+    ],
+    "index": 2,
+    "body": "In an n-channel enhancement-mode MOSFET, no conducting channel exists at $V_{GS} = 0$; significant drain current begins when **$V_{GS}$ exceeds the positive threshold voltage $V_{th}$**.",
+    "citation": {
+      "label": "Wikipedia · MOSFET",
+      "url": "https://en.wikipedia.org/wiki/MOSFET"
+    }
   }
 }
