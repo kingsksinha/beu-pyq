@@ -9684,5 +9684,592 @@
       "label": "Pop-up blocker settings, exceptions and troubleshooting | Firefox Help",
       "url": "https://support.mozilla.org/en-US/kb/pop-blocker-settings-exceptions-troubleshooting"
     }
+  },
+  "sem1_pp_2026_100218_q1_s1": {
+    "text": "Python uses __________ to define blocks of code",
+    "options": [
+      "Braces",
+      "Indentation",
+      "Parentheses",
+      "Semicolon"
+    ],
+    "index": 1,
+    "body": "Indentation groups statements into a block after a colon. Dedenting ends that block. An if block does not create a separate local variable scope.",
+    "citation": {
+      "url": "https://docs.python.org/3/tutorial/controlflow.html",
+      "label": "Python 3 documentation — controlflow"
+    }
+  },
+  "sem3_pp_2026_155612_q1_s1": {
+    "text": "Which of the following statements about indentation in Python is correct?",
+    "options": [
+      "Indentation is optional and used only for readability",
+      "Indentation determines the scope/block of statements",
+      "Indentation is required only inside functions",
+      "Python uses braces {} instead of indentation"
+    ],
+    "index": 1,
+    "body": "Indentation groups statements into blocks. Statements at the same indentation level belong to the same suite until a dedent. An if block does not introduce its own variable scope.",
+    "citation": {
+      "url": "https://docs.python.org/3/tutorial/controlflow.html",
+      "label": "Python 3 documentation — controlflow"
+    }
+  },
+  "sem1_pp_2026_100218_q1_s2": {
+    "text": "The operator used for exponentiation is",
+    "options": [
+      "^",
+      "//",
+      "**",
+      "%"
+    ],
+    "index": 2,
+    "body": "The power operator ** raises the left operand to the right operand. For example, 2 ** 3 is 8. The ^ operator performs bitwise XOR on integers.",
+    "citation": {
+      "url": "https://docs.python.org/3/reference/expressions.html",
+      "label": "Python 3 documentation — expressions"
+    }
+  },
+  "sem1_pp_2026_100218_q1_s3": {
+    "text": "The default step value in slicing is",
+    "options": [
+      "0",
+      "1",
+      "-1",
+      "2"
+    ],
+    "index": 1,
+    "body": "An omitted slice step is 1, so s[1:4] visits indices 1, 2 and 3 in that order.",
+    "citation": {
+      "url": "https://docs.python.org/3/library/stdtypes.html",
+      "label": "Python 3 documentation — stdtypes"
+    }
+  },
+  "sem1_pp_2026_100218_q1_s4": {
+    "text": "Strings in Python are",
+    "options": [
+      "Mutable",
+      "Dynamic Arrays",
+      "Immutable",
+      "Numeric Objects"
+    ],
+    "index": 2,
+    "body": "A string cannot be changed in place. For example, s.upper() returns an uppercase string while s retains its original value.",
+    "citation": {
+      "url": "https://docs.python.org/3/library/stdtypes.html",
+      "label": "Python 3 documentation — stdtypes"
+    }
+  },
+  "sem1_pp_2026_100218_q1_s5": {
+    "text": "Negative indexing begins from",
+    "options": [
+      "First element",
+      "Last element",
+      "Middle element",
+      "Zero index"
+    ],
+    "index": 1,
+    "body": "Index -1 selects the last item of a nonempty sequence. Index -2 selects the next item counting back from the end.",
+    "citation": {
+      "url": "https://docs.python.org/3/library/stdtypes.html",
+      "label": "Python 3 documentation — stdtypes"
+    }
+  },
+  "sem1_pp_2026_100218_q1_s6": {
+    "text": "Dictionaries store data in the form of",
+    "options": [
+      "Indexes",
+      "Key-value pairs",
+      "Lists",
+      "Tuples"
+    ],
+    "index": 1,
+    "body": "A dictionary associates each unique hashable key with a value. In {\"marks\": 85}, the key \"marks\" retrieves 85.",
+    "citation": {
+      "url": "https://docs.python.org/3/tutorial/datastructures.html",
+      "label": "Python 3 documentation — datastructures"
+    }
+  },
+  "sem1_pp_2026_100218_q1_s7": {
+    "text": "The function used to combine two sequences into pairs is",
+    "options": [
+      "join()",
+      "pair()",
+      "zip()",
+      "merge()"
+    ],
+    "index": 2,
+    "body": "zip pairs corresponding elements lazily. list(zip(\"ab\", [1, 2])) produces [('a', 1), ('b', 2)].",
+    "citation": {
+      "url": "https://docs.python.org/3/library/functions.html",
+      "label": "Python 3 documentation — functions"
+    }
+  },
+  "sem1_pp_2026_100218_q1_s8": {
+    "text": "Pickle module is mainly used for",
+    "options": [
+      "Image processing",
+      "Networking",
+      "Object serialization",
+      "Graphics"
+    ],
+    "index": 2,
+    "body": "Pickle serializes Python objects to bytes and can reconstruct them later. Only unpickle trusted data because loading a pickle can execute code.",
+    "citation": {
+      "url": "https://docs.python.org/3/library/pickle.html",
+      "label": "Python 3 documentation — pickle"
+    }
+  },
+  "sem1_pp_2026_100218_q1_s9": {
+    "text": "CSV stands for",
+    "options": [
+      "Common Separated Values",
+      "Character Separated Values",
+      "Comma Separated Values",
+      "Column Separated Variables"
+    ],
+    "index": 2,
+    "body": "CSV means comma-separated values. A CSV reader handles fields containing quoted commas, which simple splitting can misread.",
+    "citation": {
+      "url": "https://docs.python.org/3/library/csv.html",
+      "label": "Python 3 documentation — csv"
+    }
+  },
+  "sem1_pp_2026_100218_q1_s10": {
+    "text": "Python is known as a __________ typed language.",
+    "options": [
+      "Weakly",
+      "Statically",
+      "Dynamically",
+      "Manually"
+    ],
+    "index": 2,
+    "body": "Python is dynamically typed. Objects have types and the same name can refer to objects of different types during execution.",
+    "citation": {
+      "url": "https://docs.python.org/3/tutorial/appetite.html",
+      "label": "Python 3 documentation — appetite"
+    }
+  },
+  "sem1_pp_2026_100218_q2_s1": {
+    "text": "Explain the different features of Python Programming language. What are the different arithmetic operators in Python? Explain their precedence and associativity.",
+    "body": "Python is a high-level, dynamically typed language with automatic memory management, indentation-based blocks, modules and a large standard library. It supports procedural, functional and object-oriented programming.\nFor ordinary arithmetic, parentheses group expressions. Exponentiation ** groups right to left. Unary + and - bind less tightly than a power on their right, so -2**2 is -4, while 2**-2 is 0.25. Multiplication *, division /, floor division // and remainder % share a level above addition + and subtraction -. Each of those two levels groups left to right.\nFor example, 2**3**2 = 2**9 = 512, whereas 20//3*2 = 6*2 = 12.",
+    "citation": {
+      "url": "https://docs.python.org/3/reference/expressions.html",
+      "label": "Python 3 documentation — expressions"
+    }
+  },
+  "sem1_pp_2026_100218_q2_s2": {
+    "text": "What are the basic data types in Python? How does Python decide the type of any variable? How a float is converted to an integer? Explain.",
+    "body": "Common types include int, float, complex, bool, str, list, tuple, set, dict, bytes and NoneType. Assignment evaluates the right side and binds a name to the resulting object. With x = 4, type(x) is int. After x = \"four\", type(x) is str.\nFor a finite float, int(x) drops the fractional part toward zero. Thus int(3.9) is 3 and int(-3.9) is -3. This differs from flooring -3.9, which gives -4.",
+    "citation": {
+      "url": "https://docs.python.org/3/library/stdtypes.html",
+      "label": "Python 3 documentation — stdtypes"
+    }
+  },
+  "sem1_pp_2026_100218_q3_s1": {
+    "text": "Evaluate the importance of user-defined functions in Python. Compare them with built-in functions and discuss situations where each should be preferred.",
+    "body": "Functions give a task a name, isolate local variables and let callers reuse and test the same logic. Built-ins such as len and sum are ready to use and are preferable when they already implement the required operation. Define a function when the application needs a particular rule, validation or sequence of operations.\ndef passed(scores):\n    return bool(scores) and sum(scores) / len(scores) >= 40\nprint(passed([35, 55]))\nThe result is True because the mean is 45. The function combines built-ins with a policy that an empty score list does not pass.",
+    "citation": {
+      "url": "https://docs.python.org/3/tutorial/controlflow.html",
+      "label": "Python 3 documentation — controlflow"
+    }
+  },
+  "sem1_pp_2026_100218_q3_s2": {
+    "text": "Assess the significance of string slicing, indexing and formatting in Python. Demonstrate the output of the following statements and justify your answers.\ns = \"Programming\"\nprint(s[2:8])\nprint(s[-5:])\nprint(s[::-1])",
+    "body": "Indexing selects one character. Slicing extracts a sequence using start, exclusive stop and step. Formatting embeds values in text, for example f\"{len(s)} letters\" produces \"11 letters\".\nThe three printed lines are\nogramm\nmming\ngnimmargorP\nIndices 2 through 7 give o, g, r, a, m, m. Index -5 is position 6, the first m. A step of -1 with both bounds omitted reverses the entire string.",
+    "citation": {
+      "url": "https://docs.python.org/3/library/stdtypes.html",
+      "label": "Python 3 documentation — stdtypes"
+    }
+  },
+  "sem1_pp_2026_100218_q4_s1": {
+    "text": "Differentiate between Lists, Tuples and Sets on the basis of syntax, mutability, indexing, performance and applications. Support your comparison with suitable examples.",
+    "body": "A list such as [2, 2, 5] is ordered, mutable and indexed. Use one for an editable sequence of marks. A tuple such as (2, 2, 5) also supports indexing and duplicates but its slots cannot be reassigned. It suits fixed records such as coordinates.\nA set such as {2, 2, 5} retains just 2 and 5. It is mutable, has no positional indexing and requires hashable elements. Use set() for an empty set. In CPython list and tuple indexing takes constant time, while membership may scan all elements. Hash-based set membership normally takes constant time on average, making sets useful for repeated lookups.",
+    "citation": {
+      "url": "https://docs.python.org/3/tutorial/datastructures.html",
+      "label": "Python 3 documentation — datastructures"
+    }
+  },
+  "sem1_pp_2026_100218_q4_s2": {
+    "text": "Construct a Python program that creates a dictionary containing employee ID, employee name and salary. Display all records and update the salary of a given employee using suitable dictionary methods.",
+    "body": "Use employee IDs as unique keys. Each value stores the name and salary. The membership check prevents an update from creating an incomplete record.\nstaff = {101: {\"name\": \"Asha\", \"salary\": 30000}, 102: {\"name\": \"Ravi\", \"salary\": 32000}}\nfor key, row in staff.items():\n    print(key, row[\"name\"], row[\"salary\"])\nkey = int(input())\nif key in staff:\n    staff[key].update(salary=int(input()))\n    print(key, staff[key])\nelse:\n    print(\"Unknown ID\")",
+    "citation": {
+      "url": "https://docs.python.org/3/tutorial/datastructures.html",
+      "label": "Python 3 documentation — datastructures"
+    }
+  },
+  "sem1_pp_2026_100218_q5_s1": {
+    "text": "Write a python program to find Greatest Common Divisor of two numbers.",
+    "body": "Euclid’s algorithm uses gcd(a, b) = gcd(b, a % b) because replacing a by its remainder preserves all common divisors. The nonnegative remainders decrease until zero.\na, b = map(int, input().split())\na, b = abs(a), abs(b)\nwhile b:\n    a, b = b, a % b\nprint(a)\nFor 48 18 the successive pairs are (18,12), (12,6), (6,0). The GCD is 6. Two zero inputs return 0, following Python’s math.gcd convention.",
+    "citation": {
+      "url": "https://docs.python.org/3/library/math.html",
+      "label": "Python 3 documentation — math"
+    }
+  },
+  "sem1_pp_2026_100218_q5_s2": {
+    "text": "Illustrate with suitable examples the following list methods in Python:\n(i) insert (ii) append (iii) pop (iv) extend",
+    "body": "insert places a value before the specified index. append adds one object at the end. pop removes and returns an item, defaulting to the last. extend adds the individual elements of an iterable.\na = [1, 3]\na.insert(1, 2)    # [1, 2, 3]\na.append(4)       # [1, 2, 3, 4]\nx = a.pop()       # x is 4\na.extend([5, 6])\nprint(a)          # [1, 2, 3, 5, 6]",
+    "citation": {
+      "url": "https://docs.python.org/3/tutorial/datastructures.html",
+      "label": "Python 3 documentation — datastructures"
+    }
+  },
+  "sem1_pp_2026_100218_q6_s1": {
+    "text": "Write the differences between the if, if-else and if-elif-else statements in Python. Provide code examples to demonstrate the usage and scenarios where each statement is preferred.",
+    "body": "Use if for an optional action, if-else for two alternatives and if-elif-else for several alternatives where only the first matching branch should execute.\nn = 7\nif n > 0:\n    print(\"positive\")\nif n % 2 == 0:\n    print(\"even\")\nelse:\n    print(\"odd\")\nif n < 0:\n    print(\"below zero\")\nelif n == 0:\n    print(\"zero\")\nelse:\n    print(\"above zero\")\nThe three outputs are positive, odd and above zero.",
+    "citation": {
+      "url": "https://docs.python.org/3/tutorial/controlflow.html",
+      "label": "Python 3 documentation — controlflow"
+    }
+  },
+  "sem1_pp_2026_100218_q6_s2": {
+    "text": "Explain the utility of break and continue statement with an example.",
+    "body": "continue skips the rest of the current iteration. break exits the innermost loop immediately.\nfor n in range(1, 8):\n    if n == 3:\n        continue\n    if n == 6:\n        break\n    print(n)\nThe loop prints 1, 2, 4 and 5 on separate lines. It skips 3 and stops before printing 6.",
+    "citation": {
+      "url": "https://docs.python.org/3/tutorial/controlflow.html",
+      "label": "Python 3 documentation — controlflow"
+    }
+  },
+  "sem1_pp_2026_100218_q7_s1": {
+    "text": "What is dictionary and how it is created in Python? What is meant by key-value pairs in a dictionary? How does del operation work on dictionaries? Give an example.",
+    "body": "A dictionary maps unique, hashable keys to values. Create an empty mapping with {} or dict(), or supply key-value pairs inside braces. Assignment adds a new key or replaces its previous value.\nmarks = {\"Asha\": 82, \"Ravi\": 70}\nprint(marks[\"Asha\"])\ndel marks[\"Ravi\"]\nprint(marks)\nThe output is 82 followed by {'Asha': 82}. Deleting an absent key raises KeyError. Use marks.pop(key, None) when absence is acceptable.",
+    "citation": {
+      "url": "https://docs.python.org/3/tutorial/datastructures.html",
+      "label": "Python 3 documentation — datastructures"
+    }
+  },
+  "sem1_pp_2026_100218_q7_s2": {
+    "text": "Write a python program to read two numbers. Then find out whether the first number is a multiple of the second number.",
+    "body": "For a nonzero integer divisor b, a is a multiple of b exactly when the remainder is zero. Check b first because the modulo operation with zero raises ZeroDivisionError.\na, b = map(int, input().split())\nif b == 0:\n    print(\"Zero divisor\")\nelif a % b == 0:\n    print(\"Multiple\")\nelse:\n    print(\"Not a multiple\")\nFor -12 3 the output is Multiple.",
+    "citation": {
+      "url": "https://docs.python.org/3/library/stdtypes.html",
+      "label": "Python 3 documentation — stdtypes"
+    }
+  },
+  "sem1_pp_2026_100218_q8_s1": {
+    "text": "Design a Python program to create a text file, write the details of ten students into it, and subsequently read the stored data. Discuss the sequence of file operations involved in the program.",
+    "body": "Open the file in write mode, collect ten records and close it before reopening for reading. The with blocks close each handle automatically. Mode w replaces previous content.\nwith open(\"students.txt\", \"w\", encoding=\"utf-8\") as f:\n    for roll in range(1, 11):\n        name = input(\"Name: \")\n        marks = int(input(\"Marks: \"))\n        print(roll, name, marks, sep=\" | \", file=f)\nwith open(\"students.txt\", \"r\", encoding=\"utf-8\") as f:\n    for line in f:\n        print(line, end=\"\")\nEach stored line already includes a newline, so end=\"\" avoids blank lines between records.",
+    "citation": {
+      "url": "https://docs.python.org/3/tutorial/inputoutput.html",
+      "label": "Python 3 documentation — inputoutput"
+    }
+  },
+  "sem1_pp_2026_100218_q8_s2": {
+    "text": "Justify the significance of the os and os.path modules in Python. Demonstrate the use of suitable functions to create directories, determine file paths and verify file existence.",
+    "body": "os provides operating system services. os.path handles path construction and checks using the current platform’s conventions.\nimport os\nfolder = os.path.join(os.getcwd(), \"reports\", \"term1\")\nos.makedirs(folder, exist_ok=True)\npath = os.path.join(folder, \"marks.txt\")\nprint(os.path.abspath(path))\nprint(os.path.isdir(folder), os.path.exists(path), os.path.isfile(path))\nThe directory is created along with missing parents. On a fresh run the checks print True False False because constructing a path does not create the file.",
+    "citation": {
+      "url": "https://docs.python.org/3/library/os.html",
+      "label": "Python 3 documentation — os"
+    }
+  },
+  "sem1_pp_2026_100218_q9_s1": {
+    "text": "Dynamic and Strongly Typed Language",
+    "body": "Dynamic typing means that types are checked during execution. The name x can be bound to 3 and later to \"three\". Strong typing means incompatible operations generally require explicit conversion. For example, \"3\" + 4 raises TypeError, while int(\"3\") + 4 gives 7. Compatible numeric types can mix, so 3 + 0.5 gives 3.5.",
+    "citation": {
+      "url": "https://docs.python.org/3/tutorial/appetite.html",
+      "label": "Python 3 documentation — appetite"
+    }
+  },
+  "sem1_pp_2026_100218_q9_s2": {
+    "text": "Type Conversion",
+    "body": "Type conversion produces a value of a different type. Implicit conversion occurs during compatible arithmetic. Explicit conversion calls a constructor such as int, float or str.\na = 4 + 0.5\nb = int(\"12\") + 3\nc = str(12) + \"3\"\nprint(a, b, c)\nThe output is 4.5 15 123. The first result is a float, the second is integer addition and the third is string concatenation. Invalid input such as int(\"abc\") raises ValueError.",
+    "citation": {
+      "url": "https://docs.python.org/3/library/functions.html",
+      "label": "Python 3 documentation — functions"
+    }
+  },
+  "sem3_pp_2026_155612_q2_s2": {
+    "text": "Explain type conversion in Python. Differentiate between implicit and explicit type conversions with suitable code examples",
+    "body": "Type conversion produces a value of a different type. Implicit conversion occurs during compatible arithmetic. Explicit conversion calls a constructor such as int, float or str.\na = 4 + 0.5\nb = int(\"12\") + 3\nc = str(12) + \"3\"\nprint(a, b, c)\nThe output is 4.5 15 123. The first result is a float, the second is integer addition and the third is string concatenation. Invalid input such as int(\"abc\") raises ValueError.",
+    "citation": {
+      "url": "https://docs.python.org/3/library/functions.html",
+      "label": "Python 3 documentation — functions"
+    }
+  },
+  "sem1_pp_2026_100218_q9_s3": {
+    "text": "Scope and Lifetime of Variables",
+    "body": "Scope determines where a name can be resolved. Python generally searches local, enclosing function, global and built-in namespaces in that order. Lifetime concerns how long a binding or object survives.\nx = 10\ndef demo():\n    x = 3\n    print(x)\ndemo()\nprint(x)\nThe function prints 3 and the outer print produces 10. Each call creates a local namespace. Local bindings normally disappear after return, but a returned object or a variable captured by a closure can survive. A global declaration allows rebinding the module-level name inside a function.",
+    "citation": {
+      "url": "https://docs.python.org/3/tutorial/classes.html",
+      "label": "Python 3 documentation — classes"
+    }
+  },
+  "sem3_pp_2026_155612_q3_s2": {
+    "text": "Explain the scope and lifetime of variables in Python with suitable examples.",
+    "body": "Scope determines where a name can be resolved. Python generally searches local, enclosing function, global and built-in namespaces in that order. Lifetime concerns how long a binding or object survives.\nx = 10\ndef demo():\n    x = 3\n    print(x)\ndemo()\nprint(x)\nThe function prints 3 and the outer print produces 10. Each call creates a local namespace. Local bindings normally disappear after return, but a returned object or a variable captured by a closure can survive. A global declaration allows rebinding the module-level name inside a function.",
+    "citation": {
+      "url": "https://docs.python.org/3/tutorial/classes.html",
+      "label": "Python 3 documentation — classes"
+    }
+  },
+  "sem1_pp_2026_100218_q9_s4": {
+    "text": "CSV File Handling",
+    "body": "CSV represents records as rows of fields. The csv module handles delimiters, quotes and embedded commas. Open text files with newline=\"\" so the module controls line endings.\nimport csv\nwith open(\"marks.csv\", \"w\", newline=\"\", encoding=\"utf-8\") as f:\n    csv.writer(f).writerows([[\"Name\", \"Marks\"], [\"Riya, S.\", 90]])\nwith open(\"marks.csv\", newline=\"\", encoding=\"utf-8\") as f:\n    for row in csv.DictReader(f):\n        print(row[\"Name\"], int(row[\"Marks\"]))\nThe reader uses the header as keys and keeps the comma inside the name. The output is Riya, S. 90.",
+    "citation": {
+      "url": "https://docs.python.org/3/library/csv.html",
+      "label": "Python 3 documentation — csv"
+    }
+  },
+  "sem3_pp_2026_155612_q1_s2": {
+    "text": "a = 10\nb = 3\nc = 2\nresult = a + b * c ** 2\nprint(result)\nThe value of result is:",
+    "options": [
+      "676",
+      "28",
+      "22",
+      "32"
+    ],
+    "index": 2,
+    "body": "Exponentiation comes first, so c ** 2 gives 4. Multiplying by b gives 12 and adding a gives 22.",
+    "citation": {
+      "url": "https://docs.python.org/3/reference/expressions.html",
+      "label": "Python 3 documentation — expressions"
+    }
+  },
+  "sem3_pp_2026_155612_q1_s3": {
+    "text": "Which statement is used to skip the remaining statements of the current iteration of a loop and proceed with the next iteration?",
+    "options": [
+      "break",
+      "continue",
+      "pass",
+      "return"
+    ],
+    "index": 1,
+    "body": "continue skips the remaining body of this iteration and advances to the next loop test or item. break exits the loop and pass performs no action.",
+    "citation": {
+      "url": "https://docs.python.org/3/tutorial/controlflow.html",
+      "label": "Python 3 documentation — controlflow"
+    }
+  },
+  "sem3_pp_2026_155612_q1_s4": {
+    "text": "for i in range(1, 6):\n    if i == 3:\n        continue\n    print(i, end=\" \")\nWhat is the output?",
+    "options": [
+      "1 2 3 4 5",
+      "1 2 4 5",
+      "1 2 3",
+      "4 5"
+    ],
+    "index": 1,
+    "body": "range(1, 6) yields 1 through 5. When i equals 3, continue skips print for that iteration only. The printed values are 1 2 4 5 with a trailing space.",
+    "citation": {
+      "url": "https://docs.python.org/3/tutorial/controlflow.html",
+      "label": "Python 3 documentation — controlflow"
+    }
+  },
+  "sem3_pp_2026_155612_q1_s5": {
+    "text": "Which statement about a Python list is correct?",
+    "options": [
+      "A list cannot contain duplicate elements",
+      "A list is immutable",
+      "A list can contain elements of different data types",
+      "A list can contain only numeric values"
+    ],
+    "index": 2,
+    "body": "A list can mix types and contain duplicates. For example, [2, \"two\", 2] is valid and its items can be reassigned.",
+    "citation": {
+      "url": "https://docs.python.org/3/tutorial/datastructures.html",
+      "label": "Python 3 documentation — datastructures"
+    }
+  },
+  "sem3_pp_2026_155612_q1_s6": {
+    "text": "L = [10, 20, 30, 40, 50]\nprint(L[1:4])\nThe output is:",
+    "options": [
+      "[10, 20, 30]",
+      "[20, 30, 40]",
+      "[20, 30, 40, 50]",
+      "[10, 20, 30, 40]"
+    ],
+    "index": 1,
+    "body": "The start index 1 is included and the stop index 4 is excluded. Indices 1, 2 and 3 contain 20, 30 and 40.",
+    "citation": {
+      "url": "https://docs.python.org/3/library/stdtypes.html",
+      "label": "Python 3 documentation — stdtypes"
+    }
+  },
+  "sem3_pp_2026_155612_q1_s7": {
+    "text": "Which statement about a tuple is correct?",
+    "options": [
+      "Tuples are mutable",
+      "Tuples cannot contain duplicate elements",
+      "Tuples are immutable",
+      "Tuples can contain only numeric values"
+    ],
+    "index": 2,
+    "body": "Tuple entries cannot be replaced after creation. A tuple can contain duplicates and objects of different types, including mutable objects.",
+    "citation": {
+      "url": "https://docs.python.org/3/tutorial/datastructures.html",
+      "label": "Python 3 documentation — datastructures"
+    }
+  },
+  "sem3_pp_2026_155612_q1_s8": {
+    "text": "Which file mode opens a file for reading binary data?",
+    "options": [
+      "r",
+      "w",
+      "rb",
+      "br"
+    ],
+    "body": "Both (c) rb and (d) br open an existing file for binary reading in CPython. The conventional spelling is rb. The r requests reading and b selects bytes. Because both spellings work, there is no unique correct choice.",
+    "citation": {
+      "url": "https://docs.python.org/3/library/functions.html",
+      "label": "Python 3 documentation — functions"
+    }
+  },
+  "sem3_pp_2026_155612_q1_s9": {
+    "text": "Which OOP concept allows a derived class to acquire properties and methods from a base class?",
+    "options": [
+      "Polymorphism",
+      "Inheritance",
+      "Compilation",
+      "Iteration"
+    ],
+    "index": 1,
+    "body": "Inheritance lets a derived class reuse attributes and methods of a base class. The derived class can also override selected methods.",
+    "citation": {
+      "url": "https://docs.python.org/3/tutorial/classes.html",
+      "label": "Python 3 documentation — classes"
+    }
+  },
+  "sem3_pp_2026_155612_q1_s10": {
+    "text": "Which of the following is a suitable application of NumPy?",
+    "options": [
+      "Creating HTML pages",
+      "Numerical and array-based computations",
+      "Sending emails",
+      "Managing operating-system processes only"
+    ],
+    "index": 1,
+    "body": "NumPy provides multidimensional arrays and numerical operations on them, including elementwise arithmetic and matrix operations.",
+    "citation": {
+      "url": "https://numpy.org/doc/stable/user/whatisnumpy.html",
+      "label": "NumPy — What is NumPy?"
+    }
+  },
+  "sem3_pp_2026_155612_q2_s1": {
+    "text": "Describe the arithmetic and relational operators in Python with suitable examples. Write a Python program to demonstrate their use.",
+    "body": "Arithmetic operators compute values. Relational comparisons return Boolean results for these integers.\na, b = 7, 2\nprint(a+b, a-b, a*b, a/b, a//b, a%b, a**b)\nprint(a<b, a<=b, a>b, a>=b, a==b, a!=b)\nThe first line prints 9 5 14 3.5 3 1 49. The second prints False False True True False True. Division gives 3.5, floor division gives 3 and the remainder is 1.",
+    "citation": {
+      "url": "https://docs.python.org/3/reference/expressions.html",
+      "label": "Python 3 documentation — expressions"
+    }
+  },
+  "sem3_pp_2026_155612_q3_s1": {
+    "text": "Write a Python program to find the largest of three numbers using appropriate decision control statements.",
+    "body": "Compare each candidate with both others. Using >= handles ties.\na, b, c = map(int, input().split())\nif a >= b and a >= c:\n    largest = a\nelif b >= a and b >= c:\n    largest = b\nelse:\n    largest = c\nprint(largest)\nFor -8 -2 -2 the output is -2.",
+    "citation": {
+      "url": "https://docs.python.org/3/tutorial/controlflow.html",
+      "label": "Python 3 documentation — controlflow"
+    }
+  },
+  "sem3_pp_2026_155612_q4_s1": {
+    "text": "Write a Python program using for and while loops to generate a sequence of numbers from 1 to 10. Explain the working of the loops used.",
+    "body": "A for loop consumes successive values from an iterable. A while loop checks its condition before each iteration and needs an explicit progress step here.\nfor i in range(1, 11):\n    print(i, end=\" \")\nprint()\ni = 1\nwhile i <= 10:\n    print(i, end=\" \")\n    i += 1\nprint()\nBoth lines contain 1 2 3 4 5 6 7 8 9 10. The range excludes 11 and the while condition fails when i becomes 11.",
+    "citation": {
+      "url": "https://docs.python.org/3/tutorial/controlflow.html",
+      "label": "Python 3 documentation — controlflow"
+    }
+  },
+  "sem3_pp_2026_155612_q4_s2": {
+    "text": "Write a Python program to demonstrate commonly used string methods such as upper(), lower(), replace(), split() and join().",
+    "body": "String methods produce results without modifying the original string.\ns = \"Hello World\"\nprint(s.upper())             # HELLO WORLD\nprint(s.lower())             # hello world\nprint(s.replace(\"World\", \"BEU\"))  # Hello BEU\nwords = s.split()\nprint(words)                 # ['Hello', 'World']\nprint(\"-\".join(words))       # Hello-World\nsplit separates words on whitespace by default. join inserts its separator between successive strings.",
+    "citation": {
+      "url": "https://docs.python.org/3/library/stdtypes.html",
+      "label": "Python 3 documentation — stdtypes"
+    }
+  },
+  "sem3_pp_2026_155612_q5_s1": {
+    "text": "Write a Python program to perform basic operations on a list such as adding, removing, updating and accessing elements. Explain the operations used.",
+    "body": "Lists are ordered and mutable. append adds at the end, remove deletes the first matching value, and assignment to an index replaces one item.\nmarks = [65, 70, 80]\nmarks.append(90)\nmarks.remove(70)\nmarks[0] = 68\nprint(marks)\nprint(marks[1], marks[-1])\nThe list becomes [68, 80, 90]. Index 1 gives 80 and the final element is 90.",
+    "citation": {
+      "url": "https://docs.python.org/3/tutorial/datastructures.html",
+      "label": "Python 3 documentation — datastructures"
+    }
+  },
+  "sem3_pp_2026_155612_q5_s2": {
+    "text": "Explain list indexing and slicing in Python with suitable examples. Write a Python program to access and extract specific elements from a list using indexing and slicing.",
+    "body": "Indexing returns one element. A slice returns a new list using start, exclusive stop and optional step. Negative indices count from the end.\na = [10, 20, 30, 40, 50]\nprint(a[0], a[-1])   # 10 50\nprint(a[1:4])        # [20, 30, 40]\nprint(a[::2])        # [10, 30, 50]\nprint(a[::-1])       # [50, 40, 30, 20, 10]\nAn out-of-range index raises IndexError, while slice bounds are clipped to the available range.",
+    "citation": {
+      "url": "https://docs.python.org/3/library/stdtypes.html",
+      "label": "Python 3 documentation — stdtypes"
+    }
+  },
+  "sem3_pp_2026_155612_q6_s1": {
+    "text": "Consider the following dictionary:\nstudent = {\"Name\": \"Shyam\", \"Age\": 18, \"Branch\": \"CSE\", \"Marks\": 85}\nWrite Python statements to perform different operations such as accessing values, adding a new key-value pair, modifying a value, deleting an item and displaying all keys and values.",
+    "body": "Use a key for access and assignment. A new key inserts a pair, while an existing key updates its value.\nstudent = {\"Name\": \"Shyam\", \"Age\": 18, \"Branch\": \"CSE\", \"Marks\": 85}\nprint(student[\"Name\"])\nstudent[\"Roll\"] = 101\nstudent[\"Marks\"] = 90\ndel student[\"Age\"]\nprint(list(student.keys()))\nprint(list(student.values()))\nThe three outputs are Shyam, ['Name', 'Branch', 'Marks', 'Roll'] and ['Shyam', 'CSE', 90, 101].",
+    "citation": {
+      "url": "https://docs.python.org/3/tutorial/datastructures.html",
+      "label": "Python 3 documentation — datastructures"
+    }
+  },
+  "sem3_pp_2026_155612_q6_s2": {
+    "text": "Explain the built-in functions and methods available for tuples in Python with suitable examples.",
+    "body": "A tuple supports sequence operations but its entries cannot be reassigned. count returns the number of occurrences and index returns the first matching position or raises ValueError.\nt = (4, 2, 4, 1)\nprint(t.count(4), t.index(2))  # 2 1\nprint(len(t), min(t), max(t), sum(t))  # 4 1 4 11\nprint(sorted(t))  # [1, 2, 4, 4]\nprint(tuple([3, 5]))  # (3, 5)\nsorted returns a new list and leaves t unchanged.",
+    "citation": {
+      "url": "https://docs.python.org/3/library/stdtypes.html",
+      "label": "Python 3 documentation — stdtypes"
+    }
+  },
+  "sem3_pp_2026_155612_q7_s1": {
+    "text": "Write a Python program to create a text file, write data into it and read the contents of the file. Explain the file operations used.",
+    "body": "Open in w mode to create or replace a text file. After the first with block closes the writer, reopen the file in r mode to read from the start.\nwith open(\"notes.txt\", \"w\", encoding=\"utf-8\") as f:\n    print(\"BEU\", file=f)\n    print(\"Python\", file=f)\nwith open(\"notes.txt\", \"r\", encoding=\"utf-8\") as f:\n    print(f.read(), end=\"\")\nThe program displays BEU and Python on separate lines. The context managers close both handles even if an exception occurs.",
+    "citation": {
+      "url": "https://docs.python.org/3/tutorial/inputoutput.html",
+      "label": "Python 3 documentation — inputoutput"
+    }
+  },
+  "sem3_pp_2026_155612_q7_s2": {
+    "text": "Write a Python program to read a text file and count the number of lines, words and characters in the file. Explain the approach used.",
+    "body": "Iterate over the file once. Each iteration counts one line, split counts whitespace-separated words and len counts characters including spaces and line endings. newline=\"\" preserves the original line endings.\nlines = words = chars = 0\nwith open(\"notes.txt\", encoding=\"utf-8\", newline=\"\") as f:\n    for line in f:\n        lines += 1\n        words += len(line.split())\n        chars += len(line)\nprint(lines, words, chars)\nFor the single line \"Hello BEU\" without a final newline the output is 1 2 9. An empty file gives 0 0 0.",
+    "citation": {
+      "url": "https://docs.python.org/3/tutorial/inputoutput.html",
+      "label": "Python 3 documentation — inputoutput"
+    }
+  },
+  "sem3_pp_2026_155612_q8_s1": {
+    "text": "Explain Object-Oriented Design in Python. Discuss how OOP concepts are used in designing Python programs.",
+    "body": "Object-oriented design identifies objects, their state, responsibilities and interactions. A class specifies a common interface and each instance holds its own state. Encapsulation groups operations with the data they maintain. Abstraction lets clients ask for a result without repeating the calculation.\nclass Rectangle:\n    def __init__(self, w, h):\n        self.w, self.h = w, h\n    def area(self):\n        return self.w * self.h\nclass Square(Rectangle):\n    def __init__(self, side):\n        super().__init__(side, side)\nfor shape in [Rectangle(2, 3), Square(4)]:\n    print(shape.area())\nThe outputs are 6 and 16. Square inherits area and specializes initialization. The caller uses the same area interface for both objects. Other shapes can implement area differently without changing the loop, illustrating polymorphism.",
+    "citation": {
+      "url": "https://docs.python.org/3/tutorial/classes.html",
+      "label": "Python 3 documentation — classes"
+    }
+  },
+  "sem3_pp_2026_155612_q8_s2": {
+    "text": "What is Inheritance? Explain single inheritance in Python with a suitable example.",
+    "body": "Single inheritance means a class has one direct base class. Attribute lookup can find methods on that base when the child does not define them.\nclass Person:\n    def __init__(self, name):\n        self.name = name\n    def greet(self):\n        return \"Hello \" + self.name\nclass Student(Person):\n    def __init__(self, name, roll):\n        super().__init__(name)\n        self.roll = roll\ns = Student(\"Asha\", 17)\nprint(s.greet(), s.roll)\nThe output is Hello Asha 17. Student reuses the parent initializer, adds a roll number and inherits greet.",
+    "citation": {
+      "url": "https://docs.python.org/3/tutorial/classes.html",
+      "label": "Python 3 documentation — classes"
+    }
+  },
+  "sem3_pp_2026_155612_q9_s1": {
+    "text": "Operator Precedence and Associativity",
+    "body": "Precedence decides how operators of different levels group. For example, 2 + 3 * 4 gives 14, whereas (2 + 3) * 4 gives 20. Associativity determines grouping within one level. Subtraction groups left, so 10 - 3 - 2 gives 5. Powers group right, so 2 ** 3 ** 2 gives 512. Comparisons can chain, so 1 < x < 5 tests both bounds with x evaluated once.",
+    "citation": {
+      "url": "https://docs.python.org/3/reference/expressions.html",
+      "label": "Python 3 documentation — expressions"
+    }
+  },
+  "sem3_pp_2026_155612_q9_s2": {
+    "text": "zip() Function in Python",
+    "body": "zip returns an iterator of tuples formed from corresponding elements of its input iterables. It normally stops at the shortest input.\nnames = [\"Riya\", \"Amit\"]\nmarks = [90, 85]\nprint(list(zip(names, marks)))\nThe result is [('Riya', 90), ('Amit', 85)]. Use zip(names, marks, strict=True) in Python 3.10 or later when unequal lengths should raise ValueError during iteration.",
+    "citation": {
+      "url": "https://docs.python.org/3/library/functions.html",
+      "label": "Python 3 documentation — functions"
+    }
+  },
+  "sem3_pp_2026_155612_q9_s3": {
+    "text": "Binary Files in Python",
+    "body": "Binary mode reads and writes bytes without text decoding or newline conversion. It suits images, audio and other byte-oriented formats. Use wb to create or overwrite and rb to read.\nwith open(\"sample.bin\", \"wb\") as f:\n    f.write(bytes([0, 65, 255]))\nwith open(\"sample.bin\", \"rb\") as f:\n    print(list(f.read()))\nThe output is [0, 65, 255]. A bytes object can represent arbitrary byte values, including those invalid in a particular text encoding.",
+    "citation": {
+      "url": "https://docs.python.org/3/tutorial/inputoutput.html",
+      "label": "Python 3 documentation — inputoutput"
+    }
+  },
+  "sem3_pp_2026_155612_q9_s4": {
+    "text": "NumPy and Its Applications",
+    "body": "NumPy is a numerical computing library built around the multidimensional ndarray. An array has a shape and a data type. Vectorized operations apply calculations across arrays, and broadcasting allows compatible shapes to interact. Applications include statistics, matrix algebra, image processing and machine learning.\nimport numpy as np\na = np.array([2, 4, 6])\nprint(a * 2)\nprint(a.mean())\nThe output is [ 4  8 12] followed by 4.0. Multiplication scales each element, whereas multiplying a Python list by 2 repeats the list.",
+    "citation": {
+      "url": "https://numpy.org/doc/stable/user/whatisnumpy.html",
+      "label": "NumPy — What is NumPy?"
+    }
   }
 }
