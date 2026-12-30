@@ -454,7 +454,7 @@ const PracticeMode: React.FC<{ id?: string }> = ({ id }) => {
 
         {/* Question Text */}
         <div className="text-base sm:text-lg leading-relaxed text-slate-900 dark:text-slate-100">
-          <MathText text={currentItem.sub.text} />
+          <MathText question text={currentItem.sub.text} />
         </div>
 
         {/* Question Diagram / Image Notice */}

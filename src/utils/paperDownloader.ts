@@ -1,3 +1,4 @@
+import { splitMathText } from './splitMathText';
 import katex from 'katex';
 import type { PaperDetail } from '../types/paper';
 import { formatBTechYear } from './formatters';
@@ -6,18 +7,13 @@ import { formatBTechYear } from './formatters';
  * Normalizes and converts raw math text containing LaTeX math delimiters
  * (\( ... \), $ ... $, \[ ... \], $$ ... $$) into pre-rendered KaTeX HTML.
  */
-function renderMathHtml(text: string): string {
+function renderMathHtml(text: string, question = false): string {
   if (!text) return '';
 
   // Normalize any double-escaped math delimiters from JSON strings
   const normalized = text.replace(/\\\\([()[\]])/g, '\\$1');
 
-  // Regex to detect math delimiters:
-  // Block math: \[ ... \] or $$ ... $$
-  // Inline math: \( ... \) or $ ... $
-  const mathRegex = /(\\\[[\s\S]*?\\\]|\$\$[\s\S]*?\$\$|\\\([\s\S]*?\\\)|\$[^\$\n]+?\$)/g;
-
-  const parts = normalized.split(mathRegex);
+  const parts = splitMathText(normalized, question);
 
   return parts
     .map(part => {
@@ -64,7 +60,7 @@ function renderMathHtml(text: string): string {
       }
 
       // Plain text: escape HTML entities
-      return escapeHtml(part);
+      return escapeHtml(part).replace(/\n/g, '<br>');
     })
     .join('');
 }
@@ -117,7 +113,7 @@ export const downloadPaperOfflineHtml = (paper: PaperDetail) => {
                 <span class="sub-label">(${escapeHtml(subLabel)})</span>
                 ${freqBadge}
               </div>
-              <div class="sub-text">${renderMathHtml(cleanSubText || sub.text)}</div>
+              <div class="sub-text">${renderMathHtml(cleanSubText || sub.text, true)}</div>
               ${diagramNote}
               ${optionsHtml}
             </div>
@@ -131,7 +127,7 @@ export const downloadPaperOfflineHtml = (paper: PaperDetail) => {
         <div class="question-card">
           <div class="question-header">
             <div class="q-title">
-              <strong>Q.${q.number}</strong> ${cleanTitle ? renderMathHtml(cleanTitle) : renderMathHtml(q.title || '')}
+              <strong>Q.${q.number}</strong> ${cleanTitle ? renderMathHtml(cleanTitle, true) : renderMathHtml(q.title || '', true)}
             </div>
             ${q.marks ? `<div class="q-marks">${escapeHtml(q.marks)}</div>` : ''}
           </div>

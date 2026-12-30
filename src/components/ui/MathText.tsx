@@ -1,3 +1,4 @@
+import { splitMathText } from '../../utils/splitMathText';
 import React, { useMemo } from 'react';
 import katex from 'katex';
 
@@ -5,6 +6,7 @@ interface MathTextProps {
   text: string;
   className?: string;
   inline?: boolean;
+  question?: boolean;
 }
 
 /**
@@ -52,7 +54,7 @@ const renderKatexSafe = (math: string, displayMode: boolean): string => {
   }
 };
 
-export const MathText: React.FC<MathTextProps> = ({ text, className = '', inline = false }) => {
+export const MathText: React.FC<MathTextProps> = ({ text, question = false, className = '', inline = false }) => {
   const renderedContent = useMemo(() => {
     if (!text) return '';
 
@@ -62,12 +64,7 @@ export const MathText: React.FC<MathTextProps> = ({ text, className = '', inline
     // 2. Normalize any double-escaped math delimiters
     const normalized = decoded.replace(/\\\\([()[\]])/g, '\\$1');
 
-    // Regex to detect math delimiters:
-    // Block: \[ ... \] or $$ ... $$
-    // Inline: \( ... \) or $ ... $
-    const mathRegex = /(\\\[[\s\S]*?\\\]|\$\$[\s\S]*?\$\$|\\\([\s\S]*?\\\)|\$[^\$\n]+?\$)/g;
-
-    const parts = normalized.split(mathRegex);
+    const parts = splitMathText(normalized, question);
 
     return parts.map((part, index) => {
       if (!part) return null;
@@ -115,9 +112,11 @@ export const MathText: React.FC<MathTextProps> = ({ text, className = '', inline
       }
 
       // Plain text
-      return <span key={index}>{part}</span>;
+      return <span key={index}>{part.split("\n").map((line, i) => (
+        <React.Fragment key={i}>{i > 0 && <br />}{line}</React.Fragment>
+      ))}</span>;
     });
-  }, [text]);
+  }, [text, question]);
 
   const Tag = inline ? 'span' : 'div';
 

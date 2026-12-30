@@ -168,8 +168,8 @@ export const BookmarksPage: React.FC = () => {
                     </div>
 
                     {b.questionText && (
-                      <div className="text-xs sm:text-sm text-slate-800 dark:text-slate-200 line-clamp-2">
-                        <MathText text={b.questionText} />
+                      <div className="text-xs sm:text-sm text-slate-800 dark:text-slate-200">
+                        <MathText question text={b.questionText} />
                       </div>
                     )}
                   </div>

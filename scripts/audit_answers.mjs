@@ -13,6 +13,14 @@ const server = await createServer({
 const report = [];
 const seen = new Set();
 try {
+  const { splitMathText } = await server.ssrLoadModule('/src/utils/splitMathText.ts');
+  const format = text => splitMathText(text, true).join('');
+  assert.equal(format('Calculate (i) voltage (ii) current'), 'Calculate\n(i) voltage\n(ii) current');
+  assert.equal(format('(a) First<br/> (b) Second'), '(a) First\n(b) Second');
+  assert.equal(format('What is flux? Explain it.'), 'What is flux?\nExplain it.');
+  assert.equal(format('Define A. Give examples.'), 'Define A.\nGive examples.');
+  assert.equal(format('Evaluate \\( f(a) + f(b) \\).'), 'Evaluate \\( f(a) + f(b) \\).');
+  assert.equal(splitMathText('A. Explain B.').join(''), 'A. Explain B.');
   const { modelAnswerService } = await server.ssrLoadModule('/src/services/modelAnswerService.ts');
   const { answerKeyService } = await server.ssrLoadModule('/src/services/answerKeyService.ts');
   const resolve = (...args) => answerKeyService.resolveAnswerKey(...args);
@@ -21,6 +29,7 @@ try {
     for (const q of questions) {
       for (const { id, text, options, subNumber } of q.subQuestions) {
         assert(!seen.has(id), id);
+        assert(!/<br\b/i.test(format(text)), 'Unrendered break in ' + id);
         seen.add(id);
         const answer = modelAnswerService.findModelAnswer(text, q.marks, options, subNumber, id);
         const key = resolve(id, options, text, subNumber);

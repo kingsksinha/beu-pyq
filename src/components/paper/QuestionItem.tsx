@@ -39,9 +39,9 @@ export const QuestionItem: React.FC<QuestionItemProps> = ({
             <span className="text-indigo-600 dark:text-indigo-400 font-bold font-mono shrink-0">Q.{question.number}.</span>
             <div className="flex-1 min-w-0 break-words">
               {cleanTitle ? (
-                <MathText text={cleanTitle} inline className="break-words" />
+                <MathText question text={cleanTitle} inline className="break-words" />
               ) : (
-                <MathText text={question.title} inline className="break-words" />
+                <MathText question text={question.title} inline className="break-words" />
               )}
             </div>
           </h3>
@@ -171,6 +171,7 @@ const SubQuestionRow: React.FC<SubQuestionRowProps> = ({
 
           <div className="flex-1 min-w-0">
             <MathText
+              question
               text={cleanSubText || sub.text}
               className="text-sm sm:text-[15px] text-slate-800 dark:text-slate-100 leading-relaxed print:text-black break-words"
             />
