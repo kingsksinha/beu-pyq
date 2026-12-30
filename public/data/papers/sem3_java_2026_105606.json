@@ -1,0 +1,352 @@
+{
+  "id": "sem3_java_2026_105606",
+  "semester": 3,
+  "subject_code": "java",
+  "subject_name": "OOPs (JAVA) / Java Programming Language",
+  "year": "2026",
+  "exam_code": "105606",
+  "duration": "03 Hours",
+  "full_marks": "70",
+  "title": "Bihar Engineering University, Patna B.Tech 6th Semester Exam., 2026 Introduction to Java Programming Language Time: 03 Hours Code: 105606 Semester: VI Full Marks: 70",
+  "source": "https://www.beuconnect.in/pyq/cse/6th-sem/introduction-to-java-programming-language",
+  "question_count": 9,
+  "total_subquestions": 28,
+  "max_freq": 1,
+  "has_mcq": true,
+  "instructions": [
+    "The marks are indicated in the right-hand margin.",
+    "There are NINE questions in this paper.",
+    "Attempt FIVE questions in all.",
+    "Question No. 1 is compulsory."
+  ],
+  "questions": [
+    {
+      "id": "sem3_java_2026_105606_q1",
+      "number": 1,
+      "title": "Q.1 Choose the correct option for the following questions (Answer any seven):",
+      "marks": "[2 x 7 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_java_2026_105606_q1_s1",
+          "subNumber": "a",
+          "text": "Which component makes Java bytecode executable on a particular operating system?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "JVM",
+            "Javadoc",
+            "JDK",
+            "Java compiler"
+          ]
+        },
+        {
+          "id": "sem3_java_2026_105606_q1_s2",
+          "subNumber": "b",
+          "text": "A constructor is automatically invoked when",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "A method is called",
+            "A package is imported",
+            "An object is created",
+            "A class is inherited"
+          ]
+        },
+        {
+          "id": "sem3_java_2026_105606_q1_s3",
+          "subNumber": "c",
+          "text": "Which statement terminates the current iteration of a loop and proceeds with the next iteration?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "break",
+            "return",
+            "continue",
+            "exit"
+          ]
+        },
+        {
+          "id": "sem3_java_2026_105606_q1_s4",
+          "subNumber": "d",
+          "text": "Which keyword refers to the current object?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "super",
+            "current",
+            "this",
+            "self"
+          ]
+        },
+        {
+          "id": "sem3_java_2026_105606_q1_s5",
+          "subNumber": "e",
+          "text": "Runtime polymorphism in Java is primarily achieved through",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Method overriding",
+            "Constructor overloading",
+            "Method overloading",
+            "Static variables"
+          ]
+        },
+        {
+          "id": "sem3_java_2026_105606_q1_s6",
+          "subNumber": "f",
+          "text": "Which keyword explicitly generates an exception?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "throws",
+            "exception",
+            "throw",
+            "catch"
+          ]
+        },
+        {
+          "id": "sem3_java_2026_105606_q1_s7",
+          "subNumber": "g",
+          "text": "Event handling in Java commonly follows the",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Delegation event model",
+            "Sequential event model",
+            "Inheritance event model",
+            "Compilation event model"
+          ]
+        },
+        {
+          "id": "sem3_java_2026_105606_q1_s8",
+          "subNumber": "h",
+          "text": "JDBC is primarily used for",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Network routing",
+            "Thread synchronization",
+            "Database connectivity",
+            "Graphics programming"
+          ]
+        },
+        {
+          "id": "sem3_java_2026_105606_q1_s9",
+          "subNumber": "i",
+          "text": "AWT stands for",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Advanced Window Technology",
+            "Application Window Tool",
+            "Abstract Window Toolkit",
+            "Abstract Web Toolkit"
+          ]
+        },
+        {
+          "id": "sem3_java_2026_105606_q1_s10",
+          "subNumber": "j",
+          "text": "Which JDBC driver type is commonly called the thin driver?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Type 1",
+            "Type 2",
+            "Type 3",
+            "Type 4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sem3_java_2026_105606_q2",
+      "number": 2,
+      "title": "Q.2 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_java_2026_105606_q2_s1",
+          "subNumber": "a",
+          "text": "Compare Java and C++ with respect to memory management, pointers, inheritance, platform independence, exception handling and object-oriented features. Identify the design choices that make Java different from C++.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_java_2026_105606_q2_s2",
+          "subNumber": "b",
+          "text": "A Java program is required to run on different operating systems without recompilation of the source code. Analyse the role of bytecode, JVM and JDK in achieving Java's platform-independent execution model.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_java_2026_105606_q3",
+      "number": 3,
+      "title": "Q.3 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_java_2026_105606_q3_s1",
+          "subNumber": "a",
+          "text": "Analyse Java's primitive data types and type conversion mechanisms. Construct suitable examples showing implicit widening and explicit narrowing conversion, including one case where data loss occurs.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_java_2026_105606_q3_s2",
+          "subNumber": "b",
+          "text": "Construct a Java program that prints a triangular pattern of numbers and analyse how the for loop controls the number of rows and columns.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_java_2026_105606_q4",
+      "number": 4,
+      "title": "Q.4 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_java_2026_105606_q4_s1",
+          "subNumber": "a",
+          "text": "Consider given code segment\n“int a = 5;\nint b = 2;\nSystem.out.println(a++ + ++b * a);”\nDetermine the value printed by the program and show the evaluation sequence according to Java's operator and increment rules.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_java_2026_105606_q4_s2",
+          "subNumber": "b",
+          "text": "A student record system stores marks of 50 students in an array. Construct a Java program to calculate the highest, lowest and average marks and analyse the time complexity of the operations.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_java_2026_105606_q5",
+      "number": 5,
+      "title": "Q.5 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_java_2026_105606_q5_s1",
+          "subNumber": "a",
+          "text": "Consider given code segment\n“String s1 = \"Java\";\nString s2 = new String(\"Java\");”\nAnalyse the results of:\ns1 == s2\ns1.equals(s2)",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_java_2026_105606_q5_s2",
+          "subNumber": "b",
+          "text": "Construct overloaded methods for calculating the area of a circle, rectangle and triangle. Analyse how Java selects the appropriate method based on the parameter list.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_java_2026_105606_q6",
+      "number": 6,
+      "title": "Q.6 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_java_2026_105606_q6_s1",
+          "subNumber": "a",
+          "text": "In Java, subclass needs to invoke a constructor and method of its superclass. Construct a suitable program using super and analyse the order in which superclass and subclass constructors execute.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_java_2026_105606_q6_s2",
+          "subNumber": "b",
+          "text": "Compare checked and unchecked exceptions using suitable examples. Analyse how the compiler treats each category and discuss appropriate handling strategies.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_java_2026_105606_q7",
+      "number": 7,
+      "title": "Q.7 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_java_2026_105606_q7_s1",
+          "subNumber": "a",
+          "text": "Construct a thread life-cycle diagram showing the major states through which a Java thread can pass. Analyse transitions caused by start(), scheduling, waiting and termination.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_java_2026_105606_q7_s2",
+          "subNumber": "b",
+          "text": "A Java application creates several threads having different priorities. Analyse how thread priority is assigned and discuss why priority alone should not be treated as a guarantee of execution order.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_java_2026_105606_q8",
+      "number": 8,
+      "title": "Q.8 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_java_2026_105606_q8_s1",
+          "subNumber": "a",
+          "text": "Compare the four types of JDBC drivers with respect to architecture, dependence on native libraries, portability and typical use.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_java_2026_105606_q8_s2",
+          "subNumber": "b",
+          "text": "Construct an AWT application containing a frame, label, text field and button. Develop an event-handling mechanism that displays a message when the button is pressed.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_java_2026_105606_q9",
+      "number": 9,
+      "title": "Q.9 Write Short notes on any two of the following:",
+      "marks": "[2 x 7 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_java_2026_105606_q9_s1",
+          "subNumber": "a",
+          "text": "Runtime Polymorphism",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_java_2026_105606_q9_s2",
+          "subNumber": "b",
+          "text": "Constructors and Object Creation",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_java_2026_105606_q9_s3",
+          "subNumber": "c",
+          "text": "Method Overriding",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_java_2026_105606_q9_s4",
+          "subNumber": "d",
+          "text": "Applets and Applet Parameters",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    }
+  ]
+}

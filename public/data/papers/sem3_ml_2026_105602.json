@@ -1,0 +1,352 @@
+{
+  "id": "sem3_ml_2026_105602",
+  "semester": 3,
+  "subject_code": "ml",
+  "subject_name": "Machine Learning",
+  "year": "2026",
+  "exam_code": "105602",
+  "duration": "03 Hours",
+  "full_marks": "70",
+  "title": "Bihar Engineering University, Patna B.Tech 6th Semester Exam., 2026 Machine Learning Time: 03 Hours Code: 105602 Semester: VI Full Marks: 70",
+  "source": "https://www.beuconnect.in/pyq/cse/6th-sem/machine-learning",
+  "question_count": 9,
+  "total_subquestions": 28,
+  "max_freq": 1,
+  "has_mcq": true,
+  "instructions": [
+    "The marks are indicated in the right-hand margin.",
+    "There are NINE questions in this paper.",
+    "Attempt FIVE questions in all.",
+    "Question No. 1 is compulsory."
+  ],
+  "questions": [
+    {
+      "id": "sem3_ml_2026_105602_q1",
+      "number": 1,
+      "title": "Q.1 Choose the correct option / answer the following (Any seven questions only):",
+      "marks": "[2 x 7 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_ml_2026_105602_q1_s1",
+          "subNumber": "a",
+          "text": "A model has 98% training accuracy and 72% test accuracy. Which of the following is the most likely explanation?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "High bias",
+            "Overfitting",
+            "Underfitting",
+            "Insufficient features"
+          ]
+        },
+        {
+          "id": "sem3_ml_2026_105602_q1_s2",
+          "subNumber": "b",
+          "text": "Which statement about hypothesis space is correct?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "A larger hypothesis space always gives better generalization",
+            "Hypothesis space is unrelated to inductive bias",
+            "A smaller hypothesis space always gives lower training error",
+            "A larger hypothesis space can increase the risk of overfitting"
+          ]
+        },
+        {
+          "id": "sem3_ml_2026_105602_q1_s3",
+          "subNumber": "c",
+          "text": "Ridge regression primarily uses which penalty?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "L0",
+            "L2",
+            "L1",
+            "Entropy"
+          ]
+        },
+        {
+          "id": "sem3_ml_2026_105602_q1_s4",
+          "subNumber": "d",
+          "text": "During backpropagation, the main purpose of propagating the error backward is to",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Generate new training data",
+            "Normalize the input",
+            "Remove hidden layers",
+            "Compute gradients for updating network weights"
+          ]
+        },
+        {
+          "id": "sem3_ml_2026_105602_q1_s5",
+          "subNumber": "e",
+          "text": "LDA generally assumes that different classes have",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Different covariance matrices",
+            "No covariance",
+            "The same covariance matrix",
+            "Identical means"
+          ]
+        },
+        {
+          "id": "sem3_ml_2026_105602_q1_s6",
+          "subNumber": "f",
+          "text": "If the p-value is smaller than the significance level α, we generally",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Reject H_(0)",
+            "Accept H_(0)",
+            "Increase α automatically",
+            "Reject H_(1)"
+          ]
+        },
+        {
+          "id": "sem3_ml_2026_105602_q1_s7",
+          "subNumber": "g",
+          "text": "AdaBoost primarily focuses subsequent learners on",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Randomly selected features only",
+            "Previously misclassified or difficult observations",
+            "Only correctly classified observations",
+            "Unlabelled observations"
+          ]
+        },
+        {
+          "id": "sem3_ml_2026_105602_q1_s8",
+          "subNumber": "h",
+          "text": "K-medoids differs from K-means because K-medoids uses",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "An actual data point as the cluster representative",
+            "The mean of all clusters",
+            "A randomly generated point",
+            "Eigenvectors"
+          ]
+        },
+        {
+          "id": "sem3_ml_2026_105602_q1_s9",
+          "subNumber": "i",
+          "text": "A dataset contains two elongated, non-spherical clusters. Which method is generally more appropriate than standard K-means?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "K-means",
+            "Linear regression",
+            "Density-based clustering",
+            "Naive Bayes"
+          ]
+        },
+        {
+          "id": "sem3_ml_2026_105602_q1_s10",
+          "subNumber": "j",
+          "text": "In the E-step of EM, we primarily",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Update model parameters",
+            "Remove missing data",
+            "Estimate the latent-variable responsibilities",
+            "Calculate classification accuracy"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sem3_ml_2026_105602_q2",
+      "number": 2,
+      "title": "Q.2 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_ml_2026_105602_q2_s1",
+          "subNumber": "a",
+          "text": "Explain the bias–variance trade-off and discuss how model complexity affects underfitting and overfitting.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_ml_2026_105602_q2_s2",
+          "subNumber": "b",
+          "text": "Explain the basic concepts of Reinforcement Learning. Also explain the exploration–exploitation trade-off and the role of the ε-greedy strategy.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_ml_2026_105602_q3",
+      "number": 3,
+      "title": "Q.3 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_ml_2026_105602_q3_s1",
+          "subNumber": "a",
+          "text": "A test is applied to 1000 patients: 200 are sick, and 800 are healthy. It correctly detects 160 sick patients, while 40 healthy patients test positive. Construct the confusion matrix and calculate accuracy, precision, recall, and F1-score.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_ml_2026_105602_q3_s2",
+          "subNumber": "b",
+          "text": "The following data shows the hours studied (X) and marks obtained (Y) by 6 students:\nX | 2 | 3 | 5 | 6 | 8 | 9 |\nY | 50 | 55 | 65 | 70 | 80 | 85 |\nFind the regression equation of Y on X and predict the marks for a student who studies 7 hours.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_ml_2026_105602_q4",
+      "number": 4,
+      "title": "Q.4 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_ml_2026_105602_q4_s1",
+          "subNumber": "a",
+          "text": "Explain Principal Component Analysis. Describe the steps involved in transforming the original features into principal components.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_ml_2026_105602_q4_s2",
+          "subNumber": "b",
+          "text": "Explain Bayesian Learning in detail. Discuss Maximum Likelihood, Maximum A Posteriori and Bayes estimation, and explain the role of conjugate priors with suitable examples.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_ml_2026_105602_q5",
+      "number": 5,
+      "title": "Q.5 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_ml_2026_105602_q5_s1",
+          "subNumber": "a",
+          "text": "Explain the Perceptron learning algorithm. Describe the weight and bias update rules and illustrate the algorithm with a suitable example.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_ml_2026_105602_q5_s2",
+          "subNumber": "b",
+          "text": "Explain Support Vector Machines. Discuss the concept of maximum-margin hyperplane, support vectors, and soft margin.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_ml_2026_105602_q6",
+      "number": 6,
+      "title": "Q.6 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_ml_2026_105602_q6_s1",
+          "subNumber": "a",
+          "text": "Using the ID3 algorithm, construct a decision tree for the given dataset.\nOutlook | Temperature | Humidity | Wind | Play |\nSunny | Hot | High | Weak | No |\nSunny | Mild | High | Strong | No |\nOvercast | Hot | High | Weak | Yes |\nRain | Mild | High | Weak | Yes |\nRain | Cool | Normal | Weak | Yes |\nRain | Cool | Normal | Strong | No |\nOvercast | Cool | Normal | Strong | Yes |\nSunny | Cool | Normal | Weak | Yes |\nSunny | Mild | Normal | Weak | Yes |\nRain | Mild | Normal | Weak | Yes |",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_ml_2026_105602_q6_s2",
+          "subNumber": "b",
+          "text": "Given the following 2D points: A(1,1), B(1,2), C(2,1), D(2,2), E(8,8), F(8,9), G(9,8), H(15,15). Using DBSCAN with ε = 1.5 and MinPts = 3, identify the core, border and noise points and determine the clusters.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_ml_2026_105602_q7",
+      "number": 7,
+      "title": "Q.7 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_ml_2026_105602_q7_s1",
+          "subNumber": "a",
+          "text": "Explain ensemble learning and its motivation. Why can combining multiple weak or unstable learners improve prediction performance?",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_ml_2026_105602_q7_s2",
+          "subNumber": "b",
+          "text": "Explain the Random Forest algorithm. Discuss the role of bootstrap samples and random feature selection.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_ml_2026_105602_q8",
+      "number": 8,
+      "title": "Q.8 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_ml_2026_105602_q8_s1",
+          "subNumber": "a",
+          "text": "Explain the complete K-means algorithm. Discuss its objective function, convergence criterion, and major limitations.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_ml_2026_105602_q8_s2",
+          "subNumber": "b",
+          "text": "Explain hierarchical clustering. Differentiate between agglomerative and divisive approaches and explain how a dendrogram is constructed.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_ml_2026_105602_q9",
+      "number": 9,
+      "title": "Q.9 Write a short note on any two of the following:",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_ml_2026_105602_q9_s1",
+          "subNumber": "a",
+          "text": "Q-Learning",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_ml_2026_105602_q9_s2",
+          "subNumber": "b",
+          "text": "Bayesian Networks",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_ml_2026_105602_q9_s3",
+          "subNumber": "c",
+          "text": "Naive Bayes classifier",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_ml_2026_105602_q9_s4",
+          "subNumber": "d",
+          "text": "Bagging and Boosting",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    }
+  ]
+}

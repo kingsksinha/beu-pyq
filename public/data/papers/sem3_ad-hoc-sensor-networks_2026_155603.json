@@ -1,0 +1,352 @@
+{
+  "id": "sem3_ad-hoc-sensor-networks_2026_155603",
+  "semester": 3,
+  "subject_code": "ad-hoc-sensor-networks",
+  "subject_name": "Ad hoc & Sensor Networks",
+  "year": "2026",
+  "exam_code": "155603",
+  "duration": "03 Hours",
+  "full_marks": "70",
+  "title": "Bihar Engineering University, Patna B.Tech 6th Semester Exam., 2026 Ad hoc & Sensor Networks Time: 03 Hours Code: 155603 Semester: VI Full Marks: 70",
+  "source": "https://www.beuconnect.in/pyq/cse/6th-sem/ad-hoc-sensor-networks",
+  "question_count": 9,
+  "total_subquestions": 28,
+  "max_freq": 1,
+  "has_mcq": true,
+  "instructions": [
+    "The marks are indicated in the right-hand margin.",
+    "There are NINE questions in this paper.",
+    "Attempt FIVE questions in all.",
+    "Question No. 1 is compulsory."
+  ],
+  "questions": [
+    {
+      "id": "sem3_ad-hoc-sensor-networks_2026_155603_q1",
+      "number": 1,
+      "title": "Q.1 Choose the correct option / answer the following (Any seven questions only):",
+      "marks": "[2 x 7 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_ad-hoc-sensor-networks_2026_155603_q1_s1",
+          "subNumber": "a",
+          "text": "A WSN application requires each sensor to remain asleep most of the time and wake quickly when traffic is detected. Which MAC design objective is most directly being addressed?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Maximum route length",
+            "Energy conservation through reduced idle listening",
+            "Elimination of synchronization",
+            "Maximum transmit power"
+          ]
+        },
+        {
+          "id": "sem3_ad-hoc-sensor-networks_2026_155603_q1_s2",
+          "subNumber": "b",
+          "text": "In pure ALOHA, if the normalized offered load is G=0.5, the throughput S=Ge^((-2G)) is approximately",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "092",
+            "184",
+            "303",
+            "500"
+          ]
+        },
+        {
+          "id": "sem3_ad-hoc-sensor-networks_2026_155603_q1_s3",
+          "subNumber": "c",
+          "text": "Which statement best distinguishes X-MAC from traditional S-MAC operation?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "X-MAC uses short strobed preambles to reduce overhearing and waiting",
+            "X-MAC requires GPS for every transmission",
+            "X-MAC is a proactive routing protocol",
+            "X-MAC eliminates contention completely"
+          ]
+        },
+        {
+          "id": "sem3_ad-hoc-sensor-networks_2026_155603_q1_s4",
+          "subNumber": "d",
+          "text": "AODV maintains loop freedom primarily through the use of",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Cluster-head rotation",
+            "Destination sequence numbers",
+            "Geographic coordinates only",
+            "Fixed TDMA slots"
+          ]
+        },
+        {
+          "id": "sem3_ad-hoc-sensor-networks_2026_155603_q1_s5",
+          "subNumber": "e",
+          "text": "In SPIN, unnecessary transmission of complete sensor data is reduced mainly by",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Negotiating data using metadata before transmission",
+            "Maintaining complete routes to every node",
+            "Using GPS coordinates for every packet",
+            "Disabling data aggregation"
+          ]
+        },
+        {
+          "id": "sem3_ad-hoc-sensor-networks_2026_155603_q1_s6",
+          "subNumber": "f",
+          "text": "A node has a 12 kJ battery and consumes an average of 20 mW. Ignoring all losses, its approximate operating time is",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "60 s",
+            "600 s",
+            "94 days",
+            "69.4 days"
+          ]
+        },
+        {
+          "id": "sem3_ad-hoc-sensor-networks_2026_155603_q1_s7",
+          "subNumber": "g",
+          "text": "If three anchors used by a centroid localization algorithm are at (0,0), (9,0) and (0,12), the estimated position is",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "(0,0)",
+            "(4,3)",
+            "(9,12)",
+            "(3,4)"
+          ]
+        },
+        {
+          "id": "sem3_ad-hoc-sensor-networks_2026_155603_q1_s8",
+          "subNumber": "h",
+          "text": "Which statement about TDOA localization is most appropriate?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "It estimates position from differences in signal arrival times",
+            "It requires no timing-related measurements",
+            "It is identical to RSSI localization",
+            "It determines position only from packet sequence numbers"
+          ]
+        },
+        {
+          "id": "sem3_ad-hoc-sensor-networks_2026_155603_q1_s9",
+          "subNumber": "i",
+          "text": "A wormhole attack is especially dangerous to routing because colluding attackers can",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Create an apparently short tunnel between distant network locations",
+            "Only listen passively without affecting routes",
+            "Change the physical battery capacity of nodes",
+            "Prevent all nodes from generating sensor data"
+          ]
+        },
+        {
+          "id": "sem3_ad-hoc-sensor-networks_2026_155603_q1_s10",
+          "subNumber": "j",
+          "text": "In a VANET, very rapid topology changes most directly increase the difficulty of",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Performing arithmetic at a sensor",
+            "Measuring battery voltage",
+            "Storing a fixed node identifier",
+            "Maintaining valid multi-hop routes"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sem3_ad-hoc-sensor-networks_2026_155603_q2",
+      "number": 2,
+      "title": "Q.2 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_ad-hoc-sensor-networks_2026_155603_q2_s1",
+          "subNumber": "a",
+          "text": "Explain the major design issues of wireless sensor networks, including scalability, fault tolerance, limited energy and constrained bandwidth, and discuss how these requirements influence network architecture.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_ad-hoc-sensor-networks_2026_155603_q2_s2",
+          "subNumber": "b",
+          "text": "Explain layered and cross-layer design approaches in ad hoc and sensor networks and discuss the advantages and possible disadvantages of sharing information across protocol layers.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_ad-hoc-sensor-networks_2026_155603_q3",
+      "number": 3,
+      "title": "Q.3 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_ad-hoc-sensor-networks_2026_155603_q3_s1",
+          "subNumber": "a",
+          "text": "Explain the operation of S-MAC, T-MAC, B-MAC and X-MAC with emphasis on idle listening, overhearing and duty cycling.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_ad-hoc-sensor-networks_2026_155603_q3_s2",
+          "subNumber": "b",
+          "text": "Explain contention-based and scheduling-based MAC protocols and compare their suitability under light and heavy network traffic.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_ad-hoc-sensor-networks_2026_155603_q4",
+      "number": 4,
+      "title": "Q.4 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_ad-hoc-sensor-networks_2026_155603_q4_s1",
+          "subNumber": "a",
+          "text": "Explain route discovery and route maintenance in DSR and compare source routing in DSR with next-hop routing in AODV.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_ad-hoc-sensor-networks_2026_155603_q4_s2",
+          "subNumber": "b",
+          "text": "Explain the principles of Directed Diffusion and GEAR and discuss how data-centric and geographic/energy-aware routing differ from conventional address-centric routing.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_ad-hoc-sensor-networks_2026_155603_q5",
+      "number": 5,
+      "title": "Q.5 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_ad-hoc-sensor-networks_2026_155603_q5_s1",
+          "subNumber": "a",
+          "text": "Explain data aggregation and clustering in WSN and discuss their role in reducing redundant transmissions and conserving energy.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_ad-hoc-sensor-networks_2026_155603_q5_s2",
+          "subNumber": "b",
+          "text": "Explain the purpose of reliable transport in sensor networks and distinguish the basic objectives of RMST, PSFQ and ESRT.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_ad-hoc-sensor-networks_2026_155603_q6",
+      "number": 6,
+      "title": "Q.6 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_ad-hoc-sensor-networks_2026_155603_q6_s1",
+          "subNumber": "a",
+          "text": "Explain GPS-based, range-based and range-free localization and discuss the limitations of GPS for large-scale low-power sensor deployments.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_ad-hoc-sensor-networks_2026_155603_q6_s2",
+          "subNumber": "b",
+          "text": "Explain the APIT localization technique and contrast its basic idea with Centroid and DV-Hop localization.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_ad-hoc-sensor-networks_2026_155603_q7",
+      "number": 7,
+      "title": "Q.7 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_ad-hoc-sensor-networks_2026_155603_q7_s1",
+          "subNumber": "a",
+          "text": "Explain the need for data dissemination and query processing in WSN and discuss the trade-off between continuous reporting and query-driven reporting.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_ad-hoc-sensor-networks_2026_155603_q7_s2",
+          "subNumber": "b",
+          "text": "Explain the concept of mobile sink-based data collection and discuss how sink mobility can mitigate the energy-hole problem near a static sink.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_ad-hoc-sensor-networks_2026_155603_q8",
+      "number": 8,
+      "title": "Q.8 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_ad-hoc-sensor-networks_2026_155603_q8_s1",
+          "subNumber": "a",
+          "text": "Explain intrusion detection and privacy-preserving techniques in wireless sensor networks and discuss how they complement cryptographic secure routing.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_ad-hoc-sensor-networks_2026_155603_q8_s2",
+          "subNumber": "b",
+          "text": "Explain the networking characteristics of MANETs, VANETs and cognitive radio sensor networks and discuss how AI/ML can support prediction or adaptive decision-making in these systems.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_ad-hoc-sensor-networks_2026_155603_q9",
+      "number": 9,
+      "title": "Q.9 Write short note on any two of the following:",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_ad-hoc-sensor-networks_2026_155603_q9_s1",
+          "subNumber": "a",
+          "text": "Adaptive duty cycling and asynchronous preamble-sampling MAC in WSN",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_ad-hoc-sensor-networks_2026_155603_q9_s2",
+          "subNumber": "b",
+          "text": "Data-centric and energy-aware routing in WSN",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_ad-hoc-sensor-networks_2026_155603_q9_s3",
+          "subNumber": "c",
+          "text": "Mobile-sink data collection, energy-hole mitigation and query processing",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_ad-hoc-sensor-networks_2026_155603_q9_s4",
+          "subNumber": "d",
+          "text": "Trust, privacy and intelligent security in MANET/VANET/CRSN",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    }
+  ]
+}

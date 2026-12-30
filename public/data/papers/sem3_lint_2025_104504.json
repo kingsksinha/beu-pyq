@@ -1,0 +1,352 @@
+{
+  "id": "sem3_lint_2025_104504",
+  "semester": 3,
+  "subject_code": "lint",
+  "subject_name": "Linear Integrated Circuits and Applications",
+  "year": "2025",
+  "exam_code": "104504",
+  "duration": "03 Hours",
+  "full_marks": "70",
+  "title": "Bihar Engineering University, Patna B.Tech 5th Semester Exam., 2025 Linear Integrated Circuits and Applications Time: 03 Hours Code: 104504 Semester: V Full Marks: 70",
+  "source": "https://www.beuconnect.in/pyq/ece/5th-sem/linear-integrated-circuits-and-applications",
+  "question_count": 9,
+  "total_subquestions": 28,
+  "max_freq": 1,
+  "has_mcq": true,
+  "instructions": [
+    "The marks are indicated in the right-hand margin.",
+    "There are NINE questions in this paper.",
+    "Attempt FIVE questions in all.",
+    "Question No. 1 is compulsory."
+  ],
+  "questions": [
+    {
+      "id": "sem3_lint_2025_104504_q1",
+      "number": 1,
+      "title": "Q.1 Choose the correct option / answer the following (Any seven question only):",
+      "marks": "[2 x 7 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_lint_2025_104504_q1_s1",
+          "subNumber": "a",
+          "text": "In a monolithic IC fabrication process, boron diffusion is carried out for 2 hours at 1100°C. If the diffusion coefficient increases exponentially with temperature, which fabrication parameter primarily controls junction depth?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Oxide capacitance",
+            "Diffusion time and temperature",
+            "Metal interconnect thickness",
+            "Crystal orientation only"
+          ]
+        },
+        {
+          "id": "sem3_lint_2025_104504_q1_s2",
+          "subNumber": "b",
+          "text": "An ideal operational amplifier with open loop gain 10^(6) is connected in a non-inverting configuration having R_(f) = 90kΩ and R_(1) = 10kΩ. The closed loop gain is closest to",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "1",
+            "9",
+            "10",
+            "100"
+          ]
+        },
+        {
+          "id": "sem3_lint_2025_104504_q1_s3",
+          "subNumber": "c",
+          "text": "A practical differentiator using OP-AMP becomes unstable at high frequencies mainly because of",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Excessive gain for high frequency noise",
+            "Infinite slew rate",
+            "Very low input impedance",
+            "Infinite bandwidth"
+          ]
+        },
+        {
+          "id": "sem3_lint_2025_104504_q1_s4",
+          "subNumber": "d",
+          "text": "In an instrumentation amplifier, the major purpose of using three OP-AMPs is to obtain",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Low bandwidth",
+            "High output resistance",
+            "Low slew rate",
+            "High CMRR with high input impedance"
+          ]
+        },
+        {
+          "id": "sem3_lint_2025_104504_q1_s5",
+          "subNumber": "e",
+          "text": "A 4-bit R-2R ladder DAC uses reference voltage of 8V. The analog output corresponding to digital input 1010 is",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "5V",
+            "5V",
+            "6V",
+            "5V"
+          ]
+        },
+        {
+          "id": "sem3_lint_2025_104504_q1_s6",
+          "subNumber": "f",
+          "text": "The free running frequency of a 555 timer in astable mode primarily depends upon",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "External R-C network",
+            "Comparator offset voltage",
+            "Output transistor gain",
+            "Supply ripple factor"
+          ]
+        },
+        {
+          "id": "sem3_lint_2025_104504_q1_s7",
+          "subNumber": "g",
+          "text": "The main function of a Phase Locked Loop IC 565 in communication systems is",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Voltage amplification",
+            "Frequency synthesis and synchronization",
+            "Current limiting",
+            "Rectification"
+          ]
+        },
+        {
+          "id": "sem3_lint_2025_104504_q1_s8",
+          "subNumber": "h",
+          "text": "An LM317 regulator is adjusted using external resistors. If the adjustment terminal becomes open, the output voltage generally",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Becomes zero",
+            "Becomes fixed at 5V",
+            "Rises toward maximum regulated value",
+            "Oscillates at high frequency"
+          ]
+        },
+        {
+          "id": "sem3_lint_2025_104504_q1_s9",
+          "subNumber": "i",
+          "text": "A second order active low pass filter has cut-off frequency 1kHz. If the input frequency is increased to 10kHz, the output magnitude will",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Attenuate significantly",
+            "Remain unchanged",
+            "Increase exponentially",
+            "Become unstable immediately"
+          ]
+        },
+        {
+          "id": "sem3_lint_2025_104504_q1_s10",
+          "subNumber": "j",
+          "text": "The ICL8038 IC is widely used for generating",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "PWM pulses only",
+            "RF carrier modulation only",
+            "Square, triangular and sine waves",
+            "Digital clock synchronization only"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sem3_lint_2025_104504_q2",
+      "number": 2,
+      "title": "Q.2 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_lint_2025_104504_q2_s1",
+          "subNumber": "a",
+          "text": "Explain the complete monolithic IC fabrication process including epitaxial growth, masking, etching and diffusion techniques.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_lint_2025_104504_q2_s2",
+          "subNumber": "b",
+          "text": "Discuss briefly operation of comparators, multivibrators and waveform generators using OP-AMPs, and design a Schmitt trigger circuit using V_(sat) = ±12V such that the upper trigger point is 4V and lower trigger point is 2V. Determine suitable resistor values.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_lint_2025_104504_q3",
+      "number": 3,
+      "title": "Q.3 Solve both questions :",
+      "marks": "[10+4=14]",
+      "subQuestions": [
+        {
+          "id": "sem3_lint_2025_104504_q3_s1",
+          "subNumber": "a",
+          "text": "Discuss the construction and fabrication of monolithic resistors, capacitors and FETs in integrated circuits, and determine the sheet resistance and capacitance value for a fabricated IC structure having resistive layer resistivity ρ = 0.02Ωm, thickness 2μm, resistor dimensions 200μm×20μm, dielectric constant ε_(r) = 3.9, oxide thickness 0.1μm, and capacitor plate area 100μm×100μm.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_lint_2025_104504_q3_s2",
+          "subNumber": "b",
+          "text": "Explain the working of DAC and ADC circuits using operational amplifiers including weighted resistor.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_lint_2025_104504_q4",
+      "number": 4,
+      "title": "Q.4 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_lint_2025_104504_q4_s1",
+          "subNumber": "a",
+          "text": "Describe ideal and practical characteristics of an operational amplifier including offset voltage, bias current, slew rate and CMRR, and calculate the closed loop gain and bandwidth of an amplifier having open loop gain 2×10^(5) and unity gain bandwidth of 2 MHz.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_lint_2025_104504_q4_s2",
+          "subNumber": "b",
+          "text": "Explain the internal functional blocks and operating modes of IC 555 timer with suitable diagrams, and design an astable multivibrator using 555 timer to generate a 5 kHz square wave with duty cycle 60%.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_lint_2025_104504_q5",
+      "number": 5,
+      "title": "Q.5 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_lint_2025_104504_q5_s1",
+          "subNumber": "a",
+          "text": "Explain the working principle of inverting and non-inverting amplifiers using OP-AMP with neat circuit diagrams and design an amplifier system that produces output V_(o) = −5V_(1) + 3V_(2) for given input voltages using suitable resistor selection.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_lint_2025_104504_q5_s2",
+          "subNumber": "b",
+          "text": "Describe the working principle and applications of PLL IC 565 and voltage controlled oscillator IC 566, and calculate the lock range and capture range of a PLL system having free running frequency 100 kHz, loop gain K=104, and supply voltage 12V.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_lint_2025_104504_q6",
+      "number": 6,
+      "title": "Q.6 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_lint_2025_104504_q6_s1",
+          "subNumber": "a",
+          "text": "Discuss the operation and limitations of integrator and differentiator circuits using operational amplifiers, and design a practical integrator circuit for a square wave input of amplitude 4V and frequency 2 kHz to obtain a triangular wave output of peak amplitude 5V.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_lint_2025_104504_q6_s2",
+          "subNumber": "b",
+          "text": "Explain the operation of fixed and variable IC voltage regulators including LM78XX, LM79XX and LM317 with protection mechanisms, and design a regulated power supply producing variable output from 5V to 15V using LM317.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_lint_2025_104504_q7",
+      "number": 7,
+      "title": "Q.7 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_lint_2025_104504_q7_s1",
+          "subNumber": "a",
+          "text": "Explain the construction and working of instrumentation amplifiers with emphasis on CMRR improvement and noise rejection, and design a three OP-AMP instrumentation amplifier having overall gain 100 using R_(1) = R_(2) = 10kΩ. Determine the value of gain-setting resistor R_(G).",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_lint_2025_104504_q7_s2",
+          "subNumber": "b",
+          "text": "Discuss the architecture and applications of SMPS and LM380 power amplifier IC with suitable block diagrams, and calculate the efficiency, ripple factor and power dissipation of a switching regulator having input voltage 24V, output voltage 12V, output current 2A, and input power 30W.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_lint_2025_104504_q8",
+      "number": 8,
+      "title": "Q.8 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_lint_2025_104504_q8_s1",
+          "subNumber": "a",
+          "text": "Describe first and second order active filters using operational amplifiers and compare Butterworth and Chebyshev responses, and design a second order low pass Butterworth filter with cut-off frequency 5 kHz, gain 2, and capacitances C_(1) = C_(2) = 0.01μF. Determine the required resistor values.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_lint_2025_104504_q8_s2",
+          "subNumber": "b",
+          "text": "Explain the differential amplifier configuration used in operational amplifiers with proper circuit analysis, and determine the differential gain, common mode gain and CMRR for a transistor differential pair having differential gain A_(d) = 5000 and common mode gain A_(c) = 0.5.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_lint_2025_104504_q9",
+      "number": 9,
+      "title": "Q.9 Write short notes on any two of the following:",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_lint_2025_104504_q9_s1",
+          "subNumber": "a",
+          "text": "Limitations of practical operational amplifiers in high frequency applications and methods for compensation",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_lint_2025_104504_q9_s2",
+          "subNumber": "b",
+          "text": "Comparative analysis of weighted resistor DAC and R-2R ladder DAC in high resolution systems",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_lint_2025_104504_q9_s3",
+          "subNumber": "c",
+          "text": "Design challenges in high precision active filters and instrumentation amplifiers for biomedical applications",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_lint_2025_104504_q9_s4",
+          "subNumber": "d",
+          "text": "Role of PLL and function generator ICs in modern communication and embedded systems",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    }
+  ]
+}

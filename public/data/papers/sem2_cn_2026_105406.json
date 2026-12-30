@@ -1,0 +1,352 @@
+{
+  "id": "sem2_cn_2026_105406",
+  "semester": 2,
+  "subject_code": "cn",
+  "subject_name": "Computer Networks",
+  "year": "2026",
+  "exam_code": "105406",
+  "duration": "03 Hours",
+  "full_marks": "70",
+  "title": "Bihar Engineering University, Patna B.Tech 4th Semester Examination, 2026 COMPUTER NETWORKS Time: 03 Hours Code: 105406 Semester: IV Full Marks: 70",
+  "source": "https://www.beuconnect.in/pyq/cse/4th-sem/computer-networks",
+  "question_count": 9,
+  "total_subquestions": 28,
+  "max_freq": 1,
+  "has_mcq": true,
+  "instructions": [
+    "The marks are indicated in the right-hand margin.",
+    "There are NINE questions in this paper.",
+    "Attempt FIVE questions in all.",
+    "Question No. 1 is compulsory."
+  ],
+  "questions": [
+    {
+      "id": "sem2_cn_2026_105406_q1",
+      "number": 1,
+      "title": "Q.1 Choose the correct option / answer the following (Any seven question only):",
+      "marks": "[2 x 7 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem2_cn_2026_105406_q1_s1",
+          "subNumber": "a",
+          "text": "Which layer of the OSI model is responsible for end-to-end delivery and process-to-process communication?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Network Layer",
+            "Transport Layer",
+            "Data Link Layer",
+            "Session Layer"
+          ]
+        },
+        {
+          "id": "sem2_cn_2026_105406_q1_s2",
+          "subNumber": "b",
+          "text": "Which protocol retransmits only the lost or damaged frames rather than retransmitting all subsequent frames in a window?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Stop-and-Wait ARQ",
+            "Go-Back-N ARQ",
+            "Selective Repeat ARQ",
+            "Pure ALOHA"
+          ]
+        },
+        {
+          "id": "sem2_cn_2026_105406_q1_s3",
+          "subNumber": "c",
+          "text": "Which protocol translates a domain name, such as www.example.com, into its corresponding IP address?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "FTP",
+            "SMTP",
+            "HTTP",
+            "DNS"
+          ]
+        },
+        {
+          "id": "sem2_cn_2026_105406_q1_s4",
+          "subNumber": "d",
+          "text": "A noiseless communication channel has a bandwidth of 4 kHz and uses 4 distinct signal levels. What is its maximum data rate according to the Nyquist formula?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "16 kbps",
+            "8 kbps",
+            "24 kbps",
+            "32 kbps"
+          ]
+        },
+        {
+          "id": "sem2_cn_2026_105406_q1_s5",
+          "subNumber": "e",
+          "text": "Which sequence correctly represents the main steps involved in analog-to-digital conversion?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Encoding → Sampling → Quantization",
+            "Sampling → Quantization → Encoding",
+            "Quantization → Encoding → Sampling",
+            "Sampling → Encoding → Modulation"
+          ]
+        },
+        {
+          "id": "sem2_cn_2026_105406_q1_s6",
+          "subNumber": "f",
+          "text": "Which statement correctly describes Selective Repeat ARQ?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "It retransmits all frames from the lost frame onward",
+            "It does not use acknowledgements",
+            "It retransmits only the specific lost or damaged frames",
+            "It allows transmission only after every frame is acknowledged"
+          ]
+        },
+        {
+          "id": "sem2_cn_2026_105406_q1_s7",
+          "subNumber": "g",
+          "text": "Which statement best describes a link-state routing algorithm?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Each router builds a network topology map and calculates shortest paths",
+            "Each router shares its complete routing table only with its immediate neighbors",
+            "Routers forward packets without maintaining routing information",
+            "Routing decisions are based only on MAC addresses"
+          ]
+        },
+        {
+          "id": "sem2_cn_2026_105406_q1_s8",
+          "subNumber": "h",
+          "text": "Which statement correctly distinguishes TCP from UDP?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "TCP is connectionless, whereas UDP is connection-oriented",
+            "TCP provides reliable, connection-oriented communication, whereas UDP provides connectionless communication without guaranteed delivery",
+            "Both TCP and UDP guarantee delivery of every packet",
+            "UDP always provides lower delay than TCP in every network condition"
+          ]
+        },
+        {
+          "id": "sem2_cn_2026_105406_q1_s9",
+          "subNumber": "i",
+          "text": "In a shared Ethernet network using CSMA/CD, what happens when two stations transmit simultaneously and detect a collision?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Both stations continue transmitting until the frames are complete",
+            "Both stations stop transmitting, send a jam signal, and retry after a random backoff interval",
+            "The station with the lower MAC address continues transmitting",
+            "The switch stores both frames and retransmits them later"
+          ]
+        },
+        {
+          "id": "sem2_cn_2026_105406_q1_s10",
+          "subNumber": "j",
+          "text": "A user can access a website using its IP address but cannot access it using its domain name. Which is the most likely cause?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "The TCP protocol is unable to establish any connection",
+            "The Ethernet interface has stopped transmitting frames",
+            "DNS resolution is failing or returning an incorrect address",
+            "The HTTP protocol cannot use domain names"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sem2_cn_2026_105406_q2",
+      "number": 2,
+      "title": "Q.2 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem2_cn_2026_105406_q2_s1",
+          "subNumber": "a",
+          "text": "Explain the OSI Reference Model and describe the functions of each of its seven layers.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_cn_2026_105406_q2_s2",
+          "subNumber": "b",
+          "text": "Explain star and mesh topologies with suitable diagrams, advantages and disadvantages.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem2_cn_2026_105406_q3",
+      "number": 3,
+      "title": "Q.3 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem2_cn_2026_105406_q3_s1",
+          "subNumber": "a",
+          "text": "Explain the different types of transmission impairments and their effects on signal quality.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_cn_2026_105406_q3_s2",
+          "subNumber": "b",
+          "text": "Explain the different techniques used for Analog-to-Digital conversion with suitable examples.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem2_cn_2026_105406_q4",
+      "number": 4,
+      "title": "Q.4 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem2_cn_2026_105406_q4_s1",
+          "subNumber": "a",
+          "text": "Explain the physical construction, operating principles, categories and applications of coaxial cable.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_cn_2026_105406_q4_s2",
+          "subNumber": "b",
+          "text": "Differentiate between circuit switching and packet switching in terms of connection establishment, resource allocation, delay and applications.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem2_cn_2026_105406_q5",
+      "number": 5,
+      "title": "Q.5 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem2_cn_2026_105406_q5_s1",
+          "subNumber": "a",
+          "text": "Explain the concepts of flow control and error control in the Data Link Layer.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_cn_2026_105406_q5_s2",
+          "subNumber": "b",
+          "text": "Compare FDMA, TDMA and CDMA in terms of resource allocation, synchronization and applications.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem2_cn_2026_105406_q6",
+      "number": 6,
+      "title": "Q.6 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem2_cn_2026_105406_q6_s1",
+          "subNumber": "a",
+          "text": "Explain the IPv4 packet header format and the functions of its fields.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_cn_2026_105406_q6_s2",
+          "subNumber": "b",
+          "text": "Explain the working of the Address Resolution Protocol with a suitable example.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem2_cn_2026_105406_q7",
+      "number": 7,
+      "title": "Q.7 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem2_cn_2026_105406_q7_s1",
+          "subNumber": "a",
+          "text": "Explain the three-way handshake mechanism used by TCP to establish a connection.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_cn_2026_105406_q7_s2",
+          "subNumber": "b",
+          "text": "Explain Quality of Service and describe its major performance parameters.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem2_cn_2026_105406_q8",
+      "number": 8,
+      "title": "Q.8 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem2_cn_2026_105406_q8_s1",
+          "subNumber": "a",
+          "text": "Explain the Domain Name System, its hierarchy and the process of domain name resolution.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_cn_2026_105406_q8_s2",
+          "subNumber": "b",
+          "text": "Explain the working of electronic mail and describe the roles of SMTP and POP.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem2_cn_2026_105406_q9",
+      "number": 9,
+      "title": "Q.9 Write short note on any two of the following:",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem2_cn_2026_105406_q9_s1",
+          "subNumber": "a",
+          "text": "Multiplexing",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_cn_2026_105406_q9_s2",
+          "subNumber": "b",
+          "text": "Stop-and-Wait ARQ",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_cn_2026_105406_q9_s3",
+          "subNumber": "c",
+          "text": "UDP",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_cn_2026_105406_q9_s4",
+          "subNumber": "d",
+          "text": "HTTP",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    }
+  ]
+}

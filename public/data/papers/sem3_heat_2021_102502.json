@@ -1,0 +1,381 @@
+{
+  "id": "sem3_heat_2021_102502",
+  "semester": 3,
+  "subject_code": "heat",
+  "subject_name": "Heat Transfer",
+  "year": "2021",
+  "exam_code": "102502",
+  "duration": "03 Hours",
+  "full_marks": "70",
+  "title": "Bihar Engineering University, Patna B.Tech 5th Semester Exam., 2021 HEAT TRANSFER Time: 03 Hours Code: 102502 Semester: V Full Marks: 70",
+  "source": "https://www.beuconnect.in/pyq/mechanical/5th-sem/heat-transfer",
+  "question_count": 9,
+  "total_subquestions": 32,
+  "max_freq": 1,
+  "has_mcq": true,
+  "instructions": [
+    "The marks are indicated in the right-hand margin.",
+    "There are NINE questions in this paper.",
+    "Attempt FIVE questions in all.",
+    "Question No. 1 is compulsory.",
+    "Students should be allowed to use the heat transfer charts."
+  ],
+  "questions": [
+    {
+      "id": "sem3_heat_2021_102502_q1",
+      "number": 1,
+      "title": "Q.1 Choose the correct answer of the following (any seven) :",
+      "marks": "[2 x 7 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_heat_2021_102502_q1_s1",
+          "subNumber": "a",
+          "text": "Heat transfer takes place according to ____ law of thermodynamics.",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "zeroth",
+            "first",
+            "second",
+            "third"
+          ]
+        },
+        {
+          "id": "sem3_heat_2021_102502_q1_s2",
+          "subNumber": "b",
+          "text": "In M-L-T-θ system (T being time and θ temperature), what is the dimension of thermal conductivity?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "ML^(−1)T^(−1)θ^(−3)",
+            "MLθ^(−1)T^(−3)",
+            "MLT^(−1)θ^(−1)",
+            "MLT^(−2)θ^(−1)"
+          ]
+        },
+        {
+          "id": "sem3_heat_2021_102502_q1_s3",
+          "subNumber": "c",
+          "text": "With an increase in the thickness of insulation around a circular pipe, heat loss to surroundings is due to",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "convection increases while that due to conduction decreases",
+            "convection decreases while that due to conduction increases",
+            "convection and conduction decrease",
+            "convection and conduction increase"
+          ]
+        },
+        {
+          "id": "sem3_heat_2021_102502_q1_s4",
+          "subNumber": "d",
+          "text": "The thermal conductivity of thermal insulation applied to a hollow spherical vessel containing very hot material is 0.5 W/m-K. The convective heat transfer at the outer surface of insulation is 10 W/m^(2)-K. What is the critical radius of the sphere?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "1 m",
+            "2 m",
+            "0 m",
+            "0 m"
+          ]
+        },
+        {
+          "id": "sem3_heat_2021_102502_q1_s5",
+          "subNumber": "e",
+          "text": "The time constant of a thermocouple is the time taken to attain",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "the final temperature to be measured",
+            "50% of the value of initial temperature difference",
+            "63.2% of the value of initial temperature difference",
+            "to reach 100 °C from 0 °C"
+          ]
+        },
+        {
+          "id": "sem3_heat_2021_102502_q1_s6",
+          "subNumber": "f",
+          "text": "A radiation shield should",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "have high transmissivity",
+            "absorb all the radiations",
+            "have high reflective power",
+            "partly absorb and partly transmit the incident radiation"
+          ]
+        },
+        {
+          "id": "sem3_heat_2021_102502_q1_s7",
+          "subNumber": "g",
+          "text": "In a counter flow heat exchange, cold fluid enters at 40 °C and leaves at 60 °C, whereas the hot fluid enters at 160 °C and leaves at 140 °C. The mean temperature difference for this case is",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "20 °C",
+            "80 °C",
+            "100 °C",
+            "indeterminate"
+          ]
+        },
+        {
+          "id": "sem3_heat_2021_102502_q1_s8",
+          "subNumber": "h",
+          "text": "Which of the following numbers represents the ratio of kinematic viscosity to thermal diffusivity?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Grashof number",
+            "Prandtl number",
+            "Mach number",
+            "Nusselt number"
+          ]
+        },
+        {
+          "id": "sem3_heat_2021_102502_q1_s9",
+          "subNumber": "i",
+          "text": "The reciprocity theorem states that",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "F_(12) = F_(21)",
+            "A_(1)F_(12) = A_(2)F_(21)",
+            "A_(1)F_(12) = A_(2)F_(12)",
+            "A_(2)F_(12) = A_(1)F_(21)"
+          ]
+        },
+        {
+          "id": "sem3_heat_2021_102502_q1_s10",
+          "subNumber": "j",
+          "text": "ε-NTU method is particularly useful in thermal design of heat exchangers when",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "the outlet temperatures of the fluid streams are not known as a priori",
+            "the outlet temperature of the fluid streams are known as a priori",
+            "the outlet temperature of the hot fluid stream is known but that of cold fluid stream is not known as a priori",
+            "inlet temperature of the fluid streams are not known as a priori"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sem3_heat_2021_102502_q2",
+      "number": 2,
+      "title": "Q.2",
+      "marks": "[3+4+7=14]",
+      "subQuestions": [
+        {
+          "id": "sem3_heat_2021_102502_q2_s1",
+          "subNumber": "a",
+          "text": "How does the slope of the temperature profile in a wall depend on its thermal conductivity?",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_heat_2021_102502_q2_s2",
+          "subNumber": "b",
+          "text": "What is thermal contact resistance? A wall consists of two layers of insulation pressed against each other. Do you need to be concerned about the thermal contact resistance at the interface in a heat transfer analysis or can we just ignore it? Justify your answer.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_heat_2021_102502_q2_s3",
+          "subNumber": "c",
+          "text": "Consider a large plane wall of thickness L = 0.2 m, thermal conductivity K = 1.2 W/m K, and surface area A = 15 m^(2). The two sides of the wall are maintained at constant temperatures of T_(1) = 120 °C and T_(2) = 50 °C, respectively. Determine (i) the variation of temperature within the wall and the value of temperature x = 0.1 m and (ii) the rate of heat conduction through the wall under steady conditions.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_heat_2021_102502_q3",
+      "number": 3,
+      "title": "Q.3",
+      "marks": "[2+6+6=14]",
+      "subQuestions": [
+        {
+          "id": "sem3_heat_2021_102502_q3_s1",
+          "subNumber": "a",
+          "text": "What is the physical significance of critical radius of insulation?",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_heat_2021_102502_q3_s2",
+          "subNumber": "b",
+          "text": "Show that the critical radius of insulation for a cylindrical body can be represented as r_(cr) = k/h (m).",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_heat_2021_102502_q3_s3",
+          "subNumber": "c",
+          "text": "Consider a 0.8 m high and 1.5 m wide glass window with a thickness of 8 mm and thermal conductivity of K = 0.78 W/m-K. Determine the steady rate of heat transfer through this glass window and the temperature of its inner surface for a day during which the room is maintained at 20 °C while the temperature of the outdoors is −10 °C. Take the heat transfer coefficients on the inner and outer surfaces of the window to be h_(1) = 10 W/m^(2)-K and h_(2) = 40 W/m^(2)-K, which includes the effects of radiation.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_heat_2021_102502_q4",
+      "number": 4,
+      "title": "Q.4",
+      "marks": "[2+4+8=14]",
+      "subQuestions": [
+        {
+          "id": "sem3_heat_2021_102502_q4_s1",
+          "subNumber": "a",
+          "text": "How do fins affect the heat transfer rate?",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_heat_2021_102502_q4_s2",
+          "subNumber": "b",
+          "text": "What is the difference between the fin efficiency and the fin effectiveness?",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_heat_2021_102502_q4_s3",
+          "subNumber": "c",
+          "text": "Derive the expression of 1-D steady fin equation with no heat generation. Also show from the same that the temperature distribution for an infinitely long fin along the axial direction can be represented as\n(T(x) − T_(∞)) / (T_(b) − T_(∞)) = e^(−x√(hp/kAc))",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_heat_2021_102502_q5",
+      "number": 5,
+      "title": "Q.5",
+      "marks": "[4+3+7=14]",
+      "subQuestions": [
+        {
+          "id": "sem3_heat_2021_102502_q5_s1",
+          "subNumber": "a",
+          "text": "What is the physical significance of Biot number (Bi)? Represent diagrammatically the effect of Bi on steady-state temperature distribution in a plane wall with surface convection.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_heat_2021_102502_q5_s2",
+          "subNumber": "b",
+          "text": "What is lumped system analysis? When is it applicable?",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_heat_2021_102502_q5_s3",
+          "subNumber": "c",
+          "text": "The temperature of a gas steam is measured with a thermocouple. The junction may be approximated as a sphere of diameter D = 1 mm, k = 25 W/(m°C), ρ = 8400 kg/m^(3) and c_(p) = 0.4 kJ/(kg °C). The heat transfer coefficient between the junction and the gas steam is h = 560 W/(m^(2) °C). How long will it take for the thermocouple to record 99 percent of the applied temperature difference?",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_heat_2021_102502_q6",
+      "number": 6,
+      "title": "Q.6",
+      "marks": "[2+5+7=14]",
+      "subQuestions": [
+        {
+          "id": "sem3_heat_2021_102502_q6_s1",
+          "subNumber": "a",
+          "text": "What is the physical significance of the Nusselt number?",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_heat_2021_102502_q6_s2",
+          "subNumber": "b",
+          "text": "‘In a liquid to gas heat exchanger the fins are commonly used on the liquid side to enhance the heat transfer.’ Write True or False. Justify with explanation.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_heat_2021_102502_q6_s3",
+          "subNumber": "c",
+          "text": "What is the difference between evaporation and boiling? Draw the boiling curve and identify the different boiling regimes.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_heat_2021_102502_q7",
+      "number": 7,
+      "title": "Q.7",
+      "marks": "[4+10=14]",
+      "subQuestions": [
+        {
+          "id": "sem3_heat_2021_102502_q7_s1",
+          "subNumber": "a",
+          "text": "Physically, what does the Grashof number represent? What is the value for critical Grashof number for flow over a vertical plate?",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_heat_2021_102502_q7_s2",
+          "subNumber": "b",
+          "text": "Atmospheric air at T_(∞) = 250 K and a free-stream velocity u_(∞) = 30 m/s flows across a circular cylinder of diameter D = 2.5 cm. The surface of the cylinder is maintained at a uniform temperature T_(w) = 350 K.\n(i) Calculate the average heat transfer coefficient h_(m).\n(ii) Determine the heat transfer rate Q per 1 m length of the cylinder.\n(iii) Find the average drag coefficient C_(D).\n(iv) Calculate the drag force F acting per 1 m length of the cylinder.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_heat_2021_102502_q8",
+      "number": 8,
+      "title": "Q.8",
+      "marks": "[4+10=14]",
+      "subQuestions": [
+        {
+          "id": "sem3_heat_2021_102502_q8_s1",
+          "subNumber": "a",
+          "text": "Classify heat exchanger according to flow type and construction.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_heat_2021_102502_q8_s2",
+          "subNumber": "b",
+          "text": "A counter flow, concentric tube heat exchanger is used to cool the lubricating oil for a large industrial gas turbine engine. The flow rate of cooling water through the inner tube (D_(i) = 25 mm) is 0.2 kg/s, while the flow rate of oil through the outer annulus (D_(o) = 45 mm) is 0.1 kg/s. The oil and water enter at temperatures of 100 °C and 30 °C, respectively. How long must the tube be made if the outlet temperature of the oil is to be 60 °C?",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_heat_2021_102502_q9",
+      "number": 9,
+      "title": "Q.9",
+      "marks": "[4+4+6=14]",
+      "subQuestions": [
+        {
+          "id": "sem3_heat_2021_102502_q9_s1",
+          "subNumber": "a",
+          "text": "Define a gray body. What is the criterion to call a body gray?",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_heat_2021_102502_q9_s2",
+          "subNumber": "b",
+          "text": "What is the view factor? Write the reciprocity relation for view factor.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_heat_2021_102502_q9_s3",
+          "subNumber": "c",
+          "text": "Consider the 5 m × 5 m × 5 m cubical furnace, whose surfaces closely approximate black surfaces. The base, top and side surfaces of the furnace are maintained at uniform temperatures of 800 K, 1500 K and 500 K respectively. Determine, (i) the net rate of radiation heat transfer between the base and the side surfaces, (ii) the net rate of radiation heat transfer between the base and the top surface and (iii) the net radiation heat transfer from the base surface.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    }
+  ]
+}

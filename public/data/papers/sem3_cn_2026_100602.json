@@ -1,0 +1,352 @@
+{
+  "id": "sem3_cn_2026_100602",
+  "semester": 3,
+  "subject_code": "cn",
+  "subject_name": "Computer Networks",
+  "year": "2026",
+  "exam_code": "100602",
+  "duration": "03 Hours",
+  "full_marks": "70",
+  "title": "Bihar Engineering University, Patna B.Tech 6th Semester Exam., 2026 Computer Networks Time: 03 Hours Code: 100602 Semester: VI Full Marks: 70",
+  "source": "https://www.beuconnect.in/pyq/cse/6th-sem/computer-networks",
+  "question_count": 9,
+  "total_subquestions": 28,
+  "max_freq": 1,
+  "has_mcq": true,
+  "instructions": [
+    "The marks are indicated in the right-hand margin.",
+    "There are NINE questions in this paper.",
+    "Attempt FIVE questions in all.",
+    "Question No. 1 is compulsory."
+  ],
+  "questions": [
+    {
+      "id": "sem3_cn_2026_100602_q1",
+      "number": 1,
+      "title": "Q.1 Choose the correct option / answer the following (Any seven question only):",
+      "marks": "[2 x 7 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_cn_2026_100602_q1_s1",
+          "subNumber": "a",
+          "text": "A fully connected mesh network contains 8 nodes. Every pair of nodes requires a dedicated point-to-point link. How many links are required?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "16",
+            "28",
+            "32",
+            "56"
+          ]
+        },
+        {
+          "id": "sem3_cn_2026_100602_q1_s2",
+          "subNumber": "b",
+          "text": "Wavelength Division Multiplexing is primarily associated with",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Copper cables",
+            "Radio communication only",
+            "Optical fiber communication",
+            "Coaxial cable only"
+          ]
+        },
+        {
+          "id": "sem3_cn_2026_100602_q1_s3",
+          "subNumber": "c",
+          "text": "A communication code has minimum Hamming distance d_(min) = 5. What is the maximum number of errors that can be detected?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "2",
+            "3",
+            "5",
+            "4"
+          ]
+        },
+        {
+          "id": "sem3_cn_2026_100602_q1_s4",
+          "subNumber": "d",
+          "text": "A sender transmits frame 5 but does not receive its acknowledgement within the timeout interval. Assume the frame or its acknowledgement has been lost. What should the sender do?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Retransmit frame 5",
+            "Move directly to frame 6",
+            "Discard all previously transmitted frames",
+            "Restart the entire connection"
+          ]
+        },
+        {
+          "id": "sem3_cn_2026_100602_q1_s5",
+          "subNumber": "e",
+          "text": "Which statement correctly distinguishes IPv6 from IPv4?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "IPv6 uses 32-bit addresses, while IPv4 uses 128-bit addresses",
+            "Both use 32-bit addresses",
+            "IPv6 uses 128-bit addresses, while IPv4 uses 32-bit addresses",
+            "Both use 128-bit addresses"
+          ]
+        },
+        {
+          "id": "sem3_cn_2026_100602_q1_s6",
+          "subNumber": "f",
+          "text": "Host A knows the IP address of Host B, and both hosts are on the same LAN. Host A does not have Host B's MAC address in its ARP cache. What happens first?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Host A broadcasts an ARP request asking for the MAC address corresponding to Host B's IP address.",
+            "Host A unicasts the IP packet directly to Host B.",
+            "Host B broadcasts its MAC address.",
+            "The router assigns a new IP address to Host A."
+          ]
+        },
+        {
+          "id": "sem3_cn_2026_100602_q1_s7",
+          "subNumber": "g",
+          "text": "An application requires reliable, ordered delivery with retransmission of lost data. Which transport protocol is more appropriate?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "UDP",
+            "TCP",
+            "ARP",
+            "DHCP"
+          ]
+        },
+        {
+          "id": "sem3_cn_2026_100602_q1_s8",
+          "subNumber": "h",
+          "text": "A client wants to access www.example.com but does not know its IP address. Which application-layer service is responsible for resolving the domain name?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "FTP",
+            "DNS",
+            "TELNET",
+            "SNMP"
+          ]
+        },
+        {
+          "id": "sem3_cn_2026_100602_q1_s9",
+          "subNumber": "i",
+          "text": "Consider the following TCP exchange:\n(i) Client → Server: SYN\n(ii) Server → Client: SYN + ACK\n(iii) Client → Server: ACK\nWhat is the purpose of this exchange?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "IP fragmentation",
+            "TCP connection termination",
+            "UDP connection establishment",
+            "TCP connection establishment"
+          ]
+        },
+        {
+          "id": "sem3_cn_2026_100602_q1_s10",
+          "subNumber": "j",
+          "text": "A web browser sends a request to a web server and receives a response containing the requested resource. Which communication model is primarily illustrated?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Request-response",
+            "Token passing",
+            "Broadcast",
+            "Error correction"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sem3_cn_2026_100602_q2",
+      "number": 2,
+      "title": "Q.2 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_cn_2026_100602_q2_s1",
+          "subNumber": "a",
+          "text": "Explain the layered architecture of the OSI Reference Model with a neat block diagram. Describe the primary functions, data units and responsibilities of each of the seven layers.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_cn_2026_100602_q2_s2",
+          "subNumber": "b",
+          "text": "Explain Mesh and Star network topologies with suitable diagrams. Compare their advantages and disadvantages.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_cn_2026_100602_q3",
+      "number": 3,
+      "title": "Q.3 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_cn_2026_100602_q3_s1",
+          "subNumber": "a",
+          "text": "Explain unguided transmission media used in computer networks with suitable examples. Discuss their characteristics, advantages and disadvantages.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_cn_2026_100602_q3_s2",
+          "subNumber": "b",
+          "text": "Explain wired LAN and wireless LAN. Compare their characteristics, advantages and limitations.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_cn_2026_100602_q4",
+      "number": 4,
+      "title": "Q.4 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_cn_2026_100602_q4_s1",
+          "subNumber": "a",
+          "text": "Explain Time Division Multiplexing with a suitable diagram. Discuss its working and advantages.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_cn_2026_100602_q4_s2",
+          "subNumber": "b",
+          "text": "Compare Frequency Division Multiplexing, Time Division Multiplexing and Wavelength Division Multiplexing based on signal type, medium, operation and applications.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_cn_2026_100602_q5",
+      "number": 5,
+      "title": "Q.5 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_cn_2026_100602_q5_s1",
+          "subNumber": "a",
+          "text": "Explain the principle of error detection using Cyclic Redundancy Check (CRC). Given a dataword 1101011011 and a generator polynomial G(x) = x^(4) + x + 1, determine the transmitted codeword using binary modulo-2 division. Verify how the receiver detects errors if no bit is altered.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_cn_2026_100602_q5_s2",
+          "subNumber": "b",
+          "text": "Explain the Stop-and-Wait ARQ protocol with a suitable diagram. Discuss its working.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_cn_2026_100602_q6",
+      "number": 6,
+      "title": "Q.6 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_cn_2026_100602_q6_s1",
+          "subNumber": "a",
+          "text": "Describe the IPv4 header format with a suitable diagram. Explain the functions of the TTL, Header Checksum, Flags and Fragmentation Offset fields.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_cn_2026_100602_q6_s2",
+          "subNumber": "b",
+          "text": "Explain the working of ARP in mapping an IP address to a MAC address. Describe the ARP request and ARP reply process with a neat diagram.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_cn_2026_100602_q7",
+      "number": 7,
+      "title": "Q.7 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_cn_2026_100602_q7_s1",
+          "subNumber": "a",
+          "text": "Describe the connection establishment and connection termination mechanisms in TCP with sequence timing diagrams. Explain the role of SYN, ACK and FIN control flags and explain the significance of the TIME_WAIT state during connection teardown.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_cn_2026_100602_q7_s2",
+          "subNumber": "b",
+          "text": "Explain the Leaky Bucket algorithm with a suitable diagram. Discuss its working and applications.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_cn_2026_100602_q8",
+      "number": 8,
+      "title": "Q.8 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_cn_2026_100602_q8_s1",
+          "subNumber": "a",
+          "text": "Explain the hierarchical architecture of the Domain Name Space. Describe the domain name resolution process using recursive and iterative queries with a suitable sequence diagram.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_cn_2026_100602_q8_s2",
+          "subNumber": "b",
+          "text": "Describe the working of File Transfer Protocol with a neat diagram. Describe the control connection and data connection used for file transfer.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_cn_2026_100602_q9",
+      "number": 9,
+      "title": "Q.9 Write short note on any two of the following:",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_cn_2026_100602_q9_s1",
+          "subNumber": "a",
+          "text": "Virtual LAN",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_cn_2026_100602_q9_s2",
+          "subNumber": "b",
+          "text": "Piggybacking",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_cn_2026_100602_q9_s3",
+          "subNumber": "c",
+          "text": "Quality of Service",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_cn_2026_100602_q9_s4",
+          "subNumber": "d",
+          "text": "Bluetooth",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,352 @@
+{
+  "id": "sem2_coa_2026_105401",
+  "semester": 2,
+  "subject_code": "coa",
+  "subject_name": "Computer Organization & Architecture",
+  "year": "2026",
+  "exam_code": "105401",
+  "duration": "03 Hours",
+  "full_marks": "70",
+  "title": "Bihar Engineering University, Patna B.Tech 4th Semester Examination, 2026 COMPUTER ORGANIZATION & ARCHITECTURE Time: 03 Hours Code: 105401 Semester: IV Full Marks: 70",
+  "source": "https://www.beuconnect.in/pyq/cse/4th-sem/computer-organization-architecture",
+  "question_count": 9,
+  "total_subquestions": 28,
+  "max_freq": 1,
+  "has_mcq": true,
+  "instructions": [
+    "The marks are indicated in the right-hand margin.",
+    "There are NINE questions in this paper.",
+    "Attempt FIVE questions in all.",
+    "Question No. 1 is compulsory."
+  ],
+  "questions": [
+    {
+      "id": "sem2_coa_2026_105401_q1",
+      "number": 1,
+      "title": "Q.1 Choose the correct option / answer the following (Any seven question only):",
+      "marks": "[2 x 7 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem2_coa_2026_105401_q1_s1",
+          "subNumber": "a",
+          "text": "Which of the following registers holds the address of the next instruction to be executed?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Instruction Register",
+            "Program Counter",
+            "Memory Data Register",
+            "Accumulator"
+          ]
+        },
+        {
+          "id": "sem2_coa_2026_105401_q1_s2",
+          "subNumber": "b",
+          "text": "Consider the RTL statement R_(1) ← R_(2) + R_(3). Which statement is correct?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "The contents of R_(1) are added to R_(2)",
+            "The contents of R_(2) are transferred to R_(3)",
+            "The sum of R_(2) and R_(3) is stored in R_(1)",
+            "The contents of R_(1) are transferred to memory"
+          ]
+        },
+        {
+          "id": "sem2_coa_2026_105401_q1_s3",
+          "subNumber": "c",
+          "text": "What is the 2's complement representation of -5 using 8 bits?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "00000101",
+            "11111010",
+            "10000101",
+            "11111011"
+          ]
+        },
+        {
+          "id": "sem2_coa_2026_105401_q1_s4",
+          "subNumber": "d",
+          "text": "Using 4-bit unsigned binary numbers, what are the quotients and remainder when 1101_(2) is divided by 0011_(2)?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Quotient = 0100_(2), remainder = 0001_(2)",
+            "Quotient = 0101_(2), remainder = 0000_(2)",
+            "Quotient = 0011_(2), remainder = 0100_(2)",
+            "Quotient = 0100_(2), remainder = 0010_(2)"
+          ]
+        },
+        {
+          "id": "sem2_coa_2026_105401_q1_s5",
+          "subNumber": "e",
+          "text": "Which type of control unit generally uses a control memory containing microinstructions?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Hardwired control unit",
+            "Microprogrammed control unit",
+            "Arithmetic logic unit",
+            "Cache controller"
+          ]
+        },
+        {
+          "id": "sem2_coa_2026_105401_q1_s6",
+          "subNumber": "f",
+          "text": "A memory system has 16 address lines, and each address identifies one byte. What is the maximum memory capacity?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "16 KB",
+            "32 KB",
+            "64 KB",
+            "128 KB"
+          ]
+        },
+        {
+          "id": "sem2_coa_2026_105401_q1_s7",
+          "subNumber": "g",
+          "text": "Which statement best describes Direct Memory Access?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "The CPU transfers every data item between the device and memory",
+            "The I/O device transfers data only through CPU registers",
+            "DMA prevents the CPU from executing any instruction during data transfer",
+            "A DMA controller transfers blocks of data between an I/O device and memory with limited CPU intervention"
+          ]
+        },
+        {
+          "id": "sem2_coa_2026_105401_q1_s8",
+          "subNumber": "h",
+          "text": "A five-stage pipeline has a clock cycle time of 2 ns. Assuming ideal execution with no pipeline hazards, how long does it take to execute 100 instructions?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "100 ns",
+            "200 ns",
+            "208 ns",
+            "500 ns"
+          ]
+        },
+        {
+          "id": "sem2_coa_2026_105401_q1_s9",
+          "subNumber": "i",
+          "text": "Which principle explains why recently accessed data is likely to be accessed again soon?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Spatial locality",
+            "Temporal locality",
+            "Memory interleaving",
+            "Associative mapping"
+          ]
+        },
+        {
+          "id": "sem2_coa_2026_105401_q1_s10",
+          "subNumber": "j",
+          "text": "A computer has a cache access time of 10 ns, a main memory access time of 100 ns and a cache hit ratio of 0.8. Assuming a cache miss requires an additional main memory access, what is the average memory access time?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "30 ns",
+            "20 ns",
+            "18 ns",
+            "28 ns"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sem2_coa_2026_105401_q2",
+      "number": 2,
+      "title": "Q.2 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem2_coa_2026_105401_q2_s1",
+          "subNumber": "a",
+          "text": "Explain the major functional blocks of a computer, including the CPU, memory, input-output subsystems and control unit, with a suitable block diagram.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_coa_2026_105401_q2_s2",
+          "subNumber": "b",
+          "text": "Apply Register Transfer Language to demonstrate the execution of a simple CPU instruction using suitable registers and an example.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem2_coa_2026_105401_q3",
+      "number": 3,
+      "title": "Q.3 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem2_coa_2026_105401_q3_s1",
+          "subNumber": "a",
+          "text": "Explain the different methods used for signed integer representation in digital computers (Signed-Magnitude, 1's Complement, and 2's Complement) with suitable examples. Highlight their respective numerical ranges and compare how they handle the representation of zero.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_coa_2026_105401_q3_s2",
+          "subNumber": "b",
+          "text": "Apply Booth's multiplication algorithm to multiply the signed binary numbers (+5) and (−3). Show the intermediate steps and obtain the final product in binary.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem2_coa_2026_105401_q4",
+      "number": 4,
+      "title": "Q.4 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem2_coa_2026_105401_q4_s1",
+          "subNumber": "a",
+          "text": "Apply the restoring division algorithm to divide (1101)_(2) by (0011)_(2). Show the intermediate steps and determine the quotient and remainder.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_coa_2026_105401_q4_s2",
+          "subNumber": "b",
+          "text": "Compare ripple carry adders and carry look-ahead adders in terms of their working principles, carry propagation and speed.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem2_coa_2026_105401_q5",
+      "number": 5,
+      "title": "Q.5 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem2_coa_2026_105401_q5_s1",
+          "subNumber": "a",
+          "text": "Explain the differences between hardwired and microprogrammed control unit design, with suitable examples",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_coa_2026_105401_q5_s2",
+          "subNumber": "b",
+          "text": "Apply the concepts of a simple hypothetical CPU to demonstrate the execution of an instruction using suitable registers, control signals and Register Transfer Language notation.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem2_coa_2026_105401_q6",
+      "number": 6,
+      "title": "Q.6 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem2_coa_2026_105401_q6_s1",
+          "subNumber": "a",
+          "text": "Compare Program-Controlled I/O, Interrupt-Driven I/O and Direct Memory Access in terms of CPU utilization and transfer mechanisms.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_coa_2026_105401_q6_s2",
+          "subNumber": "b",
+          "text": "Analyse the differences between privileged and non-privileged instructions and explain their role in protecting system resources.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem2_coa_2026_105401_q7",
+      "number": 7,
+      "title": "Q.7 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem2_coa_2026_105401_q7_s1",
+          "subNumber": "a",
+          "text": "Explain the basic concept of instruction pipelining and describe how it improves processor performance.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_coa_2026_105401_q7_s2",
+          "subNumber": "b",
+          "text": "Analyze the role of parallel processors in improving system performance and explain the challenges associated with concurrent memory access and cache coherency.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem2_coa_2026_105401_q8",
+      "number": 8,
+      "title": "Q.8 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem2_coa_2026_105401_q8_s1",
+          "subNumber": "a",
+          "text": "Explain the concept of memory hierarchy and describe the characteristics of different levels of memory in terms of speed, capacity and cost.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_coa_2026_105401_q8_s2",
+          "subNumber": "b",
+          "text": "Explain direct mapping in cache memory. Assume a word-addressable memory with zero-based addressing. A cache has 8 lines, and each block contains 4 words. Determine the cache line and word offset for memory address 37.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem2_coa_2026_105401_q9",
+      "number": 9,
+      "title": "Q.9 Write short note on any two of the following:",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem2_coa_2026_105401_q9_s1",
+          "subNumber": "a",
+          "text": "Semiconductor Memories",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_coa_2026_105401_q9_s2",
+          "subNumber": "b",
+          "text": "USB Interface",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_coa_2026_105401_q9_s3",
+          "subNumber": "c",
+          "text": "Superscalar Processors",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_coa_2026_105401_q9_s4",
+          "subNumber": "d",
+          "text": "Memory Interleaving",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    }
+  ]
+}

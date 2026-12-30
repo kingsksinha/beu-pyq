@@ -1,0 +1,338 @@
+{
+  "id": "sem2_math3_2024_103403",
+  "semester": 2,
+  "subject_code": "math3",
+  "subject_name": "Engineering Mathematics - III",
+  "year": "2024",
+  "exam_code": "103403",
+  "duration": "03 Hours",
+  "full_marks": "70",
+  "title": "Bihar Engineering University, Patna B.Tech 4th Semester Exam., 2024 MATHEMATICS-III (PROBABILITY AND STATISTICS) Time: 03 Hours Code: 103403 Semester: IV Full Marks: 70",
+  "source": "https://www.beuconnect.in/pyq/electrical/4th-sem/mathematics-iii-pde-probability-statistics",
+  "question_count": 9,
+  "total_subquestions": 26,
+  "max_freq": 1,
+  "has_mcq": true,
+  "instructions": [
+    "The marks are indicated in the right-hand margin.",
+    "There are NINE questions in this paper.",
+    "Attempt FIVE questions in all.",
+    "Question No. 1 is compulsory."
+  ],
+  "questions": [
+    {
+      "id": "sem2_math3_2024_103403_q1",
+      "number": 1,
+      "title": "Q.1 Choose the correct answer of the following (any seven question only):",
+      "marks": "[2 x 7 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem2_math3_2024_103403_q1_s1",
+          "subNumber": "a",
+          "text": "In a bulb factory, machines A, B and C manufactures 60%, 30% and 10% bulbs respectively. 1%, 2% and 3% of the bulbs produced respectively by A, B and C are found to be defective. A bulb is picked up at random from the total production and found to be defective. Find the probability that this bulb was produced by the machine A.",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "1/3",
+            "2/5",
+            "1/5",
+            "3/4"
+          ]
+        },
+        {
+          "id": "sem2_math3_2024_103403_q1_s2",
+          "subNumber": "b",
+          "text": "A random variable X has the following probability distribution:\nx | −2 | −1 | 0 | 1 | 2 | 3 |\nP(x) | 0.1 | k | 0.2 | 2k | 0.3 | k |\nThe value of k is:",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "001",
+            "05",
+            "1",
+            "02"
+          ]
+        },
+        {
+          "id": "sem2_math3_2024_103403_q1_s3",
+          "subNumber": "c",
+          "text": "Which of the following is not a measure of Dispersion?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Mean Deviation",
+            "Standard Deviation",
+            "Quartile Deviation",
+            "Average Deviation from mean"
+          ]
+        },
+        {
+          "id": "sem2_math3_2024_103403_q1_s4",
+          "subNumber": "d",
+          "text": "The value of variance of a discrete random variable X is given by:",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "V(X) = E(X^(2)) − {E(X)}^(2)",
+            "V(X) = ∫ x^(2) f(x) dx",
+            "V(X) = P(X = x)",
+            "V(X) = Σ x^(3) P(X = x)"
+          ]
+        },
+        {
+          "id": "sem2_math3_2024_103403_q1_s5",
+          "subNumber": "e",
+          "text": "For a Negative skewed frequency distribution curve, the third central moment:",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "μ_(3) > 0",
+            "μ_(3) < 0",
+            "μ_(3) = 0",
+            "μ_(3) does not exist"
+          ]
+        },
+        {
+          "id": "sem2_math3_2024_103403_q1_s6",
+          "subNumber": "f",
+          "text": "For a symmetrical distribution, the coefficient of Skewness:",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "α_(3) = 1",
+            "α_(3) = 3",
+            "α_(3) = 0",
+            "α_(3) = −1"
+          ]
+        },
+        {
+          "id": "sem2_math3_2024_103403_q1_s7",
+          "subNumber": "g",
+          "text": "If X and Y are two variates, these can be at most:",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "One regression line",
+            "Two regression lines",
+            "Three regression lines",
+            "an infinite number of regression lines"
+          ]
+        },
+        {
+          "id": "sem2_math3_2024_103403_q1_s8",
+          "subNumber": "h",
+          "text": "If X follows a binomial distribution with parameters n=20 and p=0.4, what is the expected value E(X)?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "8",
+            "10",
+            "12",
+            "6"
+          ]
+        },
+        {
+          "id": "sem2_math3_2024_103403_q1_s9",
+          "subNumber": "i",
+          "text": "Probability mass function for a binomial distribution with usual notations is:",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "^(n)C_(k) p^(k−1) q",
+            "^(n)C_(k) p^(k) q",
+            "^(n)C_(k) p^(k) q",
+            "^(n)C_(k) p^(k) q^(n−k)"
+          ]
+        },
+        {
+          "id": "sem2_math3_2024_103403_q1_s10",
+          "subNumber": "j",
+          "text": "The T-test is used to compare:",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "The means of two groups",
+            "The medians of two groups",
+            "The variances of two groups",
+            "The standard deviations of two groups"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sem2_math3_2024_103403_q2",
+      "number": 2,
+      "title": "Q.2 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem2_math3_2024_103403_q2_s1",
+          "subNumber": "a",
+          "text": "Two cards are drawn without replacement from a pack of 52 cards. Find the probability that: (i) both are red (ii) the first is a king and the second is an ace.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_math3_2024_103403_q2_s2",
+          "subNumber": "b",
+          "text": "In a bulb factory, machines A, B and C manufactures 40%, 40% and 20% bulbs respectively. 4%, 2% and 3% of the bulbs produced respectively by A, B and C are found to be defective. A bulb is picked up at random from the total production and found to be defective. Find the probability that this bulb was produced by the machine A.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem2_math3_2024_103403_q3",
+      "number": 3,
+      "title": "Q.3 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem2_math3_2024_103403_q3_s1",
+          "subNumber": "a",
+          "text": "Find the Expectation of number of heads in three tosses of fair coin. Also find (i) Mean (ii) E(X^(2)) (iii) Variance.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_math3_2024_103403_q3_s2",
+          "subNumber": "b",
+          "text": "The diameter X of an electric cable is assumed to be continuous random variable with probability density function is:\nf(x) = 6x(1 − x), 0 ≤ x ≤ 1.\n(i) Check that above is probability density function.\n(ii) Compute P(0.5 ≤ x ≤ 0.75).",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem2_math3_2024_103403_q4",
+      "number": 4,
+      "title": "Q.4 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem2_math3_2024_103403_q4_s1",
+          "subNumber": "a",
+          "text": "In a normal distribution 31% of the items are under 45 and 8% are over 64. Find the mean and variance of the distribution. [Given f(1.4) = 0.42, f(0.5) = 0.19].",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_math3_2024_103403_q4_s2",
+          "subNumber": "b",
+          "text": "The length of telephone conversion is an exponential variate with mean 3 minutes. Find the probability that call (a) end less than 3 min. (b) takes between 3 to 5 min.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem2_math3_2024_103403_q5",
+      "number": 5,
+      "title": "Q.5 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem2_math3_2024_103403_q5_s1",
+          "subNumber": "a",
+          "text": "Find the value of k if f(x, y) = k(1 − x)(1 − y) for 0 < x, y < 1, is to be joint density function.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_math3_2024_103403_q5_s2",
+          "subNumber": "b",
+          "text": "If the joint p.d.f. of (X, Y) is f(x, y) = 6e^(−2x−3y), x ≥ 0, y ≥ 0, find the conditional density of Y given X.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem2_math3_2024_103403_q6",
+      "number": 6,
+      "title": "Q.6 Solve both questions :",
+      "marks": "[4+10=14]",
+      "subQuestions": [
+        {
+          "id": "sem2_math3_2024_103403_q6_s1",
+          "subNumber": "a",
+          "text": "Fit a second degree parabola to the following data:\nx | 0 | 1 | 2 | 3 | 4 |\ny | 1 | 4 | 10 | 17 | 30 |",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_math3_2024_103403_q6_s2",
+          "subNumber": "b",
+          "text": "A manufacturer claims that only 4% of his products supplied by him are defective. A random sample of 600 products contains 36 defectives. Test the claim of the manufacturer at 5% level.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem2_math3_2024_103403_q7",
+      "number": 7,
+      "title": "Q.7",
+      "marks": "[14]",
+      "subQuestions": [
+        {
+          "id": "sem2_math3_2024_103403_q7_s1",
+          "subNumber": "a",
+          "text": "Samples of sizes 10 and 14 were taken from two normal population of S.D. 3.5 and 5.2. The sample means were found to be 20.3 and 18.6. Test whether the means of the population are same at 5% level of significance. (Given, t at 5% level of significance is 2.07).",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem2_math3_2024_103403_q8",
+      "number": 8,
+      "title": "Q.8",
+      "marks": "[14]",
+      "subQuestions": [
+        {
+          "id": "sem2_math3_2024_103403_q8_s1",
+          "subNumber": "a",
+          "text": "The number of yeast cells counted in a haemocytometer is compared to the theoretical value is given below. Does the experimental result support the theory? χ^(2)(6−1=5 d.f. at 5%) = 11.070.\nNo. of Yeast cells in the square | Observed Frequency | Expected Frequency |\n0 | 103 | 106 |\n1 | 143 | 141 |\n2 | 98 | 93 |\n3 | 42 | 41 |\n4 | 8 | 14 |\n5 | 6 | 5 |",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem2_math3_2024_103403_q9",
+      "number": 9,
+      "title": "Q.9 Write short notes on any two of the following:-",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem2_math3_2024_103403_q9_s1",
+          "subNumber": "a",
+          "text": "marginal probability distribution",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_math3_2024_103403_q9_s2",
+          "subNumber": "b",
+          "text": "Z- Test for significance of difference of two means in case of Large samples.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_math3_2024_103403_q9_s3",
+          "subNumber": "c",
+          "text": "Chi-square test for goodness of fit.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_math3_2024_103403_q9_s4",
+          "subNumber": "d",
+          "text": "Large sample test for Difference of standard deviation.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,352 @@
+{
+  "id": "sem3_pp_2026_155612",
+  "semester": 3,
+  "subject_code": "pp",
+  "subject_name": "Python Programming",
+  "year": "2026",
+  "exam_code": "155612",
+  "duration": "03 Hours",
+  "full_marks": "70",
+  "title": "Bihar Engineering University, Patna B.Tech 6th Semester Exam., 2026 Python Programming Time: 03 Hours Code: 155612 Semester: VI Full Marks: 70",
+  "source": "https://www.beuconnect.in/pyq/cse/6th-sem/python-programming",
+  "question_count": 9,
+  "total_subquestions": 28,
+  "max_freq": 1,
+  "has_mcq": true,
+  "instructions": [
+    "The marks are indicated in the right-hand margin.",
+    "There are NINE questions in this paper.",
+    "Attempt FIVE questions in all.",
+    "Question No. 1 is compulsory."
+  ],
+  "questions": [
+    {
+      "id": "sem3_pp_2026_155612_q1",
+      "number": 1,
+      "title": "Q.1 Choose the correct option / answer the following (Any seven question only):",
+      "marks": "[2 x 7 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_pp_2026_155612_q1_s1",
+          "subNumber": "a",
+          "text": "Which of the following statements about indentation in Python is correct?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Indentation is optional and used only for readability",
+            "Indentation determines the scope/block of statements",
+            "Indentation is required only inside functions",
+            "Python uses braces {} instead of indentation"
+          ]
+        },
+        {
+          "id": "sem3_pp_2026_155612_q1_s2",
+          "subNumber": "b",
+          "text": "a = 10\nb = 3\nc = 2\nresult = a + b * c ** 2\nprint(result)\nThe value of result is:",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "676",
+            "28",
+            "22",
+            "32"
+          ]
+        },
+        {
+          "id": "sem3_pp_2026_155612_q1_s3",
+          "subNumber": "c",
+          "text": "Which statement is used to skip the remaining statements of the current iteration of a loop and proceed with the next iteration?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "break",
+            "continue",
+            "pass",
+            "return"
+          ]
+        },
+        {
+          "id": "sem3_pp_2026_155612_q1_s4",
+          "subNumber": "d",
+          "text": "for i in range(1, 6):\nif i == 3:\ncontinue\nprint(i, end=\" \")\nWhat is the output?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "1 2 3 4 5",
+            "1 2 4 5",
+            "1 2 3",
+            "4 5"
+          ]
+        },
+        {
+          "id": "sem3_pp_2026_155612_q1_s5",
+          "subNumber": "e",
+          "text": "Which statement about a Python list is correct?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "A list cannot contain duplicate elements",
+            "A list is immutable",
+            "A list can contain elements of different data types",
+            "A list can contain only numeric values"
+          ]
+        },
+        {
+          "id": "sem3_pp_2026_155612_q1_s6",
+          "subNumber": "f",
+          "text": "L = [10, 20, 30, 40, 50]\nprint(L[1:4])\nThe output is:",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "[10, 20, 30]",
+            "[20, 30, 40]",
+            "[20, 30, 40, 50]",
+            "[10, 20, 30, 40]"
+          ]
+        },
+        {
+          "id": "sem3_pp_2026_155612_q1_s7",
+          "subNumber": "g",
+          "text": "Which statement about a tuple is correct?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Tuples are mutable",
+            "Tuples cannot contain duplicate elements",
+            "Tuples are immutable",
+            "Tuples can contain only numeric values"
+          ]
+        },
+        {
+          "id": "sem3_pp_2026_155612_q1_s8",
+          "subNumber": "h",
+          "text": "Which file mode opens a file for reading binary data?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "r",
+            "w",
+            "rb",
+            "br"
+          ]
+        },
+        {
+          "id": "sem3_pp_2026_155612_q1_s9",
+          "subNumber": "i",
+          "text": "Which OOP concept allows a derived class to acquire properties and methods from a base class?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Polymorphism",
+            "Inheritance",
+            "Compilation",
+            "Iteration"
+          ]
+        },
+        {
+          "id": "sem3_pp_2026_155612_q1_s10",
+          "subNumber": "j",
+          "text": "Which of the following is a suitable application of NumPy?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Creating HTML pages",
+            "Numerical and array-based computations",
+            "Sending emails",
+            "Managing operating-system processes only"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sem3_pp_2026_155612_q2",
+      "number": 2,
+      "title": "Q.2 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_pp_2026_155612_q2_s1",
+          "subNumber": "a",
+          "text": "Describe the arithmetic and relational operators in Python with suitable examples. Write a Python program to demonstrate their use.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_pp_2026_155612_q2_s2",
+          "subNumber": "b",
+          "text": "Explain type conversion in Python. Differentiate between implicit and explicit type conversions with suitable code examples",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_pp_2026_155612_q3",
+      "number": 3,
+      "title": "Q.3 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_pp_2026_155612_q3_s1",
+          "subNumber": "a",
+          "text": "Write a Python program to find the largest of three numbers using appropriate decision control statements.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_pp_2026_155612_q3_s2",
+          "subNumber": "b",
+          "text": "Explain the scope and lifetime of variables in Python with suitable examples.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_pp_2026_155612_q4",
+      "number": 4,
+      "title": "Q.4 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_pp_2026_155612_q4_s1",
+          "subNumber": "a",
+          "text": "Write a Python program using for and while loops to generate a sequence of numbers from 1 to 10. Explain the working of the loops used.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_pp_2026_155612_q4_s2",
+          "subNumber": "b",
+          "text": "Write a Python program to demonstrate commonly used string methods such as upper(), lower(), replace(), split() and join().",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_pp_2026_155612_q5",
+      "number": 5,
+      "title": "Q.5 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_pp_2026_155612_q5_s1",
+          "subNumber": "a",
+          "text": "Write a Python program to perform basic operations on a list such as adding, removing, updating and accessing elements. Explain the operations used.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_pp_2026_155612_q5_s2",
+          "subNumber": "b",
+          "text": "Explain list indexing and slicing in Python with suitable examples. Write a Python program to access and extract specific elements from a list using indexing and slicing.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_pp_2026_155612_q6",
+      "number": 6,
+      "title": "Q.6 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_pp_2026_155612_q6_s1",
+          "subNumber": "a",
+          "text": "Consider the following dictionary:\nstudent = {\"Name\": \"Shyam\", \"Age\": 18, \"Branch\": \"CSE\", \"Marks\": 85}\nWrite Python statements to perform different operations such as accessing values, adding a new key-value pair, modifying a value, deleting an item and displaying all keys and values.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_pp_2026_155612_q6_s2",
+          "subNumber": "b",
+          "text": "Explain the built-in functions and methods available for tuples in Python with suitable examples.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_pp_2026_155612_q7",
+      "number": 7,
+      "title": "Q.7 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_pp_2026_155612_q7_s1",
+          "subNumber": "a",
+          "text": "Write a Python program to create a text file, write data into it and read the contents of the file. Explain the file operations used.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_pp_2026_155612_q7_s2",
+          "subNumber": "b",
+          "text": "Write a Python program to read a text file and count the number of lines, words and characters in the file. Explain the approach used.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_pp_2026_155612_q8",
+      "number": 8,
+      "title": "Q.8 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_pp_2026_155612_q8_s1",
+          "subNumber": "a",
+          "text": "Explain Object-Oriented Design in Python. Discuss how OOP concepts are used in designing Python programs.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_pp_2026_155612_q8_s2",
+          "subNumber": "b",
+          "text": "What is Inheritance? Explain single inheritance in Python with a suitable example.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_pp_2026_155612_q9",
+      "number": 9,
+      "title": "Q.9 Write short note on any two of the following:",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_pp_2026_155612_q9_s1",
+          "subNumber": "a",
+          "text": "Operator Precedence and Associativity",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_pp_2026_155612_q9_s2",
+          "subNumber": "b",
+          "text": "zip() Function in Python",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_pp_2026_155612_q9_s3",
+          "subNumber": "c",
+          "text": "Binary Files in Python",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_pp_2026_155612_q9_s4",
+          "subNumber": "d",
+          "text": "NumPy and Its Applications",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    }
+  ]
+}

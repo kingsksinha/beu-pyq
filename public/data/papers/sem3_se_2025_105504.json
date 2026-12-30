@@ -1,0 +1,338 @@
+{
+  "id": "sem3_se_2025_105504",
+  "semester": 3,
+  "subject_code": "se",
+  "subject_name": "Software Engineering",
+  "year": "2025",
+  "exam_code": "105504",
+  "duration": "03 Hours",
+  "full_marks": "70",
+  "title": "Bihar Engineering University, Patna B.Tech 5th Semester Exam., 2025 Software Engineering Time: 03 Hours Code: 105504 Semester: V Full Marks: 70",
+  "source": "https://www.beuconnect.in/pyq/cse/5th-sem/software-engineering",
+  "question_count": 9,
+  "total_subquestions": 26,
+  "max_freq": 1,
+  "has_mcq": true,
+  "instructions": [
+    "The marks are indicated in the right-hand margin.",
+    "There are NINE questions in this paper.",
+    "Attempt FIVE questions in all.",
+    "Question No. 1 is compulsory."
+  ],
+  "questions": [
+    {
+      "id": "sem3_se_2025_105504_q1",
+      "number": 1,
+      "title": "Q.1 Choose the correct option / answer the following (Any seven question only):",
+      "marks": "[2 x 7 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_se_2025_105504_q1_s1",
+          "subNumber": "a",
+          "text": "Which model is most suitable for high-risk projects?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Spiral Model",
+            "Waterfall Model",
+            "Prototyping",
+            "Incremental Model"
+          ]
+        },
+        {
+          "id": "sem3_se_2025_105504_q1_s2",
+          "subNumber": "b",
+          "text": "Which model is also known as the linear sequential model?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Agile Model",
+            "Spiral Model",
+            "Waterfall Model",
+            "RAD Model"
+          ]
+        },
+        {
+          "id": "sem3_se_2025_105504_q1_s3",
+          "subNumber": "c",
+          "text": "Which of the following is the primary goal of requirement analysis?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Coding the software",
+            "Understanding and documenting user needs and requirements",
+            "Testing the software",
+            "Designing the software architecture"
+          ]
+        },
+        {
+          "id": "sem3_se_2025_105504_q1_s4",
+          "subNumber": "d",
+          "text": "Requirement elicitation techniques include",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Interviews",
+            "Observation",
+            "Questionnaires",
+            "All of these"
+          ]
+        },
+        {
+          "id": "sem3_se_2025_105504_q1_s5",
+          "subNumber": "e",
+          "text": "Cohesion refers to",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Inter-module dependency",
+            "Internal strength of a module",
+            "Testing quality",
+            "User interaction"
+          ]
+        },
+        {
+          "id": "sem3_se_2025_105504_q1_s6",
+          "subNumber": "f",
+          "text": "Which UML diagram represents dynamic behavior?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Sequence diagram",
+            "Class diagram",
+            "Component diagram",
+            "Package diagram"
+          ]
+        },
+        {
+          "id": "sem3_se_2025_105504_q1_s7",
+          "subNumber": "g",
+          "text": "Function Point Analysis is used to measure",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "The number of lines of code in a software project",
+            "The functionality delivered to the user",
+            "The performance of the code",
+            "The user interface complexity"
+          ]
+        },
+        {
+          "id": "sem3_se_2025_105504_q1_s8",
+          "subNumber": "h",
+          "text": "COCOMO is used for",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Testing",
+            "Cost estimation",
+            "Requirement analysis",
+            "Debugging"
+          ]
+        },
+        {
+          "id": "sem3_se_2025_105504_q1_s9",
+          "subNumber": "i",
+          "text": "White-box testing is also called",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Functional testing",
+            "Acceptance testing",
+            "Structural testing",
+            "Black-box testing"
+          ]
+        },
+        {
+          "id": "sem3_se_2025_105504_q1_s10",
+          "subNumber": "j",
+          "text": "Which testing technique uses cause-effect relationships?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Cause-effect graphing",
+            "Mutation testing",
+            "Path testing",
+            "Unit testing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sem3_se_2025_105504_q2",
+      "number": 2,
+      "title": "Q.2 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_se_2025_105504_q2_s1",
+          "subNumber": "a",
+          "text": "Explain the software crisis. Discuss its causes and how Software Engineering addresses the crisis.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_se_2025_105504_q2_s2",
+          "subNumber": "b",
+          "text": "Write down the differences between Prototype Model and Incremental Model with advantages and limitations.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_se_2025_105504_q3",
+      "number": 3,
+      "title": "Q.3 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_se_2025_105504_q3_s1",
+          "subNumber": "a",
+          "text": "Explain requirement validation and requirement management processes.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_se_2025_105504_q3_s2",
+          "subNumber": "b",
+          "text": "Discuss the characteristics of a good Software Requirement Specification and its components.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_se_2025_105504_q4",
+      "number": 4,
+      "title": "Q.4 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_se_2025_105504_q4_s1",
+          "subNumber": "a",
+          "text": "Explain coupling and cohesion with their types and significance in software design.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_se_2025_105504_q4_s2",
+          "subNumber": "b",
+          "text": "What are the goals of good software design? Explain with examples.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_se_2025_105504_q5",
+      "number": 5,
+      "title": "Q.5 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_se_2025_105504_q5_s1",
+          "subNumber": "a",
+          "text": "Compare LOC and Function Point metrics with advantages and disadvantages.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_se_2025_105504_q5_s2",
+          "subNumber": "b",
+          "text": "Explain Halstead's Software Science metrics and their applications. How does it help in assessing software quality?",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_se_2025_105504_q6",
+      "number": 6,
+      "title": "Q.6 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_se_2025_105504_q6_s1",
+          "subNumber": "a",
+          "text": "Explain black-box and white-box testing techniques with examples.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_se_2025_105504_q6_s2",
+          "subNumber": "b",
+          "text": "Discuss Boundary Value Analysis and Equivalence Class Testing.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_se_2025_105504_q7",
+      "number": 7,
+      "title": "Q.7 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_se_2025_105504_q7_s1",
+          "subNumber": "a",
+          "text": "Discuss ISO 9000 quality standards and SEI CMM levels.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_se_2025_105504_q7_s2",
+          "subNumber": "b",
+          "text": "Explain the role of documentation in software maintenance and quality assurance.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_se_2025_105504_q8",
+      "number": 8,
+      "title": "Q.8 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_se_2025_105504_q8_s1",
+          "subNumber": "a",
+          "text": "Write down the differences between Functional and Non-functional requirements with suitable examples.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_se_2025_105504_q8_s2",
+          "subNumber": "b",
+          "text": "Discuss Brooks “No Silver Bullet” concept and explain why software productivity remains challenging.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_se_2025_105504_q9",
+      "number": 9,
+      "title": "Q.9 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_se_2025_105504_q9_s1",
+          "subNumber": "a",
+          "text": "Explain Spiral Model with diagram and discuss how risk management is incorporated in each cycle.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_se_2025_105504_q9_s2",
+          "subNumber": "b",
+          "text": "Define the COCOMO model. Also, explain the types of COCOMO model and their benefits.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    }
+  ]
+}

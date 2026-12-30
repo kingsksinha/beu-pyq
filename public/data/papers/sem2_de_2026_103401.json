@@ -1,0 +1,352 @@
+{
+  "id": "sem2_de_2026_103401",
+  "semester": 2,
+  "subject_code": "de",
+  "subject_name": "Digital Electronics",
+  "year": "2026",
+  "exam_code": "103401",
+  "duration": "03 Hours",
+  "full_marks": "70",
+  "title": "Bihar Engineering University, Patna B.Tech 4th Semester Exam., 2026 DIGITAL ELECTRONICS Time: 03 Hours Code: 103401 Semester: IV Full Marks: 70",
+  "source": "https://www.beuconnect.in/pyq/electrical/4th-sem/digital-electronics",
+  "question_count": 9,
+  "total_subquestions": 28,
+  "max_freq": 1,
+  "has_mcq": true,
+  "instructions": [
+    "The marks are indicated in the right-hand margin.",
+    "There are NINE questions in this paper.",
+    "Attempt FIVE questions in all.",
+    "Question No. 1 is compulsory."
+  ],
+  "questions": [
+    {
+      "id": "sem2_de_2026_103401_q1",
+      "number": 1,
+      "title": "Q.1 Choose the correct option / answer the following (Any seven question only):",
+      "marks": "[2 x 7 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem2_de_2026_103401_q1_s1",
+          "subNumber": "a",
+          "text": "Simplify F(A, B, C, D) = Σm(0,2,8,10)",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "B'D'",
+            "A'C'",
+            "BD",
+            "B'D"
+          ]
+        },
+        {
+          "id": "sem2_de_2026_103401_q1_s2",
+          "subNumber": "b",
+          "text": "How many 4:1 multiplexers are needed to build a 16:1 multiplexer?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "3",
+            "5",
+            "4",
+            "8"
+          ]
+        },
+        {
+          "id": "sem2_de_2026_103401_q1_s3",
+          "subNumber": "c",
+          "text": "The minimum number of flip-flops required for a mod-12 counter is",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "3",
+            "5",
+            "4",
+            "12"
+          ]
+        },
+        {
+          "id": "sem2_de_2026_103401_q1_s4",
+          "subNumber": "d",
+          "text": "Which pair of gates is called universal gates?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "AND, OR",
+            "NAND, NOR",
+            "NOT, AND",
+            "XOR, XNOR"
+          ]
+        },
+        {
+          "id": "sem2_de_2026_103401_q1_s5",
+          "subNumber": "e",
+          "text": "A T flip-flop can be obtained from a JK flip-flop by connecting",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "J = K = T",
+            "J = T, K = T'",
+            "J = 0, K = T",
+            "J = T, K = 0"
+          ]
+        },
+        {
+          "id": "sem2_de_2026_103401_q1_s6",
+          "subNumber": "f",
+          "text": "The main property of Gray code is that",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "it is a weighted code",
+            "successive numbers differ in only one bit",
+            "it is self-complementing",
+            "it uses 4 bits only for decimal digits"
+          ]
+        },
+        {
+          "id": "sem2_de_2026_103401_q1_s7",
+          "subNumber": "g",
+          "text": "The fastest type of ADC is",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "dual slope",
+            "counting",
+            "successive approximation",
+            "parallel (flash)"
+          ]
+        },
+        {
+          "id": "sem2_de_2026_103401_q1_s8",
+          "subNumber": "h",
+          "text": "An 8-bit successive approximation ADC uses a 1 MHz clock. The conversion time is:",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "1 μs",
+            "255 μs",
+            "8 μs",
+            "256 μs"
+          ]
+        },
+        {
+          "id": "sem2_de_2026_103401_q1_s9",
+          "subNumber": "i",
+          "text": "CMOS has very low static power dissipation because",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "it operates at a low voltage only",
+            "it uses no transistors",
+            "in steady state, only one of the complementary transistors conducts",
+            "it has high fan-out"
+          ]
+        },
+        {
+          "id": "sem2_de_2026_103401_q1_s10",
+          "subNumber": "j",
+          "text": "EPROM is erased using",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "electrical pulses",
+            "ultraviolet light",
+            "magnetic field",
+            "heat"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sem2_de_2026_103401_q2",
+      "number": 2,
+      "title": "Q.2 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem2_de_2026_103401_q2_s1",
+          "subNumber": "a",
+          "text": "Minimise F(A, B, C, D) = Σm(0,1,2,5,6,7,8,9,10,14) using a K-map. Give the minimal SOP and draw the NAND-only implementation.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_de_2026_103401_q2_s2",
+          "subNumber": "b",
+          "text": "Design a synchronous 3-bit counter with sequence 0 → 2 → 3 → 6 → 5 → 0 using T flip-flops. Handle the unused states so that the counter is self-starting.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem2_de_2026_103401_q3",
+      "number": 3,
+      "title": "Q.3 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem2_de_2026_103401_q3_s1",
+          "subNumber": "a",
+          "text": "Use the Quine-Mc Cluskey method to minimise F(A, B, C, D) = Σm(0,1,2,5,6,7,8,9,10,14).",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_de_2026_103401_q3_s2",
+          "subNumber": "b",
+          "text": "Classify semiconductor memories. Define volatile, non-volatile, random access, sequential access, access time and cycle time.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem2_de_2026_103401_q4",
+      "number": 4,
+      "title": "Q.4 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem2_de_2026_103401_q4_s1",
+          "subNumber": "a",
+          "text": "A 7-bit Hamming code is received as 1011011 (even parity, positions numbered from the left). Locate and correct the error and write the original 4-bit data word.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_de_2026_103401_q4_s2",
+          "subNumber": "b",
+          "text": "Explain the dual slope ADC and show that its output is independent of the clock frequency and the integrator components.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem2_de_2026_103401_q5",
+      "number": 5,
+      "title": "Q.5 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem2_de_2026_103401_q5_s1",
+          "subNumber": "a",
+          "text": "Explain why NAND and NOR are called universal gates. Show how each can realise AND, OR and NOT operations",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_de_2026_103401_q5_s2",
+          "subNumber": "b",
+          "text": "Implement the following using a PAL: F1 = AB + A'C, F2 = A'B' + BC. Show the fuse map and diagram.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem2_de_2026_103401_q6",
+      "number": 6,
+      "title": "Q.6 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem2_de_2026_103401_q6_s1",
+          "subNumber": "a",
+          "text": "Explain the content addressable memory. Analyse how it differs from RAM in search operations and where it is used.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_de_2026_103401_q6_s2",
+          "subNumber": "b",
+          "text": "Perform 45 − 29 and 29 − 45 in 8-bit binary using (i) 1's complement and (ii) 2's complement arithmetic. Comment on how overflow is detected.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem2_de_2026_103401_q7",
+      "number": 7,
+      "title": "Q.7 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem2_de_2026_103401_q7_s1",
+          "subNumber": "a",
+          "text": "Implement F(A, B, C) = Σm(1,2,4,7) using (i) an 8:1 MUX and (ii) a 4:1 MUX. Draw both circuits.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_de_2026_103401_q7_s2",
+          "subNumber": "b",
+          "text": "Define resolution, accuracy, linearity, settling time, offset error and monotonicity of a D/A converter.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem2_de_2026_103401_q8",
+      "number": 8,
+      "title": "Q.8 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem2_de_2026_103401_q8_s1",
+          "subNumber": "a",
+          "text": "Describe the working of a standard TTL NAND gate with a totem-pole output. Explain how the Schottky diode and transistor improve its speed.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_de_2026_103401_q8_s2",
+          "subNumber": "b",
+          "text": "Analyse the race-around condition in a level-triggered J-K flip-flop and explain how master-slave and edge-triggering solve it.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem2_de_2026_103401_q9",
+      "number": 9,
+      "title": "Q.9 Write short note on any two of the following:",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem2_de_2026_103401_q9_s1",
+          "subNumber": "a",
+          "text": "Implement a full adder using two half adders and an OR gate",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_de_2026_103401_q9_s2",
+          "subNumber": "b",
+          "text": "shift registers",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_de_2026_103401_q9_s3",
+          "subNumber": "c",
+          "text": "Convert JK flip-flop into D flip-flop using the excitation table",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_de_2026_103401_q9_s4",
+          "subNumber": "d",
+          "text": "Justify the need for a sample-and-hold circuit before an ADC",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    }
+  ]
+}

@@ -19,6 +19,7 @@ export interface Question {
 }
 
 export interface PaperDetail {
+  source?: string;
   id: string;
   semester: number;
   subject_code: string;

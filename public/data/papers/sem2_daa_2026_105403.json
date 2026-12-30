@@ -1,0 +1,352 @@
+{
+  "id": "sem2_daa_2026_105403",
+  "semester": 2,
+  "subject_code": "daa",
+  "subject_name": "Design and Analysis of Algorithms",
+  "year": "2026",
+  "exam_code": "105403",
+  "duration": "03 Hours",
+  "full_marks": "70",
+  "title": "Bihar Engineering University, Patna B.Tech 4th Semester Examination, 2026 DESIGN AND ANALYSIS OF ALGORITHMS Time: 03 Hours Code: 105403 Semester: IV Full Marks: 70",
+  "source": "https://www.beuconnect.in/pyq/cse/4th-sem/design-and-analysis-of-algorithms",
+  "question_count": 9,
+  "total_subquestions": 28,
+  "max_freq": 1,
+  "has_mcq": true,
+  "instructions": [
+    "The marks are indicated in the right-hand margin.",
+    "There are NINE questions in this paper.",
+    "Attempt FIVE questions in all.",
+    "Question No. 1 is compulsory."
+  ],
+  "questions": [
+    {
+      "id": "sem2_daa_2026_105403_q1",
+      "number": 1,
+      "title": "Q.1 Choose the correct option for the following questions (Answer any seven):",
+      "marks": "[2 x 7 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem2_daa_2026_105403_q1_s1",
+          "subNumber": "a",
+          "text": "Which of the following represents the tightest asymptotic bound for f(n) = 3n^(2) + 7n + 10?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "O(n)",
+            "Ω(n^(3))",
+            "Θ(n^(2))",
+            "Θ(nlogn)"
+          ]
+        },
+        {
+          "id": "sem2_daa_2026_105403_q1_s2",
+          "subNumber": "b",
+          "text": "An algorithm uses O(n) auxiliary space to reduce its running time from O(n^(2)) to O(nlogn). This illustrates",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Time-space trade-off",
+            "NP-completeness",
+            "Randomization",
+            "None of these"
+          ]
+        },
+        {
+          "id": "sem2_daa_2026_105403_q1_s3",
+          "subNumber": "c",
+          "text": "Which sorting algorithm guarantees O(nlogn) time in the worst case among the following?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Quick sort",
+            "Merge sort",
+            "Bubble sort",
+            "Insertion sort"
+          ]
+        },
+        {
+          "id": "sem2_daa_2026_105403_q1_s4",
+          "subNumber": "d",
+          "text": "In standard fractional knapsack problem, items are selected according to",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Increasing value-to-weight ratio",
+            "Decreasing item value only",
+            "Decreasing value-to-weight ratio",
+            "Increasing item weight only"
+          ]
+        },
+        {
+          "id": "sem2_daa_2026_105403_q1_s5",
+          "subNumber": "e",
+          "text": "Which graph traversal algorithm uses queue to explore vertices level by level?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "DFS",
+            "BFS",
+            "Dijkstra's algorithm",
+            "Topological sorting"
+          ]
+        },
+        {
+          "id": "sem2_daa_2026_105403_q1_s6",
+          "subNumber": "f",
+          "text": "The Floyd–Warshall algorithm computes",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "A minimum spanning tree",
+            "A single-source shortest path only",
+            "All-pairs shortest paths",
+            "A maximum flow only"
+          ]
+        },
+        {
+          "id": "sem2_daa_2026_105403_q1_s7",
+          "subNumber": "g",
+          "text": "Which algorithm is commonly used to construct a minimum spanning tree by repeatedly selecting the minimum-weight edge that does not form a cycle?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Dijkstra's algorithm",
+            "Bellman–Ford algorithm",
+            "Kruskal's algorithm",
+            "Floyd–Warshall algorithm"
+          ]
+        },
+        {
+          "id": "sem2_daa_2026_105403_q1_s8",
+          "subNumber": "h",
+          "text": "A directed acyclic graph admits",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "A negative cycle by definition",
+            "A topological ordering",
+            "Exactly one spanning tree in every case",
+            "No valid vertex ordering"
+          ]
+        },
+        {
+          "id": "sem2_daa_2026_105403_q1_s9",
+          "subNumber": "i",
+          "text": "Which complexity class contains decision problems solvable by a deterministic algorithm in polynomial time?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "NP",
+            "NP-hard",
+            "P",
+            "None of these"
+          ]
+        },
+        {
+          "id": "sem2_daa_2026_105403_q1_s10",
+          "subNumber": "j",
+          "text": "Which statement correctly describes an NP-complete problem?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "It belongs to P and cannot belong to NP",
+            "It belongs to NP and is NP-hard",
+            "It must have an exponential-time solution only",
+            "It cannot be reduced to another problem"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sem2_daa_2026_105403_q2",
+      "number": 2,
+      "title": "Q.2 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem2_daa_2026_105403_q2_s1",
+          "subNumber": "a",
+          "text": "Solve the recurrence relation T(n)=2T(n/2) +n, with T (1)=1, using the recursion-tree method. Calculate the contribution at each level and obtain the final asymptotic complexity.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_daa_2026_105403_q2_s2",
+          "subNumber": "b",
+          "text": "Explain Big O, Big Theta and Big Omega notations in the context of asymptotic analysis. Give graphical representations with examples.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem2_daa_2026_105403_q3",
+      "number": 3,
+      "title": "Q.3 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem2_daa_2026_105403_q3_s1",
+          "subNumber": "a",
+          "text": "Compare Merge Sort and Quick Sort in terms of best-case, average-case, worst-case time complexity, auxiliary space and stability. Recommend a suitable algorithm for sorting a very large dataset that does not fit entirely in main memory.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_daa_2026_105403_q3_s2",
+          "subNumber": "b",
+          "text": "Consider the array [12, 7, 25, 15, 28, 33, 18]. Construct a max-heap using bottom-up heap construction. Show the resulting heap and explain how heap sort uses the heap data structure.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem2_daa_2026_105403_q4",
+      "number": 4,
+      "title": "Q.4 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem2_daa_2026_105403_q4_s1",
+          "subNumber": "a",
+          "text": "A knapsack has capacity 50. Three items have weights and values (10,60), (20,100) and (30,120). Determine the maximum value for the fractional knapsack problem using a greedy strategy. Show the value-to-weight ratios and the fraction selected for each item.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_daa_2026_105403_q4_s2",
+          "subNumber": "b",
+          "text": "Five jobs have deadlines and profits as follows:\nJob | Deadline | Profit |\nJ1 | 2 | 100 |\nJ2 | 1 | 19 |\nJ3 | 2 | 27 |\nJ4 | 1 | 25 |\nJ5 | 3 | 15 |\nEach job requires one unit of time. Apply the greedy job-sequencing algorithm to maximize total profit and show the resulting schedule.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem2_daa_2026_105403_q5",
+      "number": 5,
+      "title": "Q.5 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem2_daa_2026_105403_q5_s1",
+          "subNumber": "a",
+          "text": "Given two sequences X= ABCBDAB and Y= BDCABA, determine the length of their longest common subsequence using dynamic programming. Show the recurrence relation and the relevant table entries.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_daa_2026_105403_q5_s2",
+          "subNumber": "b",
+          "text": "A logistics company must divide a collection of objects into containers subject to capacity restrictions. Discuss the bin-packing problem, explain why a simple greedy strategy may fail to achieve the optimal solution and identify a suitable heuristic.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem2_daa_2026_105403_q6",
+      "number": 6,
+      "title": "Q.6 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem2_daa_2026_105403_q6_s1",
+          "subNumber": "a",
+          "text": "Consider the undirected graph with vertices A,B,C,D,E and edges AB, AC, BD, BE, CD and DE. Starting from A, perform BFS and DFS. State the traversal order.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_daa_2026_105403_q6_s2",
+          "subNumber": "b",
+          "text": "A directed weighted graph contains edges {S→A=4, S→B=5, A→B=−2, A→C=6 and B→C=3}. Determine the shortest distances from S using Bellman–Ford and discuss why Dijkstra's algorithm is not generally guaranteed to work correctly with negative edge weights.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem2_daa_2026_105403_q7",
+      "number": 7,
+      "title": "Q.7 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem2_daa_2026_105403_q7_s1",
+          "subNumber": "a",
+          "text": "Compare NP-hard and NP-complete problems with appropriate examples. Explain why an NP-hard problem need not itself belong to NP.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_daa_2026_105403_q7_s2",
+          "subNumber": "b",
+          "text": "The decision version of the travelling salesman problem asks whether a tour of cost at most K exists. Describe a polynomial-time verification procedure for a proposed tour and discuss the problem's relationship to NP-completeness.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem2_daa_2026_105403_q8",
+      "number": 8,
+      "title": "Q.8 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem2_daa_2026_105403_q8_s1",
+          "subNumber": "a",
+          "text": "Consider a matrix multiplication chain F1F2F3F4F5, where matrices F1, F2, F3, F4 and F5 are of dimensions 2x25, 25x3, 3x16, 16x1 and 1x1000 respectively. Find the optimal parenthesizing and total number of scalar multiplications.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_daa_2026_105403_q8_s2",
+          "subNumber": "b",
+          "text": "Write the pseudocode for Kruskal's algorithm and derive the complexity of the algorithm.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem2_daa_2026_105403_q9",
+      "number": 9,
+      "title": "Q.9 Write Short notes on any two of the following:",
+      "marks": "[2 x 7 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem2_daa_2026_105403_q9_s1",
+          "subNumber": "a",
+          "text": "Binary Search",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_daa_2026_105403_q9_s2",
+          "subNumber": "b",
+          "text": "Topological Sorting",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_daa_2026_105403_q9_s3",
+          "subNumber": "c",
+          "text": "Floyd-Warshall's Algorithm",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_daa_2026_105403_q9_s4",
+          "subNumber": "d",
+          "text": "Approximation Algorithm",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    }
+  ]
+}

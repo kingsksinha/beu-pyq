@@ -1,0 +1,352 @@
+{
+  "id": "sem4_data-science_2025_105701",
+  "semester": 4,
+  "subject_code": "data-science",
+  "subject_name": "Data Science",
+  "year": "2025",
+  "exam_code": "105701",
+  "duration": "03 Hours",
+  "full_marks": "70",
+  "title": "Bihar Engineering University, Patna B.Tech 7th Semester Exam., 2025 Data Science Time: 03 Hours Code: 105701 Semester: VII Full Marks: 70",
+  "source": "https://www.beuconnect.in/pyq/cse/7th-sem/data-science",
+  "question_count": 9,
+  "total_subquestions": 28,
+  "max_freq": 1,
+  "has_mcq": true,
+  "instructions": [
+    "The marks are indicated in the right-hand margin.",
+    "There are NINE questions in this paper.",
+    "Attempt FIVE questions in all.",
+    "Question No. 1 is compulsory."
+  ],
+  "questions": [
+    {
+      "id": "sem4_data-science_2025_105701_q1",
+      "number": 1,
+      "title": "Q.1 Choose the correct option / answer the following (Any seven question only):",
+      "marks": "[2 x 7 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem4_data-science_2025_105701_q1_s1",
+          "subNumber": "a",
+          "text": "A vector is",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "A single value",
+            "A graph",
+            "A list of numbers",
+            "A file type"
+          ]
+        },
+        {
+          "id": "sem4_data-science_2025_105701_q1_s2",
+          "subNumber": "b",
+          "text": "Big Data is characterized by",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Only small datasets",
+            "Very low speed",
+            "Manual processing",
+            "Large volume, velocity, variety"
+          ]
+        },
+        {
+          "id": "sem4_data-science_2025_105701_q1_s3",
+          "subNumber": "c",
+          "text": "NumPy is mainly used for",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Web development",
+            "Audio editing",
+            "Numerical computing",
+            "Drawing pictures"
+          ]
+        },
+        {
+          "id": "sem4_data-science_2025_105701_q1_s4",
+          "subNumber": "d",
+          "text": "Bayes Theorem is related to",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Probability",
+            "Algebra",
+            "Cooking",
+            "All of the above"
+          ]
+        },
+        {
+          "id": "sem4_data-science_2025_105701_q1_s5",
+          "subNumber": "e",
+          "text": "KNN stands for",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "k- Nearest Neighbors",
+            "None of the above",
+            "Known New Numbers",
+            "Key Neural Network"
+          ]
+        },
+        {
+          "id": "sem4_data-science_2025_105701_q1_s6",
+          "subNumber": "f",
+          "text": "Correlation measures",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Difference between two files",
+            "The mass of an object",
+            "Relationship between variables",
+            "The number of rows"
+          ]
+        },
+        {
+          "id": "sem4_data-science_2025_105701_q1_s7",
+          "subNumber": "g",
+          "text": "Object recognition is commonly used in",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Self-driving cars",
+            "Food delivery",
+            "Gardening",
+            "Sewing machines"
+          ]
+        },
+        {
+          "id": "sem4_data-science_2025_105701_q1_s8",
+          "subNumber": "h",
+          "text": "Which is a type of supervised learning?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Clustering",
+            "Reinforcement feedback",
+            "Classification",
+            "Random guessing"
+          ]
+        },
+        {
+          "id": "sem4_data-science_2025_105701_q1_s9",
+          "subNumber": "i",
+          "text": "Which of the following is a classification algorithm?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Linear Regression",
+            "K-Means",
+            "Naïve Bayes",
+            "PCA"
+          ]
+        },
+        {
+          "id": "sem4_data-science_2025_105701_q1_s10",
+          "subNumber": "j",
+          "text": "Object recognition is related to",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Identifying objects in images",
+            "Writing poems",
+            "Drawing charts",
+            "Compressing files"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sem4_data-science_2025_105701_q2",
+      "number": 2,
+      "title": "Q.2 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem4_data-science_2025_105701_q2_s1",
+          "subNumber": "a",
+          "text": "Describe the concept of Data Science, its importance, and real-world applications.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem4_data-science_2025_105701_q2_s2",
+          "subNumber": "b",
+          "text": "Explain in detail the characteristics of Big Data and challenges in handling it.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem4_data-science_2025_105701_q3",
+      "number": 3,
+      "title": "Q.3 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem4_data-science_2025_105701_q3_s1",
+          "subNumber": "a",
+          "text": "Discuss the full pipeline of data munging, manipulation, rescaling, and dimensionality reduction.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem4_data-science_2025_105701_q3_s2",
+          "subNumber": "b",
+          "text": "Explain Python toolkits for Data Science such as NumPy, Matplotlib, and NLTK with examples.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem4_data-science_2025_105701_q4",
+      "number": 4,
+      "title": "Q.4 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem4_data-science_2025_105701_q4_s1",
+          "subNumber": "a",
+          "text": "Explain vectors and matrices with examples. How are they used in Data Science?",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem4_data-science_2025_105701_q4_s2",
+          "subNumber": "b",
+          "text": "Discuss probability concepts: independence, conditional probability, random variables, and distribution.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem4_data-science_2025_105701_q5",
+      "number": 5,
+      "title": "Q.5 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem4_data-science_2025_105701_q5_s1",
+          "subNumber": "a",
+          "text": "Explain linear regression in detail, including assumptions, cost function, and regularization methods.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem4_data-science_2025_105701_q5_s2",
+          "subNumber": "b",
+          "text": "Describe the different types of machine learning with real-world examples.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem4_data-science_2025_105701_q6",
+      "number": 6,
+      "title": "Q.6 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem4_data-science_2025_105701_q6_s1",
+          "subNumber": "a",
+          "text": "Compare classification and regression with suitable examples.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem4_data-science_2025_105701_q6_s2",
+          "subNumber": "b",
+          "text": "Discuss any two classification algorithms (e.g., Naive Bayes, KNN, SVM) in detail.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem4_data-science_2025_105701_q7",
+      "number": 7,
+      "title": "Q.7 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem4_data-science_2025_105701_q7_s1",
+          "subNumber": "a",
+          "text": "Explain stock market prediction with ML, covering regression, time series, and neural network.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem4_data-science_2025_105701_q7_s2",
+          "subNumber": "b",
+          "text": "Discuss in detail the role of data science in weather forecasting, including data sources and models used.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem4_data-science_2025_105701_q8",
+      "number": 8,
+      "title": "Q.8 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem4_data-science_2025_105701_q8_s1",
+          "subNumber": "a",
+          "text": "What is the difference between data analysis and reporting, and why is this distinction important in data-driven decision making?",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem4_data-science_2025_105701_q8_s2",
+          "subNumber": "b",
+          "text": "What is data visualization, and what are the purposes and differences of bar charts, line charts, and scatterplots?",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem4_data-science_2025_105701_q9",
+      "number": 9,
+      "title": "Q.9 Write short note on any two of the following:",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem4_data-science_2025_105701_q9_s1",
+          "subNumber": "a",
+          "text": "Real-Time Sentiment Analysis",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem4_data-science_2025_105701_q9_s2",
+          "subNumber": "b",
+          "text": "Variety, Velocity, and Veracity in Big Data",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem4_data-science_2025_105701_q9_s3",
+          "subNumber": "c",
+          "text": "Reinforcement Learning",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem4_data-science_2025_105701_q9_s4",
+          "subNumber": "d",
+          "text": "Object Recognition Systems",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    }
+  ]
+}

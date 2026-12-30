@@ -1,0 +1,352 @@
+{
+  "id": "sem4_deep-learning_2025_155701",
+  "semester": 4,
+  "subject_code": "deep-learning",
+  "subject_name": "Deep Learning",
+  "year": "2025",
+  "exam_code": "155701",
+  "duration": "03 Hours",
+  "full_marks": "70",
+  "title": "Bihar Engineering University, Patna B.Tech 7th Semester Exam., 2025 DEEP LEARNING Time: 03 Hours Code: 155701 Semester: VII Full Marks: 70",
+  "source": "https://www.beuconnect.in/pyq/cse/7th-sem/deep-learning",
+  "question_count": 9,
+  "total_subquestions": 28,
+  "max_freq": 1,
+  "has_mcq": true,
+  "instructions": [
+    "The marks are indicated in the right-hand margin.",
+    "There are NINE questions in this paper.",
+    "Attempt FIVE questions in all.",
+    "Question No. 1 is compulsory."
+  ],
+  "questions": [
+    {
+      "id": "sem4_deep-learning_2025_155701_q1",
+      "number": 1,
+      "title": "Q.1 Choose the correct option / answer the following (Any seven question only):",
+      "marks": "[2 x 7 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem4_deep-learning_2025_155701_q1_s1",
+          "subNumber": "a",
+          "text": "Part of a biological neuron that receives signals from other neurons is called",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Axon",
+            "Dendrite",
+            "Soma",
+            "Synapse"
+          ]
+        },
+        {
+          "id": "sem4_deep-learning_2025_155701_q1_s2",
+          "subNumber": "b",
+          "text": "In MLP training, which algorithm computes gradients layer by layer?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Forward propagation",
+            "Back-propagation",
+            "Hebbian learning",
+            "K-means clustering"
+          ]
+        },
+        {
+          "id": "sem4_deep-learning_2025_155701_q1_s3",
+          "subNumber": "c",
+          "text": "____________ helps back-propagation avoid overfitting?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Increasing learning rate",
+            "Early stopping and regularization",
+            "Large momentum only",
+            "Removing hidden layers"
+          ]
+        },
+        {
+          "id": "sem4_deep-learning_2025_155701_q1_s4",
+          "subNumber": "d",
+          "text": "Optimization technique that uses a moving average of the gradient to smooth updates and navigate ravines faster is",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "RMSProp",
+            "Momentum",
+            "Batch Gradient Descent",
+            "AdaGrad"
+          ]
+        },
+        {
+          "id": "sem4_deep-learning_2025_155701_q1_s5",
+          "subNumber": "e",
+          "text": "What is the fundamental input to the Generator network in a GAN?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Real training data",
+            "Labeled class information",
+            "Random noise vector",
+            "Output from the Discriminator"
+          ]
+        },
+        {
+          "id": "sem4_deep-learning_2025_155701_q1_s6",
+          "subNumber": "f",
+          "text": "When the generator produces limited variety of samples, the problem is called",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Overfitting",
+            "Mode collapse",
+            "Gradient vanishing",
+            "Underfitting"
+          ]
+        },
+        {
+          "id": "sem4_deep-learning_2025_155701_q1_s7",
+          "subNumber": "g",
+          "text": "Which mechanism allows the decoder to access encoder outputs?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Masked Self-Attention",
+            "Positional Encoding",
+            "Cross-Attention",
+            "Feed-Forward Networks"
+          ]
+        },
+        {
+          "id": "sem4_deep-learning_2025_155701_q1_s8",
+          "subNumber": "h",
+          "text": "Which model is famous for being \"Bidirectional\"",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "GPT",
+            "BERT",
+            "RNN",
+            "LSTM"
+          ]
+        },
+        {
+          "id": "sem4_deep-learning_2025_155701_q1_s9",
+          "subNumber": "i",
+          "text": "In CNNs, what is the effect of using a stride greater than 1 during convolution?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Increases output feature map size",
+            "Reduces output feature map size",
+            "Adds more channels",
+            "Normalizes the input"
+          ]
+        },
+        {
+          "id": "sem4_deep-learning_2025_155701_q1_s10",
+          "subNumber": "j",
+          "text": "GoogLeNet introduced ______ module to improve computational efficiency",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Residual connection",
+            "Pooling pyramid",
+            "Inception module",
+            "Dense block"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sem4_deep-learning_2025_155701_q2",
+      "number": 2,
+      "title": "Q.2",
+      "marks": "[7+7=14]",
+      "subQuestions": [
+        {
+          "id": "sem4_deep-learning_2025_155701_q2_s1",
+          "subNumber": "a",
+          "text": "Explain the mathematical model of an artificial neuron with commonly used activation functions.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem4_deep-learning_2025_155701_q2_s2",
+          "subNumber": "b",
+          "text": "Describe the architecture and need of a Multilayer Perceptron. Discuss the role of hidden layers in solving complex non-linear problems.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem4_deep-learning_2025_155701_q3",
+      "number": 3,
+      "title": "Q.3",
+      "marks": "[7+7=14]",
+      "subQuestions": [
+        {
+          "id": "sem4_deep-learning_2025_155701_q3_s1",
+          "subNumber": "a",
+          "text": "Explain the working principle of the back-propagation algorithm in training multilayer neural networks.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem4_deep-learning_2025_155701_q3_s2",
+          "subNumber": "b",
+          "text": "Design a suitable multilayer neural network architecture to solve the XOR problem.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem4_deep-learning_2025_155701_q4",
+      "number": 4,
+      "title": "Q.4",
+      "marks": "[7+7=14]",
+      "subQuestions": [
+        {
+          "id": "sem4_deep-learning_2025_155701_q4_s1",
+          "subNumber": "a",
+          "text": "Consider training a simple linear regression model y = wx + b (with no bias, b = 0, for simplicity, so y = wx) using Mean Squared Error (MSE) loss. Given the dataset as (x, y)={(1, 2), (2, 4), (3, 5)}, initial parameter w_(0) = 0 and learning rate η = 0.1. Define the Batch MSE Cost Function J(w). Calculate the gradient dJ/dw at w_(0) = 0. Perform one update of the weight w using Batch Gradient Descent.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem4_deep-learning_2025_155701_q4_s2",
+          "subNumber": "b",
+          "text": "Explain the concept of parameter norm penalties in deep learning and derive the modified cost function when L2 regularization is applied.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem4_deep-learning_2025_155701_q5",
+      "number": 5,
+      "title": "Q.5",
+      "marks": "[7+7=14]",
+      "subQuestions": [
+        {
+          "id": "sem4_deep-learning_2025_155701_q5_s1",
+          "subNumber": "a",
+          "text": "Describe various image augmentation techniques to preserve class labels while increasing dataset diversity.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem4_deep-learning_2025_155701_q5_s2",
+          "subNumber": "b",
+          "text": "Explain the convolution operation in CNNs with mathematical formulation. Discuss the purpose of pooling layers in CNN architectures.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem4_deep-learning_2025_155701_q6",
+      "number": 6,
+      "title": "Q.6",
+      "marks": "[7+7=14]",
+      "subQuestions": [
+        {
+          "id": "sem4_deep-learning_2025_155701_q6_s1",
+          "subNumber": "a",
+          "text": "Describe the architecture of LeNet in detail. Explain the contribution of LeNet to early successes in handwritten digit recognition.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem4_deep-learning_2025_155701_q6_s2",
+          "subNumber": "b",
+          "text": "Explain the concept of residual learning in ResNet and derive the idea behind skip connections.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem4_deep-learning_2025_155701_q7",
+      "number": 7,
+      "title": "Q.7",
+      "marks": "[7+7=14]",
+      "subQuestions": [
+        {
+          "id": "sem4_deep-learning_2025_155701_q7_s1",
+          "subNumber": "a",
+          "text": "Analyze the vanishing gradient problem in RNNs using mathematical reasoning.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem4_deep-learning_2025_155701_q7_s2",
+          "subNumber": "b",
+          "text": "Describe the role of the generator and discriminator in a Generative Adversarial Networks.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem4_deep-learning_2025_155701_q8",
+      "number": 8,
+      "title": "Q.8",
+      "marks": "[7+7=14]",
+      "subQuestions": [
+        {
+          "id": "sem4_deep-learning_2025_155701_q8_s1",
+          "subNumber": "a",
+          "text": "Explain the architecture of BERT and its use of masked language modeling and next sentence prediction during pre-training.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem4_deep-learning_2025_155701_q8_s2",
+          "subNumber": "b",
+          "text": "Discuss the relationship between Transformer architectures and autoencoders in representation learning.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem4_deep-learning_2025_155701_q9",
+      "number": 9,
+      "title": "Q.9 Write short notes on any two of the following:",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem4_deep-learning_2025_155701_q9_s1",
+          "subNumber": "a",
+          "text": "Back Propagation and Differentiation",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem4_deep-learning_2025_155701_q9_s2",
+          "subNumber": "b",
+          "text": "RMSProp",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem4_deep-learning_2025_155701_q9_s3",
+          "subNumber": "c",
+          "text": "Bidirectional RNNs",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem4_deep-learning_2025_155701_q9_s4",
+          "subNumber": "d",
+          "text": "Image Augmentation",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    }
+  ]
+}

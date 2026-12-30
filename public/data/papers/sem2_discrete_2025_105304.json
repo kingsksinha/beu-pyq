@@ -1,0 +1,366 @@
+{
+  "id": "sem2_discrete_2025_105304",
+  "semester": 2,
+  "subject_code": "discrete",
+  "subject_name": "Discrete Mathematics",
+  "year": "2025",
+  "exam_code": "105304",
+  "duration": "03 Hours",
+  "full_marks": "70",
+  "title": "Bihar Engineering University, Patna B.Tech 3rd Semester Examination, 2025 Discrete Mathematics and Graph Theory Time: 03 Hours Code: 105304 Full Marks: 70",
+  "source": "https://www.beuconnect.in/pyq/cse/3rd-sem/discrete-mathematics",
+  "question_count": 9,
+  "total_subquestions": 28,
+  "max_freq": 1,
+  "has_mcq": true,
+  "instructions": [
+    "The marks are indicated in the right-hand margin.",
+    "There are NINE questions in this paper.",
+    "Attempt FIVE questions in all.",
+    "Question No. 1 is compulsory."
+  ],
+  "questions": [
+    {
+      "id": "sem2_discrete_2025_105304_q1",
+      "number": 1,
+      "title": "Q.1 Choose the correct option/answer the following (Any seven question only):",
+      "marks": "[2×7=14]",
+      "subQuestions": [
+        {
+          "id": "sem2_discrete_2025_105304_q1_s1",
+          "subNumber": "a",
+          "text": "If A = {1,2,3}, how many subsets does A have?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "3",
+            "8",
+            "6",
+            "9"
+          ]
+        },
+        {
+          "id": "sem2_discrete_2025_105304_q1_s2",
+          "subNumber": "b",
+          "text": "Principle of induction is used to prove statements about",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Real numbers",
+            "Complex numbers",
+            "Natural numbers",
+            "Integers only"
+          ]
+        },
+        {
+          "id": "sem2_discrete_2025_105304_q1_s3",
+          "subNumber": "c",
+          "text": "The base step in induction verifies",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "All cases",
+            "Recursive step",
+            "First case",
+            "Final step"
+          ]
+        },
+        {
+          "id": "sem2_discrete_2025_105304_q1_s4",
+          "subNumber": "d",
+          "text": "p→q is false when",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "p = T, q = T",
+            "p = T, q = F",
+            "p = F, q = T",
+            "p = F, q = F"
+          ]
+        },
+        {
+          "id": "sem2_discrete_2025_105304_q1_s5",
+          "subNumber": "e",
+          "text": "Contrapositive of p→q is",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "¬p→¬q",
+            "q→p",
+            "¬q→¬p",
+            "p→¬q"
+          ]
+        },
+        {
+          "id": "sem2_discrete_2025_105304_q1_s6",
+          "subNumber": "f",
+          "text": "A group must satisfy",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Closure only",
+            "Closure + Associativity",
+            "Closure + Associativity + Identity + Inverse",
+            "Commutativity"
+          ]
+        },
+        {
+          "id": "sem2_discrete_2025_105304_q1_s7",
+          "subNumber": "g",
+          "text": "Homomorphism preserves",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Elements",
+            "Size",
+            "Structure",
+            "Order only"
+          ]
+        },
+        {
+          "id": "sem2_discrete_2025_105304_q1_s8",
+          "subNumber": "h",
+          "text": "A graph with no cycles is called",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Complete graph",
+            "Bipartite graph",
+            "Tree",
+            "Directed graph"
+          ]
+        },
+        {
+          "id": "sem2_discrete_2025_105304_q1_s9",
+          "subNumber": "i",
+          "text": "Maximum edges in a simple graph with n vertices",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "n",
+            "n^(2)",
+            "n(n−1)/2",
+            "2n"
+          ]
+        },
+        {
+          "id": "sem2_discrete_2025_105304_q1_s10",
+          "subNumber": "j",
+          "text": "Degree sum formula states",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Sum of degrees = n",
+            "Sum of degrees = edges",
+            "Sum of degrees = 2 × edges",
+            "Sum of degrees = vertices^(2)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sem2_discrete_2025_105304_q2",
+      "number": 2,
+      "title": "Q.2",
+      "marks": "",
+      "subQuestions": [
+        {
+          "id": "sem2_discrete_2025_105304_q2_s1",
+          "subNumber": "a",
+          "text": "Prove by induction: 1/(1.2) + 1/(2.3) + ··· + 1/(n(n+1)) = n/(n+1)",
+          "freq": 1,
+          "stars": "",
+          "marks": "[7]"
+        },
+        {
+          "id": "sem2_discrete_2025_105304_q2_s2",
+          "subNumber": "b",
+          "text": "Solve the recurrence relation y_(n+2) − 5y_(n+1) + 6y_(n) = 5^(n) subject to the condition y_(0) = 0, y_(1) = 2.",
+          "freq": 1,
+          "stars": "",
+          "marks": "[7]"
+        }
+      ]
+    },
+    {
+      "id": "sem2_discrete_2025_105304_q3",
+      "number": 3,
+      "title": "Q.3",
+      "marks": "",
+      "subQuestions": [
+        {
+          "id": "sem2_discrete_2025_105304_q3_s1",
+          "subNumber": "a",
+          "text": "Prove that every finite subset of a lattice has an LUB and a GLB.",
+          "freq": 1,
+          "stars": "",
+          "marks": "[7]"
+        },
+        {
+          "id": "sem2_discrete_2025_105304_q3_s2",
+          "subNumber": "b",
+          "text": "In a Lattice if a ≤ b ≤ c, then show that (a ∨ b) ∨ (b ∧ c) = (a ∨ b) ∧ (a ∨ c) = b.",
+          "freq": 1,
+          "stars": "",
+          "marks": "[7]"
+        }
+      ]
+    },
+    {
+      "id": "sem2_discrete_2025_105304_q4",
+      "number": 4,
+      "title": "Q.4",
+      "marks": "",
+      "subQuestions": [
+        {
+          "id": "sem2_discrete_2025_105304_q4_s1",
+          "subNumber": "a",
+          "text": "State and prove Lagrange's theorem for group. Is the converse true?",
+          "freq": 1,
+          "stars": "",
+          "marks": "[7]"
+        },
+        {
+          "id": "sem2_discrete_2025_105304_q4_s2",
+          "subNumber": "b",
+          "text": "Let G be the set of all non-zero real number and let a * b = ab/2. Show that (G,*) be an abelian group.",
+          "freq": 1,
+          "stars": "",
+          "marks": "[7]"
+        }
+      ]
+    },
+    {
+      "id": "sem2_discrete_2025_105304_q5",
+      "number": 5,
+      "title": "Q.5",
+      "marks": "",
+      "subQuestions": [
+        {
+          "id": "sem2_discrete_2025_105304_q5_s1",
+          "subNumber": "a",
+          "text": "Prove that a simple graph with n vertices and k components can have at most (n−k)(n−k+1)/2 edges.",
+          "freq": 1,
+          "stars": "",
+          "marks": "[7]"
+        },
+        {
+          "id": "sem2_discrete_2025_105304_q5_s2",
+          "subNumber": "b",
+          "text": "Prove that a connected graph G is Euler graph if and only if every vertex G is of even degree.",
+          "freq": 1,
+          "stars": "",
+          "marks": "[7]"
+        }
+      ]
+    },
+    {
+      "id": "sem2_discrete_2025_105304_q6",
+      "number": 6,
+      "title": "Q.6",
+      "marks": "",
+      "subQuestions": [
+        {
+          "id": "sem2_discrete_2025_105304_q6_s1",
+          "subNumber": "a",
+          "text": "Let (A, ≤) be a partially ordered set. Let ≤ be a binary relation on A such that for a and b in A, a is related to b iff b ≤ a. Show that ≤ is partially ordered relation.",
+          "freq": 1,
+          "stars": "",
+          "marks": "[7]"
+        },
+        {
+          "id": "sem2_discrete_2025_105304_q6_s2",
+          "subNumber": "b",
+          "text": "Show that ((p ∨ q) ∧ (∼ p ∧ (∼ q ∨ ∼ r))) ∨ (∼ p ∧ q) ∨ (∼ p ∨ r). Is a tautology without using the truth table.",
+          "freq": 1,
+          "stars": "",
+          "marks": "[7]"
+        }
+      ]
+    },
+    {
+      "id": "sem2_discrete_2025_105304_q7",
+      "number": 7,
+      "title": "Q.7",
+      "marks": "",
+      "subQuestions": [
+        {
+          "id": "sem2_discrete_2025_105304_q7_s1",
+          "subNumber": "a",
+          "text": "If f: A → B, g: B → C are invertible functions, then show that gof: A → C is invertible and (gof)^(-1) = f^(-1)og^(-1).",
+          "freq": 1,
+          "stars": "",
+          "marks": "[7]"
+        },
+        {
+          "id": "sem2_discrete_2025_105304_q7_s2",
+          "subNumber": "b",
+          "text": "Determine whether the following function is a bijection from R to R: f(x) = (x2+1)/(x2+2).",
+          "freq": 1,
+          "stars": "",
+          "marks": "[7]"
+        }
+      ]
+    },
+    {
+      "id": "sem2_discrete_2025_105304_q8",
+      "number": 8,
+      "title": "Q.8",
+      "marks": "",
+      "subQuestions": [
+        {
+          "id": "sem2_discrete_2025_105304_q8_s1",
+          "subNumber": "a",
+          "text": "Rewrite the following arguments using quantifiers, variables and predicate symbols: (i) All birds can fly (ii) Some men are genius (iii) Some numbers are not rational",
+          "freq": 1,
+          "stars": "",
+          "marks": "[7]"
+        },
+        {
+          "id": "sem2_discrete_2025_105304_q8_s2",
+          "subNumber": "b",
+          "text": "Write the symbolic form and negate the following statements: (i) Everyone who is healthy can do all kinds of work (ii) Some people are not admired by everyone (iii) Everyone should help his neighbours, or his neighbours will not help him",
+          "freq": 1,
+          "stars": "",
+          "marks": "[7]"
+        }
+      ]
+    },
+    {
+      "id": "sem2_discrete_2025_105304_q9",
+      "number": 9,
+      "title": "Q.9 Write short note on any two of the following:",
+      "marks": "[7×2=14]",
+      "subQuestions": [
+        {
+          "id": "sem2_discrete_2025_105304_q9_s1",
+          "subNumber": "a",
+          "text": "Euler Graph and Hamiltonian Graph",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_discrete_2025_105304_q9_s2",
+          "subNumber": "b",
+          "text": "Homomorphism and Isomorphism Graph",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_discrete_2025_105304_q9_s3",
+          "subNumber": "c",
+          "text": "Planar and Complete Bipartite Graph",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_discrete_2025_105304_q9_s4",
+          "subNumber": "d",
+          "text": "Adjacency matrix of a graph",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    }
+  ]
+}

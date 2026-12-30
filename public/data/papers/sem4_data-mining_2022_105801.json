@@ -1,0 +1,310 @@
+{
+  "id": "sem4_data-mining_2022_105801",
+  "semester": 4,
+  "subject_code": "data-mining",
+  "subject_name": "Data Mining",
+  "year": "2022",
+  "exam_code": "105801",
+  "duration": "03 Hours",
+  "full_marks": "70",
+  "title": "Bihar Engineering University, Patna B.Tech 8th Semester Exam., 2022 DATA MINING Time: 03 Hours Code: 105801 Semester: VIII Full Marks: 70",
+  "source": "https://www.beuconnect.in/pyq/cse/8th-sem/data-mining",
+  "question_count": 9,
+  "total_subquestions": 22,
+  "max_freq": 1,
+  "has_mcq": true,
+  "instructions": [
+    "The marks are indicated in the right-hand margin.",
+    "There are NINE questions in this paper.",
+    "Attempt FIVE questions in all.",
+    "Question No. 1 is compulsory."
+  ],
+  "questions": [
+    {
+      "id": "sem4_data-mining_2022_105801_q1",
+      "number": 1,
+      "title": "Q.1 Choose the correct option (any seven) :",
+      "marks": "[2 x 7 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem4_data-mining_2022_105801_q1_s1",
+          "subNumber": "a",
+          "text": "The artifacts are",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "deterministic distortions",
+            "non-deterministic distortions",
+            "deterministic and non-deterministic distortions",
+            "None of the above"
+          ]
+        },
+        {
+          "id": "sem4_data-mining_2022_105801_q1_s2",
+          "subNumber": "b",
+          "text": "Outlier are",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "legitimate data objects",
+            "illegitimate data objects",
+            "legitimate and illegitimate data objects",
+            "None of the above"
+          ]
+        },
+        {
+          "id": "sem4_data-mining_2022_105801_q1_s3",
+          "subNumber": "c",
+          "text": "Jaccard coefficient is frequently used to handle objects consisting of",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "symmetric binary attribute",
+            "asymmetric binary attribute",
+            "Both (i) and (ii)",
+            "None of the above"
+          ]
+        },
+        {
+          "id": "sem4_data-mining_2022_105801_q1_s4",
+          "subNumber": "d",
+          "text": "The 0 (zero) correlation value between two data object indicates",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "no linear relationship between two objects",
+            "non-linear relationship between two objects",
+            "linear relationship between two objects",
+            "Both (i) and (ii)"
+          ]
+        },
+        {
+          "id": "sem4_data-mining_2022_105801_q1_s5",
+          "subNumber": "e",
+          "text": "The decision boundaries produced in nearest-neighbor classifiers are",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "rectilinear",
+            "oblique",
+            "arbitrary",
+            "None of the above"
+          ]
+        },
+        {
+          "id": "sem4_data-mining_2022_105801_q1_s6",
+          "subNumber": "f",
+          "text": "The margin of the decision boundary in SVM is given by",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "d = 1/‖w‖",
+            "d = 1/(2 * ‖w‖)",
+            "d = 2/‖w‖",
+            "d = 1/‖w‖^(2)"
+          ]
+        },
+        {
+          "id": "sem4_data-mining_2022_105801_q1_s7",
+          "subNumber": "g",
+          "text": "The classification and prediction methods are affected by",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "accuracy",
+            "speed",
+            "robustness",
+            "All of the above"
+          ]
+        },
+        {
+          "id": "sem4_data-mining_2022_105801_q1_s8",
+          "subNumber": "h",
+          "text": "The total number of possible rule extracted from a data set that contains d item is",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "R = 3^(d+1) − 2^(d) + 1",
+            "R = 3^(d+1) − 2^(d+1) + 1",
+            "R = 3^(d) − 2^(d+1) + 1",
+            "R = 3^(d) − 2^(d) + 1"
+          ]
+        },
+        {
+          "id": "sem4_data-mining_2022_105801_q1_s9",
+          "subNumber": "i",
+          "text": "The computational complexity of Apriori algorithm increases with the ____ in the bound of support threshold.",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "increase",
+            "decrease",
+            "Does not depend",
+            "None of the above"
+          ]
+        },
+        {
+          "id": "sem4_data-mining_2022_105801_q1_s10",
+          "subNumber": "j",
+          "text": "The training time is ____ and testing time is ____ of ANN.",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "low, high",
+            "high, low",
+            "low, low",
+            "high, high"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sem4_data-mining_2022_105801_q2",
+      "number": 2,
+      "title": "Q.2",
+      "marks": "[7+7=14]",
+      "subQuestions": [
+        {
+          "id": "sem4_data-mining_2022_105801_q2_s1",
+          "subNumber": "a",
+          "text": "What is data mining? Differentiate data mining with traditional database system.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem4_data-mining_2022_105801_q2_s2",
+          "subNumber": "b",
+          "text": "In real-world data, tuples with duplicate and redundant values for some attributes are a common occurrence. Describe various methods for handling this problem.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem4_data-mining_2022_105801_q3",
+      "number": 3,
+      "title": "Q.3",
+      "marks": "[14]",
+      "subQuestions": [
+        {
+          "id": "sem4_data-mining_2022_105801_q3_s1",
+          "subNumber": "a",
+          "text": "A database has five transactions. Let min sup = 60% and min conf = 80% :\nTID | items_bought |\nT100 | {M, O, N, K, E, Y} |\nT200 | {D, O, N, K, E, Y} |\nT300 | {M, A, K, E} |\nT400 | {M, U, C, K, Y} |\nT500 | {C, O, O, K, I, E} |\nFind all frequent item sets using Apriori and FP-growth, respectively. Compare the efficiency of the two mining processes.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem4_data-mining_2022_105801_q4",
+      "number": 4,
+      "title": "Q.4",
+      "marks": "[7+7=14]",
+      "subQuestions": [
+        {
+          "id": "sem4_data-mining_2022_105801_q4_s1",
+          "subNumber": "a",
+          "text": "Why is naive Bayesian classification called 'naive'? Briefly outline the major ideas of naive Bayesian classification.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem4_data-mining_2022_105801_q4_s2",
+          "subNumber": "b",
+          "text": "What is boosting? State why it may improve the accuracy of decision tree induction.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem4_data-mining_2022_105801_q5",
+      "number": 5,
+      "title": "Q.5",
+      "marks": "[7+7=14]",
+      "subQuestions": [
+        {
+          "id": "sem4_data-mining_2022_105801_q5_s1",
+          "subNumber": "a",
+          "text": "What is data classification? How does it differ from prediction?",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem4_data-mining_2022_105801_q5_s2",
+          "subNumber": "b",
+          "text": "Describe the ID3 algorithm for decision tree construction. Why is it unsuitable for decision tree construction?",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem4_data-mining_2022_105801_q6",
+      "number": 6,
+      "title": "Q.6",
+      "marks": "[14]",
+      "subQuestions": [
+        {
+          "id": "sem4_data-mining_2022_105801_q6_s1",
+          "subNumber": "a",
+          "text": "The support vector machine (SVM) is a highly accurate classification method. However, SVM classifiers suffer from slow processing when training with a large set of data tuples. Discuss how to overcome this difficulty and develop a scalable SVM algorithm for efficient SVM classification in large data sets.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem4_data-mining_2022_105801_q7",
+      "number": 7,
+      "title": "Q.7",
+      "marks": "[14]",
+      "subQuestions": [
+        {
+          "id": "sem4_data-mining_2022_105801_q7_s1",
+          "subNumber": "a",
+          "text": "Briefly describe the following approaches to clustering :\npartitioning methods, hierarchical methods, density-based methods, grid-based methods, model-based methods, methods for high-dimensional data and constraint-based methods\nGive examples in each case.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem4_data-mining_2022_105801_q8",
+      "number": 8,
+      "title": "Q.8",
+      "marks": "[14]",
+      "subQuestions": [
+        {
+          "id": "sem4_data-mining_2022_105801_q8_s1",
+          "subNumber": "a",
+          "text": "What are the differences between the three main types of data warehouse usage : information processing, analytical processing and data mining? Discuss the motivation behind OLAP mining (OLAM).",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem4_data-mining_2022_105801_q9",
+      "number": 9,
+      "title": "Q.9",
+      "marks": "[7+7=14]",
+      "subQuestions": [
+        {
+          "id": "sem4_data-mining_2022_105801_q9_s1",
+          "subNumber": "a",
+          "text": "For the following vectors, x and y, calculate the indicated similarity or distance measures :\n(i) x = (0, −1, 0, 1), y = (1, 0, −1, 0) cosine, correlation\n(ii) x = (0, 1, 0, 1), y = (1, 0, 1, 0) Euclidean, SMC",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem4_data-mining_2022_105801_q9_s2",
+          "subNumber": "b",
+          "text": "Discuss overfitting and underfitting in decision tree construction with suitable example.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    }
+  ]
+}

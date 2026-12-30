@@ -9,9 +9,9 @@ Built with **React 19**, **Vite**, **TypeScript**, **Tailwind CSS v4**, **KaTeX*
 ## 🌟 Key Features & Improvements
 
 ### 1. Complete Authentic Dataset (100% Preserved)
-- **363 authentic question papers** covering **4 semesters (Sem 1 to 4)** across **92 engineering subjects**.
-- Spans **14 examination years (2012–2025)**.
-- **8,828 extracted sub-questions** and **3,263 core question blocks** preserved with instructions, marks, and formulas.
+- **459 question papers** covering **4 B.Tech years (semesters 1 to 8)** across **118 engineering subjects**.
+- Spans **15 examination years (2012–2026)**.
+- **11,445 extracted sub-questions** and **4,127 core question blocks** preserved with instructions, marks, and formulas.
 - Zero fabricated data: all data is normalized directly from the original archive.
 
 ### 2. High-Performance Two-Tier Data Architecture
@@ -22,13 +22,13 @@ Built with **React 19**, **Vite**, **TypeScript**, **Tailwind CSS v4**, **KaTeX*
 - **Simultaneous Multi-Filtering**:
   - Filter by **Semester** (1, 2, 3, 4)
   - Filter by **Subject** (searchable among 92 subjects)
-  - Filter by **Exam Year** (2012 to 2025)
+  - Filter by **Exam Year** (2012 to 2026)
   - Filter by **Exam Code** (e.g. `100201`, `ESC-202`)
   - Filter by **Question Type** (Contains MCQs only)
   - Filter by **High-Yield Only** (Questions repeated $\ge 3$ times)
 - **Multi-Parameter Sorting**:
-  - Newest examination year first (2025 → 2012)
-  - Oldest examination year first (2012 → 2025)
+  - Newest examination year first (2026 → 2012)
+  - Oldest examination year first (2012 → 2026)
   - Subject Name (A → Z and Z → A)
   - Semester (Ascending and Descending)
   - Question items count (Most questions / Least questions)
@@ -100,10 +100,10 @@ beu-pyq-modern/
 │   ├── favicon.svg
 │   ├── fonts/                       # Ubuntu font files
 │   └── data/
-│       ├── papers_catalog.json       # Metadata for all 363 papers (~140 KB)
+│       ├── papers_catalog.json       # Metadata for all papers
 │       ├── subjects.json             # 92 subjects catalog
 │       ├── stats.json                # Precomputed platform statistics
-│       └── papers/                   # 363 individual paper JSON files
+│       └── papers/                   # 459 individual paper JSON files
 ├── scripts/
 │   ├── extract_data.cjs             # Data extraction from reference repo
 │   └── verify_app.cjs               # Automated production verification
@@ -142,7 +142,7 @@ beu-pyq-modern/
 │   │   ├── PapersExplorerPage.tsx   # All Question Papers with multi-filter
 │   │   ├── SemesterDirectoryPage.tsx# Semester-wise directory (Sem 1–4)
 │   │   ├── SubjectDirectoryPage.tsx # 92 subjects directory
-│   │   ├── YearArchivePage.tsx      # 2012–2025 timeline archive
+│   │   ├── YearArchivePage.tsx      # 2012–2026 timeline archive
 │   │   ├── PaperDetailPage.tsx      # Dedicated paper viewer + A4 PDF
 │   │   ├── PracticeModePage.tsx     # Question practice interface
 │   │   ├── BookmarksPage.tsx        # Saved papers & questions

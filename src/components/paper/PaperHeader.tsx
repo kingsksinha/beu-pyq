@@ -11,7 +11,7 @@ interface PaperHeaderProps {
 export const PaperHeader: React.FC<PaperHeaderProps> = ({ paper }) => {
   const branchKey = curriculumService.detectBranch(paper.exam_code, paper.subject_code);
   const branchMeta = curriculumService.getMajorBranchMeta(branchKey);
-  const revisedInfo = curriculumService.getRevisedSyllabusInfo(paper.exam_code);
+  const revisedInfo = curriculumService.getRevisedSyllabusInfo(paper.exam_code, paper.subject_code);
 
   return (
     <div className="paper-header-card bg-white dark:bg-slate-900/90 border border-slate-200 dark:border-slate-800 rounded-2xl p-4 sm:p-8 text-center shadow-xs max-w-full overflow-hidden">
@@ -60,6 +60,11 @@ export const PaperHeader: React.FC<PaperHeaderProps> = ({ paper }) => {
         <div className="flex items-center gap-1.5">
           <Hash className="w-4 h-4 text-indigo-500 dark:text-indigo-400" />
           <span>Paper Code: {paper.exam_code}</span>
+          {paper.source?.startsWith('https://www.beuconnect.in/pyq/') && (
+            <a className="underline" href={paper.source} target="_blank" rel="noopener noreferrer">
+              BEU Connect · {paper.year}
+            </a>
+          )}
         </div>
         <div className="flex items-center gap-1.5">
           <FileText className="w-4 h-4 text-indigo-500 dark:text-indigo-400" />

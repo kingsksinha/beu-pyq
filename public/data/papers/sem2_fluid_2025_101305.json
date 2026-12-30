@@ -1,0 +1,352 @@
+{
+  "id": "sem2_fluid_2025_101305",
+  "semester": 2,
+  "subject_code": "fluid",
+  "subject_name": "Fluid Mechanics",
+  "year": "2025",
+  "exam_code": "101305",
+  "duration": "03 Hours",
+  "full_marks": "70",
+  "title": "Bihar Engineering University, Patna B.Tech 3rd Semester Examination, 2025 Fluid Mechanics Time: 03 Hours Code: 101305 Course: B.Tech Full Marks: 70",
+  "source": "https://www.beuconnect.in/pyq/civil/3rd-sem/introduction-to-fluid-mechanics",
+  "question_count": 9,
+  "total_subquestions": 28,
+  "max_freq": 1,
+  "has_mcq": true,
+  "instructions": [
+    "The marks are indicated in the right-hand margin.",
+    "There are NINE questions in this paper.",
+    "Attempt FIVE questions in all.",
+    "Question No. 1 is compulsory."
+  ],
+  "questions": [
+    {
+      "id": "sem2_fluid_2025_101305_q1",
+      "number": 1,
+      "title": "Q.1 Choose the correct option / answer the following (Any seven question only):",
+      "marks": "[2 x 7 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem2_fluid_2025_101305_q1_s1",
+          "subNumber": "a",
+          "text": "With increase in temperature, viscosity of liquids",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Increases",
+            "Decreases",
+            "Remains same",
+            "Becomes zero"
+          ]
+        },
+        {
+          "id": "sem2_fluid_2025_101305_q1_s2",
+          "subNumber": "b",
+          "text": "Newton's law of viscosity relates",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Pressure & velocity",
+            "Shear stress & velocity gradient",
+            "Density & temperature",
+            "Force & area"
+          ]
+        },
+        {
+          "id": "sem2_fluid_2025_101305_q1_s3",
+          "subNumber": "c",
+          "text": "Pascal's law states that pressure applied to fluid is",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Lost",
+            "Reduced",
+            "Transmitted equally",
+            "Increased"
+          ]
+        },
+        {
+          "id": "sem2_fluid_2025_101305_q1_s4",
+          "subNumber": "d",
+          "text": "Steady flow means",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Velocity changes with time",
+            "Velocity remains constant with time",
+            "Pressure changes",
+            "Density changes"
+          ]
+        },
+        {
+          "id": "sem2_fluid_2025_101305_q1_s5",
+          "subNumber": "e",
+          "text": "Laminar flow occurs at",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "High Reynolds number",
+            "Low Reynolds number",
+            "Zero velocity",
+            "High pressure"
+          ]
+        },
+        {
+          "id": "sem2_fluid_2025_101305_q1_s6",
+          "subNumber": "f",
+          "text": "Ideal fluid has",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "High viscosity",
+            "Zero viscosity",
+            "High density",
+            "Variable pressure"
+          ]
+        },
+        {
+          "id": "sem2_fluid_2025_101305_q1_s7",
+          "subNumber": "g",
+          "text": "Continuity equation represents",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Energy conservation",
+            "Mass conservation",
+            "Momentum conservation",
+            "Pressure variation"
+          ]
+        },
+        {
+          "id": "sem2_fluid_2025_101305_q1_s8",
+          "subNumber": "h",
+          "text": "Euler's equation is based on",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Energy conservation",
+            "Momentum conservation",
+            "Mass conservation",
+            "Heat transfer"
+          ]
+        },
+        {
+          "id": "sem2_fluid_2025_101305_q1_s9",
+          "subNumber": "i",
+          "text": "Mach number is ratio of",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Velocity to sound speed",
+            "Pressure to density",
+            "Force to area",
+            "Density to viscosity"
+          ]
+        },
+        {
+          "id": "sem2_fluid_2025_101305_q1_s10",
+          "subNumber": "j",
+          "text": "Hagen-Poiseuille law is valid for",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Turbulent flow",
+            "Laminar flow",
+            "Compressible flow",
+            "Ideal flow"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sem2_fluid_2025_101305_q2",
+      "number": 2,
+      "title": "Q.2 Solve both questions :",
+      "marks": "[14]",
+      "subQuestions": [
+        {
+          "id": "sem2_fluid_2025_101305_q2_s1",
+          "subNumber": "a",
+          "text": "Define the following : (i) Mass density (ii) Specific Gravity (iii) Dynamic Viscosity (iv) Capillarity (v) Vapour Pressure.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_fluid_2025_101305_q2_s2",
+          "subNumber": "b",
+          "text": "The dynamic viscosity of oil used for lubrication between a shaft and sleeve is 8 poise. The shaft is of diameter 0.4 m and rotates at 190 rpm. Calculate the power lost in the bearing for a sleeve length of 90mm. The thickness of the oil film is 1.5mm.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem2_fluid_2025_101305_q3",
+      "number": 3,
+      "title": "Q.3 Solve both questions :",
+      "marks": "[14]",
+      "subQuestions": [
+        {
+          "id": "sem2_fluid_2025_101305_q3_s1",
+          "subNumber": "a",
+          "text": "What is manometer? Distinguish between U-tube differential manometer and inverted U-tube differential manometers.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_fluid_2025_101305_q3_s2",
+          "subNumber": "b",
+          "text": "Explain the procedure of finding hydrostatic force on curved surface.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem2_fluid_2025_101305_q4",
+      "number": 4,
+      "title": "Q.4 Solve both questions :",
+      "marks": "[14]",
+      "subQuestions": [
+        {
+          "id": "sem2_fluid_2025_101305_q4_s1",
+          "subNumber": "a",
+          "text": "Distinguish between (i) Study and Unsteady flow (ii) Uniform and non-uniform flow (iii) compressible and incompressible.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_fluid_2025_101305_q4_s2",
+          "subNumber": "b",
+          "text": "If for a two-dimensional potential flow, the velocity potential is given by Ø = x(2y - 1). Determine the velocity at the point P (4, 5). Also determine the value of stream function Ψ at the point P.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem2_fluid_2025_101305_q5",
+      "number": 5,
+      "title": "Q.5 Solve both questions :",
+      "marks": "[14]",
+      "subQuestions": [
+        {
+          "id": "sem2_fluid_2025_101305_q5_s1",
+          "subNumber": "a",
+          "text": "Define the following terms: Velocity potential function, stream function, equipotential line and flow net.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_fluid_2025_101305_q5_s2",
+          "subNumber": "b",
+          "text": "The water is flowing through a pipe having diameters 20cm and 10cm at section 1 and 2 respectively. The rate of flow through pipe is 35 litres/sec. The section 1 is 6m above datum and section 2 is 4m above datum. If the pressure at section 1 is 39.24N/cm². Find the intensity of pressure at section 2.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem2_fluid_2025_101305_q6",
+      "number": 6,
+      "title": "Q.6 Solve both questions :",
+      "marks": "[14]",
+      "subQuestions": [
+        {
+          "id": "sem2_fluid_2025_101305_q6_s1",
+          "subNumber": "a",
+          "text": "Drive an expression for head loss due to sudden enlargement in a pipe flow.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_fluid_2025_101305_q6_s2",
+          "subNumber": "b",
+          "text": "Prove that the maximum velocity in a circular pipe for viscous flow is equal to two times the average velocity of flow.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem2_fluid_2025_101305_q7",
+      "number": 7,
+      "title": "Q.7 Solve both questions :",
+      "marks": "[14]",
+      "subQuestions": [
+        {
+          "id": "sem2_fluid_2025_101305_q7_s1",
+          "subNumber": "a",
+          "text": "At a sudden enlargement of a water main from 240 mm to 480 mm diameter, the hydraulic gradient raises by 10mm. Estimate the rate of flow.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_fluid_2025_101305_q7_s2",
+          "subNumber": "b",
+          "text": "The rate of flow of water through a horizontal pipe is 0.25m³/s. The diameter of the pipe which is 200 mm is suddenly enlarged to 400 mm. The pressure intensity in the smaller pipe is 11.772 N/cm². Determine: (i) Loss of head due to sudden enlargement (ii) Pressure intensity in the large pipe (iii) Power loss due to enlargement.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem2_fluid_2025_101305_q8",
+      "number": 8,
+      "title": "Q.8 Solve both questions :",
+      "marks": "[14]",
+      "subQuestions": [
+        {
+          "id": "sem2_fluid_2025_101305_q8_s1",
+          "subNumber": "a",
+          "text": "Explain the different type of hydraulic similarity that must exists between a prototype and its model.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_fluid_2025_101305_q8_s2",
+          "subNumber": "b",
+          "text": "Drive on the basis of dimensional analysis suitable parameter to present the thrust development by a propeller. Assume that the thrust P depends upon the angular velocity ω, speed of advance V, diameter D, dynamic viscosity μ, mass density ρ, elasticity of the fluid medium which can be denoted by the speed of sound in the medium of C.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem2_fluid_2025_101305_q9",
+      "number": 9,
+      "title": "Q.9 Write short note on any two of the following:",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem2_fluid_2025_101305_q9_s1",
+          "subNumber": "a",
+          "text": "Define the term velocity potential function, stream function, and establish relation between them",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_fluid_2025_101305_q9_s2",
+          "subNumber": "b",
+          "text": "State Buckingham's π theorem",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_fluid_2025_101305_q9_s3",
+          "subNumber": "c",
+          "text": "Obtain an expression for continuity equation for three dimensional flow",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_fluid_2025_101305_q9_s4",
+          "subNumber": "d",
+          "text": "What is capillary? Obtain an expression for capillary rise of a liquid in a glass tube",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    }
+  ]
+}

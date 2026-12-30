@@ -316,7 +316,7 @@ export const curriculumService = {
       if (code.includes('-CS-') || code.startsWith('CS-')) return 'CSE';
 
       // Standard 3-digit prefixes
-      if (code.startsWith('105') || code.startsWith('051') || code.startsWith('151') || code.startsWith('152') || code.startsWith('153') || code.startsWith('157')) return 'CSE';
+      if (code.startsWith('105') || code.startsWith('051') || code.startsWith('151') || code.startsWith('152') || code.startsWith('153') || code.startsWith('155') || code.startsWith('157')) return 'CSE';
       if (code.startsWith('101') || code.startsWith('011')) return 'CE';
       if (code.startsWith('102') || code.startsWith('021')) return 'ME';
       if (code.startsWith('103') || code.startsWith('031')) return 'EE';
@@ -418,9 +418,23 @@ export const curriculumService = {
   },
 
   /**
-   * Given a legacy PYQ exam code (e.g. 100403), return revised 2024–2026 syllabus code
+   * Check the subject as well as the printed number when resolving legacy codes.
    */
-  getRevisedSyllabusInfo(pyqCode: string) {
+  matchesLegacySubject(code: string, subject: string) {
+    const legacy: Record<string, string[]> = {
+      '100403': ['de'], '100304': ['dsa'], '105606': ['java'], '100404': ['discrete'],
+      '105403': ['os'], '101405': ['solid'], '100312': ['math3'], '101308': ['survey'],
+      '101404': ['fluid'], '101406': ['mte'], '100309': ['em', 'mechanics'], '102402': ['mats'],
+      '100303': ['be', 'electronics'], '100306': ['eca'], '100302': ['analog', 'analog-electronics'],
+      '100307': ['emachines1'], '103403': ['math3'], '100310': ['em', 'mechanics'],
+      '104305': ['signals'], '104303': ['math3']
+    };
+    return legacy[code.trim()]?.includes(subject) ?? false;
+  },
+
+  getRevisedSyllabusInfo(pyqCode: string, subject?: string) {
+    // The same printed number can refer to different subjects in later sessions.
+    if (subject && !this.matchesLegacySubject(pyqCode, subject)) return null;
     return PYQ_TO_REVISED_MAP[pyqCode.trim()] || null;
   }
 };

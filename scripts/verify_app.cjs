@@ -85,6 +85,20 @@ for (const file of paperFiles) {
   }
 
   const content = JSON.parse(fs.readFileSync(path.join(papersDir, file), 'utf8'));
+  if (content.source) {
+    const matches = catalog.filter(p => p.exam_code === content.exam_code && p.year === content.year);
+    const sem = content.title.match(/(\d)(?:st|nd|rd|th) Semester/i)?.[1];
+    const code = content.title.match(/Code:\s*(\d{6})\b/)?.[1];
+    if (!content.source.startsWith('https://www.beuconnect.in/pyq/') ||
+        matches.length !== 1 || matches[0].id !== content.id ||
+        matches[0].subject_code !== content.subject_code || matches[0].semester !== content.semester ||
+        !sem || code !== content.exam_code || code[3] !== sem ||
+        Math.ceil(Number(sem) / 2) !== content.semester || !content.title.includes(content.year) ||
+        content.questions.length !== 9 || content.questions.some((q, i) =>
+          q.number !== i + 1 || !q.subQuestions.length || q.subQuestions.some(s => !s.text.trim()))) {
+      throw new Error('Invalid imported paper or mismatched printed code: ' + file);
+    }
+  }
   if (!content.id || !content.subject_name || !content.year) {
     throw new Error(`Corrupted metadata in ${file}`);
   }

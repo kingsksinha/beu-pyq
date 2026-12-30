@@ -1,0 +1,338 @@
+{
+  "id": "sem2_cpp_2024_100313",
+  "semester": 2,
+  "subject_code": "cpp",
+  "subject_name": "Object Oriented Programming using C++",
+  "year": "2024",
+  "exam_code": "100313",
+  "duration": "03 Hours",
+  "full_marks": "70",
+  "title": "Bihar Engineering University, Patna B.Tech 3rd Semester Exam., 2024 OBJECT ORIENTED PROGRAMMING USING C++ Time: 03 Hours Code: 100313 Semester: III Full Marks: 70",
+  "source": "https://www.beuconnect.in/pyq/cse/3rd-sem/object-oriented-programming-using-c",
+  "question_count": 9,
+  "total_subquestions": 26,
+  "max_freq": 1,
+  "has_mcq": true,
+  "instructions": [
+    "The marks are indicated in the right-hand margin.",
+    "There are NINE questions in this paper.",
+    "Attempt FIVE questions in all.",
+    "Question No. 1 is compulsory."
+  ],
+  "questions": [
+    {
+      "id": "sem2_cpp_2024_100313_q1",
+      "number": 1,
+      "title": "Q.1 Choose the correct option / answer the following (Any seven question only):",
+      "marks": "[2 x 7 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem2_cpp_2024_100313_q1_s1",
+          "subNumber": "a",
+          "text": "What is the default access specifier for class members in C++?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "public",
+            "protected",
+            "private",
+            "internal"
+          ]
+        },
+        {
+          "id": "sem2_cpp_2024_100313_q1_s2",
+          "subNumber": "b",
+          "text": "What will be the output of the following code?\n#include <iostream>\nclass Test {\npublic:\nTest() { std::cout << \"Constructor\"; }\n~Test() { std::cout << \"Destructor\"; }\n};\nint main() {\nTest t;\nreturn 0;\n}",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Constructor",
+            "ConstructorDestructor",
+            "Destructor",
+            "DestructorConstructor"
+          ]
+        },
+        {
+          "id": "sem2_cpp_2024_100313_q1_s3",
+          "subNumber": "c",
+          "text": "What will be the output of the following code?\n#include <iostream>\nvoid display(int x) { std::cout << \"Int\"; }\nvoid display(double x) { std::cout << \"Double\"; }\nint main() {\ndisplay(5.5f);\n}",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Int",
+            "Float",
+            "Double",
+            "Error"
+          ]
+        },
+        {
+          "id": "sem2_cpp_2024_100313_q1_s4",
+          "subNumber": "d",
+          "text": "What is the output of the following code snippet?\nint arr[] = {1, 2, 3};\nint* p = arr;\ncout << *(p + 1);",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "1",
+            "3",
+            "2",
+            "Error"
+          ]
+        },
+        {
+          "id": "sem2_cpp_2024_100313_q1_s5",
+          "subNumber": "e",
+          "text": "What is the output of the following code snippet?\nstring s = \"C++\";\ns += \" Rocks\";\ncout << s;",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "C++",
+            "C++ Rocks",
+            "Rocks",
+            "Error"
+          ]
+        },
+        {
+          "id": "sem2_cpp_2024_100313_q1_s6",
+          "subNumber": "f",
+          "text": "Which of the following statement is incorrect?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "A static member function cannot be declared as virtual function",
+            "Static and non-static functions with identical signatures cannot coexist in the same class in C++.",
+            "A static member function cannot access the “this pointer”",
+            "A non static member function can access only non static data members of a class."
+          ]
+        },
+        {
+          "id": "sem2_cpp_2024_100313_q1_s7",
+          "subNumber": "g",
+          "text": "Identify the correct function template syntax.",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "template function<T> void show(T t);",
+            "function template<T> show(T t);",
+            "template<class> show(T t);",
+            "template<typename T> void show(T t);"
+          ]
+        },
+        {
+          "id": "sem2_cpp_2024_100313_q1_s8",
+          "subNumber": "h",
+          "text": "What will be the output of this code?\n#include <iostream>\nclass Demo {\npublic:\nvoid show() { std::cout << \"Hello\"; }\n};\nint main() {\nDemo d, *ptr = &d;\nptr->show();\n}",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Hello",
+            "Error",
+            "show",
+            "None"
+          ]
+        },
+        {
+          "id": "sem2_cpp_2024_100313_q1_s9",
+          "subNumber": "i",
+          "text": "What happens when a derived class object is assigned to a base class pointer?\nclass Base { };\nclass Derived : public Base { };\nint main() {\nDerived d;\nBase* b = &d;\n}",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Error",
+            "Not allowed",
+            "Requires template",
+            "Upcasting; allowed"
+          ]
+        },
+        {
+          "id": "sem2_cpp_2024_100313_q1_s10",
+          "subNumber": "j",
+          "text": "What is the output of this code?\n#include <iostream>\nclass A {\npublic:\n~A() { std::cout << \"Destructor \"; }\n};\nint main() {\ntry {\nA a;\nthrow 1;\n} catch (...) {\nstd::cout << \"Caught\";\n}\n}",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Caught Destructor",
+            "Destructor Caught",
+            "Caught",
+            "Error"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sem2_cpp_2024_100313_q2",
+      "number": 2,
+      "title": "Q.2",
+      "marks": "[7+7=14]",
+      "subQuestions": [
+        {
+          "id": "sem2_cpp_2024_100313_q2_s1",
+          "subNumber": "a",
+          "text": "Explain the features of Object-Oriented Programming (OOP). How does OOP differ from the procedural programming paradigm? Also, list the advantages of using OOP in C++.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_cpp_2024_100313_q2_s2",
+          "subNumber": "b",
+          "text": "Differentiate between while, do-while, and for loops in C++. Write a program to print the Fibonacci series using any loop. Hint: Fibonacci series: 0, 1, 1, 2, 3, 5, 8, 13, 21….",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem2_cpp_2024_100313_q3",
+      "number": 3,
+      "title": "Q.3",
+      "marks": "[7+7=14]",
+      "subQuestions": [
+        {
+          "id": "sem2_cpp_2024_100313_q3_s1",
+          "subNumber": "a",
+          "text": "Write a C++ program using function overloading to calculate the area of a square, rectangle, and circle using three overloaded area() functions. Demonstrate all three in main() and explain how function overloading works.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_cpp_2024_100313_q3_s2",
+          "subNumber": "b",
+          "text": "Write a C++ program using the string class to input two strings, concatenate them, compare them, and find the length of the resulting string.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem2_cpp_2024_100313_q4",
+      "number": 4,
+      "title": "Q.4",
+      "marks": "[7+7=14]",
+      "subQuestions": [
+        {
+          "id": "sem2_cpp_2024_100313_q4_s1",
+          "subNumber": "a",
+          "text": "Differentiate between a struct and a class in C++. Explain with examples how data hiding and default access specifiers differ between the two.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_cpp_2024_100313_q4_s2",
+          "subNumber": "b",
+          "text": "Write a C++ program to define a class Account with data members like accountNumber, holderName, and balance. Include a default constructor to initialize default values, a parameterized constructor to assign specific values, and a destructor to display a message when the object is destroyed. In the main() function, create objects using both constructors. Also, briefly explain the role of constructors and destructors in C++.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem2_cpp_2024_100313_q5",
+      "number": 5,
+      "title": "Q.5",
+      "marks": "[7+7=14]",
+      "subQuestions": [
+        {
+          "id": "sem2_cpp_2024_100313_q5_s1",
+          "subNumber": "a",
+          "text": "Write a program to overload the + operator to add two complex numbers using a class Complex. Also, discuss the rules and limitations of operator overloading.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_cpp_2024_100313_q5_s2",
+          "subNumber": "b",
+          "text": "What is a function template in C++? Write a template function maximum() that returns the larger of two values. Demonstrate its use with integers, floats, and characters.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem2_cpp_2024_100313_q6",
+      "number": 6,
+      "title": "Q.6",
+      "marks": "[7+7=14]",
+      "subQuestions": [
+        {
+          "id": "sem2_cpp_2024_100313_q6_s1",
+          "subNumber": "a",
+          "text": "What is a virtual base class in C++? Explain its role in resolving the diamond problem with an example involving classes A, B, C, and D, where D inherits from both B and C, and B and C inherit from A.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_cpp_2024_100313_q6_s2",
+          "subNumber": "b",
+          "text": "Explain single and multiple inheritance in C++ with suitable examples. Write a program to demonstrate both types of inheritance. Also, discuss how ambiguity is handled in multiple inheritance.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem2_cpp_2024_100313_q7",
+      "number": 7,
+      "title": "Q.7",
+      "marks": "[7+7=14]",
+      "subQuestions": [
+        {
+          "id": "sem2_cpp_2024_100313_q7_s1",
+          "subNumber": "a",
+          "text": "Write a C++ program to demonstrate the use of an abstract class with a pure virtual function. Explain how this supports runtime polymorphism.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_cpp_2024_100313_q7_s2",
+          "subNumber": "b",
+          "text": "What is a void pointer in C++? Explain its use with an example. Also, demonstrate how a void pointer can be typecast to access different data types.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem2_cpp_2024_100313_q8",
+      "number": 8,
+      "title": "Q.8",
+      "marks": "[7+7=14]",
+      "subQuestions": [
+        {
+          "id": "sem2_cpp_2024_100313_q8_s1",
+          "subNumber": "a",
+          "text": "Write a C++ program to demonstrate a pointer to a class and a pointer to an object. Create a class Student and use a pointer to access its member functions. Explain the concept of dynamic object access using pointers.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_cpp_2024_100313_q8_s2",
+          "subNumber": "b",
+          "text": "Explain how arrays and pointers are related in C++. Write a program to process an array using pointers (e.g., calculate the sum of elements). Discuss pointer arithmetic with arrays.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem2_cpp_2024_100313_q9",
+      "number": 9,
+      "title": "Q.9",
+      "marks": "[7+7=14]",
+      "subQuestions": [
+        {
+          "id": "sem2_cpp_2024_100313_q9_s1",
+          "subNumber": "a",
+          "text": "What is exception handling in C++? Explain the purpose and working of the try, throw, and catch keywords with proper syntax. Also, briefly explain the concept of stack unwinding in the context of exceptions.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_cpp_2024_100313_q9_s2",
+          "subNumber": "b",
+          "text": "Write a program to handle division by zero using exception handling. Also, describe how control is transferred during an exception.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    }
+  ]
+}

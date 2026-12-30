@@ -1,0 +1,352 @@
+{
+  "id": "sem2_java_2025_105303",
+  "semester": 2,
+  "subject_code": "java",
+  "subject_name": "OOPs (JAVA) / Java Programming Language",
+  "year": "2025",
+  "exam_code": "105303",
+  "duration": "03 Hours",
+  "full_marks": "70",
+  "title": "Bihar Engineering University, Patna B.Tech 3rd Semester Exam., 2025 OBJECT ORIENTED PROGRAMMING USING JAVA Time: 03 Hours Code: 105303 Semester: III Full Marks: 70",
+  "source": "https://www.beuconnect.in/pyq/cse/3rd-sem/object-oriented-programming-using-java",
+  "question_count": 9,
+  "total_subquestions": 28,
+  "max_freq": 1,
+  "has_mcq": true,
+  "instructions": [
+    "The marks are indicated in the right-hand margin.",
+    "There are NINE questions in this paper.",
+    "Attempt FIVE questions in all.",
+    "Question No. 1 is compulsory."
+  ],
+  "questions": [
+    {
+      "id": "sem2_java_2025_105303_q1",
+      "number": 1,
+      "title": "Q.1 Choose the correct option / answer the following (Any seven question only):",
+      "marks": "[2 x 7 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem2_java_2025_105303_q1_s1",
+          "subNumber": "a",
+          "text": "Which of the following is not a core feature of Object-Oriented Programming?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Inheritance",
+            "Encapsulation",
+            "Polymorphism",
+            "Compilation"
+          ]
+        },
+        {
+          "id": "sem2_java_2025_105303_q1_s2",
+          "subNumber": "b",
+          "text": "What is the main purpose of a class in Java?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "To create objects",
+            "To store data only",
+            "To execute the program",
+            "To handle exceptions"
+          ]
+        },
+        {
+          "id": "sem2_java_2025_105303_q1_s3",
+          "subNumber": "c",
+          "text": "Which access modifier provides the highest visibility in Java?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Private",
+            "Protected",
+            "Public",
+            "Default"
+          ]
+        },
+        {
+          "id": "sem2_java_2025_105303_q1_s4",
+          "subNumber": "d",
+          "text": "Method overloading is an example of",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Compile-time polymorphism",
+            "Runtime polymorphism",
+            "Inheritance",
+            "Abstraction"
+          ]
+        },
+        {
+          "id": "sem2_java_2025_105303_q1_s5",
+          "subNumber": "e",
+          "text": "Method overriding demonstrates",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Compile-time polymorphism",
+            "Runtime polymorphism",
+            "Encapsulation",
+            "Abstraction"
+          ]
+        },
+        {
+          "id": "sem2_java_2025_105303_q1_s6",
+          "subNumber": "f",
+          "text": "Which of the following is used to achieve 100% abstraction in Java?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Abstract class",
+            "Interface",
+            "Final class",
+            "Static class"
+          ]
+        },
+        {
+          "id": "sem2_java_2025_105303_q1_s7",
+          "subNumber": "g",
+          "text": "A class can implement",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Only one interface",
+            "Multiple interfaces",
+            "Only one abstract class",
+            "Multiple abstract classes"
+          ]
+        },
+        {
+          "id": "sem2_java_2025_105303_q1_s8",
+          "subNumber": "h",
+          "text": "The Object class is",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "The root of all classes in Java",
+            "A user-defined class",
+            "An interface",
+            "A final class only"
+          ]
+        },
+        {
+          "id": "sem2_java_2025_105303_q1_s9",
+          "subNumber": "i",
+          "text": "Which keyword is used to import a package?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "package",
+            "import",
+            "include",
+            "using"
+          ]
+        },
+        {
+          "id": "sem2_java_2025_105303_q1_s10",
+          "subNumber": "j",
+          "text": "String class in Java is",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Mutable",
+            "Immutable",
+            "Abstract",
+            "Final but mutable"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sem2_java_2025_105303_q2",
+      "number": 2,
+      "title": "Q.2",
+      "marks": "[7+7=14]",
+      "subQuestions": [
+        {
+          "id": "sem2_java_2025_105303_q2_s1",
+          "subNumber": "a",
+          "text": "Explain the different types of access modifiers available in Java and describe their visibility scopes with suitable examples.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_java_2025_105303_q2_s2",
+          "subNumber": "b",
+          "text": "Explain the difference between procedural programming and object-oriented programming paradigms. Why is Java considered an object-oriented language?",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem2_java_2025_105303_q3",
+      "number": 3,
+      "title": "Q.3",
+      "marks": "[7+7=14]",
+      "subQuestions": [
+        {
+          "id": "sem2_java_2025_105303_q3_s1",
+          "subNumber": "a",
+          "text": "Describe the concept of method overloading and method overriding with the help of suitable examples from Java.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_java_2025_105303_q3_s2",
+          "subNumber": "b",
+          "text": "Explain the difference between an interface and an abstract class. How does Java support multiple inheritance using interfaces?",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem2_java_2025_105303_q4",
+      "number": 4,
+      "title": "Q.4",
+      "marks": "[7+7=14]",
+      "subQuestions": [
+        {
+          "id": "sem2_java_2025_105303_q4_s1",
+          "subNumber": "a",
+          "text": "Describe the exception hierarchy in Java. Differentiate between checked and unchecked exceptions with examples.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_java_2025_105303_q4_s2",
+          "subNumber": "b",
+          "text": "Write a complete Java program to demonstrate the use of constructors (default, parameterized, copy), method overloading, and the ‘this’ keyword.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem2_java_2025_105303_q5",
+      "number": 5,
+      "title": "Q.5",
+      "marks": "[7+7=14]",
+      "subQuestions": [
+        {
+          "id": "sem2_java_2025_105303_q5_s1",
+          "subNumber": "a",
+          "text": "Write a Java program to handle multiple exceptions using nested try-catch blocks and the finally clause. Include re-throwing of exceptions.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_java_2025_105303_q5_s2",
+          "subNumber": "b",
+          "text": "Write a JDBC program to connect to a database, insert a record into a “Student” table, and retrieve all records using the Collections Framework (ArrayList) to store the results.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem2_java_2025_105303_q6",
+      "number": 6,
+      "title": "Q.6",
+      "marks": "[7+7=14]",
+      "subQuestions": [
+        {
+          "id": "sem2_java_2025_105303_q6_s1",
+          "subNumber": "a",
+          "text": "Compare and contrast inheritance hierarchies with interface implementation. Analyze when you would prefer interfaces over abstract classes in a Java project.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_java_2025_105303_q6_s2",
+          "subNumber": "b",
+          "text": "Evaluate the impact of garbage collection and the finalize() method on Java program performance. Is it advisable to rely on finalize() for resource cleanup? Justify your answer.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem2_java_2025_105303_q7",
+      "number": 7,
+      "title": "Q.7",
+      "marks": "[7+7=14]",
+      "subQuestions": [
+        {
+          "id": "sem2_java_2025_105303_q7_s1",
+          "subNumber": "a",
+          "text": "“Multithreading improves performance but introduces complexity.” Critically evaluate this statement with reference to thread synchronization, priorities, and inter-thread communication.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_java_2025_105303_q7_s2",
+          "subNumber": "b",
+          "text": "Explain the key features of Object-Oriented Programming and describe how each feature provides advantages over procedural programming.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem2_java_2025_105303_q8",
+      "number": 8,
+      "title": "Q.8",
+      "marks": "[7+7=14]",
+      "subQuestions": [
+        {
+          "id": "sem2_java_2025_105303_q8_s1",
+          "subNumber": "a",
+          "text": "What is the purpose of break and continue statements in loops? Explain with examples.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_java_2025_105303_q8_s2",
+          "subNumber": "b",
+          "text": "Write a Java program to print all odd numbers between 1 to 50 using a while loop.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem2_java_2025_105303_q9",
+      "number": 9,
+      "title": "Q.9 Write short note on any two of the following:",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem2_java_2025_105303_q9_s1",
+          "subNumber": "a",
+          "text": "History of java",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_java_2025_105303_q9_s2",
+          "subNumber": "b",
+          "text": "Concept of Packages in Java",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_java_2025_105303_q9_s3",
+          "subNumber": "c",
+          "text": "Polymorphism",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_java_2025_105303_q9_s4",
+          "subNumber": "d",
+          "text": "Multiple inheritance",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    }
+  ]
+}

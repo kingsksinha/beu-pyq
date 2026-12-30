@@ -1,0 +1,352 @@
+{
+  "id": "sem2_de_2025_100403",
+  "semester": 2,
+  "subject_code": "de",
+  "subject_name": "Digital Electronics",
+  "year": "2025",
+  "exam_code": "100403",
+  "duration": "03 Hours",
+  "full_marks": "70",
+  "title": "Bihar Engineering University, Patna B.Tech 4th Semester Exam., 2025 DIGITAL ELECTRONICS Time: 03 Hours Code: 100403 Semester: IV Full Marks: 70",
+  "source": "https://www.beuconnect.in/pyq/electrical/4th-sem/digital-electronics",
+  "question_count": 9,
+  "total_subquestions": 28,
+  "max_freq": 1,
+  "has_mcq": true,
+  "instructions": [
+    "The marks are indicated in the right-hand margin.",
+    "There are NINE questions in this paper.",
+    "Attempt FIVE questions in all.",
+    "Question No. 1 is compulsory."
+  ],
+  "questions": [
+    {
+      "id": "sem2_de_2025_100403_q1",
+      "number": 1,
+      "title": "Q.1 Choose the correct option / answer the following (Any seven question only):",
+      "marks": "[2 x 7 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem2_de_2025_100403_q1_s1",
+          "subNumber": "a",
+          "text": "A DAC with reference voltage 5 V and 8 bits has an LSB =……",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "19.5 mV",
+            "39 mV",
+            "5 mV",
+            "78 mV"
+          ]
+        },
+        {
+          "id": "sem2_de_2025_100403_q1_s2",
+          "subNumber": "b",
+          "text": "A designer needs flexible logic. Best device",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "PAL",
+            "PLA",
+            "ROM",
+            "FPGA"
+          ]
+        },
+        {
+          "id": "sem2_de_2025_100403_q1_s3",
+          "subNumber": "c",
+          "text": "A 1-bit memory can be implemented using",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "2 XOR gates",
+            "2 NOR gates cross-coupled",
+            "1 inverter",
+            "3 OR gates"
+          ]
+        },
+        {
+          "id": "sem2_de_2025_100403_q1_s4",
+          "subNumber": "d",
+          "text": "RAM is",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Permanent",
+            "Volatile",
+            "Magnetic",
+            "Optical"
+          ]
+        },
+        {
+          "id": "sem2_de_2025_100403_q1_s5",
+          "subNumber": "e",
+          "text": "Which logic family has the lowest power consumption?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "TTL",
+            "ECL",
+            "CMOS",
+            "RTL"
+          ]
+        },
+        {
+          "id": "sem2_de_2025_100403_q1_s6",
+          "subNumber": "f",
+          "text": "BCD has how many valid binary combinations?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "8",
+            "9",
+            "10",
+            "12"
+          ]
+        },
+        {
+          "id": "sem2_de_2025_100403_q1_s7",
+          "subNumber": "g",
+          "text": "A Johnson counter with 5 FFs generates",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "5 states",
+            "10 states",
+            "8 states",
+            "16 states"
+          ]
+        },
+        {
+          "id": "sem2_de_2025_100403_q1_s8",
+          "subNumber": "h",
+          "text": "The Boolean function F = Σm(0,2,4,6) corresponds to which simplified form?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "A′B′",
+            "B′",
+            "A′",
+            "A′C′"
+          ]
+        },
+        {
+          "id": "sem2_de_2025_100403_q1_s9",
+          "subNumber": "i",
+          "text": "Expanding memory size requires",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Adding ALUs",
+            "Decoder only",
+            "Chip select logic",
+            "Encoder only"
+          ]
+        },
+        {
+          "id": "sem2_de_2025_100403_q1_s10",
+          "subNumber": "j",
+          "text": "Tri-state logic provides",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "High, Low, Open states",
+            "High, Low, Negative",
+            "Positive, Negative, Zero",
+            "High only"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sem2_de_2025_100403_q2",
+      "number": 2,
+      "title": "Q.2",
+      "marks": "[7+7=14]",
+      "subQuestions": [
+        {
+          "id": "sem2_de_2025_100403_q2_s1",
+          "subNumber": "a",
+          "text": "Design a counter with the following counting sequence: 0, 1, 3, 7, 6, 4, and repeat. Use T flip-flops.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_de_2025_100403_q2_s2",
+          "subNumber": "b",
+          "text": "Describe the weighted-resistor DAC. Derive its output voltage equation",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem2_de_2025_100403_q3",
+      "number": 3,
+      "title": "Q.3",
+      "marks": "[7+7=14]",
+      "subQuestions": [
+        {
+          "id": "sem2_de_2025_100403_q3_s1",
+          "subNumber": "a",
+          "text": "Design a full-subtractor with two half-subtractors and an OR gate.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_de_2025_100403_q3_s2",
+          "subNumber": "b",
+          "text": "Simplify the Boolean function:\nF = A′B′C′ + B′CD′ + A′BCD′ + AB′C′",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem2_de_2025_100403_q4",
+      "number": 4,
+      "title": "Q.4",
+      "marks": "[7+7=14]",
+      "subQuestions": [
+        {
+          "id": "sem2_de_2025_100403_q4_s1",
+          "subNumber": "a",
+          "text": "Explain the structure and operation of Programmable Logic Arrays (PLA).",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_de_2025_100403_q4_s2",
+          "subNumber": "b",
+          "text": "Discuss the fabrication characteristics of CMOS devices. Explain why CMOS is preferred in modern VLSI systems.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem2_de_2025_100403_q5",
+      "number": 5,
+      "title": "Q.5",
+      "marks": "[7+7=14]",
+      "subQuestions": [
+        {
+          "id": "sem2_de_2025_100403_q5_s1",
+          "subNumber": "a",
+          "text": "Implement a full-adder circuit with a 3 × 8 decoder and two OR gates.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_de_2025_100403_q5_s2",
+          "subNumber": "b",
+          "text": "Implement JK flip-flop using SR flip-flop.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem2_de_2025_100403_q6",
+      "number": 6,
+      "title": "Q.6",
+      "marks": "[7+7=14]",
+      "subQuestions": [
+        {
+          "id": "sem2_de_2025_100403_q6_s1",
+          "subNumber": "a",
+          "text": "Implement the Boolean function:\nF = AB′CD′ + A′BCD + AB′C′D + A′BC′D\nWith exclusive-OR and AND gates.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_de_2025_100403_q6_s2",
+          "subNumber": "b",
+          "text": "Describe the weighted-resistor DAC. Derive its output voltage equation.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem2_de_2025_100403_q7",
+      "number": 7,
+      "title": "Q.7",
+      "marks": "[7+7=14]",
+      "subQuestions": [
+        {
+          "id": "sem2_de_2025_100403_q7_s1",
+          "subNumber": "a",
+          "text": "Explain the internal working of the TTL NAND gate using a transistor-level diagram.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_de_2025_100403_q7_s2",
+          "subNumber": "b",
+          "text": "Explain CCD (Charge Coupled Device) memory. Describe its operation and practical uses.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem2_de_2025_100403_q8",
+      "number": 8,
+      "title": "Q.8",
+      "marks": "[7+7=14]",
+      "subQuestions": [
+        {
+          "id": "sem2_de_2025_100403_q8_s1",
+          "subNumber": "a",
+          "text": "Implement the logic expression using a 4:1 mux variable. Assume variable AC as the select line\nf(A,B,C) = Σm(1,2,3,5,6,7)",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_de_2025_100403_q8_s2",
+          "subNumber": "b",
+          "text": "Design a BCD- to-excess-3 code converter logic circuit.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem2_de_2025_100403_q9",
+      "number": 9,
+      "title": "Q.9 Write short note on any two of the following:",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem2_de_2025_100403_q9_s1",
+          "subNumber": "a",
+          "text": "Explain the master-slave flip-flop operation.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_de_2025_100403_q9_s2",
+          "subNumber": "b",
+          "text": "Compare JK, T, and D flip-flops.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_de_2025_100403_q9_s3",
+          "subNumber": "c",
+          "text": "What is tri-state logic? Explain how it enables bus-oriented communication.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_de_2025_100403_q9_s4",
+          "subNumber": "d",
+          "text": "Describe single-slope and dual-slope ADCs.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,366 @@
+{
+  "id": "sem1_pps_2026_100203",
+  "semester": 1,
+  "subject_code": "pps",
+  "subject_name": "Programming For Problem Solving",
+  "year": "2026",
+  "exam_code": "100203",
+  "duration": "03 Hours",
+  "full_marks": "70",
+  "title": "Bihar Engineering University, Patna B.Tech 2nd Semester Examination - 2026 Programming for Problem Solving Time: 03 Hours Code: 100203 Full Marks: 70",
+  "source": "https://www.beuconnect.in/pyq/first-year/2nd-sem/programming-for-problem-solving",
+  "question_count": 9,
+  "total_subquestions": 28,
+  "max_freq": 1,
+  "has_mcq": true,
+  "instructions": [
+    "The marks are indicated in the right-hand margin.",
+    "There are NINE questions in this paper.",
+    "Attempt FIVE questions in all.",
+    "Question No. 1 is compulsory."
+  ],
+  "questions": [
+    {
+      "id": "sem1_pps_2026_100203_q1",
+      "number": 1,
+      "title": "Q.1 Choose the correct option / answer the following (Any seven question only):",
+      "marks": "[2×7=14]",
+      "subQuestions": [
+        {
+          "id": "sem1_pps_2026_100203_q1_s1",
+          "subNumber": "a",
+          "text": "What is the output of the following C-code?\nmain()\n{\nint j = 4;\n(!j != 1 ? printf(\"\\nWelcome\") : printf(\"\\nGood Bye\"));\n}",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Welcome",
+            "Good Bye",
+            "Welcome Good Bye",
+            "Compilation Error"
+          ]
+        },
+        {
+          "id": "sem1_pps_2026_100203_q1_s2",
+          "subNumber": "b",
+          "text": "The purpose of \"r+\" mode is to",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Open file only for reading",
+            "Open file only for writing",
+            "Open file for both reading and writing",
+            "None of these"
+          ]
+        },
+        {
+          "id": "sem1_pps_2026_100203_q1_s3",
+          "subNumber": "c",
+          "text": "Which of the following is a bitwise operator?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "<",
+            "<=",
+            "<<",
+            "&&"
+          ]
+        },
+        {
+          "id": "sem1_pps_2026_100203_q1_s4",
+          "subNumber": "d",
+          "text": "Members of a union use",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Different storage locations",
+            "No storage locations",
+            "Same storage locations",
+            "None of these"
+          ]
+        },
+        {
+          "id": "sem1_pps_2026_100203_q1_s5",
+          "subNumber": "e",
+          "text": "Consider the following function implemented in C:\nvoid printxy(int x, int y)\n{\nint *ptr;\nx = 0;\nptr = &x;\ny = *ptr;\n*ptr = 1;\nprintf(\"%d,%d\", x, y);\n}",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "0, 0",
+            "0, 1",
+            "1, 0",
+            "1, 1"
+          ]
+        },
+        {
+          "id": "sem1_pps_2026_100203_q1_s6",
+          "subNumber": "f",
+          "text": "The size of a pointer to a float array of size 10 is",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "40 bytes",
+            "4 bytes",
+            "20 bytes",
+            "Can't be determined"
+          ]
+        },
+        {
+          "id": "sem1_pps_2026_100203_q1_s7",
+          "subNumber": "g",
+          "text": "A function may contain",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "One return statement",
+            "More than two return statements",
+            "Two return statements",
+            "None of these"
+          ]
+        },
+        {
+          "id": "sem1_pps_2026_100203_q1_s8",
+          "subNumber": "h",
+          "text": "What would be the output of the following program?\nint main()\n{\nfloat a = 3.15529;\nprintf(\"\\n%6.2f\", a);\n}",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "16",
+            "15",
+            "15529",
+            "Compilation error"
+          ]
+        },
+        {
+          "id": "sem1_pps_2026_100203_q1_s9",
+          "subNumber": "i",
+          "text": "Determine the output for the given program:\n#include<stdio.h>\n#define mul(x) x*8\nint main()\n{\nint y = mul(10/3);\nprintf(\"%d\", y);\n}",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "0",
+            "24",
+            "24.33",
+            "26.64"
+          ]
+        },
+        {
+          "id": "sem1_pps_2026_100203_q1_s10",
+          "subNumber": "j",
+          "text": "In C, if you pass an array as an argument to a function, what actually gets passed?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Value of elements in array",
+            "Base address of the array",
+            "First element of the array",
+            "Address of the last element of array"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sem1_pps_2026_100203_q2",
+      "number": 2,
+      "title": "Q.2",
+      "marks": "",
+      "subQuestions": [
+        {
+          "id": "sem1_pps_2026_100203_q2_s1",
+          "subNumber": "a",
+          "text": "Explain the role of operating system and compiler. Differentiate between syntax errors and logical errors in programming with appropriate examples.",
+          "freq": 1,
+          "stars": "",
+          "marks": "[7]"
+        },
+        {
+          "id": "sem1_pps_2026_100203_q2_s2",
+          "subNumber": "b",
+          "text": "Define Algorithm along with its characteristics. Draw the flowchart to illustrate the concept of break and continue statements taking suitable examples.",
+          "freq": 1,
+          "stars": "",
+          "marks": "[7]"
+        }
+      ]
+    },
+    {
+      "id": "sem1_pps_2026_100203_q3",
+      "number": 3,
+      "title": "Q.3",
+      "marks": "",
+      "subQuestions": [
+        {
+          "id": "sem1_pps_2026_100203_q3_s1",
+          "subNumber": "a",
+          "text": "What is tail recursion? Write a recursive function to display the first n terms of the Fibonacci series. Also write the main program.",
+          "freq": 1,
+          "stars": "",
+          "marks": "[7]"
+        },
+        {
+          "id": "sem1_pps_2026_100203_q3_s2",
+          "subNumber": "b",
+          "text": "Write a C program to find the greatest of the three numbers entered through the keyboard using (i) nested if-else and (ii) conditional operators.",
+          "freq": 1,
+          "stars": "",
+          "marks": "[7]"
+        }
+      ]
+    },
+    {
+      "id": "sem1_pps_2026_100203_q4",
+      "number": 4,
+      "title": "Q.4",
+      "marks": "",
+      "subQuestions": [
+        {
+          "id": "sem1_pps_2026_100203_q4_s1",
+          "subNumber": "a",
+          "text": "Write a C program to generate the following pattern:\nGFEDCBA\nFEDCBA\nEDCBA\nDCBA\nCBA\nBA\nA",
+          "freq": 1,
+          "stars": "",
+          "marks": "[7]"
+        },
+        {
+          "id": "sem1_pps_2026_100203_q4_s2",
+          "subNumber": "b",
+          "text": "Compare the working of while and do-while loops using flow diagram and examples.",
+          "freq": 1,
+          "stars": "",
+          "marks": "[7]"
+        }
+      ]
+    },
+    {
+      "id": "sem1_pps_2026_100203_q5",
+      "number": 5,
+      "title": "Q.5",
+      "marks": "",
+      "subQuestions": [
+        {
+          "id": "sem1_pps_2026_100203_q5_s1",
+          "subNumber": "a",
+          "text": "Compare switch and else-if ladder. Write a program in C which prints all the digits of a positive integer number entered by user into words. E.g., if 732 is entered through the keyboard, the program should output \"seven three two\".",
+          "freq": 1,
+          "stars": "",
+          "marks": "[7]"
+        },
+        {
+          "id": "sem1_pps_2026_100203_q5_s2",
+          "subNumber": "b",
+          "text": "Discuss about some built-in string functions. Write a C program to test whether a given string is a palindrome string.",
+          "freq": 1,
+          "stars": "",
+          "marks": "[7]"
+        }
+      ]
+    },
+    {
+      "id": "sem1_pps_2026_100203_q6",
+      "number": 6,
+      "title": "Q.6",
+      "marks": "",
+      "subQuestions": [
+        {
+          "id": "sem1_pps_2026_100203_q6_s1",
+          "subNumber": "a",
+          "text": "Discuss the difference between Call by value and Call by reference with suitable examples.",
+          "freq": 1,
+          "stars": "",
+          "marks": "[7]"
+        },
+        {
+          "id": "sem1_pps_2026_100203_q6_s2",
+          "subNumber": "b",
+          "text": "Explain the memory representation of one- and two-dimensional arrays in C programming with neat diagrams. Write a C program to multiply matrices A1 (m×n) and A2 (n×q) and store the results in matrix R (m×q).",
+          "freq": 1,
+          "stars": "",
+          "marks": "[7]"
+        }
+      ]
+    },
+    {
+      "id": "sem1_pps_2026_100203_q7",
+      "number": 7,
+      "title": "Q.7",
+      "marks": "",
+      "subQuestions": [
+        {
+          "id": "sem1_pps_2026_100203_q7_s1",
+          "subNumber": "a",
+          "text": "Differentiate between structure and union. For what kind of applications are unions useful? Explain with an example.",
+          "freq": 1,
+          "stars": "",
+          "marks": "[7]"
+        },
+        {
+          "id": "sem1_pps_2026_100203_q7_s2",
+          "subNumber": "b",
+          "text": "Arrange the following given numbers in ascending order using selection sort technique: 17, 7, 4, 9, 11, 3, 15. Clearly explain every pass. Write a C function to implement selection sort and analyse its performance in terms of time complexity.",
+          "freq": 1,
+          "stars": "",
+          "marks": "[7]"
+        }
+      ]
+    },
+    {
+      "id": "sem1_pps_2026_100203_q8",
+      "number": 8,
+      "title": "Q.8",
+      "marks": "",
+      "subQuestions": [
+        {
+          "id": "sem1_pps_2026_100203_q8_s1",
+          "subNumber": "a",
+          "text": "Write a C program using structures to read the following information of 50 employees: employee name, employee id-number, experience (in years) and salary. The program should print the number and names of all the employees who have 5 years or more experience but salary less than Rs. 10,000.",
+          "freq": 1,
+          "stars": "",
+          "marks": "[7]"
+        },
+        {
+          "id": "sem1_pps_2026_100203_q8_s2",
+          "subNumber": "b",
+          "text": "Write a program in C to count the number of lines, words, and characters in a given text file.",
+          "freq": 1,
+          "stars": "",
+          "marks": "[7]"
+        }
+      ]
+    },
+    {
+      "id": "sem1_pps_2026_100203_q9",
+      "number": 9,
+      "title": "Q.9 Write short note on any two of the following:",
+      "marks": "[7×2=14]",
+      "subQuestions": [
+        {
+          "id": "sem1_pps_2026_100203_q9_s1",
+          "subNumber": "a",
+          "text": "Operator Precedence and Associativity",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem1_pps_2026_100203_q9_s2",
+          "subNumber": "b",
+          "text": "Bitwise Operators",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem1_pps_2026_100203_q9_s3",
+          "subNumber": "c",
+          "text": "Pointer to an Array",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem1_pps_2026_100203_q9_s4",
+          "subNumber": "d",
+          "text": "Binary Search",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    }
+  ]
+}

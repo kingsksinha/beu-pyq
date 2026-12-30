@@ -1,0 +1,352 @@
+{
+  "id": "sem4_application-of-iot-in-robotics_2025_155703",
+  "semester": 4,
+  "subject_code": "application-of-iot-in-robotics",
+  "subject_name": "Application of IoT in Robotics",
+  "year": "2025",
+  "exam_code": "155703",
+  "duration": "03 Hours",
+  "full_marks": "70",
+  "title": "Bihar Engineering University, Patna B.Tech 7th Semester Exam., 2025 Application of IoT in Robotics Time: 03 Hours Code: 155703 Semester: VII Full Marks: 70",
+  "source": "https://www.beuconnect.in/pyq/cse/7th-sem/application-of-iot-in-robotics",
+  "question_count": 9,
+  "total_subquestions": 28,
+  "max_freq": 1,
+  "has_mcq": true,
+  "instructions": [
+    "The marks are indicated in the right-hand margin.",
+    "There are NINE questions in this paper.",
+    "Attempt FIVE questions in all.",
+    "Question No. 1 is compulsory."
+  ],
+  "questions": [
+    {
+      "id": "sem4_application-of-iot-in-robotics_2025_155703_q1",
+      "number": 1,
+      "title": "Q.1 Choose the correct option/ answer in the following(Any seven question only):",
+      "marks": "[2 x 7 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem4_application-of-iot-in-robotics_2025_155703_q1_s1",
+          "subNumber": "a",
+          "text": "LoRa technology is mainly used for",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "High data rate communication",
+            "Long-range low-power communication",
+            "Short-range indoor networking",
+            "Wired sensor networks"
+          ]
+        },
+        {
+          "id": "sem4_application-of-iot-in-robotics_2025_155703_q1_s2",
+          "subNumber": "b",
+          "text": "Actuators convert",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Electrical energy into motion",
+            "Software into hardware",
+            "Data into signals",
+            "Heat into electricity"
+          ]
+        },
+        {
+          "id": "sem4_application-of-iot-in-robotics_2025_155703_q1_s3",
+          "subNumber": "c",
+          "text": "Which protocol is lightweight and suitable for IoT robotics?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "HTTP",
+            "MQTT",
+            "FTP",
+            "SMTP"
+          ]
+        },
+        {
+          "id": "sem4_application-of-iot-in-robotics_2025_155703_q1_s4",
+          "subNumber": "d",
+          "text": "Digital Twin refers to",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Backup robot",
+            "Robot clone",
+            "Virtual replica of physical system",
+            "Simulation software only"
+          ]
+        },
+        {
+          "id": "sem4_application-of-iot-in-robotics_2025_155703_q1_s5",
+          "subNumber": "e",
+          "text": "Which communication technology is used for short range communication?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Wi-Fi",
+            "LTE",
+            "ZigBee",
+            "Ethernet"
+          ]
+        },
+        {
+          "id": "sem4_application-of-iot-in-robotics_2025_155703_q1_s6",
+          "subNumber": "f",
+          "text": "The process which combines data from multiple devices into a unified format at the IoT gateway is called",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Data enrichment",
+            "Device authentication",
+            "Data consolidation",
+            "Packet routing"
+          ]
+        },
+        {
+          "id": "sem4_application-of-iot-in-robotics_2025_155703_q1_s7",
+          "subNumber": "g",
+          "text": "CSV data format is best described as",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Binary structured data",
+            "Comma-separated plain text data",
+            "Hierarchical data format",
+            "Encrypted data format"
+          ]
+        },
+        {
+          "id": "sem4_application-of-iot-in-robotics_2025_155703_q1_s8",
+          "subNumber": "h",
+          "text": "Edge computing refers to",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Processing data only in the cloud",
+            "Storing data in remote servers",
+            "Processing data near the data source",
+            "Using only centralized systems"
+          ]
+        },
+        {
+          "id": "sem4_application-of-iot-in-robotics_2025_155703_q1_s9",
+          "subNumber": "i",
+          "text": "Select the IoT platform for device telemetry and cloud integration provided by Microsoft.",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Azure Functions",
+            "Azure IoT Hub",
+            "Azure DevOps",
+            "Azure Storage"
+          ]
+        },
+        {
+          "id": "sem4_application-of-iot-in-robotics_2025_155703_q1_s10",
+          "subNumber": "j",
+          "text": "MQTT follows which communication model?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Client–Server",
+            "Publish–Subscribe",
+            "Peer-to-Peer",
+            "Master–Slave"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sem4_application-of-iot-in-robotics_2025_155703_q2",
+      "number": 2,
+      "title": "Q.2 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem4_application-of-iot-in-robotics_2025_155703_q2_s1",
+          "subNumber": "a",
+          "text": "Define the Internet of Things. Explain its main components and describe the architecture of an IoT system with a neat block diagram.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem4_application-of-iot-in-robotics_2025_155703_q2_s2",
+          "subNumber": "b",
+          "text": "Explain how robotic perception is enhanced using IoT sensors. Discuss the role of multi-sensor data in improving environmental awareness and decision-making in robots.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem4_application-of-iot-in-robotics_2025_155703_q3",
+      "number": 3,
+      "title": "Q.3 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem4_application-of-iot-in-robotics_2025_155703_q3_s1",
+          "subNumber": "a",
+          "text": "Describe various types of IoT sensors and actuators used in robotic systems. Discuss the selection criteria of sensors and actuators for robotic systems.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem4_application-of-iot-in-robotics_2025_155703_q3_s2",
+          "subNumber": "b",
+          "text": "Explain the interfacing of IoT sensors and actuators with microcontrollers on the Raspberry Pi platform.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem4_application-of-iot-in-robotics_2025_155703_q4",
+      "number": 4,
+      "title": "Q.4 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem4_application-of-iot-in-robotics_2025_155703_q4_s1",
+          "subNumber": "a",
+          "text": "How data enrichment and data consolidation functions are performed at IoT Gateway? Describe with suitable example.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem4_application-of-iot-in-robotics_2025_155703_q4_s2",
+          "subNumber": "b",
+          "text": "What are the internet connectivity options in IoT devices? Highlight the role of IPv6 in large-scale IoT deployments.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem4_application-of-iot-in-robotics_2025_155703_q5",
+      "number": 5,
+      "title": "Q.5 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem4_application-of-iot-in-robotics_2025_155703_q5_s1",
+          "subNumber": "a",
+          "text": "How middleware helps in integrating IoT devices with robotic systems? Discuss how device abstraction and data management is done at middleware.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem4_application-of-iot-in-robotics_2025_155703_q5_s2",
+          "subNumber": "b",
+          "text": "Why is edge computing important in robotics? Discuss its advantages over cloud-only computing with suitable examples.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem4_application-of-iot-in-robotics_2025_155703_q6",
+      "number": 6,
+      "title": "Q.6 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem4_application-of-iot-in-robotics_2025_155703_q6_s1",
+          "subNumber": "a",
+          "text": "Explain the process of data acquisition from IoT sensors and actuators in robotic systems. Describe various data logging formats used in IoT-based robotic systems.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem4_application-of-iot-in-robotics_2025_155703_q6_s2",
+          "subNumber": "b",
+          "text": "What are data processing techniques in IoT systems? Explain filtering, aggregation and normalization techniques used for processing sensor data in robotics with suitable examples.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem4_application-of-iot-in-robotics_2025_155703_q7",
+      "number": 7,
+      "title": "Q.7 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem4_application-of-iot-in-robotics_2025_155703_q7_s1",
+          "subNumber": "a",
+          "text": "Describe autonomous delivery robots. Explain how IoT technologies like sensors, GPS, cloud connectivity and real-time data analysis enable autonomous navigation and delivery.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem4_application-of-iot-in-robotics_2025_155703_q7_s2",
+          "subNumber": "b",
+          "text": "What is Industrial IoT? Explain various IIoT-based robotics applications in manufacturing industries such as automation, predictive maintenance and smart production lines.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem4_application-of-iot-in-robotics_2025_155703_q8",
+      "number": 8,
+      "title": "Q.8 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem4_application-of-iot-in-robotics_2025_155703_q8_s1",
+          "subNumber": "a",
+          "text": "How M2M system layers ensure design standardization in IoT systems to support interoperability among heterogeneous devices?",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem4_application-of-iot-in-robotics_2025_155703_q8_s2",
+          "subNumber": "b",
+          "text": "Discuss the case study of IoT-enabled drones. Explain their architecture and various applications in surveillance, agriculture and disaster management.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem4_application-of-iot-in-robotics_2025_155703_q9",
+      "number": 9,
+      "title": "Q.9 Write short note on any two of the following:",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem4_application-of-iot-in-robotics_2025_155703_q9_s1",
+          "subNumber": "a",
+          "text": "Types of robots",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem4_application-of-iot-in-robotics_2025_155703_q9_s2",
+          "subNumber": "b",
+          "text": "IoT in Healthcare",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem4_application-of-iot-in-robotics_2025_155703_q9_s3",
+          "subNumber": "c",
+          "text": "Web communication protocols",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem4_application-of-iot-in-robotics_2025_155703_q9_s4",
+          "subNumber": "d",
+          "text": "Google Cloud IoT",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    }
+  ]
+}

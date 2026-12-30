@@ -1,0 +1,352 @@
+{
+  "id": "sem3_digicom_2026_104602",
+  "semester": 3,
+  "subject_code": "digicom",
+  "subject_name": "Digital Communication",
+  "year": "2026",
+  "exam_code": "104602",
+  "duration": "03 Hours",
+  "full_marks": "70",
+  "title": "Bihar Engineering University, Patna B.Tech 6th Semester Exam., 2026 DIGITAL COMMUNICATION Time: 03 Hours Code: 104602 Semester: VI Full Marks: 70",
+  "source": "https://www.beuconnect.in/pyq/ece/6th-sem/digital-communication",
+  "question_count": 9,
+  "total_subquestions": 28,
+  "max_freq": 1,
+  "has_mcq": true,
+  "instructions": [
+    "The marks are indicated in the right-hand margin.",
+    "There are NINE questions in this paper.",
+    "Attempt FIVE questions in all.",
+    "Question No. 1 is compulsory."
+  ],
+  "questions": [
+    {
+      "id": "sem3_digicom_2026_104602_q1",
+      "number": 1,
+      "title": "Q.1 Choose the correct option / answer the following (Any seven question only):",
+      "marks": "[2 x 7 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_digicom_2026_104602_q1_s1",
+          "subNumber": "a",
+          "text": "In a PCM system with uniform quantization, increasing the number of bits from 8 to 9 will reduce the quantization noise power by a factor of",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "9",
+            "4",
+            "8",
+            "2"
+          ]
+        },
+        {
+          "id": "sem3_digicom_2026_104602_q1_s2",
+          "subNumber": "b",
+          "text": "Which one of the following is an analog system?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "PCM",
+            "Delta modulation",
+            "Differential PCM",
+            "PAM"
+          ]
+        },
+        {
+          "id": "sem3_digicom_2026_104602_q1_s3",
+          "subNumber": "c",
+          "text": "The main advantage of DPCM over conventional PCM is",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Higher quantization error",
+            "Reduced number of bits required for a given quality",
+            "Elimination of sampling",
+            "Elimination of encoding"
+          ]
+        },
+        {
+          "id": "sem3_digicom_2026_104602_q1_s4",
+          "subNumber": "d",
+          "text": "Non-coherent FSK detection has the advantage that it",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Does not require phase synchronization with the carrier",
+            "Requires perfect carrier phase recovery",
+            "Always has zero error probability",
+            "Requires no receiver"
+          ]
+        },
+        {
+          "id": "sem3_digicom_2026_104602_q1_s5",
+          "subNumber": "e",
+          "text": "In flat-top sampling, the sampled pulse",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Changes continuously during the sampling interval",
+            "Has zero amplitude",
+            "Maintains a constant amplitude during the sampling interval",
+            "Has a triangular shape"
+          ]
+        },
+        {
+          "id": "sem3_digicom_2026_104602_q1_s6",
+          "subNumber": "f",
+          "text": "The primary purpose of a matched filter is to",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Maximize signal power at all frequencies",
+            "Eliminate the carrier",
+            "Maximize output SNR at a specified sampling instant",
+            "Increase bandwidth"
+          ]
+        },
+        {
+          "id": "sem3_digicom_2026_104602_q1_s7",
+          "subNumber": "g",
+          "text": "If the available bandwidth is divided among several FDM users, increasing the number of users generally results in",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "More bandwidth per user",
+            "Less bandwidth per user",
+            "Zero total bandwidth",
+            "Elimination of interference"
+          ]
+        },
+        {
+          "id": "sem3_digicom_2026_104602_q1_s8",
+          "subNumber": "h",
+          "text": "The raised-cosine spectrum is mainly used for",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Increasing quantization noise",
+            "Controlling bandwidth while satisfying the zero-ISI criterion",
+            "Removing the transmitter",
+            "Generating thermal noise"
+          ]
+        },
+        {
+          "id": "sem3_digicom_2026_104602_q1_s9",
+          "subNumber": "i",
+          "text": "An analog signal contains frequency components from 2 kHz to 5 kHz. If it is sampled at 6 kHz, which problem is most likely to occur?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Quantization noise",
+            "Thermal noise",
+            "Aliasing",
+            "Inter-symbol interference"
+          ]
+        },
+        {
+          "id": "sem3_digicom_2026_104602_q1_s10",
+          "subNumber": "j",
+          "text": "Adaptive delta modulation reduces slope-overload distortion by",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Decreasing sampling frequency",
+            "Increasing the step size when the signal changes rapidly",
+            "Eliminating quantization",
+            "Removing the feedback path"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sem3_digicom_2026_104602_q2",
+      "number": 2,
+      "title": "Q.2 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_digicom_2026_104602_q2_s1",
+          "subNumber": "a",
+          "text": "Derive the expression for probability of error for QPSK signal.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_digicom_2026_104602_q2_s2",
+          "subNumber": "b",
+          "text": "Represent the data stream '101110' using NRZ, RZ, Manchester, AMI and Bipolar line coding techniques.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_digicom_2026_104602_q3",
+      "number": 3,
+      "title": "Q.3 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_digicom_2026_104602_q3_s1",
+          "subNumber": "a",
+          "text": "If a voice frequency signal is sampled at the rate of 32,000 samples/sec and characterized by peak value of 2 volts, determine the value of step size to avoid slope overload. What is quantization noise power and corresponding SNR? Assume bandwidth of signal as 4 kHz.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_digicom_2026_104602_q3_s2",
+          "subNumber": "b",
+          "text": "Define probability of error and explain factors affecting BER in digital communication systems.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_digicom_2026_104602_q4",
+      "number": 4,
+      "title": "Q.4 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_digicom_2026_104602_q4_s1",
+          "subNumber": "a",
+          "text": "Explain Binary Phase Shift Keying generation and coherent demodulation.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_digicom_2026_104602_q4_s2",
+          "subNumber": "b",
+          "text": "State and explain the sampling theorem. Discuss the conditions that must be satisfied for faithful reconstruction of a band-limited signal.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_digicom_2026_104602_q5",
+      "number": 5,
+      "title": "Q.5 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_digicom_2026_104602_q5_s1",
+          "subNumber": "a",
+          "text": "Draw and explain the QPSK constellation diagram.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_digicom_2026_104602_q5_s2",
+          "subNumber": "b",
+          "text": "Explain the generation and detection process in CDMA systems.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_digicom_2026_104602_q6",
+      "number": 6,
+      "title": "Q.6 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_digicom_2026_104602_q6_s1",
+          "subNumber": "a",
+          "text": "Explain Adaptive Delta Modulation and its advantages over conventional Delta Modulation.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_digicom_2026_104602_q6_s2",
+          "subNumber": "b",
+          "text": "Consider a random process x(t) = 3v(t) − 8, where v(t) is a zero mean stationary random process with R_(v)(τ) = 4e^(−5|τ|). Calculate the power in x(t).",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_digicom_2026_104602_q7",
+      "number": 7,
+      "title": "Q.7 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_digicom_2026_104602_q7_s1",
+          "subNumber": "a",
+          "text": "Find the Nyquist rate and the Nyquist interval for the signal x(t) = 1/(2π) cos(4000πt) cos(1000πt)",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_digicom_2026_104602_q7_s2",
+          "subNumber": "b",
+          "text": "Derive the probability of error for coherent Binary FSK and Binary PSK.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_digicom_2026_104602_q8",
+      "number": 8,
+      "title": "Q.8 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_digicom_2026_104602_q8_s1",
+          "subNumber": "a",
+          "text": "What is aperture effect and explain how to reduce it.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_digicom_2026_104602_q8_s2",
+          "subNumber": "b",
+          "text": "Explain non-uniform quantization using companding techniques. Discuss μ-law and A-law companding.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_digicom_2026_104602_q9",
+      "number": 9,
+      "title": "Q.9 Write short notes on any two of the following:",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_digicom_2026_104602_q9_s1",
+          "subNumber": "a",
+          "text": "ASK, FSK and PSK",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_digicom_2026_104602_q9_s2",
+          "subNumber": "b",
+          "text": "Inter-Symbol Interference",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_digicom_2026_104602_q9_s3",
+          "subNumber": "c",
+          "text": "Frequency division multiplexing",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_digicom_2026_104602_q9_s4",
+          "subNumber": "d",
+          "text": "Matched Filter",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    }
+  ]
+}

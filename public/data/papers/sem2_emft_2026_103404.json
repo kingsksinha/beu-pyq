@@ -1,0 +1,352 @@
+{
+  "id": "sem2_emft_2026_103404",
+  "semester": 2,
+  "subject_code": "emft",
+  "subject_name": "Electromagnetic Field Theory",
+  "year": "2026",
+  "exam_code": "103404",
+  "duration": "03 Hours",
+  "full_marks": "70",
+  "title": "Bihar Engineering University, Patna B.Tech 4th Semester Exam., 2026 ELECTROMAGNETIC FIELD THEORY Time: 03 Hours Code: 103404 Semester: IV Full Marks: 70",
+  "source": "https://www.beuconnect.in/pyq/electrical/4th-sem/electromagnetic-field-theory",
+  "question_count": 9,
+  "total_subquestions": 28,
+  "max_freq": 1,
+  "has_mcq": true,
+  "instructions": [
+    "The marks are indicated in the right-hand margin.",
+    "There are NINE questions in this paper.",
+    "Attempt FIVE questions in all.",
+    "Question No. 1 is compulsory."
+  ],
+  "questions": [
+    {
+      "id": "sem2_emft_2026_103404_q1",
+      "number": 1,
+      "title": "Q.1 Choose the correct option / answer the following (Any seven question only):",
+      "marks": "[2 x 7 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem2_emft_2026_103404_q1_s1",
+          "subNumber": "a",
+          "text": "The component of 6a_(x) + 2a_(y) − 3a_(z) along 3a_(x) − 4a_(y) is",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "−12a_(x) − 9a_(y) − 3a_(z)",
+            "30a_(x) − 40a_(y)",
+            "2",
+            "10"
+          ]
+        },
+        {
+          "id": "sem2_emft_2026_103404_q1_s2",
+          "subNumber": "b",
+          "text": "Where surfaces ρ=2 and z=1 intersect is",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "An infinite plane",
+            "A circle",
+            "Semi-infinite plane",
+            "A cylinder"
+          ]
+        },
+        {
+          "id": "sem2_emft_2026_103404_q1_s3",
+          "subNumber": "c",
+          "text": "Which of the following is zero?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "grad div",
+            "div grad",
+            "curl grad",
+            "curl curl"
+          ]
+        },
+        {
+          "id": "sem2_emft_2026_103404_q1_s4",
+          "subNumber": "d",
+          "text": "The divergence of a vector field is a",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Scalar",
+            "Unit vector",
+            "Vector",
+            "None of above"
+          ]
+        },
+        {
+          "id": "sem2_emft_2026_103404_q1_s5",
+          "subNumber": "e",
+          "text": "The electric field and electric potential are related by",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "E = ∇V",
+            "E = ∇ × V",
+            "E = −∇V",
+            "E = ∇.V"
+          ]
+        },
+        {
+          "id": "sem2_emft_2026_103404_q1_s6",
+          "subNumber": "f",
+          "text": "The magnetic field intensity inside an ideal long solenoid is approximately",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "NI/l",
+            "l/(NI)",
+            "NI/A",
+            "NIl"
+          ]
+        },
+        {
+          "id": "sem2_emft_2026_103404_q1_s7",
+          "subNumber": "g",
+          "text": "The force per unit length between two long parallel conductors carrying currents in the same direction is",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Repulsive",
+            "Always perpendicular to the conductor",
+            "Zero",
+            "Attractive"
+          ]
+        },
+        {
+          "id": "sem2_emft_2026_103404_q1_s8",
+          "subNumber": "h",
+          "text": "At the boundary between two dielectric media, the tangential component of the electric field is",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Always zero",
+            "Discontinuous in every case",
+            "Continuous",
+            "Always infinite"
+          ]
+        },
+        {
+          "id": "sem2_emft_2026_103404_q1_s9",
+          "subNumber": "i",
+          "text": "The intrinsic impedance of free space is approximately",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "120π Ω",
+            "75 Ω",
+            "50 Ω",
+            "377π Ω"
+          ]
+        },
+        {
+          "id": "sem2_emft_2026_103404_q1_s10",
+          "subNumber": "j",
+          "text": "When a transmission line is terminated with its characteristic impedance, the reflection coefficient is:",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "+1",
+            "j",
+            "−1",
+            "0"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sem2_emft_2026_103404_q2",
+      "number": 2,
+      "title": "Q.2 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem2_emft_2026_103404_q2_s1",
+          "subNumber": "a",
+          "text": "The rectangular coordinates at point P are (x = 2, y = 6, z = −4).\n(a) What are its Cylindrical coordinates?\n(b) What are its spherical coordinates?",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_emft_2026_103404_q2_s2",
+          "subNumber": "b",
+          "text": "Find the gradient of the following scalar fields:\n(i) V = e^(−z) sin2x coshy\n(ii) U = ρ^(2)z cos2φ\n(iii) W = 10r sin^(2)θ cos φ",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem2_emft_2026_103404_q3",
+      "number": 3,
+      "title": "Q.3 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem2_emft_2026_103404_q3_s1",
+          "subNumber": "a",
+          "text": "State Gauss's law. Deduce Coulomb's law from Gauss's law, thereby affirming that Gauss's law is an alternative statement of Coulomb's law and that Coulomb's law is implicit in Maxwell's equation = ∇.D = ρ_(v).",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_emft_2026_103404_q3_s2",
+          "subNumber": "b",
+          "text": "A charge of 8 nC is placed at each of the four corners of a square of sides 4 cm long. Calculate the electrical potential at the point 3 cm above the center of the square.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem2_emft_2026_103404_q4",
+      "number": 4,
+      "title": "Q.4 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem2_emft_2026_103404_q4_s1",
+          "subNumber": "a",
+          "text": "Determine the amount of work needed to transfer two charges of 40 nC and −50 nC from infinity to locations (0, 0, 1) and (2, 0, 0), respectively.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_emft_2026_103404_q4_s2",
+          "subNumber": "b",
+          "text": "Derive the capacitance of a parallel-plate capacitor with a dielectric medium between its plates.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem2_emft_2026_103404_q5",
+      "number": 5,
+      "title": "Q.5 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem2_emft_2026_103404_q5_s1",
+          "subNumber": "a",
+          "text": "Define gradient, divergence and curl. Explain their physical significance with suitable examples.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_emft_2026_103404_q5_s2",
+          "subNumber": "b",
+          "text": "Derive the expression for electrostatic energy stored in a capacitor and explain energy density in an electric field.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem2_emft_2026_103404_q6",
+      "number": 6,
+      "title": "Q.6 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem2_emft_2026_103404_q6_s1",
+          "subNumber": "a",
+          "text": "State Ampere's circuital law and use it to derive the magnetic field inside a long solenoid.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_emft_2026_103404_q6_s2",
+          "subNumber": "b",
+          "text": "Define magnetic flux and magnetic flux density. Explain the relationship between magnetic field intensity and flux density.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem2_emft_2026_103404_q7",
+      "number": 7,
+      "title": "Q.7 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem2_emft_2026_103404_q7_s1",
+          "subNumber": "a",
+          "text": "Write Maxwell's four equations in differential and integral forms for time-varying electromagnetic fields.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_emft_2026_103404_q7_s2",
+          "subNumber": "b",
+          "text": "Derive the continuity equation for electric charge and explain its relationship to the conservation of charge.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem2_emft_2026_103404_q8",
+      "number": 8,
+      "title": "Q.8 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem2_emft_2026_103404_q8_s1",
+          "subNumber": "a",
+          "text": "Explain electromagnetic wave propagation in free space and derive the expressions for wave velocity and intrinsic impedance.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_emft_2026_103404_q8_s2",
+          "subNumber": "b",
+          "text": "Define reflection coefficient and standing-wave ratio. Derive the relationship between SWR and the magnitude of the reflection coefficient.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem2_emft_2026_103404_q9",
+      "number": 9,
+      "title": "Q.9 Write short note on any two of the following:",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem2_emft_2026_103404_q9_s1",
+          "subNumber": "a",
+          "text": "Define the Poynting vector and derive Poynting's theorem",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_emft_2026_103404_q9_s2",
+          "subNumber": "b",
+          "text": "Derive the condition for impedance matching using a quarter-wave transformer",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_emft_2026_103404_q9_s3",
+          "subNumber": "c",
+          "text": "State and prove the divergence theorem",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_emft_2026_103404_q9_s4",
+          "subNumber": "d",
+          "text": "State and explain the uniqueness theorem in electrostatics",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    }
+  ]
+}

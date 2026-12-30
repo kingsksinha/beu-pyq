@@ -1,14 +1,14 @@
 {
-  "totalPapers": 363,
-  "totalSubjects": 92,
+  "totalPapers": 459,
+  "totalSubjects": 118,
   "totalSemesters": 4,
-  "totalSubQuestions": 8828,
-  "totalQuestions": 3263,
+  "totalSubQuestions": 11445,
+  "totalQuestions": 4127,
   "semesterDistribution": {
-    "1": 93,
-    "2": 92,
-    "3": 89,
-    "4": 89
+    "1": 103,
+    "2": 124,
+    "3": 125,
+    "4": 107
   },
   "yearDistribution": {
     "2012": 1,
@@ -20,11 +20,12 @@
     "2018": 26,
     "2019": 34,
     "2020": 58,
-    "2021": 26,
-    "2022": 60,
-    "2023": 45,
-    "2024": 46,
-    "2025": 23
+    "2021": 34,
+    "2022": 63,
+    "2023": 47,
+    "2024": 53,
+    "2025": 61,
+    "2026": 38
   },
   "topSubjects": [
     {
@@ -39,11 +40,48 @@
         "2022",
         "2023",
         "2024",
-        "2025"
+        "2025",
+        "2026"
+      ],
+      "paperCount": 11,
+      "totalSubquestions": 275,
+      "maxFreq": 14
+    },
+    {
+      "code": "eng",
+      "name": "Communicative English",
+      "semesters": [
+        1
+      ],
+      "years": [
+        "2021",
+        "2022",
+        "2023",
+        "2024",
+        "2025",
+        "2026"
       ],
       "paperCount": 10,
-      "totalSubquestions": 247,
-      "maxFreq": 14
+      "totalSubquestions": 203,
+      "maxFreq": 8
+    },
+    {
+      "code": "che",
+      "name": "Engineering Chemistry",
+      "semesters": [
+        1
+      ],
+      "years": [
+        "2020",
+        "2021",
+        "2022",
+        "2024",
+        "2025",
+        "2026"
+      ],
+      "paperCount": 10,
+      "totalSubquestions": 281,
+      "maxFreq": 4
     },
     {
       "code": "bee",
@@ -63,38 +101,47 @@
       "maxFreq": 7
     },
     {
-      "code": "eng",
-      "name": "Communicative English",
+      "code": "cn",
+      "name": "Computer Networks",
       "semesters": [
-        1
+        2,
+        3
       ],
       "years": [
-        "2021",
-        "2022",
+        "2015",
+        "2016",
+        "2017",
+        "2018",
+        "2019",
         "2023",
-        "2024",
-        "2025"
+        "2025",
+        "2026"
       ],
       "paperCount": 9,
-      "totalSubquestions": 179,
-      "maxFreq": 8
+      "totalSubquestions": 234,
+      "maxFreq": 4
     },
     {
-      "code": "che",
-      "name": "Engineering Chemistry",
+      "code": "geology",
+      "name": "Engineering Geology",
       "semesters": [
-        1
+        2,
+        3
       ],
       "years": [
-        "2020",
-        "2021",
+        "2014",
+        "2015",
+        "2016",
+        "2017",
+        "2018",
         "2022",
         "2024",
-        "2025"
+        "2025",
+        "2026"
       ],
       "paperCount": 9,
-      "totalSubquestions": 253,
-      "maxFreq": 4
+      "totalSubquestions": 218,
+      "maxFreq": 5
     },
     {
       "code": "egd",
@@ -124,10 +171,11 @@
         "2022",
         "2023",
         "2024",
-        "2025"
+        "2025",
+        "2026"
       ],
-      "paperCount": 8,
-      "totalSubquestions": 196,
+      "paperCount": 9,
+      "totalSubquestions": 224,
       "maxFreq": 5
     },
     {
@@ -141,65 +189,31 @@
         "2019",
         "2022",
         "2024",
-        "2025"
+        "2025",
+        "2026"
       ],
-      "paperCount": 8,
-      "totalSubquestions": 197,
+      "paperCount": 9,
+      "totalSubquestions": 225,
       "maxFreq": 13
     },
     {
-      "code": "discrete",
-      "name": "Discrete Mathematics",
+      "code": "coa",
+      "name": "Computer Organization & Architecture",
       "semesters": [
-        2
-      ],
-      "years": [
-        "2015",
-        "2016",
-        "2018",
-        "2019",
-        "2022",
-        "2023",
-        "2024"
-      ],
-      "paperCount": 7,
-      "totalSubquestions": 172,
-      "maxFreq": 4
-    },
-    {
-      "code": "math1",
-      "name": "Engineering Mathematics-1",
-      "semesters": [
-        1
-      ],
-      "years": [
-        "2020",
-        "2021",
-        "2022",
-        "2023",
-        "2024"
-      ],
-      "paperCount": 7,
-      "totalSubquestions": 180,
-      "maxFreq": 13
-    },
-    {
-      "code": "fluid",
-      "name": "Fluid Mechanics",
-      "semesters": [
+        2,
         3
       ],
       "years": [
-        "2014",
-        "2015",
-        "2016",
         "2017",
-        "2018",
+        "2019",
         "2022",
-        "2023"
+        "2023",
+        "2024",
+        "2025",
+        "2026"
       ],
-      "paperCount": 7,
-      "totalSubquestions": 184,
+      "paperCount": 8,
+      "totalSubquestions": 195,
       "maxFreq": 3
     }
   ]

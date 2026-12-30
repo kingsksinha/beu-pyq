@@ -1,0 +1,366 @@
+{
+  "id": "sem1_iwd_2026_100219",
+  "semester": 1,
+  "subject_code": "iwd",
+  "subject_name": "Introduction to Web Design",
+  "year": "2026",
+  "exam_code": "100219",
+  "duration": "03 Hours",
+  "full_marks": "70",
+  "title": "Bihar Engineering University, Patna B.Tech 2nd Semester Examination - 2026 Introduction to Web Designing Time: 03 Hours Code: 100219 Full Marks: 70",
+  "source": "https://www.beuconnect.in/pyq/first-year/2nd-sem/introduction-to-web-design",
+  "question_count": 9,
+  "total_subquestions": 28,
+  "max_freq": 1,
+  "has_mcq": true,
+  "instructions": [
+    "The marks are indicated in the right-hand margin.",
+    "There are NINE questions in this paper.",
+    "Attempt FIVE questions in all.",
+    "Question No. 1 is compulsory."
+  ],
+  "questions": [
+    {
+      "id": "sem1_iwd_2026_100219_q1",
+      "number": 1,
+      "title": "Q.1 Choose the correct option / answer the following (Any seven question only):",
+      "marks": "[2×7=14]",
+      "subQuestions": [
+        {
+          "id": "sem1_iwd_2026_100219_q1_s1",
+          "subNumber": "a",
+          "text": "Which protocol is used to send e-mails?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "HTTP",
+            "SMTP",
+            "FTP",
+            "DNS"
+          ]
+        },
+        {
+          "id": "sem1_iwd_2026_100219_q1_s2",
+          "subNumber": "b",
+          "text": "Which part of a URL identifies the website name?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Domain Name",
+            "MIME",
+            "Browser",
+            "Protocol"
+          ]
+        },
+        {
+          "id": "sem1_iwd_2026_100219_q1_s3",
+          "subNumber": "c",
+          "text": "Which HTML tag inserts an image?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "<image>",
+            "<picture>",
+            "<img>",
+            "<src>"
+          ]
+        },
+        {
+          "id": "sem1_iwd_2026_100219_q1_s4",
+          "subNumber": "d",
+          "text": "Which attribute specifies the destination of a hyperlink?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "src",
+            "href",
+            "target",
+            "link"
+          ]
+        },
+        {
+          "id": "sem1_iwd_2026_100219_q1_s5",
+          "subNumber": "e",
+          "text": "Which CSS property changes the background color?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "color",
+            "background-color",
+            "bgcolor",
+            "background-image"
+          ]
+        },
+        {
+          "id": "sem1_iwd_2026_100219_q1_s6",
+          "subNumber": "f",
+          "text": "Which JavaScript statement is used for decision making?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "while",
+            "break",
+            "if...else",
+            "for"
+          ]
+        },
+        {
+          "id": "sem1_iwd_2026_100219_q1_s7",
+          "subNumber": "g",
+          "text": "Which JavaScript event is triggered when a form is submitted?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "onclick",
+            "onmouseover",
+            "onsubmit",
+            "onload"
+          ]
+        },
+        {
+          "id": "sem1_iwd_2026_100219_q1_s8",
+          "subNumber": "h",
+          "text": "Which JavaScript keyword declares a block-scoped variable?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "var",
+            "let",
+            "static",
+            "const"
+          ]
+        },
+        {
+          "id": "sem1_iwd_2026_100219_q1_s9",
+          "subNumber": "i",
+          "text": "Which HTML5 element is used to draw graphics?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "<canvas>",
+            "<svg>",
+            "<img>",
+            "<video>"
+          ]
+        },
+        {
+          "id": "sem1_iwd_2026_100219_q1_s10",
+          "subNumber": "j",
+          "text": "Which CSS model defines content, padding, border, and margin?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Flexbox",
+            "Grid",
+            "Box Model",
+            "Float"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sem1_iwd_2026_100219_q2",
+      "number": 2,
+      "title": "Q.2",
+      "marks": "",
+      "subQuestions": [
+        {
+          "id": "sem1_iwd_2026_100219_q2_s1",
+          "subNumber": "a",
+          "text": "Define Internet. Describe Client-Server Architecture and 3-Tier Web Architecture with neat diagrams.",
+          "freq": 1,
+          "stars": "",
+          "marks": "[7]"
+        },
+        {
+          "id": "sem1_iwd_2026_100219_q2_s2",
+          "subNumber": "b",
+          "text": "Discuss URL, HTTP Protocol, MIME Types and Web Hosting.",
+          "freq": 1,
+          "stars": "",
+          "marks": "[7]"
+        }
+      ]
+    },
+    {
+      "id": "sem1_iwd_2026_100219_q3",
+      "number": 3,
+      "title": "Q.3",
+      "marks": "",
+      "subQuestions": [
+        {
+          "id": "sem1_iwd_2026_100219_q3_s1",
+          "subNumber": "a",
+          "text": "Explain the structure of an HTML document. Discuss HTML elements, headings, paragraphs, hyperlinks, lists and images with examples.",
+          "freq": 1,
+          "stars": "",
+          "marks": "[7]"
+        },
+        {
+          "id": "sem1_iwd_2026_100219_q3_s2",
+          "subNumber": "b",
+          "text": "Explain HTML tables, frames, Div and Span tags, Character Entities and URL Encoding with suitable examples.",
+          "freq": 1,
+          "stars": "",
+          "marks": "[7]"
+        }
+      ]
+    },
+    {
+      "id": "sem1_iwd_2026_100219_q4",
+      "number": 4,
+      "title": "Q.4",
+      "marks": "",
+      "subQuestions": [
+        {
+          "id": "sem1_iwd_2026_100219_q4_s1",
+          "subNumber": "a",
+          "text": "Explain HTML Forms and Form Controls with suitable examples.",
+          "freq": 1,
+          "stars": "",
+          "marks": "[7]"
+        },
+        {
+          "id": "sem1_iwd_2026_100219_q4_s2",
+          "subNumber": "b",
+          "text": "Explain HTML5 Canvas and describe how audio and video are embedded in a web page.",
+          "freq": 1,
+          "stars": "",
+          "marks": "[7]"
+        }
+      ]
+    },
+    {
+      "id": "sem1_iwd_2026_100219_q5",
+      "number": 5,
+      "title": "Q.5",
+      "marks": "",
+      "subQuestions": [
+        {
+          "id": "sem1_iwd_2026_100219_q5_s1",
+          "subNumber": "a",
+          "text": "Explain CSS. Discuss Inline, Internal and External Style Sheets with suitable examples.",
+          "freq": 1,
+          "stars": "",
+          "marks": "[7]"
+        },
+        {
+          "id": "sem1_iwd_2026_100219_q5_s2",
+          "subNumber": "b",
+          "text": "Explain CSS properties related to text, fonts, tables, buttons and display.",
+          "freq": 1,
+          "stars": "",
+          "marks": "[7]"
+        }
+      ]
+    },
+    {
+      "id": "sem1_iwd_2026_100219_q6",
+      "number": 6,
+      "title": "Q.6",
+      "marks": "",
+      "subQuestions": [
+        {
+          "id": "sem1_iwd_2026_100219_q6_s1",
+          "subNumber": "a",
+          "text": "Explain JavaScript data types, variables, operators and operator precedence with examples.",
+          "freq": 1,
+          "stars": "",
+          "marks": "[7]"
+        },
+        {
+          "id": "sem1_iwd_2026_100219_q6_s2",
+          "subNumber": "b",
+          "text": "Explain conditional statements and looping statements in JavaScript with suitable programs.",
+          "freq": 1,
+          "stars": "",
+          "marks": "[7]"
+        }
+      ]
+    },
+    {
+      "id": "sem1_iwd_2026_100219_q7",
+      "number": 7,
+      "title": "Q.7",
+      "marks": "",
+      "subQuestions": [
+        {
+          "id": "sem1_iwd_2026_100219_q7_s1",
+          "subNumber": "a",
+          "text": "Explain JavaScript Objects. Discuss Array, String, Number and Boolean objects with examples.",
+          "freq": 1,
+          "stars": "",
+          "marks": "[7]"
+        },
+        {
+          "id": "sem1_iwd_2026_100219_q7_s2",
+          "subNumber": "b",
+          "text": "Explain JavaScript Event Handling and Form Validation with suitable examples.",
+          "freq": 1,
+          "stars": "",
+          "marks": "[7]"
+        }
+      ]
+    },
+    {
+      "id": "sem1_iwd_2026_100219_q8",
+      "number": 8,
+      "title": "Q.8",
+      "marks": "",
+      "subQuestions": [
+        {
+          "id": "sem1_iwd_2026_100219_q8_s1",
+          "subNumber": "a",
+          "text": "Describe the evolution of the Internet and the World Wide Web.",
+          "freq": 1,
+          "stars": "",
+          "marks": "[7]"
+        },
+        {
+          "id": "sem1_iwd_2026_100219_q8_s2",
+          "subNumber": "b",
+          "text": "Explain the concept of Web Hosting. Discuss different types of web hosting services and domain name registration.",
+          "freq": 1,
+          "stars": "",
+          "marks": "[7]"
+        }
+      ]
+    },
+    {
+      "id": "sem1_iwd_2026_100219_q9",
+      "number": 9,
+      "title": "Q.9 Write short note on any two of the following:",
+      "marks": "[7×2=14]",
+      "subQuestions": [
+        {
+          "id": "sem1_iwd_2026_100219_q9_s1",
+          "subNumber": "a",
+          "text": "CSS Box Model",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem1_iwd_2026_100219_q9_s2",
+          "subNumber": "b",
+          "text": "JavaScript Scope",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem1_iwd_2026_100219_q9_s3",
+          "subNumber": "c",
+          "text": "Client-side form validation using JavaScript",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem1_iwd_2026_100219_q9_s4",
+          "subNumber": "d",
+          "text": "HTML vs. XHTML",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,352 @@
+{
+  "id": "sem3_dsp_2025_104502",
+  "semester": 3,
+  "subject_code": "dsp",
+  "subject_name": "Digital Signal Processing",
+  "year": "2025",
+  "exam_code": "104502",
+  "duration": "03 Hours",
+  "full_marks": "70",
+  "title": "Bihar Engineering University, Patna B.Tech 5th Semester Exam., 2025 Digital Signal Processing Time: 03 Hours Code: 104502 Semester: V Full Marks: 70",
+  "source": "https://www.beuconnect.in/pyq/ece/6th-sem/digital-signal-processing",
+  "question_count": 9,
+  "total_subquestions": 28,
+  "max_freq": 1,
+  "has_mcq": true,
+  "instructions": [
+    "The marks are indicated in the right-hand margin.",
+    "There are NINE questions in this paper.",
+    "Attempt FIVE questions in all.",
+    "Question No. 1 is compulsory."
+  ],
+  "questions": [
+    {
+      "id": "sem3_dsp_2025_104502_q1",
+      "number": 1,
+      "title": "Q.1 Choose the correct answer the following (Any seven question only):",
+      "marks": "[2 x 7 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_dsp_2025_104502_q1_s1",
+          "subNumber": "a",
+          "text": "The output of an LTI system can be determined using",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Sampling",
+            "Convolution",
+            "Quantization",
+            "Modulation"
+          ]
+        },
+        {
+          "id": "sem3_dsp_2025_104502_q1_s2",
+          "subNumber": "b",
+          "text": "Which of the following is an advantage of DSP over analog systems?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "More noise",
+            "Less flexibility",
+            "Better accuracy and reliability",
+            "Difficult storage"
+          ]
+        },
+        {
+          "id": "sem3_dsp_2025_104502_q1_s3",
+          "subNumber": "c",
+          "text": "A system is said to be LTI if it is",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Linear and Time Invariant",
+            "Linear and Time Variant",
+            "Logical and Time Invariant",
+            "Linear and Tuned"
+          ]
+        },
+        {
+          "id": "sem3_dsp_2025_104502_q1_s4",
+          "subNumber": "d",
+          "text": "Convolution is used to determine",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Frequency response",
+            "System output",
+            "Sampling frequency",
+            "Fourier coefficients"
+          ]
+        },
+        {
+          "id": "sem3_dsp_2025_104502_q1_s5",
+          "subNumber": "e",
+          "text": "The DTFT of a discrete-time signal is",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Always periodic",
+            "Non-periodic",
+            "Finite",
+            "Real only"
+          ]
+        },
+        {
+          "id": "sem3_dsp_2025_104502_q1_s6",
+          "subNumber": "f",
+          "text": "Aliasing occurs when the sampling frequency is",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Greater than Nyquist rate",
+            "Equal to Nyquist rate",
+            "Less than Nyquist rate",
+            "Double the signal frequency"
+          ]
+        },
+        {
+          "id": "sem3_dsp_2025_104502_q1_s7",
+          "subNumber": "g",
+          "text": "FFT is mainly used to",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Increase noise",
+            "Reduce computational complexity of DFT",
+            "Amplify signals",
+            "Sample analog signals"
+          ]
+        },
+        {
+          "id": "sem3_dsp_2025_104502_q1_s8",
+          "subNumber": "h",
+          "text": "Correlation is used to measure",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Power consumption",
+            "Similarity between signals",
+            "Frequency distortion",
+            "Sampling error"
+          ]
+        },
+        {
+          "id": "sem3_dsp_2025_104502_q1_s9",
+          "subNumber": "i",
+          "text": "The DFT converts a signal from",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Time domain to frequency domain",
+            "Frequency domain to time domain",
+            "Analog to digital",
+            "Continuous to discrete amplitude"
+          ]
+        },
+        {
+          "id": "sem3_dsp_2025_104502_q1_s10",
+          "subNumber": "j",
+          "text": "Nyquist sampling theorem states that sampling frequency should be",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Equal to signal frequency",
+            "Twice the maximum frequency",
+            "Half the maximum frequency",
+            "Four times the signal frequency"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sem3_dsp_2025_104502_q2",
+      "number": 2,
+      "title": "Q.2 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_dsp_2025_104502_q2_s1",
+          "subNumber": "a",
+          "text": "Explain the basic elements of a Digital Signal Processing system with block diagram.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_dsp_2025_104502_q2_s2",
+          "subNumber": "b",
+          "text": "Discuss the advantages of DSP over analog signal processing systems.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_dsp_2025_104502_q3",
+      "number": 3,
+      "title": "Q.3 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_dsp_2025_104502_q3_s1",
+          "subNumber": "a",
+          "text": "Classify signals into continuous-time and discrete-time signals with examples.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_dsp_2025_104502_q3_s2",
+          "subNumber": "b",
+          "text": "Define Linear Time Invariant (LTI) systems and explain their properties.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_dsp_2025_104502_q4",
+      "number": 4,
+      "title": "Q.4 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_dsp_2025_104502_q4_s1",
+          "subNumber": "a",
+          "text": "Explain convolution sum and determine the response of an LTI system. Use:\ny[n] = x[n] * h[n] = Σ_(k=−∞)^(∞) x[k]h[n − k]",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_dsp_2025_104502_q4_s2",
+          "subNumber": "b",
+          "text": "Describe discrete-time systems using difference equations.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_dsp_2025_104502_q5",
+      "number": 5,
+      "title": "Q.5 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_dsp_2025_104502_q5_s1",
+          "subNumber": "a",
+          "text": "Define Discrete Time Fourier Transform.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_dsp_2025_104502_q5_s2",
+          "subNumber": "b",
+          "text": "Explain the properties of DTFT with examples. Use:\nX(e^(jω)) = Σ_(n=−∞)^(∞) x[n] e^(−jωn)",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_dsp_2025_104502_q6",
+      "number": 6,
+      "title": "Q.6 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_dsp_2025_104502_q6_s1",
+          "subNumber": "a",
+          "text": "Explain frequency domain representation of LTI systems.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_dsp_2025_104502_q6_s2",
+          "subNumber": "b",
+          "text": "Derive the mathematical expression of DFT. Use:\nX[k] = Σ_(n=0)^(N−1) x[n] e^(−j(2π/N)kn)",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_dsp_2025_104502_q7",
+      "number": 7,
+      "title": "Q.7 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_dsp_2025_104502_q7_s1",
+          "subNumber": "a",
+          "text": "A voice signal contains frequencies up to 4 kHz. Determine the Nyquist sampling rate.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_dsp_2025_104502_q7_s2",
+          "subNumber": "b",
+          "text": "Discuss radix-2 Decimation in Time FFT algorithm.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_dsp_2025_104502_q8",
+      "number": 8,
+      "title": "Q.8 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_dsp_2025_104502_q8_s1",
+          "subNumber": "a",
+          "text": "Compare DFT and FFT with respect to computational efficiency.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_dsp_2025_104502_q8_s2",
+          "subNumber": "b",
+          "text": "Find the 4-point DFT of the sequence:\nx[n] = {1,0,1,0}",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_dsp_2025_104502_q9",
+      "number": 9,
+      "title": "Q.9 Write short notes on any two of the following:",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_dsp_2025_104502_q9_s1",
+          "subNumber": "a",
+          "text": "FIR filter design",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_dsp_2025_104502_q9_s2",
+          "subNumber": "b",
+          "text": "IIR filter design",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_dsp_2025_104502_q9_s3",
+          "subNumber": "c",
+          "text": "Discrete time sinusoidal signals.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_dsp_2025_104502_q9_s4",
+          "subNumber": "d",
+          "text": "Frequency domain representation of LTI Systems",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    }
+  ]
+}

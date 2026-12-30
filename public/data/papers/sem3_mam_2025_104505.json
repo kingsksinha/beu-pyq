@@ -1,0 +1,359 @@
+{
+  "id": "sem3_mam_2025_104505",
+  "semester": 3,
+  "subject_code": "mam",
+  "subject_name": "Microprocessors and Microcontrollers",
+  "year": "2025",
+  "exam_code": "104505",
+  "duration": "03 Hours",
+  "full_marks": "70",
+  "title": "Bihar Engineering University, Patna B.Tech 5th Semester Exam., 2025 Microprocessors and Microcontrollers Time: 03 Hours Code: 104505 Semester: V Full Marks: 70",
+  "source": "https://www.beuconnect.in/pyq/ece/5th-sem/microprocessor-and-microcontroller",
+  "question_count": 9,
+  "total_subquestions": 29,
+  "max_freq": 1,
+  "has_mcq": true,
+  "instructions": [
+    "The marks are indicated in the right-hand margin.",
+    "There are NINE questions in this paper.",
+    "Attempt FIVE questions in all.",
+    "Question No. 1 is compulsory."
+  ],
+  "questions": [
+    {
+      "id": "sem3_mam_2025_104505_q1",
+      "number": 1,
+      "title": "Q.1 Choose the correct option / answer the following (Any seven question only):",
+      "marks": "[2 x 7 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_mam_2025_104505_q1_s1",
+          "subNumber": "a",
+          "text": "Which interrupt has the highest priority in 8085?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "RST 5.5",
+            "INTR",
+            "RST 6.5",
+            "TRAP"
+          ]
+        },
+        {
+          "id": "sem3_mam_2025_104505_q1_s2",
+          "subNumber": "b",
+          "text": "Which signal indicates completion of data transfer?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "READY",
+            "IO/M",
+            "ALE",
+            "SOD"
+          ]
+        },
+        {
+          "id": "sem3_mam_2025_104505_q1_s3",
+          "subNumber": "c",
+          "text": "The 8255 has how many ports?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "2",
+            "4",
+            "3",
+            "5"
+          ]
+        },
+        {
+          "id": "sem3_mam_2025_104505_q1_s4",
+          "subNumber": "d",
+          "text": "Which mode of 8255 is used for simple I/O operations?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Mode 0",
+            "Mode 2",
+            "Mode 1",
+            "BSR mode"
+          ]
+        },
+        {
+          "id": "sem3_mam_2025_104505_q1_s5",
+          "subNumber": "e",
+          "text": "Sample-and-Hold circuit is mainly used with",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "DAC",
+            "LCD",
+            "ADC",
+            "Stepper Motor"
+          ]
+        },
+        {
+          "id": "sem3_mam_2025_104505_q1_s6",
+          "subNumber": "f",
+          "text": "Which controller is used for keyboard interfacing?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "8255",
+            "8253",
+            "8279",
+            "8251"
+          ]
+        },
+        {
+          "id": "sem3_mam_2025_104505_q1_s7",
+          "subNumber": "g",
+          "text": "The 8086 has how many general-purpose registers?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "2",
+            "8",
+            "4",
+            "16"
+          ]
+        },
+        {
+          "id": "sem3_mam_2025_104505_q1_s8",
+          "subNumber": "h",
+          "text": "Which register stores the address of next instruction?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "AX",
+            "IP",
+            "BX",
+            "DX"
+          ]
+        },
+        {
+          "id": "sem3_mam_2025_104505_q1_s9",
+          "subNumber": "i",
+          "text": "Which processor has on-chip cache memory?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "8086",
+            "80386",
+            "80286",
+            "80486"
+          ]
+        },
+        {
+          "id": "sem3_mam_2025_104505_q1_s10",
+          "subNumber": "j",
+          "text": "Which instruction changes program sequence?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "MOV",
+            "JMP",
+            "ADD",
+            "ANL"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sem3_mam_2025_104505_q2",
+      "number": 2,
+      "title": "Q.2 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_mam_2025_104505_q2_s1",
+          "subNumber": "a",
+          "text": "Draw and explain the architecture of the 8085 microprocessor.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_mam_2025_104505_q2_s2",
+          "subNumber": "b",
+          "text": "Discuss the timing diagram and machine cycle of the 8085.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_mam_2025_104505_q3",
+      "number": 3,
+      "title": "Q.3 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_mam_2025_104505_q3_s1",
+          "subNumber": "a",
+          "text": "Explain different modes of operation of the 8255 PPI.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_mam_2025_104505_q3_s2",
+          "subNumber": "b",
+          "text": "Explain the architecture and operation of the 8251 USART.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_mam_2025_104505_q4",
+      "number": 4,
+      "title": "Q.4 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_mam_2025_104505_q4_s1",
+          "subNumber": "a",
+          "text": "Explain the architecture and operation of Intel 8255.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_mam_2025_104505_q4_s2",
+          "subNumber": "b",
+          "text": "Explain memory organization in the 8086 microprocessor.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_mam_2025_104505_q5",
+      "number": 5,
+      "title": "Q.5 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_mam_2025_104505_q5_s1",
+          "subNumber": "a",
+          "text": "Draw and explain the architecture of the 8086 microprocessor.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_mam_2025_104505_q5_s2",
+          "subNumber": "b",
+          "text": "Discuss the pin diagram and functions of the 8086 microprocessor.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_mam_2025_104505_q6",
+      "number": 6,
+      "title": "Q.6 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_mam_2025_104505_q6_s1",
+          "subNumber": "a",
+          "text": "Explain different addressing modes of the 8086 with examples.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_mam_2025_104505_q6_s2",
+          "subNumber": "b",
+          "text": "Explain the data transfer instructions of the 8086 with examples.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_mam_2025_104505_q7",
+      "number": 7,
+      "title": "Q.7 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_mam_2025_104505_q7_s1",
+          "subNumber": "a",
+          "text": "Discuss stack operations and subroutine calls in the 8086.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_mam_2025_104505_q7_s2",
+          "subNumber": "b",
+          "text": "Write an assembly language program for addition of two 16-bit numbers.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_mam_2025_104505_q8",
+      "number": 8,
+      "title": "Q.8 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_mam_2025_104505_q8_s1",
+          "subNumber": "a",
+          "text": "Discuss memory organization in the 8051 microcontroller.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_mam_2025_104505_q8_s2",
+          "subNumber": "b",
+          "text": "Discuss logic instructions and control transfer instructions in the 8051.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_mam_2025_104505_q9",
+      "number": 9,
+      "title": "Q.9 Write short note on any four of the following:",
+      "marks": "[3½ x 4 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_mam_2025_104505_q9_s1",
+          "subNumber": "a",
+          "text": "Timing diagram",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_mam_2025_104505_q9_s2",
+          "subNumber": "b",
+          "text": "8251 USART",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_mam_2025_104505_q9_s3",
+          "subNumber": "c",
+          "text": "8086 Addressing modes",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_mam_2025_104505_q9_s4",
+          "subNumber": "d",
+          "text": "PUSH and POP instructions",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_mam_2025_104505_q9_s5",
+          "subNumber": "e",
+          "text": "Differentiate between hardware interrupts and software interrupts",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,352 @@
+{
+  "id": "sem3_hydraulic_2024_101504",
+  "semester": 3,
+  "subject_code": "hydraulic",
+  "subject_name": "Hydraulic Engineering",
+  "year": "2024",
+  "exam_code": "101504",
+  "duration": "03 Hours",
+  "full_marks": "70",
+  "title": "Bihar Engineering University, Patna B.Tech 5th Semester Exam., 2024 Hydraulic Engineering Time: 03 Hours Code: 101504 Semester: V Full Marks: 70",
+  "source": "https://www.beuconnect.in/pyq/civil/4th-sem/hydraulic-engineering",
+  "question_count": 9,
+  "total_subquestions": 28,
+  "max_freq": 1,
+  "has_mcq": true,
+  "instructions": [
+    "The marks are indicated in the right-hand margin.",
+    "There are NINE questions in this paper.",
+    "Attempt FIVE questions in all.",
+    "Question No. 1 is compulsory."
+  ],
+  "questions": [
+    {
+      "id": "sem3_hydraulic_2024_101504_q1",
+      "number": 1,
+      "title": "Q.1 Choose the correct option / answer the following (Any seven question only):",
+      "marks": "[2 x 7 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_hydraulic_2024_101504_q1_s1",
+          "subNumber": "a",
+          "text": "The boundary layer is defined as the region where",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Pressure forces dominate",
+            "Inertial forces dominate",
+            "Viscous forces dominate",
+            "None of the above"
+          ]
+        },
+        {
+          "id": "sem3_hydraulic_2024_101504_q1_s2",
+          "subNumber": "b",
+          "text": "The displacement thickness represents",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Mass loss in boundary layer",
+            "Momentum loss in boundary layer",
+            "Velocity loss in boundary layer",
+            "Reduction in flow rate due to boundary layer"
+          ]
+        },
+        {
+          "id": "sem3_hydraulic_2024_101504_q1_s3",
+          "subNumber": "c",
+          "text": "Which of the following is not a parameter of an open channel cross-section?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Wetted perimeter",
+            "Pressure head",
+            "Hydraulic radius",
+            "Flow depth"
+          ]
+        },
+        {
+          "id": "sem3_hydraulic_2024_101504_q1_s4",
+          "subNumber": "d",
+          "text": "In open channel flow, critical flow occurs when the Froude number is",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Less than one (<1)",
+            "Equal to one (=1)",
+            "Greater than one (>1)",
+            "Zero"
+          ]
+        },
+        {
+          "id": "sem3_hydraulic_2024_101504_q1_s5",
+          "subNumber": "e",
+          "text": "Chezy's formula is used for",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Pressure flow",
+            "Uniform open channel flow",
+            "Uniform flow in pipes",
+            "Laminar pipe flow"
+          ]
+        },
+        {
+          "id": "sem3_hydraulic_2024_101504_q1_s6",
+          "subNumber": "f",
+          "text": "The unit of Manning's roughness coefficient “n” is",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "m/s",
+            "Dimensionless",
+            "s/m^(1/3)",
+            "m^(2)/s"
+          ]
+        },
+        {
+          "id": "sem3_hydraulic_2024_101504_q1_s7",
+          "subNumber": "g",
+          "text": "Which device is used to measure velocity in open channels?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "U-tube manometer",
+            "Hot-wire anemometer",
+            "Pitot tube",
+            "Piezometer"
+          ]
+        },
+        {
+          "id": "sem3_hydraulic_2024_101504_q1_s8",
+          "subNumber": "h",
+          "text": "The efficiency of a hydraulic jump is defined by",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Energy gain",
+            "Energy loss",
+            "Momentum increase",
+            "Discharge ratio"
+          ]
+        },
+        {
+          "id": "sem3_hydraulic_2024_101504_q1_s9",
+          "subNumber": "i",
+          "text": "Manning's formula is empirical and used to calculate",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Discharge",
+            "Velocity head",
+            "Pressure",
+            "Kinetic energy"
+          ]
+        },
+        {
+          "id": "sem3_hydraulic_2024_101504_q1_s10",
+          "subNumber": "j",
+          "text": "A positive surge causes",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Rise in water level",
+            "Pressure drop",
+            "Drop in water level",
+            "Reverse flow"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sem3_hydraulic_2024_101504_q2",
+      "number": 2,
+      "title": "Q.2 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_hydraulic_2024_101504_q2_s1",
+          "subNumber": "a",
+          "text": "Discuss the development of the boundary layer in open channel flow. Explain the significance of the boundary layer thickness and how it varies along the length of the channel.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_hydraulic_2024_101504_q2_s2",
+          "subNumber": "b",
+          "text": "A smooth flat plate 1.5 m wide and 2 m long is subjected to flow of water along its length at a uniform velocity of 2 m/s. Assume ρ = 998 kg/m^(3) and kinematic viscosity ν = 10^(−6) m^(2)/s. Find (i) The extent of laminar boundary layer on the plate. (ii) The thickness of boundary layer at edge of laminar boundary layer and trailing edge. (iii) The shear stress at trailing edge.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_hydraulic_2024_101504_q3",
+      "number": 3,
+      "title": "Q.3 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_hydraulic_2024_101504_q3_s1",
+          "subNumber": "a",
+          "text": "Define displacement, momentum, and energy thickness. Derive one of them.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_hydraulic_2024_101504_q3_s2",
+          "subNumber": "b",
+          "text": "A submarine can be assumed to have cylindrical shape with rounded nose. Its length is 60 m and diameter 6 m. Calculate the total power required to overcome boundary friction if it cruises at 10 m/s velocity in sea. Take ρ = 1030 kg/m^(3) and kinematic viscosity ν = 10^(−6) m^(2)/s.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_hydraulic_2024_101504_q4",
+      "number": 4,
+      "title": "Q.4 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_hydraulic_2024_101504_q4_s1",
+          "subNumber": "a",
+          "text": "Derive Chezy's equation for uniform flow in an open channel.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_hydraulic_2024_101504_q4_s2",
+          "subNumber": "b",
+          "text": "A triangular gutter with included angle 60° conveys water at uniform depth of 0.3 m. If the discharge is 0.042 m^(3)/s. Determine the gradient of trough. Take Chezy's constant = 55.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_hydraulic_2024_101504_q5",
+      "number": 5,
+      "title": "Q.5 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_hydraulic_2024_101504_q5_s1",
+          "subNumber": "a",
+          "text": "What are the geometric parameters of a channel section? Explain with neat diagram.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_hydraulic_2024_101504_q5_s2",
+          "subNumber": "b",
+          "text": "A trapezoidal channel has side slope 3H:4V and side slope of its bed is 1:2000. Determine optimum dimension of channel. If it carry water at 0.5 m^(3)/s. Take Chezy's constant = 80.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_hydraulic_2024_101504_q6",
+      "number": 6,
+      "title": "Q.6 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_hydraulic_2024_101504_q6_s1",
+          "subNumber": "a",
+          "text": "Define specific energy. Derive the expression for critical depth.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_hydraulic_2024_101504_q6_s2",
+          "subNumber": "b",
+          "text": "A rectangular channel carries a discharge of 15 m^(3)/s. The bottom width of the channel is 8 m. The flow depth at a certain section is 1.2 m. Assume the flow is subcritical and frictionless. Calculate: (i) The specific energy of flow at this section. (ii) The critical depth for this discharge. (iii) The critical velocity for this discharge. (iv) The minimum specific energy required to carry this discharge.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_hydraulic_2024_101504_q7",
+      "number": 7,
+      "title": "Q.7 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_hydraulic_2024_101504_q7_s1",
+          "subNumber": "a",
+          "text": "Explain the Direct Step Method for gradually varied flow.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_hydraulic_2024_101504_q7_s2",
+          "subNumber": "b",
+          "text": "A trapezoidal channel having bottom width = 5 m, side slope = 1:1, bed slope = 1 in 2000, Manning's constant n = 0.015, carries 20 m^(3)/s discharge. If the normal depth is 1.8 m and depth at a section is 2.2 m, compute the length of water surface profile using the direct step method.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_hydraulic_2024_101504_q8",
+      "number": 8,
+      "title": "Q.8 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_hydraulic_2024_101504_q8_s1",
+          "subNumber": "a",
+          "text": "Describe different types of hydraulic jumps with illustrations.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_hydraulic_2024_101504_q8_s2",
+          "subNumber": "b",
+          "text": "In a rectangular channel 3 m wide, water flows at a depth of 0.4 m with a velocity of 6.5 m/s. A hydraulic jump occurs downstream. Calculate: (i) The sequent depth (y_(2)) (ii) The energy loss in the jump (iii) The length of the jump",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_hydraulic_2024_101504_q9",
+      "number": 9,
+      "title": "Q.9 Write short notes on any two of the following:",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_hydraulic_2024_101504_q9_s1",
+          "subNumber": "a",
+          "text": "Boundary layer flow in CFD",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_hydraulic_2024_101504_q9_s2",
+          "subNumber": "b",
+          "text": "Specific force and Critical depth",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_hydraulic_2024_101504_q9_s3",
+          "subNumber": "c",
+          "text": "Continuity and energy equation in open channel flow.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_hydraulic_2024_101504_q9_s4",
+          "subNumber": "d",
+          "text": "Difference between uniform and non-uniform flow.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    }
+  ]
+}

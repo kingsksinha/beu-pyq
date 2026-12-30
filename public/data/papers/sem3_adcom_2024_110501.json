@@ -1,0 +1,352 @@
+{
+  "id": "sem3_adcom_2024_110501",
+  "semester": 3,
+  "subject_code": "adcom",
+  "subject_name": "Analog & Digital Communication System",
+  "year": "2024",
+  "exam_code": "110501",
+  "duration": "03 Hours",
+  "full_marks": "70",
+  "title": "Bihar Engineering University, Patna B.Tech 5th Semester Exam., 2024 Analog & Digital Communication System Time: 03 Hours Code: 110501 Semester: V Full Marks: 70",
+  "source": "https://www.beuconnect.in/pyq/ece/4th-sem/analog-and-digital-communication-system",
+  "question_count": 9,
+  "total_subquestions": 28,
+  "max_freq": 1,
+  "has_mcq": true,
+  "instructions": [
+    "The marks are indicated in the right-hand margin.",
+    "There are NINE questions in this paper.",
+    "Attempt FIVE questions in all.",
+    "Question No. 1 is compulsory."
+  ],
+  "questions": [
+    {
+      "id": "sem3_adcom_2024_110501_q1",
+      "number": 1,
+      "title": "Q.1 Choose the correct option / answer the following (Any seven question only):",
+      "marks": "[2 x 7 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_adcom_2024_110501_q1_s1",
+          "subNumber": "a",
+          "text": "Phase-locked loop (PLL) is used for:",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "AM demodulation",
+            "FM demodulation",
+            "FM generation",
+            "None"
+          ]
+        },
+        {
+          "id": "sem3_adcom_2024_110501_q1_s2",
+          "subNumber": "b",
+          "text": "Which modulation is used in FM radio broadcasts?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Narrowband FM",
+            "Wideband FM",
+            "AM",
+            "SSB"
+          ]
+        },
+        {
+          "id": "sem3_adcom_2024_110501_q1_s3",
+          "subNumber": "c",
+          "text": "In a superheterodyne receiver, the purpose of the mixer is to:",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Demodulate the signal",
+            "Convert frequency",
+            "Amplify the signal",
+            "Filter the signal"
+          ]
+        },
+        {
+          "id": "sem3_adcom_2024_110501_q1_s4",
+          "subNumber": "d",
+          "text": "If the frequency deviation is 75 kHz and modulating frequency is 15 kHz, FM modulation index is.....",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "1",
+            "5",
+            "2",
+            "2"
+          ]
+        },
+        {
+          "id": "sem3_adcom_2024_110501_q1_s5",
+          "subNumber": "e",
+          "text": "Quantization error in PCM can be reduced by:",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Increasing sampling rate",
+            "Increasing bandwidth",
+            "Increasing quantization levels",
+            "Reducing amplitude"
+          ]
+        },
+        {
+          "id": "sem3_adcom_2024_110501_q1_s6",
+          "subNumber": "f",
+          "text": "In a (7,4) linear block code, how many parity bits are there?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "4",
+            "3",
+            "7",
+            "1"
+          ]
+        },
+        {
+          "id": "sem3_adcom_2024_110501_q1_s7",
+          "subNumber": "g",
+          "text": "Which of the following occupies the least bandwidth?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "DSBSC",
+            "SSB-SC",
+            "AM",
+            "VSB-SC"
+          ]
+        },
+        {
+          "id": "sem3_adcom_2024_110501_q1_s8",
+          "subNumber": "h",
+          "text": "A syndrome is used to:",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Encode the data",
+            "Transmit the data",
+            "Detect errors",
+            "Generate parity"
+          ]
+        },
+        {
+          "id": "sem3_adcom_2024_110501_q1_s9",
+          "subNumber": "i",
+          "text": "What is the function of a transponder?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Amplify signals",
+            "Convert uplink to downlink frequency",
+            "Modulate signals",
+            "Code signals"
+          ]
+        },
+        {
+          "id": "sem3_adcom_2024_110501_q1_s10",
+          "subNumber": "j",
+          "text": "FM bandwidth is calculated using:",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Nyquist formula",
+            "Shannon’s formula",
+            "Carson’s Rule",
+            "Friis equation"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sem3_adcom_2024_110501_q2",
+      "number": 2,
+      "title": "Q.2 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_adcom_2024_110501_q2_s1",
+          "subNumber": "a",
+          "text": "Explain the slope detector method of FM detection with a block diagram.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_adcom_2024_110501_q2_s2",
+          "subNumber": "b",
+          "text": "Draw and explain the basic architecture of a satellite communication system.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_adcom_2024_110501_q3",
+      "number": 3,
+      "title": "Q.3 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_adcom_2024_110501_q3_s1",
+          "subNumber": "a",
+          "text": "Explain the working of a Foster-Seeley discriminator for FM detection.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_adcom_2024_110501_q3_s2",
+          "subNumber": "b",
+          "text": "Explain the working principles of PAM, PWM and PPM with their generation methods.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_adcom_2024_110501_q4",
+      "number": 4,
+      "title": "Q.4 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_adcom_2024_110501_q4_s1",
+          "subNumber": "a",
+          "text": "Explain the working principle of a square law modulator for generating AM.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_adcom_2024_110501_q4_s2",
+          "subNumber": "b",
+          "text": "Explain the structure and types of optical fibers used in communication.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_adcom_2024_110501_q5",
+      "number": 5,
+      "title": "Q.5 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_adcom_2024_110501_q5_s1",
+          "subNumber": "a",
+          "text": "Define and derive the expression for Signal-to-Quantization Noise Ratio (SQNR).",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_adcom_2024_110501_q5_s2",
+          "subNumber": "b",
+          "text": "Explain DSB-SC RECEIVER using coherent detection.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_adcom_2024_110501_q6",
+      "number": 6,
+      "title": "Q.6 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_adcom_2024_110501_q6_s1",
+          "subNumber": "a",
+          "text": "Consider a delta modulation system designed to accommodate analog message signals limited to band bandwidth of 5 kHz. A sinusoidal test signal of amplitude A = 1 volt and frequency f_(m) = 1kHz is applied to the system. The sampling rate of the system is 50 kHz.\n(i) Calculate the step size Δ required to minimize the slope overload.\n(ii) Calculate the signal-to-(quantization) noise ratio of the system for the specified sinusoidal test signal.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_adcom_2024_110501_q6_s2",
+          "subNumber": "b",
+          "text": "Explain the superheterodyne AM receiver with a neat block diagram.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_adcom_2024_110501_q7",
+      "number": 7,
+      "title": "Q.7 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_adcom_2024_110501_q7_s1",
+          "subNumber": "a",
+          "text": "A sinusoidal modulating signal m(t) = 2cos(2π × 10^(3)t) is used to modulate a carrier m(t) = 10cos(2π × 10^(5)t). The modulation index is 0.4.\n(i) Write the expression for the AM signal in the time domain.\n(ii) Compute the amplitudes of the carrier and sideband components.\n(iii) Calculate the total power of the AM signal if the load resistance is 50 Ω.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_adcom_2024_110501_q7_s2",
+          "subNumber": "b",
+          "text": "Define Hamming distance. How is it used in error detection and correction?",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_adcom_2024_110501_q8",
+      "number": 8,
+      "title": "Q.8 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_adcom_2024_110501_q8_s1",
+          "subNumber": "a",
+          "text": "Explain the construction of a (7, 4) linear block code with its generator matrix.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_adcom_2024_110501_q8_s2",
+          "subNumber": "b",
+          "text": "Define frequency modulation (FM) and phase modulation (PM). Derive their expressions.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_adcom_2024_110501_q9",
+      "number": 9,
+      "title": "Q.9 Write short notes on any two of the following:",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_adcom_2024_110501_q9_s1",
+          "subNumber": "a",
+          "text": "Pre-emphasis and de-emphasis in FM",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_adcom_2024_110501_q9_s2",
+          "subNumber": "b",
+          "text": "Geostationary satellites & its orbit",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_adcom_2024_110501_q9_s3",
+          "subNumber": "c",
+          "text": "Tuned radio frequency (TRF) and superheterodyne receivers",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_adcom_2024_110501_q9_s4",
+          "subNumber": "d",
+          "text": "Bandwidth requirement of FM using Carson’s Rule",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    }
+  ]
+}

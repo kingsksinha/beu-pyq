@@ -1,0 +1,352 @@
+{
+  "id": "sem3_cns_2025_104501",
+  "semester": 3,
+  "subject_code": "cns",
+  "subject_name": "Computer Networks and Security",
+  "year": "2025",
+  "exam_code": "104501",
+  "duration": "03 Hours",
+  "full_marks": "70",
+  "title": "Bihar Engineering University, Patna B.Tech 5th Semester Exam., 2025 Computer Networks and Security Time: 03 Hours Code: 104501 Semester: V Full Marks: 70",
+  "source": "https://www.beuconnect.in/pyq/ece/5th-sem/computer-networks-security",
+  "question_count": 9,
+  "total_subquestions": 28,
+  "max_freq": 1,
+  "has_mcq": true,
+  "instructions": [
+    "The marks are indicated in the right-hand margin.",
+    "There are NINE questions in this paper.",
+    "Attempt FIVE questions in all.",
+    "Question No. 1 is compulsory."
+  ],
+  "questions": [
+    {
+      "id": "sem3_cns_2025_104501_q1",
+      "number": 1,
+      "title": "Q.1 Choose the correct option / answer the following (Any seven question only):",
+      "marks": "[2 x 7 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_cns_2025_104501_q1_s1",
+          "subNumber": "a",
+          "text": "In computer network which of the following is an example of guided transmission media?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Radio waves",
+            "Microwave",
+            "Optical fiber",
+            "Infrared"
+          ]
+        },
+        {
+          "id": "sem3_cns_2025_104501_q1_s2",
+          "subNumber": "b",
+          "text": "Which techniques is used in Cyclic Redundancy Check?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "XOR Encryption",
+            "AND operation",
+            "OR operation",
+            "Modulo-2 Division"
+          ]
+        },
+        {
+          "id": "sem3_cns_2025_104501_q1_s3",
+          "subNumber": "c",
+          "text": "Multiple access protocol which is used carrier sensing and collision detection?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "CSMA/CD",
+            "CDMA/CA",
+            "Pure ALOHA",
+            "Slotted ALOHA"
+          ]
+        },
+        {
+          "id": "sem3_cns_2025_104501_q1_s4",
+          "subNumber": "d",
+          "text": "What is the primary function of packet forwarding at the network layer?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Delivering packets to their next hop on the path to the destination",
+            "Assigning IP addresses",
+            "Encrypting data",
+            "Fragmenting packets"
+          ]
+        },
+        {
+          "id": "sem3_cns_2025_104501_q1_s5",
+          "subNumber": "e",
+          "text": "One of the features that is provided by TCP but not by UDP?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Error detection",
+            "Connection-oriented communication",
+            "Broadcasting",
+            "Fast delivery"
+          ]
+        },
+        {
+          "id": "sem3_cns_2025_104501_q1_s6",
+          "subNumber": "f",
+          "text": "Which protocol is used for monitoring and managing network devices?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "DNS",
+            "SNMP",
+            "SMTP",
+            "FTP"
+          ]
+        },
+        {
+          "id": "sem3_cns_2025_104501_q1_s7",
+          "subNumber": "g",
+          "text": "A hash function takes an input message and returns ...................",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "a fixed-size string of characters",
+            "a variable-size string of characters",
+            "input size string characters",
+            "a public-private key pair"
+          ]
+        },
+        {
+          "id": "sem3_cns_2025_104501_q1_s8",
+          "subNumber": "h",
+          "text": "What is the main idea behind the RSA public-key encryption algorithm?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Using a single symmetric key",
+            "Hiding the IP address of the sender",
+            "Using large prime numbers and modular arithmetic",
+            "Using XOR operations on data"
+          ]
+        },
+        {
+          "id": "sem3_cns_2025_104501_q1_s9",
+          "subNumber": "i",
+          "text": "The primary function of a Virtual Private Network is?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Creates a secure tunnel over a public network for private communication",
+            "Acts as a physical router",
+            "Assigns MAC addresses dynamically",
+            "Encrypts DNS records only"
+          ]
+        },
+        {
+          "id": "sem3_cns_2025_104501_q1_s10",
+          "subNumber": "j",
+          "text": "In SSL architecture, which protocol is responsible for managing encryption, compression, and message integrity?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "SSL Handshake Protocol",
+            "SSL Alert Protocol",
+            "SSL Record Protocol",
+            "Change Cipher Spec Protocol"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sem3_cns_2025_104501_q2",
+      "number": 2,
+      "title": "Q.2 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_cns_2025_104501_q2_s1",
+          "subNumber": "a",
+          "text": "Describe various network topologies used in computer networks.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_cns_2025_104501_q2_s2",
+          "subNumber": "b",
+          "text": "Discuss Frequency Division Multiplexing, Time Division Multiplexing, Wavelength Division Multiplexing.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_cns_2025_104501_q3",
+      "number": 3,
+      "title": "Q.3 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_cns_2025_104501_q3_s1",
+          "subNumber": "a",
+          "text": "Explain its features and advantages over TCP and UDP. Discuss the concept of congestion control in SCTP.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_cns_2025_104501_q3_s2",
+          "subNumber": "b",
+          "text": "Illustrate Logical addressing – IPv4, IPv6.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_cns_2025_104501_q4",
+      "number": 4,
+      "title": "Q.4 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_cns_2025_104501_q4_s1",
+          "subNumber": "a",
+          "text": "Differentiate between wired LAN and wireless LAN. Discuss the concept a Virtual LAN.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_cns_2025_104501_q4_s2",
+          "subNumber": "b",
+          "text": "Explain the OSI reference model in detail. How it is different from TCP/IP model.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_cns_2025_104501_q5",
+      "number": 5,
+      "title": "Q.5 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_cns_2025_104501_q5_s1",
+          "subNumber": "a",
+          "text": "Explain the working principles of Pure ALOHA, Slotted ALOHA, CSMA/CD, and CSMA/CA with their applications.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_cns_2025_104501_q5_s2",
+          "subNumber": "b",
+          "text": "Explain the Sliding Window Protocol and Piggybacking technique. How do these methods improve data transmission efficiency in computer networks?",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_cns_2025_104501_q6",
+      "number": 6,
+      "title": "Q.6 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_cns_2025_104501_q6_s1",
+          "subNumber": "a",
+          "text": "What is the size of an ARP packet when the protocol is IP and the hardware is Ethernet?",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_cns_2025_104501_q6_s2",
+          "subNumber": "b",
+          "text": "Discuss Three-ways Handshaking in a TCP connection.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_cns_2025_104501_q7",
+      "number": 7,
+      "title": "Q.7 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_cns_2025_104501_q7_s1",
+          "subNumber": "a",
+          "text": "Define Internet Protocol. Is the size of the ARP packet fixed? Explain.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_cns_2025_104501_q7_s2",
+          "subNumber": "b",
+          "text": "An IP datagram must go through router 128.46.10.5. There are no other restrictions on the routers to be visited. Draw the IP options with their values.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_cns_2025_104501_q8",
+      "number": 8,
+      "title": "Q.8 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_cns_2025_104501_q8_s1",
+          "subNumber": "a",
+          "text": "Discuss Digital Signatures. Explain Secret-key signature and Public-key signature.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_cns_2025_104501_q8_s2",
+          "subNumber": "b",
+          "text": "The Diffie-Hellman key exchange is being used to establish a secret key between Alice and Bob. Alice send Bob (719, 3, 191). Bob respond with (543). Alice’s secret key, x, is 16. Explain the secret key with the help of above example.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_cns_2025_104501_q9",
+      "number": 9,
+      "title": "Q.9 Write short notes on any two of the following:",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_cns_2025_104501_q9_s1",
+          "subNumber": "a",
+          "text": "Token Bucket algorithm",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_cns_2025_104501_q9_s2",
+          "subNumber": "b",
+          "text": "File Transfer Protocol",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_cns_2025_104501_q9_s3",
+          "subNumber": "c",
+          "text": "Secure Socket Layer and Transport layer Security",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_cns_2025_104501_q9_s4",
+          "subNumber": "d",
+          "text": "Error control protocols",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    }
+  ]
+}

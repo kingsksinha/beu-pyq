@@ -1,0 +1,352 @@
+{
+  "id": "sem2_emachines2_2026_103403",
+  "semester": 2,
+  "subject_code": "emachines2",
+  "subject_name": "Electrical Machines - II",
+  "year": "2026",
+  "exam_code": "103403",
+  "duration": "03 Hours",
+  "full_marks": "70",
+  "title": "Bihar Engineering University, Patna B.Tech 4th Semester Exam., 2026 ELECTRICAL MACHINES-II Time: 03 Hours Code: 103403 Semester: IV Full Marks: 70",
+  "source": "https://www.beuconnect.in/pyq/electrical/4th-sem/electrical-machine-ii",
+  "question_count": 9,
+  "total_subquestions": 28,
+  "max_freq": 1,
+  "has_mcq": true,
+  "instructions": [
+    "The marks are indicated in the right-hand margin.",
+    "There are NINE questions in this paper.",
+    "Attempt FIVE questions in all.",
+    "Question No. 1 is compulsory."
+  ],
+  "questions": [
+    {
+      "id": "sem2_emachines2_2026_103403_q1",
+      "number": 1,
+      "title": "Q.1 Choose the correct option / answer the following (Any seven question only):",
+      "marks": "[2 x 7 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem2_emachines2_2026_103403_q1_s1",
+          "subNumber": "a",
+          "text": "A coil having a coil span equal to one pole pitch is known as a",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Short-pitched coil",
+            "Full-pitch coil",
+            "Fractional-pitch coil",
+            "Concentrated coil"
+          ]
+        },
+        {
+          "id": "sem2_emachines2_2026_103403_q1_s2",
+          "subNumber": "b",
+          "text": "Which of the following is an advantage of using distributed windings over concentrated windings in AC machines?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Increases the total induced EMF",
+            "Requires less copper for end connections",
+            "Improves waveform of generated EMF and reduces harmonics",
+            "Decreases the cooling surface area"
+          ]
+        },
+        {
+          "id": "sem2_emachines2_2026_103403_q1_s3",
+          "subNumber": "c",
+          "text": "A single-phase alternating current flowing through a stationary single-phase winding produces an air-gap magnetic field that:",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Rotates at synchronous speed",
+            "Pulsates along a fixed space axis",
+            "Remains constant in magnitude and direction",
+            "Rotates at slip speed"
+          ]
+        },
+        {
+          "id": "sem2_emachines2_2026_103403_q1_s4",
+          "subNumber": "d",
+          "text": "If two of the three phase leads connected to a three-phase stator winding are interchanged, the direction of rotation of the stator magnetic field will",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Remain unchanged",
+            "Reduce to zero",
+            "Reverse",
+            "Alternate periodically"
+          ]
+        },
+        {
+          "id": "sem2_emachines2_2026_103403_q1_s5",
+          "subNumber": "e",
+          "text": "The slip of an induction motor at standstill is",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "0",
+            "−1",
+            "1",
+            "Infinity"
+          ]
+        },
+        {
+          "id": "sem2_emachines2_2026_103403_q1_s6",
+          "subNumber": "f",
+          "text": "If the supply voltage to an induction motor is reduced by 10%, the maximum torque reduces by approximately",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "10%",
+            "25%",
+            "19%",
+            "5%"
+          ]
+        },
+        {
+          "id": "sem2_emachines2_2026_103403_q1_s7",
+          "subNumber": "g",
+          "text": "If the forward slip of a single-phase induction motor is \"s\", then its backward slip \"s_(b)\", is",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "s",
+            "2-s",
+            "1-s",
+            "1+s"
+          ]
+        },
+        {
+          "id": "sem2_emachines2_2026_103403_q1_s8",
+          "subNumber": "h",
+          "text": "In a cylindrical rotor synchronous alternator, armature reaction at unity power factor is purely",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Demagnetizing",
+            "Cross-magnetizing",
+            "Magnetizing",
+            "Distorting and magnetizing"
+          ]
+        },
+        {
+          "id": "sem2_emachines2_2026_103403_q1_s9",
+          "subNumber": "i",
+          "text": "V-curves of a synchronous motor illustrate the relationship between",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Armature current and field current at constant load",
+            "Torque and slip",
+            "Power factor and terminal voltage",
+            "Speed and excitation current"
+          ]
+        },
+        {
+          "id": "sem2_emachines2_2026_103403_q1_s10",
+          "subNumber": "j",
+          "text": "If a stepper motor has 4 rotor teeth and 3 stator phases (6 poles), its step angle is",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "15 Degree",
+            "45 Degree",
+            "30 Degree",
+            "60 Degree"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sem2_emachines2_2026_103403_q2",
+      "number": 2,
+      "title": "Q.2 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem2_emachines2_2026_103403_q2_s1",
+          "subNumber": "a",
+          "text": "Why are distributed windings preferred in practical alternators? Derive the mathematical expression for the winding distribution factor (k_(d)) for an AC machine winding with \"m\" slots/pole/phase and slot pitch (γ).",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_emachines2_2026_103403_q2_s2",
+          "subNumber": "b",
+          "text": "A 3-phase, 8-pole, 50 Hz, star-connected alternator has 72 slots. The coils are short-pitched by 1 slot. Calculate the Slot pitch angle (γ), Coil pitch factor (k_(p)), Distribution factor (k_(d)) and Winding factor (k_(w)).",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem2_emachines2_2026_103403_q3",
+      "number": 3,
+      "title": "Q.3 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem2_emachines2_2026_103403_q3_s1",
+          "subNumber": "a",
+          "text": "Derive the expression for the torque developed by a 3-phase induction motor. Find the condition for maximum starting torque and maximum running torque.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_emachines2_2026_103403_q3_s2",
+          "subNumber": "b",
+          "text": "A 6-pole, 50 Hz, 3-phase wound-rotor induction motor has a standstill rotor impedance per phase of Z_(2) = (0.04 + j0.2) Ω. Determine the slip at maximum torque, maximum speed of the motor in rpm and additional external resistance per phase needed to obtain maximum torque at starting.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem2_emachines2_2026_103403_q4",
+      "number": 4,
+      "title": "Q.4 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem2_emachines2_2026_103403_q4_s1",
+          "subNumber": "a",
+          "text": "Define armature reaction in a synchronous alternator. Explain with phasor diagrams how the nature of armature reaction changes with load power factor (unity, zero lag and zero lead).",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_emachines2_2026_103403_q4_s2",
+          "subNumber": "b",
+          "text": "Explain the parallel operation of two alternators. What are the conditions required for synchronization?",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem2_emachines2_2026_103403_q5",
+      "number": 5,
+      "title": "Q.5 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem2_emachines2_2026_103403_q5_s1",
+          "subNumber": "a",
+          "text": "Why external resistance is required to control the starting torque of a 3-phase slip-ring induction motor but not in a squirrel-cage induction motor? What is the effect of rotor resistance variation on pull-out torque and slip at maximum torque?",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_emachines2_2026_103403_q5_s2",
+          "subNumber": "b",
+          "text": "A 3-phase, 440 V, 50 Hz, 4-pole induction motor takes an input power of 40 kW at a slip of 4%. The stator losses are 1.2 kW and mechanical rotational losses are 1.5 kW. Calculate Rotor input power, Rotor copper loss, Mechanical power developed, Net output shaft power and motor efficiency.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem2_emachines2_2026_103403_q6",
+      "number": 6,
+      "title": "Q.6 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem2_emachines2_2026_103403_q6_s1",
+          "subNumber": "a",
+          "text": "What is a synchronous condenser? With the help of inverted V-curve, explain how an over-excited synchronous motor running at no load acts as a synchronous condenser for power factor improvement in power systems.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_emachines2_2026_103403_q6_s2",
+          "subNumber": "b",
+          "text": "A 3-phase, star-connected synchronous generator has an armature resistance per phase of R_(a) = 0.4 Ohm and a synchronous reactance per phase of X_(s) = 4 Ohm. Find the leading power factor at which the voltage regulation of the machine becomes zero. Also find the power factor at which the machine exhibits maximum voltage regulation.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem2_emachines2_2026_103403_q7",
+      "number": 7,
+      "title": "Q.7 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem2_emachines2_2026_103403_q7_s1",
+          "subNumber": "a",
+          "text": "Explain the Torque-Slip characteristics of a three-phase induction motor across motoring, generating, and braking modes.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_emachines2_2026_103403_q7_s2",
+          "subNumber": "b",
+          "text": "A 3-phase, 6-pole, 50 Hz induction motor is running at a slip of 4%. Find the (i) speed of the stator magnetic field relative to the stator structure, (ii) Actual mechanical speed of the rotor, (iii) Speed of the stator magnetic field relative to the rotor structure, (iv) Speed of the rotor magnetic field relative to the rotor structure, (v) Speed of the rotor magnetic field relative to the stator structure and (vi) Speed of the rotor magnetic field relative to the stator magnetic field.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem2_emachines2_2026_103403_q8",
+      "number": 8,
+      "title": "Q.8 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem2_emachines2_2026_103403_q8_s1",
+          "subNumber": "a",
+          "text": "Differentiate between a Permanent Magnet Synchronous Motor and a Brushless DC Motor.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_emachines2_2026_103403_q8_s2",
+          "subNumber": "b",
+          "text": "Describe the constructional features, working principle, and torque-speed characteristics of a Two-Phase AC Servomotor.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem2_emachines2_2026_103403_q9",
+      "number": 9,
+      "title": "Q.9 Write Short notes on any two of the following:",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem2_emachines2_2026_103403_q9_s1",
+          "subNumber": "a",
+          "text": "Differentiate between concentrated and distributed windings used in AC machines",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_emachines2_2026_103403_q9_s2",
+          "subNumber": "b",
+          "text": "Power-Angle Characteristic of Synchronous Machine",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_emachines2_2026_103403_q9_s3",
+          "subNumber": "c",
+          "text": "Double revolving field theory",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_emachines2_2026_103403_q9_s4",
+          "subNumber": "d",
+          "text": "Doubly-Fed Induction Machines and Linear Induction Machine",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    }
+  ]
+}

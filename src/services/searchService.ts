@@ -76,8 +76,9 @@ export const searchService = {
     }
 
     // Check if query is a revised syllabus code with a PYQ alias (e.g. 105301 -> 100403)
-    const aliasInfo = curriculumService.resolvePyqAlias(q);
-    const revisedInfo = curriculumService.getRevisedSyllabusInfo(q);
+    const hasPrintedCode = papers.some(p => p.exam_code.toLowerCase() === q);
+    const aliasInfo = hasPrintedCode ? null : curriculumService.resolvePyqAlias(q);
+    const revisedInfo = hasPrintedCode ? null : curriculumService.getRevisedSyllabusInfo(q);
 
     // 1. Search Subjects
     for (const subj of subjects) {
@@ -151,8 +152,8 @@ export const searchService = {
       const matchBranch = branchMeta.label.toLowerCase().includes(q) || branchMeta.shortName.toLowerCase() === q;
 
       const matchAlias =
-        (aliasInfo && p.exam_code.toLowerCase().includes(aliasInfo.pyqCode.toLowerCase())) ||
-        (revisedInfo && p.exam_code.toLowerCase().includes(revisedInfo.revisedCode.toLowerCase()));
+        (aliasInfo && p.exam_code === aliasInfo.pyqCode && curriculumService.matchesLegacySubject(aliasInfo.pyqCode, p.subject_code)) ||
+        (revisedInfo && p.exam_code === revisedInfo.revisedCode && curriculumService.matchesLegacySubject(q, p.subject_code));
 
       if (
         exactExamCode || startsExamCode || exactSubjectCode || exactSubjectName ||

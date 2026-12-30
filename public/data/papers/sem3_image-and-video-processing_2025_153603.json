@@ -1,0 +1,352 @@
+{
+  "id": "sem3_image-and-video-processing_2025_153603",
+  "semester": 3,
+  "subject_code": "image-and-video-processing",
+  "subject_name": "Image and Video Processing",
+  "year": "2025",
+  "exam_code": "153603",
+  "duration": "03 Hours",
+  "full_marks": "70",
+  "title": "Bihar Engineering University, Patna B.Tech 6th Semester Exam., 2025 IMAGE AND VIDEO PROCESSING Time: 03 Hours Code: 153603 Semester: VI Full Marks: 70",
+  "source": "https://www.beuconnect.in/pyq/cse/6th-sem/image-and-video-processing",
+  "question_count": 9,
+  "total_subquestions": 28,
+  "max_freq": 1,
+  "has_mcq": true,
+  "instructions": [
+    "The marks are indicated in the right-hand margin.",
+    "There are NINE questions in this paper.",
+    "Attempt FIVE questions in all.",
+    "Question No. 1 is compulsory."
+  ],
+  "questions": [
+    {
+      "id": "sem3_image-and-video-processing_2025_153603_q1",
+      "number": 1,
+      "title": "Q.1 Choose the correct option / answer the following (Any seven question only):",
+      "marks": "[2 x 7 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_image-and-video-processing_2025_153603_q1_s1",
+          "subNumber": "a",
+          "text": "A gradient image's smallest possible value is:",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "0",
+            "e",
+            "-e",
+            "1"
+          ]
+        },
+        {
+          "id": "sem3_image-and-video-processing_2025_153603_q1_s2",
+          "subNumber": "b",
+          "text": "What equation do we use for the calculation of the B value according to the HSI components?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "B=S(1-I)",
+            "B=I(1-S)",
+            "B=I(1+S)",
+            "B=S(1+I)"
+          ]
+        },
+        {
+          "id": "sem3_image-and-video-processing_2025_153603_q1_s3",
+          "subNumber": "c",
+          "text": "An alternate approach used in place of the median filtering is:",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Sharpening",
+            "Laplacian filter",
+            "Gaussian filter",
+            "Using a mask"
+          ]
+        },
+        {
+          "id": "sem3_image-and-video-processing_2025_153603_q1_s4",
+          "subNumber": "d",
+          "text": "Image linear interpolation is given by the formula",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "v(x,y) = ax+by+cxy+d",
+            "v(x,y) = ax+by+cxy",
+            "v(x,y) = ax+by+d",
+            "v(x,y) = by+cxy+d"
+          ]
+        },
+        {
+          "id": "sem3_image-and-video-processing_2025_153603_q1_s5",
+          "subNumber": "e",
+          "text": "Value of plank's constant h is",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "55x10^(-34)",
+            "55x10^(-34)",
+            "55x10^(-34)",
+            "55x10^(-34)"
+          ]
+        },
+        {
+          "id": "sem3_image-and-video-processing_2025_153603_q1_s6",
+          "subNumber": "f",
+          "text": "DFT is applied to –",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Infinite sequences",
+            "Finite discrete sequences",
+            "Continuous infinite signals",
+            "Continuous finite sequences"
+          ]
+        },
+        {
+          "id": "sem3_image-and-video-processing_2025_153603_q1_s7",
+          "subNumber": "g",
+          "text": "Which of the following fails to work on dark intensity distributions?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Laplacian Transform",
+            "Gaussian Transform",
+            "Histogram Equalization",
+            "Power-law Transformation"
+          ]
+        },
+        {
+          "id": "sem3_image-and-video-processing_2025_153603_q1_s8",
+          "subNumber": "h",
+          "text": "Decoder is used for –",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Image Enhancement",
+            "Image Compression",
+            "Image Decompression",
+            "Image Equalization"
+          ]
+        },
+        {
+          "id": "sem3_image-and-video-processing_2025_153603_q1_s9",
+          "subNumber": "i",
+          "text": "In the formula 1-(1/C), C is the",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Frame Rate",
+            "Compression Ratio",
+            "Constant",
+            "Conditional Ration"
+          ]
+        },
+        {
+          "id": "sem3_image-and-video-processing_2025_153603_q1_s10",
+          "subNumber": "j",
+          "text": "Which transformation represents shearing in the y-direction?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "(x,y)→(x,y)",
+            "(x,y)→(x,y+a)",
+            "(x,y)→(x+ay,y)",
+            "(x,y)→(x,y+bx)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sem3_image-and-video-processing_2025_153603_q2",
+      "number": 2,
+      "title": "Q.2 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_image-and-video-processing_2025_153603_q2_s1",
+          "subNumber": "a",
+          "text": "Explain the steps involved in the digitization of an image. How do sampling and quantization affect image quality?",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_image-and-video-processing_2025_153603_q2_s2",
+          "subNumber": "b",
+          "text": "Define the different types of relationships between pixels. Explain 4-neighborhood, 8-neighborhood, and m-connectivity with examples.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_image-and-video-processing_2025_153603_q3",
+      "number": 3,
+      "title": "Q.3 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_image-and-video-processing_2025_153603_q3_s1",
+          "subNumber": "a",
+          "text": "State and explain any five properties of 2-D DFT useful in image processing",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_image-and-video-processing_2025_153603_q3_s2",
+          "subNumber": "b",
+          "text": "For a 2×2 image f = [[1, 2], [3, 4]], compute the Hadamard Transform.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_image-and-video-processing_2025_153603_q4",
+      "number": 4,
+      "title": "Q.4 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_image-and-video-processing_2025_153603_q4_s1",
+          "subNumber": "a",
+          "text": "Explain Histogram Equalization. How does it enhance image contrast? Derive the transformation function.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_image-and-video-processing_2025_153603_q4_s2",
+          "subNumber": "b",
+          "text": "Describe smoothing spatial filters. How does an averaging filter work? Provide a 3×3 example.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_image-and-video-processing_2025_153603_q5",
+      "number": 5,
+      "title": "Q.5 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_image-and-video-processing_2025_153603_q5_s1",
+          "subNumber": "a",
+          "text": "Compare RGB, CMY, and YIQ color models with respect to representation and applications.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_image-and-video-processing_2025_153603_q5_s2",
+          "subNumber": "b",
+          "text": "Derive the Inverse Filter in the frequency domain. Why is it highly sensitive to noise?",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_image-and-video-processing_2025_153603_q6",
+      "number": 6,
+      "title": "Q.6 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_image-and-video-processing_2025_153603_q6_s1",
+          "subNumber": "a",
+          "text": "Explain the three types of redundancies exploited in image compression: Coding, Spatial, and Temporal redundancy. Provide examples.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_image-and-video-processing_2025_153603_q6_s2",
+          "subNumber": "b",
+          "text": "Construct a Huffman code for the following symbols and probabilities: A: 0.4, B: 0.2, C: 0.2, D: 0.1, E: 0.1",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_image-and-video-processing_2025_153603_q7",
+      "number": 7,
+      "title": "Q.7 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_image-and-video-processing_2025_153603_q7_s1",
+          "subNumber": "a",
+          "text": "Given a 4×1 image: [10, 12, 13, 14], perform predictive coding using predictor: x̂(n) = x(n − 1)",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_image-and-video-processing_2025_153603_q7_s2",
+          "subNumber": "b",
+          "text": "Explain the differences between Analog Video and Digital Video. Discuss their advantages and limitations.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_image-and-video-processing_2025_153603_q8",
+      "number": 8,
+      "title": "Q.8 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_image-and-video-processing_2025_153603_q8_s1",
+          "subNumber": "a",
+          "text": "A camera captures 640×480 frames at 15 fps, 8 bits/pixel grayscale. Calculate storage needed for a 10-minute video.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_image-and-video-processing_2025_153603_q8_s2",
+          "subNumber": "b",
+          "text": "Differentiate between Pixel-Based and Region-Based Motion Estimation.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_image-and-video-processing_2025_153603_q9",
+      "number": 9,
+      "title": "Q.9 Write short notes on any two of the following:",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_image-and-video-processing_2025_153603_q9_s1",
+          "subNumber": "a",
+          "text": "Discrete cosine Transform",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_image-and-video-processing_2025_153603_q9_s2",
+          "subNumber": "b",
+          "text": "Lossy Vs Lossless Compression modals",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_image-and-video-processing_2025_153603_q9_s3",
+          "subNumber": "c",
+          "text": "Region-Based Motion Estimation",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_image-and-video-processing_2025_153603_q9_s4",
+          "subNumber": "d",
+          "text": "Run Length Coding",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    }
+  ]
+}

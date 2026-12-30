@@ -1,0 +1,352 @@
+{
+  "id": "sem3_digital-cmos-vlsi-design_2026_104606",
+  "semester": 3,
+  "subject_code": "digital-cmos-vlsi-design",
+  "subject_name": "Digital CMOS VLSI Design",
+  "year": "2026",
+  "exam_code": "104606",
+  "duration": "03 Hours",
+  "full_marks": "70",
+  "title": "Bihar Engineering University, Patna B.Tech 6th Semester Exam., 2026 DIGITAL CMOS VLSI DESIGN Time: 03 Hours Code: 104606 Semester: VI Full Marks: 70",
+  "source": "https://www.beuconnect.in/pyq/ece/6th-sem/digital-cmos-vlsi-design",
+  "question_count": 9,
+  "total_subquestions": 28,
+  "max_freq": 1,
+  "has_mcq": true,
+  "instructions": [
+    "The marks are indicated in the right-hand margin.",
+    "There are NINE questions in this paper.",
+    "Attempt FIVE questions in all.",
+    "Question No. 1 is compulsory."
+  ],
+  "questions": [
+    {
+      "id": "sem3_digital-cmos-vlsi-design_2026_104606_q1",
+      "number": 1,
+      "title": "Q.1 Choose the correct option / answer the following (Any seven question only):",
+      "marks": "[2 x 7 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_digital-cmos-vlsi-design_2026_104606_q1_s1",
+          "subNumber": "a",
+          "text": "For an n-channel enhancement MOSFET, a conducting channel between source and drain is formed when",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "V_(GS) = 0",
+            "V_(GS) < 0",
+            "V_(GS) > V_(TH)",
+            "V_(DS) = 0"
+          ]
+        },
+        {
+          "id": "sem3_digital-cmos-vlsi-design_2026_104606_q1_s2",
+          "subNumber": "b",
+          "text": "The primary purpose of photolithography in IC fabrication is",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Increase transistor current",
+            "Transfer a geometric pattern onto the wafer",
+            "Measure transistor resistance",
+            "Remove all oxide from the wafer"
+          ]
+        },
+        {
+          "id": "sem3_digital-cmos-vlsi-design_2026_104606_q1_s3",
+          "subNumber": "c",
+          "text": "Increasing the interconnect capacitance in a CMOS circuit generally",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Reduces propagation delay",
+            "Eliminates static power",
+            "Increases threshold voltage",
+            "Increases propagation delay"
+          ]
+        },
+        {
+          "id": "sem3_digital-cmos-vlsi-design_2026_104606_q1_s4",
+          "subNumber": "d",
+          "text": "For a simple lumped RC interconnect, the approximate 50%-transition delay is",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "RC",
+            "5RC",
+            "69RC",
+            "2RC"
+          ]
+        },
+        {
+          "id": "sem3_digital-cmos-vlsi-design_2026_104606_q1_s5",
+          "subNumber": "e",
+          "text": "The major advantage of CMOS logic over conventional NMOS logic is",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Higher static power consumption",
+            "Very low static power dissipation",
+            "Zero transistor count",
+            "Absence of complementary devices"
+          ]
+        },
+        {
+          "id": "sem3_digital-cmos-vlsi-design_2026_104606_q1_s6",
+          "subNumber": "f",
+          "text": "An edge-triggered flip-flop changes its stored state",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Only near a specified clock edge",
+            "Throughout the entire clock LOW period",
+            "Throughout the entire clock HIGH period",
+            "Only when both inputs are HIGH"
+          ]
+        },
+        {
+          "id": "sem3_digital-cmos-vlsi-design_2026_104606_q1_s7",
+          "subNumber": "g",
+          "text": "Which parameter is commonly used to represent the transconductance of a MOSFET?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "g_(m)",
+            "r_(o)",
+            "C_(ox)",
+            "V_(th)"
+          ]
+        },
+        {
+          "id": "sem3_digital-cmos-vlsi-design_2026_104606_q1_s8",
+          "subNumber": "h",
+          "text": "Layout design rules specify",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Only transistor threshold voltage",
+            "Only supply voltage",
+            "Geometrical constraints between different layout layer",
+            "Only transistor gain"
+          ]
+        },
+        {
+          "id": "sem3_digital-cmos-vlsi-design_2026_104606_q1_s9",
+          "subNumber": "i",
+          "text": "The dominant parasitic capacitance of a long on-chip interconnect is generally",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Wire-to-substrate and wire-to-wire capacitance",
+            "Oxide capacitance only",
+            "Junction capacitance only",
+            "Gate capacitance"
+          ]
+        },
+        {
+          "id": "sem3_digital-cmos-vlsi-design_2026_104606_q1_s10",
+          "subNumber": "j",
+          "text": "In an active-HIGH NOR-based SR latch, the condition S=R=1 is",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Set",
+            "Reset",
+            "Hold",
+            "Invalid/forbidden"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sem3_digital-cmos-vlsi-design_2026_104606_q2",
+      "number": 2,
+      "title": "Q.2 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_digital-cmos-vlsi-design_2026_104606_q2_s1",
+          "subNumber": "a",
+          "text": "Explain the structure and operation of an n-channel enhancement MOSFET with a neat labeled diagram.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_digital-cmos-vlsi-design_2026_104606_q2_s2",
+          "subNumber": "b",
+          "text": "An NMOS transistor has: V_(TH)=1V, k_(n)=2 mA/V^(2), V_(GS)=3 V, V_(DS) = 4V. Determine: (i) The operating region and (ii) The drain current (I_(D)).",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_digital-cmos-vlsi-design_2026_104606_q3",
+      "number": 3,
+      "title": "Q.3 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_digital-cmos-vlsi-design_2026_104606_q3_s1",
+          "subNumber": "a",
+          "text": "Explain the CMOS n-Well Fabrication Process.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_digital-cmos-vlsi-design_2026_104606_q3_s2",
+          "subNumber": "b",
+          "text": "Explain the design of a full-custom CMOS inverter layout.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_digital-cmos-vlsi-design_2026_104606_q4",
+      "number": 4,
+      "title": "Q.4 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_digital-cmos-vlsi-design_2026_104606_q4_s1",
+          "subNumber": "a",
+          "text": "Explain Switching Characteristics of a CMOS Inverter.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_digital-cmos-vlsi-design_2026_104606_q4_s2",
+          "subNumber": "b",
+          "text": "Explain the operation of an NMOS resistive-load inverter with a neat circuit diagram.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_digital-cmos-vlsi-design_2026_104606_q5",
+      "number": 5,
+      "title": "Q.5 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_digital-cmos-vlsi-design_2026_104606_q5_s1",
+          "subNumber": "a",
+          "text": "Derive the propagation delay of a CMOS inverter using the equivalent RC model.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_digital-cmos-vlsi-design_2026_104606_q5_s2",
+          "subNumber": "b",
+          "text": "A CMOS inverter has an effective pull-down resistance of 2 kΩ and drives a load capacitance of 50 fF.\n(i) Calculate the propagation delay\n(ii) If the maximum permissible delay is 100 ps, determine whether the design satisfies the requirement.\n(iii) Calculate the maximum allowable load capacitance for a delay of 100 ps.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_digital-cmos-vlsi-design_2026_104606_q6",
+      "number": 6,
+      "title": "Q.6 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_digital-cmos-vlsi-design_2026_104606_q6_s1",
+          "subNumber": "a",
+          "text": "Design and explain a CMOS implementation of: Y=AB + CD.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_digital-cmos-vlsi-design_2026_104606_q6_s2",
+          "subNumber": "b",
+          "text": "Explain the structure and working of CMOS transmission gates.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_digital-cmos-vlsi-design_2026_104606_q7",
+      "number": 7,
+      "title": "Q.7 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_digital-cmos-vlsi-design_2026_104606_q7_s1",
+          "subNumber": "a",
+          "text": "Explain the difference between a latch and a flip-flop.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_digital-cmos-vlsi-design_2026_104606_q7_s2",
+          "subNumber": "b",
+          "text": "Explain the operation of an edge-triggered D flip-flop.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_digital-cmos-vlsi-design_2026_104606_q8",
+      "number": 8,
+      "title": "Q.8 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_digital-cmos-vlsi-design_2026_104606_q8_s1",
+          "subNumber": "a",
+          "text": "Explain the current-voltage characteristics of an NMOS transistor.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_digital-cmos-vlsi-design_2026_104606_q8_s2",
+          "subNumber": "b",
+          "text": "Explain the important verification techniques used after CMOS layout design.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_digital-cmos-vlsi-design_2026_104606_q9",
+      "number": 9,
+      "title": "Q.9 Write short notes on any two of the following:",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_digital-cmos-vlsi-design_2026_104606_q9_s1",
+          "subNumber": "a",
+          "text": "Effect of transistor sizing on delay",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_digital-cmos-vlsi-design_2026_104606_q9_s2",
+          "subNumber": "b",
+          "text": "coupling capacitance",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_digital-cmos-vlsi-design_2026_104606_q9_s3",
+          "subNumber": "c",
+          "text": "Pass transistor",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_digital-cmos-vlsi-design_2026_104606_q9_s4",
+          "subNumber": "d",
+          "text": "Master slave configuration",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,352 @@
+{
+  "id": "sem3_cn_2025_100602",
+  "semester": 3,
+  "subject_code": "cn",
+  "subject_name": "Computer Networks",
+  "year": "2025",
+  "exam_code": "100602",
+  "duration": "B.Tech",
+  "full_marks": "70",
+  "title": "Bihar Engineering University, Patna B.Tech 6th Semester Examination, 2025 Computer Networks Course: B.Tech Code: 100602 Time: 03 Hours Full Marks: 70",
+  "source": "https://www.beuconnect.in/pyq/cse/4th-sem/computer-networks",
+  "question_count": 9,
+  "total_subquestions": 28,
+  "max_freq": 1,
+  "has_mcq": true,
+  "instructions": [
+    "The marks are indicated in the right-hand margin.",
+    "There are NINE questions in this paper.",
+    "Attempt FIVE questions in all.",
+    "Question No. 1 is compulsory."
+  ],
+  "questions": [
+    {
+      "id": "sem3_cn_2025_100602_q1",
+      "number": 1,
+      "title": "Q.1 Choose the correct option for the following questions (Answer any seven):",
+      "marks": "[2 x 7 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_cn_2025_100602_q1_s1",
+          "subNumber": "a",
+          "text": "Which layer of the OSI model is responsible for data representation and encryption?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Session",
+            "Data Link",
+            "Presentation",
+            "Application"
+          ]
+        },
+        {
+          "id": "sem3_cn_2025_100602_q1_s2",
+          "subNumber": "b",
+          "text": "Which of the following topology provides the highest reliability?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Mesh",
+            "Star",
+            "Ring",
+            "Bus"
+          ]
+        },
+        {
+          "id": "sem3_cn_2025_100602_q1_s3",
+          "subNumber": "c",
+          "text": "In Stop-and-Wait ARQ, sender retransmits a frame when:",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "ACK is received",
+            "Window is full",
+            "Timeout occurs",
+            "Buffer is empty"
+          ]
+        },
+        {
+          "id": "sem3_cn_2025_100602_q1_s4",
+          "subNumber": "d",
+          "text": "Which access method listens before transmitting?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Slotted-ALOHA",
+            "CSMA/CA",
+            "Token passing",
+            "ALOHA"
+          ]
+        },
+        {
+          "id": "sem3_cn_2025_100602_q1_s5",
+          "subNumber": "e",
+          "text": "ARP protocol is used for:",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Mapping MAC to IP",
+            "Mapping port to process",
+            "Mapping IP to MAC",
+            "Mapping host to domain"
+          ]
+        },
+        {
+          "id": "sem3_cn_2025_100602_q1_s6",
+          "subNumber": "f",
+          "text": "Which protocol is used for remote login?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "SMTP",
+            "HTTP",
+            "FTP",
+            "TELNET"
+          ]
+        },
+        {
+          "id": "sem3_cn_2025_100602_q1_s7",
+          "subNumber": "g",
+          "text": "The length of an IPv6 address is:",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "32 bits",
+            "64 bits",
+            "128 bits",
+            "256 bits"
+          ]
+        },
+        {
+          "id": "sem3_cn_2025_100602_q1_s8",
+          "subNumber": "h",
+          "text": "A firewall is used for:",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Error correction",
+            "Network security",
+            "Data encryption",
+            "Traffic shaping"
+          ]
+        },
+        {
+          "id": "sem3_cn_2025_100602_q1_s9",
+          "subNumber": "i",
+          "text": "The full form of OSI is:",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Open service Internet",
+            "Open service Implementation",
+            "Operating system interface",
+            "Open systems interconnection"
+          ]
+        },
+        {
+          "id": "sem3_cn_2025_100602_q1_s10",
+          "subNumber": "j",
+          "text": "Which of the following devices is not a networking device?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Hub",
+            "Bridge",
+            "Switch",
+            "None of these"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sem3_cn_2025_100602_q2",
+      "number": 2,
+      "title": "Q.2",
+      "marks": "",
+      "subQuestions": [
+        {
+          "id": "sem3_cn_2025_100602_q2_s1",
+          "subNumber": "a",
+          "text": "(a)Write the advantages and disadvantages of Mesh, Star and Ring topologies. [7]",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_cn_2025_100602_q2_s2",
+          "subNumber": "b",
+          "text": "(b)Discuss the responsibilities of the different layers present in OSI model. [7]",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_cn_2025_100602_q3",
+      "number": 3,
+      "title": "Q.3",
+      "marks": "",
+      "subQuestions": [
+        {
+          "id": "sem3_cn_2025_100602_q3_s1",
+          "subNumber": "a",
+          "text": "(a)The message 11001001 is to be transmitted using the CRC polynomial x^(3) + 1 to protect it from errors. Write the transmitted message. [7]",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_cn_2025_100602_q3_s2",
+          "subNumber": "b",
+          "text": "(b)Differentiate between Pure ALOHA and Slotted ALOHA. How does Slotted ALOHA improve the efficiency of Pure ALOHA? [7]",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_cn_2025_100602_q4",
+      "number": 4,
+      "title": "Q.4",
+      "marks": "",
+      "subQuestions": [
+        {
+          "id": "sem3_cn_2025_100602_q4_s1",
+          "subNumber": "a",
+          "text": "(a)How TCP connection is established in transport layer? Describe with a diagram. [7]",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_cn_2025_100602_q4_s2",
+          "subNumber": "b",
+          "text": "(b)Why IPV6 addressing system came into picture when IPV4 was already there? [7]",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_cn_2025_100602_q5",
+      "number": 5,
+      "title": "Q.5",
+      "marks": "",
+      "subQuestions": [
+        {
+          "id": "sem3_cn_2025_100602_q5_s1",
+          "subNumber": "a",
+          "text": "(a)State the major difference between distance vector routing and link state routing. How these routing techniques work? [7]",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_cn_2025_100602_q5_s2",
+          "subNumber": "b",
+          "text": "(b)Explain how the Leaky Bucket algorithm is used in traffic shaping and rate-limiting. [7]",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_cn_2025_100602_q6",
+      "number": 6,
+      "title": "Q.6",
+      "marks": "",
+      "subQuestions": [
+        {
+          "id": "sem3_cn_2025_100602_q6_s1",
+          "subNumber": "a",
+          "text": "(a)Compare TCP and UDP. When is each used? [7]",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_cn_2025_100602_q6_s2",
+          "subNumber": "b",
+          "text": "(b)A block of addresses is granted to a small organization. One of the addresses is 205.16.37.39 / 28. Write the first address, last address and total number of addresses present in the block. [7]",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_cn_2025_100602_q7",
+      "number": 7,
+      "title": "Q.7",
+      "marks": "",
+      "subQuestions": [
+        {
+          "id": "sem3_cn_2025_100602_q7_s1",
+          "subNumber": "a",
+          "text": "(a)What is DNS? Explain with suitable example how query resolving process is done. [7]",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_cn_2025_100602_q7_s2",
+          "subNumber": "b",
+          "text": "(b)What are the different techniques to improve Quality of Service? [7]",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_cn_2025_100602_q8",
+      "number": 8,
+      "title": "Q.8",
+      "marks": "",
+      "subQuestions": [
+        {
+          "id": "sem3_cn_2025_100602_q8_s1",
+          "subNumber": "a",
+          "text": "(a)How is data transmitted using guided and unguided media? Explain simplex, half-duplex, and full-duplex communication. [7]",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_cn_2025_100602_q8_s2",
+          "subNumber": "b",
+          "text": "(b)Compare Unicasting, Broadcasting and Multicasting with examples. [7]",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_cn_2025_100602_q9",
+      "number": 9,
+      "title": "Q.9 Write short notes on any two of the following:",
+      "marks": "[2 x 7 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_cn_2025_100602_q9_s1",
+          "subNumber": "a",
+          "text": "(a)Public and Private Key Cryptography",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_cn_2025_100602_q9_s2",
+          "subNumber": "b",
+          "text": "(b)Token Ring",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_cn_2025_100602_q9_s3",
+          "subNumber": "c",
+          "text": "(‌c‌)Sliding Window Protocol",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_cn_2025_100602_q9_s4",
+          "subNumber": "d",
+          "text": "(d)Multiplexing",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    }
+  ]
+}

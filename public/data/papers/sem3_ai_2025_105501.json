@@ -1,0 +1,352 @@
+{
+  "id": "sem3_ai_2025_105501",
+  "semester": 3,
+  "subject_code": "ai",
+  "subject_name": "Artificial Intelligence",
+  "year": "2025",
+  "exam_code": "105501",
+  "duration": "03 Hours",
+  "full_marks": "70",
+  "title": "Bihar Engineering University, Patna B.Tech 5th Semester Exam., 2025 ARTIFICIAL INTELLIGENCE Time: 03 Hours Code: 105501 Semester: V Full Marks: 70",
+  "source": "https://www.beuconnect.in/pyq/cse/5th-sem/artificial-intelligence",
+  "question_count": 9,
+  "total_subquestions": 28,
+  "max_freq": 1,
+  "has_mcq": true,
+  "instructions": [
+    "The marks are indicated in the right-hand margin.",
+    "There are NINE questions in this paper.",
+    "Attempt FIVE questions in all.",
+    "Question No. 1 is compulsory."
+  ],
+  "questions": [
+    {
+      "id": "sem3_ai_2025_105501_q1",
+      "number": 1,
+      "title": "Q.1 Choose the correct option / answer the following (Any seven question only):",
+      "marks": "[2 x 7 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_ai_2025_105501_q1_s1",
+          "subNumber": "a",
+          "text": "The Turing Test was proposed by",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "John McCarthy",
+            "Alan Turing",
+            "Marvin Minsky",
+            "Herbert Simon"
+          ]
+        },
+        {
+          "id": "sem3_ai_2025_105501_q1_s2",
+          "subNumber": "b",
+          "text": "Weak AI is also known as",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Narrow AI",
+            "General AI",
+            "Strong AI",
+            "Super AI"
+          ]
+        },
+        {
+          "id": "sem3_ai_2025_105501_q1_s3",
+          "subNumber": "c",
+          "text": "Breadth First Search is an example of",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Informed Search",
+            "Uninformed Search",
+            "Heuristic Search",
+            "Local Search"
+          ]
+        },
+        {
+          "id": "sem3_ai_2025_105501_q1_s4",
+          "subNumber": "d",
+          "text": "Which algorithm is optimal and complete?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Depth First Search",
+            "Hill Climbing",
+            "A* Search",
+            "Simulated Annealing"
+          ]
+        },
+        {
+          "id": "sem3_ai_2025_105501_q1_s5",
+          "subNumber": "e",
+          "text": "Heuristic function h(n) is used in",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Random Search",
+            "Brute Force Search",
+            "Uninformed Search",
+            "Informed Search"
+          ]
+        },
+        {
+          "id": "sem3_ai_2025_105501_q1_s6",
+          "subNumber": "f",
+          "text": "AO* algorithm is used for solving",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "AND-OR graphs",
+            "Game trees",
+            "Decision trees",
+            "Neural networks"
+          ]
+        },
+        {
+          "id": "sem3_ai_2025_105501_q1_s7",
+          "subNumber": "g",
+          "text": "Constraint Satisfaction Problems are usually solved using",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Backtracking",
+            "Breadth First Search",
+            "A* Search",
+            "Alpha-Beta Pruning"
+          ]
+        },
+        {
+          "id": "sem3_ai_2025_105501_q1_s8",
+          "subNumber": "h",
+          "text": "Which of the following is a stochastic search method?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Breadth First Search",
+            "Particle Swarm Optimization",
+            "Depth First Search",
+            "A* Search"
+          ]
+        },
+        {
+          "id": "sem3_ai_2025_105501_q1_s9",
+          "subNumber": "i",
+          "text": "Bayesian Networks are used to handle",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Certain knowledge",
+            "Uncertain knowledge",
+            "Deterministic knowledge",
+            "Syntax only"
+          ]
+        },
+        {
+          "id": "sem3_ai_2025_105501_q1_s10",
+          "subNumber": "j",
+          "text": "Neural Networks are inspired by",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Genetic evolution",
+            "Human brain",
+            "Particle movement",
+            "Graph theory"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sem3_ai_2025_105501_q2",
+      "number": 2,
+      "title": "Q.2",
+      "marks": "[7+7=14]",
+      "subQuestions": [
+        {
+          "id": "sem3_ai_2025_105501_q2_s1",
+          "subNumber": "a",
+          "text": "Explain what you understand by Artificial Intelligence. Describe the Turing Test in detail and discuss its significance in the field of AI.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_ai_2025_105501_q2_s2",
+          "subNumber": "b",
+          "text": "Explain the concept of Rational Agents. How do they differ from Reflex Agents?",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_ai_2025_105501_q3",
+      "number": 3,
+      "title": "Q.3",
+      "marks": "[7+7=14]",
+      "subQuestions": [
+        {
+          "id": "sem3_ai_2025_105501_q3_s1",
+          "subNumber": "a",
+          "text": "Evaluate the impact of AI on employment and society.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_ai_2025_105501_q3_s2",
+          "subNumber": "b",
+          "text": "Explain Breadth First Search and Depth First Search with examples.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_ai_2025_105501_q4",
+      "number": 4,
+      "title": "Q.4",
+      "marks": "[7+7=14]",
+      "subQuestions": [
+        {
+          "id": "sem3_ai_2025_105501_q4_s1",
+          "subNumber": "a",
+          "text": "Describe the role of heuristics in A* algorithm.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_ai_2025_105501_q4_s2",
+          "subNumber": "b",
+          "text": "“A* algorithm is the best search technique.” Do you agree? Justify your answer with reasoning.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_ai_2025_105501_q5",
+      "number": 5,
+      "title": "Q.5",
+      "marks": "[7+7=14]",
+      "subQuestions": [
+        {
+          "id": "sem3_ai_2025_105501_q5_s1",
+          "subNumber": "a",
+          "text": "Describe Alpha-Beta Pruning. Why is it used in game playing?",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_ai_2025_105501_q5_s2",
+          "subNumber": "b",
+          "text": "Describe the working of simulated annealing with suitable example.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_ai_2025_105501_q6",
+      "number": 6,
+      "title": "Q.6",
+      "marks": "[7+7=14]",
+      "subQuestions": [
+        {
+          "id": "sem3_ai_2025_105501_q6_s1",
+          "subNumber": "a",
+          "text": "Explain AO* algorithm and how it differs from A* algorithm.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_ai_2025_105501_q6_s2",
+          "subNumber": "b",
+          "text": "Discuss the major challenges in developing a practical Robotics system using AI.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_ai_2025_105501_q7",
+      "number": 7,
+      "title": "Q.7",
+      "marks": "[7+7=14]",
+      "subQuestions": [
+        {
+          "id": "sem3_ai_2025_105501_q7_s1",
+          "subNumber": "a",
+          "text": "Explain Bayesian Networks and their role in handling uncertainty.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_ai_2025_105501_q7_s2",
+          "subNumber": "b",
+          "text": "Convert the following statements into First Order Logic: “All men are mortal. Socrates is a man.”",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_ai_2025_105501_q8",
+      "number": 8,
+      "title": "Q.8",
+      "marks": "[7+7=14]",
+      "subQuestions": [
+        {
+          "id": "sem3_ai_2025_105501_q8_s1",
+          "subNumber": "a",
+          "text": "Explain the difference between Supervised, Unsupervised, and Semi-Supervised Learning with examples.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_ai_2025_105501_q8_s2",
+          "subNumber": "b",
+          "text": "Describe the architecture of a simple Artificial Neural Network. Explain the role of activation functions.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_ai_2025_105501_q9",
+      "number": 9,
+      "title": "Q.9 Write short note on any two of the following:",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_ai_2025_105501_q9_s1",
+          "subNumber": "a",
+          "text": "Natural Language Processing",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_ai_2025_105501_q9_s2",
+          "subNumber": "b",
+          "text": "Expert Systems",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_ai_2025_105501_q9_s3",
+          "subNumber": "c",
+          "text": "Deep Learning",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_ai_2025_105501_q9_s4",
+          "subNumber": "d",
+          "text": "Computer Vision",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    }
+  ]
+}

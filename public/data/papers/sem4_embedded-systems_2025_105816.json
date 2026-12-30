@@ -1,0 +1,352 @@
+{
+  "id": "sem4_embedded-systems_2025_105816",
+  "semester": 4,
+  "subject_code": "embedded-systems",
+  "subject_name": "Embedded Systems",
+  "year": "2025",
+  "exam_code": "105816",
+  "duration": "03 Hours",
+  "full_marks": "70",
+  "title": "Bihar Engineering University, Patna B.Tech 8th Semester Exam., 2025 EMBEDDED SYSTEMS Time: 03 Hours Code: 105816 Semester: VIII Full Marks: 70",
+  "source": "https://www.beuconnect.in/pyq/cse/8th-sem/embedded-systems",
+  "question_count": 9,
+  "total_subquestions": 28,
+  "max_freq": 1,
+  "has_mcq": true,
+  "instructions": [
+    "The marks are indicated in the right-hand margin.",
+    "There are NINE questions in this paper.",
+    "Attempt FIVE questions in all.",
+    "Question No. 1 is compulsory."
+  ],
+  "questions": [
+    {
+      "id": "sem4_embedded-systems_2025_105816_q1",
+      "number": 1,
+      "title": "Q.1 Choose the correct answer the following (Any seven question only):-",
+      "marks": "[2 x 7 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem4_embedded-systems_2025_105816_q1_s1",
+          "subNumber": "a",
+          "text": "Which of the following processors can perform exponential, logarithmic and trigonometric functions?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "8086",
+            "8087",
+            "8080",
+            "8088"
+          ]
+        },
+        {
+          "id": "sem4_embedded-systems_2025_105816_q1_s2",
+          "subNumber": "b",
+          "text": "How many stack register does an 8087 have?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "4",
+            "8",
+            "16",
+            "32"
+          ]
+        },
+        {
+          "id": "sem4_embedded-systems_2025_105816_q1_s3",
+          "subNumber": "c",
+          "text": "How are negative numbers stored in a coprocessor?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "1's complement",
+            "2's complement",
+            "decimal",
+            "gray"
+          ]
+        },
+        {
+          "id": "sem4_embedded-systems_2025_105816_q1_s4",
+          "subNumber": "d",
+          "text": "How is memory accessed in RISC architecture?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "load and store instruction",
+            "opcode instruction",
+            "memory instruction",
+            "bus instruction"
+          ]
+        },
+        {
+          "id": "sem4_embedded-systems_2025_105816_q1_s5",
+          "subNumber": "e",
+          "text": "Princeton architecture is also known as :",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Harvard architecture",
+            "Von Neumann architecture",
+            "RISC",
+            "CISC"
+          ]
+        },
+        {
+          "id": "sem4_embedded-systems_2025_105816_q1_s6",
+          "subNumber": "f",
+          "text": "What is the use of address bus?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "to provide data to and from the chip",
+            "to select a specified chip",
+            "to select a location within the memory chip",
+            "to select a read/write cycle"
+          ]
+        },
+        {
+          "id": "sem4_embedded-systems_2025_105816_q1_s7",
+          "subNumber": "g",
+          "text": "Which of the following can affect the long distance communication?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "clock",
+            "resistor",
+            "inductor",
+            "capacitor"
+          ]
+        },
+        {
+          "id": "sem4_embedded-systems_2025_105816_q1_s8",
+          "subNumber": "h",
+          "text": "What is the use of address bus?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "to provide data to and from the chip",
+            "to select a specified chip",
+            "to select a location within the memory chip",
+            "to select a read/write cycle"
+          ]
+        },
+        {
+          "id": "sem4_embedded-systems_2025_105816_q1_s9",
+          "subNumber": "i",
+          "text": "Which of the following can transfer multiple bits of data simultaneously?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "serial port",
+            "sequential port",
+            "concurrent unit",
+            "parallel port"
+          ]
+        },
+        {
+          "id": "sem4_embedded-systems_2025_105816_q1_s10",
+          "subNumber": "j",
+          "text": "Which is the most basic non-volatile memory?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Flash memory",
+            "PROM",
+            "EPROM",
+            "ROM"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sem4_embedded-systems_2025_105816_q2",
+      "number": 2,
+      "title": "Q.2",
+      "marks": "[7+7=14]",
+      "subQuestions": [
+        {
+          "id": "sem4_embedded-systems_2025_105816_q2_s1",
+          "subNumber": "a",
+          "text": "With a neat sketch explain ARM programming model. What do you mean by pipelining? Briefly discuss about five stage pipeline in ARM.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem4_embedded-systems_2025_105816_q2_s2",
+          "subNumber": "b",
+          "text": "Discuss the co-processor Register transfer instructions. Why the instruction cannot be used for Register transfer of CP15 co-processor? Justify.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem4_embedded-systems_2025_105816_q3",
+      "number": 3,
+      "title": "Q.3",
+      "marks": "[7+7=14]",
+      "subQuestions": [
+        {
+          "id": "sem4_embedded-systems_2025_105816_q3_s1",
+          "subNumber": "a",
+          "text": "With a neat diagram discuss set associate cache and fully associative cache.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem4_embedded-systems_2025_105816_q3_s2",
+          "subNumber": "b",
+          "text": "What are the different types of memories used in embedded system design? Explain each with examples.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem4_embedded-systems_2025_105816_q4",
+      "number": 4,
+      "title": "Q.4",
+      "marks": "[7+7=14]",
+      "subQuestions": [
+        {
+          "id": "sem4_embedded-systems_2025_105816_q4_s1",
+          "subNumber": "a",
+          "text": "Difference between instruction set and thumb instruction set with suitable example.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem4_embedded-systems_2025_105816_q4_s2",
+          "subNumber": "b",
+          "text": "What are the different types of timing analyses techniques? Discuss them in detail.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem4_embedded-systems_2025_105816_q5",
+      "number": 5,
+      "title": "Q.5",
+      "marks": "[7+7=14]",
+      "subQuestions": [
+        {
+          "id": "sem4_embedded-systems_2025_105816_q5_s1",
+          "subNumber": "a",
+          "text": "Differentiate between memory protection unit(MPU) and memory management unit(MMU).",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem4_embedded-systems_2025_105816_q5_s2",
+          "subNumber": "b",
+          "text": "What is compilation? What are the different types of compilation? Discuss them in detail.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem4_embedded-systems_2025_105816_q6",
+      "number": 6,
+      "title": "Q.6",
+      "marks": "[7+7=14]",
+      "subQuestions": [
+        {
+          "id": "sem4_embedded-systems_2025_105816_q6_s1",
+          "subNumber": "a",
+          "text": "Discuss the use of controllers in embedded systems.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem4_embedded-systems_2025_105816_q6_s2",
+          "subNumber": "b",
+          "text": "Formulate necessary code using ARM assembly language program for creating a delay.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem4_embedded-systems_2025_105816_q7",
+      "number": 7,
+      "title": "Q.7",
+      "marks": "[7+7=14]",
+      "subQuestions": [
+        {
+          "id": "sem4_embedded-systems_2025_105816_q7_s1",
+          "subNumber": "a",
+          "text": "Explain various data processing instruction with their syntax .",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem4_embedded-systems_2025_105816_q7_s2",
+          "subNumber": "b",
+          "text": "Draw and compare von-Neumann and Harvard architecture.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem4_embedded-systems_2025_105816_q8",
+      "number": 8,
+      "title": "Q.8",
+      "marks": "[7+7=14]",
+      "subQuestions": [
+        {
+          "id": "sem4_embedded-systems_2025_105816_q8_s1",
+          "subNumber": "a",
+          "text": "How can you improve performance by scheduling of load instructions? Explain it in detail.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem4_embedded-systems_2025_105816_q8_s2",
+          "subNumber": "b",
+          "text": "Discuss about the ARM C compiler and its optimization techniques.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem4_embedded-systems_2025_105816_q9",
+      "number": 9,
+      "title": "Q.9 Write short notes on any two of the following:-",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem4_embedded-systems_2025_105816_q9_s1",
+          "subNumber": "a",
+          "text": "CPU performance & Power Consumption trade-off",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem4_embedded-systems_2025_105816_q9_s2",
+          "subNumber": "b",
+          "text": "SHARC Architecture",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem4_embedded-systems_2025_105816_q9_s3",
+          "subNumber": "c",
+          "text": "Component Interfacing",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem4_embedded-systems_2025_105816_q9_s4",
+          "subNumber": "d",
+          "text": "Linking",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    }
+  ]
+}

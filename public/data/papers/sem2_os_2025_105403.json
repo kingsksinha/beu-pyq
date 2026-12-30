@@ -1,0 +1,366 @@
+{
+  "id": "sem2_os_2025_105403",
+  "semester": 2,
+  "subject_code": "os",
+  "subject_name": "Operating System",
+  "year": "2025",
+  "exam_code": "105403",
+  "duration": "03 Hours",
+  "full_marks": "70",
+  "title": "Bihar Engineering University, Patna B.Tech 4th Semester Exam., 2025 Operating System Time: 03 Hours Code: 105403 Semester: IV Full Marks: 70",
+  "source": "https://www.beuconnect.in/pyq/cse/3rd-sem/operating-system",
+  "question_count": 9,
+  "total_subquestions": 30,
+  "max_freq": 1,
+  "has_mcq": true,
+  "instructions": [
+    "The marks are indicated in the right-hand margin.",
+    "There are NINE questions in this paper.",
+    "Attempt FIVE questions in all.",
+    "Question No. 1 is compulsory."
+  ],
+  "questions": [
+    {
+      "id": "sem2_os_2025_105403_q1",
+      "number": 1,
+      "title": "Q.1 Choose the correct option / answer the following (Any seven questions only):",
+      "marks": "[2 x 7 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem2_os_2025_105403_q1_s1",
+          "subNumber": "a",
+          "text": "How many times will the string \"OS\" be printed?\n#include <stdio.h>\n#include <unistd.h>\nmain() {\nfork();\nfork();\nprintf(\"OS\\n\");\n}",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "2",
+            "4",
+            "3",
+            "5"
+          ]
+        },
+        {
+          "id": "sem2_os_2025_105403_q1_s2",
+          "subNumber": "b",
+          "text": "Which scheduling algorithm may cause starvation?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "FCFS",
+            "Round Robin",
+            "SJF",
+            "FIFO"
+          ]
+        },
+        {
+          "id": "sem2_os_2025_105403_q1_s3",
+          "subNumber": "c",
+          "text": "A binary semaphore mutex is initialized to 1. Three processes P1, P2, and P3 request entry into the critical section in the order P1 → P3 → P2.\nEach process executes:\nwait(mutex);\ncritical section;\nsignal(mutex);\nWhich process will enter the critical section second?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "P1",
+            "P3",
+            "P2",
+            "Depends on scheduler"
+          ]
+        },
+        {
+          "id": "sem2_os_2025_105403_q1_s4",
+          "subNumber": "d",
+          "text": "A race condition occurs when:",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Processes execute sequentially",
+            "Shared data is accessed concurrently",
+            "CPU speed is low",
+            "Deadlock occurs"
+          ]
+        },
+        {
+          "id": "sem2_os_2025_105403_q1_s5",
+          "subNumber": "e",
+          "text": "External fragmentation occurs in:",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Paging",
+            "Fixed partition",
+            "Variable partition",
+            "Segmentation only"
+          ]
+        },
+        {
+          "id": "sem2_os_2025_105403_q1_s6",
+          "subNumber": "f",
+          "text": "Page size = 1 KB, logical address = 2500. Page number =?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "1",
+            "3",
+            "2",
+            "4"
+          ]
+        },
+        {
+          "id": "sem2_os_2025_105403_q1_s7",
+          "subNumber": "g",
+          "text": "Thrashing occurs due to ________",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "High CPU speed",
+            "Disk failure",
+            "Large memory",
+            "Insufficient frames"
+          ]
+        },
+        {
+          "id": "sem2_os_2025_105403_q1_s8",
+          "subNumber": "h",
+          "text": "Which disk scheduling algorithm moves head in one direction only?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "FCFS",
+            "SCAN",
+            "SSTF",
+            "C-SCAN"
+          ]
+        },
+        {
+          "id": "sem2_os_2025_105403_q1_s9",
+          "subNumber": "i",
+          "text": "Virtual machines mainly provide:",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Faster execution",
+            "Memory compaction",
+            "Hardware abstraction",
+            "Scheduling"
+          ]
+        },
+        {
+          "id": "sem2_os_2025_105403_q1_s10",
+          "subNumber": "j",
+          "text": "Dirty bit indicates:",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Page hit",
+            "Free frame",
+            "Modified page",
+            "Page fault"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sem2_os_2025_105403_q2",
+      "number": 2,
+      "title": "Q.2 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem2_os_2025_105403_q2_s1",
+          "subNumber": "a",
+          "text": "Define system calls. Explain the types of system calls with examples. Describe how system calls provide communication between user programs and the OS kernel.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_os_2025_105403_q2_s2",
+          "subNumber": "b",
+          "text": "Compare Monolithic and Microkernel Operating System architectures. Explain their working principles along with advantages and disadvantages.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem2_os_2025_105403_q3",
+      "number": 3,
+      "title": "Q.3 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem2_os_2025_105403_q3_s1",
+          "subNumber": "a",
+          "text": "Define Process Control Block (PCB). Explain the contents of PCB and its role in process management and context switching.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_os_2025_105403_q3_s2",
+          "subNumber": "b",
+          "text": "Consider the following processes:\nProcess | Arrival Time | Burst Time |\nP1 | 0 | 5 |\nP2 | 1 | 4 |\nP3 | 2 | 2 |\nP4 | 3 | 1 |\nUsing Round Robin scheduling with a time quantum = 2 ms, draw the Gantt chart and find waiting time, turnaround time, and average waiting time.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem2_os_2025_105403_q4",
+      "number": 4,
+      "title": "Q.4 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem2_os_2025_105403_q4_s1",
+          "subNumber": "a",
+          "text": "Define a thread. Explain the types of threads and compare them in terms of performance, flexibility, and overhead.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_os_2025_105403_q4_s2",
+          "subNumber": "b",
+          "text": "Explain Peterson's solution for the critical section problem. Prove that it satisfies mutual exclusion, progress, and bounded waiting.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem2_os_2025_105403_q5",
+      "number": 5,
+      "title": "Q.5 Solve both questions :",
+      "marks": "[6+8=14]",
+      "subQuestions": [
+        {
+          "id": "sem2_os_2025_105403_q5_s1",
+          "subNumber": "a",
+          "text": "A counting semaphore S is initialized to 3. Five processes execute the following operations in sequence:\nP1: wait(S)\nP2: wait(S)\nP3: wait(S)\nP4: wait(S)\nP1: signal(S)\nP5: wait(S)\nFind the value of semaphore S after each operation. Identify the blocked processes.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_os_2025_105403_q5_s2",
+          "subNumber": "b",
+          "text": "Explain any one classical IPC problem in detail:\n(i) Readers–Writers Problem\n(ii) Dining Philosophers Problem",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem2_os_2025_105403_q6",
+      "number": 6,
+      "title": "Q.6 Solve both questions :",
+      "marks": "[6+8=14]",
+      "subQuestions": [
+        {
+          "id": "sem2_os_2025_105403_q6_s1",
+          "subNumber": "a",
+          "text": "Define deadlock in operating system. Explain the necessary conditions for deadlock?",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_os_2025_105403_q6_s2",
+          "subNumber": "b",
+          "text": "A system has 5 processes (P0–P4) and 3 resource types (A, B, C). The current resource status is given below:\nProcess | Allocation (A B C) | Maximum (A B C) | Available (A B C) |\nP0 | 0 1 0 | 7 5 3 | 3 3 2 |\nP1 | 2 0 0 | 3 2 2 | |\nP2 | 3 0 2 | 9 0 2 | |\nP3 | 2 1 1 | 2 2 2 | |\nP4 | 0 0 2 | 4 3 3 | |\n(i) Calculate the Need matrix\n(ii) Check whether the system is in a safe state\n(iii) Find the safe sequence, if any",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem2_os_2025_105403_q7",
+      "number": 7,
+      "title": "Q.7 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem2_os_2025_105403_q7_s1",
+          "subNumber": "a",
+          "text": "Explain the principle of paging. Describe page allocation and address translation using page number and offset.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_os_2025_105403_q7_s2",
+          "subNumber": "b",
+          "text": "For the page reference string\n7, 0, 1, 2, 0, 3, 0, 4, 2, 3, 0, 3, 2\nwith 3 page frames, find the total number of page faults using the LRU page replacement algorithm.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem2_os_2025_105403_q8",
+      "number": 8,
+      "title": "Q.8 Solve both questions :",
+      "marks": "[6+8=14]",
+      "subQuestions": [
+        {
+          "id": "sem2_os_2025_105403_q8_s1",
+          "subNumber": "a",
+          "text": "Explain file allocation methods: contiguous, linked, and indexed allocation.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_os_2025_105403_q8_s2",
+          "subNumber": "b",
+          "text": "A disk has 200 cylinders (0–199). The disk request queue is:\n98, 183, 37, 122, 14, 124, 65, 67\nThe disk head is initially at cylinder 53 and the direction of head movement is towards higher-numbered cylinders.\n(i) Calculate the total head movement using FCFS\n(ii) Calculate the total head movement using SSTF\n(iii) Calculate the total head movement using SCAN\n(iv) Calculate the total head movement using C-SCAN",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem2_os_2025_105403_q9",
+      "number": 9,
+      "title": "Q.9 Write a short note on any four of the following:",
+      "marks": "[3½ x 4 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem2_os_2025_105403_q9_s1",
+          "subNumber": "a",
+          "text": "Logical address vs physical address",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_os_2025_105403_q9_s2",
+          "subNumber": "b",
+          "text": "Demand Paging",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_os_2025_105403_q9_s3",
+          "subNumber": "c",
+          "text": "Segmentation",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_os_2025_105403_q9_s4",
+          "subNumber": "d",
+          "text": "Deadlock Prevention",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_os_2025_105403_q9_s5",
+          "subNumber": "e",
+          "text": "Context Switching",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_os_2025_105403_q9_s6",
+          "subNumber": "f",
+          "text": "Device drivers",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    }
+  ]
+}

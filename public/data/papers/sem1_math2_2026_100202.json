@@ -1,0 +1,366 @@
+{
+  "id": "sem1_math2_2026_100202",
+  "semester": 1,
+  "subject_code": "math2",
+  "subject_name": "Engineering Mathematics-2",
+  "year": "2026",
+  "exam_code": "100202",
+  "duration": "03 Hours",
+  "full_marks": "70",
+  "title": "Bihar Engineering University, Patna B.Tech 2nd Semester Examination, 2026 Engineering Mathematics II Time: 03 Hours Code: 100202 Full Marks: 70",
+  "source": "https://www.beuconnect.in/pyq/first-year/2nd-sem/engineering-mathematics-ii",
+  "question_count": 9,
+  "total_subquestions": 28,
+  "max_freq": 1,
+  "has_mcq": true,
+  "instructions": [
+    "The marks are indicated in the right-hand margin.",
+    "There are NINE questions in this paper.",
+    "Attempt FIVE questions in all.",
+    "Question No. 1 is compulsory."
+  ],
+  "questions": [
+    {
+      "id": "sem1_math2_2026_100202_q1",
+      "number": 1,
+      "title": "Q.1 Choose the correct option/answer the following (Any seven question only):",
+      "marks": "[2×7=14]",
+      "subQuestions": [
+        {
+          "id": "sem1_math2_2026_100202_q1_s1",
+          "subNumber": "a",
+          "text": "The harmonic conjugate of the function u(x, y) = x² − y² is",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "2xy",
+            "−2xy",
+            "x² + y²",
+            "xy"
+          ]
+        },
+        {
+          "id": "sem1_math2_2026_100202_q1_s2",
+          "subNumber": "b",
+          "text": "If a function is analytic inside and on a simple closed contour C, then ∮_(C) f(z) dz",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "2πi",
+            "0",
+            "∞",
+            "Depends on the contour"
+          ]
+        },
+        {
+          "id": "sem1_math2_2026_100202_q1_s3",
+          "subNumber": "c",
+          "text": "The residue of the function f(z) = e^(z)/z at z = 0 is",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "0",
+            "e",
+            "1",
+            "2πi"
+          ]
+        },
+        {
+          "id": "sem1_math2_2026_100202_q1_s4",
+          "subNumber": "d",
+          "text": "The auxiliary equation of y'' − 5y' + 6y = 0 is",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "m² + 5m + 6 = 0",
+            "m² − 5m + 6 = 0",
+            "m² − 6m + 5 = 0",
+            "m² + 6m − 5 = 0"
+          ]
+        },
+        {
+          "id": "sem1_math2_2026_100202_q1_s5",
+          "subNumber": "e",
+          "text": "The standard form of a Cauchy–Euler differential equation is",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "y'' + py' + qy = r(x)",
+            "x²y'' + axy' + by = 0",
+            "y'' + x²y = 0",
+            "y' + xy = 0"
+          ]
+        },
+        {
+          "id": "sem1_math2_2026_100202_q1_s6",
+          "subNumber": "f",
+          "text": "The series Σ_(n=1)^(∞) 1/n^(p) converges if",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "p < 1",
+            "p = 1",
+            "p > 1",
+            "p ≤ 1"
+          ]
+        },
+        {
+          "id": "sem1_math2_2026_100202_q1_s7",
+          "subNumber": "g",
+          "text": "Cauchy's Condensation Test can be applied to",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Any alternating series",
+            "Any finite series",
+            "Positive, decreasing series",
+            "Oscillating series"
+          ]
+        },
+        {
+          "id": "sem1_math2_2026_100202_q1_s8",
+          "subNumber": "h",
+          "text": "The Laplace Transform of 2^(t) is",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "ln 2",
+            "1/(s − 2)",
+            "1/(s − ln 2)",
+            "1/s"
+          ]
+        },
+        {
+          "id": "sem1_math2_2026_100202_q1_s9",
+          "subNumber": "i",
+          "text": "The inverse Laplace Transform of 1/(s² + 9) is",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "sin 3t",
+            "(1/3) sin 3t",
+            "3 sin 3t",
+            "cos 3t"
+          ]
+        },
+        {
+          "id": "sem1_math2_2026_100202_q1_s10",
+          "subNumber": "j",
+          "text": "The half-range cosine series is used when the function is extended as a",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Periodic function",
+            "Odd function",
+            "Even function",
+            "Constant function"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sem1_math2_2026_100202_q2",
+      "number": 2,
+      "title": "Q.2",
+      "marks": "",
+      "subQuestions": [
+        {
+          "id": "sem1_math2_2026_100202_q2_s1",
+          "subNumber": "a",
+          "text": "Prove that the function f(z) = z³ is analytic.",
+          "freq": 1,
+          "stars": "",
+          "marks": "[7]"
+        },
+        {
+          "id": "sem1_math2_2026_100202_q2_s2",
+          "subNumber": "b",
+          "text": "Show that the function u(x, y) = e^(x)(x cos y − y sin y) is harmonic. Hence, find its harmonic conjugate v(x, y) and obtain the corresponding analytic function f(z).",
+          "freq": 1,
+          "stars": "",
+          "marks": "[7]"
+        }
+      ]
+    },
+    {
+      "id": "sem1_math2_2026_100202_q3",
+      "number": 3,
+      "title": "Q.3",
+      "marks": "",
+      "subQuestions": [
+        {
+          "id": "sem1_math2_2026_100202_q3_s1",
+          "subNumber": "a",
+          "text": "Evaluate the contour integral ∮_(C) (2z+1)/[(z−1)(z−2)] dz, where C is the circle |z − 1| = 2, using the Cauchy Integral Formula.",
+          "freq": 1,
+          "stars": "",
+          "marks": "[7]"
+        },
+        {
+          "id": "sem1_math2_2026_100202_q3_s2",
+          "subNumber": "b",
+          "text": "Find the Laurent series expansion of the function f(z) = 1/[z(z−1)] valid in the region 0 < |z| < 1. Hence, determine the nature of the singularity at z = 0.",
+          "freq": 1,
+          "stars": "",
+          "marks": "[7]"
+        }
+      ]
+    },
+    {
+      "id": "sem1_math2_2026_100202_q4",
+      "number": 4,
+      "title": "Q.4",
+      "marks": "",
+      "subQuestions": [
+        {
+          "id": "sem1_math2_2026_100202_q4_s1",
+          "subNumber": "a",
+          "text": "Evaluate the definite integral ∫_(0)^(2π) dθ/(5 + 4 cos θ), using the method of residues.",
+          "freq": 1,
+          "stars": "",
+          "marks": "[7]"
+        },
+        {
+          "id": "sem1_math2_2026_100202_q4_s2",
+          "subNumber": "b",
+          "text": "Solve the differential equation y'' − 4y' + 4y = xe^(2x).",
+          "freq": 1,
+          "stars": "",
+          "marks": "[7]"
+        }
+      ]
+    },
+    {
+      "id": "sem1_math2_2026_100202_q5",
+      "number": 5,
+      "title": "Q.5",
+      "marks": "",
+      "subQuestions": [
+        {
+          "id": "sem1_math2_2026_100202_q5_s1",
+          "subNumber": "a",
+          "text": "Solve the Cauchy–Euler equation x²y'' + 5xy' + 4y = x³.",
+          "freq": 1,
+          "stars": "",
+          "marks": "[7]"
+        },
+        {
+          "id": "sem1_math2_2026_100202_q5_s2",
+          "subNumber": "b",
+          "text": "Using the Method of Variation of Parameters, solve the differential equation y'' + y = sec x.",
+          "freq": 1,
+          "stars": "",
+          "marks": "[7]"
+        }
+      ]
+    },
+    {
+      "id": "sem1_math2_2026_100202_q6",
+      "number": 6,
+      "title": "Q.6",
+      "marks": "",
+      "subQuestions": [
+        {
+          "id": "sem1_math2_2026_100202_q6_s1",
+          "subNumber": "a",
+          "text": "Test the convergence of Σ_(n=1)^(∞) 2^(n)/n! using D'Alembert's Ratio Test.",
+          "freq": 1,
+          "stars": "",
+          "marks": "[7]"
+        },
+        {
+          "id": "sem1_math2_2026_100202_q6_s2",
+          "subNumber": "b",
+          "text": "Apply Raabe's Test to determine the nature of Σ_(n=1)^(∞) (2n)!/[4^(n)(n!)²].",
+          "freq": 1,
+          "stars": "",
+          "marks": "[7]"
+        }
+      ]
+    },
+    {
+      "id": "sem1_math2_2026_100202_q7",
+      "number": 7,
+      "title": "Q.7",
+      "marks": "",
+      "subQuestions": [
+        {
+          "id": "sem1_math2_2026_100202_q7_s1",
+          "subNumber": "a",
+          "text": "Find the inverse Laplace Transform of (s) = (2s+5)/[(s−1)(s²+4)].",
+          "freq": 1,
+          "stars": "",
+          "marks": "[7]"
+        },
+        {
+          "id": "sem1_math2_2026_100202_q7_s2",
+          "subNumber": "b",
+          "text": "Solve the initial value problem using the Laplace Transform y'' + 5y' + 6y = e^(−2t), where y(0) = 1, y'(0) = 1.",
+          "freq": 1,
+          "stars": "",
+          "marks": "[7]"
+        }
+      ]
+    },
+    {
+      "id": "sem1_math2_2026_100202_q8",
+      "number": 8,
+      "title": "Q.8",
+      "marks": "",
+      "subQuestions": [
+        {
+          "id": "sem1_math2_2026_100202_q8_s1",
+          "subNumber": "a",
+          "text": "Find the Fourier series of the function f(x) = x, where −π < x < π. Hence, deduce the value of 1 − 1/3 + 1/5 − 1/7 + − ······",
+          "freq": 1,
+          "stars": "",
+          "marks": "[7]"
+        },
+        {
+          "id": "sem1_math2_2026_100202_q8_s2",
+          "subNumber": "b",
+          "text": "Obtain the half-range sine series of f(x) = x(π − x), where 0 < x < π.",
+          "freq": 1,
+          "stars": "",
+          "marks": "[7]"
+        }
+      ]
+    },
+    {
+      "id": "sem1_math2_2026_100202_q9",
+      "number": 9,
+      "title": "Q.9 Write short note on any two of the following:",
+      "marks": "[7×2=14]",
+      "subQuestions": [
+        {
+          "id": "sem1_math2_2026_100202_q9_s1",
+          "subNumber": "a",
+          "text": "Cauchy–Riemann Equation",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem1_math2_2026_100202_q9_s2",
+          "subNumber": "b",
+          "text": "Laurent's Series",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem1_math2_2026_100202_q9_s3",
+          "subNumber": "c",
+          "text": "Convolution Theorem",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem1_math2_2026_100202_q9_s4",
+          "subNumber": "d",
+          "text": "Parseval's theorem",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    }
+  ]
+}

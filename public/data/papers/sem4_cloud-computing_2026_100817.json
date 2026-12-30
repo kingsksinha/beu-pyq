@@ -1,0 +1,352 @@
+{
+  "id": "sem4_cloud-computing_2026_100817",
+  "semester": 4,
+  "subject_code": "cloud-computing",
+  "subject_name": "Cloud Computing",
+  "year": "2026",
+  "exam_code": "100817",
+  "duration": "03 Hours",
+  "full_marks": "70",
+  "title": "Bihar Engineering University, Patna B.Tech 8th Semester Exam., 2026 CLOUD COMPUTING Time: 03 Hours Code: 100817 Semester: VIII Full Marks: 70",
+  "source": "https://www.beuconnect.in/pyq/cse/8th-sem/cloud-computing",
+  "question_count": 9,
+  "total_subquestions": 28,
+  "max_freq": 1,
+  "has_mcq": true,
+  "instructions": [
+    "The marks are indicated in the right-hand margin.",
+    "There are NINE questions in this paper.",
+    "Attempt FIVE questions in all.",
+    "Question No. 1 is compulsory."
+  ],
+  "questions": [
+    {
+      "id": "sem4_cloud-computing_2026_100817_q1",
+      "number": 1,
+      "title": "Q.1 Choose the correct option / answer the following (Any seven question only):",
+      "marks": "[2 x 7 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem4_cloud-computing_2026_100817_q1_s1",
+          "subNumber": "a",
+          "text": "Cloud computing mainly provides",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Localized computing",
+            "Shared computing resources",
+            "Offline processing",
+            "Manual scheduling"
+          ]
+        },
+        {
+          "id": "sem4_cloud-computing_2026_100817_q1_s2",
+          "subNumber": "b",
+          "text": "Which service model provides virtual machines and storage?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "SaaS",
+            "PaaS",
+            "IaaS",
+            "DaaS"
+          ]
+        },
+        {
+          "id": "sem4_cloud-computing_2026_100817_q1_s3",
+          "subNumber": "c",
+          "text": "A company requires 20 virtual machines each with 4 GB RAM. Total RAM required is",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "40 GB",
+            "60 GB",
+            "80 GB",
+            "100 GB"
+          ]
+        },
+        {
+          "id": "sem4_cloud-computing_2026_100817_q1_s4",
+          "subNumber": "d",
+          "text": "Which hypervisor runs directly on hardware?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Type-1 Hypervisor",
+            "Type-2 Hypervisor",
+            "Container Engine",
+            "Virtual Switch"
+          ]
+        },
+        {
+          "id": "sem4_cloud-computing_2026_100817_q1_s5",
+          "subNumber": "e",
+          "text": "If 5 tasks require 10 ms each and are executed sequentially, total execution time is",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "10 ms",
+            "20 ms",
+            "50 ms",
+            "100 ms"
+          ]
+        },
+        {
+          "id": "sem4_cloud-computing_2026_100817_q1_s6",
+          "subNumber": "f",
+          "text": "Spot instances in cloud computing are mainly used for",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "High-cost reserved workloads",
+            "Low-cost temporary workloads",
+            "Permanent storage",
+            "Security enhancement"
+          ]
+        },
+        {
+          "id": "sem4_cloud-computing_2026_100817_q1_s7",
+          "subNumber": "g",
+          "text": "Which cloud model is owned by a single organization?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Public Cloud",
+            "Community Cloud",
+            "Private Cloud",
+            "Hybrid Cloud"
+          ]
+        },
+        {
+          "id": "sem4_cloud-computing_2026_100817_q1_s8",
+          "subNumber": "h",
+          "text": "Fog computing mainly reduces",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Latency",
+            "Encryption",
+            "Storage",
+            "Virtualization"
+          ]
+        },
+        {
+          "id": "sem4_cloud-computing_2026_100817_q1_s9",
+          "subNumber": "i",
+          "text": "The major security issue in multi-tenancy is",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Data isolation",
+            "Compilation error",
+            "CPU speed",
+            "Routing delay"
+          ]
+        },
+        {
+          "id": "sem4_cloud-computing_2026_100817_q1_s10",
+          "subNumber": "j",
+          "text": "Advance reservation in cloud computing means",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Dynamic scheduling",
+            "Reserving resources before use",
+            "Deleting resources",
+            "VM shutdown"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sem4_cloud-computing_2026_100817_q2",
+      "number": 2,
+      "title": "Q.2",
+      "marks": "[7+7=14]",
+      "subQuestions": [
+        {
+          "id": "sem4_cloud-computing_2026_100817_q2_s1",
+          "subNumber": "a",
+          "text": "Explain cloud computing architecture and deployment models with neat diagrams.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem4_cloud-computing_2026_100817_q2_s2",
+          "subNumber": "b",
+          "text": "Differentiate between SaaS, PaaS, and IaaS with suitable examples.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem4_cloud-computing_2026_100817_q3",
+      "number": 3,
+      "title": "Q.3",
+      "marks": "[7+7=14]",
+      "subQuestions": [
+        {
+          "id": "sem4_cloud-computing_2026_100817_q3_s1",
+          "subNumber": "a",
+          "text": "Explain virtualization in cloud computing and virtualization issues.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem4_cloud-computing_2026_100817_q3_s2",
+          "subNumber": "b",
+          "text": "Discuss multi-tenancy issues and their challenges.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem4_cloud-computing_2026_100817_q4",
+      "number": 4,
+      "title": "Q.4",
+      "marks": "[7+7=14]",
+      "subQuestions": [
+        {
+          "id": "sem4_cloud-computing_2026_100817_q4_s1",
+          "subNumber": "a",
+          "text": "Explain the Amazon EC2 and Amazon S3 services and their architectures.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem4_cloud-computing_2026_100817_q4_s2",
+          "subNumber": "b",
+          "text": "Discuss the implementation of private and hybrid clouds using open-source tools.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem4_cloud-computing_2026_100817_q5",
+      "number": 5,
+      "title": "Q.5",
+      "marks": "[7+7=14]",
+      "subQuestions": [
+        {
+          "id": "sem4_cloud-computing_2026_100817_q5_s1",
+          "subNumber": "a",
+          "text": "Discuss the architecture and working of hypervisors in cloud computing.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem4_cloud-computing_2026_100817_q5_s2",
+          "subNumber": "b",
+          "text": "Discuss different load balancing algorithms used in cloud computing.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem4_cloud-computing_2026_100817_q6",
+      "number": 6,
+      "title": "Q.6",
+      "marks": "[7+7=14]",
+      "subQuestions": [
+        {
+          "id": "sem4_cloud-computing_2026_100817_q6_s1",
+          "subNumber": "a",
+          "text": "Explain resource optimization algorithms in cloud computing.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem4_cloud-computing_2026_100817_q6_s2",
+          "subNumber": "b",
+          "text": "Explain Quality of Service parameters in cloud computing.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem4_cloud-computing_2026_100817_q7",
+      "number": 7,
+      "title": "Q.7",
+      "marks": "[7+7=14]",
+      "subQuestions": [
+        {
+          "id": "sem4_cloud-computing_2026_100817_q7_s1",
+          "subNumber": "a",
+          "text": "Explain task migration and VM migration techniques.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem4_cloud-computing_2026_100817_q7_s2",
+          "subNumber": "b",
+          "text": "Discuss cloud security threats and vulnerabilities.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem4_cloud-computing_2026_100817_q8",
+      "number": 8,
+      "title": "Q.8",
+      "marks": "[7+7=14]",
+      "subQuestions": [
+        {
+          "id": "sem4_cloud-computing_2026_100817_q8_s1",
+          "subNumber": "a",
+          "text": "Discuss application-level, data-level, and VM-level security in cloud computing.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem4_cloud-computing_2026_100817_q8_s2",
+          "subNumber": "b",
+          "text": "Explain Green Cloud and IoT with suitable examples.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem4_cloud-computing_2026_100817_q9",
+      "number": 9,
+      "title": "Q.9 Write short note on any two of the following:",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem4_cloud-computing_2026_100817_q9_s1",
+          "subNumber": "a",
+          "text": "Mobile Cloud Computing",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem4_cloud-computing_2026_100817_q9_s2",
+          "subNumber": "b",
+          "text": "Infrastructure Security",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem4_cloud-computing_2026_100817_q9_s3",
+          "subNumber": "c",
+          "text": "SLA Management",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem4_cloud-computing_2026_100817_q9_s4",
+          "subNumber": "d",
+          "text": "Fog Computing",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    }
+  ]
+}

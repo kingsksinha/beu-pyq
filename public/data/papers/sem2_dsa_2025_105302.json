@@ -1,0 +1,366 @@
+{
+  "id": "sem2_dsa_2025_105302",
+  "semester": 2,
+  "subject_code": "dsa",
+  "subject_name": "Data Structure and Algorithms",
+  "year": "2025",
+  "exam_code": "105302",
+  "duration": "03 Hours",
+  "full_marks": "70",
+  "title": "Bihar Engineering University, Patna B.Tech 3rd Semester Examination, 2025 Data Structure and Algorithms Time: 03 Hours Code: 105302 Full Marks: 70",
+  "source": "https://www.beuconnect.in/pyq/cse/3rd-sem/data-structure-and-algorithms",
+  "question_count": 9,
+  "total_subquestions": 28,
+  "max_freq": 1,
+  "has_mcq": true,
+  "instructions": [
+    "The marks are indicated in the right-hand margin.",
+    "There are NINE questions in this paper.",
+    "Attempt FIVE questions in all.",
+    "Question No. 1 is compulsory."
+  ],
+  "questions": [
+    {
+      "id": "sem2_dsa_2025_105302_q1",
+      "number": 1,
+      "title": "Q.1 Choose the correct option/answer the following (Any seven question only):",
+      "marks": "[2×7=14]",
+      "subQuestions": [
+        {
+          "id": "sem2_dsa_2025_105302_q1_s1",
+          "subNumber": "a",
+          "text": "What is the time complexity of deleting a linked list?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "O(1)",
+            "O(n)",
+            "O(log n)",
+            "O(n2)"
+          ]
+        },
+        {
+          "id": "sem2_dsa_2025_105302_q1_s2",
+          "subNumber": "b",
+          "text": "Let T be a binary search tree with 15 nodes. The minimum and maximum possible heights of T are",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "4 and 15 respectively",
+            "3 and 14 respectively",
+            "4 and 14 respectively",
+            "3 and 15 respectively"
+          ]
+        },
+        {
+          "id": "sem2_dsa_2025_105302_q1_s3",
+          "subNumber": "c",
+          "text": "Which sorting algorithm is stable and works efficiently for small or nearly sorted datasets?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Quick Sort",
+            "Heap Sort",
+            "Insertion Sort",
+            "Selection Sort"
+          ]
+        },
+        {
+          "id": "sem2_dsa_2025_105302_q1_s4",
+          "subNumber": "d",
+          "text": "In a BST, deletion of a node with two children uses",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Random node",
+            "Inorder successor",
+            "Any one of leaf nodes",
+            "Root node"
+          ]
+        },
+        {
+          "id": "sem2_dsa_2025_105302_q1_s5",
+          "subNumber": "e",
+          "text": "In a doubly linked list, what is the minimum pointer updates required to delete a node (not head/tail)",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "1",
+            "2",
+            "3",
+            "4"
+          ]
+        },
+        {
+          "id": "sem2_dsa_2025_105302_q1_s6",
+          "subNumber": "f",
+          "text": "Which of the following pairs of traversals is not sufficient to build a binary tree from the given traversals?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Preorder and Inorder",
+            "Inorder and Postorder",
+            "Preorder and Postorder",
+            "None of the above"
+          ]
+        },
+        {
+          "id": "sem2_dsa_2025_105302_q1_s7",
+          "subNumber": "g",
+          "text": "The number of edges in a complete graph with 'n' vertices is?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "n(n+1)",
+            "n^(2)",
+            "n(n − 1)/2",
+            "2n − 1"
+          ]
+        },
+        {
+          "id": "sem2_dsa_2025_105302_q1_s8",
+          "subNumber": "h",
+          "text": "Consider a B+-tree in which the maximum number of keys in a node is 5. What is the minimum number of keys in any non-root node?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "1",
+            "2",
+            "3",
+            "4"
+          ]
+        },
+        {
+          "id": "sem2_dsa_2025_105302_q1_s9",
+          "subNumber": "i",
+          "text": "Given a hash table T with 25 slots that stores 2000 elements, the load factor α for T is",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "80",
+            "0125",
+            "8000",
+            "25"
+          ]
+        },
+        {
+          "id": "sem2_dsa_2025_105302_q1_s10",
+          "subNumber": "j",
+          "text": "Binary search",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "is divide and conquer method",
+            "can be implemented using recursive function",
+            "is better than linear search in worst case",
+            "all of these"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sem2_dsa_2025_105302_q2",
+      "number": 2,
+      "title": "Q.2",
+      "marks": "",
+      "subQuestions": [
+        {
+          "id": "sem2_dsa_2025_105302_q2_s1",
+          "subNumber": "a",
+          "text": "Explain the role of time-space trade-off while choosing suitable data structure for a real-world application. Take suitable examples.",
+          "freq": 1,
+          "stars": "",
+          "marks": "[7]"
+        },
+        {
+          "id": "sem2_dsa_2025_105302_q2_s2",
+          "subNumber": "b",
+          "text": "How Abstract Data Types achieve abstraction? Illustrate your answer with the help of Queue ADT, explaining both physical and abstracted views.",
+          "freq": 1,
+          "stars": "",
+          "marks": "[7]"
+        }
+      ]
+    },
+    {
+      "id": "sem2_dsa_2025_105302_q3",
+      "number": 3,
+      "title": "Q.3",
+      "marks": "",
+      "subQuestions": [
+        {
+          "id": "sem2_dsa_2025_105302_q3_s1",
+          "subNumber": "a",
+          "text": "Convert the following infix expression to equivalent postfix expression using stack. Also, evaluate the postfix expression using stack: 7 + 5 * 3^2/(9 − 2^2) + 6 * 4. Clearly mention the action taken and stack-state for each symbol scanned from input expression.",
+          "freq": 1,
+          "stars": "",
+          "marks": "[7]"
+        },
+        {
+          "id": "sem2_dsa_2025_105302_q3_s2",
+          "subNumber": "b",
+          "text": "What is Circular queue? Write C functions for Q-insert and Q-delete operations on a circular queue.",
+          "freq": 1,
+          "stars": "",
+          "marks": "[7]"
+        }
+      ]
+    },
+    {
+      "id": "sem2_dsa_2025_105302_q4",
+      "number": 4,
+      "title": "Q.4",
+      "marks": "",
+      "subQuestions": [
+        {
+          "id": "sem2_dsa_2025_105302_q4_s1",
+          "subNumber": "a",
+          "text": "What is Binary Search Tree? Write a C function to insert a given node into BST.",
+          "freq": 1,
+          "stars": "",
+          "marks": "[7]"
+        },
+        {
+          "id": "sem2_dsa_2025_105302_q4_s2",
+          "subNumber": "b",
+          "text": "Compare array-based lists and linked lists. Design an algorithm to reverse a singly linked list.",
+          "freq": 1,
+          "stars": "",
+          "marks": "[7]"
+        }
+      ]
+    },
+    {
+      "id": "sem2_dsa_2025_105302_q5",
+      "number": 5,
+      "title": "Q.5",
+      "marks": "",
+      "subQuestions": [
+        {
+          "id": "sem2_dsa_2025_105302_q5_s1",
+          "subNumber": "a",
+          "text": "Write a C program to implement stack operations using linked list. Analyse the implementation complexity also.",
+          "freq": 1,
+          "stars": "",
+          "marks": "[7]"
+        },
+        {
+          "id": "sem2_dsa_2025_105302_q5_s2",
+          "subNumber": "b",
+          "text": "Write an algorithm to insert an element somewhere in the middle of a doubly linked list after given nth node.",
+          "freq": 1,
+          "stars": "",
+          "marks": "[7]"
+        }
+      ]
+    },
+    {
+      "id": "sem2_dsa_2025_105302_q6",
+      "number": 6,
+      "title": "Q.6",
+      "marks": "",
+      "subQuestions": [
+        {
+          "id": "sem2_dsa_2025_105302_q6_s1",
+          "subNumber": "a",
+          "text": "If the following sequence of numbers is to be sorted using quick sort, then show the iterations/passes of the sorting process: 42, 34, 75, 23, 21, 18, 90, 67, 78.",
+          "freq": 1,
+          "stars": "",
+          "marks": "[7]"
+        },
+        {
+          "id": "sem2_dsa_2025_105302_q6_s2",
+          "subNumber": "b",
+          "text": "Write an algorithm for merge sort technique. Derive the best, average and worst complexity of your algorithm also.",
+          "freq": 1,
+          "stars": "",
+          "marks": "[7]"
+        }
+      ]
+    },
+    {
+      "id": "sem2_dsa_2025_105302_q7",
+      "number": 7,
+      "title": "Q.7",
+      "marks": "",
+      "subQuestions": [
+        {
+          "id": "sem2_dsa_2025_105302_q7_s1",
+          "subNumber": "a",
+          "text": "Explain the concept of hashing and its importance in data structures. Discuss different collision resolution techniques used in hashing.",
+          "freq": 1,
+          "stars": "",
+          "marks": "[7]"
+        },
+        {
+          "id": "sem2_dsa_2025_105302_q7_s2",
+          "subNumber": "b",
+          "text": "How does an AVL-tree differ from binary search tree? Insert the following keys in the order given below to build an AVL-tree: 12, 11, 13, 10, 9, 15, 14, 18, 7, 6, 5, 4. Clearly mention different rotations used showing balance factor of each node.",
+          "freq": 1,
+          "stars": "",
+          "marks": "[7]"
+        }
+      ]
+    },
+    {
+      "id": "sem2_dsa_2025_105302_q8",
+      "number": 8,
+      "title": "Q.8",
+      "marks": "",
+      "subQuestions": [
+        {
+          "id": "sem2_dsa_2025_105302_q8_s1",
+          "subNumber": "a",
+          "text": "The level order traversal of a max heap is 50, 40, 30, 25, 16, 23, 20. What will be the level order traversal after inserting the elements 28, 43, 11 sequentially. Clearly indicate the heapify steps after each insertion.",
+          "freq": 1,
+          "stars": "",
+          "marks": "[7]"
+        },
+        {
+          "id": "sem2_dsa_2025_105302_q8_s2",
+          "subNumber": "b",
+          "text": "Discuss various tree traversal schemes with suitable example. Write a recursive function for in-order tree traversal.",
+          "freq": 1,
+          "stars": "",
+          "marks": "[7]"
+        }
+      ]
+    },
+    {
+      "id": "sem2_dsa_2025_105302_q9",
+      "number": 9,
+      "title": "Q.9 Write short note on any two of the following:",
+      "marks": "[7×2=14]",
+      "subQuestions": [
+        {
+          "id": "sem2_dsa_2025_105302_q9_s1",
+          "subNumber": "a",
+          "text": "Asymptotic Notations",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_dsa_2025_105302_q9_s2",
+          "subNumber": "b",
+          "text": "BFS and DFS",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_dsa_2025_105302_q9_s3",
+          "subNumber": "c",
+          "text": "B-Tree",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_dsa_2025_105302_q9_s4",
+          "subNumber": "d",
+          "text": "Priority Queue",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    }
+  ]
+}

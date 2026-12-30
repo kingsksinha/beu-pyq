@@ -63,7 +63,7 @@ export const YearArchivePage: React.FC = () => {
           Examination Session Archive
         </h1>
         <p className="text-xs sm:text-sm text-slate-500 dark:text-slate-400 mt-1">
-          Browse question papers across 14 historical examination sessions from 2012 to 2025.
+          Browse question papers across {years.length} examination sessions.
         </p>
       </div>
 

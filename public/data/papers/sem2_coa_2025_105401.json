@@ -1,0 +1,338 @@
+{
+  "id": "sem2_coa_2025_105401",
+  "semester": 2,
+  "subject_code": "coa",
+  "subject_name": "Computer Organization & Architecture",
+  "year": "2025",
+  "exam_code": "105401",
+  "duration": "03 Hours",
+  "full_marks": "70",
+  "title": "Bihar Engineering University, Patna B.Tech 4th Semester Exam., 2025 Computer Organization and Architecture Time: 03 Hours Code: 105401 Semester: IV Full Marks: 70",
+  "source": "https://www.beuconnect.in/pyq/cse/4th-sem/computer-organization-architecture",
+  "question_count": 9,
+  "total_subquestions": 26,
+  "max_freq": 1,
+  "has_mcq": true,
+  "instructions": [
+    "The marks are indicated in the right-hand margin.",
+    "There are NINE questions in this paper.",
+    "Attempt FIVE questions in all.",
+    "Question No. 1 is compulsory."
+  ],
+  "questions": [
+    {
+      "id": "sem2_coa_2025_105401_q1",
+      "number": 1,
+      "title": "Q.1 Choose the correct option / answer the following (Any seven question only):",
+      "marks": "[2 x 7 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem2_coa_2025_105401_q1_s1",
+          "subNumber": "a",
+          "text": "The unit responsible for fetching, decoding, and executing instructions is",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "ALU",
+            "Control Unit",
+            "Memory Unit",
+            "I/O Unit"
+          ]
+        },
+        {
+          "id": "sem2_coa_2025_105401_q1_s2",
+          "subNumber": "b",
+          "text": "Which addressing mode uses the contents of a register to determine the effective address?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Signed integers",
+            "Indirect addressing",
+            "Direct addressing",
+            "Register addressing"
+          ]
+        },
+        {
+          "id": "sem2_coa_2025_105401_q1_s3",
+          "subNumber": "c",
+          "text": "Two’s complement representation is primarily used for",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Signed integers",
+            "ASCII characters",
+            "Instruction opcodes",
+            "Floating point numbers"
+          ]
+        },
+        {
+          "id": "sem2_coa_2025_105401_q1_s4",
+          "subNumber": "d",
+          "text": "Booth’s algorithm is used for",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Floating point operations",
+            "Division",
+            "Character coding",
+            "Multiplication"
+          ]
+        },
+        {
+          "id": "sem2_coa_2025_105401_q1_s5",
+          "subNumber": "e",
+          "text": "In floating point representation, the part representing significant digits is called",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Mantissa",
+            "Exponent",
+            "Sign bit",
+            "Bias"
+          ]
+        },
+        {
+          "id": "sem2_coa_2025_105401_q1_s6",
+          "subNumber": "f",
+          "text": "x86 architecture belongs to which processor family?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "RISC",
+            "EPIC",
+            "CISC",
+            "ARM"
+          ]
+        },
+        {
+          "id": "sem2_coa_2025_105401_q1_s7",
+          "subNumber": "g",
+          "text": "Memory chips used in main memory are typically",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Optical memory",
+            "Magnetic tapes",
+            "Flash",
+            "DRAM"
+          ]
+        },
+        {
+          "id": "sem2_coa_2025_105401_q1_s8",
+          "subNumber": "h",
+          "text": "USB is an example of",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Networking device",
+            "Standard I/O interface",
+            "Storage device only",
+            "Wireless protocol"
+          ]
+        },
+        {
+          "id": "sem2_coa_2025_105401_q1_s9",
+          "subNumber": "i",
+          "text": "Pipeline speedup ideally increases with",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Number of control units",
+            "Number of pipeline stages",
+            "Size of RAM",
+            "Size of cache"
+          ]
+        },
+        {
+          "id": "sem2_coa_2025_105401_q1_s10",
+          "subNumber": "j",
+          "text": "In cache memory, FIFO and LRU are examples of",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Mapping techniques",
+            "Replacement algorithms",
+            "Addressing techniques",
+            "Write policies"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sem2_coa_2025_105401_q2",
+      "number": 2,
+      "title": "Q.2 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem2_coa_2025_105401_q2_s1",
+          "subNumber": "a",
+          "text": "Explain the functional blocks of a computer with neat diagrams: CPU, Memory, and I/O subsystems.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_coa_2025_105401_q2_s2",
+          "subNumber": "b",
+          "text": "Explain addressing modes with examples. Compare at least five different addressing techniques.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem2_coa_2025_105401_q3",
+      "number": 3,
+      "title": "Q.3 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem2_coa_2025_105401_q3_s1",
+          "subNumber": "a",
+          "text": "Explain all types of number representations: signed integers, fixed point, floating point, and character codes.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_coa_2025_105401_q3_s2",
+          "subNumber": "b",
+          "text": "Describe floating point arithmetic and explain overflow, underflow, normalization, and rounding.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem2_coa_2025_105401_q4",
+      "number": 4,
+      "title": "Q.4 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem2_coa_2025_105401_q4_s1",
+          "subNumber": "a",
+          "text": "Describe shift-and-add multiplication and Booth’s multiplication algorithm with examples.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_coa_2025_105401_q4_s2",
+          "subNumber": "b",
+          "text": "Explain the architecture of x86 processors. Discuss its registers, addressing modes, and instruction format.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem2_coa_2025_105401_q5",
+      "number": 5,
+      "title": "Q.5 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem2_coa_2025_105401_q5_s1",
+          "subNumber": "a",
+          "text": "Describe the design of a simple hypothetical CPU including instruction set, datapath, and control design.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_coa_2025_105401_q5_s2",
+          "subNumber": "b",
+          "text": "Explain semiconductor memory organization with diagrams.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem2_coa_2025_105401_q6",
+      "number": 6,
+      "title": "Q.6 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem2_coa_2025_105401_q6_s1",
+          "subNumber": "a",
+          "text": "Explain I/O transfer techniques: program-controlled I/O, interrupt-driven I/O, and DMA.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_coa_2025_105401_q6_s2",
+          "subNumber": "b",
+          "text": "Describe different types of interrupts: hardware, software, vectored, non-vectored, and exceptions.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem2_coa_2025_105401_q7",
+      "number": 7,
+      "title": "Q.7 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem2_coa_2025_105401_q7_s1",
+          "subNumber": "a",
+          "text": "Explain the basic concepts of pipelining, including speedup and throughput. Discuss pipeline hazards.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_coa_2025_105401_q7_s2",
+          "subNumber": "b",
+          "text": "Describe parallel processors and the problem of cache coherency in shared memory systems.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem2_coa_2025_105401_q8",
+      "number": 8,
+      "title": "Q.8 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem2_coa_2025_105401_q8_s1",
+          "subNumber": "a",
+          "text": "Explain cache memory organization. Discuss mapping techniques (direct, associative, set-associative), replacement algorithms, and write policies.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_coa_2025_105401_q8_s2",
+          "subNumber": "b",
+          "text": "Explain signed number representation using sign-magnitude, 1’s complement, and 2’s complement. Include advantages and disadvantages of each.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem2_coa_2025_105401_q9",
+      "number": 9,
+      "title": "Q.9 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem2_coa_2025_105401_q9_s1",
+          "subNumber": "a",
+          "text": "Explain the organization of semiconductor memories such as SRAM and DRAM. Discuss refresh cycles, access times, and their applications.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_coa_2025_105401_q9_s2",
+          "subNumber": "b",
+          "text": "Discuss memory hierarchy design principles. Explain how access time, cost, and size influence memory organization.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    }
+  ]
+}

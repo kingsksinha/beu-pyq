@@ -24,7 +24,7 @@ export const PaperCard: React.FC<PaperCardProps> = ({ paper, onBookmarkChange })
 
   const branchKey = paper.branch || curriculumService.detectBranch(paper.exam_code, paper.subject_code);
   const branchMeta = curriculumService.getMajorBranchMeta(branchKey);
-  const revisedInfo = curriculumService.getRevisedSyllabusInfo(paper.exam_code);
+  const revisedInfo = curriculumService.getRevisedSyllabusInfo(paper.exam_code, paper.subject_code);
 
   const recordHistory = () => {
     storageService.addHistory({

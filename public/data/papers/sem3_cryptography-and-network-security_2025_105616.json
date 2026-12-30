@@ -1,0 +1,338 @@
+{
+  "id": "sem3_cryptography-and-network-security_2025_105616",
+  "semester": 3,
+  "subject_code": "cryptography-and-network-security",
+  "subject_name": "Cryptography and Network Security",
+  "year": "2025",
+  "exam_code": "105616",
+  "duration": "03 Hours",
+  "full_marks": "70",
+  "title": "Bihar Engineering University, Patna B.Tech 6th Semester Exam., 2025 CRYPTOGRAPHY AND NETWORK SECURITY Time: 03 Hours Code: 105616 Semester: VI Full Marks: 70",
+  "source": "https://www.beuconnect.in/pyq/ece/6th-sem/cryptography-and-network-security",
+  "question_count": 9,
+  "total_subquestions": 26,
+  "max_freq": 1,
+  "has_mcq": true,
+  "instructions": [
+    "The marks are indicated in the right-hand margin.",
+    "There are NINE questions in this paper.",
+    "Attempt FIVE questions in all.",
+    "Question No. 1 is compulsory."
+  ],
+  "questions": [
+    {
+      "id": "sem3_cryptography-and-network-security_2025_105616_q1",
+      "number": 1,
+      "title": "Q.1 Choose the correct option / answer the following (Any seven question only):",
+      "marks": "[2 x 7 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_cryptography-and-network-security_2025_105616_q1_s1",
+          "subNumber": "a",
+          "text": "A polyalphabetic cipher can be classified as",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Simple substitution",
+            "Transposition cipher",
+            "Multi-key substitution",
+            "Stream cipher"
+          ]
+        },
+        {
+          "id": "sem3_cryptography-and-network-security_2025_105616_q1_s2",
+          "subNumber": "b",
+          "text": "In transposition cipher, encryption is achieved by",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Replacing characters with other characters",
+            "Rearranging the order of characters",
+            "Substituting binary digits",
+            "Hiding message within images"
+          ]
+        },
+        {
+          "id": "sem3_cryptography-and-network-security_2025_105616_q1_s3",
+          "subNumber": "c",
+          "text": "The key length of DES",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "56 bits",
+            "128 bits",
+            "64 bits",
+            "256 bits"
+          ]
+        },
+        {
+          "id": "sem3_cryptography-and-network-security_2025_105616_q1_s4",
+          "subNumber": "d",
+          "text": "The avalanche effect in DES ensures",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Minimal change in ciphertext for key variation",
+            "Key independence",
+            "Constant ciphertext length",
+            "Large change in ciphertext for small plaintext/key change"
+          ]
+        },
+        {
+          "id": "sem3_cryptography-and-network-security_2025_105616_q1_s5",
+          "subNumber": "e",
+          "text": "Which of the following statements about finite fields is true?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Every finite field has a prime number of elements",
+            "Finite fields exist only for even p^(n)",
+            "Every finite field has p^(n) elements, where p is prime",
+            "All finite fields are of infinite order"
+          ]
+        },
+        {
+          "id": "sem3_cryptography-and-network-security_2025_105616_q1_s6",
+          "subNumber": "f",
+          "text": "If gcd(a, n) = 1, the modular inverse of a (mod n) exists and can be found using",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Fermat's theorem",
+            "Chinese remainder theorem",
+            "Discrete logarithm",
+            "Extended Euclidean algorithm"
+          ]
+        },
+        {
+          "id": "sem3_cryptography-and-network-security_2025_105616_q1_s7",
+          "subNumber": "g",
+          "text": "Which of the following is a stream cipher?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "RC4",
+            "DES",
+            "AES",
+            "Triple DES"
+          ]
+        },
+        {
+          "id": "sem3_cryptography-and-network-security_2025_105616_q1_s8",
+          "subNumber": "h",
+          "text": "The security of Triple DES relies on",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Using three distinct keys with DES encryption-decryption-encryption",
+            "XOR operations",
+            "Key scheduling randomness",
+            "Increasing block size"
+          ]
+        },
+        {
+          "id": "sem3_cryptography-and-network-security_2025_105616_q1_s9",
+          "subNumber": "i",
+          "text": "The Chinese Remainder Theorem helps in",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Finding public key",
+            "Generating random numbers",
+            "Solving modular equations efficiently",
+            "Detecting prime numbers"
+          ]
+        },
+        {
+          "id": "sem3_cryptography-and-network-security_2025_105616_q1_s10",
+          "subNumber": "j",
+          "text": "Given p = 3, q = 11, public key e = 7, and plaintext M = 5, find ciphertext C.",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "12",
+            "14",
+            "24",
+            "10"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sem3_cryptography-and-network-security_2025_105616_q2",
+      "number": 2,
+      "title": "Q.2 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_cryptography-and-network-security_2025_105616_q2_s1",
+          "subNumber": "a",
+          "text": "Explain substitution and transposition cipher. Differentiate between both the techniques.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_cryptography-and-network-security_2025_105616_q2_s2",
+          "subNumber": "b",
+          "text": "Draw a neat diagram OSI Model. Discuss the various services provided by the OSI Security Architecture and how they interrelate.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_cryptography-and-network-security_2025_105616_q3",
+      "number": 3,
+      "title": "Q.3 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_cryptography-and-network-security_2025_105616_q3_s1",
+          "subNumber": "a",
+          "text": "Describe the structure and working process of DES with a neat diagram.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_cryptography-and-network-security_2025_105616_q3_s2",
+          "subNumber": "b",
+          "text": "Explain the concepts of differential and linear cryptanalysis. Explain Block Cipher Principles.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_cryptography-and-network-security_2025_105616_q4",
+      "number": 4,
+      "title": "Q.4 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_cryptography-and-network-security_2025_105616_q4_s1",
+          "subNumber": "a",
+          "text": "Explain Groups, Rings, and Fields. Use Euclid's Algorithm to find gcd(60, 24).",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_cryptography-and-network-security_2025_105616_q4_s2",
+          "subNumber": "b",
+          "text": "Explain the role of key distribution and random number generation in ensuring confidentiality in network security.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_cryptography-and-network-security_2025_105616_q5",
+      "number": 5,
+      "title": "Q.5 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_cryptography-and-network-security_2025_105616_q5_s1",
+          "subNumber": "a",
+          "text": "Define AES. Explain the structure and major steps of the AES cipher.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_cryptography-and-network-security_2025_105616_q5_s2",
+          "subNumber": "b",
+          "text": "Explain the concept of block cipher modes of operation such as ECB and CBC with diagram.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_cryptography-and-network-security_2025_105616_q6",
+      "number": 6,
+      "title": "Q.6 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_cryptography-and-network-security_2025_105616_q6_s1",
+          "subNumber": "a",
+          "text": "Discuss in detail the RSA algorithm, including encryption, decryption, and security considerations.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_cryptography-and-network-security_2025_105616_q6_s2",
+          "subNumber": "b",
+          "text": "Explain Principles of Public-Key Cryptosystems. Explain Fermat's and Euler's Theorems with example.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_cryptography-and-network-security_2025_105616_q7",
+      "number": 7,
+      "title": "Q.7 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_cryptography-and-network-security_2025_105616_q7_s1",
+          "subNumber": "a",
+          "text": "Explain in detail the digital signature process. Explain the requirements for authentication in communication systems.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_cryptography-and-network-security_2025_105616_q7_s2",
+          "subNumber": "b",
+          "text": "Define message authentication. Differentiate between Message Authentication Code (MAC) and Hash Function.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_cryptography-and-network-security_2025_105616_q8",
+      "number": 8,
+      "title": "Q.8 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_cryptography-and-network-security_2025_105616_q8_s1",
+          "subNumber": "a",
+          "text": "Explain Playfair Cipher. A message \"INFORMATION\" is encrypted using a Playfair cipher with the keyword \"KEYWORD\". Construct the matrix and encrypt the message.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_cryptography-and-network-security_2025_105616_q8_s2",
+          "subNumber": "b",
+          "text": "Define confusion and diffusion. What is the purpose of hash functions in authentication systems?",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_cryptography-and-network-security_2025_105616_q9",
+      "number": 9,
+      "title": "Q.9 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_cryptography-and-network-security_2025_105616_q9_s1",
+          "subNumber": "a",
+          "text": "Differentiate between symmetric and asymmetric encryption. What is the purpose of hash functions in authentication systems?",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_cryptography-and-network-security_2025_105616_q9_s2",
+          "subNumber": "b",
+          "text": "What is the difference between encryption and authentication? Find the multiplicative inverse of 7 mod 26.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    }
+  ]
+}

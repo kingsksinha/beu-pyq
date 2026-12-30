@@ -1,0 +1,359 @@
+{
+  "id": "sem3_micro_2025_100504",
+  "semester": 3,
+  "subject_code": "micro",
+  "subject_name": "Microprocessors",
+  "year": "2025",
+  "exam_code": "100504",
+  "duration": "03 Hours",
+  "full_marks": "70",
+  "title": "Bihar Engineering University, Patna B.Tech 5th Semester Exam., 2025 Microprocessor Time: 03 Hours Code: 100504 Semester: V Full Marks: 70",
+  "source": "https://www.beuconnect.in/pyq/electrical/5th-sem/microprocessors",
+  "question_count": 9,
+  "total_subquestions": 29,
+  "max_freq": 1,
+  "has_mcq": true,
+  "instructions": [
+    "The marks are indicated in the right-hand margin.",
+    "There are NINE questions in this paper.",
+    "Attempt FIVE questions in all.",
+    "Question No. 1 is compulsory."
+  ],
+  "questions": [
+    {
+      "id": "sem3_micro_2025_100504_q1",
+      "number": 1,
+      "title": "Q.1 Choose the correct option / answer the following (Any seven question only):",
+      "marks": "[2 x 7 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_micro_2025_100504_q1_s1",
+          "subNumber": "a",
+          "text": "Which of the following is the brain of a microcomputer system?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "RAM",
+            "Microprocessor",
+            "ROM",
+            "ALU"
+          ]
+        },
+        {
+          "id": "sem3_micro_2025_100504_q1_s2",
+          "subNumber": "b",
+          "text": "Which company developed the 8051 microcontroller?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Intel",
+            "AMD",
+            "IBM",
+            "Motorola"
+          ]
+        },
+        {
+          "id": "sem3_micro_2025_100504_q1_s3",
+          "subNumber": "c",
+          "text": "The Stack Pointer points to",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Program memory",
+            "Top of stack",
+            "Data memory",
+            "I/O port"
+          ]
+        },
+        {
+          "id": "sem3_micro_2025_100504_q1_s4",
+          "subNumber": "d",
+          "text": "Which port has dual functionality in 8051?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Port 0",
+            "Port 2",
+            "Port 1",
+            "Port 3"
+          ]
+        },
+        {
+          "id": "sem3_micro_2025_100504_q1_s5",
+          "subNumber": "e",
+          "text": "Indexed addressing mode is mainly used for",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Arrays",
+            "Arithmetic",
+            "Stack",
+            "Logic"
+          ]
+        },
+        {
+          "id": "sem3_micro_2025_100504_q1_s6",
+          "subNumber": "f",
+          "text": "The 8051 has how many I/O ports?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "1",
+            "4",
+            "2",
+            "5"
+          ]
+        },
+        {
+          "id": "sem3_micro_2025_100504_q1_s7",
+          "subNumber": "g",
+          "text": "Which instruction decrements and jumps if not zero?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "DJNZ",
+            "AJMP",
+            "CJNE",
+            "NOP"
+          ]
+        },
+        {
+          "id": "sem3_micro_2025_100504_q1_s8",
+          "subNumber": "h",
+          "text": "I2C uses how many lines?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "1",
+            "4",
+            "2",
+            "8"
+          ]
+        },
+        {
+          "id": "sem3_micro_2025_100504_q1_s9",
+          "subNumber": "i",
+          "text": "Interfacing a DC motor generally requires",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Driver circuit",
+            "Counter",
+            "Keyboard",
+            "Crystal oscillator"
+          ]
+        },
+        {
+          "id": "sem3_micro_2025_100504_q1_s10",
+          "subNumber": "j",
+          "text": "Which protocol is commonly used for sensor interfacing?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "I2C",
+            "FTP",
+            "HTTP",
+            "SMTP"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sem3_micro_2025_100504_q2",
+      "number": 2,
+      "title": "Q.2 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_micro_2025_100504_q2_s1",
+          "subNumber": "a",
+          "text": "Explain the architecture of an 8-bit microprocessor with a neat block diagram.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_micro_2025_100504_q2_s2",
+          "subNumber": "b",
+          "text": "Discuss the advantages and disadvantages of embedded systems.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_micro_2025_100504_q3",
+      "number": 3,
+      "title": "Q.3 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_micro_2025_100504_q3_s1",
+          "subNumber": "a",
+          "text": "Draw and explain the internal block diagram of the 8051 microcontroller.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_micro_2025_100504_q3_s2",
+          "subNumber": "b",
+          "text": "Describe the role of Program Counter and timing circuits in 8051.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_micro_2025_100504_q4",
+      "number": 4,
+      "title": "Q.4 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_micro_2025_100504_q4_s1",
+          "subNumber": "a",
+          "text": "Explain the Special Function Registers used in 8051.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_micro_2025_100504_q4_s2",
+          "subNumber": "b",
+          "text": "Discuss the data transfer and arithmetic instructions of the 8051.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_micro_2025_100504_q5",
+      "number": 5,
+      "title": "Q.5 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_micro_2025_100504_q5_s1",
+          "subNumber": "a",
+          "text": "Write a program to find the largest number in an array using 8051 assembly language.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_micro_2025_100504_q5_s2",
+          "subNumber": "b",
+          "text": "Explain Different Addressing Modes of 8051 Microcontroller.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_micro_2025_100504_q6",
+      "number": 6,
+      "title": "Q.6 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_micro_2025_100504_q6_s1",
+          "subNumber": "a",
+          "text": "Explain subroutine instructions and stack operations in 8051.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_micro_2025_100504_q6_s2",
+          "subNumber": "b",
+          "text": "Explain memory interfacing techniques in the 8051 microcontroller.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_micro_2025_100504_q7",
+      "number": 7,
+      "title": "Q.7 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_micro_2025_100504_q7_s1",
+          "subNumber": "a",
+          "text": "Explain the interfacing of ADC with the 8051 microcontroller.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_micro_2025_100504_q7_s2",
+          "subNumber": "b",
+          "text": "Discuss the RS232 communication interface with neat diagrams.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_micro_2025_100504_q8",
+      "number": 8,
+      "title": "Q.8 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_micro_2025_100504_q8_s1",
+          "subNumber": "a",
+          "text": "Explain the interfacing of wireless communication protocols in embedded systems.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_micro_2025_100504_q8_s2",
+          "subNumber": "b",
+          "text": "Discuss LCD interfacing with neat diagrams.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_micro_2025_100504_q9",
+      "number": 9,
+      "title": "Q.9 Write short notes on any four of the following:",
+      "marks": "[3½ x 4 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_micro_2025_100504_q9_s1",
+          "subNumber": "a",
+          "text": "Compare microprocessor and microcontroller with suitable examples",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_micro_2025_100504_q9_s2",
+          "subNumber": "b",
+          "text": "Explain the address bus, data bus, and control bus in the 8051 architecture",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_micro_2025_100504_q9_s3",
+          "subNumber": "c",
+          "text": "Explain the concept of wait states in memory interfacing",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_micro_2025_100504_q9_s4",
+          "subNumber": "d",
+          "text": "Discuss Zigbee protocol and its advantages",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_micro_2025_100504_q9_s5",
+          "subNumber": "e",
+          "text": "Explain the working and applications of stepper motors",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    }
+  ]
+}

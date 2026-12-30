@@ -1,0 +1,352 @@
+{
+  "id": "sem3_web-and-internet-technology_2026_105614",
+  "semester": 3,
+  "subject_code": "web-and-internet-technology",
+  "subject_name": "Web and Internet Technology",
+  "year": "2026",
+  "exam_code": "105614",
+  "duration": "03 Hours",
+  "full_marks": "70",
+  "title": "Bihar Engineering University, Patna B.Tech 6th Semester Exam., 2026 Web and Internet Technology Time: 03 Hours Code: 105614 Semester: VI Full Marks: 70",
+  "source": "https://www.beuconnect.in/pyq/cse/6th-sem/web-and-internet-technology",
+  "question_count": 9,
+  "total_subquestions": 28,
+  "max_freq": 1,
+  "has_mcq": true,
+  "instructions": [
+    "The marks are indicated in the right-hand margin.",
+    "There are NINE questions in this paper.",
+    "Attempt FIVE questions in all.",
+    "Question No. 1 is compulsory."
+  ],
+  "questions": [
+    {
+      "id": "sem3_web-and-internet-technology_2026_105614_q1",
+      "number": 1,
+      "title": "Q.1 Choose the correct option / answer the following (Any seven question only):",
+      "marks": "[2 x 7 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_web-and-internet-technology_2026_105614_q1_s1",
+          "subNumber": "a",
+          "text": "Consider the following statements about a Web 2.0 application:\n(i) Users can generate and modify content\n(ii) The application supports collaboration among users\n(iii) Every interaction requires the server to send a completely new static HTML document\n(iv) User participation is an important part of the application\nWhich statements are consistent with the Web 2.0 paradigm?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "1 and 2 only",
+            "1, 2 and 4 only",
+            "2 and 3 only",
+            "1, 2, 3 and 4"
+          ]
+        },
+        {
+          "id": "sem3_web-and-internet-technology_2026_105614_q1_s2",
+          "subNumber": "b",
+          "text": "Consider the following statements:\n(i) HTML is primarily concerned with structuring/presenting web documents\n(ii) XML allows user-defined tags\n(iii) CSS is primarily used to define the presentation of HTML/XML content\n(iv) XSL is associated with transforming/presenting XML data\nWhich combination is correct?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "1 and 2 only",
+            "1, 2 and 3 only",
+            "1, 2, 3 and 4",
+            "2 and 4 only"
+          ]
+        },
+        {
+          "id": "sem3_web-and-internet-technology_2026_105614_q1_s3",
+          "subNumber": "c",
+          "text": "A JavaScript program needs to:\n(i) Open a new browser window\n(ii) Determine the current URL\n(iii) Navigate to another URL\nWhich browser-related object is most relevant?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "document only",
+            "XML Schema",
+            "DTD",
+            "BOM-related objects such as window and location"
+          ]
+        },
+        {
+          "id": "sem3_web-and-internet-technology_2026_105614_q1_s4",
+          "subNumber": "d",
+          "text": "Consider the following program:\n<student roll=\"101\">\n<name>Ravi</name>\n</student>\nWhich statement is correct?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "roll is an attribute of the student element",
+            "roll is an element containing 101",
+            "101 is an XML declaration",
+            "student is an attribute of roll"
+          ]
+        },
+        {
+          "id": "sem3_web-and-internet-technology_2026_105614_q1_s5",
+          "subNumber": "e",
+          "text": "An XML document contains thousands of elements. An application needs to identify a specific fragment within that document rather than merely identifying the complete document. Which technology is specifically intended for this purpose?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "XLink",
+            "DTD",
+            "XPointer",
+            "XSL"
+          ]
+        },
+        {
+          "id": "sem3_web-and-internet-technology_2026_105614_q1_s6",
+          "subNumber": "f",
+          "text": "Which situation most strongly motivates using XML Schema rather than a basic DTD?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "The document requires only element names",
+            "The document requires richer data-type definitions",
+            "The document must contain HTML styling",
+            "The document must execute JavaScript"
+          ]
+        },
+        {
+          "id": "sem3_web-and-internet-technology_2026_105614_q1_s7",
+          "subNumber": "g",
+          "text": "Suppose a program needs to repeatedly navigate from a parent XML element to its child elements and modify different nodes in memory.\nWhich model is more suitable?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "DOM",
+            "SAX",
+            "DTD",
+            "XPointer"
+          ]
+        },
+        {
+          "id": "sem3_web-and-internet-technology_2026_105614_q1_s8",
+          "subNumber": "h",
+          "text": "A web page retrieves updated XML data and modifies only a table on the page. The browser does not reload the entire HTML document. Which property of AJAX is being demonstrated?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Asynchronous communication and partial page update",
+            "Static document rendering",
+            "XML validation",
+            "Client-side compilation"
+          ]
+        },
+        {
+          "id": "sem3_web-and-internet-technology_2026_105614_q1_s9",
+          "subNumber": "i",
+          "text": "Suppose an AJAX request has successfully received an XML response. Which sequence is most appropriate?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Execute CSS → compile XML → send request",
+            "Update HTML → send response → access XML nodes",
+            "Modify DTD → reload browser → process response",
+            "Receive response → access XML nodes → process data → update HTML"
+          ]
+        },
+        {
+          "id": "sem3_web-and-internet-technology_2026_105614_q1_s10",
+          "subNumber": "j",
+          "text": "Consider an ASP application in which a server-side object has:\n(i) Properties describing its state\n(ii) Methods performing operations\nWhich statement is consistent with the ASP topics in the syllabus?",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "ASP variables cannot participate in control structures",
+            "ASP objects can only represent CSS styles",
+            "ASP does not support database connectivity",
+            "Properties and methods provide ways to work with ASP objects"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sem3_web-and-internet-technology_2026_105614_q2",
+      "number": 2,
+      "title": "Q.2 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_web-and-internet-technology_2026_105614_q2_s1",
+          "subNumber": "a",
+          "text": "Explain N-tier software architecture with a suitable diagram and describe the role of each tier.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_web-and-internet-technology_2026_105614_q2_s2",
+          "subNumber": "b",
+          "text": "Describe the evolution of the World Wide Web from Web 1.0 to Web 2.0 with a suitable case study. Discuss the major characteristics, technologies and collaborative features of Web 2.0 applications.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_web-and-internet-technology_2026_105614_q3",
+      "number": 3,
+      "title": "Q.3 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_web-and-internet-technology_2026_105614_q3_s1",
+          "subNumber": "a",
+          "text": "Design an HTML user registration form with an appropriate layout structure using the following form controls:\n(i) Name\n(ii) Password and Confirm Password\n(iii) Gender\n(iv) Skills/Interests\n(v) Country\n(vi) Submit and Reset\nWrite the complete HTML code using the <form> tag and appropriate attributes such as action, method, name, value and type.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_web-and-internet-technology_2026_105614_q3_s2",
+          "subNumber": "b",
+          "text": "Explain Cascading Style Sheets and discuss the Inline and External methods of integrating CSS with HTML. Illustrate each method with a suitable example.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_web-and-internet-technology_2026_105614_q4",
+      "number": 4,
+      "title": "Q.4 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_web-and-internet-technology_2026_105614_q4_s1",
+          "subNumber": "a",
+          "text": "Describe the anatomy and basic structure of an XML document with a suitable example.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_web-and-internet-technology_2026_105614_q4_s2",
+          "subNumber": "b",
+          "text": "Explain XLink and XPointer in XML. Differentiate between simple and extended XLinks and state how XPointer is used to identify specific parts of an XML document.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_web-and-internet-technology_2026_105614_q5",
+      "number": 5,
+      "title": "Q.5 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_web-and-internet-technology_2026_105614_q5_s1",
+          "subNumber": "a",
+          "text": "Explain the importance of XML Schema and discuss its advantages over Document Type Definition.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_web-and-internet-technology_2026_105614_q5_s2",
+          "subNumber": "b",
+          "text": "Differentiate between Document Object Model and Simple API for XML parsers. Compare their memory usage, parsing mechanism (tree-based vs. event-driven), speed and suitable use cases.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_web-and-internet-technology_2026_105614_q6",
+      "number": 6,
+      "title": "Q.6 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_web-and-internet-technology_2026_105614_q6_s1",
+          "subNumber": "a",
+          "text": "Write a JavaScript program to create and use a JavaScript object for storing student details such as name, roll number and course. Display the object properties dynamically on a web page.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_web-and-internet-technology_2026_105614_q6_s2",
+          "subNumber": "b",
+          "text": "Explain the XMLHttpRequest object and describe its request and response objects with a suitable example.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_web-and-internet-technology_2026_105614_q7",
+      "number": 7,
+      "title": "Q.7 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_web-and-internet-technology_2026_105614_q7_s1",
+          "subNumber": "a",
+          "text": "Discuss the use of AJAX for creating dynamic HTML pages and highlight the role of CSS and XML in AJAX applications.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_web-and-internet-technology_2026_105614_q7_s2",
+          "subNumber": "b",
+          "text": "Explain the use of XML and the XMLHttpRequest object in implementing AJAX applications with a suitable example.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_web-and-internet-technology_2026_105614_q8",
+      "number": 8,
+      "title": "Q.8 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_web-and-internet-technology_2026_105614_q8_s1",
+          "subNumber": "a",
+          "text": "Describe the basic structure of a PHP program and discuss the important features of PHP with a suitable example.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_web-and-internet-technology_2026_105614_q8_s2",
+          "subNumber": "b",
+          "text": "Explain database connectivity in PHP and describe how records can be retrieved from a MySQL database using a SELECT statement.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_web-and-internet-technology_2026_105614_q9",
+      "number": 9,
+      "title": "Q.9 Write short note on any two of the following:",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_web-and-internet-technology_2026_105614_q9_s1",
+          "subNumber": "a",
+          "text": "URL",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_web-and-internet-technology_2026_105614_q9_s2",
+          "subNumber": "b",
+          "text": "JavaScript Events",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_web-and-internet-technology_2026_105614_q9_s3",
+          "subNumber": "c",
+          "text": "XML Validity",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_web-and-internet-technology_2026_105614_q9_s4",
+          "subNumber": "d",
+          "text": "AJAX Components",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    }
+  ]
+}

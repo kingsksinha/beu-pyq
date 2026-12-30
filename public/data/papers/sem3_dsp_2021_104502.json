@@ -1,0 +1,278 @@
+{
+  "id": "sem3_dsp_2021_104502",
+  "semester": 3,
+  "subject_code": "dsp",
+  "subject_name": "Digital Signal Processing",
+  "year": "2021",
+  "exam_code": "104502",
+  "duration": "3 Hours",
+  "full_marks": "70",
+  "title": "Bihar Engineering University, Patna B.Tech 5th Semester Exam., 2021 DIGITAL SIGNAL PROCESSING Time: 3 Hours Code: 104502 Semester: V Full Marks: 70",
+  "source": "https://www.beuconnect.in/pyq/ece/6th-sem/digital-signal-processing",
+  "question_count": 9,
+  "total_subquestions": 26,
+  "max_freq": 1,
+  "has_mcq": false,
+  "instructions": [
+    "The marks are indicated in the right-hand margin.",
+    "There are NINE questions in this paper.",
+    "Attempt FIVE questions in all.",
+    "Question No. 1 is compulsory."
+  ],
+  "questions": [
+    {
+      "id": "sem3_dsp_2021_104502_q1",
+      "number": 1,
+      "title": "Q.1 Answer any seven from the following :",
+      "marks": "[2 x 7 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_dsp_2021_104502_q1_s1",
+          "subNumber": "a",
+          "text": "Show that energy of the signal and its DFT are equal.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_dsp_2021_104502_q1_s2",
+          "subNumber": "b",
+          "text": "State the time-shifting property of DFT.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_dsp_2021_104502_q1_s3",
+          "subNumber": "c",
+          "text": "Is DCT a linear transform? Justify.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_dsp_2021_104502_q1_s4",
+          "subNumber": "d",
+          "text": "Name the properties of DTFT.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_dsp_2021_104502_q1_s5",
+          "subNumber": "e",
+          "text": "What is the difference between decimation in time and decimation in frequency?",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_dsp_2021_104502_q1_s6",
+          "subNumber": "f",
+          "text": "State the properties of ROC.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_dsp_2021_104502_q1_s7",
+          "subNumber": "g",
+          "text": "Name at least two applications of chirp-z transform.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_dsp_2021_104502_q1_s8",
+          "subNumber": "h",
+          "text": "Name one advantage and one disadvantage of the window technique for designing FIR filter.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_dsp_2021_104502_q1_s9",
+          "subNumber": "i",
+          "text": "What is Twiddle factor?",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_dsp_2021_104502_q1_s10",
+          "subNumber": "j",
+          "text": "In the direct computation of the N-point DFT of x(n), how many complex additions and complex multiplications can be obtained?",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_dsp_2021_104502_q2",
+      "number": 2,
+      "title": "Q.2 Solve both questions :",
+      "marks": "[8+6=14]",
+      "subQuestions": [
+        {
+          "id": "sem3_dsp_2021_104502_q2_s1",
+          "subNumber": "a",
+          "text": "Compute circular convolution using DFT and IDFT for the given sequences x_(1)(n) = {2, 3, 1, 1} and x_(2)(n) = {1, 3, 5, 3}.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_dsp_2021_104502_q2_s2",
+          "subNumber": "b",
+          "text": "Give the steps for obtaining tabular and functional convolution sum with suitable examples.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_dsp_2021_104502_q3",
+      "number": 3,
+      "title": "Q.3 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_dsp_2021_104502_q3_s1",
+          "subNumber": "a",
+          "text": "Determine the zero-input response of the system described by homogeneous second-order difference equation y(n) − 3y(n − 1) − 4y(n − 2) = 0.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_dsp_2021_104502_q3_s2",
+          "subNumber": "b",
+          "text": "Check whether the given systems are linear, shift variant, causal and stable :\n(i) y[n] = x[4n + 1]\n(ii) y[n] = x[n]u[n]",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_dsp_2021_104502_q4",
+      "number": 4,
+      "title": "Q.4 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_dsp_2021_104502_q4_s1",
+          "subNumber": "a",
+          "text": "Compute the convolution y(n) = x(n) * h(n) of the following pair of given signals :\n(i) x(n) = a^(n)u(n), h(n) = b^(n)u(n) when a ≠ b and when a = b.\n(ii) x(n) = 1 for n = −2, 0, 1; 2 for n = −1; 0 elsewhere\nh(n) = δ(n) − δ(n − 1) + δ(n − 4) + δ(n − 5)",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_dsp_2021_104502_q4_s2",
+          "subNumber": "b",
+          "text": "Obtain the 8 point DIF and DIT FFT of given sequence {8, 8, 8, 0, 1, 4, 2, 3}.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_dsp_2021_104502_q5",
+      "number": 5,
+      "title": "Q.5 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_dsp_2021_104502_q5_s1",
+          "subNumber": "a",
+          "text": "Determine the region of convergence of right-sided, left-sided, and finite-duration two-folded sequences.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_dsp_2021_104502_q5_s2",
+          "subNumber": "b",
+          "text": "Using long division, determine the inverse z-transform of x(z) = (1 + 2z^(−1))/(1 − 2z^(−1) + z^(−2)), if\n(i) x(n) is causal.\n(ii) x(n) is anti-causal.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_dsp_2021_104502_q6",
+      "number": 6,
+      "title": "Q.6 Solve both questions :",
+      "marks": "[9+5=14]",
+      "subQuestions": [
+        {
+          "id": "sem3_dsp_2021_104502_q6_s1",
+          "subNumber": "a",
+          "text": "Determine the 8-point DFT of the signal x(n) = {1, 1, 1, 1, 1, 1, 0, 0} and also draw the magnitude and phase.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_dsp_2021_104502_q6_s2",
+          "subNumber": "b",
+          "text": "State at least three properties of DFT.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_dsp_2021_104502_q7",
+      "number": 7,
+      "title": "Q.7 Solve both questions :",
+      "marks": "[8+6=14]",
+      "subQuestions": [
+        {
+          "id": "sem3_dsp_2021_104502_q7_s1",
+          "subNumber": "a",
+          "text": "Compute the 16-point DFT of the sequence x(n) = cos(π/2)n, 0 ≤ n ≤ 15, using the radix-4 decimation-in-time algorithm.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_dsp_2021_104502_q7_s2",
+          "subNumber": "b",
+          "text": "Explain the architecture of TMS processor with suitable block diagram.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_dsp_2021_104502_q8",
+      "number": 8,
+      "title": "Q.8 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem3_dsp_2021_104502_q8_s1",
+          "subNumber": "a",
+          "text": "Develop a radix-2 DIF FFT algorithm for N = 8 and draw the signal flow graph.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_dsp_2021_104502_q8_s2",
+          "subNumber": "b",
+          "text": "Obtain direct form-I, direct form-II and cascade structures for the following system :\ny(n) = 3/4 y(n − 1) − 1/8 y(n − 2) + x(n) + 1/3 x(n − 1)",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem3_dsp_2021_104502_q9",
+      "number": 9,
+      "title": "Q.9 Write short notes on the following :",
+      "marks": "[7+7=14]",
+      "subQuestions": [
+        {
+          "id": "sem3_dsp_2021_104502_q9_s1",
+          "subNumber": "a",
+          "text": "Goertzel algorithm",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem3_dsp_2021_104502_q9_s2",
+          "subNumber": "b",
+          "text": "Linear phase filter using Hamming window",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    }
+  ]
+}

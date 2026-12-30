@@ -1,0 +1,352 @@
+{
+  "id": "sem2_dbms_2026_105404",
+  "semester": 2,
+  "subject_code": "dbms",
+  "subject_name": "Database Management Systems",
+  "year": "2026",
+  "exam_code": "105404",
+  "duration": "03 Hours",
+  "full_marks": "70",
+  "title": "Bihar Engineering University, Patna B.Tech 4th Semester Examination, 2026 DATABASE MANAGEMENT SYSTEM Time: 03 Hours Code: 105404 Semester: IV Full Marks: 70",
+  "source": "https://www.beuconnect.in/pyq/cse/4th-sem/database-management-system",
+  "question_count": 9,
+  "total_subquestions": 28,
+  "max_freq": 1,
+  "has_mcq": true,
+  "instructions": [
+    "The marks are indicated in the right-hand margin.",
+    "There are NINE questions in this paper.",
+    "Attempt FIVE questions in all.",
+    "Question No. 1 is compulsory."
+  ],
+  "questions": [
+    {
+      "id": "sem2_dbms_2026_105404_q1",
+      "number": 1,
+      "title": "Q.1 Choose the correct option for the following questions (Answer any seven):",
+      "marks": "[2 x 7 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem2_dbms_2026_105404_q1_s1",
+          "subNumber": "a",
+          "text": "A change in the internal schema without requiring a change in the conceptual schema demonstrates",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Logical data independence",
+            "Physical data independence",
+            "Data redundancy",
+            "Referential integrity"
+          ]
+        },
+        {
+          "id": "sem2_dbms_2026_105404_q1_s2",
+          "subNumber": "b",
+          "text": "In an entity-relationship diagram, a rectangle generally represents",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "An entity set",
+            "A relationship set",
+            "An attribute",
+            "A constraint"
+          ]
+        },
+        {
+          "id": "sem2_dbms_2026_105404_q1_s3",
+          "subNumber": "c",
+          "text": "The primary purpose of a foreign key is to maintain",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Domain independence",
+            "Physical data independence",
+            "Referential integrity",
+            "Data compression"
+          ]
+        },
+        {
+          "id": "sem2_dbms_2026_105404_q1_s4",
+          "subNumber": "d",
+          "text": "The relational algebra operation that selects rows satisfying a specified condition is",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Projection",
+            "Selection",
+            "Union",
+            "Cartesian product"
+          ]
+        },
+        {
+          "id": "sem2_dbms_2026_105404_q1_s5",
+          "subNumber": "e",
+          "text": "Armstrong's axioms are primarily used to derive",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Functional dependencies",
+            "Physical storage addresses",
+            "Transaction timestamps",
+            "Encryption keys"
+          ]
+        },
+        {
+          "id": "sem2_dbms_2026_105404_q1_s6",
+          "subNumber": "f",
+          "text": "An index that stores entries in the same order as the underlying data records is commonly called a",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Clustered index",
+            "Hash collision",
+            "Timestamp index",
+            "Transaction log"
+          ]
+        },
+        {
+          "id": "sem2_dbms_2026_105404_q1_s7",
+          "subNumber": "g",
+          "text": "The ACID property that ensures a transaction is treated as an indivisible unit is",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Consistency",
+            "Isolation",
+            "Atomicity",
+            "Durability"
+          ]
+        },
+        {
+          "id": "sem2_dbms_2026_105404_q1_s8",
+          "subNumber": "h",
+          "text": "A schedule is conflict-serializable if its precedence graph is",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Complete",
+            "Cyclic",
+            "Acyclic",
+            "Disconnected"
+          ]
+        },
+        {
+          "id": "sem2_dbms_2026_105404_q1_s9",
+          "subNumber": "i",
+          "text": "The main purpose of a transaction log is to support",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Database recovery",
+            "Query parsing only",
+            "Password generation",
+            "Schema normalization"
+          ]
+        },
+        {
+          "id": "sem2_dbms_2026_105404_q1_s10",
+          "subNumber": "j",
+          "text": "OLAP is commonly associated with",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Multidimensional analysis of data",
+            "Database password encryption",
+            "Hash collision resolution",
+            "Transaction rollback"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sem2_dbms_2026_105404_q2",
+      "number": 2,
+      "title": "Q.2 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem2_dbms_2026_105404_q2_s1",
+          "subNumber": "a",
+          "text": "Design an ER model for a hospital containing PATIENT, DOCTOR, APPOINTMENT and DEPARTMENT entities. Specify the attributes, keys, relationships and cardinalities. State any assumptions necessary to complete the design.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_dbms_2026_105404_q2_s2",
+          "subNumber": "b",
+          "text": "Distinguish between DDL and DML. Classify the SQL statements CREATE, ALTER, INSERT, UPDATE and DELETE into the appropriate categories and illustrate their purpose.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem2_dbms_2026_105404_q3",
+      "number": 3,
+      "title": "Q.3 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem2_dbms_2026_105404_q3_s1",
+          "subNumber": "a",
+          "text": "Consider the relations: STUDENT(SID, Name, Dept), ENROLMENT(SID, CID, Grade) and COURSE(CID, CName, Credits). Write SQL queries to: (i) Retrieve students belonging to the CSE department, (ii) Display the names of students enrolled in a course named 'DBMS', (iii) Find the number of students enrolled in each course and (iv) Retrieve students who have not enrolled in any course.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_dbms_2026_105404_q3_s2",
+          "subNumber": "b",
+          "text": "Let the relations R and S contain 40 and 20 tuples, respectively, Assume that the attributes of R and S are disjoint. (i) Determine the maximum number of tuples in R × S, (ii) Determine the maximum number of tuples in R ∪ S when both relations are union-compatible, (iii) State the condition under which the maximum union cardinality is achieved and (iv) Distinguish the cardinality of a Cartesian product from that of a natural join.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem2_dbms_2026_105404_q4",
+      "number": 4,
+      "title": "Q.4 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem2_dbms_2026_105404_q4_s1",
+          "subNumber": "a",
+          "text": "Discuss the objectives of normalization. Examine the conditions for First Normal Form, Second Normal Form, Third Normal Form and Boyce-Codd Normal Form, using suitable examples to distinguish them.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_dbms_2026_105404_q4_s2",
+          "subNumber": "b",
+          "text": "Analyse the role of query optimization in relational database systems. Compare heuristic optimization and cost-based optimization and discuss how join order and access-path selection affect query performance.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem2_dbms_2026_105404_q5",
+      "number": 5,
+      "title": "Q.5 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem2_dbms_2026_105404_q5_s1",
+          "subNumber": "a",
+          "text": "Compare primary, secondary, clustered, dense and sparse indexes. Illustrate their organization and explain the circumstances in which each is useful.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_dbms_2026_105404_q5_s2",
+          "subNumber": "b",
+          "text": "Write Armstrong's axioms reflexivity, augmentation and transitivity. Apply them to derive additional functional dependencies from a given set of dependencies.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem2_dbms_2026_105404_q6",
+      "number": 6,
+      "title": "Q.6 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem2_dbms_2026_105404_q6_s1",
+          "subNumber": "a",
+          "text": "Consider the following schedule: T1: R1(A), W1(A), R1(B), W1(B) and T2: R2(A), W2(A), R2(B), W2(B). The operations are interleaved in the order: R1(A), R2(A), W1(A), W2(A), R1(B), R2(B), W1(B), W2(B). Construct the precedence graph and determine whether the schedule is conflict-serializable. Justify your conclusion.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_dbms_2026_105404_q6_s2",
+          "subNumber": "b",
+          "text": "Discuss the ACID properties of transactions. Illustrate the role of atomicity, consistency, isolation and durability using an online banking transaction.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem2_dbms_2026_105404_q7",
+      "number": 7,
+      "title": "Q.7 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem2_dbms_2026_105404_q7_s1",
+          "subNumber": "a",
+          "text": "Compare shared locks and exclusive locks. Analyse the two phases of two-phase locking and discuss how strict two-phase locking differs from basic two-phase locking.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_dbms_2026_105404_q7_s2",
+          "subNumber": "b",
+          "text": "Discuss database recovery using log-based recovery techniques. Examine the roles of undo, redo, write-ahead logging and checkpoints in restoring a database after failure.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem2_dbms_2026_105404_q8",
+      "number": 8,
+      "title": "Q.8 Solve both questions :",
+      "marks": "[7 x 2 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem2_dbms_2026_105404_q8_s1",
+          "subNumber": "a",
+          "text": "Discuss the role of intrusion detection systems in database security. Distinguish between signature-based and anomaly-based detection, including their strengths and limitations.",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_dbms_2026_105404_q8_s2",
+          "subNumber": "b",
+          "text": "A university introduces an integrated database to manage admissions, student profiles, departments, courses, faculty assignments and examination results. Different users require different views of the same information. Answer the following: (i) Identify the major entities and their relationships, (ii) Propose suitable primary and foreign keys, (iii) Discuss the role of the three-schema architecture and (iv) Recommend integrity constraints to prevent inconsistent student and course records.",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    },
+    {
+      "id": "sem2_dbms_2026_105404_q9",
+      "number": 9,
+      "title": "Q.9 Write Short notes on any two of the following:",
+      "marks": "[2 x 7 = 14]",
+      "subQuestions": [
+        {
+          "id": "sem2_dbms_2026_105404_q9_s1",
+          "subNumber": "a",
+          "text": "B-Trees and B+ Trees",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_dbms_2026_105404_q9_s2",
+          "subNumber": "b",
+          "text": "Hashing and Collision Resolution",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_dbms_2026_105404_q9_s3",
+          "subNumber": "c",
+          "text": "SQL Injection and Its Prevention",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem2_dbms_2026_105404_q9_s4",
+          "subNumber": "d",
+          "text": "Data Warehousing and Data Mining",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    }
+  ]
+}

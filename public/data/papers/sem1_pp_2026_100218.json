@@ -1,0 +1,366 @@
+{
+  "id": "sem1_pp_2026_100218",
+  "semester": 1,
+  "subject_code": "pp",
+  "subject_name": "Python Programming",
+  "year": "2026",
+  "exam_code": "100218",
+  "duration": "03 Hours",
+  "full_marks": "70",
+  "title": "Bihar Engineering University, Patna B.Tech 2nd Semester Examination - 2026 Python Programming Time: 03 Hours Code: 100218 Full Marks: 70",
+  "source": "https://www.beuconnect.in/pyq/first-year/2nd-sem/python-programming",
+  "question_count": 9,
+  "total_subquestions": 28,
+  "max_freq": 1,
+  "has_mcq": true,
+  "instructions": [
+    "The marks are indicated in the right-hand margin.",
+    "There are NINE questions in this paper.",
+    "Attempt FIVE questions in all.",
+    "Question No. 1 is compulsory."
+  ],
+  "questions": [
+    {
+      "id": "sem1_pp_2026_100218_q1",
+      "number": 1,
+      "title": "Q.1 Choose the correct option for the following questions (Answer any seven):",
+      "marks": "[2×7=14]",
+      "subQuestions": [
+        {
+          "id": "sem1_pp_2026_100218_q1_s1",
+          "subNumber": "a",
+          "text": "Python uses __________ to define blocks of code",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Braces",
+            "Indentation",
+            "Parentheses",
+            "Semicolon"
+          ]
+        },
+        {
+          "id": "sem1_pp_2026_100218_q1_s2",
+          "subNumber": "b",
+          "text": "The operator used for exponentiation is",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "^",
+            "//",
+            "**",
+            "%"
+          ]
+        },
+        {
+          "id": "sem1_pp_2026_100218_q1_s3",
+          "subNumber": "c",
+          "text": "The default step value in slicing is",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "0",
+            "1",
+            "-1",
+            "2"
+          ]
+        },
+        {
+          "id": "sem1_pp_2026_100218_q1_s4",
+          "subNumber": "d",
+          "text": "Strings in Python are",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Mutable",
+            "Dynamic Arrays",
+            "Immutable",
+            "Numeric Objects"
+          ]
+        },
+        {
+          "id": "sem1_pp_2026_100218_q1_s5",
+          "subNumber": "e",
+          "text": "Negative indexing begins from",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "First element",
+            "Last element",
+            "Middle element",
+            "Zero index"
+          ]
+        },
+        {
+          "id": "sem1_pp_2026_100218_q1_s6",
+          "subNumber": "f",
+          "text": "Dictionaries store data in the form of",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Indexes",
+            "Key-value pairs",
+            "Lists",
+            "Tuples"
+          ]
+        },
+        {
+          "id": "sem1_pp_2026_100218_q1_s7",
+          "subNumber": "g",
+          "text": "The function used to combine two sequences into pairs is",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "join()",
+            "pair()",
+            "zip()",
+            "merge()"
+          ]
+        },
+        {
+          "id": "sem1_pp_2026_100218_q1_s8",
+          "subNumber": "h",
+          "text": "Pickle module is mainly used for",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Image processing",
+            "Networking",
+            "Object serialization",
+            "Graphics"
+          ]
+        },
+        {
+          "id": "sem1_pp_2026_100218_q1_s9",
+          "subNumber": "i",
+          "text": "CSV stands for",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Common Separated Values",
+            "Character Separated Values",
+            "Comma Separated Values",
+            "Column Separated Variables"
+          ]
+        },
+        {
+          "id": "sem1_pp_2026_100218_q1_s10",
+          "subNumber": "j",
+          "text": "Python is known as a __________ typed language.",
+          "freq": 1,
+          "stars": "",
+          "options": [
+            "Weakly",
+            "Statically",
+            "Dynamically",
+            "Manually"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sem1_pp_2026_100218_q2",
+      "number": 2,
+      "title": "Q.2",
+      "marks": "",
+      "subQuestions": [
+        {
+          "id": "sem1_pp_2026_100218_q2_s1",
+          "subNumber": "a",
+          "text": "Explain the different features of Python Programming language. What are the different arithmetic operators in Python? Explain their precedence and associativity.",
+          "freq": 1,
+          "stars": "",
+          "marks": "[7]"
+        },
+        {
+          "id": "sem1_pp_2026_100218_q2_s2",
+          "subNumber": "b",
+          "text": "What are the basic data types in Python? How does Python decide the type of any variable? How a float is converted to an integer? Explain.",
+          "freq": 1,
+          "stars": "",
+          "marks": "[7]"
+        }
+      ]
+    },
+    {
+      "id": "sem1_pp_2026_100218_q3",
+      "number": 3,
+      "title": "Q.3",
+      "marks": "",
+      "subQuestions": [
+        {
+          "id": "sem1_pp_2026_100218_q3_s1",
+          "subNumber": "a",
+          "text": "Evaluate the importance of user-defined functions in Python. Compare them with built-in functions and discuss situations where each should be preferred.",
+          "freq": 1,
+          "stars": "",
+          "marks": "[7]"
+        },
+        {
+          "id": "sem1_pp_2026_100218_q3_s2",
+          "subNumber": "b",
+          "text": "Assess the significance of string slicing, indexing and formatting in Python. Demonstrate the output of the following statements and justify your answers.\ns = \"Programming\"\nprint(s[2:8])\nprint(s[-5:])\nprint(s[::-1])",
+          "freq": 1,
+          "stars": "",
+          "marks": "[7]"
+        }
+      ]
+    },
+    {
+      "id": "sem1_pp_2026_100218_q4",
+      "number": 4,
+      "title": "Q.4",
+      "marks": "",
+      "subQuestions": [
+        {
+          "id": "sem1_pp_2026_100218_q4_s1",
+          "subNumber": "a",
+          "text": "Differentiate between Lists, Tuples and Sets on the basis of syntax, mutability, indexing, performance and applications. Support your comparison with suitable examples.",
+          "freq": 1,
+          "stars": "",
+          "marks": "[7]"
+        },
+        {
+          "id": "sem1_pp_2026_100218_q4_s2",
+          "subNumber": "b",
+          "text": "Construct a Python program that creates a dictionary containing employee ID, employee name and salary. Display all records and update the salary of a given employee using suitable dictionary methods.",
+          "freq": 1,
+          "stars": "",
+          "marks": "[7]"
+        }
+      ]
+    },
+    {
+      "id": "sem1_pp_2026_100218_q5",
+      "number": 5,
+      "title": "Q.5",
+      "marks": "",
+      "subQuestions": [
+        {
+          "id": "sem1_pp_2026_100218_q5_s1",
+          "subNumber": "a",
+          "text": "Write a python program to find Greatest Common Divisor of two numbers.",
+          "freq": 1,
+          "stars": "",
+          "marks": "[7]"
+        },
+        {
+          "id": "sem1_pp_2026_100218_q5_s2",
+          "subNumber": "b",
+          "text": "Illustrate with suitable examples the following list methods in Python:\n(i) insert (ii) append (iii) pop (iv) extend",
+          "freq": 1,
+          "stars": "",
+          "marks": "[7]"
+        }
+      ]
+    },
+    {
+      "id": "sem1_pp_2026_100218_q6",
+      "number": 6,
+      "title": "Q.6",
+      "marks": "",
+      "subQuestions": [
+        {
+          "id": "sem1_pp_2026_100218_q6_s1",
+          "subNumber": "a",
+          "text": "Write the differences between the if, if-else and if-elif-else statements in Python. Provide code examples to demonstrate the usage and scenarios where each statement is preferred.",
+          "freq": 1,
+          "stars": "",
+          "marks": "[7]"
+        },
+        {
+          "id": "sem1_pp_2026_100218_q6_s2",
+          "subNumber": "b",
+          "text": "Explain the utility of break and continue statement with an example.",
+          "freq": 1,
+          "stars": "",
+          "marks": "[7]"
+        }
+      ]
+    },
+    {
+      "id": "sem1_pp_2026_100218_q7",
+      "number": 7,
+      "title": "Q.7",
+      "marks": "",
+      "subQuestions": [
+        {
+          "id": "sem1_pp_2026_100218_q7_s1",
+          "subNumber": "a",
+          "text": "What is dictionary and how it is created in Python? What is meant by key-value pairs in a dictionary? How does del operation work on dictionaries? Give an example.",
+          "freq": 1,
+          "stars": "",
+          "marks": "[7]"
+        },
+        {
+          "id": "sem1_pp_2026_100218_q7_s2",
+          "subNumber": "b",
+          "text": "Write a python program to read two numbers. Then find out whether the first number is a multiple of the second number.",
+          "freq": 1,
+          "stars": "",
+          "marks": "[7]"
+        }
+      ]
+    },
+    {
+      "id": "sem1_pp_2026_100218_q8",
+      "number": 8,
+      "title": "Q.8",
+      "marks": "",
+      "subQuestions": [
+        {
+          "id": "sem1_pp_2026_100218_q8_s1",
+          "subNumber": "a",
+          "text": "Design a Python program to create a text file, write the details of ten students into it, and subsequently read the stored data. Discuss the sequence of file operations involved in the program.",
+          "freq": 1,
+          "stars": "",
+          "marks": "[7]"
+        },
+        {
+          "id": "sem1_pp_2026_100218_q8_s2",
+          "subNumber": "b",
+          "text": "Justify the significance of the os and os.path modules in Python. Demonstrate the use of suitable functions to create directories, determine file paths and verify file existence.",
+          "freq": 1,
+          "stars": "",
+          "marks": "[7]"
+        }
+      ]
+    },
+    {
+      "id": "sem1_pp_2026_100218_q9",
+      "number": 9,
+      "title": "Q.9 Write Short notes on any two of the following:",
+      "marks": "[2×7=14]",
+      "subQuestions": [
+        {
+          "id": "sem1_pp_2026_100218_q9_s1",
+          "subNumber": "a",
+          "text": "Dynamic and Strongly Typed Language",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem1_pp_2026_100218_q9_s2",
+          "subNumber": "b",
+          "text": "Type Conversion",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem1_pp_2026_100218_q9_s3",
+          "subNumber": "c",
+          "text": "Scope and Lifetime of Variables",
+          "freq": 1,
+          "stars": ""
+        },
+        {
+          "id": "sem1_pp_2026_100218_q9_s4",
+          "subNumber": "d",
+          "text": "CSV File Handling",
+          "freq": 1,
+          "stars": ""
+        }
+      ]
+    }
+  ]
+}

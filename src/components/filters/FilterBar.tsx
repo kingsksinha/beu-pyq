@@ -2,6 +2,7 @@ import React, { useMemo } from 'react';
 import { Filter, RotateCcw, Sparkles } from 'lucide-react';
 import type { FilterState, PaperCatalogItem, SortMode, SubjectItem } from '../../types/paper';
 import { curriculumService, MAJOR_BRANCHES } from '../../services/curriculumService';
+import { dataService } from '../../services/dataService';
 import { ActiveFilterChips } from './ActiveFilterChips';
 import { SortDropdown } from './SortDropdown';
 
@@ -26,30 +27,17 @@ export const FilterBar: React.FC<FilterBarProps> = ({
   onFilterChange,
   onResetFilters
 }) => {
-  // Filter subjects by selected year AND branch based on actual catalog paper availability
+  // Count matches for each possible subject with the other filters applied.
   const availableSubjects = useMemo(() => {
-    if (!catalog || catalog.length === 0) return subjects;
-
-    let pool = catalog;
-    if (filters.semester !== 'ALL') {
-      const semNum = parseInt(filters.semester, 10);
-      pool = pool.filter(p => p.semester === semNum);
+    const pool = dataService.filterAndSort(catalog, { ...filters, subject: 'ALL' });
+    const counts = new Map<string, number>();
+    for (const paper of pool) {
+      counts.set(paper.subject_code, (counts.get(paper.subject_code) ?? 0) + 1);
     }
-    if (filters.branch && filters.branch !== 'ALL') {
-      pool = pool.filter(p => (p.branch || curriculumService.detectBranch(p.exam_code, p.subject_code)) === filters.branch);
-    }
-
-    const matchingCodes = new Set(pool.map(p => p.subject_code));
     return subjects
-      .filter(s => matchingCodes.has(s.code))
-      .map(s => {
-        const countInPool = pool.filter(p => p.subject_code === s.code).length;
-        return {
-          ...s,
-          filteredPaperCount: countInPool
-        };
-      });
-  }, [catalog, subjects, filters.semester, filters.branch]);
+      .filter(s => counts.has(s.code) || s.code === filters.subject)
+      .map(s => ({ ...s, filteredPaperCount: counts.get(s.code) ?? 0 }));
+  }, [catalog, subjects, filters]);
 
   const handleSemesterChange = (newSem: string) => {
     const changes: Partial<FilterState> = { semester: newSem };
@@ -188,7 +176,7 @@ export const FilterBar: React.FC<FilterBarProps> = ({
             onChange={e => onFilterChange({ year: e.target.value })}
             className="w-full text-xs font-medium bg-slate-50 dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700/80 rounded-xl px-3 py-2 text-slate-800 dark:text-slate-200 focus:outline-none focus:border-indigo-500 cursor-pointer"
           >
-            <option value="ALL">All Sessions (2012–2025)</option>
+            <option value="ALL">All Sessions</option>
             {availableYears.map(yr => (
               <option key={yr} value={yr}>
                 Session {yr}
