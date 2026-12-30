@@ -7280,5 +7280,948 @@
       "label": "Methodist College · Engineering graphics",
       "url": "https://methodist.edu.in/web/uploads/labmanual/Engg%20Graphics%20Lab%20Manual%20CIVIL.pdf"
     }
+  },
+  "sem1_bee_2025_8_q4_s1": {
+    "text": "A 100 W resistor is connected in series with a choke coil. When a 400 V, 50 Hz supply is applied to this combination, the voltages across the resistance and the choke coil are 200 V and 360 V respectively. Find the power consumed by the choke coil. Also, calculate the power factor of the choke coil and the power factor of the circuit.",
+    "body": "Take the resistor voltage as the current reference. Phasor addition requires 400²=200²+360²+2(200)(360)cos φ. This gives cos φ=−1/15 for the choke, implying negative real power for a passive coil. Even a lossless choke would give √(200²+360²)=411.83 V across the combination. Also 100 W is a power rating rather than a resistance. The printed data cannot yield a physically consistent passive-coil answer.",
+    "citation": {
+      "url": "https://openstax.org/books/university-physics-volume-2/pages/15-3-rlc-series-circuits-with-ac",
+      "label": "15.3 RLC Series Circuits with AC - University Physics Volume 2 | OpenStax"
+    }
+  },
+  "sem1_bee_2025_8_q4_s2": {
+    "text": "Define and find the expression for the condition of resonance, bandwidth and quality factor of a series R-L-C circuit.",
+    "body": "Series impedance is Z=R+j(ωL−1/ωC). Current peaks when the reactive terms cancel, so ω₀=1/√(LC). At half power the magnitude of the net reactance equals R. Solving ωL−1/(ωC)=±R gives ω₂,₁=[√(R²+4L/C)±R]/(2L). Thus bandwidth Δω=R/L or Δf=R/(2πL). The quality factor is f₀/Δf=ω₀L/R=1/(ω₀CR).",
+    "citation": {
+      "url": "https://www.electronics-tutorials.ws/accircuits/series-resonance.html",
+      "label": "Series Resonance in a Series RLC Resonant Circuit"
+    }
+  },
+  "sem1_bee_2025_8_q5_s1": {
+    "text": "Derive the relationship between phase and line quantities (voltage, current) for a balanced three-phase delta-connected system. Also draw neat diagrams.",
+    "body": "Join identical phase impedances end to end as a triangle A→B→C→A. Each branch is directly across two lines, so VL=Vph. For positive sequence set IAB=I∠0°, IBC=I∠−120°, ICA=I∠120°. At A, IA=IAB−ICA=I(3/2−j√3/2)=√3I∠−30°. The other two line currents follow by 120° rotations. Each has √3 times the corresponding phase current magnitude and lags it by 30°.",
+    "citation": {
+      "url": "https://www.allaboutcircuits.com/textbook/alternating-current/chpt-10/three-phase-y-delta-configurations/",
+      "label": "Three-phase Y and Delta Configurations | Polyphase AC Circuits | Electronics Textbook"
+    }
+  },
+  "sem1_bee_2025_8_q5_s2": {
+    "text": "Three similar coils each having a resistance of 10 \\( \\Omega \\) and inductance of 0.04 H are connected in star across 3 phase, 50 Hz, 200 V supply. Calculate the line current, total power absorbed, reactive volt amperes and total volt amperes.",
+    "body": "Assuming 200 V line-to-line, each phase sees 200/√3=115.47 V. XL=2π×50×0.04=12.566 Ω. Z=10+j12.566 Ω has magnitude 16.060 Ω and angle 51.49°. Line current equals phase current, 7.190 A lagging. P=3I²R=1550.91 W, Q=3I²XL=1948.93 var and S=√3 VL I=2490.71 VA.",
+    "citation": {
+      "url": "https://www.allaboutcircuits.com/textbook/alternating-current/chpt-10/three-phase-y-delta-configurations/",
+      "label": "Three-phase Y and Delta Configurations | Polyphase AC Circuits | Electronics Textbook"
+    }
+  },
+  "sem1_bee_2025_8_q8_s2": {
+    "text": "Explain the difference between breadboard wiring and PCB wiring with advantages and limitations.",
+    "body": "A solderless breadboard joins leads with internal spring contacts and removable jumpers. It is reusable and quick to rearrange, but contacts may loosen and long connections introduce parasitic effects. A printed circuit board uses routed copper tracks and mounted components. It gives repeatable geometry, compact assembly and better mechanical stability, but design changes can require rework or a new board.",
+    "citation": {
+      "label": "ATME · Breadboard prototyping",
+      "url": "https://atme.edu.in/wp-content/uploads/2026/01/BEC657C_IOT-Lab-Manual_EVEN_2025-2026.pdf"
+    }
+  },
+  "sem1_bee_2025_8_q9_s2": {
+    "text": "Superposition Theorem",
+    "body": "In a linear network the response is the algebraic sum of responses to the independent sources acting separately. Set the other independent ideal voltage sources to zero by shorting them and zero the independent current sources by opening them. Retain dependent sources. Combine signed voltages or currents first, then calculate power because power is nonlinear.",
+    "citation": {
+      "url": "https://www.allaboutcircuits.com/textbook/direct-current/chpt-10/superposition-theorem/",
+      "label": "Superposition Theorem | DC Network Analysis | Electronics Textbook"
+    }
+  },
+  "sem1_bee_2025_14_q1_s1": {
+    "text": "The function of an MCB is to protect against",
+    "options": [
+      "Overcurrent",
+      "Overvoltage",
+      "Earth faults",
+      "Lightning"
+    ],
+    "index": 0,
+    "body": "A miniature circuit breaker interrupts excessive current caused by overloads and short circuits. An ordinary MCB does not sense voltage surges or small residual currents independently.",
+    "citation": {
+      "label": "Schneider Electric · MCBs",
+      "url": "https://blog.se.com/buildings/retail/2018/12/18/what-are-miniature-circuit-breakers-mcbs/"
+    }
+  },
+  "sem1_bee_2025_14_q1_s3": {
+    "text": "The short-circuit test is conducted to determine",
+    "options": [
+      "Efficiency",
+      "Voltage ratio",
+      "Copper losses",
+      "Regulation"
+    ],
+    "index": 2,
+    "body": "The short-circuit test applies a reduced voltage to circulate the test current. Core flux is low, so the measured real power approximates winding loss at that current. At rated current it estimates full-load copper loss.",
+    "citation": {
+      "label": "ATRI · Transformer tests",
+      "url": "https://www.atri.edu.in/images/pdf/departments/ET%20lab%20manual.pdf"
+    }
+  },
+  "sem1_bee_2025_14_q3_s1": {
+    "text": "Compare DC motors, induction motors, and synchronous machines in terms of torque, speed control, and applications.",
+    "body": "A DC motor develops torque proportional to flux times armature current. Armature voltage and field control provide adjustable speed, useful in variable-speed drives. An induction motor requires slip for torque and typically runs below synchronous speed. Variable-frequency drives control it in pumps and conveyors. A synchronous motor locks to 120f/P rpm and changes torque by changing its load angle. It suits constant-speed loads and, with field control, reactive power compensation.",
+    "citation": {
+      "url": "https://aits-tpt.edu.in/wp-content/uploads/2018/08/EM-II-Lecture-Notes.pdf",
+      "label": "AITS · Induction machines"
+    }
+  },
+  "sem1_bee_2025_14_q4_s1": {
+    "text": "A 3-phase induction motor has a full-load slip of 4%. If the supply frequency is 50 Hz, find the rotor speed and rotor frequency at full load.",
+    "body": "Rotor electrical frequency is sf=0.04×50=2 Hz. For P poles, synchronous speed is 120×50/P=6000/P rpm and full-load speed is 0.96×6000/P=5760/P rpm. The number of poles is missing. For example, four poles would give 1440 rpm, but this is not a unique numerical answer.",
+    "citation": {
+      "url": "https://aits-tpt.edu.in/wp-content/uploads/2018/08/EM-II-Lecture-Notes.pdf",
+      "label": "AITS · Induction machines"
+    }
+  },
+  "sem1_bee_2025_14_q5_s2": {
+    "text": "Derive an expression for the energy stored in a magnetic field.",
+    "body": "Power entering an ideal inductor is vi=Li di/dt. Integrating from zero current to I gives U=∫Li di=LI²/2 for constant L. For a long solenoid L=μN²A/l and B=μNI/l. Substitution gives U=(B²/2μ)Al. The magnetic energy density in a linear uniform medium is B²/(2μ)=BH/2.",
+    "citation": {
+      "url": "https://openstax.org/books/university-physics-volume-2/pages/14-3-energy-in-a-magnetic-field",
+      "label": "14.3 Energy in a Magnetic Field - University Physics Volume 2 | OpenStax"
+    }
+  },
+  "sem1_bee_2025_14_q6_s1": {
+    "text": "Derive the torque equation of a DC motor and explain the torque-speed characteristic.",
+    "body": "Mechanical power developed is EbIa=Tω. Substitute Eb=PΦZN/(60A) and ω=2πN/60 to get T=PZΦIa/(2πA), where P is pole count, Z conductor count and A parallel paths. Since Eb=V−IaRa, speed is proportional to (V−IaRa)/Φ. At fixed flux a rise in torque raises current and lowers speed slightly. In an unsaturated series motor Φ is approximately proportional to Ia and torque grows roughly as Ia².",
+    "citation": {
+      "url": "https://annamacharyauniversity.edu.in/wp-content/uploads/2025/10/1.-Basic-Electrical-and-Electronics-Engineering.pdf",
+      "label": "Annamacharya University · DC machines"
+    }
+  },
+  "sem1_bee_2025_14_q6_s2": {
+    "text": "A 250-V shunt motor giving 14.92 kW at 1000 r.p.m. takes an armature current of 75 A. The armature resistance is 0.25 ohms, and the load torque remains constant. If the flux is reduced by 20 percent of its normal value before the speed changes, find the instantaneous value of the armature current and the torque. Determine the final value of the armature current and speed.",
+    "body": "Initial back EMF is 250−75×0.25=231.25 V. At unchanged speed with 80% flux, back EMF becomes 185 V. Neglecting armature inductance, current is then (250−185)/0.25=260 A. Initial developed torque is 231.25×75/(1000×2π/60)=165.62 N·m, so the new developed torque is 165.62×0.8×260/75≈459.32 N·m. The stated shaft output gives an initial shaft torque of 142.48 N·m, distinct from developed torque. Assuming constant resisting torque including losses, final current is 75/0.8=93.75 A and speed is 1000(250−93.75×0.25)/(0.8×231.25)≈1224.66 rpm. With finite inductance the current cannot jump at the exact switching instant.",
+    "citation": {
+      "label": "Methodist College · DC shunt motors",
+      "url": "https://www.methodist.edu.in/web/uploads/labmanual/583534%20Electrical%20Machines-I%20Lab%20Manual%202021-22.pdf"
+    }
+  },
+  "sem1_bee_2025_14_q8_s1": {
+    "text": "Define voltage regulation and derive its expression.",
+    "body": "Transformer regulation measures the change in terminal voltage between no load and rated load at fixed primary voltage and frequency. Using full-load voltage as denominator gives 100(Vnl−Vfl)/Vfl. From E₂=V₂+I₂(Req+jXeq), the in-phase component of the drop is approximately I₂(Req cos φ ± Xeq sin φ). Divide by V₂ and multiply by 100 for percentage regulation. Use plus for lagging and minus for leading current.",
+    "citation": {
+      "url": "https://www.electronics-tutorials.ws/transformer/voltage-regulation.html",
+      "label": "Voltage Regulation of a Transformer Under Load"
+    }
+  },
+  "sem1_bee_2025_14_q8_s2": {
+    "text": "What are hysteresis and eddy current losses? Discuss their effects on magnetic materials.",
+    "body": "Hysteresis loss arises from repeated reversal of magnetization. The energy dissipated per cycle per unit volume equals the area of the B–H loop. Low-coercivity materials reduce it. Eddy currents are closed currents induced inside the conducting core by changing flux. They produce resistive heating. Thin insulated laminations break up the paths and reduce this loss. Both heat the core and lower efficiency.",
+    "citation": {
+      "url": "https://www.electronics-tutorials.ws/transformer/transformer-construction.html",
+      "label": "Transformer Construction and Transformer Core Design"
+    }
+  },
+  "sem1_bee_2025_14_q9_s1": {
+    "text": "Power triangle",
+    "body": "Draw active power P horizontally and reactive power Q vertically, upward for inductive and downward for capacitive loads. The hypotenuse is apparent power |S|=VI for RMS values. For sinusoidal signals P=VI cos φ, Q=VI sin φ and |S|²=P²+Q². Power factor is P/|S|.",
+    "citation": {
+      "url": "https://www.electronics-tutorials.ws/accircuits/power-triangle.html",
+      "label": "Power Triangle and Power Factor in AC Circuits"
+    }
+  },
+  "sem1_bee_2025_14_q9_s2": {
+    "text": "Auto-Transformer",
+    "body": "An autotransformer uses one tapped winding with turns common to input and output. The ideal voltage ratio equals the ratio of active turns. Power transfers both conductively and by induction. Compared with an isolated transformer of similar rating it can use less copper for close ratios, but the windings provide no galvanic isolation. Applications include variable AC supplies and voltage adjustment.",
+    "citation": {
+      "url": "https://www.electronics-tutorials.ws/transformer/auto-transformer.html",
+      "label": "Autotransformer and Variable Auto transformer"
+    }
+  },
+  "sem1_bee_2025_14_q9_s4": {
+    "text": "Explain why the rating of the transformer is in KVA but not in KW.",
+    "body": "At fixed frequency, core loss depends mainly on applied voltage and copper loss on winding current squared. These thermal limits do not directly depend on the load power factor. The transformer is therefore rated by voltage times current in VA or kVA. A 10 kVA transformer at 0.8 power factor supplies 8 kW at rated load.",
+    "citation": {
+      "label": "Aditya Engineering College · Transformers",
+      "url": "https://www.aec.edu.in/aec/Instruction_Material/BEE%20Unit-3.pdf"
+    }
+  },
+  "sem1_bee_2024_27_q1_s1": {
+    "text": "In source transformation, a voltage source in series with a resistor can be converted into:",
+    "options": [
+      "A current source in parallel with a capacitor",
+      "A current source in parallel with a resistor",
+      "A voltage source in parallel with a resistor",
+      "A current source in series with a resistor"
+    ],
+    "index": 1,
+    "body": "The terminal relation V=Vs−IR is reproduced by a source of current Vs/R in parallel with R. Open-circuit voltage and short-circuit current are preserved.",
+    "citation": {
+      "url": "https://www.allaboutcircuits.com/textbook/direct-current/chpt-10/nortons-theorem/",
+      "label": "What is Norton’s Theorem and the Norton Equivalent Circuit? | DC Network Analysis | Electronics Textbook"
+    }
+  },
+  "sem1_bee_2024_27_q1_s2": {
+    "text": "According to Kirchhoff's Voltage Law (KVL), the sum of voltages around a closed loop is:",
+    "options": [
+      "Equal to the largest voltage in the loop",
+      "Zero",
+      "Equal to the source voltage",
+      "Always negative"
+    ],
+    "index": 1,
+    "body": "Summing signed rises and drops around a closed loop returns to the same potential, giving zero under ordinary lumped-circuit assumptions.",
+    "citation": {
+      "url": "https://openstax.org/books/university-physics-volume-2/pages/10-3-kirchhoffs-rules",
+      "label": "10.3 Kirchhoff's Rules - University Physics Volume 2 | OpenStax"
+    }
+  },
+  "sem1_bee_2024_27_q1_s3": {
+    "text": "Which of the following is a bilateral element?",
+    "options": [
+      "Diode",
+      "Transistor",
+      "Resistor",
+      "Battery"
+    ],
+    "index": 2,
+    "body": "An ideal resistor obeys v=Ri in either direction. Reversing voltage reverses current without changing the resistance.",
+    "citation": {
+      "url": "https://www.aec.edu.in/aec/Instruction_Material/EEEE%20Unit-1.pdf",
+      "label": "Circuit elements"
+    }
+  },
+  "sem1_bee_2024_27_q1_s4": {
+    "text": "Which of the following quantities in a magnetic circuit is analogous to current in an electric circuit?",
+    "options": [
+      "Magnetic reluctance",
+      "Magnetic flux",
+      "Magnetomotive force (MMF)",
+      "Permeability"
+    ],
+    "index": 1,
+    "body": "In I=V/R the driving voltage produces a current. In Φ=NI/ℜ the magnetomotive force produces flux. Thus flux corresponds to current.",
+    "citation": {
+      "label": "MEC · Magnetic circuits",
+      "url": "https://www.mec.edu.in/mvlc/lecture_handouts/l_eee/lh_emf.pdf"
+    }
+  },
+  "sem1_bee_2024_27_q1_s5": {
+    "text": "The power factor in an AC circuit is defined as the ratio of:",
+    "options": [
+      "Active power to reactive power",
+      "Apparent power to active power",
+      "Active power to apparent power",
+      "Apparent power to reactive power"
+    ],
+    "index": 2,
+    "body": "Power factor is active power P divided by apparent power |S|. With sinusoidal voltage and current it equals cos φ.",
+    "citation": {
+      "url": "https://www.electronics-tutorials.ws/accircuits/power-triangle.html",
+      "label": "Power Triangle and Power Factor in AC Circuits"
+    }
+  },
+  "sem1_bee_2024_31_q1_s5": {
+    "text": "The power factor in an AC circuit is defined as the ratio of:",
+    "options": [
+      "Active power to reactive power",
+      "Apparent power to active power",
+      "Active power to apparent power",
+      "Apparent power to reactive power"
+    ],
+    "index": 2,
+    "body": "Power factor is active power P divided by apparent power |S|. With sinusoidal voltage and current it equals cos φ.",
+    "citation": {
+      "url": "https://www.electronics-tutorials.ws/accircuits/power-triangle.html",
+      "label": "Power Triangle and Power Factor in AC Circuits"
+    }
+  },
+  "sem1_bee_2024_27_q1_s6": {
+    "text": "Which connection type has a neutral point?",
+    "options": [
+      "Delta connection",
+      "Star connection",
+      "Both star and delta",
+      "None of the above"
+    ],
+    "index": 1,
+    "body": "In a star connection one terminal of each phase joins at a common point, the neutral. A delta closes into a loop without a common centre.",
+    "citation": {
+      "url": "https://www.allaboutcircuits.com/textbook/alternating-current/chpt-10/three-phase-y-delta-configurations/",
+      "label": "Three-phase Y and Delta Configurations | Polyphase AC Circuits | Electronics Textbook"
+    }
+  },
+  "sem1_bee_2024_27_q1_s8": {
+    "text": "Which of the following losses occurs in a transformer?",
+    "options": [
+      "Copper loss",
+      "Friction loss",
+      "Windage loss",
+      "Commutation loss"
+    ],
+    "index": 0,
+    "body": "Current through winding resistance produces I²R copper loss. A conventional static transformer has no bearings, rotor or commutator.",
+    "citation": {
+      "label": "Aditya Engineering College · Transformers",
+      "url": "https://www.aec.edu.in/aec/Instruction_Material/BEE%20Unit-3.pdf"
+    }
+  },
+  "sem1_bee_2024_27_q1_s10": {
+    "text": "The main function of a distribution board is to:",
+    "options": [
+      "Measure electrical power",
+      "Connect transformers",
+      "Distribute electrical power to circuits",
+      "Store electrical energy"
+    ],
+    "index": 2,
+    "body": "A distribution board divides the incoming supply among outgoing branch circuits, typically with separate protective devices.",
+    "citation": {
+      "label": "Domestic circuits",
+      "url": "https://sanskritischool.edu.in/SS20202021/Physics%20X.pdf"
+    }
+  },
+  "sem1_bee_2024_27_q3_s2": {
+    "text": "Describe the process of source transformation and provide an example where a voltage source is transformed into a current source and vice versa.",
+    "body": "A voltage source Vs with series resistance R and a current source Is=Vs/R with parallel resistance R have identical external characteristics. For example a 12 V source in series with 4 Ω becomes a 3 A source in parallel with 4 Ω. Reverse the conversion using Vs=IsR. Both give 12 V open circuit and 3 A short circuit.",
+    "citation": {
+      "url": "https://www.allaboutcircuits.com/textbook/direct-current/chpt-10/nortons-theorem/",
+      "label": "What is Norton’s Theorem and the Norton Equivalent Circuit? | DC Network Analysis | Electronics Textbook"
+    }
+  },
+  "sem1_bee_2024_27_q4_s1": {
+    "text": "Describe the concept of magnetic reluctance and derive the formula for reluctance in terms of length, area, and permeability.",
+    "body": "Reluctance is the magnetomotive force required per unit flux. For a uniform path NI=Hl, B=μH and Φ=BA. Eliminating H and B gives NI=Φl/(μA), so ℜ=l/(μA). Longer paths increase reluctance, while larger area or permeability reduces it.",
+    "citation": {
+      "label": "MEC · Magnetic circuits",
+      "url": "https://www.mec.edu.in/mvlc/lecture_handouts/l_eee/lh_emf.pdf"
+    }
+  },
+  "sem1_bee_2024_27_q4_s2": {
+    "text": "Explain the analogy between electric and magnetic circuits. Draw a table comparing the corresponding quantities.",
+    "body": "Electrical relation I=V/R corresponds to magnetic relation Φ=NI/ℜ.\nVoltage V ↔ magnetomotive force NI\nCurrent I ↔ magnetic flux Φ\nResistance ρl/A ↔ reluctance l/(μA)\nConductance ↔ permeance\nCurrent density J ↔ flux density B\nElectric field E ↔ magnetizing field H\nThe analogy is limited. Flux is not a flow of charges and permeability may vary with excitation.",
+    "citation": {
+      "label": "MEC · Magnetic circuits",
+      "url": "https://www.mec.edu.in/mvlc/lecture_handouts/l_eee/lh_emf.pdf"
+    }
+  },
+  "sem1_bee_2024_31_q4_s1": {
+    "text": "Discuss the analogy between the electrical and magnetic circuit.",
+    "body": "Electrical relation I=V/R corresponds to magnetic relation Φ=NI/ℜ.\nVoltage V ↔ magnetomotive force NI\nCurrent I ↔ magnetic flux Φ\nResistance ρl/A ↔ reluctance l/(μA)\nConductance ↔ permeance\nCurrent density J ↔ flux density B\nElectric field E ↔ magnetizing field H\nThe analogy is limited. Flux is not a flow of charges and permeability may vary with excitation.",
+    "citation": {
+      "label": "MEC · Magnetic circuits",
+      "url": "https://www.mec.edu.in/mvlc/lecture_handouts/l_eee/lh_emf.pdf"
+    }
+  },
+  "sem1_bee_2021_89_q4_s2": {
+    "text": "Give the comparison between electric circuit and magnetic circuit.",
+    "body": "Electrical relation I=V/R corresponds to magnetic relation Φ=NI/ℜ.\nVoltage V ↔ magnetomotive force NI\nCurrent I ↔ magnetic flux Φ\nResistance ρl/A ↔ reluctance l/(μA)\nConductance ↔ permeance\nCurrent density J ↔ flux density B\nElectric field E ↔ magnetizing field H\nThe analogy is limited. Flux is not a flow of charges and permeability may vary with excitation.",
+    "citation": {
+      "label": "MEC · Magnetic circuits",
+      "url": "https://www.mec.edu.in/mvlc/lecture_handouts/l_eee/lh_emf.pdf"
+    }
+  },
+  "sem1_bee_2024_27_q5_s2": {
+    "text": "Explain the concept of phasors. How are sinusoidally varying voltages and currents represented using phasors?",
+    "body": "A phasor encodes the RMS magnitude and phase of a sinusoid at a fixed frequency. Write v(t)=√2 V cos(ωt+α) as V∠α and i(t)=√2 I cos(ωt+β) as I∠β. The common time factor is suppressed. Division gives impedance (V/I)∠(α−β). Draw the current arrow at β and voltage at α relative to the same axis.",
+    "citation": {
+      "url": "https://openstax.org/books/university-physics-volume-2/pages/15-3-rlc-series-circuits-with-ac",
+      "label": "15.3 RLC Series Circuits with AC - University Physics Volume 2 | OpenStax"
+    }
+  },
+  "sem1_bee_2024_31_q5_s2": {
+    "text": "Describe the idea behind phasors. How do phasors depict voltages and currents that fluctuate sinusoidally?",
+    "body": "A phasor encodes the RMS magnitude and phase of a sinusoid at a fixed frequency. Write v(t)=√2 V cos(ωt+α) as V∠α and i(t)=√2 I cos(ωt+β) as I∠β. The common time factor is suppressed. Division gives impedance (V/I)∠(α−β). Draw the current arrow at β and voltage at α relative to the same axis.",
+    "citation": {
+      "url": "https://openstax.org/books/university-physics-volume-2/pages/15-3-rlc-series-circuits-with-ac",
+      "label": "15.3 RLC Series Circuits with AC - University Physics Volume 2 | OpenStax"
+    }
+  },
+  "sem1_bee_2024_27_q6_s1": {
+    "text": "Describe the difference between star and delta connections. Provide diagrams and explain voltage and current relations for both.",
+    "body": "In star, connect one end of each phase to neutral N, giving A–N, B–N and C–N. Line current equals phase current. Subtraction of phase voltages 120° apart gives VL=√3 Vph. In delta, connect A–B, B–C and C–A in a closed triangle. VL=Vph and subtracting adjacent phase currents gives IL=√3 Iph. These magnitude relations assume a balanced system.",
+    "citation": {
+      "url": "https://www.allaboutcircuits.com/textbook/alternating-current/chpt-10/three-phase-y-delta-configurations/",
+      "label": "Three-phase Y and Delta Configurations | Polyphase AC Circuits | Electronics Textbook"
+    }
+  },
+  "sem1_bee_2024_31_q6_s2": {
+    "text": "Describe the difference between star and delta connections.",
+    "body": "In star, connect one end of each phase to neutral N, giving A–N, B–N and C–N. Line current equals phase current. Subtraction of phase voltages 120° apart gives VL=√3 Vph. In delta, connect A–B, B–C and C–A in a closed triangle. VL=Vph and subtracting adjacent phase currents gives IL=√3 Iph. These magnitude relations assume a balanced system.",
+    "citation": {
+      "url": "https://www.allaboutcircuits.com/textbook/alternating-current/chpt-10/three-phase-y-delta-configurations/",
+      "label": "Three-phase Y and Delta Configurations | Polyphase AC Circuits | Electronics Textbook"
+    }
+  },
+  "sem1_bee_2024_27_q7_s1": {
+    "text": "Describe the construction and working of a single-phase transformer. Derive the EMF equation.",
+    "body": "Insulated primary and secondary coils link a common laminated core. Alternating primary current establishes changing flux and induces voltage in both coils. For Φ=Φm sin(2πft), Faraday’s law gives e=−2πfNΦm cos(2πft). Divide peak magnitude by √2 to obtain E≈4.44fNΦm RMS. Therefore E₂/E₁=N₂/N₁. Laminations reduce eddy-current heating.",
+    "citation": {
+      "url": "https://openstax.org/books/university-physics-volume-2/pages/15-6-transformers",
+      "label": "15.6 Transformers - University Physics Volume 2 | OpenStax"
+    }
+  },
+  "sem1_bee_2024_31_q7_s1": {
+    "text": "Explain the single-phase transformer's design and operation. Determine the EMF formula.",
+    "body": "Insulated primary and secondary coils link a common laminated core. Alternating primary current establishes changing flux and induces voltage in both coils. For Φ=Φm sin(2πft), Faraday’s law gives e=−2πfNΦm cos(2πft). Divide peak magnitude by √2 to obtain E≈4.44fNΦm RMS. Therefore E₂/E₁=N₂/N₁. Laminations reduce eddy-current heating.",
+    "citation": {
+      "url": "https://openstax.org/books/university-physics-volume-2/pages/15-6-transformers",
+      "label": "15.6 Transformers - University Physics Volume 2 | OpenStax"
+    }
+  },
+  "sem1_bee_2024_27_q7_s2": {
+    "text": "Explain the types of DC machines and differentiate between a DC motor and a DC generator.",
+    "body": "DC machines can use permanent magnets, separate field excitation or self-excitation. Self-excited windings may be shunt, series or compound. A motor takes electrical power and produces shaft torque, with back EMF V−IaRa. A generator receives mechanical power and delivers electrical power, with generated EMF V+IaRa for delivered current. These expressions neglect brush drop.",
+    "citation": {
+      "url": "https://annamacharyauniversity.edu.in/wp-content/uploads/2025/10/1.-Basic-Electrical-and-Electronics-Engineering.pdf",
+      "label": "Annamacharya University · DC machines"
+    }
+  },
+  "sem1_wp_2024_28_q1_s2": {
+    "text": "Which tool is primarily used to measure the thickness of sheet metal?",
+    "options": [
+      "Hammer",
+      "Sheet metal gauge",
+      "Scriber Punch",
+      "None of these"
+    ],
+    "index": 1,
+    "body": "A sheet metal gauge identifies thickness by matching the edge to calibrated slots. The other tools strike or mark the work.",
+    "citation": {
+      "url": "https://www.rsi.edu/blog/hvacr/what-is-the-most-typical-gauge-on-an-hvac-duct/",
+      "label": "RSI · Sheet gauge"
+    }
+  },
+  "sem1_wp_2024_28_q1_s4": {
+    "text": "Which joining method typically uses a filler metal and operates below 450°C?",
+    "options": [
+      "Arc welding",
+      "Brazing",
+      "Soldering",
+      "Thread cutting"
+    ],
+    "index": 2,
+    "body": "Soldering uses a filler with a liquidus below 450°C. Brazing uses a higher-melting filler while keeping the parent material solid.",
+    "citation": {
+      "url": "https://www.twi-global.com/technical-knowledge/faqs/welding-brazing-and-soldering",
+      "label": "TWI · Soldering"
+    }
+  },
+  "sem1_wp_2024_28_q1_s5": {
+    "text": "Which type of sand is typically used for general molding purposes and has moisture content?",
+    "options": [
+      "Loam sand",
+      "Green sand",
+      "Dry sand",
+      "Facing sand"
+    ],
+    "index": 1,
+    "body": "Green sand is a damp, bonded moulding mixture used without baking the mould dry. Green refers to its moist condition.",
+    "citation": {
+      "label": "MVSREC · Sand casting",
+      "url": "https://mvsrec.edu.in/images/4.2.1-sand-casting.pdf"
+    }
+  },
+  "sem1_wp_2024_28_q1_s6": {
+    "text": "What is the function of a sprue pin in foundry work?",
+    "options": [
+      "To shape the mold",
+      "To create a passage for molten metal",
+      "To vent",
+      "To hold the pattern in place"
+    ],
+    "index": 1,
+    "body": "The sprue pin leaves a channel connecting the pouring region to the runner, allowing liquid metal to enter the gating system.",
+    "citation": {
+      "url": "https://media.uem.edu.in/uploads/sites/3/2016/08/2.B.Tech_2nd_Sem_Lession_Plan_Lab_Manual_UEMJ-1.pdf",
+      "label": "UEM · Foundry practice"
+    }
+  },
+  "sem1_wp_2024_28_q1_s7": {
+    "text": "Which of the following is a method of filing used in fitting shops?",
+    "options": [
+      "Upward filing",
+      "Circular filing",
+      "Cross filing",
+      "Reverse filing"
+    ],
+    "index": 2,
+    "body": "In cross filing the file travels diagonally across the work. The direction can alternate to help identify high spots.",
+    "citation": {
+      "url": "https://www.bietdvg.edu/media/department/ME/data/learning-materials/WORKSHOP_AND_MACHINE_SHOP.pdf",
+      "label": "BIET · Fitting"
+    }
+  },
+  "sem1_wp_2024_28_q1_s8": {
+    "text": "What is the main purpose of using a scriber in the fitting process?",
+    "options": [
+      "To cut metal",
+      "To hold the job",
+      "To mark lines on metal surfaces",
+      "To measure thickness"
+    ],
+    "index": 2,
+    "body": "A scriber makes narrow layout marks on a metal surface. A rule or square guides it, but the scriber itself does not measure thickness.",
+    "citation": {
+      "url": "https://jru.edu.in/studentcorner/lab-manual/diploma/ME/DIPLOMA%20WORKSHOP%20PRACTICE%20I.pdf",
+      "label": "JRU · Sheet metal"
+    }
+  },
+  "sem1_wp_2024_28_q1_s9": {
+    "text": "Which of the following is a hot working process used in the smithy shop?",
+    "options": [
+      "Filing",
+      "Cold drawing",
+      "Drop forging",
+      "Thread cutting"
+    ],
+    "index": 2,
+    "body": "In hot drop forging heated stock is shaped by repeated die impacts above the recrystallization range. Filing removes material and cold drawing occurs below that range.",
+    "citation": {
+      "url": "https://www.cet.edu.in/noticefiles/257_Basic%20Manufacturing%20Processes-ilovepdf-compressed.pdf",
+      "label": "CET · Manufacturing"
+    }
+  },
+  "sem1_wp_2024_28_q1_s10": {
+    "text": "Which operation involves lengthening a workpiece by reducing its cross-section?",
+    "options": [
+      "Upsetting",
+      "Bending",
+      "Drawing",
+      "Swaging"
+    ],
+    "index": 2,
+    "body": "Drawing down increases length by reducing the cross-sectional area. Upsetting does the reverse.",
+    "citation": {
+      "url": "https://www.ajiet.edu.in/img/mech/21%20scheme/21ME32%20MCFJ-LAB%20MANUAL.pdf",
+      "label": "AJIET · Forging"
+    }
+  },
+  "sem1_wp_2024_28_q2_s1": {
+    "text": "Explain the process of scribing in sheet metal work and its importance.",
+    "body": "A scriber transfers a layout from a chosen datum to the sheet. A rule, square or template guides the fine lines for edges, holes and bends. Consistent reference lines keep features aligned and reduce accumulated measurement error.",
+    "citation": {
+      "url": "https://jru.edu.in/studentcorner/lab-manual/diploma/ME/DIPLOMA%20WORKSHOP%20PRACTICE%20I.pdf",
+      "label": "JRU · Sheet metal"
+    }
+  },
+  "sem1_bee_2024_31_q1_s1": {
+    "text": "Ohms law is applicable to",
+    "options": [
+      "Semiconductors",
+      "Vacuum tubes",
+      "Carbon resistors",
+      "None of these"
+    ],
+    "index": 2,
+    "body": "A conventional carbon resistor is approximately ohmic at constant temperature within its operating range. Voltage is proportional to current. Semiconductor junctions and vacuum tubes generally have nonlinear characteristics.",
+    "citation": {
+      "url": "https://openstax.org/books/university-physics-volume-2/pages/9-4-ohms-law",
+      "label": "9.4 Ohm's Law - University Physics Volume 2 | OpenStax"
+    }
+  },
+  "sem1_bee_2024_31_q1_s3": {
+    "text": "The time constant of RL circuit is?",
+    "options": [
+      "1/RL",
+      "R/L",
+      "RL",
+      "L/R"
+    ],
+    "index": 3,
+    "body": "For the natural RL response L di/dt+Ri=0, current decays as exp(−Rt/L). Comparing with exp(−t/τ) gives τ=L/R.",
+    "citation": {
+      "url": "https://openstax.org/books/university-physics-volume-2/pages/14-4-rl-circuits",
+      "label": "14.4 RL Circuits - University Physics Volume 2 | OpenStax"
+    }
+  },
+  "sem1_bee_2024_31_q1_s4": {
+    "text": "The superposition theorem is used when the circuit contains.",
+    "options": [
+      "A single voltage source",
+      "Passive elements only",
+      "A number of voltage sources",
+      "All the above"
+    ],
+    "index": 2,
+    "body": "Superposition is useful for a linear circuit with multiple independent sources. Evaluate one source at a time and sum the signed responses. It also works with current sources.",
+    "citation": {
+      "url": "https://www.allaboutcircuits.com/textbook/direct-current/chpt-10/superposition-theorem/",
+      "label": "Superposition Theorem | DC Network Analysis | Electronics Textbook"
+    }
+  },
+  "sem1_bee_2024_31_q1_s6": {
+    "text": "If 20, 30, and 50 ohms are connected in delta connection, then what are its equivalent values (in ohms) in star connection?",
+    "options": [
+      "6, 10, 10",
+      "6, 10, 15",
+      "15, 15, 10",
+      "6, 15, 15"
+    ],
+    "index": 1,
+    "body": "The sum of the three delta arms is 100 Ω. The star arms are 20×30/100=6 Ω, 20×50/100=10 Ω and 30×50/100=15 Ω.",
+    "citation": {
+      "url": "https://www.electronics-tutorials.ws/dccircuits/dcp_10.html",
+      "label": "Star and delta"
+    }
+  },
+  "sem1_bee_2024_31_q1_s7": {
+    "text": "In a balanced three-phase system, the phase difference between any two phases is:",
+    "options": [
+      "\\( 180^{\\circ} \\)",
+      "\\( 90^{\\circ} \\)",
+      "\\( 60^{\\circ} \\)",
+      "\\( 120^{\\circ} \\)"
+    ],
+    "index": 3,
+    "body": "Three balanced phases are spaced equally over one period. Dividing 360° by three gives 120°.",
+    "citation": {
+      "url": "https://www.allaboutcircuits.com/textbook/alternating-current/chpt-10/three-phase-power-systems/",
+      "label": "Three-phase Power Systems | Polyphase AC Circuits | Electronics Textbook"
+    }
+  },
+  "sem1_bee_2024_31_q1_s9": {
+    "text": "In a series RLC circuit, resonance occurs when:",
+    "options": [
+      "\\( X_{L}=X_{C} \\)",
+      "\\( X_{L}&gt;X_{C} \\)",
+      "\\( X_{L}=R \\)",
+      "\\( R=X_{C} \\)"
+    ],
+    "index": 0,
+    "body": "Series impedance is R+j(XL−XC). At resonance the imaginary part vanishes, so XL=XC.",
+    "citation": {
+      "url": "https://openstax.org/books/university-physics-volume-2/pages/15-5-resonance-in-an-ac-circuit",
+      "label": "15.5 Resonance in an AC Circuit - University Physics Volume 2 | OpenStax"
+    }
+  },
+  "sem1_bee_2024_31_q1_s10": {
+    "text": "Which tool is commonly used for desoldering?",
+    "options": [
+      "Multimeter",
+      "Breadboard",
+      "Soldering iron",
+      "Solder sucker"
+    ],
+    "index": 3,
+    "body": "A solder sucker is a desoldering pump. Its suction removes molten solder, whereas an iron primarily supplies heat.",
+    "citation": {
+      "label": "University of Virginia · Desoldering",
+      "url": "https://fpg.phys.virginia.edu/fpgweb/memos/soldering_instructions.pdf"
+    }
+  },
+  "sem1_bee_2024_31_q3_s1": {
+    "text": "State Norton's Theorem and draw the Norton's equivalent circuit.",
+    "body": "A linear two-terminal network can be replaced by an ideal current source IN in parallel with RN. Connect the load across the same terminals. IN is the short-circuit current and RN is the resistance seen looking back into the network with independent sources deactivated. Keep any dependent sources active and use a test source if necessary.",
+    "citation": {
+      "url": "https://www.allaboutcircuits.com/textbook/direct-current/chpt-10/nortons-theorem/",
+      "label": "What is Norton’s Theorem and the Norton Equivalent Circuit? | DC Network Analysis | Electronics Textbook"
+    }
+  },
+  "sem1_bee_2024_31_q3_s2": {
+    "text": "Discuss the difference between ideal and practical voltage and current source. Differentiate among real, reactive and apparent power.",
+    "body": "An ideal voltage source maintains fixed voltage and has zero series resistance. A practical one has a series resistance, giving V=Vs−IRs. An ideal current source maintains fixed current and has infinite parallel resistance. A practical one has finite parallel resistance, so some current bypasses the load. For sinusoidal AC, real power VI cos φ in W represents net energy transfer, reactive power VI sin φ in var represents alternating energy exchange, and apparent power VI in VA is their vector magnitude.",
+    "citation": {
+      "url": "https://www.electronics-tutorials.ws/accircuits/power-triangle.html",
+      "label": "Power Triangle and Power Factor in AC Circuits"
+    }
+  },
+  "sem1_bee_2024_31_q4_s2": {
+    "text": "A resistor R ohms and capacitor 5\\(\\mu\\)F are connected in series across a 200V dc supply. Calculate the value of R such that the voltage across the capacitor becomes 100V in 5 secs after the circuit is switched on.",
+    "body": "Assuming zero initial capacitor voltage, Vc=200[1−exp(−t/RC)]. At 5 s, Vc=100 V implies exp(−5/RC)=1/2. Thus R=5/(5×10⁻⁶ ln 2)≈1.443 MΩ.",
+    "citation": {
+      "label": "OpenStax · RC circuits",
+      "url": "https://openstax.org/books/university-physics-volume-2/pages/10-5-rc-circuits"
+    }
+  },
+  "sem1_bee_2024_31_q5_s1": {
+    "text": "A coil has resistance of 7ohm and inductance of 3.18mH connected to 230V, 50Hz supply. Calculate: (i) phase angle (ii) power factor (iii) power consumed (iv) voltage drop across R and L.",
+    "body": "XL=2π×50×0.00318≈0.999 Ω. Impedance is 7+j0.999 Ω with magnitude 7.071 Ω. Current is 230/7.071≈32.53 A. It lags by arctan(0.999/7)=8.12°, giving power factor 0.990 lagging. P=I²R≈7.406 kW. VR=IR≈227.69 V and VL=IXL≈32.50 V. These drops add in quadrature.",
+    "citation": {
+      "url": "https://openstax.org/books/university-physics-volume-2/pages/15-3-rlc-series-circuits-with-ac",
+      "label": "15.3 RLC Series Circuits with AC - University Physics Volume 2 | OpenStax"
+    }
+  },
+  "sem1_bee_2024_31_q6_s1": {
+    "text": "What is power factor? Discuss its importance in electrical systems, causes of low power factor, and methods of improvement.",
+    "body": "Power factor P/|S| measures the fraction of apparent power converted into net real power. Magnetizing current in motors and transformers causes lagging current. At fixed power and voltage a lower factor increases current, losses and voltage drop. Capacitor banks or synchronous compensators can supply local reactive power. Harmonic distortion requires separate attention.",
+    "citation": {
+      "url": "https://www.electronics-tutorials.ws/accircuits/power-triangle.html",
+      "label": "Power Triangle and Power Factor in AC Circuits"
+    }
+  },
+  "sem1_bee_2022_86_q1_s4": {
+    "text": "If a circuit does not contain any source of energy or emf, it is known as",
+    "options": [
+      "Unilateral circuit",
+      "Bilateral Circuit",
+      "Passive network",
+      "Active network"
+    ],
+    "index": 2,
+    "body": "A network consisting of passive elements with no initial energy or active source cannot supply net energy to its surroundings.",
+    "citation": {
+      "label": "SRM · Circuit elements",
+      "url": "https://webstor.srmist.edu.in/web_assets/srm_mainsite/files/2018/15EE101-UNIT-I.pdf"
+    }
+  },
+  "sem1_bee_2022_86_q1_s5": {
+    "text": "Which of the following elements of electrical engineering cannot be analysed using Ohm's law?",
+    "options": [
+      "Resistor",
+      "Inductor",
+      "Capacitor",
+      "Transistor"
+    ],
+    "index": 3,
+    "body": "In sinusoidal steady-state linear circuit analysis a resistor, inductor and capacitor each obey V=ZI with the appropriate impedance. A transistor is a nonlinear controlled device and cannot generally be represented by a single fixed impedance. The ordinary DC form V=IR alone is narrower than this interpretation.",
+    "citation": {
+      "url": "https://openstax.org/books/university-physics-volume-2/pages/9-4-ohms-law",
+      "label": "9.4 Ohm's Law - University Physics Volume 2 | OpenStax"
+    }
+  },
+  "sem1_bee_2022_86_q1_s6": {
+    "text": "How many cycles will an AC signal make in 2 seconds if its frequency is 100 Hz?",
+    "options": [
+      "50",
+      "100",
+      "150",
+      "200"
+    ],
+    "index": 3,
+    "body": "Frequency measures cycles per second. In 2 seconds at 100 cycles/s the signal completes 200 cycles.",
+    "citation": {
+      "url": "https://openstax.org/books/university-physics-volume-2/pages/15-1-ac-sources",
+      "label": "15.1 AC Sources - University Physics Volume 2 | OpenStax"
+    }
+  },
+  "sem1_bee_2022_86_q1_s7": {
+    "text": "For domestic wiring purpose, how are circuits connected?",
+    "options": [
+      "Straight",
+      "Series",
+      "Parallel",
+      "Serial"
+    ],
+    "index": 2,
+    "body": "Parallel branches receive the same supply voltage and can operate independently. In a series arrangement one open appliance would interrupt the entire circuit.",
+    "citation": {
+      "url": "https://openstax.org/books/university-physics-volume-2/pages/10-2-resistors-in-series-and-parallel",
+      "label": "10.2 Resistors in Series and Parallel - University Physics Volume 2 | OpenStax"
+    }
+  },
+  "sem1_bee_2022_86_q1_s8": {
+    "text": "Pure inductive circuit",
+    "options": [
+      "Consumes some power on average",
+      "Does not take power at all from a line",
+      "Takes power from the line during some part of the cycle and then returns back to it during other part of the cycle",
+      "None of the above"
+    ],
+    "index": 2,
+    "body": "In an ideal inductor current lags by 90°. Instantaneous power changes sign as the magnetic field stores and returns energy. Its average over a full cycle is zero.",
+    "citation": {
+      "url": "https://openstax.org/books/university-physics-volume-2/pages/15-2-simple-ac-circuits",
+      "label": "15.2 Simple AC Circuits - University Physics Volume 2 | OpenStax"
+    }
+  },
+  "sem1_bee_2022_86_q1_s9": {
+    "text": "The time constant for an RL circuit is",
+    "options": [
+      "RC",
+      "L/R",
+      "LR",
+      "R/L"
+    ],
+    "index": 1,
+    "body": "The natural current response contains exp(−Rt/L). The time constant is the reciprocal of the decay rate R/L, namely L/R.",
+    "citation": {
+      "url": "https://openstax.org/books/university-physics-volume-2/pages/14-4-rl-circuits",
+      "label": "14.4 RL Circuits - University Physics Volume 2 | OpenStax"
+    }
+  },
+  "sem1_bee_2022_86_q1_s10": {
+    "text": "Which of the elements in the following is not bilateral?",
+    "options": [
+      "Resistor",
+      "Inductor",
+      "Capacitor",
+      "Transistor"
+    ],
+    "index": 3,
+    "body": "A conventional transistor has directional terminal behavior. Ideal linear resistors, capacitors and inductors are bilateral.",
+    "citation": {
+      "label": "SRM · Circuit elements",
+      "url": "https://webstor.srmist.edu.in/web_assets/srm_mainsite/files/2018/15EE101-UNIT-I.pdf"
+    }
+  },
+  "sem1_bee_2021_89_q1_s1": {
+    "text": "Lamps in street lighting are all connected in",
+    "options": [
+      "series",
+      "parallel",
+      "series-parallel",
+      "end-end"
+    ],
+    "index": 1,
+    "body": "In ordinary parallel street-light circuits each lamp receives the rated line voltage and an open lamp does not disconnect the other branches. Special historical series systems are an exception.",
+    "citation": {
+      "url": "https://openstax.org/books/university-physics-volume-2/pages/10-2-resistors-in-series-and-parallel",
+      "label": "10.2 Resistors in Series and Parallel - University Physics Volume 2 | OpenStax"
+    }
+  },
+  "sem1_bee_2021_89_q1_s2": {
+    "text": "The rotor slots in a 3-phase induction motor are kept inclined. This phenomenon is known as",
+    "options": [
+      "skewing",
+      "crawling",
+      "cogging",
+      "hardening"
+    ],
+    "index": 0,
+    "body": "Skewing means inclining rotor slots relative to the shaft axis. It reduces alignment of rotor and stator teeth and helps suppress magnetic locking.",
+    "citation": {
+      "label": "Design of electrical apparatus",
+      "url": "https://prathyusha.edu.in/wp-content/uploads/2023/04/DEM-21.pdf"
+    }
+  },
+  "sem1_bee_2021_89_q1_s3": {
+    "text": "An alternator with higher value of SCR has",
+    "options": [
+      "poor voltage regulation and lower stability limit",
+      "better voltage regulation and higher stability limit",
+      "poor voltage regulation and higher stability limit",
+      "better voltage regulation and lower stability limit"
+    ],
+    "index": 1,
+    "body": "A larger short-circuit ratio corresponds approximately to lower per-unit synchronous reactance. That reduces the reactive voltage drop and raises the theoretical maximum power transfer for fixed terminal and internal voltages.",
+    "citation": {
+      "label": "VSB · Short-circuit ratio",
+      "url": "https://vsbcetc.edu.in/wp-content/uploads/2023/06/EEE-III-YEAR.pdf"
+    }
+  },
+  "sem1_bee_2021_89_q1_s4": {
+    "text": "If the flux of a DC motor approaches zero, its speed will",
+    "options": [
+      "approach infinity",
+      "approach zero",
+      "remain unchanged",
+      "between zero and infinity"
+    ],
+    "index": 0,
+    "body": "The ideal steady-state relation is N proportional to (V−IaRa)/Φ. With finite back EMF the model diverges as flux tends to zero. Real machines are limited by losses and mechanical constraints. Field loss can cause dangerous overspeed.",
+    "citation": {
+      "label": "Methodist College · DC shunt motors",
+      "url": "https://www.methodist.edu.in/web/uploads/labmanual/583534%20Electrical%20Machines-I%20Lab%20Manual%202021-22.pdf"
+    }
+  },
+  "sem1_bee_2021_89_q1_s5": {
+    "text": "The core flux of a practical transformer with a resistive load",
+    "options": [
+      "is strictly constant with load changes",
+      "increases linearly with load",
+      "increases as the square root of the load",
+      "decreases with increase in load"
+    ],
+    "index": 3,
+    "body": "With a fixed supply and a resistive load, rising current increases the primary winding drop. The induced primary EMF and core flux therefore fall slightly. Treating flux as exactly constant is an idealization.",
+    "citation": {
+      "label": "Prathyusha Engineering College · Transformer on load",
+      "url": "https://prathyusha.edu.in/wp-content/uploads/2023/04/em1-1.pdf"
+    }
+  },
+  "sem1_bee_2021_89_q1_s7": {
+    "text": "Higher the Q of a series circuit, narrower its",
+    "options": [
+      "pass band",
+      "resonance curve",
+      "bandwidth",
+      "All of the above"
+    ],
+    "index": 3,
+    "body": "For fixed resonant frequency, bandwidth equals f₀/Q. Higher Q therefore narrows the passband and sharpens the resonance curve. The options describe the same selectivity effect.",
+    "citation": {
+      "url": "https://www.electronics-tutorials.ws/accircuits/series-resonance.html",
+      "label": "Series Resonance in a Series RLC Resonant Circuit"
+    }
+  },
+  "sem1_bee_2021_89_q1_s9": {
+    "text": "Which of the following statements is incorrect?",
+    "options": [
+      "Resistance is a passive element.",
+      "Inductor is a passive element.",
+      "Current source is a passive element.",
+      "Voltage source is an active element."
+    ],
+    "index": 2,
+    "body": "An independent current source can deliver energy, so classifying it as a passive element is incorrect. Ideal resistance and inductance are passive.",
+    "citation": {
+      "label": "SRM · Circuit elements",
+      "url": "https://webstor.srmist.edu.in/web_assets/srm_mainsite/files/2018/15EE101-UNIT-I.pdf"
+    }
+  },
+  "sem1_bee_2021_89_q1_s10": {
+    "text": "Which of the following is not bilateral element?",
+    "options": [
+      "Constant current source",
+      "Resistor",
+      "Inductor",
+      "Capacitor"
+    ],
+    "index": 0,
+    "body": "An independent constant current source imposes a signed current regardless of terminal voltage. Reversing the voltage does not reverse the imposed current. The ideal R, L and C relations are bilateral.",
+    "citation": {
+      "label": "SRM · Circuit elements",
+      "url": "https://webstor.srmist.edu.in/web_assets/srm_mainsite/files/2018/15EE101-UNIT-I.pdf"
+    }
+  },
+  "sem1_bee_2021_89_q2_s2": {
+    "text": "Explain the concept of superposition theorem applied to the electric circuit by taking a 3-element T-network and two batteries.",
+    "body": "Let two ideal sources V₁=12 V and V₂=6 V share a return. Each feeds a common junction through 3 Ω. Connect a third 3 Ω resistor from the junction to return. With V₂ shorted the two lower resistors are in parallel, so junction voltage is 12×1.5/4.5=4 V. With V₁ shorted it is 2 V. Adding gives 6 V and branch current 6/3=2 A in the third resistor.",
+    "citation": {
+      "url": "https://www.allaboutcircuits.com/textbook/direct-current/chpt-10/superposition-theorem/",
+      "label": "Superposition Theorem | DC Network Analysis | Electronics Textbook"
+    }
+  },
+  "sem1_bee_2021_89_q3_s1": {
+    "text": "An iron cored coil draws 2A at 0.5 p.f. lag against a 50 Hz, 100 V supply. Iron core being then removed, the voltage applied being 50 V, the current rises to 5A at 0.78 lag. Find the inductance of each case.",
+    "body": "In a series equivalent coil, Z=V/I and XL=Z√(1−pf²). With the core Z=50 Ω, XL=43.30 Ω and L=43.30/(2π×50)=0.1378 H. Without it Z=10 Ω, XL=6.258 Ω and L=0.01992 H. These are effective inductances at the stated operating points.",
+    "citation": {
+      "url": "https://openstax.org/books/university-physics-volume-2/pages/15-3-rlc-series-circuits-with-ac",
+      "label": "15.3 RLC Series Circuits with AC - University Physics Volume 2 | OpenStax"
+    }
+  },
+  "sem1_bee_2021_89_q3_s2": {
+    "text": "A resistance of \\(10\\,\\Omega\\), an inductance of 150 mH and a capacitor of \\(100\\,\\mu\\mathrm{F}\\) are connected across a 50 V, 50 Hz source. Find the branch currents and total current. Draw the phasor diagram.",
+    "body": "Taking the reference voltage as 50∠0° V and the three branches as parallel, IR=5 A, IL=−j50/(2π×50×0.15)=−j1.061 A and IC=j50×2π×50×0.0001=j1.571 A. Total current is 5+j0.510 A, or 5.026∠5.82° A leading. Draw IR rightward, IL downward and IC upward. The resultant lies slightly above IR.",
+    "citation": {
+      "url": "https://www.electronics-tutorials.ws/accircuits/power-triangle.html",
+      "label": "Power Triangle and Power Factor in AC Circuits"
+    }
+  },
+  "sem1_bee_2021_89_q3_s3": {
+    "text": "Discuss the effect of resistance of RLC series circuit on the frequency response curve.",
+    "body": "For a series circuit |I|=V/√[R²+(ωL−1/ωC)²]. With L and C fixed, resonance stays at 1/(2π√LC). Increasing R lowers peak current V/R, increases bandwidth R/(2πL) and decreases Q. The peak becomes lower and broader.",
+    "citation": {
+      "url": "https://www.electronics-tutorials.ws/accircuits/series-resonance.html",
+      "label": "Series Resonance in a Series RLC Resonant Circuit"
+    }
+  },
+  "sem1_bee_2021_89_q4_s1": {
+    "text": "An iron ring 8 cm mean diameter is made up of round iron diameter 1 cm and permeability of 900 has an air gap of 2 mm wide. It consists of winding with 400 turns carrying a current of 3.5 A. Determine— (i) MMF; (ii) total reluctance; (iii) the flux; (iv) flux density in ring.",
+    "body": "Treat 900 as relative permeability and neglect leakage and fringing. MMF=NI=400×3.5=1400 A-turns. A=π(0.005)²=7.854×10⁻⁵ m². Iron length is π×0.08−0.002=0.24933 m. Add the series reluctances to get ℜ=[0.24933/900+0.002]/(μ₀A)=2.307×10⁷ A-turns/Wb. Flux=1400/ℜ=60.68 μWb. Flux density is Φ/A≈0.773 T.",
+    "citation": {
+      "label": "MEC · Magnetic circuits",
+      "url": "https://www.mec.edu.in/mvlc/lecture_handouts/l_eee/lh_emf.pdf"
+    }
+  },
+  "sem1_bee_2021_89_q5_s1": {
+    "text": "The open-circuit and short-circuit tests on a 10 kVA, 125/250 V, 50 Hz single-phase transformer gave the following results: <br/>OC test : 125 V, 0.6 A, 50 W on LV side <br/>SC test : 15 V, 30 A, 100 W on HV side <br/>Calculate (i) copper loss on full load, (ii) full-load efficiency at 0.8 leading p.f., (iii) half-load efficiency at 0.8 leading p.f. and (iv) voltage regulation at full load, 0.9 leading p.f.",
+    "body": "Rated HV current is 10,000/250=40 A. The short-circuit reading was at 30 A, so full-load copper loss is 100(40/30)²=177.78 W. Core loss is approximately 50 W. Full-load efficiency at 0.8 power factor is 8000/(8000+50+177.78)=97.23%. At half load it is 4000/(4000+50+44.44)=97.69%. Referred to HV, R=100/30²=0.1111 Ω, Z=15/30=0.5 Ω and X=0.4875 Ω. Approximate regulation for 0.9 leading is 100×40(0.1111×0.9−0.4875√0.19)/250≈−1.80%.",
+    "citation": {
+      "label": "ATRI · Transformer tests",
+      "url": "https://www.atri.edu.in/images/pdf/departments/ET%20lab%20manual.pdf"
+    }
+  },
+  "sem1_bee_2021_89_q6_s1": {
+    "text": "Draw the speed-torque characteristics of DC shunt motors and series motors.",
+    "body": "Plot speed vertically and torque horizontally. For a shunt motor flux is nearly constant, so increasing torque increases armature drop and gives a gently descending speed curve. For an unsaturated series motor Φ is proportional to Ia, torque to Ia² and speed approximately to 1/√T minus a constant. Speed falls sharply at first and then more gradually as the field saturates. The series characteristic rises dangerously at very low load.",
+    "citation": {
+      "label": "Methodist College · DC shunt motors",
+      "url": "https://www.methodist.edu.in/web/uploads/labmanual/583534%20Electrical%20Machines-I%20Lab%20Manual%202021-22.pdf"
+    }
   }
 }
