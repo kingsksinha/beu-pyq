@@ -9415,5 +9415,274 @@
       "url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf",
       "label": "WG14 · C11 committee draft N1570"
     }
+  },
+  "sem1_itw_2024_53_q1_s1": {
+    "text": "What does RAM stand for?",
+    "options": [
+      "Read All Memory",
+      "Random Access Memory",
+      "Run Access Memory",
+      "Read And Modify"
+    ],
+    "index": 1,
+    "body": "RAM stands for Random Access Memory. The processor can access a location directly by address without reading all preceding locations.",
+    "citation": {
+      "label": "University of Illinois ECE 120 — Memory",
+      "url": "https://lumetta.ece.illinois.edu/120-F16/slide-copies/091-memory.pdf#page=3"
+    }
+  },
+  "sem1_itw_2024_53_q1_s2": {
+    "text": "Which of the following is NOT an operating system?",
+    "options": [
+      "Windows",
+      "Android",
+      "Linux",
+      "MS Word"
+    ],
+    "index": 3,
+    "body": "MS Word is an application for creating and editing documents. Windows, Android and Linux-based systems provide the operating environment in which applications run.",
+    "citation": {
+      "label": "Basic tasks in Word | Microsoft Support",
+      "url": "https://support.microsoft.com/en-us/word/basic-tasks-in-word"
+    }
+  },
+  "sem1_itw_2024_53_q1_s3": {
+    "text": "What is the shortcut key to copy selected text in MS Word?",
+    "options": [
+      "Ctrl + V",
+      "Ctrl + X",
+      "Ctrl + C",
+      "Ctrl + P"
+    ],
+    "index": 2,
+    "body": "In Word for Windows, Ctrl+C copies the selection to the clipboard and leaves the original in place. Ctrl+X cuts, Ctrl+V pastes and Ctrl+P opens printing options.",
+    "citation": {
+      "label": "Keyboard shortcuts in Word | Microsoft Support",
+      "url": "https://support.microsoft.com/en-us/accessibility/word/keyboard-shortcuts-in-word"
+    }
+  },
+  "sem1_itw_2024_53_q1_s4": {
+    "text": "Which view is used to run a PowerPoint presentation?",
+    "options": [
+      "Slide Sorter",
+      "Normal View",
+      "Slide Show",
+      "Outline View"
+    ],
+    "index": 2,
+    "body": "Slide Show displays the slides to the audience. Normal view is for editing, Slide Sorter for arranging slides and Outline View for working with their text.",
+    "citation": {
+      "label": "Present your slide show | Microsoft Support",
+      "url": "https://support.microsoft.com/en-us/powerpoint/present-your-slide-show"
+    }
+  },
+  "sem1_itw_2024_53_q1_s5": {
+    "text": "Which function is used to calculate the average in Excel?",
+    "options": [
+      "=TOTAL()",
+      "=AVG()",
+      "=SUM()",
+      "=AVERAGE()"
+    ],
+    "index": 3,
+    "body": "AVERAGE returns the arithmetic mean. For example, =AVERAGE(6,9,12) returns 9 because the sum is 27 and there are three numbers.",
+    "citation": {
+      "label": "AVERAGE function | Microsoft Support",
+      "url": "https://support.microsoft.com/en-us/excel/functions/average-function"
+    }
+  },
+  "sem1_itw_2024_53_q1_s6": {
+    "text": "What is the full form of URL?",
+    "options": [
+      "Uniform Read Line",
+      "User Resource Locator",
+      "Uniform Resource Locator",
+      "Uniform Retrieve Line"
+    ],
+    "index": 2,
+    "body": "URL means Uniform Resource Locator. In https://example.org/notes the scheme is https, the host is example.org and the path is /notes.",
+    "citation": {
+      "label": "URL - Glossary | MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Glossary/URL"
+    }
+  },
+  "sem1_itw_2024_53_q1_s7": {
+    "text": "Which of these file types is associated with PowerPoint?",
+    "options": [
+      ".doc",
+      ".pptx",
+      ".txt",
+      ".xlsx"
+    ],
+    "index": 1,
+    "body": "A standard modern PowerPoint presentation uses .pptx. The other extensions identify a Word document (.doc), plain text (.txt) and an Excel workbook (.xlsx).",
+    "citation": {
+      "label": "File formats that are supported in PowerPoint | Microsoft Support",
+      "url": "https://support.microsoft.com/en-us/powerpoint/file-formats-that-are-supported-in-powerpoint"
+    }
+  },
+  "sem1_itw_2024_53_q1_s8": {
+    "text": "What type of memory is RAM?",
+    "options": [
+      "Permanent",
+      "Notional",
+      "Read-only",
+      "Non-volatile"
+    ],
+    "body": "No listed option describes ordinary system RAM. It is volatile read/write memory. DRAM loses its contents when power is removed. Random access describes how locations are selected, so specialized non-volatile RAM also exists, but non-volatile is incorrect for typical main memory.",
+    "citation": {
+      "label": "University of Illinois ECE 120 — Memory",
+      "url": "https://lumetta.ece.illinois.edu/120-F16/slide-copies/091-memory.pdf#page=3"
+    }
+  },
+  "sem1_itw_2024_53_q1_s9": {
+    "text": "What is a spreadsheet made up of?",
+    "options": [
+      "Pages",
+      "Rows and Columns",
+      "Slides",
+      "Charts"
+    ],
+    "index": 1,
+    "body": "A worksheet is a grid of numbered rows and lettered columns. Charts are objects that can display data from the grid.",
+    "citation": {
+      "label": "Basic tasks in Excel | Microsoft Support",
+      "url": "https://support.microsoft.com/en-us/excel/basic-tasks-in-excel"
+    }
+  },
+  "sem1_itw_2024_53_q1_s10": {
+    "text": "What is the intersection of a row and column called?",
+    "options": [
+      "Box",
+      "Field",
+      "Cell",
+      "Section"
+    ],
+    "index": 3,
+    "body": "A cell is where a column and a row meet. For example, the cell in column C and row 5 has the address C5.",
+    "citation": {
+      "label": "Basic tasks in Excel | Microsoft Support",
+      "url": "https://support.microsoft.com/en-us/excel/basic-tasks-in-excel"
+    }
+  },
+  "sem1_itw_2024_53_q2_s1": {
+    "text": "What are input and output peripherals of a computer? Identify any four input and four output devices with examples?",
+    "body": "Input peripherals convert user actions or physical signals into data for the computer. A keyboard enters characters, a mouse selects objects, a microphone records speech and a scanner digitizes a printed page.\nOutput peripherals present processed data to the user. A monitor displays a document, a printer produces a paper copy, speakers play audio and a projector displays slides on a screen. A touchscreen performs both roles through its display and touch sensor.",
+    "citation": {
+      "label": "What is Computer Hardware? | IBM",
+      "url": "https://www.ibm.com/think/topics/hardware"
+    }
+  },
+  "sem1_itw_2024_53_q2_s2": {
+    "text": "Explain the functions of motherboard?",
+    "body": "The motherboard is the main circuit board. It holds the processor socket, memory slots and connectors for drives and expansion cards. Conductive tracks carry data and control signals between components. Voltage regulators supply the processor with suitable power. Firmware stored on the board initializes hardware during startup and begins the boot process. Ports such as USB connect external peripherals.",
+    "citation": {
+      "label": "What is Computer Hardware? | IBM",
+      "url": "https://www.ibm.com/think/topics/hardware"
+    }
+  },
+  "sem1_itw_2024_53_q3_s1": {
+    "text": "Explain the fundamental components of computer system?",
+    "body": "Input devices supply instructions and data. The CPU control unit directs instruction execution, the arithmetic logic unit performs calculations and comparisons, and registers hold immediate operands and results. RAM holds active programs and data. An SSD or hard disk retains files after shutdown. Buses connect these units and output devices present results.\nSystem software manages hardware and runs applications. For example, a spreadsheet reads scores from storage into RAM, uses the CPU to calculate a mean and displays the result on a monitor.",
+    "citation": {
+      "label": "What is Computer Hardware? | IBM",
+      "url": "https://www.ibm.com/think/topics/hardware"
+    }
+  },
+  "sem1_itw_2024_53_q3_s2": {
+    "text": "Write the function of the following Linux commands: ls, pwd, cd, mkdir, rm, cp, and mv.",
+    "body": "In a Linux shell, pwd prints the current directory path and ls lists its visible entries. mkdir notes creates a directory, and cd notes changes the shell's working directory to it.\nAssuming a file called draft.txt exists there, cp draft.txt copy.txt makes a separate copy. mv copy.txt final.txt renames that copy and can also move it to another directory. rm final.txt removes the named file, leaving draft.txt intact.",
+    "citation": {
+      "label": "Command-line cheat sheet - Ubuntu OS documentation",
+      "url": "https://ubuntu.com/os/docs/latest/reference/command-line/cli-cheatsheet/"
+    }
+  },
+  "sem1_itw_2024_53_q4_s1": {
+    "text": "What is meant by \"surfing the web\"? Explain any four types of web surfing and working of surfing in details.",
+    "body": "Web surfing means using a browser to explore web pages. Four common patterns are direct navigation by typing a known URL, searching by keywords and opening results, following hyperlinks between related pages, and returning to saved pages through bookmarks or history. These are examples of browsing habits, not a formal classification.\nFor a fresh HTTPS visit, the browser resolves the host name through DNS, connects to the server and establishes an encrypted connection. It requests the resource using HTTP. The server returns a response containing a status and usually page content. The browser parses HTML, fetches linked styles, scripts and images, and renders the page. Following a link starts another navigation. Cached resources may be reused.",
+    "citation": {
+      "label": "How the web works - Learn web development | MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Web_standards/How_the_web_works"
+    }
+  },
+  "sem1_itw_2024_53_q4_s2": {
+    "text": "What is antivirus software? Name and describe the types of antivirus programs available for protecting a computer.",
+    "body": "Antivirus software checks files and running programs for malware and can block execution, isolate suspicious files in quarantine or remove threats.\nSignature scanners compare content with known threat patterns. Heuristic scanners look for suspicious characteristics even without an exact match. Behavior monitors observe running programs for actions such as unexpected mass changes to files. Many products combine these methods. Real-time protection checks activity as it happens, while on-demand and scheduled scans examine selected files or drives at chosen times.",
+    "citation": {
+      "label": "Behavior monitoring in Microsoft Defender Antivirus - Microsoft Defender for Endpoint | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-gb/microsoft-365/security/defender-endpoint/behavior-monitor"
+    }
+  },
+  "sem1_itw_2024_53_q5_s1": {
+    "text": "Explain the features of MS Word in details?",
+    "body": "Word is a word processor for drafting, editing and publishing documents. Start from a template or blank page. Use cut, copy, paste and Find and Replace to revise text. Styles apply consistent fonts, heading levels and spacing. Page layout controls margins, orientation and columns. Tables organize values, pictures illustrate ideas and headers and footers carry page numbers or titles. Spelling suggestions help with proofreading. Comments and Track Changes allow review before saving the editable document as DOCX, exporting a PDF or printing.",
+    "citation": {
+      "label": "Basic tasks in Word | Microsoft Support",
+      "url": "https://support.microsoft.com/en-us/word/basic-tasks-in-word"
+    }
+  },
+  "sem1_itw_2024_53_q5_s2": {
+    "text": "Write down the steps to insert image and table in MS Word in details?",
+    "body": "Image: Open the document, place the cursor where the picture should go and choose Insert > Pictures > This Device. Select the file and choose Insert. Drag a corner to resize it proportionally. Choose Layout Options to keep it inline or wrap text around it.\nTable: Move to a new paragraph. Choose Insert > Table and highlight the required grid, for example three columns and four rows. Click to insert it. Type headings in the first row and use Tab to move between cells. Adjust widths, borders and shading, then save the document.",
+    "citation": {
+      "label": "Insert pictures | Microsoft Support",
+      "url": "https://support.microsoft.com/en-us/word/training/insert-pictures"
+    }
+  },
+  "sem1_itw_2024_53_q6_s1": {
+    "text": "Create a project certificate using Microsoft Word?",
+    "body": "In Word, open a blank document, set A4 paper and use Design > Page Borders to add a simple border. Center the institution name and a large bold title. Use the following sample body and replace the bracketed fields.\n[Institution name]\nCERTIFICATE OF PROJECT COMPLETION\nThis is to certify that [Student name], roll number [Roll number], of [Department] has completed the project titled “[Project title]” under the guidance of [Guide name] during the academic year [Year].\nPlace: [City]      Date: [Date]\nUse a two-column table with hidden borders for the signatures of the project guide and department head. Preview the page, save as DOCX and export a PDF.",
+    "citation": {
+      "label": "Basic tasks in Word | Microsoft Support",
+      "url": "https://support.microsoft.com/en-us/word/basic-tasks-in-word"
+    }
+  },
+  "sem1_itw_2024_53_q6_s2": {
+    "text": "How can MS Word be used to create Newsletter and Resume?",
+    "body": "Newsletter: Choose File > New and search for a newsletter template. Add a masthead, date and issue number. Organize articles under headings, use Layout > Columns for the article text and add pictures with captions. Check column breaks and export the finished issue as PDF.\nResume: Search for a resume template under File > New and choose Create. Replace placeholder content with your name, contact details, education, skills, projects and experience. List recent entries first within each section. Use concise bullet points showing results, proofread and save both an editable copy and a PDF.",
+    "citation": {
+      "label": "Use a template to create a resume in Word | Microsoft Support",
+      "url": "https://support.microsoft.com/en-us/word/use-a-template-to-create-a-resume"
+    }
+  },
+  "sem1_itw_2024_53_q7_s1": {
+    "text": "What is a Formula in Excel? Give a simple example of an Excel formula that performs a calculation.",
+    "body": "A formula is an expression that Excel evaluates to produce a value. It starts with = and can contain constants, operators, functions and cell references. Put a quantity of 4 in A2 and a unit price of 25 in B2. Type =A2*B2 in C2 and press Enter. The total is 100. Changing A2 to 5 updates the total to 125 under automatic calculation.",
+    "citation": {
+      "label": "Basic tasks in Excel | Microsoft Support",
+      "url": "https://support.microsoft.com/en-us/excel/basic-tasks-in-excel"
+    }
+  },
+  "sem1_itw_2024_53_q7_s2": {
+    "text": "Write the steps to create column chart and pie chart with example?",
+    "body": "Enter Subject and Hours in A1 and B1, then enter Maths 4, Physics 3 and English 1 in the next three rows. Select A1:B4.\nColumn chart: Choose Insert > Insert Column or Bar Chart > Clustered Column. Title it Study hours by subject. The horizontal axis lists subjects and the vertical axis measures hours. The three heights are 4, 3 and 1.\nPie chart: Select the same range again and choose Insert > Pie > 2-D Pie. Add data labels and select Percentage under Format Data Labels. Of the 8 total hours, Maths occupies 50%, Physics 37.5% and English 12.5%.",
+    "citation": {
+      "label": "Available chart types in Office | Microsoft Support",
+      "url": "https://support.microsoft.com/en-us/excel/available-chart-types-in-office"
+    }
+  },
+  "sem1_itw_2024_53_q8_s1": {
+    "text": "Describe two simple ways you can insert images into a PowerPoint slide.",
+    "body": "From a file: Select the slide, choose Insert > Pictures > This Device, browse to the photo and click Insert.\nFrom the web: Choose Insert > Pictures > Online Pictures in a supported version. Search for an image, check its usage rights, select it and choose Insert. Drag a corner handle to resize either image and position it on the slide.",
+    "citation": {
+      "label": "Insert a picture in PowerPoint | Microsoft Support",
+      "url": "https://support.microsoft.com/en-us/powerpoint/training/insert-a-picture-in-powerpoint"
+    }
+  },
+  "sem1_itw_2024_53_q8_s2": {
+    "text": "Write the steps to add Table and Photograph in Ms Power Point?",
+    "body": "Choose a blank slide and select Insert > Table. Select a grid such as three columns by four rows. Enter headings and data, apply a readable table style and adjust the column widths.\nClick outside the table. Choose Insert > Pictures > This Device, select the photograph and click Insert. Resize it using a corner handle and place it beside the table. Run Slide Show to check that the photo leaves all entries visible, then save as PPTX.",
+    "citation": {
+      "label": "Add a table to a slide | Microsoft Support",
+      "url": "https://support.microsoft.com/en-us/powerpoint/training/add-a-table-to-a-slide"
+    }
+  },
+  "sem1_itw_2024_53_q9_s1": {
+    "text": "(i) Web browser\n(ii) Pop-up blocker\n(iii) Mail merge in MS Word\n(iv) LaTeX vs. MS Word",
+    "body": "Two sample notes for the required choice of two topics follow.\n(i) Web browser\nA browser such as Firefox or Chrome is an application that retrieves and displays web resources. When a user enters a URL it requests the page, interprets HTML for structure and CSS for appearance, and runs JavaScript for interaction. Tabs allow several pages to remain open, bookmarks save useful addresses and history helps revisit pages. For example, a student can open a university results page and download a marksheet.\n(ii) Pop-up blocker\nThis browser feature limits extra windows or tabs that websites open automatically. It reduces interruptions from unsolicited advertisements. A browser may show an icon or notification when it blocks a window. A legitimate site might use a pop-up for a printable receipt. The user can allow that site through the browser's permissions and remove the exception later. The blocker may allow windows opened by a deliberate click and cannot prevent every overlay drawn inside the current page.",
+    "citation": {
+      "label": "Pop-up blocker settings, exceptions and troubleshooting | Firefox Help",
+      "url": "https://support.mozilla.org/en-US/kb/pop-blocker-settings-exceptions-troubleshooting"
+    }
   }
 }
