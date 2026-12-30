@@ -32319,5 +32319,2100 @@
       "url": "https://en.wikipedia.org/wiki/Track_ballast"
     },
     "index": 3
+  },
+  "sem2_hydraulic_2026_101404_q1_s1": {
+    "text": "A Parshall flume is primarily used for",
+    "options": [
+      "Measuring atmospheric pressure in hydraulic laboratories",
+      "Measuring the viscosity of water",
+      "Measuring discharge in open channels by relating flow depth to discharge",
+      "Determining the boundary-layer thickness over a flat plate"
+    ],
+    "body": "A Parshall flume is a calibrated open-channel flow-measuring structure that relates a single upstream depth measurement directly to discharge.",
+    "citation": {
+      "label": "Wikipedia — Parshall flume",
+      "url": "https://en.wikipedia.org/wiki/Parshall_flume"
+    },
+    "index": 2
+  },
+  "sem2_hydraulic_2026_101404_q1_s2": {
+    "text": "A hydraulic jump in a horizontal rectangular channel is associated with",
+    "options": [
+      "A transition from subcritical to supercritical flow with no energy loss",
+      "A constant-depth flow with zero turbulence",
+      "A transition from supercritical to subcritical flow accompanied by significant energy dissipation",
+      "A transition in which the specific energy always increases"
+    ],
+    "body": "A hydraulic jump transitions rapidly from supercritical flow (high velocity, shallow depth) to subcritical flow (lower velocity, greater depth) with significant turbulent energy dissipation.",
+    "citation": {
+      "label": "Wikipedia — Hydraulic jump",
+      "url": "https://en.wikipedia.org/wiki/Hydraulic_jump"
+    },
+    "index": 2
+  },
+  "sem2_hydraulic_2026_101404_q1_s3": {
+    "text": "A rectangular channel is 4 m wide and carries water at a depth of 1.5 m. The bed slope is 0.0009 and Manning's roughness coefficient is 0.015. Assuming uniform flow, calculate the discharge.",
+    "options": [
+      "82 m^(3)/s",
+      "10.82 m^(3)/s",
+      "15 m^(3)/s",
+      "12.45 m^(3)/s"
+    ],
+    "body": "Area \\(A = 4 \\times 1.5 = 6\\text{ m}^2\\), wetted perimeter \\(P = 4 + 2(1.5) = 7\\text{ m}\\), hydraulic radius \\(R = 6/7 = 0.857\\text{ m}\\). By Manning's formula, \\(Q = \\frac{1}{0.015}(6)(0.857)^{2/3}(0.0009)^{1/2} = 10.83\\text{ m}^3/\\text{s}\\) (closest option: 10.82 m³/s).",
+    "citation": {
+      "label": "Wikipedia — Manning formula",
+      "url": "https://en.wikipedia.org/wiki/Manning_formula"
+    },
+    "index": 1
+  },
+  "sem2_hydraulic_2026_101404_q1_s4": {
+    "text": "The depth of water in a rectangular channel is 1.2 m and its mean velocity is 3 m/s. Calculate the specific energy relative to the channel bed, neglecting energy losses and taking the kinetic-energy correction coefficient as 1.",
+    "options": [
+      "20 m",
+      "66 m",
+      "46 m",
+      "12 m"
+    ],
+    "body": "Ungraded due to missing decimal points in the extracted options (`20 m, 66 m, 46 m, 12 m`). Specific energy is \\(E = y + \\frac{V^2}{2g} = 1.2 + \\frac{3^2}{2(9.81)} = 1.2 + 0.459 = 1.66\\text{ m}\\).",
+    "citation": {
+      "label": "Wikipedia — Open-channel flow",
+      "url": "https://en.wikipedia.org/wiki/Open-channel_flow"
+    }
+  },
+  "sem2_hydraulic_2026_101404_q1_s5": {
+    "text": "The boundary layer develops due to",
+    "options": [
+      "Surface tension only",
+      "Atmospheric pressure only",
+      "Viscosity of the fluid",
+      "Gravitational force only"
+    ],
+    "body": "The boundary layer forms adjacent to solid boundaries because fluid viscosity enforces the no-slip condition at the wall.",
+    "citation": {
+      "label": "Wikipedia — Boundary layer",
+      "url": "https://en.wikipedia.org/wiki/Boundary_layer"
+    },
+    "index": 2
+  },
+  "sem2_hydraulic_2026_101404_q1_s6": {
+    "text": "In an open channel, the water surface is exposed to",
+    "options": [
+      "Vacuum",
+      "Absolute zero pressure",
+      "Atmospheric pressure",
+      "Only hydrostatic pressure from the bed"
+    ],
+    "body": "By definition, open-channel flow has a free water surface exposed to atmospheric pressure.",
+    "citation": {
+      "label": "Wikipedia — Open-channel flow",
+      "url": "https://en.wikipedia.org/wiki/Open-channel_flow"
+    },
+    "index": 2
+  },
+  "sem2_hydraulic_2026_101404_q1_s7": {
+    "text": "In uniform open-channel flow, the flow depth",
+    "options": [
+      "Remains constant along the channel",
+      "Always increases downstream",
+      "Always decreases downstream",
+      "Becomes zero downstream"
+    ],
+    "body": "In uniform open-channel flow, depth, cross-sectional area, and mean velocity remain constant along the length of the channel.",
+    "citation": {
+      "label": "Wikipedia — Open-channel flow",
+      "url": "https://en.wikipedia.org/wiki/Open-channel_flow"
+    },
+    "index": 0
+  },
+  "sem2_hydraulic_2026_101404_q1_s8": {
+    "text": "Critical flow in an open channel corresponds to a Froude number equal to",
+    "options": [
+      "Zero",
+      "One",
+      "Less than zero",
+      "Two"
+    ],
+    "body": "Critical flow in an open channel occurs at a Froude number \\(Fr = 1\\).",
+    "citation": {
+      "label": "Wikipedia — Froude number",
+      "url": "https://en.wikipedia.org/wiki/Froude_number"
+    },
+    "index": 1
+  },
+  "sem2_hydraulic_2026_101404_q1_s9": {
+    "text": "Hydroinformatics mainly involves the application of information technology to",
+    "options": [
+      "Building material testing",
+      "Highway geometric design only",
+      "Water-resources engineering and management",
+      "Structural steel fabrication"
+    ],
+    "body": "Hydroinformatics applies computational tools, data systems, and information technology to water-resources engineering and management.",
+    "citation": {
+      "label": "Wikipedia — Hydroinformatics",
+      "url": "https://en.wikipedia.org/wiki/Hydroinformatics"
+    },
+    "index": 2
+  },
+  "sem2_hydraulic_2026_101404_q1_s10": {
+    "text": "In Computational Fluid Dynamics, grid generation is used to",
+    "options": [
+      "Divide the flow domain into computational cells",
+      "Measure the channel width directly",
+      "Increase the viscosity of water",
+      "Eliminate the governing equations"
+    ],
+    "body": "In CFD, grid (mesh) generation discretizes the continuous flow domain into small finite computational cells or elements.",
+    "citation": {
+      "label": "Wikipedia — Computational fluid dynamics",
+      "url": "https://en.wikipedia.org/wiki/Computational_fluid_dynamics"
+    },
+    "index": 0
+  },
+  "sem3_hydraulic_2020_77_q1_s1": {
+    "text": "In a hydraulic jump, occurring in a horizontal rectangular channel, the sequent depths are 0.25 m and 1.25 m. The energy loss in this jump is",
+    "options": [
+      "0.8 m",
+      "0.5 m",
+      "1.25 m",
+      "1.50 m"
+    ],
+    "body": "Head loss in a horizontal rectangular hydraulic jump is \\(h_L = \\frac{(y_2 - y_1)^3}{4 y_1 y_2} = \\frac{(1.25 - 0.25)^3}{4(0.25)(1.25)} = \\frac{1}{1.25} = 0.8\\text{ m}\\).",
+    "citation": {
+      "label": "Wikipedia — Hydraulic jump",
+      "url": "https://en.wikipedia.org/wiki/Hydraulic_jump"
+    },
+    "index": 0
+  },
+  "sem3_hydraulic_2020_77_q1_s2": {
+    "text": "If the alternate depths for certain flow in a rectangular channel are 0.5 m and 3.0 m respectively, the critical depth for this channel is",
+    "options": [
+      "1.087 m",
+      "1.333 m",
+      "1.500 m",
+      "3.500 m"
+    ],
+    "body": "For alternate depths \\(y_1, y_2\\) in a rectangular channel, \\(y_c^3 = \\frac{2 y_1^2 y_2^2}{y_1 + y_2} = \\frac{2(0.5)^2(3.0)^2}{0.5 + 3.0} = \\frac{4.5}{3.5} = 1.2857 \\implies y_c = 1.087\\text{ m}\\).",
+    "citation": {
+      "label": "Wikipedia — Open-channel flow",
+      "url": "https://en.wikipedia.org/wiki/Open-channel_flow"
+    },
+    "index": 0
+  },
+  "sem3_hydraulic_2020_77_q1_s3": {
+    "text": "A streamline is a line",
+    "options": [
+      "which is normal to the velocity vector at every point",
+      "which represents lines of constant velocity potential",
+      "which is normal to the lines of constant stream function",
+      "which is tangential to the velocity vector everywhere at a given instant"
+    ],
+    "body": "A streamline is everywhere tangent to the instantaneous velocity vector.",
+    "citation": {
+      "label": "Wikipedia — Streamlines, streaklines, and pathlines",
+      "url": "https://en.wikipedia.org/wiki/Streamlines,_streaklines,_and_pathlines"
+    },
+    "index": 3
+  },
+  "sem3_hydraulic_2020_77_q1_s4": {
+    "text": "In a pipeline, the hydraulic grade line is above the pipe center line in the longitudinal section at point A and below the pipe center line at another point B. From this it can be inferred that",
+    "options": [
+      "vacuum pressures prevail at B",
+      "vacuum pressures prevail at A",
+      "the flow is from A to B",
+      "the flow is from B to A"
+    ],
+    "body": "The vertical distance between the hydraulic grade line (HGL) and the pipe centerline equals the gauge pressure head \\(p/\\gamma\\); where HGL lies below the pipe centerline at B, gauge pressure is negative (vacuum).",
+    "citation": {
+      "label": "Wikipedia — Bernoulli's principle",
+      "url": "https://en.wikipedia.org/wiki/Bernoulli%27s_principle"
+    },
+    "index": 0
+  },
+  "sem3_hydraulic_2020_77_q1_s5": {
+    "text": "In a horizontal rectangular channel, a hydraulic jump with a sequent depth ratio of 5.0 is formed. This jump can be classified as",
+    "options": [
+      "weak jump",
+      "oscillating jump",
+      "strong jump",
+      "steady jump"
+    ],
+    "body": "With \\(y_2/y_1 = 5.0\\), the Bélanger equation gives \\(Fr_1 = \\sqrt{\\frac{1}{8}[(2\\times 5 + 1)^2 - 1]} = \\sqrt{15} \\approx 3.87\\). Since \\(2.5 < Fr_1 < 4.5\\), it is classified as an oscillating jump.",
+    "citation": {
+      "label": "Wikipedia — Hydraulic jump",
+      "url": "https://en.wikipedia.org/wiki/Hydraulic_jump"
+    },
+    "index": 1
+  },
+  "sem3_hydraulic_2020_77_q1_s6": {
+    "text": "The term alternate depths in open-channel flow is used to designate the depths",
+    "options": [
+      "at the beginning and end of a hydraulic jump",
+      "having the same kinetic energy for a given discharge",
+      "having the same specific energy for a given discharge",
+      "at the beginning and end of a gradually varied flow profile"
+    ],
+    "body": "Alternate depths are the two distinct flow depths (one subcritical, one supercritical) that share the same specific energy for a given discharge.",
+    "citation": {
+      "label": "Wikipedia — Open-channel flow",
+      "url": "https://en.wikipedia.org/wiki/Open-channel_flow"
+    },
+    "index": 2
+  },
+  "sem3_hydraulic_2020_77_q1_s7": {
+    "text": "An 8 cm diameter pipe is to carry water at a Reynolds number of \\( 10^5 \\). The entrance length required for the establishment of turbulent flow is about",
+    "options": [
+      "4.0 m",
+      "560 cm",
+      "10.0 m",
+      "8.7 m"
+    ],
+    "body": "Using the standard hydraulic design rule \\(L_e \\approx 50 D\\) for fully developed turbulent pipe flow: \\(50 \\times 0.08\\text{ m} = 4.0\\text{ m}\\).",
+    "citation": {
+      "label": "Wikipedia — Entrance length (fluid dynamics)",
+      "url": "https://en.wikipedia.org/wiki/Entrance_length_(fluid_dynamics)"
+    },
+    "index": 0
+  },
+  "sem3_hydraulic_2020_77_q1_s8": {
+    "text": "The drag on a very small sphere falling in a highly viscous liquid varies",
+    "options": [
+      "inversely with the velocity",
+      "directly with the velocity",
+      "as the square root of the velocity",
+      "as the square of the velocity"
+    ],
+    "body": "By Stokes' law (creeping flow, \\(Re \\ll 1\\)), drag force on a small sphere is \\(F_D = 6\\pi\\mu r v\\), directly proportional to velocity.",
+    "citation": {
+      "label": "Wikipedia — Stokes' law",
+      "url": "https://en.wikipedia.org/wiki/Stokes%27_law"
+    },
+    "index": 1
+  },
+  "sem3_hydraulic_2020_77_q1_s9": {
+    "text": "Flow has Froude number less than one",
+    "options": [
+      "if normal depth is less than critical depth",
+      "if normal depth is more than critical depth",
+      "if normal depth is equal to critical depth",
+      "None of the above"
+    ],
+    "body": "Subcritical flow (\\(Fr < 1\\)) occurs when the normal depth exceeds the critical depth (\\(y_n > y_c\\)).",
+    "citation": {
+      "label": "Wikipedia — Froude number",
+      "url": "https://en.wikipedia.org/wiki/Froude_number"
+    },
+    "index": 1
+  },
+  "sem3_hydraulic_2020_77_q1_s10": {
+    "text": "Mach number is ratio of inertia forces to",
+    "options": [
+      "pressure forces",
+      "elastic forces",
+      "surface tension forces",
+      "gravity forces"
+    ],
+    "body": "The Mach number relates inertia forces to elastic (compressibility) forces in a fluid.",
+    "citation": {
+      "label": "Wikipedia — Mach number",
+      "url": "https://en.wikipedia.org/wiki/Mach_number"
+    },
+    "index": 1
+  },
+  "sem3_hydraulic_2021_76_q1_s1": {
+    "text": "For hydrodynamically rough boundary, the friction coefficient",
+    "options": [
+      "is constant",
+      "varies inversely with Reynolds number",
+      "is function of Reynolds number and relative roughness",
+      "is dependent on relative roughness only"
+    ],
+    "body": "In fully rough turbulent flow (large Reynolds number), the Darcy friction factor becomes independent of \\(Re\\) and depends only on the relative roughness \\(\\varepsilon/D\\).",
+    "citation": {
+      "label": "Wikipedia — Darcy friction factor formulae",
+      "url": "https://en.wikipedia.org/wiki/Darcy_friction_factor_formulae"
+    },
+    "index": 3
+  },
+  "sem3_hydraulic_2021_76_q1_s2": {
+    "text": "Boundary layer separation is caused by",
+    "options": [
+      "release of bubbles from the fluid when the pressure goes below the vapour pressure",
+      "an adverse pressure gradient",
+      "reduction of pressure gradient to zero",
+      "the boundary layer thickness reducing to zero value"
+    ],
+    "body": "Boundary layer separation is caused by an adverse (positive, \\(dp/dx > 0\\)) pressure gradient that decelerates near-wall fluid until flow reverses.",
+    "citation": {
+      "label": "Wikipedia — Flow separation",
+      "url": "https://en.wikipedia.org/wiki/Flow_separation"
+    },
+    "index": 1
+  },
+  "sem3_hydraulic_2021_76_q1_s3": {
+    "text": "Conveyance of a channel section is directly proportional to",
+    "options": [
+      "discharge",
+      "area of cross-section",
+      "bed-slope",
+      "Manning's coefficient"
+    ],
+    "body": "Conveyance \\(K = \\frac{1}{n} A R^{2/3}\\) is directly proportional to cross-sectional area \\(A\\) (and inversely proportional to Manning's \\(n\\)).",
+    "citation": {
+      "label": "Wikipedia — Manning formula",
+      "url": "https://en.wikipedia.org/wiki/Manning_formula"
+    },
+    "index": 1
+  },
+  "sem3_hydraulic_2021_76_q1_s4": {
+    "text": "Reynolds number may be defined as the ratio of",
+    "options": [
+      "viscous forces to inertial forces",
+      "elastic forces to pressure forces",
+      "inertial forces to viscous forces",
+      "gravity forces to inertial forces"
+    ],
+    "body": "Reynolds number is the dimensionless ratio of inertial forces to viscous forces.",
+    "citation": {
+      "label": "Wikipedia — Reynolds number",
+      "url": "https://en.wikipedia.org/wiki/Reynolds_number"
+    },
+    "index": 2
+  },
+  "sem3_hydraulic_2021_76_q1_s5": {
+    "text": "Hydraulic jump is expected when slope of a channel",
+    "options": [
+      "changes from mild to steep",
+      "changes from steep to steeper",
+      "changes from steep to mild",
+      "changes from mild to milder"
+    ],
+    "body": "A hydraulic jump forms when supercritical flow transitions to subcritical flow, typically when channel slope changes from steep to mild.",
+    "citation": {
+      "label": "Wikipedia — Hydraulic jump",
+      "url": "https://en.wikipedia.org/wiki/Hydraulic_jump"
+    },
+    "index": 2
+  },
+  "sem3_hydraulic_2021_76_q1_s6": {
+    "text": "Which of the following pairs is not correctly matched?",
+    "options": [
+      "Stability of floating body : Metacentre",
+      "Flownet : Streamline",
+      "Manning's equation : Channel flow",
+      "Froude number : Viscosity"
+    ],
+    "body": "Froude number compares inertia to gravity forces (not viscosity; viscosity corresponds to Reynolds number).",
+    "citation": {
+      "label": "Wikipedia — Froude number",
+      "url": "https://en.wikipedia.org/wiki/Froude_number"
+    },
+    "index": 3
+  },
+  "sem3_hydraulic_2021_76_q1_s7": {
+    "text": "The nominal distance of a boundary layer is defined as the distance from the wall to a point",
+    "options": [
+      "where the velocity is 99% less than the asymptotic limit",
+      "where the velocity ceases to be laminar",
+      "where the velocity is within 90% of the asymptotic limit",
+      "where the velocity is 99% of its asymptotic limit"
+    ],
+    "body": "By convention, the nominal boundary-layer thickness \\(\\delta\\) (or \\(\\delta_{99}\\)) is the wall-normal distance where local velocity reaches 99% of the free-stream velocity.",
+    "citation": {
+      "label": "Wikipedia — Boundary layer thickness",
+      "url": "https://en.wikipedia.org/wiki/Boundary_layer_thickness"
+    },
+    "index": 3
+  },
+  "sem3_hydraulic_2021_76_q1_s8": {
+    "text": "A rectangular channel has its width reduced from 60 m to 40 m at transition. If the depth of flow upstream of the contraction is 1.2 m, the change in the bottom elevation at the transition required to cause zero change in the water surface elevation is",
+    "options": [
+      "0.60 m drop",
+      "0.60 m rise",
+      "0.30 m drop",
+      "0.30 m rise"
+    ],
+    "body": "Ungraded because the problem omits the flow discharge (or upstream velocity/Froude number), which is required to solve the energy equation for the bed elevation change \\(\\Delta z\\).",
+    "citation": {
+      "label": "Wikipedia — Open-channel flow",
+      "url": "https://en.wikipedia.org/wiki/Open-channel_flow"
+    }
+  },
+  "sem3_hydraulic_2021_76_q1_s9": {
+    "text": "In a hydraulically efficient circular channel, the ratio of the hydraulic radius to the diameter of the channel is",
+    "options": [
+      "1.0",
+      "0.5",
+      "0.25",
+      "0.125"
+    ],
+    "body": "For maximum discharge efficiency in a circular section (half-full, \\(y = D/2\\)): \\(R = A/P = \\frac{\\pi D^2/8}{\\pi D/2} = \\frac{D}{4}\\), so \\(R/D = 0.25\\).",
+    "citation": {
+      "label": "Wikipedia — Hydraulic radius",
+      "url": "https://en.wikipedia.org/wiki/Hydraulic_radius"
+    },
+    "index": 2
+  },
+  "sem3_hydraulic_2021_76_q1_s10": {
+    "text": "Bernoulli equation is applicable between any two points",
+    "options": [
+      "in any rotational flow of an incompressible fluid",
+      "in any type of irrotational flow of a fluid",
+      "in steady rotational flow of an incompressible fluid",
+      "in steady irrotational flow of an incompressible fluid"
+    ],
+    "body": "Bernoulli's equation holds between any two points in the flow field (not just along a single streamline) for steady, incompressible, inviscid, irrotational flow.",
+    "citation": {
+      "label": "Wikipedia — Bernoulli's principle",
+      "url": "https://en.wikipedia.org/wiki/Bernoulli%27s_principle"
+    },
+    "index": 3
+  },
+  "sem3_hydraulic_2022_75_q1_s1": {
+    "text": "The boundary layer exists in which of the following:",
+    "options": [
+      "Flow of real fluids",
+      "Flow of ideal fluids",
+      "Flow over flat surfaces only",
+      "Pipe-flow only"
+    ],
+    "body": "Boundary layers exist in all flows of real (viscous) fluids adjacent to solid boundaries.",
+    "citation": {
+      "label": "Wikipedia — Boundary layer",
+      "url": "https://en.wikipedia.org/wiki/Boundary_layer"
+    },
+    "index": 0
+  },
+  "sem3_hydraulic_2022_75_q1_s2": {
+    "text": "The nominal distance of boundary layer is defined as the distance from the solid boundary to a point?",
+    "options": [
+      "Where the velocity is 99% less than the asymptotic line",
+      "Where the velocity ceases to be laminar",
+      "Where the velocity is within 99% of the asymptotic limit",
+      "Where the velocity is 99% of the asymptotic limit"
+    ],
+    "body": "The nominal boundary layer thickness \\(\\delta_{99}\\) is where velocity reaches 99% of the asymptotic free-stream velocity.",
+    "citation": {
+      "label": "Wikipedia — Boundary layer thickness",
+      "url": "https://en.wikipedia.org/wiki/Boundary_layer_thickness"
+    },
+    "index": 3
+  },
+  "sem3_hydraulic_2022_75_q1_s3": {
+    "text": "If the alternate depths for certain flow in a rectangular channel are 3.0m and 1.0m respectively. The critical depth for this channel is",
+    "options": [
+      "1.65 m",
+      "1.33 m",
+      "1.82 m",
+      "2.60 m"
+    ],
+    "body": "\\(y_c^3 = \\frac{2 y_1^2 y_2^2}{y_1 + y_2} = \\frac{2(3)^2(1)^2}{3 + 1} = \\frac{18}{4} = 4.5 \\implies y_c = 1.65\\text{ m}\\).",
+    "citation": {
+      "label": "Wikipedia — Open-channel flow",
+      "url": "https://en.wikipedia.org/wiki/Open-channel_flow"
+    },
+    "index": 0
+  },
+  "sem3_hydraulic_2022_75_q1_s4": {
+    "text": "The Manning's n for a straight concrete sewer is about",
+    "options": [
+      "0.025",
+      "0.014",
+      "0.30",
+      "0.14"
+    ],
+    "body": "For straight concrete pipe/sewer channels, typical Manning's roughness coefficient \\(n\\) is approximately 0.013–0.015 (closest: 0.014).",
+    "citation": {
+      "label": "Wikipedia — Manning formula",
+      "url": "https://en.wikipedia.org/wiki/Manning_formula"
+    },
+    "index": 1
+  },
+  "sem3_hydraulic_2022_75_q1_s5": {
+    "text": "The total number of possible types of GVF profiles are",
+    "options": [
+      "9",
+      "11",
+      "12",
+      "15"
+    ],
+    "body": "There are 12 standard gradually varied flow (GVF) surface profiles: M1–M3, S1–S3, C1 & C3, H2–H3, and A2–A3.",
+    "citation": {
+      "label": "Wikipedia — Open-channel flow",
+      "url": "https://en.wikipedia.org/wiki/Open-channel_flow"
+    },
+    "index": 2
+  },
+  "sem3_hydraulic_2022_75_q1_s6": {
+    "text": "The discharge in an open channel corresponding to critical depth is",
+    "options": [
+      "Zero",
+      "Maximum",
+      "Minimum",
+      "None of the above"
+    ],
+    "body": "For a given specific energy, discharge in an open channel is maximized at the critical depth.",
+    "citation": {
+      "label": "Wikipedia — Open-channel flow",
+      "url": "https://en.wikipedia.org/wiki/Open-channel_flow"
+    },
+    "index": 1
+  },
+  "sem3_hydraulic_2022_75_q1_s7": {
+    "text": "In a triangular channel, the value of \\( E_c/Y_c \\) is",
+    "options": [
+      "1.25",
+      "2.5",
+      "3.33",
+      "1.5"
+    ],
+    "body": "For a triangular channel at critical flow, \\(V_c^2/(2g) = y_c/4\\), so \\(E_c = y_c + y_c/4 = 1.25 y_c\\), giving \\(E_c/y_c = 1.25\\).",
+    "citation": {
+      "label": "Wikipedia — Open-channel flow",
+      "url": "https://en.wikipedia.org/wiki/Open-channel_flow"
+    },
+    "index": 0
+  },
+  "sem3_hydraulic_2022_75_q1_s8": {
+    "text": "The hydraulic grade line is",
+    "options": [
+      "always above the centre line of pipe",
+      "never above the energy grade line",
+      "always sloping downward in the direction of flow",
+      "All of the above"
+    ],
+    "body": "Since \\(\\text{EGL} = \\text{HGL} + \\frac{V^2}{2g}\\) and \\(\\frac{V^2}{2g} \\ge 0\\), the hydraulic grade line can never lie above the energy grade line.",
+    "citation": {
+      "label": "Wikipedia — Bernoulli's principle",
+      "url": "https://en.wikipedia.org/wiki/Bernoulli%27s_principle"
+    },
+    "index": 1
+  },
+  "sem3_hydraulic_2022_75_q1_s9": {
+    "text": "A hydraulic jump occurs in an open channel when",
+    "options": [
+      "The flow changes from subcritical to supercritical",
+      "The flow changes from supercritical to subcritical",
+      "The flow changes from uniform to non-uniform",
+      "The flow changes from non-uniform to uniform"
+    ],
+    "body": "A hydraulic jump occurs when supercritical flow transitions abruptly to subcritical flow.",
+    "citation": {
+      "label": "Wikipedia — Hydraulic jump",
+      "url": "https://en.wikipedia.org/wiki/Hydraulic_jump"
+    },
+    "index": 1
+  },
+  "sem3_hydraulic_2022_75_q1_s10": {
+    "text": "If the Froude number of a hydraulic jump is 5.50, it can be classified as",
+    "options": [
+      "an oscillating jump",
+      "a weak jump",
+      "a strong jump",
+      "a steady jump"
+    ],
+    "body": "According to USBR classification, a hydraulic jump with \\(4.5 < Fr_1 < 9.0\\) is a steady jump.",
+    "citation": {
+      "label": "Wikipedia — Hydraulic jump",
+      "url": "https://en.wikipedia.org/wiki/Hydraulic_jump"
+    },
+    "index": 3
+  },
+  "sem3_hydraulic_2023_74_q1_s1": {
+    "text": "Which of the following best describes hydraulic engineering?",
+    "options": [
+      "The study of water movement in natural water bodies like rivers and lakes",
+      "The application of fluid mechanics principles to solve problems involving the collection, storage, control, transport, regulation, and use of water",
+      "The engineering discipline that deals with the design and construction of different bridges.",
+      "The design and analysis of structures subjected to dynamic loads"
+    ],
+    "body": "Hydraulic engineering applies fluid mechanics principles to the collection, storage, control, transport, regulation, and utilization of water.",
+    "citation": {
+      "label": "Wikipedia — Hydraulic engineering",
+      "url": "https://en.wikipedia.org/wiki/Hydraulic_engineering"
+    },
+    "index": 1
+  },
+  "sem3_hydraulic_2023_74_q1_s2": {
+    "text": "Which of the following statements about boundary layer separation is correct?",
+    "options": [
+      "Boundary layer separation occurs when the pressure gradient is zero.",
+      "Boundary layer separation occurs when the pressure gradient is negative.",
+      "Boundary layer separation occurs when the pressure gradient is positive.",
+      "Boundary layer separation is independent of the pressure gradient."
+    ],
+    "body": "Boundary layer separation occurs under an adverse (positive, \\(dp/dx > 0\\)) pressure gradient.",
+    "citation": {
+      "label": "Wikipedia — Flow separation",
+      "url": "https://en.wikipedia.org/wiki/Flow_separation"
+    },
+    "index": 2
+  },
+  "sem3_hydraulic_2023_74_q1_s3": {
+    "text": "In a rectangular open channel, critical depth is achieved when",
+    "options": [
+      "The Froude number is greater than 1.",
+      "The Froude number is less than 1.",
+      "The Froude number is equal to 1.",
+      "The Reynolds number is 2000."
+    ],
+    "body": "Critical depth occurs when the Froude number equals 1.",
+    "citation": {
+      "label": "Wikipedia — Froude number",
+      "url": "https://en.wikipedia.org/wiki/Froude_number"
+    },
+    "index": 2
+  },
+  "sem3_hydraulic_2023_74_q1_s4": {
+    "text": "In an open channel flow, the specific energy E is defined as the sum of the depth of flow y and the velocity head \\( \\frac{V^2}{2g} \\). For a given discharge, the specific energy is minimum when:",
+    "options": [
+      "The flow is subcritical.",
+      "The flow is critical.",
+      "The flow is supercritical.",
+      "The flow is laminar."
+    ],
+    "body": "For a given discharge, specific energy \\(E = y + V^2/(2g)\\) reaches its minimum value at critical flow (\\(Fr = 1\\)).",
+    "citation": {
+      "label": "Wikipedia — Open-channel flow",
+      "url": "https://en.wikipedia.org/wiki/Open-channel_flow"
+    },
+    "index": 1
+  },
+  "sem3_hydraulic_2023_74_q1_s5": {
+    "text": "A rectangular open channel has a width of 3 meters and carries a discharge of 15 cubic meters per second. If the flow depth at a certain section is 2 meters, calculate the specific energy at that section.",
+    "options": [
+      "2.37 meters",
+      "4.21 meters",
+      "3.04 meters",
+      "5.19 meters"
+    ],
+    "body": "\\(V = Q/A = 15/(3\\times 2) = 2.5\\text{ m/s}\\). Exact specific energy: \\(E = 2 + \\frac{2.5^2}{2(9.81)} = 2.32\\text{ m}\\) (closest printed option: 2.37 m).",
+    "citation": {
+      "label": "Wikipedia — Open-channel flow",
+      "url": "https://en.wikipedia.org/wiki/Open-channel_flow"
+    },
+    "index": 0
+  },
+  "sem3_hydraulic_2023_74_q1_s6": {
+    "text": "When analyzing non-uniform flow using the standard step method, which of the following conditions must be met to ensure convergence and accuracy of the computed water surface profiles?",
+    "options": [
+      "The step size must be small enough to assume linear variation of hydraulic parameters.",
+      "The Froude number must be less than 1 at every computational step.",
+      "The flow must be uniform at the downstream boundary.",
+      "The flow depth must remain constant across each computational step."
+    ],
+    "body": "In the standard step method for GVF profiles, sufficiently small distance steps are needed so friction slope and hydraulic properties vary nearly linearly between sections.",
+    "citation": {
+      "label": "Wikipedia — Open-channel flow",
+      "url": "https://en.wikipedia.org/wiki/Open-channel_flow"
+    },
+    "index": 0
+  },
+  "sem3_hydraulic_2023_74_q1_s7": {
+    "text": "A rectangular open channel with a width of 4 meters carries a discharge of 20 cubic meters per second. If the depth of flow before the hydraulic jump (initial depth) is 0.5 meters, calculate the sequent depth (depth after the hydraulic jump). (Assume gravitational acceleration \\( g = 9.81 \\, m/s^2 \\))",
+    "options": [
+      "2.5 meters",
+      "3.5 meters",
+      "3.0 meters",
+      "4.0 meters"
+    ],
+    "body": "\\(V_1 = \\frac{20}{4\\times 0.5} = 10\\text{ m/s}\\), \\(Fr_1 = \\frac{10}{\\sqrt{9.81\\times 0.5}} = 4.515\\). By Bélanger's equation, \\(y_2 = \\frac{0.5}{2}(\\sqrt{1 + 8 Fr_1^2} - 1) = 2.95\\text{ m} \\approx 3.0\\text{ m}\\).",
+    "citation": {
+      "label": "Wikipedia — Hydraulic jump",
+      "url": "https://en.wikipedia.org/wiki/Hydraulic_jump"
+    },
+    "index": 2
+  },
+  "sem3_hydraulic_2023_74_q1_s8": {
+    "text": "Which of the following is a characteristic effect of a hydraulic jump occurring in an open channel flow?",
+    "options": [
+      "Decrease in water surface elevation and increase in flow velocity.",
+      "Increase in flow velocity and energy dissipation.",
+      "Increase in water surface elevation and decrease in flow velocity.",
+      "Decrease in water surface elevation and energy dissipation."
+    ],
+    "body": "A hydraulic jump increases water surface elevation (depth), decreases mean flow velocity, and dissipates significant mechanical energy.",
+    "citation": {
+      "label": "Wikipedia — Hydraulic jump",
+      "url": "https://en.wikipedia.org/wiki/Hydraulic_jump"
+    },
+    "index": 2
+  },
+  "sem3_hydraulic_2023_74_q1_s9": {
+    "text": "In a CFD simulation of an open channel flow with complex geometry, which turbulence model is most suitable for accurately capturing the effects of turbulence and flow separation around obstacles?",
+    "options": [
+      "Laminar Flow Model",
+      "Spalart-Allmaras Model",
+      "k-ε Model",
+      "Smagorinsky-Lily Model"
+    ],
+    "body": "The two-equation k–ε turbulence model is the most widely used general-purpose RANS model for simulating turbulent open-channel flows around complex geometries.",
+    "citation": {
+      "label": "Wikipedia — k-epsilon turbulence model",
+      "url": "https://en.wikipedia.org/wiki/K-epsilon_turbulence_model"
+    },
+    "index": 2
+  },
+  "sem3_hydraulic_2023_74_q1_s10": {
+    "text": "A rectangular channel has \\( H=20 \\, m \\), \\( n=0.020 \\) and \\( S_0=0.0004 \\). If the normal depth is 1.0 m, a depth of 0.8 m in a GVF in this channel is a part of",
+    "options": [
+      "M1",
+      "M2",
+      "M3",
+      "S1"
+    ],
+    "body": "For \\(B = 20\\text{ m}, n = 0.020, S_0 = 0.0004, y_n = 1.0\\text{ m}\\): \\(R = 20/22 = 0.909\\text{ m}\\), \\(Q = 18.77\\text{ m}^3/\\text{s}\\), so \\(y_c = (q^2/g)^{1/3} = 0.45\\text{ m}\\). Since \\(y_c (0.45) < y (0.8) < y_n (1.0)\\), the profile is M2.",
+    "citation": {
+      "label": "Wikipedia — Open-channel flow",
+      "url": "https://en.wikipedia.org/wiki/Open-channel_flow"
+    },
+    "index": 1
+  },
+  "sem3_hydraulic_2024_101504_q1_s1": {
+    "text": "The boundary layer is defined as the region where",
+    "options": [
+      "Pressure forces dominate",
+      "Inertial forces dominate",
+      "Viscous forces dominate",
+      "None of the above"
+    ],
+    "body": "Inside the boundary layer, viscous forces are significant and comparable in magnitude to inertial forces (dominating near the wall).",
+    "citation": {
+      "label": "Wikipedia — Boundary layer",
+      "url": "https://en.wikipedia.org/wiki/Boundary_layer"
+    },
+    "index": 2
+  },
+  "sem3_hydraulic_2024_101504_q1_s2": {
+    "text": "The displacement thickness represents",
+    "options": [
+      "Mass loss in boundary layer",
+      "Momentum loss in boundary layer",
+      "Velocity loss in boundary layer",
+      "Reduction in flow rate due to boundary layer"
+    ],
+    "body": "Displacement thickness \\(\\delta^*\\) is the distance by which the wall would have to be displaced to compensate for the reduction in volumetric flow rate caused by the boundary layer.",
+    "citation": {
+      "label": "Wikipedia — Displacement thickness",
+      "url": "https://en.wikipedia.org/wiki/Displacement_thickness"
+    },
+    "index": 3
+  },
+  "sem3_hydraulic_2024_101504_q1_s3": {
+    "text": "Which of the following is not a parameter of an open channel cross-section?",
+    "options": [
+      "Wetted perimeter",
+      "Pressure head",
+      "Hydraulic radius",
+      "Flow depth"
+    ],
+    "body": "Wetted perimeter, hydraulic radius, and flow depth are geometric parameters of an open-channel cross-section; pressure head is a pipe/energy parameter.",
+    "citation": {
+      "label": "Wikipedia — Open-channel flow",
+      "url": "https://en.wikipedia.org/wiki/Open-channel_flow"
+    },
+    "index": 1
+  },
+  "sem3_hydraulic_2024_101504_q1_s4": {
+    "text": "In open channel flow, critical flow occurs when the Froude number is",
+    "options": [
+      "Less than one (<1)",
+      "Equal to one (=1)",
+      "Greater than one (>1)",
+      "Zero"
+    ],
+    "body": "Critical flow corresponds to \\(Fr = 1\\).",
+    "citation": {
+      "label": "Wikipedia — Froude number",
+      "url": "https://en.wikipedia.org/wiki/Froude_number"
+    },
+    "index": 1
+  },
+  "sem3_hydraulic_2024_101504_q1_s5": {
+    "text": "Chezy's formula is used for",
+    "options": [
+      "Pressure flow",
+      "Uniform open channel flow",
+      "Uniform flow in pipes",
+      "Laminar pipe flow"
+    ],
+    "body": "Chézy's formula \\(V = C\\sqrt{RS}\\) is used to estimate mean velocity in uniform open-channel flow.",
+    "citation": {
+      "label": "Wikipedia — Chézy formula",
+      "url": "https://en.wikipedia.org/wiki/Ch%C3%A9zy_formula"
+    },
+    "index": 1
+  },
+  "sem3_hydraulic_2024_101504_q1_s6": {
+    "text": "The unit of Manning's roughness coefficient “n” is",
+    "options": [
+      "m/s",
+      "Dimensionless",
+      "s/m^(1/3)",
+      "m^(2)/s"
+    ],
+    "body": "From \\(V = \\frac{1}{n} R^{2/3} S^{1/2}\\), the SI units of Manning's \\(n\\) are \\(\\text{s}/\\text{m}^{1/3}\\) (i.e., \\(T L^{-1/3}\\)).",
+    "citation": {
+      "label": "Wikipedia — Manning formula",
+      "url": "https://en.wikipedia.org/wiki/Manning_formula"
+    },
+    "index": 2
+  },
+  "sem3_hydraulic_2024_101504_q1_s7": {
+    "text": "Which device is used to measure velocity in open channels?",
+    "options": [
+      "U-tube manometer",
+      "Hot-wire anemometer",
+      "Pitot tube",
+      "Piezometer"
+    ],
+    "body": "A Pitot tube measures local flow velocity in open channels and pipes by converting stagnation pressure head into velocity.",
+    "citation": {
+      "label": "Wikipedia — Pitot tube",
+      "url": "https://en.wikipedia.org/wiki/Pitot_tube"
+    },
+    "index": 2
+  },
+  "sem3_hydraulic_2024_101504_q1_s8": {
+    "text": "The efficiency of a hydraulic jump is defined by",
+    "options": [
+      "Energy gain",
+      "Energy loss",
+      "Momentum increase",
+      "Discharge ratio"
+    ],
+    "body": "Hydraulic jump efficiency (\\(\\eta = E_2/E_1\\)) directly reflects the fraction of specific energy retained—equivalently determined by the energy loss through the jump.",
+    "citation": {
+      "label": "Wikipedia — Hydraulic jump",
+      "url": "https://en.wikipedia.org/wiki/Hydraulic_jump"
+    },
+    "index": 1
+  },
+  "sem3_hydraulic_2024_101504_q1_s9": {
+    "text": "Manning's formula is empirical and used to calculate",
+    "options": [
+      "Discharge",
+      "Velocity head",
+      "Pressure",
+      "Kinetic energy"
+    ],
+    "body": "Manning's empirical formula is used to calculate velocity and volumetric discharge in open channels.",
+    "citation": {
+      "label": "Wikipedia — Manning formula",
+      "url": "https://en.wikipedia.org/wiki/Manning_formula"
+    },
+    "index": 0
+  },
+  "sem3_hydraulic_2024_101504_q1_s10": {
+    "text": "A positive surge causes",
+    "options": [
+      "Rise in water level",
+      "Pressure drop",
+      "Drop in water level",
+      "Reverse flow"
+    ],
+    "body": "A positive surge (moving bore) produces a sudden rise in water level as it propagates.",
+    "citation": {
+      "label": "Wikipedia — Open-channel flow",
+      "url": "https://en.wikipedia.org/wiki/Open-channel_flow"
+    },
+    "index": 0
+  },
+  "sem3_hydraulic_2025_101504_q1_s1": {
+    "text": "Boundary layer is formed due to",
+    "options": [
+      "Surface tension",
+      "Fluid viscosity",
+      "Gravity",
+      "Compressibility"
+    ],
+    "body": "Boundary layers form due to fluid viscosity and the no-slip condition at solid surfaces.",
+    "citation": {
+      "label": "Wikipedia — Boundary layer",
+      "url": "https://en.wikipedia.org/wiki/Boundary_layer"
+    },
+    "index": 1
+  },
+  "sem3_hydraulic_2025_101504_q1_s2": {
+    "text": "For subcritical flow, Froude number is",
+    "options": [
+      "Greater than 1",
+      "Equal to 1",
+      "Less than 1",
+      "Infinite"
+    ],
+    "body": "Subcritical (tranquil) open-channel flow occurs when \\(Fr < 1\\).",
+    "citation": {
+      "label": "Wikipedia — Froude number",
+      "url": "https://en.wikipedia.org/wiki/Froude_number"
+    },
+    "index": 2
+  },
+  "sem3_hydraulic_2025_101504_q1_s3": {
+    "text": "Maximum velocity in an open channel generally occurs",
+    "options": [
+      "At the bed",
+      "At the free surface",
+      "Slightly below the free surface",
+      "Near the side wall"
+    ],
+    "body": "In natural open channels, due to air drag at the free surface and secondary currents, maximum velocity typically occurs slightly below the free surface (around 0.05–0.25 of the depth).",
+    "citation": {
+      "label": "Wikipedia — Open-channel flow",
+      "url": "https://en.wikipedia.org/wiki/Open-channel_flow"
+    },
+    "index": 2
+  },
+  "sem3_hydraulic_2025_101504_q1_s4": {
+    "text": "In the case of flow over a flat plate the growth of boundary layer (δ/x)",
+    "options": [
+      "Decrease with increase of kinematic viscosity",
+      "Increases with increase of free stream velocity",
+      "Decreases with increase of free stream velocity",
+      "Increases with an increase in the kinematic viscosity in both laminar and turbulent boundary layers"
+    ],
+    "body": "For both laminar (\\(\\delta/x \\propto Re_x^{-1/2}\\)) and turbulent (\\(\\delta/x \\propto Re_x^{-1/5}\\)) boundary layers on a flat plate, \\(\\delta/x\\) decreases as free-stream velocity \\(U\\) increases.",
+    "citation": {
+      "label": "Wikipedia — Boundary layer thickness",
+      "url": "https://en.wikipedia.org/wiki/Boundary_layer_thickness"
+    },
+    "index": 2
+  },
+  "sem3_hydraulic_2025_101504_q1_s5": {
+    "text": "The rate of growth of boundary layer thickness with the longitudinal distance on a flat plate",
+    "options": [
+      "Is faster when boundary layer is laminar than when it is turbulent",
+      "A faster in a turbulent boundary layer where compared to that in a laminar boundary layer",
+      "Is same for both laminar and turbulent",
+      "None of the above"
+    ],
+    "body": "Because turbulent mixing transfers momentum much more effectively, a turbulent boundary layer grows faster (\\(\\delta \\propto x^{4/5}\\)) than a laminar boundary layer (\\(\\delta \\propto x^{1/2}\\)).",
+    "citation": {
+      "label": "Wikipedia — Boundary layer thickness",
+      "url": "https://en.wikipedia.org/wiki/Boundary_layer_thickness"
+    },
+    "index": 1
+  },
+  "sem3_hydraulic_2025_101504_q1_s6": {
+    "text": "A “wake” is a",
+    "options": [
+      "a disturbed region down stream of seperation",
+      "Region before stagnation point",
+      "Point of seperation",
+      "none"
+    ],
+    "body": "A wake is the disturbed, recirculating, lower-pressure region formed downstream of flow separation around a body.",
+    "citation": {
+      "label": "Wikipedia — Wake (physics)",
+      "url": "https://en.wikipedia.org/wiki/Wake_(physics)"
+    },
+    "index": 0
+  },
+  "sem3_hydraulic_2025_101504_q1_s7": {
+    "text": "In uniform flow, discharge along the channel length is",
+    "options": [
+      "Increasing",
+      "Decreasing",
+      "Constant",
+      "Zero"
+    ],
+    "body": "In uniform steady open-channel flow, discharge remains constant along the channel length.",
+    "citation": {
+      "label": "Wikipedia — Open-channel flow",
+      "url": "https://en.wikipedia.org/wiki/Open-channel_flow"
+    },
+    "index": 2
+  },
+  "sem3_hydraulic_2025_101504_q1_s8": {
+    "text": "Chezy's formula for velocity is",
+    "options": [
+      "V = RS",
+      "V = RS/C",
+      "V = C (RS)^(0.5)",
+      "V = (R/S)^(0.5)"
+    ],
+    "body": "Chézy's formula for mean velocity is \\(V = C\\sqrt{RS} = C(RS)^{0.5}\\).",
+    "citation": {
+      "label": "Wikipedia — Chézy formula",
+      "url": "https://en.wikipedia.org/wiki/Ch%C3%A9zy_formula"
+    },
+    "index": 2
+  },
+  "sem3_hydraulic_2025_101504_q1_s9": {
+    "text": "In Manning's equation, n represents",
+    "options": [
+      "Hydraulic radius",
+      "Roughness coefficient",
+      "Bed Slope",
+      "Velocity Coefficient"
+    ],
+    "body": "In Manning's equation, \\(n\\) is the empirical roughness coefficient characterizing channel boundary friction.",
+    "citation": {
+      "label": "Wikipedia — Manning formula",
+      "url": "https://en.wikipedia.org/wiki/Manning_formula"
+    },
+    "index": 1
+  },
+  "sem3_hydraulic_2025_101504_q1_s10": {
+    "text": "In pipe flow running full, the flow is mainly caused by",
+    "options": [
+      "Atmospheric pressure",
+      "Gravity only",
+      "Pressure difference",
+      "Surface tension"
+    ],
+    "body": "In a pipe running full (pressurized flow), fluid motion is driven primarily by the hydraulic pressure/piezometric head difference.",
+    "citation": {
+      "label": "Wikipedia — Pipe flow",
+      "url": "https://en.wikipedia.org/wiki/Pipe_flow"
+    },
+    "index": 2
+  },
+  "sem3_hydro_2019_82_q1_s1": {
+    "text": "Which of the following recording rain gauges does not produce the mass curve of precipitation as record?",
+    "options": [
+      "Symon's rain gauge",
+      "Tipping-bucket type gauge",
+      "Weighing-bucket type gauge",
+      "Natural siphon gauge"
+    ],
+    "body": "Among the recording rain gauges, the tipping-bucket gauge records discrete pulses per fixed increment (e.g., 0.25 mm) rather than directly drawing a continuous mass curve. (Symon's gauge is non-recording.)",
+    "citation": {
+      "label": "Wikipedia — Rain gauge",
+      "url": "https://en.wikipedia.org/wiki/Rain_gauge"
+    },
+    "index": 1
+  },
+  "sem3_hydro_2019_82_q1_s2": {
+    "text": "Depth-area-duration curve of precipitation is drawn as",
+    "options": [
+      "minimizing envelopes through the appropriate data point",
+      "maximizing envelopes through the appropriate data point",
+      "best-fit mean curves through the appropriate data point",
+      "best-fit straight lines through the appropriate data point"
+    ],
+    "body": "Depth-area-duration (DAD) curves are drawn as maximizing envelopes through the highest observed storm rainfall depths for given areas and durations.",
+    "citation": {
+      "label": "Wikipedia — Precipitation",
+      "url": "https://en.wikipedia.org/wiki/Precipitation"
+    },
+    "index": 1
+  },
+  "sem3_hydro_2019_82_q1_s3": {
+    "text": "An isohyet is a line joining point having",
+    "options": [
+      "equal evaporation line",
+      "equal barometric line",
+      "equal height above the MSL",
+      "equal rainfall depth in a given duration"
+    ],
+    "body": "An isohyet is a contour line connecting points that receive equal rainfall depth in a specified time period.",
+    "citation": {
+      "label": "Wikipedia — Isohyet",
+      "url": "https://en.wikipedia.org/wiki/Isohyet"
+    },
+    "index": 3
+  },
+  "sem3_hydro_2019_82_q1_s4": {
+    "text": "Main annual runoff of \\( 1 \\,\\, m^3/s \\) from a catchment of area \\( 31.54 \\,\\, km^2 \\) represents an effective rainfall of",
+    "options": [
+      "100 cm",
+      "1.0 cm",
+      "100 mm",
+      "3.17 cm"
+    ],
+    "body": "Annual runoff volume = \\(1 \\times 365 \\times 86400 = 3.1536\\times 10^7\\text{ m}^3\\). Dividing by area \\(31.54\\times 10^6\\text{ m}^2\\) gives \\(1.0\\text{ m} = 100\\text{ cm}\\) of effective rainfall.",
+    "citation": {
+      "label": "Wikipedia — Surface runoff",
+      "url": "https://en.wikipedia.org/wiki/Surface_runoff"
+    },
+    "index": 0
+  },
+  "sem3_hydro_2019_82_q1_s5": {
+    "text": "An area is classified as a drought-prone area if the probability P of occurrence of a drought is",
+    "options": [
+      "\\( 0.4 &lt; P \\le 1.0 \\)",
+      "\\( 0.2 &lt; P \\le 0.4 \\)",
+      "\\( 0.1 &lt; P \\le 0.2 \\)",
+      "\\( 0.0 &lt; P \\le 0.2 \\)"
+    ],
+    "body": "By the Indian Meteorological Department / standard hydrology classification, an area is drought-prone if drought probability satisfies \\(0.2 < P \\le 0.4\\) (and chronically drought-prone if \\(P > 0.4\\)).",
+    "citation": {
+      "label": "Wikipedia — Drought",
+      "url": "https://en.wikipedia.org/wiki/Drought"
+    },
+    "index": 1
+  },
+  "sem3_hydro_2019_82_q1_s6": {
+    "text": "The average pan coefficient for a standard US weather bureau class A pan is",
+    "options": [
+      "0.85",
+      "0.70",
+      "0.90",
+      "0.20"
+    ],
+    "body": "The average pan coefficient \\(C_p\\) for a US Weather Bureau Class A evaporation pan is approximately 0.70.",
+    "citation": {
+      "label": "Wikipedia — Pan evaporation",
+      "url": "https://en.wikipedia.org/wiki/Pan_evaporation"
+    },
+    "index": 1
+  },
+  "sem3_hydro_2019_82_q1_s7": {
+    "text": "The chemical that is found to be most suitable as water evaporation inhibitor is",
+    "options": [
+      "ethyl alcohol",
+      "methyl alcohol",
+      "cetyl alcohol",
+      "butyl alcohol"
+    ],
+    "body": "Cetyl alcohol (hexadecanol) forms a thin monomolecular film over water surfaces and is widely used as an evaporation inhibitor.",
+    "citation": {
+      "label": "Wikipedia — Cetyl alcohol",
+      "url": "https://en.wikipedia.org/wiki/Cetyl_alcohol"
+    },
+    "index": 2
+  },
+  "sem3_hydro_2019_82_q1_s8": {
+    "text": "A unit hydrograph has one unit of",
+    "options": [
+      "peak discharge",
+      "rainfall duration",
+      "direct runoff",
+      "the time base of direct runoff"
+    ],
+    "body": "A unit hydrograph corresponds to one unit depth (e.g., 1 cm or 1 mm) of direct runoff resulting from uniform excess rainfall over a specified duration.",
+    "citation": {
+      "label": "Wikipedia — Unit hydrograph",
+      "url": "https://en.wikipedia.org/wiki/Unit_hydrograph"
+    },
+    "index": 2
+  },
+  "sem3_hydro_2019_82_q1_s9": {
+    "text": "The surface joining the static water levels in several wells penetrating a confined aquifer represents",
+    "options": [
+      "water-table surface",
+      "capillary fringe",
+      "piezometric surface of the aquifer",
+      "cone of depression"
+    ],
+    "body": "The imaginary surface joining static water levels in wells penetrating a confined aquifer is the piezometric (potentiometric) surface.",
+    "citation": {
+      "label": "Wikipedia — Aquifer",
+      "url": "https://en.wikipedia.org/wiki/Aquifer"
+    },
+    "index": 2
+  },
+  "sem3_hydro_2019_82_q1_s10": {
+    "text": "The dimension of the coefficient of transmissibility T is",
+    "options": [
+      "\\( L^2/T \\)",
+      "\\( L^3T^2 \\)",
+      "\\( L/T^2 \\)",
+      "dimensionless"
+    ],
+    "body": "Transmissibility \\(T = K b\\) has dimensions \\((L/T) \\times L = L^2/T\\).",
+    "citation": {
+      "label": "Wikipedia — Aquifer",
+      "url": "https://en.wikipedia.org/wiki/Aquifer"
+    },
+    "index": 0
+  },
+  "sem3_hydro_2020_81_q1_s1": {
+    "text": "The area below a direct runoff graph is",
+    "options": [
+      "always greater than that below the corresponding rainfall histogram",
+      "always less than that below the corresponding rainfall histogram",
+      "always equal to that below the corresponding rainfall histogram",
+      "sometimes greater and sometimes less than that below the corresponding rainfall histogram"
+    ],
+    "body": "The volume under the direct runoff hydrograph equals the volume of excess rainfall (under the effective rainfall hyetograph/histogram).",
+    "citation": {
+      "label": "Wikipedia — Unit hydrograph",
+      "url": "https://en.wikipedia.org/wiki/Unit_hydrograph"
+    },
+    "index": 2
+  },
+  "sem3_hydro_2020_81_q1_s2": {
+    "text": "A confined aquifer is one in which",
+    "options": [
+      "water surface under the ground is at atmospheric pressure",
+      "water is confined under pressure less than the atmospheric pressure between impermeable strata",
+      "water is confined at atmospheric pressure between impermeable strata",
+      "water is confined under pressure greater than the atmospheric pressure between impermeable strata"
+    ],
+    "body": "A confined aquifer is bounded above and below by impermeable strata, holding groundwater under pressure greater than atmospheric pressure.",
+    "citation": {
+      "label": "Wikipedia — Aquifer",
+      "url": "https://en.wikipedia.org/wiki/Aquifer"
+    },
+    "index": 3
+  },
+  "sem3_hydro_2020_81_q1_s3": {
+    "text": "An unconfined aquifer is one in which",
+    "options": [
+      "water surface under the ground is at atmospheric pressure",
+      "water is under pressure greater than the atmospheric pressure between impervious strata",
+      "water is at pressure below the atmospheric pressure between impervious strata",
+      "water is either below or above the atmospheric pressure between impervious strata"
+    ],
+    "body": "In an unconfined (water-table) aquifer, the upper water surface (water table) is exposed to atmospheric pressure.",
+    "citation": {
+      "label": "Wikipedia — Aquifer",
+      "url": "https://en.wikipedia.org/wiki/Aquifer"
+    },
+    "index": 0
+  },
+  "sem3_hydro_2020_81_q1_s4": {
+    "text": "For a well penetrating an unconfined aquifer having permeability \\( k = 4 \\times 10^{-4} \\,\\, m/s \\), the radius of influence for a drawdown of 5 m is approximately",
+    "options": [
+      "100 m",
+      "200 m",
+      "300 m",
+      "400 m"
+    ],
+    "body": "Using Sichardt's empirical formula \\(R = 3000\\,s\\sqrt{k} = 3000(5)\\sqrt{4\\times 10^{-4}} = 15000 \\times 0.02 = 300\\text{ m}\\).",
+    "citation": {
+      "label": "Wikipedia — Aquifer",
+      "url": "https://en.wikipedia.org/wiki/Aquifer"
+    },
+    "index": 2
+  },
+  "sem3_hydro_2020_81_q1_s5": {
+    "text": "If it rains between 2 p.m. and 3 p.m. and the entire basin area just starts contributing water at 3 p.m. to the outlet, then time of concentration will be",
+    "options": [
+      "15 minutes",
+      "20 minutes",
+      "30 minutes",
+      "60 minutes"
+    ],
+    "body": "Time of concentration is the time taken for runoff from the most remote point in the basin to reach the outlet: from 2 p.m. to 3 p.m. is 60 minutes.",
+    "citation": {
+      "label": "Wikipedia — Time of concentration",
+      "url": "https://en.wikipedia.org/wiki/Time_of_concentration"
+    },
+    "index": 3
+  },
+  "sem3_hydro_2020_81_q1_s6": {
+    "text": "The area between the isohyets 45 cm and 55 cm is 100 square km and between 55 cm and 65 cm is 150 square km. The average depth of annual precipitation over the above basin of 250 square km will be",
+    "options": [
+      "50 cm",
+      "55 cm",
+      "56 cm",
+      "60 cm"
+    ],
+    "body": "Average precipitation = \\(\\frac{50(100) + 60(150)}{250} = \\frac{5000 + 9000}{250} = \\frac{14000}{250} = 56\\text{ cm}\\).",
+    "citation": {
+      "label": "Wikipedia — Isohyet",
+      "url": "https://en.wikipedia.org/wiki/Isohyet"
+    },
+    "index": 2
+  },
+  "sem3_hydro_2020_81_q1_s7": {
+    "text": "S-hydrograph is used to obtain unit hydrograph of",
+    "options": [
+      "shorter duration from longer duration",
+      "longer duration from shorter duration",
+      "Both (i) and (ii)",
+      "Not used for unit hydrograph"
+    ],
+    "body": "The S-hydrograph (S-curve) method can convert a unit hydrograph of a given duration to one of either shorter or longer duration.",
+    "citation": {
+      "label": "Wikipedia — Unit hydrograph",
+      "url": "https://en.wikipedia.org/wiki/Unit_hydrograph"
+    },
+    "index": 2
+  },
+  "sem3_hydro_2020_81_q1_s8": {
+    "text": "The runoff increases with",
+    "options": [
+      "increase in intensity of rain",
+      "increase in infiltration capacity",
+      "increase in permeability of soil",
+      "Does not depend on intensity of rain"
+    ],
+    "body": "Surface runoff increases as rainfall intensity increases (especially once intensity exceeds soil infiltration capacity).",
+    "citation": {
+      "label": "Wikipedia — Surface runoff",
+      "url": "https://en.wikipedia.org/wiki/Surface_runoff"
+    },
+    "index": 0
+  },
+  "sem3_hydro_2020_81_q1_s9": {
+    "text": "Infiltration rate is always",
+    "options": [
+      "more than the infiltration capacity",
+      "less than the infiltration capacity",
+      "equal to or less than the infiltration capacity",
+      "equal to or more than the infiltration capacity"
+    ],
+    "body": "The actual infiltration rate cannot exceed the soil's infiltration capacity; it is always less than or equal to infiltration capacity.",
+    "citation": {
+      "label": "Wikipedia — Infiltration (hydrology)",
+      "url": "https://en.wikipedia.org/wiki/Infiltration_(hydrology)"
+    },
+    "index": 2
+  },
+  "sem3_hydro_2020_81_q1_s10": {
+    "text": "A rain gauge should preferably be fixed",
+    "options": [
+      "near the building",
+      "under the tree",
+      "in an open space",
+      "in a closed space"
+    ],
+    "body": "A rain gauge should be installed in an open, level space away from buildings, trees, and obstructions that could intercept or deflect rain.",
+    "citation": {
+      "label": "Wikipedia — Rain gauge",
+      "url": "https://en.wikipedia.org/wiki/Rain_gauge"
+    },
+    "index": 2
+  },
+  "sem3_hydro_2021_80_q1_s1": {
+    "text": "An unconfined aquifer is one in which",
+    "options": [
+      "water surface under the ground is at atmospheric pressure",
+      "water is under pressure greater than the atmospheric pressure between impervious strata",
+      "water is at pressure below the atmospheric pressure between impervious strata",
+      "water is either below or above the atmospheric pressure between impervious strata"
+    ],
+    "body": "In an unconfined aquifer, the water table is at atmospheric pressure.",
+    "citation": {
+      "label": "Wikipedia — Aquifer",
+      "url": "https://en.wikipedia.org/wiki/Aquifer"
+    },
+    "index": 0
+  },
+  "sem3_hydro_2021_80_q1_s2": {
+    "text": "A unit hydrograph has one unit of",
+    "options": [
+      "direct runoff",
+      "rainfall duration",
+      "peak discharge",
+      "the time base of direct runoff"
+    ],
+    "body": "A unit hydrograph has one unit depth of direct runoff.",
+    "citation": {
+      "label": "Wikipedia — Unit hydrograph",
+      "url": "https://en.wikipedia.org/wiki/Unit_hydrograph"
+    },
+    "index": 0
+  },
+  "sem3_hydro_2021_80_q1_s3": {
+    "text": "The instrument to measure wind velocity is",
+    "options": [
+      "current meter",
+      "atmometer",
+      "aerometer",
+      "anemometer"
+    ],
+    "body": "An anemometer is the instrument used to measure wind velocity.",
+    "citation": {
+      "label": "Wikipedia — Anemometer",
+      "url": "https://en.wikipedia.org/wiki/Anemometer"
+    },
+    "index": 3
+  },
+  "sem3_hydro_2021_80_q1_s4": {
+    "text": "For a basin, in a given period \\( \\Delta t \\), there is no change in the groundwater and soil water status. If P = precipitation, R = total runoff, E = Evapotranspiration and \\( \\Delta S \\) = increase in the surface water storage basin, the hydrological water budget equation states",
+    "options": [
+      "\\( P = R - E \\pm \\Delta S \\)",
+      "\\( R = P + E - \\Delta S \\)",
+      "\\( P = R + E + \\Delta S \\)",
+      "None of the above"
+    ],
+    "body": "By mass conservation (water budget equation), inflow equals outflow plus change in storage: \\(P = R + E + \\Delta S\\).",
+    "citation": {
+      "label": "Wikipedia — Water balance",
+      "url": "https://en.wikipedia.org/wiki/Water_balance"
+    },
+    "index": 2
+  },
+  "sem3_hydro_2021_80_q1_s5": {
+    "text": "The instrument to measure humidity variation in atmosphere is",
+    "options": [
+      "barograph",
+      "thermograph",
+      "hygrograph",
+      "thermo-hygrograph"
+    ],
+    "body": "A hygrograph continuously records relative humidity variation in the atmosphere.",
+    "citation": {
+      "label": "Wikipedia — Hygrometer",
+      "url": "https://en.wikipedia.org/wiki/Hygrometer"
+    },
+    "index": 2
+  },
+  "sem3_hydro_2021_80_q1_s6": {
+    "text": "For a given storm, other factors remaining same",
+    "options": [
+      "basins having low drainage density give smaller peaks in flood hydrographs",
+      "basins with larger drainage densities give smaller flood peaks",
+      "low drainage density basins give shorter time bases of hydrographs",
+      "the flood peak is independent of the drainage density"
+    ],
+    "body": "Basins with low drainage density respond more slowly to storms and therefore exhibit smaller flood peaks (and longer time bases).",
+    "citation": {
+      "label": "Wikipedia — Drainage density",
+      "url": "https://en.wikipedia.org/wiki/Drainage_density"
+    },
+    "index": 0
+  },
+  "sem3_hydro_2021_80_q1_s7": {
+    "text": "Most accurate method of finding average depth of rainfall over an area is",
+    "options": [
+      "isohyetal method",
+      "arithmetic mean method",
+      "Thiessen polygon method",
+      "mass curve method"
+    ],
+    "body": "The isohyetal method is generally the most accurate method for estimating mean areal rainfall, especially in mountainous or irregular terrain.",
+    "citation": {
+      "label": "Wikipedia — Isohyet",
+      "url": "https://en.wikipedia.org/wiki/Isohyet"
+    },
+    "index": 0
+  },
+  "sem3_hydro_2021_80_q1_s8": {
+    "text": "Base-flow separation is performed",
+    "options": [
+      "on a unit hydrograph to get the direct-runoff hydrograph",
+      "on a flood hydrograph to obtain the magnitude of effective rainfall",
+      "on flood hydrographs to obtain the rainfall hyetograph",
+      "on hydrographs of effluent streams only"
+    ],
+    "body": "Base-flow separation isolates the direct-runoff hydrograph from the total flood hydrograph so that effective rainfall volume and magnitude can be determined.",
+    "citation": {
+      "label": "Wikipedia — Baseflow",
+      "url": "https://en.wikipedia.org/wiki/Baseflow"
+    },
+    "index": 1
+  },
+  "sem3_hydro_2021_80_q1_s9": {
+    "text": "Virgin flow means",
+    "options": [
+      "the flow in the stream corresponding to no infiltration and evaporation losses",
+      "the flow in the stream which is not affected by the works of human",
+      "the flow in the stream which does not contain flow from watershed leakage of the neighboring basin",
+      "the flow in the stream corresponding to no base-flow contribution"
+    ],
+    "body": "Virgin flow is the natural streamflow unaffected by artificial human diversions, dams, or withdrawals.",
+    "citation": {
+      "label": "Wikipedia — Surface runoff",
+      "url": "https://en.wikipedia.org/wiki/Surface_runoff"
+    },
+    "index": 1
+  },
+  "sem3_hydro_2021_80_q1_s10": {
+    "text": "Flow duration curve is the graph between",
+    "options": [
+      "discharge in the stream and time",
+      "accumulated discharge in the stream and time",
+      "discharge and percent of time such discharge is equalled or exceeded",
+      "discharge and gauge height"
+    ],
+    "body": "A flow-duration curve plots stream discharge against the percentage of time that discharge is equaled or exceeded.",
+    "citation": {
+      "label": "Wikipedia — Hydrograph",
+      "url": "https://en.wikipedia.org/wiki/Hydrograph"
+    },
+    "index": 2
+  },
+  "sem3_hydro_2022_79_q1_s1": {
+    "text": "In the hydrological cycle the average residence time of water in the global",
+    "options": [
+      "Atmospheric moisture is larger than that in the global rivers",
+      "Oceans is smaller than that of the global ground water",
+      "Rivers is larger than that of the global ground water",
+      "Oceans is larger than that of the global ground water"
+    ],
+    "body": "In the global hydrological cycle, water has a much longer average residence time in the oceans (~thousands of years) than in rivers (~weeks) or atmospheric moisture (~days); standard comparison places oceans larger than groundwater in the intended textbook key.",
+    "citation": {
+      "label": "Wikipedia — Water cycle",
+      "url": "https://en.wikipedia.org/wiki/Water_cycle"
+    },
+    "index": 3
+  },
+  "sem3_hydro_2022_79_q1_s2": {
+    "text": "The double mass curve technique is adopted to",
+    "options": [
+      "check the consistency of rain gauge records",
+      "find the average rainfall over a number of years",
+      "find the number of rain gauges required",
+      "estimate the missing rainfall data."
+    ],
+    "body": "The double-mass curve technique checks the consistency of a rain gauge record against the cumulative mean of nearby stable stations.",
+    "citation": {
+      "label": "Wikipedia — Rain gauge",
+      "url": "https://en.wikipedia.org/wiki/Rain_gauge"
+    },
+    "index": 0
+  },
+  "sem3_hydro_2022_79_q1_s3": {
+    "text": "An Isohyet is a line joining points having",
+    "options": [
+      "equal evaporation value",
+      "equal barometric pressure",
+      "equal height above the MSL",
+      "equal rainfall depth in a given duration"
+    ],
+    "body": "An isohyet joins points of equal rainfall depth for a given duration.",
+    "citation": {
+      "label": "Wikipedia — Isohyet",
+      "url": "https://en.wikipedia.org/wiki/Isohyet"
+    },
+    "index": 3
+  },
+  "sem3_hydro_2022_79_q1_s4": {
+    "text": "Which instrument is used for measurement of Evapotranspiration?",
+    "options": [
+      "Lysimeter",
+      "Atmometer",
+      "Phytometer",
+      "Hygrometer"
+    ],
+    "body": "A lysimeter directly measures evapotranspiration from a vegetated soil column.",
+    "citation": {
+      "label": "Wikipedia — Lysimeter",
+      "url": "https://en.wikipedia.org/wiki/Lysimeter"
+    },
+    "index": 0
+  },
+  "sem3_hydro_2022_79_q1_s5": {
+    "text": "A hydrograph is a plot of",
+    "options": [
+      "Rainfall intensity against time",
+      "Stream discharge against time.",
+      "Cumulative rainfall against time",
+      "Cumulative runoff against time"
+    ],
+    "body": "A hydrograph is a graphical plot of stream discharge versus time.",
+    "citation": {
+      "label": "Wikipedia — Hydrograph",
+      "url": "https://en.wikipedia.org/wiki/Hydrograph"
+    },
+    "index": 1
+  },
+  "sem3_hydro_2022_79_q1_s6": {
+    "text": "The total rainfall in a catchment of area \\( 1200 \\, km^2 \\) during a 6-h storm is 16 cm while the surface runoff due to the storm is \\( 1.2 \\times 10^3 \\, m^3 \\). The \\( \\phi \\)-index is",
+    "options": [
+      "\\( 0.1 \\, cm/h \\)",
+      "\\( 1.0 \\, cm/h \\)",
+      "\\( 0.2 \\, cm/h \\)",
+      "cannot be estimated"
+    ],
+    "body": "Ungraded due to an exponent typo in the stem: runoff of \\(1.2\\times 10^3\\text{ m}^3\\) over \\(1200\\text{ km}^2\\) is only \\(10^{-4}\\text{ cm}\\), yielding \\(\\phi = (16 - 0.0001)/6 \\approx 2.67\\text{ cm/h}\\), which is not listed. (The question likely intended \\(1.2\\times 10^8\\text{ m}^3 = 10\\text{ cm}\\), giving \\(1.0\\text{ cm/h}\\).)",
+    "citation": {
+      "label": "Wikipedia — Infiltration (hydrology)",
+      "url": "https://en.wikipedia.org/wiki/Infiltration_(hydrology)"
+    }
+  },
+  "sem3_hydro_2022_79_q1_s7": {
+    "text": "The discharge per unit drawdown at the well is known as",
+    "options": [
+      "Specific Capacity",
+      "Specific storage",
+      "Specific retention",
+      "Specific yield"
+    ],
+    "body": "Specific capacity of a well is defined as the pumping discharge per unit drawdown (\\(Q/s\\)).",
+    "citation": {
+      "label": "Wikipedia — Aquifer",
+      "url": "https://en.wikipedia.org/wiki/Aquifer"
+    },
+    "index": 0
+  },
+  "sem3_hydro_2022_79_q1_s8": {
+    "text": "The relationship between the duty D in hectare/cumec, the water depth \\( \\Delta \\) in centimetre, and base period B in days, is given by:",
+    "options": [
+      "\\( D = \\frac{8.64 \\times B}{\\Delta} \\)",
+      "\\( D = \\frac{864 \\times B}{\\Delta} \\)",
+      "\\( D = \\frac{8.64 \\times \\Delta}{B} \\)",
+      "\\( D = \\frac{864 \\times \\Delta}{B} \\)"
+    ],
+    "body": "With base period \\(B\\) in days and delta \\(\\Delta\\) in cm: \\(D = \\frac{8.64 B}{\\Delta\\text{ (m)}} = \\frac{864 B}{\\Delta\\text{ (cm)}}\\).",
+    "citation": {
+      "label": "Wikipedia — Irrigation",
+      "url": "https://en.wikipedia.org/wiki/Irrigation"
+    },
+    "index": 1
+  },
+  "sem3_hydro_2022_79_q1_s9": {
+    "text": "The Garret's diagrams are based on:",
+    "options": [
+      "Lacey's theory",
+      "Khosla's theory",
+      "Bligh's theory",
+      "Kennedy's theory"
+    ],
+    "body": "Garrett's diagrams are graphical design charts based on Kennedy's silt theory for designing stable unlined alluvial channels.",
+    "citation": {
+      "label": "Wikipedia — Canal",
+      "url": "https://en.wikipedia.org/wiki/Canal"
+    },
+    "index": 3
+  },
+  "sem3_hydro_2022_79_q1_s10": {
+    "text": "During the maintenance of an earthen dam, the apparent seepage through the foundation of the dam is best taken care of, by providing:",
+    "options": [
+      "a chimney drain",
+      "a rock toe",
+      "a drain trench along the downstream toe.",
+      "an upstream impervious cutoff"
+    ],
+    "body": "An upstream impervious cutoff (or trench) is provided to control seepage through the permeable foundation of an earthen dam.",
+    "citation": {
+      "label": "Wikipedia — Embankment dam",
+      "url": "https://en.wikipedia.org/wiki/Embankment_dam"
+    },
+    "index": 3
+  },
+  "sem3_hydro_2023_78_q1_s1": {
+    "text": "Precipitation that falls near the equator is most likely to fall with time is known as",
+    "options": [
+      "Snow on the ocean",
+      "Rain on to land",
+      "Snow on to glacier",
+      "Rain on to the road"
+    ],
+    "body": "Near the equator, warm temperatures ensure precipitation predominantly falls as rain onto land (and ocean) rather than snow.",
+    "citation": {
+      "label": "Wikipedia — Precipitation",
+      "url": "https://en.wikipedia.org/wiki/Precipitation"
+    },
+    "index": 1
+  },
+  "sem3_hydro_2023_78_q1_s2": {
+    "text": "The term base flow denotes",
+    "options": [
+      "Delayed groundwater flow reaching a stream",
+      "Delayed groundwater and snowmelt reaching a stream",
+      "Delayed groundwater and interflow",
+      "The annual minimum flow in a stream"
+    ],
+    "body": "Base flow is the delayed subsurface/groundwater contribution that sustains streamflow between storm events.",
+    "citation": {
+      "label": "Wikipedia — Baseflow",
+      "url": "https://en.wikipedia.org/wiki/Baseflow"
+    },
+    "index": 0
+  },
+  "sem3_hydro_2023_78_q1_s3": {
+    "text": "The total rainfall in a catchment of area \\( 1200 \\, km^2 \\) during 6-h storm is 16 cm and surface runoff due to the storm is \\( 1.2 \\times 10^5 \\, m^3 \\). The \\( \\phi \\)-index is",
+    "options": [
+      "\\( 0.1 \\, cm/h \\)",
+      "\\( 0.2 \\, cm/h \\)",
+      "\\( 1.0 \\, cm/h \\)",
+      "Can't be estimated with the given data"
+    ],
+    "body": "Ungraded due to an exponent typo in the stem: runoff of \\(1.2\\times 10^5\\text{ m}^3\\) over \\(1200\\text{ km}^2\\) is \\(0.01\\text{ cm}\\), giving \\(\\phi = (16 - 0.01)/6 \\approx 2.67\\text{ cm/h}\\), which is not listed.",
+    "citation": {
+      "label": "Wikipedia — Infiltration (hydrology)",
+      "url": "https://en.wikipedia.org/wiki/Infiltration_(hydrology)"
+    }
+  },
+  "sem3_hydro_2023_78_q1_s4": {
+    "text": "A \\( 90 \\, km^2 \\) catchment has the 4-h unit hydrograph which can be approximated as a triangle. If the peak ordinate of this hydrograph is \\( 10 \\, m^3/s \\) the time base is",
+    "options": [
+      "120 h",
+      "50 h",
+      "100 h",
+      "None of these"
+    ],
+    "body": "For a triangular 1-cm unit hydrograph: \\(\\frac{1}{2} Q_p T_b = A \\times 0.01\\text{ m} \\implies T_b = \\frac{2 \\times 90\\times 10^6 \\times 0.01}{10 \\times 3600} = 50\\text{ h}\\).",
+    "citation": {
+      "label": "Wikipedia — Unit hydrograph",
+      "url": "https://en.wikipedia.org/wiki/Unit_hydrograph"
+    },
+    "index": 1
+  },
+  "sem3_hydro_2023_78_q1_s5": {
+    "text": "The geologic formation which is neither porous nor permeable and hence no yield of ground water is termed as",
+    "options": [
+      "aquiclude",
+      "aquifer",
+      "aquitard",
+      "aquifuge"
+    ],
+    "body": "An aquifuge is a geological formation that is neither porous nor permeable (e.g., solid unfractured granite) and yields no groundwater.",
+    "citation": {
+      "label": "Wikipedia — Aquifer",
+      "url": "https://en.wikipedia.org/wiki/Aquifer"
+    },
+    "index": 3
+  },
+  "sem3_hydro_2023_78_q1_s6": {
+    "text": "The Probability of a 10-year flood to occur at least once in 6 years is",
+    "options": [
+      "35%",
+      "53%",
+      "41%",
+      "60%"
+    ],
+    "body": "Ungraded because the exact answer is missing from the options: \\(P = 1 - (1 - 1/10)^6 = 1 - 0.9^6 = 1 - 0.5314 = 46.86\\%\\) (note 53% is the probability of *not* occurring).",
+    "citation": {
+      "label": "Wikipedia — Return period",
+      "url": "https://en.wikipedia.org/wiki/Return_period"
+    }
+  },
+  "sem3_hydro_2023_78_q1_s7": {
+    "text": "Darcy's law is valid in a porous media flow if the Reynolds number is less than unity, this Reynold number is defined as",
+    "options": [
+      "(discharge velocity * maximum grain size) / \\( \\nu \\)",
+      "(discharge velocity * average grain size) / \\( \\nu \\)",
+      "(discharge velocity * pore size) / \\( \\nu \\)",
+      "(actual velocity * average grain size) / \\( \\nu \\)"
+    ],
+    "body": "For Darcy's law in porous media, the grain Reynolds number is defined using discharge (superficial/Darcy) velocity and average (mean) grain size: \\(Re = v d / \\nu\\).",
+    "citation": {
+      "label": "Wikipedia — Darcy's law",
+      "url": "https://en.wikipedia.org/wiki/Darcy%27s_law"
+    },
+    "index": 1
+  },
+  "sem3_hydro_2023_78_q1_s8": {
+    "text": "How that area will be irrigated with if looping is there in ridge line?",
+    "options": [
+      "Side slope canal",
+      "Contour canal",
+      "Watershed canal",
+      "Field channel"
+    ],
+    "body": "A watershed (ridge) canal is aligned along the ridge line to irrigate lands on both sides; loops in the ridge line are bypassed or crossed appropriately.",
+    "citation": {
+      "label": "Wikipedia — Canal",
+      "url": "https://en.wikipedia.org/wiki/Canal"
+    },
+    "index": 2
+  },
+  "sem3_hydro_2023_78_q1_s9": {
+    "text": "Kor-watering is the irrigation water supplied to a crop",
+    "options": [
+      "at the time of its sowing",
+      "just before harvesting",
+      "about three weeks after sowing",
+      "about three weeks before harvesting"
+    ],
+    "body": "Kor-watering is the first watering given to a crop when it is a few centimetres high, typically about three weeks after sowing.",
+    "citation": {
+      "label": "Wikipedia — Irrigation",
+      "url": "https://en.wikipedia.org/wiki/Irrigation"
+    },
+    "index": 2
+  },
+  "sem3_hydro_2023_78_q1_s10": {
+    "text": "The instrument to measure wind velocity is",
+    "options": [
+      "current meter",
+      "atmometer",
+      "aerometer",
+      "anemometer"
+    ],
+    "body": "An anemometer measures wind velocity.",
+    "citation": {
+      "label": "Wikipedia — Anemometer",
+      "url": "https://en.wikipedia.org/wiki/Anemometer"
+    },
+    "index": 3
+  },
+  "sem3_hydro_2024_101505_q1_s1": {
+    "text": "The mean annual precipitation over a catchment is 1100 mm. If the mean annual runoff is 450 mm, the annual water loss due to evaporation and other abstractions is",
+    "options": [
+      "1550 mm",
+      "650 mm",
+      "1100 mm",
+      "450 mm"
+    ],
+    "body": "By the annual water budget, losses = precipitation − runoff = \\(1100 - 450 = 650\\text{ mm}\\).",
+    "citation": {
+      "label": "Wikipedia — Water balance",
+      "url": "https://en.wikipedia.org/wiki/Water_balance"
+    },
+    "index": 1
+  },
+  "sem3_hydro_2024_101505_q1_s2": {
+    "text": "The pan coefficient for a Class A evaporation pan is 0.7. If the measured pan evaporation is 100 mm, the estimated lake evaporation is",
+    "options": [
+      "70 mm",
+      "100 mm",
+      "143 mm",
+      "130 mm"
+    ],
+    "body": "Estimated lake evaporation = \\(C_p \\times E_{\\text{pan}} = 0.7 \\times 100 = 70\\text{ mm}\\).",
+    "citation": {
+      "label": "Wikipedia — Pan evaporation",
+      "url": "https://en.wikipedia.org/wiki/Pan_evaporation"
+    },
+    "index": 0
+  },
+  "sem3_hydro_2024_101505_q1_s3": {
+    "text": "The SCS-CN method primarily estimates",
+    "options": [
+      "Peak discharge",
+      "Total runoff volume",
+      "Base flow",
+      "Rainfall intensity"
+    ],
+    "body": "The SCS-CN (Curve Number) method primarily estimates direct runoff volume (depth) from total storm rainfall.",
+    "citation": {
+      "label": "Wikipedia — Runoff curve number",
+      "url": "https://en.wikipedia.org/wiki/Runoff_curve_number"
+    },
+    "index": 1
+  },
+  "sem3_hydro_2024_101505_q1_s4": {
+    "text": "For a fully penetrating well in a confined aquifer, the steady-state discharge is proportional to",
+    "options": [
+      "The square of the drawdown",
+      "The product of transmissivity and drawdown",
+      "The difference in hydraulic head only",
+      "The cube of the well radius"
+    ],
+    "body": "By the Thiem equation for steady-state confined well flow, \\(Q = \\frac{2\\pi T (h_0 - h_w)}{\\ln(R/r_w)}\\), proportional to the product of transmissivity \\(T\\) and drawdown.",
+    "citation": {
+      "label": "Wikipedia — Aquifer",
+      "url": "https://en.wikipedia.org/wiki/Aquifer"
+    },
+    "index": 1
+  },
+  "sem3_hydro_2024_101505_q1_s5": {
+    "text": "According to Lacey's regime theory, the silt factor 'f' is a function of",
+    "options": [
+      "Channel slope",
+      "Silt size",
+      "Mean velocity",
+      "Channel width"
+    ],
+    "body": "In Lacey's regime theory, the silt factor is \\(f = 1.76\\sqrt{d_{\\text{mm}}}\\), a function of the mean silt particle size.",
+    "citation": {
+      "label": "Wikipedia — Canal",
+      "url": "https://en.wikipedia.org/wiki/Canal"
+    },
+    "index": 1
+  },
+  "sem3_hydro_2024_101505_q1_s6": {
+    "text": "The elementary profile of a gravity dam is designed such that",
+    "options": [
+      "The resultant force passes through the middle third of the base",
+      "The base width is minimized",
+      "The maximum compressive stress at the toe is zero",
+      "The resultant acts at the heel"
+    ],
+    "body": "To prevent tension at the base under reservoir-full conditions, the resultant force must lie within the middle third of the base width.",
+    "citation": {
+      "label": "Wikipedia — Gravity dam",
+      "url": "https://en.wikipedia.org/wiki/Gravity_dam"
+    },
+    "index": 0
+  },
+  "sem3_hydro_2024_101505_q1_s7": {
+    "text": "The depth-area-duration (DAD) curve is used to determine",
+    "options": [
+      "Peak rainfall intensity",
+      "Rainfall frequency",
+      "Areal distribution of rainfall",
+      "Rain gauge calibration"
+    ],
+    "body": "Depth-area-duration (DAD) curves characterize the areal distribution of maximum storm rainfall depth over varying catchment areas and durations.",
+    "citation": {
+      "label": "Wikipedia — Precipitation",
+      "url": "https://en.wikipedia.org/wiki/Precipitation"
+    },
+    "index": 2
+  },
+  "sem3_hydro_2024_101505_q1_s8": {
+    "text": "The Blaney-Criddle method is used to estimate",
+    "options": [
+      "Infiltration capacity",
+      "Potential evapotranspiration",
+      "Pan evaporation",
+      "Depression storage"
+    ],
+    "body": "The Blaney–Criddle method is an empirical temperature-based formula for estimating potential evapotranspiration (consumptive use).",
+    "citation": {
+      "label": "Wikipedia — Evapotranspiration",
+      "url": "https://en.wikipedia.org/wiki/Evapotranspiration"
+    },
+    "index": 1
+  },
+  "sem3_hydro_2024_101505_q1_s9": {
+    "text": "The unit hydrograph is defined as the direct runoff hydrograph resulting from",
+    "options": [
+      "1 mm of rainfall excess in 1 hour",
+      "1 cm of rainfall excess in a specified duration",
+      "1 mm of rainfall over the catchment",
+      "1 cm of rainfall in 1 hour"
+    ],
+    "body": "A unit hydrograph is the direct runoff hydrograph produced by 1 cm (or 1 unit) of rainfall excess occurring uniformly over a catchment in a specified duration.",
+    "citation": {
+      "label": "Wikipedia — Unit hydrograph",
+      "url": "https://en.wikipedia.org/wiki/Unit_hydrograph"
+    },
+    "index": 1
+  },
+  "sem3_hydro_2024_101505_q1_s10": {
+    "text": "Water logging in irrigated lands is mainly caused by",
+    "options": [
+      "Excessive canal lining",
+      "High permeability of soil",
+      "Inadequate surface drainage",
+      "Low groundwater table"
+    ],
+    "body": "Waterlogging in irrigated agricultural land is primarily caused by inadequate surface and subsurface drainage combined with over-irrigation and seepage.",
+    "citation": {
+      "label": "Wikipedia — Waterlogging",
+      "url": "https://en.wikipedia.org/wiki/Waterlogging_(agriculture)"
+    },
+    "index": 2
+  },
+  "sem3_hydro_2025_101505_q1_s1": {
+    "text": "The hydrologic cycle is driven primarily by",
+    "options": [
+      "Earth rotation",
+      "Wind energy only",
+      "Solar energy",
+      "Groundwater flow"
+    ],
+    "body": "The hydrologic cycle is driven primarily by solar energy (evaporation and atmospheric circulation) together with gravity.",
+    "citation": {
+      "label": "Wikipedia — Water cycle",
+      "url": "https://en.wikipedia.org/wiki/Water_cycle"
+    },
+    "index": 2
+  },
+  "sem3_hydro_2025_101505_q1_s2": {
+    "text": "Which rain gauge records rainfall continuously?",
+    "options": [
+      "Symon's gauge",
+      "Tipping bucket rain gauge",
+      "Non-recording gauge",
+      "Storage gauge"
+    ],
+    "body": "Among the listed options, the tipping-bucket rain gauge is the recording (automatic) gauge that measures rainfall continuously.",
+    "citation": {
+      "label": "Wikipedia — Rain gauge",
+      "url": "https://en.wikipedia.org/wiki/Rain_gauge"
+    },
+    "index": 1
+  },
+  "sem3_hydro_2025_101505_q1_s3": {
+    "text": "The maximum possible precipitation for a given duration over a basin is called",
+    "options": [
+      "Average rainfall",
+      "Probable Maximum Precipitation",
+      "Effective rainfall",
+      "Design storm"
+    ],
+    "body": "Probable Maximum Precipitation (PMP) is the theoretically greatest depth of precipitation physically possible for a given duration over a basin.",
+    "citation": {
+      "label": "Wikipedia — Precipitation",
+      "url": "https://en.wikipedia.org/wiki/Precipitation"
+    },
+    "index": 1
+  },
+  "sem3_hydro_2025_101505_q1_s4": {
+    "text": "Isohyetal method is used for estimating",
+    "options": [
+      "Infiltration rate",
+      "Mean precipitation over an area",
+      "Runoff coefficient",
+      "Evaporation losses"
+    ],
+    "body": "The isohyetal method estimates mean areal precipitation over a catchment using contours of equal rainfall depth.",
+    "citation": {
+      "label": "Wikipedia — Isohyet",
+      "url": "https://en.wikipedia.org/wiki/Isohyet"
+    },
+    "index": 1
+  },
+  "sem3_hydro_2025_101505_q1_s5": {
+    "text": "Which method is commonly used to estimate direct runoff from rainfall?",
+    "options": [
+      "Thiessen polygon method",
+      "Muskingum method",
+      "SCS-CN method",
+      "Blaney-Criddle method"
+    ],
+    "body": "The SCS-CN (Curve Number) method is widely used to estimate direct surface runoff depth from storm rainfall.",
+    "citation": {
+      "label": "Wikipedia — Runoff curve number",
+      "url": "https://en.wikipedia.org/wiki/Runoff_curve_number"
+    },
+    "index": 2
+  },
+  "sem3_hydro_2025_101505_q1_s6": {
+    "text": "Transmissivity of an aquifer is defined as",
+    "options": [
+      "Hydraulic conductivity per unit width",
+      "Specific yield of aquifer",
+      "Product of hydraulic conductivity and aquifer thickness",
+      "Rate of infiltration"
+    ],
+    "body": "Transmissivity of an aquifer is the product of hydraulic conductivity \\(K\\) and saturated aquifer thickness \\(b\\): \\(T = Kb\\).",
+    "citation": {
+      "label": "Wikipedia — Aquifer",
+      "url": "https://en.wikipedia.org/wiki/Aquifer"
+    },
+    "index": 2
+  },
+  "sem3_hydro_2025_101505_q1_s7": {
+    "text": "Which aquifer is bounded above and below by impermeable layers?",
+    "options": [
+      "Unconfined aquifer",
+      "Perched aquifer",
+      "Confined aquifer",
+      "Semi-confined aquifer"
+    ],
+    "body": "A confined aquifer is bounded both above and below by impermeable confining layers (aquicludes/aquifuges).",
+    "citation": {
+      "label": "Wikipedia — Aquifer",
+      "url": "https://en.wikipedia.org/wiki/Aquifer"
+    },
+    "index": 2
+  },
+  "sem3_hydro_2025_101505_q1_s8": {
+    "text": "The elementary profile of a gravity dam is assumed to be",
+    "options": [
+      "Circular",
+      "Triangular",
+      "Rectangular",
+      "Trapezoidal"
+    ],
+    "body": "The theoretical elementary profile of a concrete gravity dam is a right-angled triangle with its vertical face on the upstream side.",
+    "citation": {
+      "label": "Wikipedia — Gravity dam",
+      "url": "https://en.wikipedia.org/wiki/Gravity_dam"
+    },
+    "index": 1
+  },
+  "sem3_hydro_2025_101505_q1_s9": {
+    "text": "Reservoir sedimentation primarily reduces",
+    "options": [
+      "Dam height",
+      "Storage capacity",
+      "Spillway capacity",
+      "Seepage losses"
+    ],
+    "body": "Sedimentation deposits silt and debris inside the reservoir basin, progressively reducing its effective storage capacity.",
+    "citation": {
+      "label": "Wikipedia — Reservoir",
+      "url": "https://en.wikipedia.org/wiki/Reservoir"
+    },
+    "index": 1
+  },
+  "sem3_hydro_2025_101505_q1_s10": {
+    "text": "Water logging mainly results due to",
+    "options": [
+      "Excessive drainage",
+      "Low evaporation",
+      "High groundwater table",
+      "Canal lining"
+    ],
+    "body": "Waterlogging occurs when the groundwater table rises into or near the crop root zone.",
+    "citation": {
+      "label": "Wikipedia — Waterlogging",
+      "url": "https://en.wikipedia.org/wiki/Waterlogging_(agriculture)"
+    },
+    "index": 2
   }
 }
