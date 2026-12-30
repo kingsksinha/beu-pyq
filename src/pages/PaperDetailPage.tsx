@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from 'react';
-import { Link, useNavigate, useParams } from 'react-router-dom';
+import { Link, useLocation, useNavigate, useParams } from 'react-router-dom';
 import { 
   ArrowLeft, 
   Bookmark, 
@@ -21,7 +21,13 @@ import type { PaperCatalogItem, PaperDetail } from '../types/paper';
 
 export const PaperDetailPage: React.FC = () => {
   const { id } = useParams<{ id: string }>();
+  return <PaperDetail key={id} id={id} />;
+};
+
+const PaperDetail: React.FC<{ id?: string }> = ({ id }) => {
   const navigate = useNavigate();
+  const { hash } = useLocation();
+  const questionId = hash.slice(1);
 
   const [paper, setPaper] = useState<PaperDetail | null>(null);
   const [relatedPapers, setRelatedPapers] = useState<PaperCatalogItem[]>([]);
@@ -31,9 +37,10 @@ export const PaperDetailPage: React.FC = () => {
 
   useEffect(() => {
     if (!id) return;
-    setLoading(true);
+    let cancelled = false;
 
     dataService.getPaperDetail(id).then(data => {
+      if (cancelled) return;
       if (!data) {
         setLoading(false);
         return;
@@ -53,6 +60,7 @@ export const PaperDetailPage: React.FC = () => {
 
       // Find related papers (same subject other years, or same semester)
       dataService.getCatalog().then(catalog => {
+        if (cancelled) return;
         const related = catalog
           .filter(p => p.id !== data.id && (p.subject_code === data.subject_code || p.semester === data.semester))
           .sort((a, b) => {
@@ -66,7 +74,15 @@ export const PaperDetailPage: React.FC = () => {
         setLoading(false);
       });
     });
+    return () => { cancelled = true; };
   }, [id]);
+
+  useEffect(() => {
+    if (loading || !paper) return;
+    const target = questionId && document.getElementById(questionId);
+    if (target) target.scrollIntoView({ block: 'center' });
+    else window.scrollTo(0, 0);
+  }, [loading, paper, questionId]);
 
   const handleBookmarkToggle = () => {
     if (!paper) return;
@@ -132,7 +148,7 @@ export const PaperDetailPage: React.FC = () => {
         {/* Navigation Breadcrumb & Actions Bar (Hidden during print) */}
         <div className="print:hidden flex flex-wrap items-center justify-between gap-3 pb-2 border-b border-slate-200 dark:border-slate-800">
           <button
-            onClick={() => navigate(-1)}
+            onClick={() => window.history.state?.idx > 0 ? navigate(-1) : navigate('/papers', { replace: true })}
             className="inline-flex items-center gap-1.5 text-xs font-semibold text-slate-500 hover:text-slate-800 dark:hover:text-slate-200 transition cursor-pointer"
           >
             <ArrowLeft className="w-4 h-4" />
@@ -225,6 +241,7 @@ export const PaperDetailPage: React.FC = () => {
           {paper.questions.map(q => (
             <QuestionItem
               key={q.id}
+              highlightSubQuestionId={questionId}
               question={q}
               paperId={paper.id}
               paperInfo={{

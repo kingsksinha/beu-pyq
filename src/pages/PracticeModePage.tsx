@@ -39,6 +39,10 @@ interface FlatPracticeItem {
 
 export const PracticeModePage: React.FC = () => {
   const { id } = useParams<{ id: string }>();
+  return <PracticeMode key={id} id={id} />;
+};
+
+const PracticeMode: React.FC<{ id?: string }> = ({ id }) => {
 
   const [paper, setPaper] = useState<PaperDetail | null>(null);
   const [currentIndex, setCurrentIndex] = useState(0);
@@ -53,8 +57,9 @@ export const PracticeModePage: React.FC = () => {
   // Load paper and log to recently viewed history immediately
   useEffect(() => {
     if (!id) return;
-    setLoading(true);
+    let cancelled = false;
     dataService.getPaperDetail(id).then(data => {
+      if (cancelled) return;
       if (!data) {
         setLoading(false);
         return;
@@ -73,6 +78,7 @@ export const PracticeModePage: React.FC = () => {
       setBookmarkedIds(new Set(storageService.getQuestionBookmarks().map(b => b.questionId).filter((bid): bid is string => Boolean(bid))));
       setLoading(false);
     });
+    return () => { cancelled = true; };
   }, [id]);
 
   // Flatten questions into practice cards
@@ -278,7 +284,16 @@ export const PracticeModePage: React.FC = () => {
     );
   }
 
-  if (!paper || activeItems.length === 0 || !currentItem) {
+  if (!paper || allItems.length === 0) {
+    return (
+      <div className="py-20 text-center space-y-4">
+        <h2 className="text-xl font-bold">{paper ? 'No practice questions available' : 'Could not load this paper'}</h2>
+        <Link to="/papers" className="text-indigo-600 dark:text-indigo-400 underline">Browse papers</Link>
+      </div>
+    );
+  }
+
+  if (activeItems.length === 0 || !currentItem) {
     return (
       <div className="py-20 text-center space-y-4">
         <FileText className="w-12 h-12 mx-auto text-slate-500" />

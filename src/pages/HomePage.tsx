@@ -100,7 +100,7 @@ export const HomePage: React.FC = () => {
           </h1>
 
           <p className="text-xs sm:text-base text-slate-600 dark:text-slate-300 leading-relaxed max-w-2xl">
-            Access <strong>363 verified semester examination papers</strong> across <strong>92 engineering branches</strong>. Featuring KaTeX vector math derivations, 6★ repetition frequency intelligence, interactive practice scoring, and official BEU model answer keys.
+            Explore <strong>{stats?.totalPapers ?? 363} past exam papers</strong> across <strong>{stats?.totalSubjects ?? 92} engineering subjects</strong>. Practice questions, check available model answers, and see how often questions appeared in past exams.
           </p>
 
           {/* Feature Micro-Badges */}
@@ -139,7 +139,7 @@ export const HomePage: React.FC = () => {
                 className="inline-flex items-center justify-center gap-1.5 px-4 py-3 rounded-xl text-xs sm:text-sm font-bold bg-slate-100 hover:bg-slate-200 text-slate-800 dark:bg-slate-800 dark:text-slate-200 dark:hover:bg-slate-700 border border-slate-200 dark:border-slate-700 transition text-center"
               >
                 <Library className="w-4 h-4 shrink-0" />
-                <span className="truncate">92 Subjects</span>
+                <span className="truncate">{stats?.totalSubjects ?? 92} Subjects</span>
               </Link>
 
               <Link
@@ -251,7 +251,7 @@ export const HomePage: React.FC = () => {
               High-Yield Repeat Radar
             </h3>
             <p className="text-xs text-slate-600 dark:text-slate-300 leading-relaxed">
-              Filter questions by star repetition frequency (1★ to 6+★). Focus directly on topics guaranteed to carry heavy weight in BEU semester exams.
+              Filter questions by star repetition frequency (1★ to 6+★). Use past patterns to plan your revision.
             </p>
           </div>
           <Link
@@ -464,7 +464,7 @@ export const HomePage: React.FC = () => {
             to="/subjects"
             className="text-xs font-semibold text-indigo-600 dark:text-indigo-400 hover:underline flex items-center gap-1"
           >
-            <span>All 92 Subjects</span>
+            <span>All {stats?.totalSubjects ?? 92} Subjects</span>
             <ArrowRight className="w-3.5 h-3.5" />
           </Link>
         </div>
@@ -567,7 +567,7 @@ export const HomePage: React.FC = () => {
         <div className="flex items-center gap-2">
           <span>Bihar Engineering University (BEU) PYQ Archive</span>
           <span>•</span>
-          <span>363 Authentic Papers (2012–2025)</span>
+          <span>{stats?.totalPapers ?? 363} Papers (2012–2025)</span>
         </div>
         <div className="flex items-center gap-2 font-bold text-slate-800 dark:text-slate-200">
           <span>Crafted with</span>
