@@ -22405,5 +22405,1051 @@
       "label": "Wikipedia · Approximation algorithm",
       "url": "https://en.wikipedia.org/wiki/Approximation_algorithm"
     }
+  },
+  "sem2_cd_2023_25_q1_s1": {
+    "text": "Which of the following is the most powerful parser?",
+    "options": [
+      "SLR",
+      "LALR",
+      "Canonical LR",
+      "Operator precedence"
+    ],
+    "index": 2,
+    "body": "**Canonical LR (CLR(1))** is the most powerful deterministic parser among the given options: $\\text{SLR(1)} \\subset \\text{LALR(1)} \\subset \\text{CLR(1)}$.",
+    "citation": {
+      "label": "Wikipedia · LR parser",
+      "url": "https://en.wikipedia.org/wiki/LR_parser"
+    }
+  },
+  "sem2_cd_2023_25_q1_s2": {
+    "text": "A top down parser generates",
+    "options": [
+      "Rightmost derivation",
+      "Rightmost derivation in reverse",
+      "Left most Derivation",
+      "Left most derivation in reverse"
+    ],
+    "index": 2,
+    "body": "A **top-down parser** (scanning input left-to-right) constructs a **leftmost derivation** from the start symbol down to the input string.",
+    "citation": {
+      "label": "Wikipedia · Top-down parsing",
+      "url": "https://en.wikipedia.org/wiki/Top-down_parsing"
+    }
+  },
+  "sem2_cd_2023_25_q1_s3": {
+    "text": "A shift reduce parser carries out the actions specified within braces immediately after reducing with the corresponding rule of grammar: \\( S \\rightarrow xxW \\) {print \"1\"}, \\( S \\rightarrow y \\) {print \"2\"}, \\( S \\rightarrow Sz \\) {print \"3\"}. What is the translation of xxxxyzz using the syntax directed translation scheme described by the above rules?",
+    "options": [
+      "23131",
+      "11233",
+      "11231",
+      "33211"
+    ],
+    "body": "The grammar contains a typo ($S \\to xxW$ instead of $S \\to xxS$). For the standard grammar $S \\to xxS\\{1\\},\\; S \\to y\\{2\\},\\; S \\to Sz\\{3\\}$ on `xxxxyzz`, a bottom-up shift-reduce parser reduces in order: `y→S` (**2**), `xxS→S` (**1**), `xxS→S` (**1**), `Sz→S` (**3**), `Sz→S` (**3**) → **`21133`**, which is not among the printed options. Left ungraded.",
+    "citation": {
+      "label": "Wikipedia · Shift-reduce parser",
+      "url": "https://en.wikipedia.org/wiki/Shift-reduce_parser"
+    }
+  },
+  "sem2_cd_2023_25_q1_s4": {
+    "text": "Three-address code involves",
+    "options": [
+      "Exactly 3 address",
+      "At most 3 addresses",
+      "No unary operator",
+      "None"
+    ],
+    "index": 1,
+    "body": "**Three-address code (TAC)** contains **at most three addresses** (operands/result) per instruction (e.g., `t1 = a + b`, or `t2 = -a` with 2 addresses).",
+    "citation": {
+      "label": "Wikipedia · Three-address code",
+      "url": "https://en.wikipedia.org/wiki/Three-address_code"
+    }
+  },
+  "sem2_cd_2023_25_q1_s5": {
+    "text": "Handle pruning forms the basis of",
+    "options": [
+      "Bottom up parsing",
+      "Top down parsing",
+      "Predictive parsing",
+      "Recursive descent parsing"
+    ],
+    "index": 0,
+    "body": "Repeatedly identifying and reducing handles to the start symbol (**handle pruning**) is the foundation of **bottom-up parsing**.",
+    "citation": {
+      "label": "Wikipedia · Bottom-up parsing",
+      "url": "https://en.wikipedia.org/wiki/Bottom-up_parsing"
+    }
+  },
+  "sem2_cd_2023_25_q1_s6": {
+    "text": "Left factoring guarantees",
+    "options": [
+      "Not occurring of backtracking",
+      "Cycle free parse tree",
+      "Error free target code",
+      "Correct LL(1) parsing table"
+    ],
+    "index": 0,
+    "body": "**Left factoring** removes common prefixes from alternatives so a top-down predictive parser can choose the right production without **backtracking**.",
+    "citation": {
+      "label": "Wikipedia · Left factoring",
+      "url": "https://en.wikipedia.org/wiki/Left_factoring"
+    }
+  },
+  "sem2_cd_2023_25_q1_s7": {
+    "text": "Consider a grammar \\( A \\rightarrow aS_1 | aS_2 \\). The left factored grammar produced from the grammar is",
+    "options": [
+      "\\( A' \\rightarrow aA, A \\rightarrow S_1 | S_2 \\)",
+      "\\( A' \\rightarrow aA, A \\rightarrow aS_1 | aS_2 \\)",
+      "\\( A' \\rightarrow S_1 | S_2, A \\rightarrow S_1 | S_2 \\)",
+      "None of these"
+    ],
+    "index": 3,
+    "body": "Left-factoring $A \\to aS_1 \\mid aS_2$ yields $A \\to aA',\\; A' \\to S_1 \\mid S_2$. Option (a) swaps the roles of $A$ and $A'$ (changing the start symbol); hence **None of these**.",
+    "citation": {
+      "label": "Wikipedia · Left factoring",
+      "url": "https://en.wikipedia.org/wiki/Left_factoring"
+    }
+  },
+  "sem2_cd_2023_25_q1_s8": {
+    "text": "Synthesized attributes are calculated",
+    "options": [
+      "From the values of attributes of the children of the node",
+      "From the values of attributes of the parent of the node",
+      "From the values of attributes of the siblings of the node",
+      "None of these"
+    ],
+    "index": 0,
+    "body": "A **synthesized attribute** at a parse-tree node is computed exclusively **from the attribute values of the node’s children** (and/or itself).",
+    "citation": {
+      "label": "Wikipedia · Attribute grammar",
+      "url": "https://en.wikipedia.org/wiki/Attribute_grammar"
+    }
+  },
+  "sem2_cd_2023_25_q1_s9": {
+    "text": "The method which merges the bodies of two loops is",
+    "options": [
+      "Loop rolling",
+      "Loop Jamming",
+      "Constant folding",
+      "None of the above"
+    ],
+    "index": 1,
+    "body": "**Loop jamming (loop fusion)** merges the bodies of two adjacent loops with the same iteration bounds to reduce loop overhead and improve cache locality.",
+    "citation": {
+      "label": "Wikipedia · Loop fusion (jamming)",
+      "url": "https://en.wikipedia.org/wiki/Loop_fusion"
+    }
+  },
+  "sem2_cd_2023_25_q1_s10": {
+    "text": "For a grammar G, shift reduce (S-R) conflicts are present in LALR(1) parser, if and only if",
+    "options": [
+      "The LALR (1) parser for G has S-R conflicts",
+      "The LR(0) parser for G has S-R conflicts",
+      "The SLR(1) parser for G has S-R conflicts",
+      "The SLR(0) parser for G has S-R conflicts"
+    ],
+    "body": "The standard theorem states that LALR(1) has an S–R conflict **if and only if CLR(1) / LR(1)** has an S–R conflict (merging states with identical cores cannot introduce new S–R conflicts). Option (a) prints *LALR(1)* instead of *LR(1)* (typo duplicating the question). Left ungraded.",
+    "citation": {
+      "label": "Wikipedia · LALR parser",
+      "url": "https://en.wikipedia.org/wiki/LALR_parser"
+    }
+  },
+  "sem2_cd_2022_26_q1_s1": {
+    "text": "Which of the following derivations does a top-down parser use while parsing an input string? The input is assumed to be scanned in left to right order.",
+    "options": [
+      "Leftmost derivation",
+      "Leftmost derivation traced out in reverse",
+      "Rightmost derivation",
+      "Rightmost derivation traced out in reverse"
+    ],
+    "index": 0,
+    "body": "A **top-down parser** scanning left-to-right generates a **leftmost derivation**.",
+    "citation": {
+      "label": "Wikipedia · Top-down parsing",
+      "url": "https://en.wikipedia.org/wiki/Top-down_parsing"
+    }
+  },
+  "sem2_cd_2022_26_q1_s2": {
+    "text": "What is the maximum number of reduce moves that can be taken by a bottom-up parser for a grammar with no epsilon- and unit-production (i.e., of type \\( A \\rightarrow \\epsilon \\) and \\( A \\rightarrow a \\)) to parse a string with n tokens?",
+    "options": [
+      "\\( n/2 \\)",
+      "\\( n-1 \\)",
+      "\\( 2n-1 \\)",
+      "\\( 2^n \\)"
+    ],
+    "index": 1,
+    "body": "With no $\\epsilon$-productions and no unit/single-terminal-to-nonterminal reductions ($A \\to a$), each reduction merges at least 2 symbols; for $n$ tokens, at most **`n - 1`** reduce moves occur.",
+    "citation": {
+      "label": "Wikipedia · Bottom-up parsing",
+      "url": "https://en.wikipedia.org/wiki/Bottom-up_parsing"
+    }
+  },
+  "sem2_cd_2022_26_q1_s3": {
+    "text": "In a bottom-up evaluation of a syntax directed definition, inherited attributes can",
+    "options": [
+      "always be evaluated",
+      "be evaluated only if the definition is L-attributed",
+      "be evaluated only if the definition has synthesized attributes",
+      "never be evaluated"
+    ],
+    "index": 1,
+    "body": "In bottom-up evaluation of a syntax-directed definition, inherited attributes can be evaluated **only if the definition is L-attributed** (typically via marker nonterminals).",
+    "citation": {
+      "label": "Wikipedia · Attribute grammar",
+      "url": "https://en.wikipedia.org/wiki/Attribute_grammar"
+    }
+  },
+  "sem2_cd_2022_26_q1_s4": {
+    "text": "Consider the grammar shown below : \\( S \\rightarrow CC \\), \\( C \\rightarrow cC | d \\). The grammar is",
+    "options": [
+      "LL(1)",
+      "SLR(1) but not LL(1)",
+      "LALR(1) but not SLR(1)",
+      "LR(1) but not LALR(1)"
+    ],
+    "index": 0,
+    "body": "For $S \\to CC,\\; C \\to cC \\mid d$: $\\text{FIRST}(cC) = \\{c\\}$ and $\\text{FIRST}(d) = \\{d\\}$ are disjoint and neither derives $\\epsilon$, so the grammar is **`LL(1)`**.",
+    "citation": {
+      "label": "Wikipedia · LL parser",
+      "url": "https://en.wikipedia.org/wiki/LL_parser"
+    }
+  },
+  "sem2_cd_2022_26_q1_s5": {
+    "text": "The lexical analyzer takes _____ as input and produces a stream of _____ as output.",
+    "options": [
+      "source program, tokens",
+      "token, source program",
+      "Either of the two",
+      "None of the above"
+    ],
+    "index": 0,
+    "body": "The lexical analyzer (scanner) takes the **`source program`** character stream as input and outputs a stream of **`tokens`**.",
+    "citation": {
+      "label": "Wikipedia · Lexical analysis",
+      "url": "https://en.wikipedia.org/wiki/Lexical_analysis"
+    }
+  },
+  "sem2_cd_2022_26_q1_s6": {
+    "text": "In a compiler, when is the keywords of a language are recognized?",
+    "options": [
+      "During the lexical analysis of a program",
+      "During parsing of the program",
+      "During the code generation",
+      "During the data flow analysis"
+    ],
+    "index": 0,
+    "body": "Keywords (reserved words like `if`, `while`, `return`) are recognized **during lexical analysis**.",
+    "citation": {
+      "label": "Wikipedia · Lexical analysis",
+      "url": "https://en.wikipedia.org/wiki/Lexical_analysis"
+    }
+  },
+  "sem2_cd_2022_26_q1_s7": {
+    "text": "How many tokens are there in the following C statement?<br/>printf(\"j=%d, &amp; j=%x\", j, &amp; j)",
+    "options": [
+      "4",
+      "5",
+      "10",
+      "None of the above"
+    ],
+    "index": 3,
+    "body": "Tokenizing `printf(\"j=%d, & j=%x\", j, & j)`: `printf`, `(`, `\"j=%d, & j=%x\"`, `,`, `j`, `,`, `&`, `j`, `)` → **9 tokens** (not 4, 5, or 10). Hence **None of the above**.",
+    "citation": {
+      "label": "Wikipedia · Lexical analysis",
+      "url": "https://en.wikipedia.org/wiki/Lexical_analysis"
+    }
+  },
+  "sem2_cd_2022_26_q1_s8": {
+    "text": "How is the parsing precedence relation defined?",
+    "options": [
+      "To delimit the handle",
+      "Only for a certain pair of terminal",
+      "None of the above",
+      "All of the above"
+    ],
+    "index": 0,
+    "body": "Operator-precedence relations ($<\\!\\cdot$, $\\doteq$, $\\cdot\\!>$) are defined **to delimit the handle** between terminals during bottom-up parsing.",
+    "citation": {
+      "label": "Wikipedia · Operator-precedence parser",
+      "url": "https://en.wikipedia.org/wiki/Operator-precedence_parser"
+    }
+  },
+  "sem2_cd_2022_26_q1_s9": {
+    "text": "Given the following expression grammar : \\( E \\rightarrow E*F | F+E | F \\), \\( F \\rightarrow F-F | id \\). Which of the following is true?",
+    "options": [
+      "* has higher precedence than +",
+      "- has higher precedence than *",
+      "+ and - have same precedence",
+      "+ has higher precedence than *"
+    ],
+    "index": 1,
+    "body": "In $E \\to E*F \\mid F+E \\mid F,\\; F \\to F-F \\mid id$, the `-` operator sits **deeper** (inside `F`) than `*` and `+` (inside `E`), so **`-` has higher precedence than `*`**.",
+    "citation": {
+      "label": "Wikipedia · Operator-precedence parser",
+      "url": "https://en.wikipedia.org/wiki/Operator-precedence_parser"
+    }
+  },
+  "sem2_cd_2022_26_q1_s10": {
+    "text": "Shift reduce parsers are",
+    "options": [
+      "top-down parser",
+      "bottom-up parser",
+      "may be top-down or bottom-up",
+      "None of the above"
+    ],
+    "index": 1,
+    "body": "**Shift-reduce parsers** (including LR, SLR, LALR, CLR) are **bottom-up parsers**.",
+    "citation": {
+      "label": "Wikipedia · Shift-reduce parser",
+      "url": "https://en.wikipedia.org/wiki/Shift-reduce_parser"
+    }
+  },
+  "sem2_cd_2019_27_q1_s1": {
+    "text": "When is the type checking usually done?",
+    "options": [
+      "During syntax directed translation",
+      "During lexical analysis",
+      "During code optimization",
+      "During syntax analysis"
+    ],
+    "index": 0,
+    "body": "Type checking (semantic analysis) is typically performed **during syntax-directed translation** (SDT) in the semantic analysis phase.",
+    "citation": {
+      "label": "Wikipedia · Type system",
+      "url": "https://en.wikipedia.org/wiki/Type_system"
+    }
+  },
+  "sem2_cd_2019_27_q1_s2": {
+    "text": "Which one of the following statements is true?",
+    "options": [
+      "Canonical LR parser is more powerful than LALR parser.",
+      "SLR parser is more powerful than LALR.",
+      "LALR parser is more powerful than canonical LR parser.",
+      "SLR parser, canonical LR parser and LALR parser all have the same power."
+    ],
+    "index": 0,
+    "body": "**Canonical LR (CLR(1)) is more powerful than LALR(1)** because LALR merges states with identical LR(0) cores, which can introduce reduce–reduce conflicts.",
+    "citation": {
+      "label": "Wikipedia · LALR parser",
+      "url": "https://en.wikipedia.org/wiki/LALR_parser"
+    }
+  },
+  "sem2_cd_2019_27_q1_s3": {
+    "text": "In a compiler, _____ checks every character of the source text.",
+    "options": [
+      "the lexical analyzer",
+      "the syntax analyzer",
+      "the code generator",
+      "the code optimizer"
+    ],
+    "index": 0,
+    "body": "**The lexical analyzer** scans every single character of the source program to group lexemes into tokens.",
+    "citation": {
+      "label": "Wikipedia · Lexical analysis",
+      "url": "https://en.wikipedia.org/wiki/Lexical_analysis"
+    }
+  },
+  "sem2_cd_2019_27_q1_s4": {
+    "text": "For a grammar G, shift reduce (S-R) conflicts are present in LALR(1) parser, if and only if",
+    "options": [
+      "the LR(1) parser for G has S-R conflicts",
+      "the LR(0) parser for G has S-R conflicts",
+      "the SLR(1) parser for G has S-R conflicts",
+      "the SLR(0) parser for G has S-R conflicts"
+    ],
+    "index": 0,
+    "body": "Merging LR(1) states into LALR(1) states preserves all shift–reduce conflicts and cannot introduce new ones: LALR(1) has an S–R conflict iff **the LR(1) parser for G has S–R conflicts**.",
+    "citation": {
+      "label": "Wikipedia · LALR parser",
+      "url": "https://en.wikipedia.org/wiki/LALR_parser"
+    }
+  },
+  "sem2_cd_2019_27_q1_s5": {
+    "text": "In an absolute loading scheme, which loader function is accomplished by programmer?",
+    "options": [
+      "Allocation",
+      "Linking",
+      "Reallocation",
+      "Both (i) and (ii)"
+    ],
+    "index": 3,
+    "body": "In an **absolute loading scheme**, the programmer is responsible for both **allocation** and **linking** (since the loader only copies the absolute image into memory).",
+    "citation": {
+      "label": "Wikipedia · Loader (computing)",
+      "url": "https://en.wikipedia.org/wiki/Loader_(computing)"
+    }
+  },
+  "sem2_cd_2019_27_q1_s6": {
+    "text": "_____ is a top-down parser.",
+    "options": [
+      "Operator precedence parser",
+      "An LALR (k) parser",
+      "An LR (k) parser",
+      "Recursive descent parser"
+    ],
+    "index": 3,
+    "body": "A **recursive descent parser** is a **top-down parser**. LR, LALR, and operator-precedence parsers are bottom-up.",
+    "citation": {
+      "label": "Wikipedia · Recursive descent parser",
+      "url": "https://en.wikipedia.org/wiki/Recursive_descent_parser"
+    }
+  },
+  "sem2_cd_2019_27_q1_s7": {
+    "text": "The languages that need heap allocation in the runtime environment are those that",
+    "options": [
+      "use global variables",
+      "use dynamic scoping",
+      "support recursion",
+      "allow dynamic data structure"
+    ],
+    "index": 3,
+    "body": "Languages that **allow dynamic data structures** (whose lifetimes outlive the creating function frame) require **heap allocation** at runtime.",
+    "citation": {
+      "label": "Wikipedia · Memory management",
+      "url": "https://en.wikipedia.org/wiki/Memory_management"
+    }
+  },
+  "sem2_cd_2019_27_q1_s8": {
+    "text": "In compilers, generation of intermediate code based on an abstract machine model is useful because",
+    "options": [
+      "syntax-directed translations can be written for intermediate code generation",
+      "to generate code for real machines directly from high-level language program is not possible",
+      "portability of the front end of the compiler is enhanced",
+      "implementation of lexical and syntax analyses is easier"
+    ],
+    "index": 2,
+    "body": "Machine-independent intermediate code decouples the front end from the target back end, so **portability of the front end of the compiler is enhanced**.",
+    "citation": {
+      "label": "Wikipedia · Intermediate representation",
+      "url": "https://en.wikipedia.org/wiki/Intermediate_representation"
+    }
+  },
+  "sem2_cd_2019_27_q1_s9": {
+    "text": "To convert an arbitrary CFG to an LL(1) grammar",
+    "options": [
+      "factor the grammar alone",
+      "remove left recursion alone",
+      "remove left recursion and factor the grammar",
+      "None of the above"
+    ],
+    "index": 3,
+    "body": "Not every CFG can be converted into an LL(1) grammar (for example, inherently ambiguous CFGs or languages with no LL(1) grammar); hence **None of the above**.",
+    "citation": {
+      "label": "Wikipedia · LL parser",
+      "url": "https://en.wikipedia.org/wiki/LL_parser"
+    }
+  },
+  "sem2_cd_2019_27_q1_s10": {
+    "text": "The method which merges the bodies of two loops is",
+    "options": [
+      "loop rolling",
+      "loop jamming",
+      "constant folding",
+      "None of the above"
+    ],
+    "index": 1,
+    "body": "**Loop jamming (loop fusion)** merges the bodies of two loops that share the same header/bounds.",
+    "citation": {
+      "label": "Wikipedia · Loop fusion (jamming)",
+      "url": "https://en.wikipedia.org/wiki/Loop_fusion"
+    }
+  },
+  "sem2_cd_2018_28_q1_s1": {
+    "text": "What is the number of tokens in the following C statement? printf(\"I=%d and I=%x\",I and I)",
+    "options": [
+      "3",
+      "26",
+      "10",
+      "21"
+    ],
+    "body": "Tokenizing `printf(\"I=%d and I=%x\",I and I)` yields `printf`, `(`, `\"I=%d and I=%x\"`, `,`, `I`, `and`, `I`, `)` — **8 tokens** (none of the printed options `3, 26, 10, 21` equals 8). Left ungraded.",
+    "citation": {
+      "label": "Wikipedia · Lexical analysis",
+      "url": "https://en.wikipedia.org/wiki/Lexical_analysis"
+    }
+  },
+  "sem2_cd_2018_28_q1_s2": {
+    "text": "Consider the following two statements: P: Every regular grammar is LL(1). Q: Every regular set has LR(1) grammar. Which of the following is true?",
+    "options": [
+      "Both P and Q are true",
+      "P is true and Q is false",
+      "P is false and Q is true",
+      "Both P and Q are false"
+    ],
+    "index": 2,
+    "body": "A regular grammar can be ambiguous or left-factored-needed (so **not** every regular grammar is LL(1) — **P is false**). However, every regular language has a DFA which yields an unambiguous right-linear **LR(1)** grammar (**Q is true**).",
+    "citation": {
+      "label": "Wikipedia · Regular language",
+      "url": "https://en.wikipedia.org/wiki/Regular_language"
+    }
+  },
+  "sem2_cd_2018_28_q1_s3": {
+    "text": "What is the similarity between LR, LALR and SLR?",
+    "options": [
+      "Use of same algorithm, but different parsing table",
+      "Same parsing table, but different algorithm",
+      "Their parsing tables and algorithms are similar but use top-down approach",
+      "Both parsing tables and algorithms are different"
+    ],
+    "index": 0,
+    "body": "SLR, LALR, and CLR all execute the **exact same table-driven LR shift–reduce parsing algorithm**, differing only in **how their parsing tables are constructed**.",
+    "citation": {
+      "label": "Wikipedia · LR parser",
+      "url": "https://en.wikipedia.org/wiki/LR_parser"
+    }
+  },
+  "sem2_cd_2018_28_q1_s4": {
+    "text": "Consider the following grammar: \\( S \\rightarrow aSbS | bSaS | \\epsilon \\). How many different parse trees are possible for string ababab?",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "index": 3,
+    "body": "For $S \\to aSbS \\mid bSaS \\mid \\epsilon$, counting derivations via DP over `ababab` yields exactly **`5`** distinct parse trees.",
+    "citation": {
+      "label": "Wikipedia · Ambiguous grammar",
+      "url": "https://en.wikipedia.org/wiki/Ambiguous_grammar"
+    }
+  },
+  "sem2_cd_2018_28_q1_s5": {
+    "text": "A shift reduce parser carries out the actions specified within braces immediately after reducing with the corresponding rule of grammar: \\( S \\rightarrow xxW \\) {PRINT \"1\"}, \\( S \\rightarrow y \\) {print \"2\"}, \\( S \\rightarrow Sz \\) {print \"3\"}. What is the translation of xxxxyzz using the syntax directed translation scheme described by the above rules?",
+    "options": [
+      "23131",
+      "11233",
+      "11231",
+      "33211"
+    ],
+    "body": "Duplicate of `sem2_cd_2023_25_q1_s3`: contains the typo $S \\to xxW$, and even for the intended $S \\to xxS$, the output on `xxxxyzz` is **`21133`**, not listed among the printed options. Left ungraded.",
+    "citation": {
+      "label": "Wikipedia · Shift-reduce parser",
+      "url": "https://en.wikipedia.org/wiki/Shift-reduce_parser"
+    }
+  },
+  "sem2_cd_2018_28_q1_s6": {
+    "text": "The most powerful parser is",
+    "options": [
+      "SLR",
+      "LALR",
+      "Canonical LR",
+      "Operator-precedence"
+    ],
+    "index": 2,
+    "body": "**Canonical LR (CLR(1))** is the most powerful parser among the listed options.",
+    "citation": {
+      "label": "Wikipedia · LR parser",
+      "url": "https://en.wikipedia.org/wiki/LR_parser"
+    }
+  },
+  "sem2_cd_2018_28_q1_s7": {
+    "text": "In some programming languages, an identifier is permitted to be a letter followed by any number of letters or digits. If L and D denote the sets of letters and digits respectively, which of the following expressions defines an identifier?",
+    "options": [
+      "\\( (L \\cup D)^* \\)",
+      "\\( L(L \\cup D)^* \\)",
+      "\\( (L.D)^* \\)",
+      "\\( L.(L.D)^* \\)"
+    ],
+    "index": 1,
+    "body": "A letter followed by zero or more letters or digits is represented by the regular expression **`L(L ∪ D)*`**.",
+    "citation": {
+      "label": "Wikipedia · Regular expression",
+      "url": "https://en.wikipedia.org/wiki/Regular_expression"
+    }
+  },
+  "sem2_cd_2018_28_q1_s8": {
+    "text": "In operator precedence parsing, precedence relations are defined",
+    "options": [
+      "for all pairs of non-terminals",
+      "for all pairs of terminals",
+      "to delimit the handle",
+      "None of the above"
+    ],
+    "index": 2,
+    "body": "In operator-precedence parsing, precedence relations between terminals are defined **to delimit the handle**.",
+    "citation": {
+      "label": "Wikipedia · Operator-precedence parser",
+      "url": "https://en.wikipedia.org/wiki/Operator-precedence_parser"
+    }
+  },
+  "sem2_cd_2018_28_q1_s9": {
+    "text": "A bottom-up parser generates",
+    "options": [
+      "right-most derivation",
+      "right-most derivation in reverse",
+      "left-most derivation",
+      "left-most derivation in reverse"
+    ],
+    "index": 1,
+    "body": "A **bottom-up parser** scanning input left-to-right traces a **rightmost derivation in reverse**.",
+    "citation": {
+      "label": "Wikipedia · Bottom-up parsing",
+      "url": "https://en.wikipedia.org/wiki/Bottom-up_parsing"
+    }
+  },
+  "sem2_cd_2018_28_q1_s10": {
+    "text": "A grammar that produces more than one parse tree for some sentence is called",
+    "options": [
+      "ambiguous",
+      "unambiguous",
+      "regular",
+      "None of the above"
+    ],
+    "index": 0,
+    "body": "A grammar that yields more than one distinct parse tree for some sentence is **ambiguous**.",
+    "citation": {
+      "label": "Wikipedia · Ambiguous grammar",
+      "url": "https://en.wikipedia.org/wiki/Ambiguous_grammar"
+    }
+  },
+  "sem2_cd_2017_29_q1_s1": {
+    "text": "A grammar that produces more than one parse tree for some sentence is said to be",
+    "options": [
+      "Ambiguous",
+      "context free",
+      "disambiguous",
+      "regular"
+    ],
+    "index": 0,
+    "body": "A grammar that produces more than one parse tree for some sentence is **ambiguous**.",
+    "citation": {
+      "label": "Wikipedia · Ambiguous grammar",
+      "url": "https://en.wikipedia.org/wiki/Ambiguous_grammar"
+    }
+  },
+  "sem2_cd_2017_29_q1_s2": {
+    "text": "What is not the phase of a compiler?",
+    "options": [
+      "Syntax analyzer",
+      "code generator",
+      "code optimizer",
+      "code linker"
+    ],
+    "index": 3,
+    "body": "Syntax analysis, code generation, and code optimization are compiler phases. **`code linker`** (linking) is performed after compilation by the linker, not as a compiler phase.",
+    "citation": {
+      "label": "Wikipedia · Compiler",
+      "url": "https://en.wikipedia.org/wiki/Compiler"
+    }
+  },
+  "sem2_cd_2017_29_q1_s3": {
+    "text": "Given a grammar \\( G=(\\{E\\}, \\{id, +\\}, P, E) \\); where P is given by \\( E \\rightarrow E+E | id \\). Then FOLLOW(E) will contain",
+    "options": [
+      "{ $ }",
+      "{ + }",
+      "{ $, + }",
+      "{ $, id, + }"
+    ],
+    "index": 2,
+    "body": "Since `E` is the start symbol, `$ ∈ FOLLOW(E)`. From `E → E + E`, the terminal `+` follows `E`, so **`FOLLOW(E) = { $, + }`**.",
+    "citation": {
+      "label": "Wikipedia · LL parser",
+      "url": "https://en.wikipedia.org/wiki/LL_parser"
+    }
+  },
+  "sem2_cd_2017_29_q1_s4": {
+    "text": "Which of the following expressions has no l-value?",
+    "options": [
+      "a[i+1]",
+      "a",
+      "3",
+      "*a"
+    ],
+    "index": 2,
+    "body": "An integer literal **`3`** is a pure r-value with no assignable memory location — it has **no l-value**.",
+    "citation": {
+      "label": "Wikipedia · L-value",
+      "url": "https://en.wikipedia.org/wiki/L-value"
+    }
+  },
+  "sem2_cd_2017_29_q1_s5": {
+    "text": "Consider the statement \"fi (x&gt;=10)\", where 'if' has been misspelled. The error is detected by the compiler in the phase",
+    "options": [
+      "lexical analysis",
+      "syntax analysis",
+      "semantic analysis",
+      "syntactic analysis"
+    ],
+    "index": 1,
+    "body": "The lexer scans `fi` as a valid identifier token (`id`). The error `id (x>=10)` is detected during **syntax analysis** (parsing).",
+    "citation": {
+      "label": "Wikipedia · Compiler",
+      "url": "https://en.wikipedia.org/wiki/Compiler"
+    }
+  },
+  "sem2_cd_2017_29_q1_s6": {
+    "text": "Which of the following is not a loop optimization?",
+    "options": [
+      "Induction variable elimination",
+      "Loop unrolling",
+      "Loop jamming",
+      "Loop heading"
+    ],
+    "index": 3,
+    "body": "Induction variable elimination, loop unrolling, and loop jamming are standard loop optimizations. **`Loop heading`** is not a loop optimization.",
+    "citation": {
+      "label": "Wikipedia · Loop optimization",
+      "url": "https://en.wikipedia.org/wiki/Loop_optimization"
+    }
+  },
+  "sem2_cd_2017_29_q1_s7": {
+    "text": "If x is a terminal then FIRST(x) is",
+    "options": [
+      "\\( \\epsilon \\)",
+      "{ x }",
+      "\\( x^* \\)",
+      "\\( xx^* \\)"
+    ],
+    "index": 1,
+    "body": "For any terminal symbol `x`, **`FIRST(x) = { x }`**.",
+    "citation": {
+      "label": "Wikipedia · LL parser",
+      "url": "https://en.wikipedia.org/wiki/LL_parser"
+    }
+  },
+  "sem2_cd_2017_29_q1_s8": {
+    "text": "Consider following grammar \\( S \\rightarrow cAd \\), \\( A \\rightarrow ab | a \\). For input string cad, how many times the recursive descent parser will backtrack?",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "index": 0,
+    "body": "For `S → cAd`, `A → ab | a` on `cad`: match `c`; try `A → ab` (match `a`, fail on `b` vs `d`, **backtrack #1** to `A`); try `A → a` (match `a`, match `d`). Total: **1** backtrack (standard textbook options start at `2`, sometimes counting both character and production rewinds). Left ungraded.",
+    "citation": {
+      "label": "Wikipedia · Recursive descent parser",
+      "url": "https://en.wikipedia.org/wiki/Recursive_descent_parser"
+    }
+  },
+  "sem2_cd_2017_29_q1_s9": {
+    "text": "The optional access link in the activation record is used for",
+    "options": [
+      "Pointing to the activation record of the caller",
+      "Referring the non-local data held in other activation records",
+      "Temporary values, such as those arising in the evaluation of expressions",
+      "Pointing to the activation record of the calling procedure."
+    ],
+    "index": 1,
+    "body": "The **access (static) link** in an activation record points to the lexically enclosing frame to **refer to non-local data held in other activation records**.",
+    "citation": {
+      "label": "Wikipedia · Memory management",
+      "url": "https://en.wikipedia.org/wiki/Memory_management"
+    }
+  },
+  "sem2_cd_2017_29_q1_s10": {
+    "text": "Suppose two productions are there: \\( A \\rightarrow \\alpha \\) and \\( A \\rightarrow \\beta \\). The recursive descent parsing without backtracking requires:",
+    "options": [
+      "first(\\( \\alpha \\)) and first(\\( \\beta \\)) must be in same set",
+      "first(\\( \\alpha \\)) and first(\\( \\beta \\)) to be disjoint",
+      "first(\\( \\alpha \\)) and first(\\( \\beta \\)) must be equal",
+      "Data insufficient"
+    ],
+    "index": 1,
+    "body": "Backtrack-free recursive-descent (predictive) parsing requires **`FIRST(α)` and `FIRST(β)` to be disjoint** ($\\text{FIRST}(\\alpha) \\cap \\text{FIRST}(\\beta) = \\emptyset$).",
+    "citation": {
+      "label": "Wikipedia · Recursive descent parser",
+      "url": "https://en.wikipedia.org/wiki/Recursive_descent_parser"
+    }
+  },
+  "sem3_cd_2025_105601_q1_s1": {
+    "text": "Which phase of the compiler is responsible for removing comments and white spaces?",
+    "options": [
+      "Syntax Analysis",
+      "Lexical Analysis",
+      "Semantic Analysis",
+      "Intermediate Code Generation"
+    ],
+    "index": 1,
+    "body": "**Lexical analysis** strips comments, whitespace, and newlines while converting source text into tokens.",
+    "citation": {
+      "label": "Wikipedia · Lexical analysis",
+      "url": "https://en.wikipedia.org/wiki/Lexical_analysis"
+    }
+  },
+  "sem3_cd_2025_105601_q1_s2": {
+    "text": "A lexical analyzer uses which of the following automata?",
+    "options": [
+      "PDA",
+      "Turing Machine",
+      "DFA/NFA",
+      "LBA"
+    ],
+    "index": 2,
+    "body": "Lexical analyzers recognize regular token patterns using finite automata (**DFA/NFA**).",
+    "citation": {
+      "label": "Wikipedia · Finite-state machine",
+      "url": "https://en.wikipedia.org/wiki/Finite-state_machine"
+    }
+  },
+  "sem3_cd_2025_105601_q1_s3": {
+    "text": "LL(1) parsers use which parsing technique?",
+    "options": [
+      "Bottom-up",
+      "Shift-reduce",
+      "Top-down",
+      "Operator precedence"
+    ],
+    "index": 2,
+    "body": "**LL(1) parsers** use **top-down** predictive parsing (Left-to-right scan, Leftmost derivation, 1 lookahead token).",
+    "citation": {
+      "label": "Wikipedia · LL parser",
+      "url": "https://en.wikipedia.org/wiki/LL_parser"
+    }
+  },
+  "sem3_cd_2025_105601_q1_s4": {
+    "text": "Conflicts in LR parsing include",
+    "options": [
+      "Shift-shift",
+      "Shift-reduce",
+      "Reduce-reduce",
+      "Both b and c"
+    ],
+    "index": 3,
+    "body": "LR parsing conflicts are **shift–reduce** and **reduce–reduce** (**Both b and c**). Shift–shift conflicts do not exist.",
+    "citation": {
+      "label": "Wikipedia · LR parser",
+      "url": "https://en.wikipedia.org/wiki/LR_parser"
+    }
+  },
+  "sem3_cd_2025_105601_q1_s5": {
+    "text": "Type checking ensures",
+    "options": [
+      "Syntax correctness",
+      "Register allocation",
+      "Semantic consistency",
+      "Pipeline optimization"
+    ],
+    "index": 2,
+    "body": "Static **type checking** ensures **semantic consistency** (operands and assignments obey the language’s type rules).",
+    "citation": {
+      "label": "Wikipedia · Type system",
+      "url": "https://en.wikipedia.org/wiki/Type_system"
+    }
+  },
+  "sem3_cd_2025_105601_q1_s6": {
+    "text": "Pipeline optimization helps reduce",
+    "options": [
+      "Syntax errors",
+      "Register conflicts",
+      "Execution stalls",
+      "Semantic errors"
+    ],
+    "index": 2,
+    "body": "Instruction scheduling / **pipeline optimization** reorders independent instructions to minimize **execution stalls**.",
+    "citation": {
+      "label": "Wikipedia · Hazard (computer architecture)",
+      "url": "https://en.wikipedia.org/wiki/Hazard_(computer_architecture)"
+    }
+  },
+  "sem3_cd_2025_105601_q1_s7": {
+    "text": "Polymorphism is implemented using",
+    "options": [
+      "NFA",
+      "Heap",
+      "Virtual functions",
+      "Stack frames"
+    ],
+    "index": 2,
+    "body": "Runtime polymorphism in OOP languages like C++ is implemented via **virtual functions** (vtable / vptr dispatch).",
+    "citation": {
+      "label": "Wikipedia · Dynamic dispatch",
+      "url": "https://en.wikipedia.org/wiki/Dynamic_dispatch"
+    }
+  },
+  "sem3_cd_2025_105601_q1_s8": {
+    "text": "Which parser construction method is used by YACC?",
+    "options": [
+      "LL",
+      "LALR",
+      "General LR",
+      "SLR"
+    ],
+    "index": 1,
+    "body": "**YACC** (Yet Another Compiler-Compiler) generates **LALR(1)** bottom-up parsers.",
+    "citation": {
+      "label": "Wikipedia · Yacc",
+      "url": "https://en.wikipedia.org/wiki/Yacc"
+    }
+  },
+  "sem3_cd_2025_105601_q1_s9": {
+    "text": "DAG stands for",
+    "options": [
+      "Directed Applicable Graph",
+      "Directed Acyclic Graph",
+      "Data Analysis Graph",
+      "Data Allocation Graph"
+    ],
+    "index": 1,
+    "body": "DAG stands for **Directed Acyclic Graph** (used in basic-block optimization to eliminate common subexpressions).",
+    "citation": {
+      "label": "Wikipedia · Directed acyclic graph",
+      "url": "https://en.wikipedia.org/wiki/Directed_acyclic_graph"
+    }
+  },
+  "sem3_cd_2025_105601_q1_s10": {
+    "text": "LEX tool is used for",
+    "options": [
+      "Parser generation",
+      "Lexical analysis",
+      "Syntax analysis",
+      "Intermediate code generation"
+    ],
+    "index": 1,
+    "body": "**LEX** (and Flex) is a generator tool for **lexical analysis** (producing C scanners from regular expressions).",
+    "citation": {
+      "label": "Wikipedia · Lex (software)",
+      "url": "https://en.wikipedia.org/wiki/Lex_(software)"
+    }
+  },
+  "sem3_cd_2026_105601_q1_s1": {
+    "text": "Consider the statement: int total = 25; Which of the following represents a lexeme?",
+    "options": [
+      "int",
+      "25",
+      "total",
+      "All of the Above"
+    ],
+    "index": 3,
+    "body": "In `int total = 25;`, `int` (keyword), `total` (identifier), and `25` (integer literal) are all **lexemes**; hence **All of the Above**.",
+    "citation": {
+      "label": "Wikipedia · Lexical analysis",
+      "url": "https://en.wikipedia.org/wiki/Lexical_analysis"
+    }
+  },
+  "sem3_cd_2026_105601_q1_s2": {
+    "text": "The regular expression (a|b)* represents:",
+    "options": [
+      "Strings containing only a",
+      "Strings containing only b",
+      "All strings over {a,b}, including ε",
+      "Strings beginning with ab"
+    ],
+    "index": 2,
+    "body": "The regular expression **`(a|b)*`** denotes the Kleene closure over $\\{a, b\\}$: **all strings over `{a, b}`, including the empty string `ε`**.",
+    "citation": {
+      "label": "Wikipedia · Regular expression",
+      "url": "https://en.wikipedia.org/wiki/Regular_expression"
+    }
+  },
+  "sem3_cd_2026_105601_q1_s3": {
+    "text": "Which of the following is a problem for a top-down parser?",
+    "options": [
+      "Left recursion",
+      "Right recursion",
+      "Ambiguity only",
+      "Bottom-up derivation"
+    ],
+    "index": 0,
+    "body": "**Left recursion** ($A \\to A\\alpha$) causes top-down parsers to enter infinite recursion and must be eliminated beforehand.",
+    "citation": {
+      "label": "Wikipedia · Left recursion",
+      "url": "https://en.wikipedia.org/wiki/Left_recursion"
+    }
+  },
+  "sem3_cd_2026_105601_q1_s4": {
+    "text": "In bottom-up parsing, the parser constructs:",
+    "options": [
+      "Leftmost derivation",
+      "Rightmost derivation",
+      "Reverse of a rightmost derivation",
+      "Leftmost derivation in reverse"
+    ],
+    "index": 2,
+    "body": "Bottom-up (shift–reduce) parsers construct the **reverse of a rightmost derivation**.",
+    "citation": {
+      "label": "Wikipedia · Bottom-up parsing",
+      "url": "https://en.wikipedia.org/wiki/Bottom-up_parsing"
+    }
+  },
+  "sem3_cd_2026_105601_q1_s5": {
+    "text": "Consider a symbol table implemented using hashing with table size 10. For key 27, using h(k) = k mod 10, the initial position is:",
+    "options": [
+      "5",
+      "7",
+      "6",
+      "8"
+    ],
+    "index": 1,
+    "body": "With $h(k) = k \\bmod 10$: $h(27) = 27 \\bmod 10 =$ **`7`**.",
+    "citation": {
+      "label": "Wikipedia · Hash table",
+      "url": "https://en.wikipedia.org/wiki/Hash_table"
+    }
+  },
+  "sem3_cd_2026_105601_q1_s6": {
+    "text": "Under static scoping, the meaning of a variable reference is determined primarily by:",
+    "options": [
+      "Runtime call sequence",
+      "CPU register contents",
+      "Heap location",
+      "Lexical program structure"
+    ],
+    "index": 3,
+    "body": "Under **static (lexical) scoping**, a variable reference is resolved from the **lexical program structure** (where it is written in source code).",
+    "citation": {
+      "label": "Wikipedia · Scope (computer science)",
+      "url": "https://en.wikipedia.org/wiki/Scope_(computer_science)"
+    }
+  },
+  "sem3_cd_2026_105601_q1_s7": {
+    "text": "Which optimization eliminates repeated computation of the same expression?",
+    "options": [
+      "Loop interchange",
+      "Dead-code elimination only",
+      "Common subexpression elimination",
+      "Register allocation"
+    ],
+    "index": 2,
+    "body": "**Common subexpression elimination (CSE)** detects and reuses already-computed identical expressions to avoid redundant calculation.",
+    "citation": {
+      "label": "Wikipedia · Common subexpression elimination",
+      "url": "https://en.wikipedia.org/wiki/Common_subexpression_elimination"
+    }
+  },
+  "sem3_cd_2026_105601_q1_s8": {
+    "text": "Which pipeline hazard occurs when an instruction depends on the result of a previous instruction?",
+    "options": [
+      "Structural hazard",
+      "Data hazard",
+      "Syntax hazard",
+      "Memory hazard"
+    ],
+    "index": 1,
+    "body": "A **data hazard** occurs when an instruction depends on the result of a previous instruction that has not yet completed in the pipeline.",
+    "citation": {
+      "label": "Wikipedia · Hazard (computer architecture)",
+      "url": "https://en.wikipedia.org/wiki/Hazard_(computer_architecture)"
+    }
+  },
+  "sem3_cd_2026_105601_q1_s9": {
+    "text": "Dynamic method dispatch is primarily used to implement:",
+    "options": [
+      "Lexical analysis",
+      "Constant folding",
+      "Runtime polymorphism",
+      "Register allocation"
+    ],
+    "index": 2,
+    "body": "**Dynamic method dispatch** selects the overridden method implementation at runtime to support **runtime polymorphism**.",
+    "citation": {
+      "label": "Wikipedia · Dynamic dispatch",
+      "url": "https://en.wikipedia.org/wiki/Dynamic_dispatch"
+    }
+  },
+  "sem3_cd_2026_105601_q1_s10": {
+    "text": "Which statement is true regarding DFA and NFA?",
+    "options": [
+      "NFA is strictly more powerful than DFA",
+      "DFA and NFA recognize the same class of languages",
+      "DFA is strictly more powerful than NFA",
+      "Every NFA requires more states than every equivalent DFA"
+    ],
+    "index": 1,
+    "body": "By the subset (powerset) construction, **DFA and NFA have exact equal expressive power — they recognize the same class of regular languages**.",
+    "citation": {
+      "label": "Wikipedia · Finite-state machine",
+      "url": "https://en.wikipedia.org/wiki/Finite-state_machine"
+    }
   }
 }

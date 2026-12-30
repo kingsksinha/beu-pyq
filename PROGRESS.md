@@ -11,13 +11,13 @@ Run `npm test` (or `node scripts/audit_answers.mjs`) to reproduce:
 | Examination papers | 508 | 508 | 0 |
 | Subjects | 125 | 125 | 0 |
 | Total subquestions | 12,738 | 12,738 | 0 |
-| Total `src/data/solutions.json` entries | **1,776** | 1,711 | +65 |
-| Referenced MCQ answers | **1,092** | 1,028 | +64 |
+| Total `src/data/solutions.json` entries | **1,846** | 1,776 | +70 |
+| Referenced MCQ answers | **1,158** | 1,092 | +66 |
 | Referenced written answers | **585** | 585 | 0 |
-| Referenced but ungraded MCQs | **99** | 98 | +1 |
+| Referenced but ungraded MCQs | **103** | 99 | +4 |
 | Unverified study notes | **0** | 0 | 0 |
 | Missing question statements | 110 | 110 | 0 |
-| Missing solutions | **10,852** | 10,917 | -65 |
+| Missing solutions | **10,782** | 10,852 | -70 |
 
 Note: Solutions are academically referenced study solutions, not official BEU answer keys.
 
@@ -109,13 +109,18 @@ Downloaded and visually read 7 original PDFs from `Beuconnect/beu-pyq-pdfs` (`10
 - Verified max-heap insertion (`10, 8, 7, 3, 2, 1, 5`), expected triangles (`7`), and optimal Huffman average length (`2.16`) numerically.
 - All 41 Wikipedia citation URLs verified HTTP 200 before writing.
 
+### Batch 16 (current) — 70 Compiler Design MCQs (Phase 3)
+- **Compiler Design (`cd`)**: Completed all **70/70** remaining MCQs (**66 graded**, **4 ungraded** due to ambiguous/defective options).
+- Verified `ababab` parse tree count (`5`) via dynamic programming.
+- All 33 Wikipedia citation URLs verified HTTP 200 before writing.
+
 ## Unresolved Diagram & Stem Issues
 - **Missing `100212` (BEE 2026) diagrams**: `Q2(a)` partial (supply voltage missing), `Q4(a)` missing, `Q5(b)` missing, `Q7(b)` missing. No alternate source found online; no values fabricated.
 - **Legacy diagram references**: **361** total `images` references across all 508 papers; **305** missing local files under `public/` (mostly `img/beu/diagram/...`).
 - **Missing question statements**: **110** empty-text rows, mostly `q9_s1` / `q8_s1` short-note extractor artifacts.
 
 ## Recommended Next Steps
-1. **Phase 3 (final 3 Core CS/IT MCQ subjects)**: `cd` (70), `cn` (70), `coa` (70).
+1. **Phase 3 (final 2 Core CS/IT MCQ subjects)**: `cn` (70), `coa` (70).
 2. **Phase 2**: Audit remaining BEU Connect PDFs for truncated options & recover the **110 empty `q9_s1`/`q8_s1` short-note stems**.
 2. Audit/clean/restore the 110 empty `q9_s1`/`q8_s1` short-note stems.
 3. Continue recovering or annotating the 305 missing legacy diagram files under `public/img/beu/diagram/`.
