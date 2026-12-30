@@ -11,13 +11,13 @@ Run `npm test` (or `node scripts/audit_answers.mjs`) to reproduce:
 | Examination papers | 508 | 508 | 0 |
 | Subjects | 125 | 125 | 0 |
 | Total subquestions | 12,738 | 12,738 | 0 |
-| Total `src/data/solutions.json` entries | **2,146** | 1,986 | +160 |
-| Referenced MCQ answers | **1,445** | 1,296 | +149 |
+| Total `src/data/solutions.json` entries | **2,214** | 2,146 | +68 |
+| Referenced MCQ answers | **1,510** | 1,445 | +65 |
 | Referenced written answers | **585** | 585 | 0 |
-| Referenced but ungraded MCQs | **116** | 105 | +11 |
+| Referenced but ungraded MCQs | **119** | 116 | +3 |
 | Unverified study notes | **0** | 0 | 0 |
 | Missing question statements | 110 | 110 | 0 |
-| Missing solutions | **10,482** | 10,642 | -160 |
+| Missing solutions | **10,414** | 10,482 | -68 |
 
 Note: Solutions are academically referenced study solutions, not official BEU answer keys.
 
@@ -121,10 +121,14 @@ Downloaded and visually read 7 original PDFs from `Beuconnect/beu-pyq-pdfs` (`10
 - All 86 Wikipedia citation URLs verified HTTP 200 before writing.
 - **Milestone:** 100% of Core CS/IT MCQs (`ai`, `dsa`, `os`, `dbms`, `cpp`, `se`, `java`, `daa`, `cd`, `cn`, `coa`) are now complete!
 
-### Batch 19 & 20 (current) — 160 Biology & Discrete Math MCQs (**Crossed 2,100+ Total Solutions!**)
+### Batch 19 & 20 (`e801506`) — 160 Biology & Discrete Math MCQs (**Crossed 2,100+ Total Solutions!**)
 - **Biology for Engineers (`bio`)**: Completed all **80/80** remaining MCQs (**75 graded**, **5 ungraded** due to multiple valid answers: hereditary disease, antibiotic-producing microbes, DNA vs RNA bases ×2, protein hormone).
 - **Discrete Mathematics (`discrete`)**: Completed all **80/80** remaining MCQs (**74 graded**, **6 ungraded** due to ring-theory MSQ, composition sign typo, missing symbolic option, glb/lub typo, contradictory degree sum, two non-congruent mod 7 pairs).
 - All 107 Wikipedia citation URLs verified HTTP 200 before writing.
+
+### Batch 21 (current) — 68 Formal Languages & Automata Theory MCQs (**Crossed 1,500+ Referenced MCQs!**)
+- **Formal Languages & Automata Theory (`formal`)**: Completed all **68/68** remaining MCQs (**65 graded**, **3 ungraded**: `2019_58_q1_s3` two equivalent regex pairs, `2019_58_q1_s7` contradictory recursive/RE typo, `2021_56_q1_s1` malformed option array).
+- All 37 Wikipedia citation URLs verified HTTP 200 before writing.
 
 ## Unresolved Diagram & Stem Issues
 - **Missing `100212` (BEE 2026) diagrams**: `Q2(a)` partial (supply voltage missing), `Q4(a)` missing, `Q5(b)` missing, `Q7(b)` missing. No alternate source found online; no values fabricated.
@@ -132,7 +136,7 @@ Downloaded and visually read 7 original PDFs from `Beuconnect/beu-pyq-pdfs` (`10
 - **Missing question statements**: **110** empty-text rows, mostly `q9_s1` / `q8_s1` short-note extractor artifacts.
 
 ## Recommended Next Steps
-1. **Phase 3 (Common / CS-adjacent & Core Engineering MCQs)**: `formal` (68), `math3` (75), `fluid` (80), `geology` (70).
+1. **Phase 3 (Common & Core Engineering MCQs)**: `math3` (75), `fluid` (80), `geology` (70), `hydraulic` (70).
 2. **Phase 2**: Audit remaining BEU Connect PDFs for truncated options & recover the **110 empty `q9_s1`/`q8_s1` short-note stems**.
 2. Audit/clean/restore the 110 empty `q9_s1`/`q8_s1` short-note stems.
 3. Continue recovering or annotating the 305 missing legacy diagram files under `public/img/beu/diagram/`.

@@ -27938,5 +27938,1021 @@
       "url": "https://en.wikipedia.org/wiki/Handshaking_lemma"
     },
     "index": 2
+  },
+  "sem2_formal_2026_105402_q1_s1": {
+    "text": "A context-free grammar belongs to",
+    "options": [
+      "Type 0",
+      "Type 1",
+      "Type 2",
+      "Type 3"
+    ],
+    "body": "In the Chomsky hierarchy, context-free grammars (CFGs) are Type-2 grammars.",
+    "citation": {
+      "label": "Wikipedia — Chomsky hierarchy",
+      "url": "https://en.wikipedia.org/wiki/Chomsky_hierarchy"
+    },
+    "index": 2
+  },
+  "sem2_formal_2026_105402_q1_s2": {
+    "text": "A string containing no symbols is called",
+    "options": [
+      "Universal string",
+      "Terminal string",
+      "Infinite string",
+      "Empty string"
+    ],
+    "body": "A string of length zero containing no symbols is called the empty string (denoted ε or λ).",
+    "citation": {
+      "label": "Wikipedia — Empty string",
+      "url": "https://en.wikipedia.org/wiki/Empty_string"
+    },
+    "index": 3
+  },
+  "sem2_formal_2026_105402_q1_s3": {
+    "text": "DFA minimization aims to reduce the number of",
+    "options": [
+      "States",
+      "Input symbols",
+      "Languages",
+      "Alphabets"
+    ],
+    "body": "DFA minimization constructs an equivalent deterministic finite automaton with the minimum possible number of states.",
+    "citation": {
+      "label": "Wikipedia — DFA minimization",
+      "url": "https://en.wikipedia.org/wiki/DFA_minimization"
+    },
+    "index": 0
+  },
+  "sem2_formal_2026_105402_q1_s4": {
+    "text": "Regular languages are closed under",
+    "options": [
+      "Union",
+      "Intersection",
+      "Complement",
+      "All of these"
+    ],
+    "body": "Regular languages are closed under union, intersection, complement, concatenation, and Kleene star.",
+    "citation": {
+      "label": "Wikipedia — Regular language",
+      "url": "https://en.wikipedia.org/wiki/Regular_language"
+    },
+    "index": 3
+  },
+  "sem2_formal_2026_105402_q1_s5": {
+    "text": "Which normal form permits productions A→BC or A→a, with suitable restrictions?",
+    "options": [
+      "Chomsky normal form",
+      "Regular form only",
+      "Greibach normal form",
+      "Unrestricted form"
+    ],
+    "body": "Chomsky Normal Form (CNF) restricts every production to \\(A \\to BC\\) or \\(A \\to a\\) (with \\(S \\to \\varepsilon\\) permitted if ε is in the language).",
+    "citation": {
+      "label": "Wikipedia — Chomsky normal form",
+      "url": "https://en.wikipedia.org/wiki/Chomsky_normal_form"
+    },
+    "index": 0
+  },
+  "sem2_formal_2026_105402_q1_s6": {
+    "text": "A context-sensitive grammar generally uses",
+    "options": [
+      "Non-contracting productions",
+      "Only right-linear productions",
+      "Only A→ a productions",
+      "No non-terminals"
+    ],
+    "body": "A context-sensitive grammar (Type-1) uses non-contracting productions where \\(|\\alpha| \\le |\\beta|\\) (except optionally \\(S \\to \\varepsilon\\)).",
+    "citation": {
+      "label": "Wikipedia — Context-sensitive grammar",
+      "url": "https://en.wikipedia.org/wiki/Context-sensitive_grammar"
+    },
+    "index": 0
+  },
+  "sem2_formal_2026_105402_q1_s7": {
+    "text": "Every Turing-decidable language is",
+    "options": [
+      "Non-recognizable",
+      "Non-computable",
+      "Undecidable",
+      "Turing-recognizable"
+    ],
+    "body": "Every Turing-decidable (recursive) language is also Turing-recognizable (recursively enumerable), because a decider is a recognizer that always halts.",
+    "citation": {
+      "label": "Wikipedia — Recursive language",
+      "url": "https://en.wikipedia.org/wiki/Recursive_language"
+    },
+    "index": 3
+  },
+  "sem2_formal_2026_105402_q1_s8": {
+    "text": "A Turing-decidable language is one for which a TM",
+    "options": [
+      "Has no accepting state",
+      "Never halts",
+      "Halts on every input",
+      "Accepts only some inputs and loops on others"
+    ],
+    "body": "A language is Turing-decidable if there exists a Turing machine that accepts all strings in the language, rejects all others, and halts on every input.",
+    "citation": {
+      "label": "Wikipedia — Recursive language",
+      "url": "https://en.wikipedia.org/wiki/Recursive_language"
+    },
+    "index": 2
+  },
+  "sem2_formal_2026_105402_q1_s9": {
+    "text": "A universal Turing machine can",
+    "options": [
+      "Simulate other Turing machines",
+      "Recognize only regular languages",
+      "Minimize every CFG",
+      "Solve every undecidable problem"
+    ],
+    "body": "A universal Turing machine (UTM) reads an encoding of another Turing machine and its input and simulates that machine's execution.",
+    "citation": {
+      "label": "Wikipedia — Universal Turing machine",
+      "url": "https://en.wikipedia.org/wiki/Universal_Turing_machine"
+    },
+    "index": 0
+  },
+  "sem2_formal_2026_105402_q1_s10": {
+    "text": "Rice's theorem applies to nontrivial properties of",
+    "options": [
+      "Input alphabets only",
+      "Languages recognized by Turing machines",
+      "DFA state names only",
+      "Sorting methods"
+    ],
+    "body": "Rice's theorem states that every nontrivial semantic property of the languages recognized by Turing machines is undecidable.",
+    "citation": {
+      "label": "Wikipedia — Rice's theorem",
+      "url": "https://en.wikipedia.org/wiki/Rice%27s_theorem"
+    },
+    "index": 1
+  },
+  "sem3_formal_2018_59_q1_s1": {
+    "text": "Regular expressions are closed under",
+    "options": [
+      "union",
+      "intersection",
+      "Kleene star",
+      "All of the above"
+    ],
+    "body": "The class of languages denoted by regular expressions (regular languages) is closed under union, intersection, and Kleene star.",
+    "citation": {
+      "label": "Wikipedia — Regular expression",
+      "url": "https://en.wikipedia.org/wiki/Regular_expression"
+    },
+    "index": 3
+  },
+  "sem3_formal_2018_59_q1_s2": {
+    "text": "Extended transition function is",
+    "options": [
+      "\\( Q \\times \\Sigma^* \\rightarrow Q \\)",
+      "\\( Q \\times \\Sigma^* \\rightarrow \\Sigma \\)",
+      "\\( Q \\times \\Sigma \\rightarrow Q \\)",
+      "\\( Q \\times \\Sigma \\rightarrow \\Sigma \\)"
+    ],
+    "body": "The extended transition function \\(\\hat{\\delta}\\) takes a state and an entire input string and returns a state: \\(Q \\times \\Sigma^* \\to Q\\).",
+    "citation": {
+      "label": "Wikipedia — Deterministic finite automaton",
+      "url": "https://en.wikipedia.org/wiki/Deterministic_finite_automaton"
+    },
+    "index": 0
+  },
+  "sem3_formal_2018_59_q1_s3": {
+    "text": "From the options given below, the pair having different expressive powers is",
+    "options": [
+      "deterministic pushdown automata (DPDA) and non-deterministic pushdown automata (NPDA)",
+      "deterministic finite automata (DFA) and non-deterministic finite automata (NFA)",
+      "single-tape turing machine and multi-tape turing machine",
+      "deterministic single-tape turing machine and non-deterministic single-tape turing machine"
+    ],
+    "body": "DPDAs accept only deterministic context-free languages, a strict subset of the CFLs accepted by NPDAs. All other listed pairs have equal expressive power.",
+    "citation": {
+      "label": "Wikipedia — Deterministic pushdown automaton",
+      "url": "https://en.wikipedia.org/wiki/Deterministic_pushdown_automaton"
+    },
+    "index": 0
+  },
+  "sem3_formal_2018_59_q1_s4": {
+    "text": "For the language \\( \\{a^p \\mid p \\text{ is a prime}\\} \\), the statement which holds true is",
+    "options": [
+      "it is not regular but context-free",
+      "it is regular but not context-free",
+      "it is neither regular nor context-free, but accepted by a turing machine",
+      "it is not accepted by turing machine"
+    ],
+    "body": "By the pumping lemmas, \\(\\{a^p \\mid p \\text{ prime}\\}\\) is neither regular nor context-free, but it is decidable and hence accepted by a Turing machine.",
+    "citation": {
+      "label": "Wikipedia — Pumping lemma for regular languages",
+      "url": "https://en.wikipedia.org/wiki/Pumping_lemma_for_regular_languages"
+    },
+    "index": 2
+  },
+  "sem3_formal_2018_59_q1_s5": {
+    "text": "Which one of the following statements is true?",
+    "options": [
+      "The intersection of two context-free languages is context-free.",
+      "A context-free language can always be accepted by a deterministic push-down automaton.",
+      "The union of two context-free languages is context-free.",
+      "The complement of a context-free language is context-free."
+    ],
+    "body": "Context-free languages are closed under union, concatenation, and Kleene star, but not under intersection or complementation.",
+    "citation": {
+      "label": "Wikipedia — Context-free language",
+      "url": "https://en.wikipedia.org/wiki/Context-free_language"
+    },
+    "index": 2
+  },
+  "sem3_formal_2018_59_q1_s6": {
+    "text": "A class of language that is closed under",
+    "options": [
+      "union and complementation has to be closed under intersection",
+      "intersection and complement has to be closed under union",
+      "union and intersection has to be closed under complementation",
+      "Both (i) and (ii)"
+    ],
+    "body": "By De Morgan's laws, closure under union and complement implies closure under intersection, and closure under intersection and complement implies closure under union.",
+    "citation": {
+      "label": "Wikipedia — De Morgan's laws",
+      "url": "https://en.wikipedia.org/wiki/De_Morgan%27s_laws"
+    },
+    "index": 3
+  },
+  "sem3_formal_2018_59_q1_s7": {
+    "text": "CFG can be recognized by",
+    "options": [
+      "a push-down automaton",
+      "a 2-way linear bounded automaton",
+      "Both (i) and (ii)",
+      "None of the above"
+    ],
+    "body": "Every CFL is recognized by a nondeterministic pushdown automaton, and since CFL ⊆ CSL, it is also recognized by a linear bounded automaton (2-way LBA).",
+    "citation": {
+      "label": "Wikipedia — Pushdown automaton",
+      "url": "https://en.wikipedia.org/wiki/Pushdown_automaton"
+    },
+    "index": 2
+  },
+  "sem3_formal_2018_59_q1_s8": {
+    "text": "A given grammar is called ambiguous, if",
+    "options": [
+      "two or more productions have the same non-terminal on the left-hand side",
+      "a derivation tree has more than one associated sentence",
+      "there is a sentence with more than one derivation tree corresponding to it",
+      "brackets are not present in the grammar"
+    ],
+    "body": "A grammar is ambiguous if there exists at least one string in its language with two or more distinct parse (derivation) trees.",
+    "citation": {
+      "label": "Wikipedia — Ambiguous grammar",
+      "url": "https://en.wikipedia.org/wiki/Ambiguous_grammar"
+    },
+    "index": 2
+  },
+  "sem3_formal_2018_59_q1_s9": {
+    "text": "The output of the Mealy machine depends",
+    "options": [
+      "only on present state",
+      "only on current input symbol",
+      "both on present state and current input symbol",
+      "None of the above"
+    ],
+    "body": "In a Mealy machine, the output depends on both the present state and the current input symbol (unlike a Moore machine).",
+    "citation": {
+      "label": "Wikipedia — Mealy machine",
+      "url": "https://en.wikipedia.org/wiki/Mealy_machine"
+    },
+    "index": 2
+  },
+  "sem3_formal_2018_59_q1_s10": {
+    "text": "The logic of pumping lemma is a good example of",
+    "options": [
+      "pigeon-hole principle",
+      "divide-and-conquer technique",
+      "recursion",
+      "iteration"
+    ],
+    "body": "The pumping lemma uses the pigeonhole principle: a string longer than the number of states must revisit some state.",
+    "citation": {
+      "label": "Wikipedia — Pumping lemma for regular languages",
+      "url": "https://en.wikipedia.org/wiki/Pumping_lemma_for_regular_languages"
+    },
+    "index": 0
+  },
+  "sem3_formal_2019_58_q1_s1": {
+    "text": "The word 'formal' in formal languages means",
+    "options": [
+      "they are unnecessary, in reality",
+      "the symbols used have well-defined meaning",
+      "only the form of the string of symbols is significant",
+      "None of the above"
+    ],
+    "body": "In formal language theory, \"formal\" means only the syntactic form/rules governing symbol strings matter, independent of semantic meaning.",
+    "citation": {
+      "label": "Wikipedia — Formal language",
+      "url": "https://en.wikipedia.org/wiki/Formal_language"
+    },
+    "index": 2
+  },
+  "sem3_formal_2019_58_q1_s2": {
+    "text": "Which of the following statements is true?",
+    "options": [
+      "If a language is context-free, it can always be accepted by a deterministic push-down automaton.",
+      "The union of two context-free languages is context-free.",
+      "The intersection of two context-free languages is context-free.",
+      "The complement of a context-free language is context-free."
+    ],
+    "body": "CFLs are closed under union, whereas they are not closed under intersection or complementation, and not every CFL is accepted by a DPDA.",
+    "citation": {
+      "label": "Wikipedia — Context-free language",
+      "url": "https://en.wikipedia.org/wiki/Context-free_language"
+    },
+    "index": 1
+  },
+  "sem3_formal_2019_58_q1_s3": {
+    "text": "Which of the following pairs of regular expressions are equivalent?",
+    "options": [
+      "\\( x^* \\) and \\( x^*x \\)",
+      "\\( 1(01)^* \\) and \\( (10)^*1 \\)",
+      "\\( x(xx)^* \\) and \\( (xx)^*x \\)",
+      "All of the above"
+    ],
+    "body": "Ungraded because two pairs are equivalent: both \\(1(01)^*\\) and \\((10)^*1\\) denote the same language (alternating strings starting and ending with 1), and both \\(x(xx)^*\\) and \\((xx)^*x\\) denote odd-length strings of \\(x\\).",
+    "citation": {
+      "label": "Wikipedia — Regular expression",
+      "url": "https://en.wikipedia.org/wiki/Regular_expression"
+    }
+  },
+  "sem3_formal_2019_58_q1_s4": {
+    "text": "Which of the following pairs have DIFFERENT expressive powers?",
+    "options": [
+      "Deterministic finite automata (DFA) and non-deterministic finite automata (NDFA)",
+      "Deterministic push-down automata (DPDA) and non-deterministic push-down automata (NDPDA)",
+      "Deterministic single-tape Turing machine and non-deterministic single-tape Turing machine",
+      "Single-tape Turing machine and multi-tape Turing machine"
+    ],
+    "body": "DPDA is strictly less powerful than NPDA (DCFL ⊊ CFL), whereas DFA/NFA and single-/multi-tape or deterministic/nondeterministic TMs are equivalent in expressive power.",
+    "citation": {
+      "label": "Wikipedia — Deterministic pushdown automaton",
+      "url": "https://en.wikipedia.org/wiki/Deterministic_pushdown_automaton"
+    },
+    "index": 1
+  },
+  "sem3_formal_2019_58_q1_s5": {
+    "text": "Definition of a language L with alphabet {a} is given as \\( L = \\{a^{nk} \\mid k &gt; 0 \\text{ and n is a positive integer constant}\\} \\). What is the minimum number of states needed in a DFA to recognize L?",
+    "options": [
+      "\\( k + 1 \\)",
+      "\\( n + 1 \\)",
+      "\\( 2n + 1 \\)",
+      "\\( 2k + 1 \\)"
+    ],
+    "body": "A DFA for \\(\\{a^{nk} \\mid k > 0\\}\\) needs \\(n\\) states to track length modulo \\(n\\) plus 1 extra start state to exclude the empty string (\\(k = 0\\)), giving \\(n + 1\\) states.",
+    "citation": {
+      "label": "Wikipedia — Deterministic finite automaton",
+      "url": "https://en.wikipedia.org/wiki/Deterministic_finite_automaton"
+    },
+    "index": 1
+  },
+  "sem3_formal_2019_58_q1_s6": {
+    "text": "Suppose a polynomial time algorithm is discovered that correctly computes the largest clique in a given graph. In this scenario, which one of the following represents the correct Venn diagram of the complexity classes P, NP and NP complete (NPC)?",
+    "options": [
+      "(A) P and NP are disjoint",
+      "(B) P and NP overlap, with NPC in intersection",
+      "(C) P = NP = NPC",
+      "(D) P != NP, NPC inside NP"
+    ],
+    "body": "Since Clique is NP-complete, a polynomial-time algorithm for Clique implies P = NP, collapsing P, NP, and NPC into a single class.",
+    "citation": {
+      "label": "Wikipedia — P versus NP problem",
+      "url": "https://en.wikipedia.org/wiki/P_versus_NP_problem"
+    },
+    "index": 2
+  },
+  "sem3_formal_2019_58_q1_s7": {
+    "text": "Let L1 be a recursive language. Let L2 and L3 be languages that are not recursively enumerable but recursive. Which of the following statements is not necessarily true?",
+    "options": [
+      "L2-L1 is recursively enumerable.",
+      "L1-L3 is recursively enumerable.",
+      "L2 ∩ L1 is recursively enumerable.",
+      "L2 ∪ L1 is recursively enumerable."
+    ],
+    "body": "Ungraded due to a printed typo: the stem says L2 and L3 are \"not recursively enumerable but recursive\" (impossible, since every recursive language is RE). In the original GATE question (\"not recursive but recursively enumerable\"), \\(L_1 - L_3 = L_1 \\cap \\overline{L_3}\\) is the statement that is not necessarily RE.",
+    "citation": {
+      "label": "Wikipedia — Recursively enumerable language",
+      "url": "https://en.wikipedia.org/wiki/Recursively_enumerable_language"
+    }
+  },
+  "sem3_formal_2019_58_q1_s8": {
+    "text": "A PDM behaves like an FSM when the number of auxiliary memory it has, is",
+    "options": [
+      "0",
+      "1",
+      "2",
+      "None of the above"
+    ],
+    "body": "A pushdown machine with 0 auxiliary stacks (no stack memory) reduces to a finite-state machine (FSM).",
+    "citation": {
+      "label": "Wikipedia — Finite-state machine",
+      "url": "https://en.wikipedia.org/wiki/Finite-state_machine"
+    },
+    "index": 0
+  },
+  "sem3_formal_2020_57_q1_s1": {
+    "text": "Definition of a language L with alphabet {a} is given as \\( L = \\{a^{nk} \\mid k &gt; 0 \\}, \\) and n is a positive integer constant. What is the minimum number of states needed in a DFA to recognize L?",
+    "options": [
+      "\\( k + 1 \\)",
+      "\\( n + 1 \\)",
+      "\\( 2^{n+1} \\)",
+      "\\( 2^{k+1} \\)"
+    ],
+    "body": "The minimal DFA needs \\(n\\) states for counting modulo \\(n\\) plus 1 initial state to reject ε (since \\(k > 0\\)), totaling \\(n + 1\\) states.",
+    "citation": {
+      "label": "Wikipedia — Deterministic finite automaton",
+      "url": "https://en.wikipedia.org/wiki/Deterministic_finite_automaton"
+    },
+    "index": 1
+  },
+  "sem3_formal_2020_57_q1_s2": {
+    "text": "Which of the following versions of Unix came up with YACC first?",
+    "options": [
+      "V3",
+      "V5",
+      "CB UNIX",
+      "UNIX-RT"
+    ],
+    "body": "Yacc was developed by Stephen C. Johnson at Bell Labs and first released with Version 3 (V3) Unix.",
+    "citation": {
+      "label": "Wikipedia — Yacc",
+      "url": "https://en.wikipedia.org/wiki/Yacc"
+    },
+    "index": 0
+  },
+  "sem3_formal_2020_57_q1_s3": {
+    "text": "A pushdown automata can be represented as \\( PDA = \\epsilon \\text{-} NFA + [\\text{stack}] \\).",
+    "options": [
+      "True",
+      "False"
+    ],
+    "body": "True: a nondeterministic pushdown automaton is formally modeled as an ε-NFA augmented with an unbounded LIFO stack.",
+    "citation": {
+      "label": "Wikipedia — Pushdown automaton",
+      "url": "https://en.wikipedia.org/wiki/Pushdown_automaton"
+    },
+    "index": 0
+  },
+  "sem3_formal_2020_57_q1_s4": {
+    "text": "A language accepted by deterministic pushdown automata is closed under which of the following?",
+    "options": [
+      "Complement",
+      "Union",
+      "Both (i) and (ii)",
+      "None of the above"
+    ],
+    "body": "Deterministic context-free languages (accepted by DPDAs) are closed under complementation, but not under union or intersection.",
+    "citation": {
+      "label": "Wikipedia — Deterministic pushdown automaton",
+      "url": "https://en.wikipedia.org/wiki/Deterministic_pushdown_automaton"
+    },
+    "index": 0
+  },
+  "sem3_formal_2020_57_q1_s5": {
+    "text": "A _____ is context free grammar with atmost one non-terminal in the right handside of the production.",
+    "options": [
+      "linear grammar",
+      "linear bounded grammar",
+      "regular grammar",
+      "None of the above"
+    ],
+    "body": "A linear grammar is a context-free grammar in which every production's right-hand side contains at most one non-terminal.",
+    "citation": {
+      "label": "Wikipedia — Linear grammar",
+      "url": "https://en.wikipedia.org/wiki/Linear_grammar"
+    },
+    "index": 0
+  },
+  "sem3_formal_2020_57_q1_s6": {
+    "text": "The lexical analysis for a modern language such as Java needs the power of which one of the following machine models in a necessary and sufficient sense?",
+    "options": [
+      "Finite state automata",
+      "Deterministic pushdown automata",
+      "Non-deterministic pushdown automata",
+      "Turing machine"
+    ],
+    "body": "Lexical tokens are specified by regular expressions, so finite-state automata are both necessary and sufficient for lexical analysis.",
+    "citation": {
+      "label": "Wikipedia — Lexical analysis",
+      "url": "https://en.wikipedia.org/wiki/Lexical_analysis"
+    },
+    "index": 0
+  },
+  "sem3_formal_2020_57_q1_s7": {
+    "text": "Let \\( L = \\{w \\in (0+1)^* \\mid w \\text{ has even number of 1s}\\} \\), i.e., L is the set of all bit strings with even number of 1s. Which one of the regular expression below represents L?",
+    "options": [
+      "\\( (0^*10^*1)^* \\)",
+      "\\( 0^*(10^*10^*)^* \\)",
+      "\\( 0^*(10^*1^*)^*0^* \\)",
+      "\\( 0^*1(10^*1)^*10^* \\)"
+    ],
+    "body": "\\(0^*(10^*10^*)^*\\) matches any number of leading zeros followed by zero or more pairs of 1s interspersed with arbitrary zeros—capturing every bit string with an even number of 1s (unlike option (a), which misses trailing zeros).",
+    "citation": {
+      "label": "Wikipedia — Regular expression",
+      "url": "https://en.wikipedia.org/wiki/Regular_expression"
+    },
+    "index": 1
+  },
+  "sem3_formal_2020_57_q1_s8": {
+    "text": "What is the minimum number of states in deterministic finite automata (DFA) for string starting with \\( ba^2 \\) and ending with a over alphabet {a, b}?",
+    "options": [
+      "Ten",
+      "Nine",
+      "Eight",
+      "None of the above"
+    ],
+    "body": "The minimal DFA for strings over \\(\\{a,b\\}\\) starting with \\(baa\\) and ending with \\(a\\) needs 6 states (3 prefix states, 1 accepting state, 1 non-accepting post-prefix state ending in \\(b\\), and 1 dead state). Since 6 is not listed, None of the above is correct.",
+    "citation": {
+      "label": "Wikipedia — Deterministic finite automaton",
+      "url": "https://en.wikipedia.org/wiki/Deterministic_finite_automaton"
+    },
+    "index": 3
+  },
+  "sem3_formal_2020_57_q1_s9": {
+    "text": "The decision problem is the function from string to",
+    "options": [
+      "char",
+      "int",
+      "boolean",
+      "None of the above"
+    ],
+    "body": "A decision problem maps each input string to a yes/no (boolean) answer.",
+    "citation": {
+      "label": "Wikipedia — Decision problem",
+      "url": "https://en.wikipedia.org/wiki/Decision_problem"
+    },
+    "index": 2
+  },
+  "sem3_formal_2020_57_q1_s10": {
+    "text": "A language L may not be accepted by a turing machine if",
+    "options": [
+      "it is recursively enumerable",
+      "it is recursive",
+      "L can be enumerated by some turing machine",
+      "None of the above"
+    ],
+    "body": "Recursive languages, recursively enumerable languages, and enumerable languages are all accepted by some Turing machine; hence None of the above.",
+    "citation": {
+      "label": "Wikipedia — Recursively enumerable language",
+      "url": "https://en.wikipedia.org/wiki/Recursively_enumerable_language"
+    },
+    "index": 3
+  },
+  "sem3_formal_2021_56_q1_s1": {
+    "text": "Which of the following statements is/are False?",
+    "options": [
+      "A. For every non-deterministic Turing machine, there exists an equivalent deterministic Turing machine.",
+      "B. Turing recognizable languages are closed under union and complementation.",
+      "C. Turing decidable languages are closed under intersection and complementation.",
+      "D. Turing recognizable languages are closed under union and intersection.",
+      "(i) A and D only (ii) A and C only (iii) B only (iv) C only"
+    ],
+    "body": "Ungraded due to formatting error: the four statements A–D and the actual answer choices `(i)–(iv)` were merged into the options array. Statement B alone is false (Turing-recognizable languages are not closed under complementation).",
+    "citation": {
+      "label": "Wikipedia — Nondeterministic Turing machine",
+      "url": "https://en.wikipedia.org/wiki/Nondeterministic_Turing_machine"
+    }
+  },
+  "sem3_formal_2021_56_q1_s2": {
+    "text": "Enumerator is a Turing machine with",
+    "options": [
+      "an output printer",
+      "5 input tapes",
+      "a stack",
+      "None of the above"
+    ],
+    "body": "An enumerator is a Turing machine equipped with an attached output printer that prints strings of a language one by one.",
+    "citation": {
+      "label": "Wikipedia — Enumerator (computer science)",
+      "url": "https://en.wikipedia.org/wiki/Enumerator_(computer_science)"
+    },
+    "index": 0
+  },
+  "sem3_formal_2021_56_q1_s3": {
+    "text": "The language \\( \\{a^m b^n c^{m+n} \\mid m, n \\ge 1\\} \\) is",
+    "options": [
+      "regular",
+      "context-free but not regular",
+      "context-sensitive but not context-free",
+      "type-0 but not context-sensitive"
+    ],
+    "body": "\\(\\{a^m b^n c^{m+n} \\mid m, n \\ge 1\\}\\) is context-free (a PDA pushes each \\(a\\) and \\(b\\), then pops one symbol per \\(c\\)) but not regular.",
+    "citation": {
+      "label": "Wikipedia — Context-free language",
+      "url": "https://en.wikipedia.org/wiki/Context-free_language"
+    },
+    "index": 1
+  },
+  "sem3_formal_2021_56_q1_s4": {
+    "text": "The maximum number of states of a DFA converted from an NFA with \\( n \\) states is",
+    "options": [
+      "\\( n \\)",
+      "\\( n^2 \\)",
+      "\\( 2^n \\)",
+      "None of the above"
+    ],
+    "body": "By powerset (subset) construction, an NFA with \\(n\\) states converts to a DFA with at most \\(2^n\\) states.",
+    "citation": {
+      "label": "Wikipedia — Powerset construction",
+      "url": "https://en.wikipedia.org/wiki/Powerset_construction"
+    },
+    "index": 2
+  },
+  "sem3_formal_2021_56_q1_s5": {
+    "text": "If \\( L_1 \\) and \\( L_2 \\) are context-free languages, \\( L_1 - L_2 \\) is",
+    "options": [
+      "always context-free.",
+      "sometimes context-free.",
+      "never context-free.",
+      "None of the above"
+    ],
+    "body": "CFLs are not closed under set difference in general, though for some pairs (e.g., when \\(L_2\\) is regular) \\(L_1 - L_2\\) is context-free—so it is sometimes context-free.",
+    "citation": {
+      "label": "Wikipedia — Context-free language",
+      "url": "https://en.wikipedia.org/wiki/Context-free_language"
+    },
+    "index": 1
+  },
+  "sem3_formal_2021_56_q1_s6": {
+    "text": "Which of the following does not have left recursions?",
+    "options": [
+      "Chomsky normal form",
+      "Greibach normal form",
+      "Backus-Naur form",
+      "All of the above"
+    ],
+    "body": "In Greibach Normal Form (GNF), every production begins with a terminal (\\(A \\to a\\alpha\\)), so left recursion is strictly eliminated. CNF can still contain left-recursive rules like \\(A \\to AB\\).",
+    "citation": {
+      "label": "Wikipedia — Greibach normal form",
+      "url": "https://en.wikipedia.org/wiki/Greibach_normal_form"
+    },
+    "index": 1
+  },
+  "sem3_formal_2021_56_q1_s7": {
+    "text": "Let N be an NFA with \\( n \\) states and let M be the minimized DFA with \\( m \\) states recognizing the same language. Which of the following is necessarily true?",
+    "options": [
+      "\\( m \\le 2^n \\)",
+      "\\( n \\le m \\)",
+      "M has one accept state",
+      "\\( m = 2^n \\)"
+    ],
+    "body": "Subset construction guarantees that the minimized equivalent DFA has at most \\(2^n\\) states (\\(m \\le 2^n\\)); it can be smaller than \\(n\\) or have multiple accept states.",
+    "citation": {
+      "label": "Wikipedia — Powerset construction",
+      "url": "https://en.wikipedia.org/wiki/Powerset_construction"
+    },
+    "index": 0
+  },
+  "sem3_formal_2021_56_q1_s8": {
+    "text": "_____ is the acyclic graphical representation of a grammar.",
+    "options": [
+      "Binary tree",
+      "Octtree",
+      "Parse tree",
+      "None of the above"
+    ],
+    "body": "A parse tree (derivation tree) is the acyclic tree representation of a grammar derivation.",
+    "citation": {
+      "label": "Wikipedia — Parse tree",
+      "url": "https://en.wikipedia.org/wiki/Parse_tree"
+    },
+    "index": 2
+  },
+  "sem3_formal_2021_56_q1_s9": {
+    "text": "A minimum state deterministic FA accepting the language \\( L = \\{w \\mid w \\in \\{0, 1\\}^*\\} \\) where number of 0's and 1's in w are divisible by 3 and 5 respectively, has",
+    "options": [
+      "15 states",
+      "11 states",
+      "10 states",
+      "9 states"
+    ],
+    "body": "Tracking \\((\\#0 \\bmod 3,\\ \\#1 \\bmod 5)\\) requires \\(3 \\times 5 = 15\\) states in the minimal DFA.",
+    "citation": {
+      "label": "Wikipedia — Deterministic finite automaton",
+      "url": "https://en.wikipedia.org/wiki/Deterministic_finite_automaton"
+    },
+    "index": 0
+  },
+  "sem3_formal_2021_56_q1_s10": {
+    "text": "The construction time for DFA from an equivalent NFA (\\( m \\) number of node) is",
+    "options": [
+      "\\( O(m^2) \\)",
+      "\\( O(2^m) \\)",
+      "\\( O(m) \\)",
+      "\\( O(\\log m) \\)"
+    ],
+    "body": "In the worst case, subset construction explores up to \\(2^m\\) subsets of an \\(m\\)-state NFA, taking \\(O(2^m)\\) time.",
+    "citation": {
+      "label": "Wikipedia — Powerset construction",
+      "url": "https://en.wikipedia.org/wiki/Powerset_construction"
+    },
+    "index": 1
+  },
+  "sem3_formal_2022_55_q1_s1": {
+    "text": "The language \\( \\{a^m b^n c^{m+n} / m, n \\ge 1\\} \\) is",
+    "options": [
+      "regular",
+      "context-free but not regular",
+      "Context-sensitive but not context free",
+      "type-0 but not context sensitive"
+    ],
+    "body": "\\(\\{a^m b^n c^{m+n} \\mid m, n \\ge 1\\}\\) is context-free but not regular.",
+    "citation": {
+      "label": "Wikipedia — Context-free language",
+      "url": "https://en.wikipedia.org/wiki/Context-free_language"
+    },
+    "index": 1
+  },
+  "sem3_formal_2022_55_q1_s2": {
+    "text": "Which of the following pairs have DIFFERENT expressive powers?",
+    "options": [
+      "Deterministic finite automata (DFA) and non-deterministic finite automata (NDFA)",
+      "Deterministic push-down automata (DPDA) and non-deterministic push-down automata (NDPDA)",
+      "Deterministic single-tape Turing machine and non-deterministic single-tape Turing machine",
+      "Single-tape Turing machine and multi-tape Turing machine"
+    ],
+    "body": "DPDA and NPDA have different expressive powers (DCFL ⊊ CFL), unlike the other three equivalent pairs.",
+    "citation": {
+      "label": "Wikipedia — Deterministic pushdown automaton",
+      "url": "https://en.wikipedia.org/wiki/Deterministic_pushdown_automaton"
+    },
+    "index": 1
+  },
+  "sem3_formal_2022_55_q1_s3": {
+    "text": "The logic of pumping lemma is a good example of",
+    "options": [
+      "pigeon-hole principle",
+      "divide-and-conquer technique",
+      "recursion",
+      "iteration"
+    ],
+    "body": "The pumping lemma is a direct application of the pigeonhole principle to state sequences in finite automata.",
+    "citation": {
+      "label": "Wikipedia — Pumping lemma for regular languages",
+      "url": "https://en.wikipedia.org/wiki/Pumping_lemma_for_regular_languages"
+    },
+    "index": 0
+  },
+  "sem3_formal_2022_55_q1_s4": {
+    "text": "If \\( L_1 \\) and \\( L_2 \\) are context free languages, \\( L_1 - L_2 \\) is",
+    "options": [
+      "always context-free.",
+      "sometimes",
+      "never",
+      "None of these"
+    ],
+    "body": "Set difference of two CFLs is sometimes context-free (CFLs are not closed under difference).",
+    "citation": {
+      "label": "Wikipedia — Context-free language",
+      "url": "https://en.wikipedia.org/wiki/Context-free_language"
+    },
+    "index": 1
+  },
+  "sem3_formal_2022_55_q1_s5": {
+    "text": "_____ is the acyclic graphical representation of a grammer.",
+    "options": [
+      "Binary tree",
+      "Octtree",
+      "Parse tree",
+      "None of the above"
+    ],
+    "body": "A parse tree is the acyclic graphical representation of a grammar derivation.",
+    "citation": {
+      "label": "Wikipedia — Parse tree",
+      "url": "https://en.wikipedia.org/wiki/Parse_tree"
+    },
+    "index": 2
+  },
+  "sem3_formal_2022_55_q1_s6": {
+    "text": "Which of the following pairs of regular expressions are equivalent?",
+    "options": [
+      "\\( x^* \\) and \\( x^*x \\)",
+      "\\( 1(01) \\) and \\( (10)^*1 \\)",
+      "\\( x(xx)^* \\) and \\( (xx)^*x \\)",
+      "All of the above"
+    ],
+    "body": "\\(x(xx)^*\\) and \\((xx)^*x\\) both generate odd-length strings of \\(x\\). Note option (b) prints \\(1(01)\\) (missing `*`), which is not equivalent to \\((10)^*1\\).",
+    "citation": {
+      "label": "Wikipedia — Regular expression",
+      "url": "https://en.wikipedia.org/wiki/Regular_expression"
+    },
+    "index": 2
+  },
+  "sem3_formal_2022_55_q1_s7": {
+    "text": "The maximum number of states of a DFA converted from an NFA with \\( n \\) states is",
+    "options": [
+      "\\( n \\)",
+      "\\( n^2 \\)",
+      "\\( 2^n \\)",
+      "None of these"
+    ],
+    "body": "Converting an \\(n\\)-state NFA to a DFA yields at most \\(2^n\\) states.",
+    "citation": {
+      "label": "Wikipedia — Powerset construction",
+      "url": "https://en.wikipedia.org/wiki/Powerset_construction"
+    },
+    "index": 2
+  },
+  "sem3_formal_2022_55_q1_s8": {
+    "text": "Definition of a language L with alphabet {a} is given as \\( L = \\{a^{nk} / k &gt; 0 \\}, \\) and n is a positive integer constant. What is the minimum number of states needed in a DFA to recognize L?",
+    "options": [
+      "\\( k + 1 \\)",
+      "\\( n + 1 \\)",
+      "\\( 2n + 1 \\)",
+      "\\( 2k + 1 \\)"
+    ],
+    "body": "Recognizing \\(\\{a^{nk} \\mid k > 0\\}\\) requires \\(n + 1\\) states in the minimal DFA.",
+    "citation": {
+      "label": "Wikipedia — Deterministic finite automaton",
+      "url": "https://en.wikipedia.org/wiki/Deterministic_finite_automaton"
+    },
+    "index": 1
+  },
+  "sem3_formal_2022_55_q1_s9": {
+    "text": "A _____ is context free grammar with atmost one non-terminal in the right handside of the production.",
+    "options": [
+      "linear grammar",
+      "linear bounded grammar",
+      "regular grammar",
+      "None of the above"
+    ],
+    "body": "A linear grammar is a CFG with at most one non-terminal on the right-hand side of each production.",
+    "citation": {
+      "label": "Wikipedia — Linear grammar",
+      "url": "https://en.wikipedia.org/wiki/Linear_grammar"
+    },
+    "index": 0
+  },
+  "sem3_formal_2022_55_q1_s10": {
+    "text": "Let N be an NFA with \\( n \\) states and let M be the minimized DFA with \\( m \\) states recognizing the same language. Which of the following is necessarily true?",
+    "options": [
+      "\\( m \\le 2^n \\)",
+      "\\( n \\le m \\)",
+      "M has one accept state",
+      "\\( m = 2^n \\)"
+    ],
+    "body": "The minimized equivalent DFA always satisfies \\(m \\le 2^n\\).",
+    "citation": {
+      "label": "Wikipedia — Powerset construction",
+      "url": "https://en.wikipedia.org/wiki/Powerset_construction"
+    },
+    "index": 0
+  },
+  "sem3_formal_2025_105503_q1_s1": {
+    "text": "Which of the following is the smallest unit in the definition of a language?",
+    "options": [
+      "Grammar",
+      "Alphabet",
+      "String",
+      "Production"
+    ],
+    "body": "An alphabet (finite set of symbols) is the foundational unit from which strings and languages are constructed.",
+    "citation": {
+      "label": "Wikipedia — Alphabet (formal languages)",
+      "url": "https://en.wikipedia.org/wiki/Alphabet_(formal_languages)"
+    },
+    "index": 1
+  },
+  "sem3_formal_2025_105503_q1_s2": {
+    "text": "A language is a",
+    "options": [
+      "Set of alphabets",
+      "Set of strings over an alphabet",
+      "Set of grammars",
+      "Set of automata"
+    ],
+    "body": "A formal language is formally defined as a set of strings formed over a given alphabet Σ.",
+    "citation": {
+      "label": "Wikipedia — Formal language",
+      "url": "https://en.wikipedia.org/wiki/Formal_language"
+    },
+    "index": 1
+  },
+  "sem3_formal_2025_105503_q1_s3": {
+    "text": "Which grammar type is the most powerful?",
+    "options": [
+      "Type-0",
+      "Type-1",
+      "Type-2",
+      "Type-3"
+    ],
+    "body": "Type-0 (unrestricted / phrase-structure) grammars are the most powerful in the Chomsky hierarchy, generating all recursively enumerable languages.",
+    "citation": {
+      "label": "Wikipedia — Chomsky hierarchy",
+      "url": "https://en.wikipedia.org/wiki/Chomsky_hierarchy"
+    },
+    "index": 0
+  },
+  "sem3_formal_2025_105503_q1_s4": {
+    "text": "Epsilon (ε) transitions are allowed in",
+    "options": [
+      "DFA only",
+      "Both DFA and NFA",
+      "NFA only",
+      "None"
+    ],
+    "body": "Epsilon (ε) transitions are permitted in ε-NFAs (nondeterministic finite automata), not in standard DFAs.",
+    "citation": {
+      "label": "Wikipedia — Nondeterministic finite automaton",
+      "url": "https://en.wikipedia.org/wiki/Nondeterministic_finite_automaton"
+    },
+    "index": 2
+  },
+  "sem3_formal_2025_105503_q1_s5": {
+    "text": "Context-Free Grammars are equivalent to",
+    "options": [
+      "Finite Automata",
+      "Turing Machines",
+      "Linear Bounded Automata",
+      "Pushdown Automata"
+    ],
+    "body": "Context-free grammars (CFGs) are equivalent in expressive power to nondeterministic pushdown automata (PDAs).",
+    "citation": {
+      "label": "Wikipedia — Pushdown automaton",
+      "url": "https://en.wikipedia.org/wiki/Pushdown_automaton"
+    },
+    "index": 3
+  },
+  "sem3_formal_2025_105503_q1_s6": {
+    "text": "Pumping Lemma for CFLs is used to prove a language is",
+    "options": [
+      "Not Context-Free",
+      "Regular",
+      "Decidable",
+      "Turing recognizable"
+    ],
+    "body": "The pumping lemma for CFLs is used via proof by contradiction to show that a language is not context-free.",
+    "citation": {
+      "label": "Wikipedia — Pumping lemma for CFLs",
+      "url": "https://en.wikipedia.org/wiki/Pumping_lemma_for_context-free_languages"
+    },
+    "index": 0
+  },
+  "sem3_formal_2025_105503_q1_s7": {
+    "text": "Which of the following requires context sensitivity?",
+    "options": [
+      "a^(n)b^(n)",
+      "a^(n)b^(n)c^(n)",
+      "(a+b)*",
+      "a*"
+    ],
+    "body": "\\(a^n b^n c^n\\) is a classic context-sensitive language that is not context-free.",
+    "citation": {
+      "label": "Wikipedia — Context-sensitive grammar",
+      "url": "https://en.wikipedia.org/wiki/Context-sensitive_grammar"
+    },
+    "index": 1
+  },
+  "sem3_formal_2025_105503_q1_s8": {
+    "text": "Recursively Enumerable languages are also called",
+    "options": [
+      "Turing Recognizable",
+      "Turing Decidable",
+      "Regular",
+      "Context-Free"
+    ],
+    "body": "Recursively enumerable (RE) languages are also called Turing-recognizable languages.",
+    "citation": {
+      "label": "Wikipedia — Recursively enumerable language",
+      "url": "https://en.wikipedia.org/wiki/Recursively_enumerable_language"
+    },
+    "index": 0
+  },
+  "sem3_formal_2025_105503_q1_s9": {
+    "text": "The Halting Problem is",
+    "options": [
+      "Decidable",
+      "Undecidable",
+      "Context-Free",
+      "Regular"
+    ],
+    "body": "The Halting Problem is famously undecidable (proven by Alan Turing via diagonalization).",
+    "citation": {
+      "label": "Wikipedia — Halting problem",
+      "url": "https://en.wikipedia.org/wiki/Halting_problem"
+    },
+    "index": 1
+  },
+  "sem3_formal_2025_105503_q1_s10": {
+    "text": "Which of the following is used to prove many undecidability results?",
+    "options": [
+      "Pumping Lemma",
+      "Rice’s Theorem",
+      "Chomsky Normal Form",
+      "Subset Construction"
+    ],
+    "body": "Rice's theorem is widely used to prove that nontrivial semantic properties of Turing-machine languages are undecidable.",
+    "citation": {
+      "label": "Wikipedia — Rice's theorem",
+      "url": "https://en.wikipedia.org/wiki/Rice%27s_theorem"
+    },
+    "index": 1
   }
 }
