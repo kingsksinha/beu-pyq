@@ -8223,5 +8223,1197 @@
       "label": "Methodist College · DC shunt motors",
       "url": "https://www.methodist.edu.in/web/uploads/labmanual/583534%20Electrical%20Machines-I%20Lab%20Manual%202021-22.pdf"
     }
+  },
+  "sem1_pps_2025_17_q1_s1": {
+    "text": "Which of the following cannot be a variable name in C?",
+    "options": [
+      "volatile",
+      "true",
+      "friend",
+      "export"
+    ],
+    "body": "In C11 the expected choice is volatile, a reserved type qualifier. C23 also reserves true. Without a language version the question no longer has one answer. The terms friend and export are not C keywords.",
+    "citation": {
+      "url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf",
+      "label": "WG14 · C23 draft N3096"
+    }
+  },
+  "sem1_pps_2025_17_q1_s2": {
+    "text": "Which of the following typecasting is accepted by C language",
+    "options": [
+      "Widening conversions",
+      "Narrowing conversions",
+      "Widening &amp; Narrowing conversions",
+      "None of the mentioned"
+    ],
+    "index": 2,
+    "body": "C permits both widening and narrowing conversions. For instance double d = 7; converts an integer to double, while (int)3.8 gives 3. Narrowing may lose information. See §§6.3 and 6.5.4.",
+    "citation": {
+      "url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf",
+      "label": "WG14 · C11 committee draft N1570"
+    }
+  },
+  "sem1_pps_2025_17_q1_s3": {
+    "text": "Which of the following is NOT possible with any 2 operators in C?",
+    "options": [
+      "Different precedence, same associativity",
+      "Different precedence, different associativity",
+      "Same precedence, different associativity",
+      "All of the mentioned"
+    ],
+    "index": 2,
+    "body": "In the conventional C operator table each precedence level has a common associativity. Multiplication and addition have different precedence but both group left. Assignment and addition differ in both precedence and associativity.",
+    "citation": {
+      "url": "https://en.cppreference.com/w/c/language/operator_precedence.html",
+      "label": "cppreference · C operator precedence"
+    }
+  },
+  "sem1_pps_2025_17_q1_s4": {
+    "text": "Functions can return enumeration constants in C?",
+    "options": [
+      "true",
+      "false",
+      "depends on the compiler",
+      "depends on the standard"
+    ],
+    "index": 0,
+    "body": "Yes. In C11 enumeration constants have type int. For example enum Level { LOW, HIGH }; int read_level(void){return HIGH;} returns 1. See §§6.7.2.2 and 6.8.6.4.",
+    "citation": {
+      "url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf",
+      "label": "WG14 · C11 committee draft N1570"
+    }
+  },
+  "sem1_pps_2025_17_q1_s5": {
+    "text": "C preprocessors can have compiler specific features.",
+    "options": [
+      "True",
+      "False",
+      "Depends on the standard",
+      "Depends on the platform"
+    ],
+    "index": 0,
+    "body": "A compiler can supply implementation-specific preprocessing directives. For instance a GCC pragma may configure diagnostics. Such extensions need not work on another implementation.",
+    "citation": {
+      "url": "https://gcc.gnu.org/onlinedocs/cpp/Pragmas.html",
+      "label": "GCC · Preprocessor pragmas"
+    }
+  },
+  "sem1_pps_2025_17_q1_s6": {
+    "text": "How many number of pointer (*) does C have against a pointer variable declaration?",
+    "options": [
+      "7",
+      "127",
+      "255",
+      "No limits"
+    ],
+    "body": "Section 5.2.4.1 gives a minimum translation capacity of 12 combined pointer, array and function declarator modifications. The grammar permits recursion, but implementations can impose limits. None of the listed numbers is a universal maximum and unlimited support is not guaranteed.",
+    "citation": {
+      "url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf",
+      "label": "WG14 · C11 committee draft N1570"
+    }
+  },
+  "sem1_pps_2025_17_q1_s7": {
+    "text": "Which of the following is not possible statically in C language?",
+    "options": [
+      "Jagged Array",
+      "Rectangular Array",
+      "Cuboidal Array",
+      "Multidimensional Array"
+    ],
+    "body": "In a genuine two-dimensional C array all rows have one common type and length. If that is the intended restriction, the expected answer is jagged array. However, static arrays of pointers can refer to different-length static rows. For example static int a[2], b[3]; static int *rows[]={a,b};. The wording does not distinguish the representations.",
+    "citation": {
+      "url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf",
+      "label": "WG14 · C11 committee draft N1570"
+    }
+  },
+  "sem1_pps_2025_17_q1_s8": {
+    "text": "What will be the value of the following assignment expression?<br/> (x = foo())!=1 considering foo() returns 2",
+    "options": [
+      "2",
+      "True",
+      "1",
+      "0"
+    ],
+    "index": 2,
+    "body": "The assignment stores 2 in x and the expression (x = foo()) has value 2. The comparison 2 != 1 produces the int value 1 under §6.5.9.",
+    "citation": {
+      "url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf",
+      "label": "WG14 · C11 committee draft N1570"
+    }
+  },
+  "sem1_pps_2025_17_q1_s9": {
+    "text": "Comment on the following C statement<br/> n=1; printf(\"%d, %d \", 3*n, n++);",
+    "options": [
+      "Output will be 3, 2",
+      "Output will be 3, 1",
+      "Output will be 6, 1",
+      "Output is compiler dependent"
+    ],
+    "body": "The call reads n in 3*n and modifies n in n++ in unsequenced arguments. Under C11 §6.5 paragraph 2 this is undefined behavior. No output is guaranteed. Compiler-dependent output is not a precise description of the rule.",
+    "citation": {
+      "url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf",
+      "label": "WG14 · C11 committee draft N1570"
+    }
+  },
+  "sem1_pps_2025_17_q1_s10": {
+    "text": "What are the elements present in the array of the following C code?<br/> int array[5]={5};",
+    "options": [
+      "5, 5, 5, 5, 5",
+      "5, 0, 0, 0, 0",
+      "5, NULL, NULL, NULL, NULL",
+      "5"
+    ],
+    "index": 1,
+    "body": "In int array[5]={5}; the initializer explicitly sets the first element. The remaining elements are implicitly initialized to zero under §6.7.9. The array is [5,0,0,0,0].",
+    "citation": {
+      "url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf",
+      "label": "WG14 · C11 committee draft N1570"
+    }
+  },
+  "sem1_pps_2025_17_q2_s1": {
+    "text": "Explain the major components of a computer system. How does the operating system help in program execution?",
+    "body": "Input devices supply source text and data. Secondary storage keeps source files, libraries and executables. RAM holds active code and data. The CPU fetches, decodes and executes instructions, and output devices present results. A compiler and linker turn the source into an executable. The OS creates a process, maps its code and data, establishes a stack and execution context, schedules CPU time and mediates file and device access. On exit it records status and reclaims resources.",
+    "citation": {
+      "url": "https://www.cs.uic.edu/~jbell/CourseNotes/OperatingSystems/3_Processes.html",
+      "label": "UIC · Processes"
+    }
+  },
+  "sem1_pps_2019_51_q2_s2": {
+    "text": "Discuss about the components of computer system. How are they involved in computer programming activity?",
+    "body": "Input devices supply source text and data. Secondary storage keeps source files, libraries and executables. RAM holds active code and data. The CPU fetches, decodes and executes instructions, and output devices present results. A compiler and linker turn the source into an executable. The OS creates a process, maps its code and data, establishes a stack and execution context, schedules CPU time and mediates file and device access. On exit it records status and reclaims resources.",
+    "citation": {
+      "url": "https://www.cs.uic.edu/~jbell/CourseNotes/OperatingSystems/3_Processes.html",
+      "label": "UIC · Processes"
+    }
+  },
+  "sem1_pps_2025_17_q2_s2": {
+    "text": "Write an algorithm and flowchart to find the largest of three numbers.",
+    "body": "Start → read a, b, c → set largest = a → is b greater than largest? If yes, set largest = b. Both branches join at the next decision → is c greater than largest? If yes, set largest = c. Join both paths → print largest → stop. Use diamonds for the comparisons and rectangles for assignments. Two comparisons suffice and equal maxima need no special handling.",
+    "citation": {
+      "url": "https://www.ibm.com/think/topics/flowchart",
+      "label": "IBM · Flowcharts"
+    }
+  },
+  "sem1_pps_2024_37_q2_s1": {
+    "text": "Draw a flowchart to find the largest of three numbers.",
+    "body": "Start → read a, b, c → set largest = a → is b greater than largest? If yes, set largest = b. Both branches join at the next decision → is c greater than largest? If yes, set largest = c. Join both paths → print largest → stop. Use diamonds for the comparisons and rectangles for assignments. Two comparisons suffice and equal maxima need no special handling.",
+    "citation": {
+      "url": "https://www.ibm.com/think/topics/flowchart",
+      "label": "IBM · Flowcharts"
+    }
+  },
+  "sem1_pps_2025_17_q3_s1": {
+    "text": "Explain the different arithmetic operators in C. Write the rules for evaluating arithmetic expressions with precedence and associativity.",
+    "body": "Unary + and − give sign. Binary + and − add and subtract. Multiplication *, division / and integer remainder % bind more tightly than binary + and −. Operators within each binary arithmetic group associate left to right. Thus 20/5*2+3 is (20/5)*2+3=11. With integer operands 7/2 is 3 and 7%2 is 1. Parentheses can override grouping. Grouping does not prescribe the order in which operands are evaluated.",
+    "citation": {
+      "url": "https://en.cppreference.com/w/c/language/operator_precedence.html",
+      "label": "cppreference · C operator precedence"
+    }
+  },
+  "sem1_pps_2025_17_q3_s2": {
+    "text": "Write a program to reverse a number using a loop. Explain the concept of an infinite loop with examples. Why do infinite loops occur?",
+    "body": "The remainder gives the last digit. Print it and remove it with integer division. This avoids overflow from building the reversed number. Skip original trailing zeros so 120 becomes 21. The do-while handles zero. A loop becomes infinite if its stopping condition never becomes false, for example for(;;) without an exit or while(n>0) with no update to n.\n#include <stdio.h>\nint main(void){\n  long n;\n  if(scanf(\"%ld\",&n)!=1) return 1;\n  if(n<0) putchar('-');\n  while(n && n%10==0) n/=10;\n  do { int d=n%10; printf(\"%d\",d<0?-d:d); n/=10; } while(n);\n  return 0;\n}",
+    "citation": {
+      "url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf",
+      "label": "WG14 · C11 committee draft N1570"
+    }
+  },
+  "sem1_pps_2022_49_q2_s2": {
+    "text": "Write a C program to reverse a given multi-digit number.",
+    "body": "The remainder gives the last digit. Print it and remove it with integer division. This avoids overflow from building the reversed number. Skip original trailing zeros so 120 becomes 21. The do-while handles zero. A loop becomes infinite if its stopping condition never becomes false, for example for(;;) without an exit or while(n>0) with no update to n.\n#include <stdio.h>\nint main(void){\n  long n;\n  if(scanf(\"%ld\",&n)!=1) return 1;\n  if(n<0) putchar('-');\n  while(n && n%10==0) n/=10;\n  do { int d=n%10; printf(\"%d\",d<0?-d:d); n/=10; } while(n);\n  return 0;\n}",
+    "citation": {
+      "url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf",
+      "label": "WG14 · C11 committee draft N1570"
+    }
+  },
+  "sem1_pps_2025_17_q4_s1": {
+    "text": "Explain array declaration and initialization with examples for 1-D and 2-D arrays. Also explain the concept of bound checking.",
+    "body": "An array stores contiguous elements of the same type. int a[4]={7,8}; initializes [7,8,0,0]. int b[2][3]={{1,2,3},{4,5,6}}; declares two rows of three integers. The expression b[1][2] is 6. Before indexing, check 0≤i<2 and 0≤j<3 for b[i][j]. C does not supply automatic bounds checks. An out-of-bounds access has undefined behavior.",
+    "citation": {
+      "url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf",
+      "label": "WG14 · C11 committee draft N1570"
+    }
+  },
+  "sem1_pps_2025_17_q5_s1": {
+    "text": "What is call by reference? How is passing an array to a function an example of call by reference? Explain with code.",
+    "body": "C passes arguments by value. In this call a decays to a pointer to its first element. The array parameter is adjusted to int *p. The function receives a copy of the address, so writes through it affect the caller’s elements. Pass the length separately. The program prints 5.\n#include <stdio.h>\nvoid increment(int p[], int n){ for(int i=0;i<n;i++) p[i]++; }\nint main(void){ int a[]={4,7}; increment(a,2); printf(\"%d\",a[0]); return 0; }",
+    "citation": {
+      "url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf",
+      "label": "WG14 · C11 committee draft N1570"
+    }
+  },
+  "sem1_pps_2019_51_q7_s2": {
+    "text": "How can an array of numbers be passed to function as parameter? Write an example C program in support.",
+    "body": "C passes arguments by value. In this call a decays to a pointer to its first element. The array parameter is adjusted to int *p. The function receives a copy of the address, so writes through it affect the caller’s elements. Pass the length separately. The program prints 5.\n#include <stdio.h>\nvoid increment(int p[], int n){ for(int i=0;i<n;i++) p[i]++; }\nint main(void){ int a[]={4,7}; increment(a,2); printf(\"%d\",a[0]); return 0; }",
+    "citation": {
+      "url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf",
+      "label": "WG14 · C11 committee draft N1570"
+    }
+  },
+  "sem1_pps_2025_17_q5_s2": {
+    "text": "Write a program that reads marks of 5 students into an array and uses a function to compute the average. Demonstrate passing an array to a function.",
+    "body": "The array argument supplies a pointer to the first mark. The length controls the loop and a double accumulator preserves fractional averages.\n#include <stdio.h>\ndouble average(const double a[], int n){\n  double sum=0;\n  for(int i=0;i<n;i++) sum+=a[i];\n  return sum/n;\n}\nint main(void){\n  double marks[5];\n  for(int i=0;i<5;i++) if(scanf(\"%lf\",&marks[i])!=1) return 1;\n  printf(\"%.2f\",average(marks,5)); return 0;\n}",
+    "citation": {
+      "url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf",
+      "label": "WG14 · C11 committee draft N1570"
+    }
+  },
+  "sem1_pps_2025_17_q6_s1": {
+    "text": "Define a structure Student with name, roll, marks. Write a C program to input data for 3 students and print it.",
+    "body": "Each record stores its own name, roll number and marks. Enter each record as a single-word name followed by roll number and marks.\n#include <stdio.h>\nstruct Student { char name[50]; int roll; double marks; };\nint main(void){\n  struct Student a[3];\n  for(int i=0;i<3;i++) if(scanf(\"%49s%d%lf\",a[i].name,&a[i].roll,&a[i].marks)!=3) return 1;\n  for(int i=0;i<3;i++) printf(\"%s %d %.2f\\x0a\",a[i].name,a[i].roll,a[i].marks);\n  return 0;\n}",
+    "citation": {
+      "url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf",
+      "label": "WG14 · C11 committee draft N1570"
+    }
+  },
+  "sem1_pps_2025_17_q6_s2": {
+    "text": "Write a note on accessing structure elements using (a) dot operator, (b) pointer-to-structure. Give examples.",
+    "body": "Use the dot with a structure object and the arrow with a pointer to it. Given struct Student { int roll; }; struct Student s={7}; struct Student *p=&s; the expressions s.roll, p->roll and (*p).roll all designate the same member. Assigning p->roll=8 also changes s.roll to 8.",
+    "citation": {
+      "url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf",
+      "label": "WG14 · C11 committee draft N1570"
+    }
+  },
+  "sem1_pps_2025_17_q7_s1": {
+    "text": "Explain the concept of pointers in C. How are pointers defined and used? Illustrate with a program that swaps two numbers using pointers.",
+    "body": "An int pointer holds the address of an integer. The address operator & obtains it and * accesses the pointed-to object. Passing two addresses lets swap modify the original integers even though C passes both addresses by value. The output is 9 4.\n#include <stdio.h>\nvoid swap(int *a,int *b){ int t=*a; *a=*b; *b=t; }\nint main(void){ int x=4,y=9; swap(&x,&y); printf(\"%d %d\",x,y); return 0; }",
+    "citation": {
+      "url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf",
+      "label": "WG14 · C11 committee draft N1570"
+    }
+  },
+  "sem1_pps_2019_50_q7_s1": {
+    "text": "What do you mean by 'call by reference'? Explain with the help of a function which swaps two numbers.",
+    "body": "An int pointer holds the address of an integer. The address operator & obtains it and * accesses the pointed-to object. Passing two addresses lets swap modify the original integers even though C passes both addresses by value. The output is 9 4.\n#include <stdio.h>\nvoid swap(int *a,int *b){ int t=*a; *a=*b; *b=t; }\nint main(void){ int x=4,y=9; swap(&x,&y); printf(\"%d %d\",x,y); return 0; }",
+    "citation": {
+      "url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf",
+      "label": "WG14 · C11 committee draft N1570"
+    }
+  },
+  "sem1_pps_2025_17_q7_s2": {
+    "text": "Write a C program using pointers to reverse an array in-place. Explain how pointers are used in the program.",
+    "body": "The two pointers start at opposite ends. Each exchange fixes two positions and moves both pointers inward. Stop when they meet or cross. The algorithm takes linear time and constant extra storage.\n#include <stdio.h>\nint main(void){\n  int a[]={1,2,3,4,5};\n  for(int *l=a,*r=a+4;l<r;l++,r--){ int t=*l; *l=*r; *r=t; }\n  for(int i=0;i<5;i++) printf(\"%d \",a[i]);\n  return 0;\n}",
+    "citation": {
+      "url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf",
+      "label": "WG14 · C11 committee draft N1570"
+    }
+  },
+  "sem1_pps_2025_17_q8_s1": {
+    "text": "Write a recursive C program to find the factorial of a number. Also explain base case and recursive case.",
+    "body": "The base case returns 1 for 0! or 1!. Otherwise n! = n times (n−1)!. The argument decreases until the base case. Limit input to 20 so the result fits in unsigned long long on standard C implementations.\n#include <stdio.h>\nunsigned long long fact(unsigned n){ return n<2 ? 1 : n*fact(n-1); }\nint main(void){ unsigned n; if(scanf(\"%u\",&n)!=1 || n>20) return 1; printf(\"%llu\",fact(n)); return 0; }",
+    "citation": {
+      "url": "https://www.openbookproject.net/books/pythonds/Recursion/WhatIsRecursion.html",
+      "label": "Runestone · Recursion"
+    }
+  },
+  "sem1_pps_2025_17_q8_s2": {
+    "text": "Explain the Ackermann function. Write a recursive program for it. Why is it not suitable for large values?",
+    "body": "The Ackermann–Péter function on nonnegative integers has three cases. A(0,n)=n+1. For m>0, A(m,0)=A(m−1,1). Otherwise A(m,n)=A(m−1,A(m,n−1)). The inner result becomes a new argument, causing extremely fast growth in call count, stack depth and integer size. This small example prints 7.\n#include <stdio.h>\nunsigned ack(unsigned m,unsigned n){\n  if(!m) return n+1;\n  if(!n) return ack(m-1,1);\n  return ack(m-1,ack(m,n-1));\n}\nint main(void){printf(\"%u\",ack(2,2)); return 0;}",
+    "citation": {
+      "url": "https://mathworld.wolfram.com/AckermannFunction.html",
+      "label": "Wolfram MathWorld · Ackermann function"
+    }
+  },
+  "sem1_pps_2024_37_q1_s1": {
+    "text": "Where is a program stored and executed?",
+    "options": [
+      "Hard Disk",
+      "Main Memory (RAM)",
+      "Cache",
+      "ROM"
+    ],
+    "index": 1,
+    "body": "In the usual stored-program model the active program and data reside in main memory. The CPU executes instructions fetched through the memory hierarchy. Secondary storage holds the executable between runs.",
+    "citation": {
+      "url": "https://www.cs.uic.edu/~jbell/CourseNotes/OperatingSystems/1_Introduction.html",
+      "label": "UIC · Operating systems"
+    }
+  },
+  "sem1_pps_2024_37_q1_s2": {
+    "text": "What is the output of a compiler?",
+    "options": [
+      "Source code",
+      "Flowchart",
+      "Executable code",
+      "Algorithm"
+    ],
+    "body": "A compiler can emit assembly or object code, and a compiler driver may also invoke the linker to produce an executable. For example gcc -S stops at assembly and gcc -c stops at an object file. Executable code is the closest option for a complete build, but no single listed format is the necessary output of compilation alone.",
+    "citation": {
+      "url": "https://gcc.gnu.org/onlinedocs/gcc/Overall-Options.html",
+      "label": "GCC · Stages of compilation"
+    }
+  },
+  "sem1_pps_2024_37_q1_s3": {
+    "text": "Which storage class has the default value of a variable as zero?",
+    "options": [
+      "auto",
+      "extern",
+      "static",
+      "register"
+    ],
+    "index": 2,
+    "body": "A static object that lacks an explicit initializer is zero-initialized for arithmetic types. An extern declaration alone need not allocate an object. Ordinary uninitialized automatic integers have indeterminate values.",
+    "citation": {
+      "url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf",
+      "label": "WG14 · C11 committee draft N1570"
+    }
+  },
+  "sem1_pps_2024_37_q1_s4": {
+    "text": "What is the result of 5% 2 in C?",
+    "options": [
+      "2.5",
+      "1",
+      "2",
+      "0"
+    ],
+    "index": 1,
+    "body": "The integer remainder is 1 because 5=2×2+1.",
+    "citation": {
+      "url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf",
+      "label": "WG14 · C11 committee draft N1570"
+    }
+  },
+  "sem1_pps_2024_37_q1_s5": {
+    "text": "What type of array is used to store string?",
+    "options": [
+      "int",
+      "float",
+      "char",
+      "double"
+    ],
+    "index": 2,
+    "body": "A narrow C string is a sequence of char elements ending in a null character. For example char s[]=\"BEU\"; reserves four bytes including the terminator.",
+    "citation": {
+      "url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf",
+      "label": "WG14 · C11 committee draft N1570"
+    }
+  },
+  "sem1_pps_2024_37_q1_s7": {
+    "text": "Which operator is used to access members of a structure using a pointer?",
+    "options": [
+      ".",
+      "-&gt;",
+      "*",
+      "&amp;"
+    ],
+    "index": 1,
+    "body": "The arrow operator selects a structure member through a pointer. For a valid pointer p, p->name is equivalent to (*p).name.",
+    "citation": {
+      "url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf",
+      "label": "WG14 · C11 committee draft N1570"
+    }
+  },
+  "sem1_pps_2024_37_q1_s8": {
+    "text": "What is the output of \\( *(\\&amp;x) \\) in C?",
+    "options": [
+      "Address of x",
+      "Error",
+      "Value of x",
+      "Nothing"
+    ],
+    "index": 2,
+    "body": "The address operator produces a pointer to x. Dereferencing that pointer designates x itself, so using the expression as a value retrieves the value of x.",
+    "citation": {
+      "url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf",
+      "label": "WG14 · C11 committee draft N1570"
+    }
+  },
+  "sem1_pps_2024_37_q1_s9": {
+    "text": "Which function is used to open a file in C?",
+    "options": [
+      "fopen()",
+      "file()",
+      "openfile()",
+      "fcreate()"
+    ],
+    "index": 0,
+    "body": "The standard I/O library declares fopen in stdio.h. It returns a FILE pointer on success or a null pointer on failure.",
+    "citation": {
+      "url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf",
+      "label": "WG14 · C11 committee draft N1570"
+    }
+  },
+  "sem1_pps_2024_37_q1_s10": {
+    "text": "Which of the following problems can be solved using recursion?",
+    "options": [
+      "Fibonacci",
+      "GCD",
+      "Factorial",
+      "All of the above"
+    ],
+    "index": 3,
+    "body": "Each problem reduces to smaller arguments. Fibonacci sums the two preceding terms, Euclid’s GCD replaces (a,b) with (b,a%b), and factorial multiplies n by the factorial of n−1. Each has a terminating base case.",
+    "citation": {
+      "url": "https://www.openbookproject.net/books/pythonds/Recursion/WhatIsRecursion.html",
+      "label": "Runestone · Recursion"
+    }
+  },
+  "sem1_pps_2024_37_q2_s2": {
+    "text": "Explain different storage classes in C.",
+    "body": "The four traditional examples are auto int x; and register int i; with block scope, automatic lifetime and indeterminate initial values if uninitialized. Register is a hint and C11 disallows taking that object’s address. A block declaration static int count; has block scope but retains its value for the whole program and initially holds zero. A file-scope static name has internal linkage. An extern int total; declaration normally refers to a separately defined object of static duration. That definition supplies the initial value or defaults to zero. C11 also introduced thread-local duration with _Thread_local. Physical placement in RAM or a register is implementation-dependent.",
+    "citation": {
+      "url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf",
+      "label": "WG14 · C11 committee draft N1570"
+    }
+  },
+  "sem1_pps_2022_49_q3_s2": {
+    "text": "What is storage classes in C. Write features (storage, default value, scope, life) of variables defined under each storage class.",
+    "body": "The four traditional examples are auto int x; and register int i; with block scope, automatic lifetime and indeterminate initial values if uninitialized. Register is a hint and C11 disallows taking that object’s address. A block declaration static int count; has block scope but retains its value for the whole program and initially holds zero. A file-scope static name has internal linkage. An extern int total; declaration normally refers to a separately defined object of static duration. That definition supplies the initial value or defaults to zero. C11 also introduced thread-local duration with _Thread_local. Physical placement in RAM or a register is implementation-dependent.",
+    "citation": {
+      "url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf",
+      "label": "WG14 · C11 committee draft N1570"
+    }
+  },
+  "sem1_pps_2019_51_q5_s1": {
+    "text": "Define storage classes of C with some appropriate examples.",
+    "body": "The four traditional examples are auto int x; and register int i; with block scope, automatic lifetime and indeterminate initial values if uninitialized. Register is a hint and C11 disallows taking that object’s address. A block declaration static int count; has block scope but retains its value for the whole program and initially holds zero. A file-scope static name has internal linkage. An extern int total; declaration normally refers to a separately defined object of static duration. That definition supplies the initial value or defaults to zero. C11 also introduced thread-local duration with _Thread_local. Physical placement in RAM or a register is implementation-dependent.",
+    "citation": {
+      "url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf",
+      "label": "WG14 · C11 committee draft N1570"
+    }
+  },
+  "sem1_pps_2024_37_q3_s1": {
+    "text": "What is type casting in programming? Differentiate between implicit and explicit type conversion with examples.",
+    "body": "Implicit conversion is performed by the language, for example assigning 7 to a double gives 7.0. An explicit cast names the destination type, as in (int)3.9, which truncates toward zero to give 3. In (double)5/2 the cast happens before division and the result is 2.5. In (double)(5/2) integer division happens first, giving 2.0.",
+    "citation": {
+      "url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf",
+      "label": "WG14 · C11 committee draft N1570"
+    }
+  },
+  "sem1_pps_2019_51_q6_s2": {
+    "text": "What is type casting? Explain its classification through examples.",
+    "body": "Implicit conversion is performed by the language, for example assigning 7 to a double gives 7.0. An explicit cast names the destination type, as in (int)3.9, which truncates toward zero to give 3. In (double)5/2 the cast happens before division and the result is 2.5. In (double)(5/2) integer division happens first, giving 2.0.",
+    "citation": {
+      "url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf",
+      "label": "WG14 · C11 committee draft N1570"
+    }
+  },
+  "sem1_pps_2024_37_q3_s2": {
+    "text": "Explain operator precedence and associativity with examples.",
+    "body": "Precedence determines grouping between different operators. Thus 2+3*4 means 2+(3*4)=14. Associativity resolves operators at the same level. Subtraction associates left, so 9−4−2=3. Assignment associates right, so a=b=5 assigns 5 to b and then a. Parentheses change grouping. Associativity alone does not specify evaluation order.",
+    "citation": {
+      "url": "https://en.cppreference.com/w/c/language/operator_precedence.html",
+      "label": "cppreference · C operator precedence"
+    }
+  },
+  "sem1_pps_2019_51_q4_s3": {
+    "text": "What do you understand by the operator precedence? Explain.",
+    "body": "Precedence determines grouping between different operators. Thus 2+3*4 means 2+(3*4)=14. Associativity resolves operators at the same level. Subtraction associates left, so 9−4−2=3. Assignment associates right, so a=b=5 assigns 5 to b and then a. Parentheses change grouping. Associativity alone does not specify evaluation order.",
+    "citation": {
+      "url": "https://en.cppreference.com/w/c/language/operator_precedence.html",
+      "label": "cppreference · C operator precedence"
+    }
+  },
+  "sem1_pps_2024_37_q4_s2": {
+    "text": "Explain the concept of pointer to pointer with a code example. What is a self-referential structure?",
+    "body": "A pointer to a pointer holds the address of another pointer. In int x=2; int *p=&x; int **q=&p; the chain is q → p → x. Assigning **q=8 changes x. A self-referential structure contains a pointer to its own type, for example struct Node { int data; struct Node *next; };. The pointer has finite size even before the full structure type is complete.",
+    "citation": {
+      "url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf",
+      "label": "WG14 · C11 committee draft N1570"
+    }
+  },
+  "sem1_pps_2024_37_q5_s2": {
+    "text": "Explain the different modes of opening a file in C. Give examples.",
+    "body": "Use fopen with r to read an existing file, w to create or truncate, or a to append and create if missing. The + suffix permits both reading and writing. Thus r+ preserves an existing file, w+ truncates it, and a+ sends writes to the end. Add b for binary mode, as in fopen(\"photo.bin\",\"rb\"). Always test the returned pointer before use and call fclose when done.",
+    "citation": {
+      "url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf",
+      "label": "WG14 · C11 committee draft N1570"
+    }
+  },
+  "sem1_pps_2024_37_q6_s1": {
+    "text": "Write a program to perform linear search in an array.",
+    "body": "Inspect each element in sequence. Return the first matching index or −1 after the full scan. The example prints 2.\n#include <stdio.h>\nint find(const int a[],int n,int x){ for(int i=0;i<n;i++) if(a[i]==x)return i; return -1; }\nint main(void){ int a[]={8,3,9,4}; printf(\"%d\",find(a,4,9)); return 0; }",
+    "citation": {
+      "url": "https://www.openbookproject.net/books/pythonds/SortSearch/TheSequentialSearch.html",
+      "label": "Runestone · Sequential search"
+    }
+  },
+  "sem1_pps_2024_37_q6_s2": {
+    "text": "Describe the bubble sort algorithm and write its implementation in C.",
+    "body": "Compare each adjacent pair, swapping out-of-order elements. After a pass the largest remaining value is at the end of the unsorted prefix. A pass without exchanges proves the array is sorted. Worst-case time is quadratic and auxiliary storage constant.\n#include <stdio.h>\nint main(void){\n  int a[]={5,1,4,2};\n  for(int n=4;n>1;n--){\n    int changed=0;\n    for(int i=1;i<n;i++) if(a[i-1]>a[i]){ int t=a[i]; a[i]=a[i-1]; a[i-1]=t; changed=1; }\n    if(!changed) break;\n  }\n  for(int i=0;i<4;i++) printf(\"%d \",a[i]);\n  return 0;\n}",
+    "citation": {
+      "url": "https://www.openbookproject.net/books/pythonds/SortSearch/TheBubbleSort.html",
+      "label": "Runestone · Bubble sort"
+    }
+  },
+  "sem1_pps_2024_37_q7_s1": {
+    "text": "What is the difference between call by value and call by reference? Explain with examples.",
+    "body": "Value passing copies an argument, so changing the local parameter alone leaves the caller’s variable unchanged. True reference passing aliases the caller’s object. C simulates the effect by copying its address. With void set(int x){x=5;} and void update(int *p){*p=5;}, starting from int a=1; set(a); leaves a equal to 1, while update(&a); changes it to 5.",
+    "citation": {
+      "url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf",
+      "label": "WG14 · C11 committee draft N1570"
+    }
+  },
+  "sem1_pps_2022_49_q8_s1": {
+    "text": "Differentiate between call-by-value and call-by-reference with suitable examples.",
+    "body": "Value passing copies an argument, so changing the local parameter alone leaves the caller’s variable unchanged. True reference passing aliases the caller’s object. C simulates the effect by copying its address. With void set(int x){x=5;} and void update(int *p){*p=5;}, starting from int a=1; set(a); leaves a equal to 1, while update(&a); changes it to 5.",
+    "citation": {
+      "url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf",
+      "label": "WG14 · C11 committee draft N1570"
+    }
+  },
+  "sem1_pps_2018_52_q3_s2": {
+    "text": "Explain the difference between call by reference and call by value with the help of a suitable example.",
+    "body": "Value passing copies an argument, so changing the local parameter alone leaves the caller’s variable unchanged. True reference passing aliases the caller’s object. C simulates the effect by copying its address. With void set(int x){x=5;} and void update(int *p){*p=5;}, starting from int a=1; set(a); leaves a equal to 1, while update(&a); changes it to 5.",
+    "citation": {
+      "url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf",
+      "label": "WG14 · C11 committee draft N1570"
+    }
+  },
+  "sem1_pps_2024_37_q7_s2": {
+    "text": "What is the scope of a variable? Explain local and global scope with examples.",
+    "body": "Scope is the region where a name can be used. A declaration outside functions has file scope from its declaration onward. A local variable has block scope. For example int x=1; int read_local(void){ int x=2; return x; } returns 2 because the local x hides the outer x. The file-scope x still has value 1.",
+    "citation": {
+      "url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf",
+      "label": "WG14 · C11 committee draft N1570"
+    }
+  },
+  "sem1_pps_2024_37_q9_s1": {
+    "text": "Self-Referential Structure",
+    "body": "A self-referential structure holds a pointer to another object of the same structure type. Example: struct Node { int value; struct Node *next; };. The last node in a singly linked list has a null next pointer. A direct embedded copy of the same structure would require infinite size.",
+    "citation": {
+      "url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf",
+      "label": "WG14 · C11 committee draft N1570"
+    }
+  },
+  "sem1_pps_2024_37_q9_s2": {
+    "text": "Compiler and Linker",
+    "body": "Preprocessing expands includes and macros. The compiler checks syntax and types, diagnoses errors and translates valid source to a lower-level form. The assembler can emit relocatable object code. The linker combines objects and libraries, resolves external references and builds an executable. For example gcc -c main.c produces main.o, while gcc main.o -o app links it. An undefined reference can fail at link time even if compilation succeeded.",
+    "citation": {
+      "url": "https://gcc.gnu.org/onlinedocs/gcc/Overall-Options.html",
+      "label": "GCC · Stages of compilation"
+    }
+  },
+  "sem1_pps_2019_51_q3_s2": {
+    "text": "What are the outcomes of compilation of a program? Discuss in detail.",
+    "body": "Preprocessing expands includes and macros. The compiler checks syntax and types, diagnoses errors and translates valid source to a lower-level form. The assembler can emit relocatable object code. The linker combines objects and libraries, resolves external references and builds an executable. For example gcc -c main.c produces main.o, while gcc main.o -o app links it. An undefined reference can fail at link time even if compilation succeeded.",
+    "citation": {
+      "url": "https://gcc.gnu.org/onlinedocs/gcc/Overall-Options.html",
+      "label": "GCC · Stages of compilation"
+    }
+  },
+  "sem1_pps_2024_37_q9_s3": {
+    "text": "Syntax and logical errors",
+    "body": "A syntax error violates the grammar, such as int x = ; with no expression. A conforming implementation must issue a diagnostic. A logical error is valid code computing the wrong result. For instance area=length+width compiles but does not calculate rectangle area. Test length 3 and width 4 to see 7 instead of 12.",
+    "citation": {
+      "url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf",
+      "label": "WG14 · C11 committee draft N1570"
+    }
+  },
+  "sem1_pps_2024_37_q9_s4": {
+    "text": "Bitwise Operator",
+    "body": "Bitwise operators act on corresponding bits of integers. For unsigned a=6 (0110) and b=3 (0011), a&b gives 2 (0010), a|b gives 7 (0111), and a^b gives 5 (0101). The expression a<<1 gives 12 and a>>1 gives 3. The complement ~a flips all promoted bits. A shift count must be nonnegative and less than the width of the promoted left operand.",
+    "citation": {
+      "url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf",
+      "label": "WG14 · C11 committee draft N1570"
+    }
+  },
+  "sem1_pps_2019_50_q6_s1": {
+    "text": "Explain the following bitwise operators:<br/> (a) Bitwise AND<br/> (b) Bitwise OR<br/> (c) Bitwise XOR<br/> (d) Bitwise Left Shift",
+    "body": "Bitwise operators act on corresponding bits of integers. For unsigned a=6 (0110) and b=3 (0011), a&b gives 2 (0010), a|b gives 7 (0111), and a^b gives 5 (0101). The expression a<<1 gives 12 and a>>1 gives 3. The complement ~a flips all promoted bits. A shift count must be nonnegative and less than the width of the promoted left operand.",
+    "citation": {
+      "url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf",
+      "label": "WG14 · C11 committee draft N1570"
+    }
+  },
+  "sem1_pps_2022_49_q1_s3": {
+    "text": "What is the output of:<br/> #include&lt;stdio.h&gt;<br/> int main()<br/> {<br/> char ch = 'Z';<br/> printf(\"%d \", ch);<br/> return 0;<br/> }",
+    "body": "On an ASCII-compatible implementation the program prints 90 followed by a space. Passing ch to printf promotes the character value to int on common targets. The %d conversion prints its numeric code. ISO C does not require ASCII.",
+    "citation": {
+      "url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf",
+      "label": "WG14 · C11 committee draft N1570"
+    }
+  },
+  "sem1_pps_2022_49_q1_s4": {
+    "text": "How is an array initialized in C language?",
+    "body": "Provide initializers inside braces at declaration. int a[4]={2,5}; gives 2,5,0,0 because omitted elements are zero-filled. With int b[]={7,8,9}; the compiler infers length three. A character array can also use a string literal, as in char word[]=\"Hi\";.",
+    "citation": {
+      "url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf",
+      "label": "WG14 · C11 committee draft N1570"
+    }
+  },
+  "sem1_pps_2018_52_q1_s2": {
+    "text": "How do you initialize an array in C?",
+    "body": "Provide initializers inside braces at declaration. int a[4]={2,5}; gives 2,5,0,0 because omitted elements are zero-filled. With int b[]={7,8,9}; the compiler infers length three. A character array can also use a string literal, as in char word[]=\"Hi\";.",
+    "citation": {
+      "url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf",
+      "label": "WG14 · C11 committee draft N1570"
+    }
+  },
+  "sem1_pps_2022_49_q1_s6": {
+    "text": "What will be the output of the following C Code?<br/> #include&lt;stdio.h&gt;<br/> int main()<br/> {<br/> int x=4, y, z;<br/> y=--x;<br/> z=x--;<br/> printf(\"%d%d%d\", x, y, z);<br/> }",
+    "body": "The output is 233. Starting with x=4, y=--x first changes x to 3 and assigns 3 to y. Then z=x-- assigns 3 to z before x becomes 2. The format string has no spaces.",
+    "citation": {
+      "url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf",
+      "label": "WG14 · C11 committee draft N1570"
+    }
+  },
+  "sem1_pps_2022_49_q1_s7": {
+    "text": "The keyword used to transfer control from a function back to the calling function is.",
+    "body": "The return statement ends the current function and transfers control back to its caller. A non-void function can return a value, for example return total;.",
+    "citation": {
+      "url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf",
+      "label": "WG14 · C11 committee draft N1570"
+    }
+  },
+  "sem1_pps_2019_51_q1_s4": {
+    "text": "The value obtained in the function is given back to main by using ______ keyword.",
+    "body": "The return statement ends the current function and transfers control back to its caller. A non-void function can return a value, for example return total;.",
+    "citation": {
+      "url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf",
+      "label": "WG14 · C11 committee draft N1570"
+    }
+  },
+  "sem1_pps_2022_49_q1_s8": {
+    "text": "What is the output of:<br/> #include &lt;stdio.h&gt;<br/> int main( )<br/> {<br/> float a = 5, b = 2;<br/> int c,d;<br/> c = a/b;<br/> d = c/2;<br/> printf(\"%d\", d);<br/> return 0;<br/> }",
+    "body": "The output is 1. The floating division 5.0/2.0 yields 2.5. Assignment to int c discards the fraction, leaving 2. Integer division then gives d=2/2=1.",
+    "citation": {
+      "url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf",
+      "label": "WG14 · C11 committee draft N1570"
+    }
+  },
+  "sem1_pps_2022_49_q1_s9": {
+    "text": "In C, if you pass an array as an argument to a function, what actually gets passed?",
+    "body": "An array argument normally converts to a pointer to the first element. For int a[3]={4,5,6}; the address sequence is a → 4, a+1 → 5, a+2 → 6. The function receives the pointer by value, not the complete array or its length. The expression *(a+i) is equivalent to a[i]. An array itself still has a distinct type and sizeof a in the declaring scope measures the whole array.",
+    "citation": {
+      "url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf",
+      "label": "WG14 · C11 committee draft N1570"
+    }
+  },
+  "sem1_pps_2018_52_q2_s1": {
+    "text": "How array and pointers are related? Explain with the help of suitable diagrams.",
+    "body": "An array argument normally converts to a pointer to the first element. For int a[3]={4,5,6}; the address sequence is a → 4, a+1 → 5, a+2 → 6. The function receives the pointer by value, not the complete array or its length. The expression *(a+i) is equivalent to a[i]. An array itself still has a distinct type and sizeof a in the declaring scope measures the whole array.",
+    "citation": {
+      "url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf",
+      "label": "WG14 · C11 committee draft N1570"
+    }
+  },
+  "sem1_pps_2022_49_q1_s10": {
+    "text": "How is the \\(3^{rd}\\) element in an array accessed based on pointer notation?",
+    "body": "The third element has index 2. For an array a with at least three entries, *(a+2) is equivalent to a[2]. The expression a+2 alone is its address.",
+    "citation": {
+      "url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf",
+      "label": "WG14 · C11 committee draft N1570"
+    }
+  },
+  "sem1_pps_2022_49_q2_s1": {
+    "text": "Explain entry controlled loop and exit controlled loop with flow charts and examples.",
+    "body": "Entry control checks the condition first. Flow: initialize → test → if true execute body and update → return to test, else stop. Example: int i=0; while(i<3){printf(\"%d\",i++);} prints 012. Exit control checks afterward. Flow: initialize → body and update → test → repeat if true, else stop. Example: int j=3; do {printf(\"%d\",j++);} while(j<3); prints 3 once.",
+    "citation": {
+      "url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf",
+      "label": "WG14 · C11 committee draft N1570"
+    }
+  },
+  "sem1_pps_2022_49_q3_s1": {
+    "text": "Explain break and continue keywords with suitable examples in context of managing loops.",
+    "body": "break exits the nearest enclosing loop or switch. continue skips the rest of the current iteration, proceeding to the update in a for loop. Example: for(int i=1;i<=5;i++){if(i==2)continue; if(i==4)break; printf(\"%d\",i);} prints 13. The second iteration is skipped and the fourth terminates the loop.",
+    "citation": {
+      "url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf",
+      "label": "WG14 · C11 committee draft N1570"
+    }
+  },
+  "sem1_pps_2022_49_q4_s2": {
+    "text": "Differentiate between formal argument and actual argument with an example.",
+    "body": "Formal parameters are local names in the function definition. Actual arguments are expressions supplied at the call. For int add(int x,int y){return x+y;} the parameters are x and y. In add(3,n+1) the arguments are 3 and n+1. With n=4 their values are 3 and 5, giving 8.",
+    "citation": {
+      "url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf",
+      "label": "WG14 · C11 committee draft N1570"
+    }
+  },
+  "sem1_pps_2022_49_q5_s2": {
+    "text": "How string is declared and initialized? Explain any four predefined string manipulation functions with examples.",
+    "body": "A C string is a null-terminated character sequence. char s[16]=\"BEU\"; initializes a writable array. Include <string.h>. The expression strlen(s) returns 3. With char t[16]; strcpy(t,s); copies BEU including the terminator. strcat(t,\" PYQ\"); changes t to BEU PYQ. strcmp(t,\"BEU PYQ\") then returns zero. Both copying and concatenation require enough destination space.",
+    "citation": {
+      "url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf",
+      "label": "WG14 · C11 committee draft N1570"
+    }
+  },
+  "sem1_pps_2022_49_q6_s1": {
+    "text": "Write a C program to find result matrix after multiplying two given matrices using 2-D arrays.",
+    "body": "For A of size m×n and B of size n×p, each C[i][j] is the sum of A[i][k]B[k][j] over k. This example multiplies a 2×3 matrix by a 3×2 matrix, producing rows 22 28 and 49 64.\n#include <stdio.h>\nint main(void){\n  int a[2][3]={{1,2,3},{4,5,6}}, b[3][2]={{1,2},{3,4},{5,6}}, c[2][2]={0};\n  for(int i=0;i<2;i++){\n    for(int j=0;j<2;j++){\n      for(int k=0;k<3;k++) c[i][j]+=a[i][k]*b[k][j];\n      printf(\"%d \",c[i][j]);\n    }\n    puts(\"\");\n  }\n  return 0;\n}",
+    "citation": {
+      "url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf",
+      "label": "WG14 · C11 committee draft N1570"
+    }
+  },
+  "sem1_pps_2022_49_q6_s2": {
+    "text": "Write a program to copy contents of one file to another. While doing so replace all lowercase characters to their equivalent uppercase characters.",
+    "body": "Use int to preserve the EOF sentinel. The function toupper maps lowercase letters to uppercase and leaves other characters unchanged. The x mode prevents overwriting an existing output file.\n#include <stdio.h>\n#include <ctype.h>\nint main(void){\n  FILE *in=fopen(\"input.txt\",\"r\"); if(!in)return 1;\n  FILE *out=fopen(\"upper.txt\",\"wx\"); if(!out){fclose(in);return 1;}\n  int c,err=0;\n  while((c=fgetc(in))!=EOF) if(fputc(toupper(c),out)==EOF){err=1;break;}\n  err |= ferror(in)!=0; err |= fclose(in)!=0; err |= fclose(out)!=0;\n  return err;\n}",
+    "citation": {
+      "url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf",
+      "label": "WG14 · C11 committee draft N1570"
+    }
+  },
+  "sem1_pps_2022_49_q7_s1": {
+    "text": "Write the difference between structure and union. Compare them with the help of an example.",
+    "body": "A structure allocates distinct storage for its members. A union overlays members in shared storage. In struct S { int n; float f; }; both n and f can simultaneously retain values. In union U { int n; float f; }; assigning f after n replaces the stored representation. The structure accommodates both members plus padding. The union is large enough for its largest member, possibly with alignment padding.",
+    "citation": {
+      "url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf",
+      "label": "WG14 · C11 committee draft N1570"
+    }
+  },
+  "sem1_pps_2018_52_q7_s1": {
+    "text": "Write the differences between structure and union. Compare them with the help of an example.",
+    "body": "A structure allocates distinct storage for its members. A union overlays members in shared storage. In struct S { int n; float f; }; both n and f can simultaneously retain values. In union U { int n; float f; }; assigning f after n replaces the stored representation. The structure accommodates both members plus padding. The union is large enough for its largest member, possibly with alignment padding.",
+    "citation": {
+      "url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf",
+      "label": "WG14 · C11 committee draft N1570"
+    }
+  },
+  "sem1_pps_2022_49_q7_s2": {
+    "text": "Write a program to copy the contents of one array into another in reverse order.",
+    "body": "Source index n−1−i supplies destination index i. This preserves the input and copies exactly n elements.\n#include <stdio.h>\nint main(void){\n  int a[]={2,4,6,8}, b[4];\n  for(int i=0;i<4;i++) b[i]=a[3-i];\n  for(int i=0;i<4;i++) printf(\"%d \",b[i]);\n  return 0;\n}",
+    "citation": {
+      "url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf",
+      "label": "WG14 · C11 committee draft N1570"
+    }
+  },
+  "sem1_pps_2022_49_q8_s2": {
+    "text": "Discuss conditional operator? Write a C program to find largest of three numbers using conditional operator?",
+    "body": "The expression condition ? x : y evaluates exactly one of x and y. First select the larger of a and b and then compare it to c.\n#include <stdio.h>\nint main(void){\n  int a,b,c;\n  if(scanf(\"%d%d%d\",&a,&b,&c)!=3) return 1;\n  int m=a>b?a:b;\n  printf(\"%d\",m>c?m:c); return 0;\n}",
+    "citation": {
+      "url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf",
+      "label": "WG14 · C11 committee draft N1570"
+    }
+  },
+  "sem1_pps_2022_49_q9_s1": {
+    "text": "Write a C program that converts a string like \"124\" to an integer 124.",
+    "body": "Use strtol with base 10. Check that digits were consumed, no extra characters remain and the result fits an int. The example prints 124.\n#include <stdio.h>\n#include <stdlib.h>\n#include <limits.h>\n#include <errno.h>\nint main(void){\n  const char *s=\"124\"; char *end;\n  errno=0; long n=strtol(s,&end,10);\n  if(errno==ERANGE || end==s || *end || n<INT_MIN || n>INT_MAX) return 1;\n  printf(\"%d\",(int)n); return 0;\n}",
+    "citation": {
+      "url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf",
+      "label": "WG14 · C11 committee draft N1570"
+    }
+  },
+  "sem1_pps_2022_49_q9_s2": {
+    "text": "Write a C program using the nesting of loops to print the following pattern:<br/> 1<br/> 2 3<br/> 4 5 6<br/> 7 8 9 10",
+    "body": "Keep the counter outside both loops so it continues across rows. Row r prints r consecutive integers.\n#include <stdio.h>\nint main(void){\n  int n=1;\n  for(int r=1;r<=4;r++){\n    for(int j=1;j<=r;j++) printf(\"%d \",n++);\n    puts(\"\");\n  }\n  return 0;\n}",
+    "citation": {
+      "url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf",
+      "label": "WG14 · C11 committee draft N1570"
+    }
+  },
+  "sem1_pps_2019_50_q1_s1": {
+    "text": "Let x be an integer which can take a value of 0 or 1. The statement if (x == 0)x = 1; else x = 0; is equivalent to which one of the following?",
+    "body": "Use x = !x;. The logical negation of zero is 1 and that of 1 is 0. Under the given restriction x = 1-x; is also equivalent. The choices are missing, so no option letter can be inferred.",
+    "citation": {
+      "url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf",
+      "label": "WG14 · C11 committee draft N1570"
+    }
+  },
+  "sem1_pps_2019_50_q1_s2": {
+    "text": "A program attempts to generate as many permutations as possible of the string, 'abcd' by pushing the characters a, b, c, d in the same order onto a stack, but it may pop off the top character at any time. Which one of the following strings cannot be generated using this program?",
+    "body": "The choices are missing. To test an output, push input characters in order until the next requested character appears on top, then pop. Failure to expose it makes that output impossible. For example cabd cannot occur. Producing c first requires pushing a,b,c and popping c. The remaining top is b, blocking a. In contrast cbad is possible by popping c,b,a and then pushing and popping d.",
+    "citation": {
+      "url": "https://xlinux.nist.gov/dads/HTML/stack.html",
+      "label": "NIST · Stack"
+    }
+  },
+  "sem1_pps_2019_50_q1_s3": {
+    "text": "Suppose a C program has floating constant 1.414, what is the best way to convert this 'float' data type?",
+    "body": "An unsuffixed floating constant such as 1.414 has type double. Write 1.414f or 1.414F to form a float literal directly. An explicit cast (float)1.414 instead converts an existing double expression.",
+    "citation": {
+      "url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf",
+      "label": "WG14 · C11 committee draft N1570"
+    }
+  },
+  "sem1_pps_2019_50_q1_s4": {
+    "text": "What is the output of the following program?<br/> void main(){<br/> int a;<br/> a=1;<br/> while(a&lt;=1)<br/> if(a%2)<br/> printf(\"%d\", a++);<br/> else<br/> printf(\"%d\", ++a);<br/> printf(\"%d\", a+10);<br/> }",
+    "body": "With stdio.h included and main corrected to int main(void), the output is 112. The test a%2 is true for a=1. Postincrement prints 1 and changes a to 2. The loop then stops. The final printf prints 12 immediately after the 1.",
+    "citation": {
+      "url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf",
+      "label": "WG14 · C11 committee draft N1570"
+    }
+  },
+  "sem1_pps_2018_52_q1_s4": {
+    "text": "What is the output of the following program?<br/> void main(){<br/> int a;<br/> a=1;<br/> while(a&lt;=1)<br/> if(a%2)<br/> printf(\"%d\", a++);<br/> else<br/> printf(\"%d\", ++a);<br/> printf(\"%d\", a+10);<br/> }",
+    "body": "With stdio.h included and main corrected to int main(void), the output is 112. The test a%2 is true for a=1. Postincrement prints 1 and changes a to 2. The loop then stops. The final printf prints 12 immediately after the 1.",
+    "citation": {
+      "url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf",
+      "label": "WG14 · C11 committee draft N1570"
+    }
+  },
+  "sem1_pps_2019_50_q1_s5": {
+    "text": "What is the output of this C code?<br/> #include&lt;stdio.h&gt;<br/> void main()<br/> {<br/> int a = 5 * 3 + 2 - 4;<br/> printf(\"%d\", a);<br/> }",
+    "body": "The intended output is 13. Multiplication precedes addition and subtraction, so 5×3+2−4=15+2−4=13. Use int main(void) for portable hosted C.",
+    "citation": {
+      "url": "https://en.cppreference.com/w/c/language/operator_precedence.html",
+      "label": "cppreference · C operator precedence"
+    }
+  },
+  "sem1_pps_2019_50_q1_s6": {
+    "text": "What is the output of this C code?<br/> #include&lt;stdio.h&gt;<br/> void main()<br/> {<br/> int b = 6;<br/> int c = 7;<br/> int a = ++b+c--;<br/> printf(\"%d\", a);<br/> }",
+    "body": "Prefix increment gives 7 from b and postfix decrement supplies the old c value 7. Thus a=14, b=7 and c=6. The program prints 14 if the implementation accepts void main. Use int main(void) in portable hosted C.",
+    "citation": {
+      "url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf",
+      "label": "WG14 · C11 committee draft N1570"
+    }
+  },
+  "sem1_pps_2019_50_q1_s7": {
+    "text": "What is the output of this C code?<br/> #include&lt;stdio.h&gt;<br/> void foo(int*);<br/> int main()<br/> {<br/> int i = 10;<br/> foo((&amp;i)++);<br/> }<br/> void foo(int* p)<br/> {<br/> printf(\"%d \", *p);<br/> }",
+    "body": "A diagnostic is required. In (&i)++ the operand &i is a pointer value but not a modifiable lvalue, as required by §6.5.2.4. To pass the address without changing it write foo(&i);. That corrected version prints 10.",
+    "citation": {
+      "url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf",
+      "label": "WG14 · C11 committee draft N1570"
+    }
+  },
+  "sem1_pps_2019_50_q1_s8": {
+    "text": "User-defined data type can be derived by",
+    "body": "C supports structure types for grouped fields, unions for alternative representations and enumerations for named integer constants. A typedef introduces a type alias rather than creating another distinct type by itself. The choices are absent.",
+    "citation": {
+      "url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf",
+      "label": "WG14 · C11 committee draft N1570"
+    }
+  },
+  "sem1_pps_2019_50_q1_s9": {
+    "text": "As per C language standard, which of the following is/are not keyword(s)? Pick the best statement:<br/>auto, make, main, sizeof, elseif",
+    "body": "The non-keywords are make, main and elseif. The spelling main is the conventional hosted entry function name. The two words else if form a conditional chain. Both auto and sizeof are C keywords.",
+    "citation": {
+      "url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf",
+      "label": "WG14 · C11 committee draft N1570"
+    }
+  },
+  "sem1_pps_2019_50_q1_s10": {
+    "text": "What is the output of this C code (when 1 is entered)?<br/> #include&lt;stdio.h&gt;<br/> void main()<br/> {<br/> double ch;<br/> printf (\"enter a value between 1 to 2:\");<br/> scanf(\"%lf\", &amp;ch);<br/> switch (ch)<br/> {<br/> case 1:<br/> printf(\"1\");<br/> break;<br/> case 2:<br/> printf(\"2\");<br/> break;<br/> }<br/> }",
+    "body": "The program violates a constraint before any input can determine an output. Section 6.8.4.2 requires an integer controlling expression for switch. Here ch is double. Use int ch; with scanf(\"%d\",&ch); and a standard main definition. Then input 1 selects case 1.",
+    "citation": {
+      "url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf",
+      "label": "WG14 · C11 committee draft N1570"
+    }
+  },
+  "sem1_pps_2019_50_q2_s1": {
+    "text": "What do you mean by pre-processor? Also explain the use of %i format specifier w.r.t, scanf() function.",
+    "body": "Preprocessing handles directives such as #include, #define and #if before ordinary translation. With int n; scanf(\"%i\",&n); accepts a signed integer with automatic base detection. In C11, 10 is decimal ten, 010 is octal eight and 0x10 is hexadecimal sixteen. Use %d for decimal input.",
+    "citation": {
+      "url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf",
+      "label": "WG14 · C11 committee draft N1570"
+    }
+  },
+  "sem1_pps_2019_50_q4_s1": {
+    "text": "Write a C program to find the number of lines in a text file.",
+    "body": "Count line breaks and include a final nonempty line even if it lacks a terminator. Use standard input for typed text, or supply a file name as the first command-line argument. An empty file gives zero.\n#include <stdio.h>\nint main(int argc,char **argv){\n  FILE *f=argc>1?fopen(argv[1],\"r\"):stdin;\n  if(!f)return 1;\n  int c,last=EOF; unsigned long lines=0;\n  while((c=fgetc(f))!=EOF){ if(c=='\\x0a')lines++; last=c; }\n  if(last!=EOF && last!='\\x0a')lines++;\n  int err=ferror(f); if(f!=stdin)err|=fclose(f)!=0;\n  if(err)return 1;\n  printf(\"%lu\",lines);return 0;\n}",
+    "citation": {
+      "url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf",
+      "label": "WG14 · C11 committee draft N1570"
+    }
+  },
+  "sem1_pps_2018_52_q3_s1": {
+    "text": "Write a C program to count the number lines input by the user.",
+    "body": "Count line breaks and include a final nonempty line even if it lacks a terminator. Use standard input for typed text, or supply a file name as the first command-line argument. An empty file gives zero.\n#include <stdio.h>\nint main(int argc,char **argv){\n  FILE *f=argc>1?fopen(argv[1],\"r\"):stdin;\n  if(!f)return 1;\n  int c,last=EOF; unsigned long lines=0;\n  while((c=fgetc(f))!=EOF){ if(c=='\\x0a')lines++; last=c; }\n  if(last!=EOF && last!='\\x0a')lines++;\n  int err=ferror(f); if(f!=stdin)err|=fclose(f)!=0;\n  if(err)return 1;\n  printf(\"%lu\",lines);return 0;\n}",
+    "citation": {
+      "url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf",
+      "label": "WG14 · C11 committee draft N1570"
+    }
+  },
+  "sem1_pps_2019_50_q5_s1": {
+    "text": "Explain pointer arithmetic with the help of suitable diagrams.",
+    "body": "Let int a[3]={4,8,12}; int *p=a;. The address diagram is p → a[0]=4, p+1 → a[1]=8, p+2 → a[2]=12. Adding one advances by one element, not necessarily one byte. Subtracting pointers into the same array gives a difference in elements. The pointer p+3 is permitted as the one-past endpoint but must not be dereferenced.",
+    "citation": {
+      "url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf",
+      "label": "WG14 · C11 committee draft N1570"
+    }
+  },
+  "sem1_pps_2019_50_q8_s1": {
+    "text": "Write a C program of the following:<br/> (a) Reverse a string without using strrev().<br/> (b) Concatenate two strings without using strcat()",
+    "body": "Reverse the first string by exchanging symmetric characters. Append the second by copying it and its terminator into the available space. For the example the first output is UEB and the second is UEB PYQ.\n#include <stdio.h>\n#include <string.h>\nint main(void){\n  char a[32]=\"BEU\", b[]=\" PYQ\"; size_t n=strlen(a);\n  for(size_t i=0;i<n/2;i++){\n    char t=a[i];a[i]=a[n-1-i];a[n-1-i]=t;\n  }\n  puts(a); if(strlen(b)>=sizeof a-n)return 1;\n  for(size_t j=0;j<=strlen(b);j++) a[n+j]=b[j];\n  puts(a);return 0;\n}",
+    "citation": {
+      "url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf",
+      "label": "WG14 · C11 committee draft N1570"
+    }
+  },
+  "sem1_pps_2019_50_q9_s1": {
+    "text": "Write a 'recursive' C program to print the following:<br/> (a) GCD of two numbers<br/> (b) Merge-sort of a set of given numbers",
+    "body": "Euclid’s recurrence reduces the pair to (b,a mod b) until b=0. Merge sort recursively sorts two halves and merges their smallest remaining elements. The example prints GCD 6 and the sorted array 1 2 4 7.\n#include <stdio.h>\nunsigned gcd(unsigned a,unsigned b){return b?gcd(b,a%b):a;}\nvoid sort(int *a,int *t,int l,int r){\n  if(r-l<2)return;\n  int m=l+(r-l)/2; sort(a,t,l,m); sort(a,t,m,r);\n  int i=l,j=m;\n  for(int k=l;k<r;k++) t[k]=(j==r||(i<m&&a[i]<=a[j]))?a[i++]:a[j++];\n  for(int k=l;k<r;k++) a[k]=t[k];\n}\nint main(void){\n  int a[]={4,1,7,2}, t[4]; sort(a,t,0,4);\n  printf(\"%u \",gcd(48,18));\n  for(int i=0;i<4;i++) printf(\"%d \",a[i]);\n  return 0;\n}",
+    "citation": {
+      "url": "https://www.openbookproject.net/books/pythonds/SortSearch/TheMergeSort.html",
+      "label": "Runestone · Merge sort"
+    }
+  },
+  "sem1_pps_2019_51_q1_s1": {
+    "text": "What will be the data type of result of the following operation?<br/>(float)a * (int)b/(long)c * (double)d)",
+    "body": "The final closing parenthesis is unmatched as printed. Removing it, multiplication and division group left to right. The first product has type float, division by the long operand still gives float and the last multiplication converts to double. The final expression type is double.",
+    "citation": {
+      "url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf",
+      "label": "WG14 · C11 committee draft N1570"
+    }
+  },
+  "sem1_pps_2019_51_q1_s2": {
+    "text": "What does the following declaration mean?<br/>int (*ptr) [10];",
+    "body": "int (*ptr)[10]; declares ptr as a pointer to an array of ten integers. Parentheses bind the pointer declarator first. Given int a[10]; ptr=&a; the expression (*ptr)[3] accesses a[3]. By contrast, int *ptr[10]; would declare ten pointers.",
+    "citation": {
+      "url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf",
+      "label": "WG14 · C11 committee draft N1570"
+    }
+  },
+  "sem1_pps_2019_51_q1_s3": {
+    "text": "Which of the following is a correct format for declaration of function?",
+    "body": "A prototype has a return type, function name, parameter list in parentheses and a terminating semicolon. Example: int add(int a, int b);. Use int read_value(void); for a no-argument function returning int. The original options are missing.",
+    "citation": {
+      "url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf",
+      "label": "WG14 · C11 committee draft N1570"
+    }
+  },
+  "sem1_pps_2019_51_q1_s5": {
+    "text": "Which data type is most suitable for storing a number 65000 in a 32-bit system?",
+    "body": "For a nonnegative value 65000, unsigned short is sufficient because the C standard guarantees at least 0 through 65535. A 32-bit signed int can also hold it. The platform description alone does not specify a unique best type.",
+    "citation": {
+      "url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf",
+      "label": "WG14 · C11 committee draft N1570"
+    }
+  },
+  "sem1_pps_2019_51_q1_s6": {
+    "text": "Which of the following declarations is not supported by C?",
+    "body": "The declarations to compare are absent. One invalid example is int a[3](void); because an array cannot contain functions. An array of function pointers, int (*a[3])(void);, is valid.",
+    "citation": {
+      "url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf",
+      "label": "WG14 · C11 committee draft N1570"
+    }
+  },
+  "sem1_pps_2019_51_q1_s7": {
+    "text": "Which of the following is an invalid if-else statement?",
+    "body": "The choices are missing. The valid structure is if (condition) statement else statement. An else with no matching if is invalid. For example if (x) { f(); }; else { g(); } has a stray semicolon after the first block, so the else cannot attach to the if.",
+    "citation": {
+      "url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf",
+      "label": "WG14 · C11 committee draft N1570"
+    }
+  },
+  "sem1_pps_2019_51_q1_s8": {
+    "text": "A local variable declaration with no storage class specified is by default",
+    "body": "A block-scope object declared as int x; without a storage-class specifier normally has automatic storage duration, equivalent here to auto int x;.",
+    "citation": {
+      "url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf",
+      "label": "WG14 · C11 committee draft N1570"
+    }
+  },
+  "sem1_pps_2019_51_q1_s9": {
+    "text": "Automatic variables are initialized to",
+    "body": "An automatic scalar such as int x; that has no explicit initializer starts with an indeterminate value under C11 §6.7.9. It is not guaranteed to be zero and must be assigned before use.",
+    "citation": {
+      "url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf",
+      "label": "WG14 · C11 committee draft N1570"
+    }
+  },
+  "sem1_pps_2019_51_q1_s10": {
+    "text": "The getchar() function is defined in ______ header file.",
+    "body": "Include <stdio.h> for the declaration int getchar(void);. Its return type is int to accommodate both character values and EOF.",
+    "citation": {
+      "url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf",
+      "label": "WG14 · C11 committee draft N1570"
+    }
+  },
+  "sem1_pps_2019_51_q2_s1": {
+    "text": "What do you understand by the term 'problem solving'? How can programming be used to do problem solving?",
+    "body": "Problem solving turns a requirement into a procedure with well-defined inputs and outputs. Break the task into smaller parts, choose a representation and algorithm, implement it, and test both typical and boundary cases. For example, to find a maximum, initialize from the first element and scan the others. Test a single value, negative values and ties, and explicitly handle an empty input.",
+    "citation": {
+      "url": "https://www.openbookproject.net/books/pythonds/Introduction/WhatIsProgramming.html",
+      "label": "Runestone · Programming"
+    }
+  },
+  "sem1_pps_2019_51_q2_s3": {
+    "text": "Write the algorithm for exchanging the values of two variables.",
+    "body": "Save the original first value before overwriting it. Start → read a,b → temp=a → a=b → b=temp → display a,b → stop. For a=3 and b=7, temp holds 3 while a changes to 7, then b becomes 3. This uses one temporary variable and constant time.",
+    "citation": {
+      "url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf",
+      "label": "WG14 · C11 committee draft N1570"
+    }
+  },
+  "sem1_pps_2019_51_q3_s1": {
+    "text": "Differentiate between flowchart, pseudo-code and source code.",
+    "body": "A flowchart shows decisions and processing steps with symbols and arrows. Pseudocode describes the algorithm in language-independent statements. Source code uses a particular language and must satisfy its syntax. For a maximum test, a flowchart uses a decision diamond, pseudocode says IF b exceeds m THEN set m to b, and C uses if(b>m) m=b;.",
+    "citation": {
+      "url": "https://www.ibm.com/think/topics/flowchart",
+      "label": "IBM · Flowcharts"
+    }
+  },
+  "sem1_pps_2019_51_q3_s3": {
+    "text": "What are constants? List the types of constants as defined in C language.",
+    "body": "A constant represents a value directly in source. Section 6.4.4 lists integer constants such as 42, floating constants such as 3.5f, enumeration constants such as RED in enum Color { RED, BLUE }; and character constants such as 'A'. String literals form a separate lexical category. A const-qualified variable is an object, not a literal.",
+    "citation": {
+      "url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf",
+      "label": "WG14 · C11 committee draft N1570"
+    }
+  },
+  "sem1_pps_2019_51_q4_s1": {
+    "text": "What are the libraries? How are they different from header files?",
+    "body": "A library supplies reusable implementations such as I/O or mathematics functions. Headers provide declarations, types and macros so a caller can be compiled. For example stdio.h declares printf and the C library provides its implementation. For a custom library put prototypes in calc.h, definitions in calc.c and include the header in client code. Compile both translation units and link their objects, for example gcc main.c calc.c -o app. A private library need not modify the standard library.",
+    "citation": {
+      "url": "https://gcc.gnu.org/onlinedocs/gcc/Overall-Options.html",
+      "label": "GCC · Stages of compilation"
+    }
+  },
+  "sem1_pps_2018_52_q5_s1": {
+    "text": "What are library functions and their users in C language? Can we write our own functions and include them in C library?",
+    "body": "A library supplies reusable implementations such as I/O or mathematics functions. Headers provide declarations, types and macros so a caller can be compiled. For example stdio.h declares printf and the C library provides its implementation. For a custom library put prototypes in calc.h, definitions in calc.c and include the header in client code. Compile both translation units and link their objects, for example gcc main.c calc.c -o app. A private library need not modify the standard library.",
+    "citation": {
+      "url": "https://gcc.gnu.org/onlinedocs/gcc/Overall-Options.html",
+      "label": "GCC · Stages of compilation"
+    }
+  },
+  "sem1_pps_2019_51_q4_s2": {
+    "text": "What is an array? Write a C program to find the average of 10 numbers of an array.",
+    "body": "An array stores a fixed number of same-type elements contiguously. Read ten entries, accumulate their sum, then divide by 10.0 for the arithmetic mean.\n#include <stdio.h>\nint main(void){\n  double a[10], sum=0;\n  for(int i=0;i<10;i++){ if(scanf(\"%lf\",&a[i])!=1)return 1; sum+=a[i]; }\n  printf(\"%.2f\",sum/10.0); return 0;\n}",
+    "citation": {
+      "url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf",
+      "label": "WG14 · C11 committee draft N1570"
+    }
+  },
+  "sem1_pps_2019_51_q5_s2": {
+    "text": "What is branching? What are the possible types of branching and the C statements used for such type of branching? Give a detailed explanation with example.",
+    "body": "Branching selects an execution path. A single if performs an optional action. An if-else chooses between two cases, and an else-if chain handles several predicates. Example: if(x<0) sign=-1; else if(x==0) sign=0; else sign=1;. A switch selects an integer case and can use break to stop fall-through. Jump statements include goto for a label in the same function, break to exit a loop or switch, continue for the next iteration and return to finish a function.",
+    "citation": {
+      "url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf",
+      "label": "WG14 · C11 committee draft N1570"
+    }
+  },
+  "sem1_pps_2019_51_q6_s1": {
+    "text": "Write a C program to calculate 12!/8. The operation is factorial of 12, divided by 8. Also comment by examine whether the algorithm used is efficient.",
+    "body": "Since 8 is exactly one of the factors of 12!, omit it from the product. The result is 59,875,200. This avoids an extra division and keeps the intermediate product smaller. For general n≥8 the loop takes Θ(n) time and constant space. For the fixed literal 12 the work is bounded by a constant.\n#include <stdio.h>\nint main(void){ unsigned long p=1; for(unsigned i=2;i<=12;i++) if(i!=8)p*=i; printf(\"%lu\",p); return 0; }",
+    "citation": {
+      "url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf",
+      "label": "WG14 · C11 committee draft N1570"
+    }
+  },
+  "sem1_pps_2019_51_q7_s1": {
+    "text": "Give the purpose, proper syntax and other variants of 'getch()' and 'gets()' functions.",
+    "body": "The legacy getch() reads a console character without echo. Microsoft provides int _getch(void); in <conio.h> and _getche() with echo. Neither is portable ISO C. The historical gets(buffer) read a line without accepting a buffer size and was removed in C11. Use char buf[80]; if(fgets(buf,sizeof buf,stdin)) puts(buf); with <stdio.h>. Unlike gets, fgets can retain a newline.",
+    "citation": {
+      "url": "https://learn.microsoft.com/en-us/cpp/c-runtime-library/reference/getch-getwch?view=msvc-170",
+      "label": "Microsoft Learn · _getch"
+    }
+  },
+  "sem1_pps_2019_51_q7_s3": {
+    "text": "What is dynamic memory allocation in C?",
+    "body": "A declaration such as static int a[10]; reserves an object with fixed lifetime for the entire program. Dynamic allocation obtains storage at run time using malloc or calloc. For example, after including stdlib.h, int *p=malloc(10*sizeof *p); if(p){p[0]=7; free(p);} requests space, checks success and releases it. calloc initializes bytes to zero and realloc can resize an allocation. A nonstatic local array instead has automatic duration.",
+    "citation": {
+      "url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf",
+      "label": "WG14 · C11 committee draft N1570"
+    }
+  },
+  "sem1_pps_2018_52_q4_s1": {
+    "text": "With the help of an example, differentiate between static and dynamic memory allocations.",
+    "body": "A declaration such as static int a[10]; reserves an object with fixed lifetime for the entire program. Dynamic allocation obtains storage at run time using malloc or calloc. For example, after including stdlib.h, int *p=malloc(10*sizeof *p); if(p){p[0]=7; free(p);} requests space, checks success and releases it. calloc initializes bytes to zero and realloc can resize an allocation. A nonstatic local array instead has automatic duration.",
+    "citation": {
+      "url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf",
+      "label": "WG14 · C11 committee draft N1570"
+    }
+  },
+  "sem1_pps_2019_51_q8_s1": {
+    "text": "Differentiate between the following:<br/> (i) Structures and Union<br/> (ii) Formatted and Unformatted data files",
+    "body": "Structure members occupy separate storage and retain independent values. Union members overlap and share one representation. Formatted I/O functions such as fprintf and fscanf translate data according to a format string. Unformatted functions such as fgetc and fread transfer characters or blocks without format conversion. This distinction is separate from opening the stream in text or binary mode.",
+    "citation": {
+      "url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf",
+      "label": "WG14 · C11 committee draft N1570"
+    }
+  },
+  "sem1_pps_2019_51_q8_s2": {
+    "text": "What is a file? List different operations performed on file. How are they achieved? Explain.",
+    "body": "A file is a named collection of stored data accessed through a stream in C. Use fopen with r to read, w to create or truncate, and a to append. Check for a null result. Use fgets or fread for input and fprintf or fwrite for output. Reposition with fseek, check errors with ferror and close with fclose. The functions rename and remove act on file names.",
+    "citation": {
+      "url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf",
+      "label": "WG14 · C11 committee draft N1570"
+    }
+  },
+  "sem1_pps_2019_51_q9_s1": {
+    "text": "Write a C program to create an array of structures named \"STUDENT\" with fields, Name, Cell no, Address, and Marks. How to show any student record using this structure?",
+    "body": "Store cell numbers as strings to retain leading zeros. Use a checked index to display the chosen record. Enter 1 or 2 to choose a sample student.\n#include <stdio.h>\nstruct STUDENT {char name[40],cell[20],address[80]; double marks;};\nint main(void){\n  struct STUDENT a[]={{\"Asha\",\"0001\",\"Patna\",85},{\"Ravi\",\"0002\",\"Gaya\",90}};\n  int k; if(scanf(\"%d\",&k)!=1 || k<1 || k>2)return 1;\n  struct STUDENT *p=&a[k-1];\n  printf(\"%s %s %s %.1f\",p->name,p->cell,p->address,p->marks); return 0;\n}",
+    "citation": {
+      "url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf",
+      "label": "WG14 · C11 committee draft N1570"
+    }
+  },
+  "sem1_pps_2019_51_q9_s2": {
+    "text": "Which of the sorting algorithm is better than other and why? Explain.",
+    "body": "There is no universal best sorting algorithm. For large arrays requiring stable worst-case Θ(n log n) time, merge sort is a good choice when an auxiliary array is affordable. Insertion sort uses constant extra space and can be faster on small or nearly ordered inputs. Heap sort offers O(n log n) worst-case time and constant auxiliary space but is typically unstable. Select by size, memory, initial order and stability requirements.",
+    "citation": {
+      "url": "https://www.openbookproject.net/books/pythonds/SortSearch/TheMergeSort.html",
+      "label": "Runestone · Merge sort"
+    }
+  },
+  "sem1_pps_2018_52_q1_s1": {
+    "text": "Which of these, best describes an array?",
+    "body": "A C array is a contiguously allocated sequence of elements of a single type, accessed by zero-based indices. In int a[5]; valid indices are 0 through 4.",
+    "citation": {
+      "url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf",
+      "label": "WG14 · C11 committee draft N1570"
+    }
+  },
+  "sem1_pps_2018_52_q1_s3": {
+    "text": "When does the segmentation fault occur?",
+    "body": "A segmentation fault commonly occurs when a process accesses memory outside its allowed mappings or violates access permissions. Examples include writing through a null pointer or attempting to modify a string literal. C classifies these as undefined behavior, so the language does not guarantee a particular signal or even a visible crash.",
+    "citation": {
+      "url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf",
+      "label": "WG14 · C11 committee draft N1570"
+    }
+  },
+  "sem1_pps_2018_52_q1_s5": {
+    "text": "What is the output of the following code?<br/> void main()<br/> {<br/> int i;<br/> i=0;<br/> if(i=15,10,5)<br/> printf(\"Programming %d\",i);<br/> else<br/> printf(\"Skills %d\",i);<br/> getch();<br/> }",
+    "body": "The intended output is Programming 15. The comma operator evaluates i=15, then 10, then 5. The last value is nonzero, so the first branch runs, while i retains 15. Use a standard main declaration and omit the nonstandard getch call for portable C.",
+    "citation": {
+      "url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf",
+      "label": "WG14 · C11 committee draft N1570"
+    }
+  },
+  "sem1_pps_2018_52_q1_s6": {
+    "text": "What will be printed as the result of the operation below?<br/> main()<br/> {<br/> char s1[]=\"Cisco\";<br/> char s2[]=\"systems\";<br/> printf (\"%s\", s1);<br/> }",
+    "body": "The intended output is Cisco. The %s argument is s1, so printing stops at its null character. Merely declaring s2 does not concatenate the strings. Modern hosted C requires a declared printf and a suitable main signature.",
+    "citation": {
+      "url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf",
+      "label": "WG14 · C11 committee draft N1570"
+    }
+  },
+  "sem1_pps_2018_52_q1_s7": {
+    "text": "Process of inserting an element in stack is called",
+    "body": "Inserting an item at the top of a stack is push. Pop removes the top item and peek inspects it without removing it.",
+    "citation": {
+      "url": "https://xlinux.nist.gov/dads/HTML/stack.html",
+      "label": "NIST · Stack"
+    }
+  },
+  "sem1_pps_2018_52_q1_s8": {
+    "text": "Consider the following segment of C-code:<br/> int j, n;<br/> j=1;<br/> while (j&lt;=n)<br/> j=j*2;<br/> The number of comparisons made in the execution of the loop for any n&gt;0 is: (Base of log is 2 in all options)",
+    "body": "Assume n is initialized to a positive integer and doubling does not overflow. The tested j values are 1,2,4,…,2^k where k=floor(log₂ n), followed by the first value exceeding n. There are k+1 successful tests and one failed test, so total comparisons equal floor(log₂ n)+2. The displayed fragment does not itself initialize n.",
+    "citation": {
+      "url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf",
+      "label": "WG14 · C11 committee draft N1570"
+    }
+  },
+  "sem1_pps_2018_52_q1_s9": {
+    "text": "The minimum number of comparisons required to find the minimum and the maximum of 100 numbers is",
+    "body": "Pair the 100 numbers and compare within each pair, using 50 comparisons. The overall maximum must be among 50 winners and the minimum among 50 losers. Finding each takes 49 more comparisons, totaling 148. For the lower bound, each nonmaximum needs a loss and each nonminimum needs a win, requiring 198 first results. An adversary can ensure only comparisons of two previously untouched items give two first results, at most 50 such comparisons. Thus at least 198−50=148 are necessary.",
+    "citation": {
+      "url": "https://public.csusm.edu/akundgen/00C78/lower.pdf#page=5",
+      "label": "CS 373 · Minimax comparison lower bound"
+    }
+  },
+  "sem1_pps_2018_52_q1_s10": {
+    "text": "What is the output of following program?<br/> #include &lt;stdio.h&gt;<br/> int main()<br/> {<br/> int a=1;<br/> int b=1;<br/> int c=a || --b;<br/> int d=a-- &amp;&amp; --b;<br/> printf(\"a=%d, b=%d, c=%d, d=%d\", a, b, c, d);<br/> return 0;<br/> }",
+    "body": "The output is a=0, b=0, c=1, d=0. Since a starts at 1, logical OR short-circuits and leaves b at 1. The expression a-- supplies 1 and then sets a to 0. Logical AND therefore evaluates --b, giving 0 and making d zero.",
+    "citation": {
+      "url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf",
+      "label": "WG14 · C11 committee draft N1570"
+    }
+  },
+  "sem1_pps_2018_52_q6_s1": {
+    "text": "Write a \"recursive\" C program to print—<br/>(a) Fibonacci series; <br/>(b) factorial of a given number.",
+    "body": "Each Fibonacci term reduces to the preceding two terms, with F(0)=0 and F(1)=1. Factorial reduces to n times factorial of n−1 with 0!=1. The program prints the first n terms followed by n!. It limits n to 20 for range and runtime.\n#include <stdio.h>\nunsigned long long fact(unsigned n){return n?n*fact(n-1):1;}\nunsigned fib(unsigned n){return n<2?n:fib(n-1)+fib(n-2);}\nint main(void){\n  unsigned n; if(scanf(\"%u\",&n)!=1 || n>20)return 1;\n  for(unsigned i=0;i<n;i++)printf(\"%u \",fib(i));\n  puts(\"\"); printf(\"%llu\",fact(n)); return 0;\n}",
+    "citation": {
+      "url": "https://www.openbookproject.net/books/pythonds/Recursion/WhatIsRecursion.html",
+      "label": "Runestone · Recursion"
+    }
+  },
+  "sem1_pps_2018_52_q8_s1": {
+    "text": "Write a C program to convert an infix expression into postfix expression. In particular, an infix expression: \\((1-2)*(4+5)\\) will have postfix expression: \\(12-45+*\\).",
+    "body": "For a valid expression with single-character operands, emit operands immediately. Push an opening parenthesis. On a closing parenthesis emit operators back to the opening parenthesis. Before pushing a left-associative operator, emit pending operators of equal or higher precedence. The example prints 12-45+*.\n#include <stdio.h>\n#include <ctype.h>\nint prec(int c){return c=='*'||c=='/'?2:c=='+'||c=='-'?1:0;}\nint main(void){\n  const char s[]=\"(1-2)*(4+5)\"; char op[sizeof s]; int n=0;\n  for(int i=0;s[i];i++){\n    unsigned char c=s[i];\n    if(isalnum(c)) putchar(c);\n    else if(c=='(') op[n++]=c;\n    else if(c==')'){\n      while(n && op[n-1]!='(') putchar(op[--n]);\n      if(!n)return 1;\n      n--;\n    } else if(prec(c)){\n      while(n && prec(op[n-1])>=prec(c)) putchar(op[--n]);\n      op[n++]=c;\n    }\n  }\n  while(n) putchar(op[--n]);\n  return 0;\n}",
+    "citation": {
+      "url": "https://xlinux.nist.gov/dads/HTML/stack.html",
+      "label": "NIST · Stack"
+    }
+  },
+  "sem1_pps_2018_52_q9_s1": {
+    "text": "Write a C program to illustrate reading of data from a file.",
+    "body": "Open the input in read mode, check that the file exists, read until end-of-file and close it. The buffer handles long lines in successive chunks.\n#include <stdio.h>\nint main(void){\n  FILE *f=fopen(\"input.txt\",\"r\"); if(!f)return 1;\n  char line[256];\n  while(fgets(line,sizeof line,f))fputs(line,stdout);\n  int err=ferror(f); if(fclose(f)!=0)err=1;\n  return err!=0;\n}",
+    "citation": {
+      "url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf",
+      "label": "WG14 · C11 committee draft N1570"
+    }
   }
 }
