@@ -30070,5 +30070,2254 @@
       "url": "https://en.wikipedia.org/wiki/Median"
     },
     "index": 3
+  },
+  "sem2_fluid_2025_101305_q1_s1": {
+    "text": "With increase in temperature, viscosity of liquids",
+    "options": [
+      "Increases",
+      "Decreases",
+      "Remains same",
+      "Becomes zero"
+    ],
+    "body": "For liquids, intermolecular cohesive forces weaken as temperature rises, so viscosity decreases with increasing temperature (opposite to gases).",
+    "citation": {
+      "label": "Wikipedia — Viscosity",
+      "url": "https://en.wikipedia.org/wiki/Viscosity"
+    },
+    "index": 1
+  },
+  "sem2_fluid_2025_101305_q1_s2": {
+    "text": "Newton's law of viscosity relates",
+    "options": [
+      "Pressure & velocity",
+      "Shear stress & velocity gradient",
+      "Density & temperature",
+      "Force & area"
+    ],
+    "body": "Newton's law of viscosity states \\(\\tau = \\mu\\,\\frac{du}{dy}\\), relating shear stress linearly to the velocity gradient (shear strain rate).",
+    "citation": {
+      "label": "Wikipedia — Newtonian fluid",
+      "url": "https://en.wikipedia.org/wiki/Newtonian_fluid"
+    },
+    "index": 1
+  },
+  "sem2_fluid_2025_101305_q1_s3": {
+    "text": "Pascal's law states that pressure applied to fluid is",
+    "options": [
+      "Lost",
+      "Reduced",
+      "Transmitted equally",
+      "Increased"
+    ],
+    "body": "Pascal's law states that pressure applied to an enclosed incompressible fluid at rest is transmitted equally and undiminished in all directions.",
+    "citation": {
+      "label": "Wikipedia — Pascal's law",
+      "url": "https://en.wikipedia.org/wiki/Pascal%27s_law"
+    },
+    "index": 2
+  },
+  "sem2_fluid_2025_101305_q1_s4": {
+    "text": "Steady flow means",
+    "options": [
+      "Velocity changes with time",
+      "Velocity remains constant with time",
+      "Pressure changes",
+      "Density changes"
+    ],
+    "body": "In steady flow, fluid properties such as velocity and pressure at any fixed point do not change with time (\\(\\partial \\mathbf{v}/\\partial t = 0\\)).",
+    "citation": {
+      "label": "Wikipedia — Fluid dynamics",
+      "url": "https://en.wikipedia.org/wiki/Fluid_dynamics"
+    },
+    "index": 1
+  },
+  "sem2_fluid_2025_101305_q1_s5": {
+    "text": "Laminar flow occurs at",
+    "options": [
+      "High Reynolds number",
+      "Low Reynolds number",
+      "Zero velocity",
+      "High pressure"
+    ],
+    "body": "Laminar flow occurs at low Reynolds numbers, where viscous forces dominate over inertial forces.",
+    "citation": {
+      "label": "Wikipedia — Laminar flow",
+      "url": "https://en.wikipedia.org/wiki/Laminar_flow"
+    },
+    "index": 1
+  },
+  "sem2_fluid_2025_101305_q1_s6": {
+    "text": "Ideal fluid has",
+    "options": [
+      "High viscosity",
+      "Zero viscosity",
+      "High density",
+      "Variable pressure"
+    ],
+    "body": "An ideal fluid is modeled as both incompressible and inviscid (having zero viscosity).",
+    "citation": {
+      "label": "Wikipedia — Inviscid flow",
+      "url": "https://en.wikipedia.org/wiki/Inviscid_flow"
+    },
+    "index": 1
+  },
+  "sem2_fluid_2025_101305_q1_s7": {
+    "text": "Continuity equation represents",
+    "options": [
+      "Energy conservation",
+      "Mass conservation",
+      "Momentum conservation",
+      "Pressure variation"
+    ],
+    "body": "The continuity equation expresses conservation of mass for fluid flow.",
+    "citation": {
+      "label": "Wikipedia — Continuity equation",
+      "url": "https://en.wikipedia.org/wiki/Continuity_equation"
+    },
+    "index": 1
+  },
+  "sem2_fluid_2025_101305_q1_s8": {
+    "text": "Euler's equation is based on",
+    "options": [
+      "Energy conservation",
+      "Momentum conservation",
+      "Mass conservation",
+      "Heat transfer"
+    ],
+    "body": "Euler's equation of motion for inviscid flow is derived from conservation of linear momentum (Newton's second law).",
+    "citation": {
+      "label": "Wikipedia — Euler equations (fluid dynamics)",
+      "url": "https://en.wikipedia.org/wiki/Euler_equations_(fluid_dynamics)"
+    },
+    "index": 1
+  },
+  "sem2_fluid_2025_101305_q1_s9": {
+    "text": "Mach number is ratio of",
+    "options": [
+      "Velocity to sound speed",
+      "Pressure to density",
+      "Force to area",
+      "Density to viscosity"
+    ],
+    "body": "The Mach number is the dimensionless ratio of flow velocity to the local speed of sound: \\(M = v/a\\).",
+    "citation": {
+      "label": "Wikipedia — Mach number",
+      "url": "https://en.wikipedia.org/wiki/Mach_number"
+    },
+    "index": 0
+  },
+  "sem2_fluid_2025_101305_q1_s10": {
+    "text": "Hagen-Poiseuille law is valid for",
+    "options": [
+      "Turbulent flow",
+      "Laminar flow",
+      "Compressible flow",
+      "Ideal flow"
+    ],
+    "body": "The Hagen–Poiseuille law applies to steady, fully developed, incompressible laminar flow through a circular pipe.",
+    "citation": {
+      "label": "Wikipedia — Hagen–Poiseuille equation",
+      "url": "https://en.wikipedia.org/wiki/Hagen%E2%80%93Poiseuille_equation"
+    },
+    "index": 1
+  },
+  "sem3_fluid_2014_54_q1_s1": {
+    "text": "Falling drops of water become spherical due to",
+    "options": [
+      "adhesion",
+      "cohesion",
+      "viscosity",
+      "absorption",
+      "surface tension"
+    ],
+    "body": "Falling water drops tend toward a spherical shape because surface tension minimizes surface area for a given volume.",
+    "citation": {
+      "label": "Wikipedia — Surface tension",
+      "url": "https://en.wikipedia.org/wiki/Surface_tension"
+    },
+    "index": 4
+  },
+  "sem3_fluid_2014_54_q1_s2": {
+    "text": "The coefficient of viscosity is a property of",
+    "options": [
+      "the fluid",
+      "the boundary condition",
+      "the body over which flow occurs",
+      "the flow velocity"
+    ],
+    "body": "The coefficient of dynamic viscosity \\(\\mu\\) is an intrinsic physical property of the fluid (depending mainly on temperature and weakly on pressure).",
+    "citation": {
+      "label": "Wikipedia — Viscosity",
+      "url": "https://en.wikipedia.org/wiki/Viscosity"
+    },
+    "index": 0
+  },
+  "sem3_fluid_2014_54_q1_s3": {
+    "text": "The continuity equation represents conservation of",
+    "options": [
+      "mass",
+      "momentum",
+      "energy",
+      "vorticity"
+    ],
+    "body": "The continuity equation represents conservation of mass.",
+    "citation": {
+      "label": "Wikipedia — Continuity equation",
+      "url": "https://en.wikipedia.org/wiki/Continuity_equation"
+    },
+    "index": 0
+  },
+  "sem3_fluid_2014_54_q1_s4": {
+    "text": "A streamline is a line",
+    "options": [
+      "connecting midpoints of a flow cross-section",
+      "connecting points of equal velocity in a flow field",
+      "tangent to which at any point gives the direction of velocity vector at that point",
+      "drawn normal to the velocity vector at any point"
+    ],
+    "body": "A streamline is an instantaneous curve whose tangent at every point lies in the direction of the local velocity vector.",
+    "citation": {
+      "label": "Wikipedia — Streamlines, streaklines, and pathlines",
+      "url": "https://en.wikipedia.org/wiki/Streamlines,_streaklines,_and_pathlines"
+    },
+    "index": 2
+  },
+  "sem3_fluid_2014_54_q1_s5": {
+    "text": "Navier-Stokes equations are associated with",
+    "options": [
+      "buoyancy",
+      "turbulence",
+      "viscosity",
+      "Compressibility",
+      "vorticity and circulation"
+    ],
+    "body": "The Navier–Stokes equations govern the motion of viscous fluids by including the viscous shear stress term in Newton's second law.",
+    "citation": {
+      "label": "Wikipedia — Navier–Stokes equations",
+      "url": "https://en.wikipedia.org/wiki/Navier%E2%80%93Stokes_equations"
+    },
+    "index": 2
+  },
+  "sem3_fluid_2014_54_q1_s6": {
+    "text": "The velocity distribution at any section of a pipe for steady laminar flow is",
+    "options": [
+      "linear",
+      "exponential",
+      "parabolic",
+      "hyperbolic"
+    ],
+    "body": "In steady fully developed laminar pipe flow (Poiseuille flow), the radial velocity distribution is parabolic.",
+    "citation": {
+      "label": "Wikipedia — Hagen–Poiseuille equation",
+      "url": "https://en.wikipedia.org/wiki/Hagen%E2%80%93Poiseuille_equation"
+    },
+    "index": 2
+  },
+  "sem3_fluid_2014_54_q1_s7": {
+    "text": "Which of the following has the form of Reynolds number?",
+    "options": [
+      "\\( \\frac{\\Delta p}{\\rho v^2} \\)",
+      "\\( \\frac{v^2 l}{g} \\)",
+      "\\( \\frac{v d \\rho}{\\mu} \\)",
+      "\\( \\frac{v}{\\sqrt{gd}} \\)"
+    ],
+    "body": "The Reynolds number is defined as \\(Re = \\frac{\\rho v d}{\\mu}\\), representing the ratio of inertial to viscous forces.",
+    "citation": {
+      "label": "Wikipedia — Reynolds number",
+      "url": "https://en.wikipedia.org/wiki/Reynolds_number"
+    },
+    "index": 2
+  },
+  "sem3_fluid_2014_54_q1_s8": {
+    "text": "The square root of inertia force to gravity force is known as",
+    "options": [
+      "pressure coefficient",
+      "Froude's number",
+      "Weber number",
+      "Mach number"
+    ],
+    "body": "The Froude number is \\(Fr = \\frac{v}{\\sqrt{gL}} = \\sqrt{\\frac{\\text{inertia force}}{\\text{gravity force}}}\\).",
+    "citation": {
+      "label": "Wikipedia — Froude number",
+      "url": "https://en.wikipedia.org/wiki/Froude_number"
+    },
+    "index": 1
+  },
+  "sem3_fluid_2014_54_q1_s9": {
+    "text": "One atmospheric pressure equals",
+    "options": [
+      "\\( 1\\cdot0132~kgf/cm^2 \\)",
+      "760 mm of mercury",
+      "\\( 1\\cdot0135~N/m^2 \\)",
+      "\\( 10^{-3} \\) mm of water",
+      "Any of the above"
+    ],
+    "body": "One standard atmosphere equals 760 mm of mercury (Hg) (101,325 Pa ≈ 1.033 kgf/cm² ≈ 10.33 m of water).",
+    "citation": {
+      "label": "Wikipedia — Standard atmosphere (unit)",
+      "url": "https://en.wikipedia.org/wiki/Standard_atmosphere_(unit)"
+    },
+    "index": 1
+  },
+  "sem3_fluid_2014_54_q1_s10": {
+    "text": "The range of coefficient of discharge for a venturimeter is",
+    "options": [
+      "0.6-0.7",
+      "0.7-0.85",
+      "0.85-0.92",
+      "0.92-0.98"
+    ],
+    "body": "Due to its smooth gradual converging–diverging profile, a venturimeter has a high discharge coefficient typically in the range 0.92–0.98.",
+    "citation": {
+      "label": "Wikipedia — Venturi effect",
+      "url": "https://en.wikipedia.org/wiki/Venturi_effect"
+    },
+    "index": 3
+  },
+  "sem3_fluid_2015_53_q1_s1": {
+    "text": "An ideal fluid",
+    "options": [
+      "has no viscosity",
+      "satisfies the relation PV=RT",
+      "obeys the Newton's law of viscosity",
+      "is both incompressible and non-viscous"
+    ],
+    "body": "By definition, an ideal fluid is both incompressible and non-viscous (zero viscosity).",
+    "citation": {
+      "label": "Wikipedia — Inviscid flow",
+      "url": "https://en.wikipedia.org/wiki/Inviscid_flow"
+    },
+    "index": 3
+  },
+  "sem3_fluid_2015_53_q1_s2": {
+    "text": "Typical example of a non-Newtonian fluid of pseudoplastic variety is",
+    "options": [
+      "air",
+      "blood",
+      "water",
+      "printing ink"
+    ],
+    "body": "Blood is a classic shear-thinning (pseudoplastic) non-Newtonian fluid whose apparent viscosity decreases with increasing shear rate.",
+    "citation": {
+      "label": "Wikipedia — Shear thinning",
+      "url": "https://en.wikipedia.org/wiki/Shear_thinning"
+    },
+    "index": 1
+  },
+  "sem3_fluid_2015_53_q1_s3": {
+    "text": "If G is the centre of gravity, B is centre of buoyancy and M is metacentre of a floating body, then for the body to be in unstable equilibrium, when",
+    "options": [
+      "MG=0",
+      "BG=0",
+      "M is below G",
+      "M is above G"
+    ],
+    "body": "For a floating body, equilibrium is unstable when the metacentre M lies below the centre of gravity G (negative metacentric height \\(GM < 0\\)).",
+    "citation": {
+      "label": "Wikipedia — Metacentric height",
+      "url": "https://en.wikipedia.org/wiki/Metacentric_height"
+    },
+    "index": 2
+  },
+  "sem3_fluid_2015_53_q1_s4": {
+    "text": "The centre of buoyancy is",
+    "options": [
+      "centre of gravity of the body",
+      "centre of displaced fluid volume",
+      "point of intersection of the buoyant force and the centreline of the body",
+      "point of intersection of the buoyant force and the gravitational force"
+    ],
+    "body": "The centre of buoyancy is the centroid (centre of volume) of the displaced fluid.",
+    "citation": {
+      "label": "Wikipedia — Buoyancy",
+      "url": "https://en.wikipedia.org/wiki/Buoyancy"
+    },
+    "index": 1
+  },
+  "sem3_fluid_2015_53_q1_s5": {
+    "text": "The continuity equation represents the conservation of",
+    "options": [
+      "mass",
+      "momentum",
+      "energy",
+      "vorticity"
+    ],
+    "body": "The continuity equation expresses conservation of mass.",
+    "citation": {
+      "label": "Wikipedia — Continuity equation",
+      "url": "https://en.wikipedia.org/wiki/Continuity_equation"
+    },
+    "index": 0
+  },
+  "sem3_fluid_2015_53_q1_s6": {
+    "text": "A steady irrotational flow of an incompressible fluid is called",
+    "options": [
+      "streamline flow",
+      "creeping flow",
+      "shear flow",
+      "potential flow"
+    ],
+    "body": "Steady, incompressible, irrotational flow is known as potential flow because the velocity field is the gradient of a scalar velocity potential.",
+    "citation": {
+      "label": "Wikipedia — Potential flow",
+      "url": "https://en.wikipedia.org/wiki/Potential_flow"
+    },
+    "index": 3
+  },
+  "sem3_fluid_2015_53_q1_s7": {
+    "text": "Each term of Bernoulli's equation stated in the form \\( \\frac{p}{w}+\\frac{V^2}{2g}+y = \\text{constant} \\), has unit of",
+    "options": [
+      "N",
+      "mN/kg",
+      "mN/N",
+      "mN/s"
+    ],
+    "body": "In head form, each term of Bernoulli's equation has units of length (meters), which is equivalent to energy per unit weight: \\(\\text{m}\\cdot\\text{N}/\\text{N}\\).",
+    "citation": {
+      "label": "Wikipedia — Bernoulli's principle",
+      "url": "https://en.wikipedia.org/wiki/Bernoulli%27s_principle"
+    },
+    "index": 2
+  },
+  "sem3_fluid_2015_53_q1_s8": {
+    "text": "Euler's dimensionless number relates",
+    "options": [
+      "inertia and gravity force",
+      "viscous and inertia force",
+      "pressure and inertia force",
+      "buoyant and viscous force"
+    ],
+    "body": "The Euler number (\\(Eu = \\Delta p / (\\rho v^2)\\)) relates pressure forces to inertial forces.",
+    "citation": {
+      "label": "Wikipedia — Euler number (physics)",
+      "url": "https://en.wikipedia.org/wiki/Euler_number_(physics)"
+    },
+    "index": 2
+  },
+  "sem3_fluid_2015_53_q1_s9": {
+    "text": "The lift force, per unit length, on a cylinder depends on",
+    "options": [
+      "shape of the body",
+      "size of the body",
+      "density of the flowing fluid",
+      "specific gravity of the material of the body"
+    ],
+    "body": "Ungraded because three listed options (shape of the body, size of the body, and density of the flowing fluid) all directly affect the aerodynamic/hydrodynamic lift force per unit length.",
+    "citation": {
+      "label": "Wikipedia — Lift (force)",
+      "url": "https://en.wikipedia.org/wiki/Lift_(force)"
+    }
+  },
+  "sem3_fluid_2015_53_q1_s10": {
+    "text": "The equations of motion for a viscous fluid are known as",
+    "options": [
+      "Euler equation",
+      "Reynolds equation",
+      "Navier-Stokes equation",
+      "Hagen-Poiseuille equation"
+    ],
+    "body": "The Navier–Stokes equations are the governing equations of motion for a viscous fluid.",
+    "citation": {
+      "label": "Wikipedia — Navier–Stokes equations",
+      "url": "https://en.wikipedia.org/wiki/Navier%E2%80%93Stokes_equations"
+    },
+    "index": 2
+  },
+  "sem3_fluid_2016_52_q1_s1": {
+    "text": "Discharge coefficient of a 'Venturimeter' is:",
+    "options": [
+      "less than Orifice meter",
+      "approximately equal to 0.65",
+      "greater than Orifice meter",
+      "greater than 1.2"
+    ],
+    "body": "A venturimeter has much lower head loss than an orifice meter, so its discharge coefficient (~0.95–0.98) is greater than that of an orifice meter (~0.60–0.65).",
+    "citation": {
+      "label": "Wikipedia — Venturi effect",
+      "url": "https://en.wikipedia.org/wiki/Venturi_effect"
+    },
+    "index": 2
+  },
+  "sem3_fluid_2016_52_q1_s2": {
+    "text": "Correct unit for Kinematic Viscosity is:",
+    "options": [
+      "\\( Ns/m^2 \\)",
+      "\\( m^2/s \\)",
+      "\\( m/kg.s \\)",
+      "\\( kg/m^2s \\)"
+    ],
+    "body": "Kinematic viscosity \\(\\nu = \\mu/\\rho\\) has SI units of \\(\\text{m}^2/\\text{s}\\).",
+    "citation": {
+      "label": "Wikipedia — Viscosity",
+      "url": "https://en.wikipedia.org/wiki/Viscosity"
+    },
+    "index": 1
+  },
+  "sem3_fluid_2016_52_q1_s3": {
+    "text": "For 2-D flow field, the equation of streamline is given as:",
+    "options": [
+      "\\( u/dx=dy/v \\)",
+      "\\( dx/u=dy/v \\)",
+      "\\( du/dx+dv/dy=0 \\)",
+      "\\( dy/u=dx/v \\)"
+    ],
+    "body": "In 2-D flow, the differential equation of a streamline is \\(\\frac{dx}{u} = \\frac{dy}{v}\\).",
+    "citation": {
+      "label": "Wikipedia — Streamlines, streaklines, and pathlines",
+      "url": "https://en.wikipedia.org/wiki/Streamlines,_streaklines,_and_pathlines"
+    },
+    "index": 1
+  },
+  "sem3_fluid_2016_52_q1_s4": {
+    "text": "The stream function for a 2-D flow is given by \\( \\psi=2xy+ \\) constant. The flow between the streamlines (1,1) and (2,2) would be:",
+    "options": [
+      "4 units",
+      "6 units",
+      "8 units",
+      "10 units"
+    ],
+    "body": "Discharge per unit depth between two streamlines equals \\(|\\psi_2 - \\psi_1| = |2(2)(2) - 2(1)(1)| = |8 - 2| = 6\\) units.",
+    "citation": {
+      "label": "Wikipedia — Stream function",
+      "url": "https://en.wikipedia.org/wiki/Stream_function"
+    },
+    "index": 1
+  },
+  "sem3_fluid_2016_52_q1_s5": {
+    "text": "Consider the Chezy's equation for the flow velocity through a channel: \\( V=C\\sqrt{mi} \\) where V is flow velocity in m/s, m is the hydraulic mean depth in meter and i is longitudinal slope of the channel. The dimensions of the Chezy constant C are:",
+    "options": [
+      "\\( ML^{-1}T \\)",
+      "\\( L^{1/2}T^{-1} \\)",
+      "\\( M^0L^0T^0 \\)",
+      "\\( L^2T^{-1} \\)"
+    ],
+    "body": "From \\(V = C\\sqrt{mi}\\), since \\(i\\) is dimensionless, \\([C] = \\frac{LT^{-1}}{L^{1/2}} = L^{1/2}T^{-1}\\).",
+    "citation": {
+      "label": "Wikipedia — Chézy formula",
+      "url": "https://en.wikipedia.org/wiki/Ch%C3%A9zy_formula"
+    },
+    "index": 1
+  },
+  "sem3_fluid_2016_52_q1_s6": {
+    "text": "Each term of Bernoulli' equation has the unit of:",
+    "options": [
+      "Newton",
+      "Meter",
+      "Pascal",
+      "\\( N/m^2 \\)"
+    ],
+    "body": "In the standard head form (\\(p/\\gamma + v^2/2g + z\\)), every term in Bernoulli's equation has units of meters (head).",
+    "citation": {
+      "label": "Wikipedia — Bernoulli's principle",
+      "url": "https://en.wikipedia.org/wiki/Bernoulli%27s_principle"
+    },
+    "index": 1
+  },
+  "sem3_fluid_2016_52_q1_s7": {
+    "text": "The equation of motion for a viscous fluid are known as:",
+    "options": [
+      "Euler's equation",
+      "Reynolds equation",
+      "Navier-Stokes equation",
+      "Hagen-Poiseuille equation"
+    ],
+    "body": "The equations of motion for a viscous fluid are the Navier–Stokes equations.",
+    "citation": {
+      "label": "Wikipedia — Navier–Stokes equations",
+      "url": "https://en.wikipedia.org/wiki/Navier%E2%80%93Stokes_equations"
+    },
+    "index": 2
+  },
+  "sem3_fluid_2016_52_q1_s8": {
+    "text": "Momentum integral equation for zero pressure gradient is given by:",
+    "options": [
+      "\\( \\tau_0/\\rho=U_0d\\theta/dx \\)",
+      "\\( \\tau_0/\\rho=(U_wd\\theta/dx)^2 \\)",
+      "\\( \\tau_0/\\rho=U_0^2d\\theta/dx \\)",
+      "\\( \\tau_0/\\rho=U_0(d\\theta/dx)^2 \\)"
+    ],
+    "body": "For zero pressure gradient, von Kármán's momentum integral equation reduces to \\(\\frac{\\tau_0}{\\rho} = U_0^2 \\frac{d\\theta}{dx}\\).",
+    "citation": {
+      "label": "Wikipedia — Boundary layer",
+      "url": "https://en.wikipedia.org/wiki/Boundary_layer"
+    },
+    "index": 2
+  },
+  "sem3_fluid_2016_52_q1_s9": {
+    "text": "The pressure at the bottom of a water Lake is 1.5 times to that at half the depth. If the water barometer reads 10 m, the depth of lake is:",
+    "options": [
+      "10 m",
+      "15 m",
+      "20 m",
+      "25 m"
+    ],
+    "body": "Using absolute head (10 m water barometer): \\(10 + h = 1.5(10 + h/2) \\implies 10 + h = 15 + 0.75h \\implies 0.25h = 5 \\implies h = 20\\text{ m}\\).",
+    "citation": {
+      "label": "Wikipedia — Hydrostatic pressure",
+      "url": "https://en.wikipedia.org/wiki/Hydrostatic_pressure"
+    },
+    "index": 2
+  },
+  "sem3_fluid_2016_52_q1_s10": {
+    "text": "The Bernoulli equation refers to the conservation of:",
+    "options": [
+      "mass",
+      "momentum",
+      "force",
+      "energy"
+    ],
+    "body": "Bernoulli's equation is an expression of conservation of mechanical energy along a streamline for steady, incompressible, inviscid flow.",
+    "citation": {
+      "label": "Wikipedia — Bernoulli's principle",
+      "url": "https://en.wikipedia.org/wiki/Bernoulli%27s_principle"
+    },
+    "index": 3
+  },
+  "sem3_fluid_2017_51_q1_s1": {
+    "text": "The resultant hydrostatic force acts through a point is known as",
+    "options": [
+      "centre of gravity",
+      "centre of buoyancy",
+      "centre of pressure",
+      "None of the above"
+    ],
+    "body": "The resultant hydrostatic force on a submerged surface acts through the centre of pressure.",
+    "citation": {
+      "label": "Wikipedia — Center of pressure",
+      "url": "https://en.wikipedia.org/wiki/Center_of_pressure_(fluid_mechanics)"
+    },
+    "index": 2
+  },
+  "sem3_fluid_2017_51_q1_s2": {
+    "text": "For a floating body, the buoyant force passes through the",
+    "options": [
+      "centre of gravity of the body",
+      "centre of gravity of the submerged part of the body",
+      "metacentre of the body",
+      "centroid of the liquid displaced by the body"
+    ],
+    "body": "The buoyant force acts vertically upward through the centroid of the displaced liquid volume (the centre of buoyancy).",
+    "citation": {
+      "label": "Wikipedia — Buoyancy",
+      "url": "https://en.wikipedia.org/wiki/Buoyancy"
+    },
+    "index": 3
+  },
+  "sem3_fluid_2017_51_q1_s3": {
+    "text": "The streamline is a line",
+    "options": [
+      "which is along the path of particle",
+      "which is always parallel to the main direction of flow",
+      "across which there is no flow",
+      "on which tangent drawn at any point gives the direction of the velocity"
+    ],
+    "body": "By definition, the tangent drawn at any point on a streamline gives the direction of the fluid velocity vector at that instant.",
+    "citation": {
+      "label": "Wikipedia — Streamlines, streaklines, and pathlines",
+      "url": "https://en.wikipedia.org/wiki/Streamlines,_streaklines,_and_pathlines"
+    },
+    "index": 3
+  },
+  "sem3_fluid_2017_51_q1_s4": {
+    "text": "An orifice is known as large orifice when the head of liquid from the centre of the orifice is",
+    "options": [
+      "more than the 10 times the depth of the orifice",
+      "less than 10 times depth of the orifice",
+      "less than 5 times depth of the orifice",
+      "None of the above"
+    ],
+    "body": "An orifice is classified as a large orifice when the available head above its centre is less than 5 times the depth/diameter of the orifice.",
+    "citation": {
+      "label": "Wikipedia — Orifice plate",
+      "url": "https://en.wikipedia.org/wiki/Orifice_plate"
+    },
+    "index": 2
+  },
+  "sem3_fluid_2017_51_q1_s5": {
+    "text": "Bernoulli's theorem deals with the law of conservation of",
+    "options": [
+      "mass",
+      "momentum",
+      "energy",
+      "None of the above"
+    ],
+    "body": "Bernoulli's theorem is based on the law of conservation of energy.",
+    "citation": {
+      "label": "Wikipedia — Bernoulli's principle",
+      "url": "https://en.wikipedia.org/wiki/Bernoulli%27s_principle"
+    },
+    "index": 2
+  },
+  "sem3_fluid_2017_51_q1_s6": {
+    "text": "Irrotational flow means",
+    "options": [
+      "the fluid does not rotate while moving",
+      "the fluid moves in straight line",
+      "the net rotation of fluid particles about their mass centre is zero",
+      "None of the above"
+    ],
+    "body": "Irrotational flow means fluid elements undergo no net angular rotation about their own mass centres (vorticity \\(\\nabla \\times \\mathbf{v} = 0\\)).",
+    "citation": {
+      "label": "Wikipedia — Potential flow",
+      "url": "https://en.wikipedia.org/wiki/Potential_flow"
+    },
+    "index": 2
+  },
+  "sem3_fluid_2017_51_q1_s7": {
+    "text": "The coefficient of friction of laminar flow through a circular pipe is given by",
+    "options": [
+      "\\( f=\\frac{0\\cdot0791}{(R_e)^{1/4}} \\)",
+      "\\( f=\\frac{16}{R_e} \\)",
+      "\\( f=\\frac{64}{R_e} \\)",
+      "None of the above"
+    ],
+    "body": "Ungraded due to textbook notation ambiguity: the Fanning coefficient of friction is \\(f = 16/Re\\), while the Darcy–Weisbach friction factor is \\(f_D = 4f = 64/Re\\). Both appear in the options without specifying the convention.",
+    "citation": {
+      "label": "Wikipedia — Darcy friction factor formulae",
+      "url": "https://en.wikipedia.org/wiki/Darcy_friction_factor_formulae"
+    }
+  },
+  "sem3_fluid_2017_51_q1_s8": {
+    "text": "Models are known undistorted model, if",
+    "options": [
+      "the prototype and model are having different scale ratios",
+      "the prototype and model are having same scale ratios",
+      "model and prototype are kinematically similar",
+      "None of the above"
+    ],
+    "body": "An undistorted model uses the same linear scale ratio in both horizontal and vertical directions.",
+    "citation": {
+      "label": "Wikipedia — Similitude (model)",
+      "url": "https://en.wikipedia.org/wiki/Similitude_(model)"
+    },
+    "index": 1
+  },
+  "sem3_fluid_2017_51_q1_s9": {
+    "text": "The geometric similarity between model and prototype means",
+    "options": [
+      "the similarity discharge",
+      "the similarity of linear dimensions",
+      "the similarity of motion",
+      "the similarity of forces"
+    ],
+    "body": "Geometric similarity means the ratio of all corresponding linear dimensions between model and prototype is constant.",
+    "citation": {
+      "label": "Wikipedia — Similitude (model)",
+      "url": "https://en.wikipedia.org/wiki/Similitude_(model)"
+    },
+    "index": 1
+  },
+  "sem3_fluid_2017_51_q1_s10": {
+    "text": "Poise is the unit of",
+    "options": [
+      "mass density",
+      "kinematic viscosity",
+      "viscosity",
+      "velocity gradient"
+    ],
+    "body": "Poise (1 P = 0.1 Pa·s) is the CGS unit of dynamic viscosity.",
+    "citation": {
+      "label": "Wikipedia — Poise (unit)",
+      "url": "https://en.wikipedia.org/wiki/Poise_(unit)"
+    },
+    "index": 2
+  },
+  "sem3_fluid_2018_50_q1_s1": {
+    "text": "Consider the following relationship between the shear stress and the rate of shear strain \\( \\tau = \\mu \\left(\\frac{du}{dy}\\right)^n \\). When the exponent n is greater than 1, the fluid is known as",
+    "options": [
+      "Bingham plastic",
+      "Dilatant fluid",
+      "Newtonian fluid",
+      "Pseudoplastic fluid"
+    ],
+    "body": "In the power-law model \\(\\tau = \\mu(du/dy)^n\\), fluids with \\(n > 1\\) are shear-thickening (dilatant) fluids.",
+    "citation": {
+      "label": "Wikipedia — Dilatant",
+      "url": "https://en.wikipedia.org/wiki/Dilatant"
+    },
+    "index": 1
+  },
+  "sem3_fluid_2018_50_q1_s2": {
+    "text": "What is the pressure difference between inside and outside of a droplet of water?",
+    "options": [
+      "\\( \\frac{2\\sigma}{d} \\)",
+      "\\( \\frac{4\\sigma}{d} \\)",
+      "\\( \\frac{8\\sigma}{d} \\)",
+      "\\( \\frac{12\\sigma}{d} \\)"
+    ],
+    "body": "For a liquid droplet (one free surface), the excess internal pressure is \\(\\Delta p = \\frac{2\\sigma}{r} = \\frac{4\\sigma}{d}\\).",
+    "citation": {
+      "label": "Wikipedia — Surface tension",
+      "url": "https://en.wikipedia.org/wiki/Surface_tension"
+    },
+    "index": 1
+  },
+  "sem3_fluid_2018_50_q1_s3": {
+    "text": "A floating body has centre of buoyancy at B, centre of gravity at G and metacentre at M. Then for stable equilibrium of the body",
+    "options": [
+      "MG=0",
+      "M is below G",
+      "BG=0",
+      "M is above G"
+    ],
+    "body": "A floating body is in stable equilibrium when the metacentre M lies above the centre of gravity G (\\(GM > 0\\)).",
+    "citation": {
+      "label": "Wikipedia — Metacentric height",
+      "url": "https://en.wikipedia.org/wiki/Metacentric_height"
+    },
+    "index": 3
+  },
+  "sem3_fluid_2018_50_q1_s4": {
+    "text": "At the point of boundary layer separation",
+    "options": [
+      "shear stress is maximum",
+      "shear stress is zero",
+      "velocity is negative",
+      "density variation is maximum"
+    ],
+    "body": "Boundary layer separation occurs where the velocity gradient at the wall vanishes (\\(\\partial u/\\partial y|_{y=0} = 0\\)), so the wall shear stress is zero.",
+    "citation": {
+      "label": "Wikipedia — Flow separation",
+      "url": "https://en.wikipedia.org/wiki/Flow_separation"
+    },
+    "index": 1
+  },
+  "sem3_fluid_2018_50_q1_s5": {
+    "text": "If x is the distance from the leading edge of a plate, then thickness of laminar boundary layer varies as",
+    "options": [
+      "\\( \\frac{1}{x} \\)",
+      "\\( x^{4/5} \\)",
+      "\\( x^{1/2} \\)",
+      "\\( x^2 \\)"
+    ],
+    "body": "By Blasius's solution for a laminar boundary layer on a flat plate, \\(\\delta \\propto \\frac{x}{\\sqrt{Re_x}} \\propto x^{1/2}\\).",
+    "citation": {
+      "label": "Wikipedia — Boundary layer",
+      "url": "https://en.wikipedia.org/wiki/Boundary_layer"
+    },
+    "index": 2
+  },
+  "sem3_fluid_2018_50_q1_s6": {
+    "text": "The velocity profile of a fully developed laminar flow in a straight circular pipe is given by the expression \\( u(r) = -\\frac{R^2}{4\\mu} \\left(\\frac{dp}{dx}\\right) \\left[1 - \\frac{r^2}{R^2}\\right] \\) where \\( \\frac{dp}{dx} \\) is constant and the symbols have their usual meanings. The average velocity of fluid in the pipe is",
+    "options": [
+      "\\( -\\frac{R^2}{8\\mu}\\left(\\frac{dp}{dx}\\right) \\)",
+      "\\( -\\frac{R^2}{4\\mu}\\left(\\frac{dp}{dx}\\right) \\)",
+      "\\( -\\frac{R^2}{2\\mu}\\left(\\frac{dp}{dx}\\right) \\)",
+      "\\( -\\frac{R^2}{\\mu}\\left(\\frac{dp}{dx}\\right) \\)"
+    ],
+    "body": "For laminar circular pipe flow, \\(u_{\\text{avg}} = \\frac{u_{\\max}}{2} = \\frac{1}{2}\\left(-\\frac{R^2}{4\\mu}\\frac{dp}{dx}\\right) = -\\frac{R^2}{8\\mu}\\frac{dp}{dx}\\).",
+    "citation": {
+      "label": "Wikipedia — Hagen–Poiseuille equation",
+      "url": "https://en.wikipedia.org/wiki/Hagen%E2%80%93Poiseuille_equation"
+    },
+    "index": 0
+  },
+  "sem3_fluid_2018_50_q1_s7": {
+    "text": "A jet of water impinges with velocity v on a plate which is inclined at angle \\( \\alpha \\) with the direction of jet. The force exerted on the plate in a direction normal to flow is",
+    "options": [
+      "\\( \\rho A v^2 \\sin^2 \\alpha \\)",
+      "\\( \\frac{1}{2} \\rho A v^2 \\sin 2\\alpha \\)",
+      "\\( \\rho A v \\sin \\alpha \\)",
+      "\\( \\frac{1}{2} \\rho A v \\sin 2\\alpha \\)"
+    ],
+    "body": "The normal force on the plate is \\(F_n = \\rho A v^2 \\sin\\alpha\\). Its component perpendicular to the jet flow is \\(F_y = F_n \\cos\\alpha = \\rho A v^2 \\sin\\alpha \\cos\\alpha = \\frac{1}{2}\\rho A v^2 \\sin 2\\alpha\\).",
+    "citation": {
+      "label": "Wikipedia — Fluid dynamics",
+      "url": "https://en.wikipedia.org/wiki/Fluid_dynamics"
+    },
+    "index": 1
+  },
+  "sem3_fluid_2018_50_q1_s8": {
+    "text": "A vessel contains oil (density 0.8 \\( g/cm^3 \\)) over mercury (density 13.6 \\( g/cm^3 \\)). A homogeneous sphere floats with half its volume immersed in mercury and the other half is in oil. The density of the material of the sphere in \\( g/cm^3 \\) is",
+    "options": [
+      "3.8",
+      "5.6",
+      "7.2",
+      "9.1"
+    ],
+    "body": "By Archimedes' principle, \\(\\rho_s V = \\rho_{\\text{oil}}(V/2) + \\rho_{\\text{Hg}}(V/2) \\implies \\rho_s = \\frac{0.8 + 13.6}{2} = 7.2\\text{ g/cm}^3\\).",
+    "citation": {
+      "label": "Wikipedia — Buoyancy",
+      "url": "https://en.wikipedia.org/wiki/Buoyancy"
+    },
+    "index": 2
+  },
+  "sem3_fluid_2018_50_q1_s9": {
+    "text": "Euler's dimensionless number relates",
+    "options": [
+      "inertia and gravity force",
+      "viscous and inertia force",
+      "pressure and inertia force",
+      "buoyant and viscous force"
+    ],
+    "body": "The Euler number relates pressure force to inertia force.",
+    "citation": {
+      "label": "Wikipedia — Euler number (physics)",
+      "url": "https://en.wikipedia.org/wiki/Euler_number_(physics)"
+    },
+    "index": 2
+  },
+  "sem3_fluid_2018_50_q1_s10": {
+    "text": "What is the dimension of kinematic viscosity of a fluid?",
+    "options": [
+      "\\( L T^{-2} \\)",
+      "\\( L^2 T^{-1} \\)",
+      "\\( M L^{-1} T^{-1} \\)",
+      "\\( M L^{-2} T^{-2} \\)"
+    ],
+    "body": "Kinematic viscosity \\(\\nu = \\mu/\\rho\\) has dimensions \\([L^2 T^{-1}]\\).",
+    "citation": {
+      "label": "Wikipedia — Viscosity",
+      "url": "https://en.wikipedia.org/wiki/Viscosity"
+    },
+    "index": 1
+  },
+  "sem3_fluid_2022_49_q1_s1": {
+    "text": "Two fluids 1 and 2 have mass densities of \\( \\rho_1 \\) and \\( \\rho_2 \\) respectively. If \\( \\rho_1 &gt; \\rho_2 \\), which one of the following expressions will represent the relation between their specific volumes \\( v_1 \\) and \\( v_2 \\)?",
+    "options": [
+      "\\( v_1 &gt; v_2 \\)",
+      "\\( v_1 &lt; v_2 \\)",
+      "\\( v_1 = v_2 \\)",
+      "Cannot be determined due to insufficient information"
+    ],
+    "body": "Specific volume is the reciprocal of mass density (\\(v = 1/\\rho\\)), so \\(\\rho_1 > \\rho_2 \\implies v_1 < v_2\\).",
+    "citation": {
+      "label": "Wikipedia — Specific volume",
+      "url": "https://en.wikipedia.org/wiki/Specific_volume"
+    },
+    "index": 1
+  },
+  "sem3_fluid_2022_49_q1_s2": {
+    "text": "Which one of the following is the dimension of mass density?",
+    "options": [
+      "\\( [M^1L^{-3}T^0] \\)",
+      "\\( [M^1L^3T^0] \\)",
+      "\\( [M^0L^{-3}T^0] \\)",
+      "\\( [M^0L^3T^0] \\)"
+    ],
+    "body": "Mass density is mass per unit volume, giving dimensions \\([M^1 L^{-3} T^0]\\).",
+    "citation": {
+      "label": "Wikipedia — Density",
+      "url": "https://en.wikipedia.org/wiki/Density"
+    },
+    "index": 0
+  },
+  "sem3_fluid_2022_49_q1_s3": {
+    "text": "Specific gravity is what kind of property?",
+    "options": [
+      "Intensive",
+      "Extensive",
+      "None of the above",
+      "It depends on external conditions"
+    ],
+    "body": "Specific gravity is a ratio of densities and does not depend on the amount/mass of the sample, so it is an intensive property.",
+    "citation": {
+      "label": "Wikipedia — Relative density",
+      "url": "https://en.wikipedia.org/wiki/Relative_density"
+    },
+    "index": 0
+  },
+  "sem3_fluid_2022_49_q1_s4": {
+    "text": "Which of the following is the dimension of kinematic viscosity?",
+    "options": [
+      "\\( [L^1T^{-1}] \\)",
+      "\\( [L^1T^{-2}] \\)",
+      "\\( [L^2T^{-1}] \\)",
+      "\\( [L^2T^{-2}] \\)"
+    ],
+    "body": "Kinematic viscosity has dimensions \\([L^2 T^{-1}]\\).",
+    "citation": {
+      "label": "Wikipedia — Viscosity",
+      "url": "https://en.wikipedia.org/wiki/Viscosity"
+    },
+    "index": 2
+  },
+  "sem3_fluid_2022_49_q1_s5": {
+    "text": "The rise in the level of a liquid in a tube is h. What will be the rise in the level if the same amount of liquid is poured into a tube of half the diameter?",
+    "options": [
+      "0",
+      "h/2",
+      "h",
+      "2h"
+    ],
+    "body": "Capillary rise \\(h = \\frac{4\\sigma\\cos\\theta}{\\rho g d}\\) is inversely proportional to tube diameter \\(d\\), so halving the diameter doubles the rise to \\(2h\\).",
+    "citation": {
+      "label": "Wikipedia — Capillary action",
+      "url": "https://en.wikipedia.org/wiki/Capillary_action"
+    },
+    "index": 3
+  },
+  "sem3_fluid_2022_49_q1_s6": {
+    "text": "A hydraulic press has a ram of 30 cm diameter and a plunger of 2 cm diameter. It is used for lifting a weight of 35 kN. Find the force required at the plunger.",
+    "options": [
+      "233.3 kN",
+      "311.1 kN",
+      "466.6 kN",
+      "155.5 kN"
+    ],
+    "body": "Ungraded due to wrong units in all options (`kN` instead of `N`): by Pascal's law, \\(F = W\\left(\\frac{d}{D}\\right)^2 = 35{,}000\\left(\\frac{2}{30}\\right)^2 = 155.56\\text{ N}\\) (0.1556 kN), not 155.5 kN.",
+    "citation": {
+      "label": "Wikipedia — Hydraulic press",
+      "url": "https://en.wikipedia.org/wiki/Hydraulic_press"
+    }
+  },
+  "sem3_fluid_2022_49_q1_s7": {
+    "text": "Can the flow inside a nozzle be steady and uniform?",
+    "options": [
+      "Yes",
+      "Never",
+      "It can be steady but never uniform",
+      "It can be uniform but never steady"
+    ],
+    "body": "A nozzle has a changing cross-sectional area, so velocity varies with position (non-uniform), even when flow properties are constant in time (steady).",
+    "citation": {
+      "label": "Wikipedia — Fluid dynamics",
+      "url": "https://en.wikipedia.org/wiki/Fluid_dynamics"
+    },
+    "index": 2
+  },
+  "sem3_fluid_2022_49_q1_s8": {
+    "text": "What is the maximum number of times the pathlines of two particles can intersect in a one-dimensional flow?",
+    "options": [
+      "0",
+      "1",
+      "2",
+      "Infinite"
+    ],
+    "body": "In strictly one-dimensional flow, distinct particle pathlines cannot cross each other in a way that violates uniqueness, so they intersect 0 times.",
+    "citation": {
+      "label": "Wikipedia — Streamlines, streaklines, and pathlines",
+      "url": "https://en.wikipedia.org/wiki/Streamlines,_streaklines,_and_pathlines"
+    },
+    "index": 0
+  },
+  "sem3_fluid_2022_49_q1_s9": {
+    "text": "Darcy-Weisbach equation gives relation between",
+    "options": [
+      "pressure and temperature",
+      "mass, volume and pressure",
+      "head loss and pressure loss",
+      "pressure loss only"
+    ],
+    "body": "The Darcy–Weisbach equation relates frictional head loss (and corresponding pressure loss \\(\\Delta p = \\rho g h_f\\)) to flow velocity, pipe length, diameter, and friction factor.",
+    "citation": {
+      "label": "Wikipedia — Darcy–Weisbach equation",
+      "url": "https://en.wikipedia.org/wiki/Darcy%E2%80%93Weisbach_equation"
+    },
+    "index": 2
+  },
+  "sem3_fluid_2022_49_q1_s10": {
+    "text": "The main property that affects a boundary layer is",
+    "options": [
+      "temperature",
+      "pressure",
+      "viscosity",
+      "surface tension"
+    ],
+    "body": "Boundary layer formation near a solid wall is fundamentally governed by fluid viscosity and the no-slip condition.",
+    "citation": {
+      "label": "Wikipedia — Boundary layer",
+      "url": "https://en.wikipedia.org/wiki/Boundary_layer"
+    },
+    "index": 2
+  },
+  "sem3_fluid_2023_48_q1_s1": {
+    "text": "Surface tension is due to",
+    "options": [
+      "viscous force",
+      "cohesion",
+      "adhesion",
+      "the difference between adhesive and cohesive forces"
+    ],
+    "body": "Surface tension arises from unbalanced cohesive intermolecular forces acting on molecules at a liquid interface.",
+    "citation": {
+      "label": "Wikipedia — Surface tension",
+      "url": "https://en.wikipedia.org/wiki/Surface_tension"
+    },
+    "index": 1
+  },
+  "sem3_fluid_2023_48_q1_s2": {
+    "text": "An oil of specific gravity 0.9 has viscosity of 0.28 stokes at \\( 38^{\\circ}C \\). What will be its viscosity in \\( Ns/m^2 \\)?",
+    "options": [
+      "0.2520",
+      "0.0311",
+      "0.0252",
+      "0.0206"
+    ],
+    "body": "\\(\\rho = 0.9 \\times 1000 = 900\\text{ kg/m}^3\\) and \\(\\nu = 0.28\\text{ stokes} = 0.28 \\times 10^{-4}\\text{ m}^2/\\text{s}\\). Therefore \\(\\mu = \\rho\\nu = 900 \\times 0.28 \\times 10^{-4} = 0.0252\\text{ N}\\cdot\\text{s/m}^2\\).",
+    "citation": {
+      "label": "Wikipedia — Viscosity",
+      "url": "https://en.wikipedia.org/wiki/Viscosity"
+    },
+    "index": 2
+  },
+  "sem3_fluid_2023_48_q1_s3": {
+    "text": "Which property of mercury is the main reason for its use in barometers?",
+    "options": [
+      "High density",
+      "Negligible capillary effect",
+      "Very low vapour pressure",
+      "Low compressibility"
+    ],
+    "body": "Mercury's very high density keeps a barometer column compact (~760 mm instead of ~10.3 m for water). (Its low vapour pressure is also an important advantage.)",
+    "citation": {
+      "label": "Wikipedia — Mercury (element)",
+      "url": "https://en.wikipedia.org/wiki/Mercury_(element)"
+    },
+    "index": 0
+  },
+  "sem3_fluid_2023_48_q1_s4": {
+    "text": "The centre of pressure for an inclined surface area",
+    "options": [
+      "lies below the centroid of the surface",
+      "coincides with the centroid",
+      "lies above the centroid of the surface",
+      "none of these"
+    ],
+    "body": "Because hydrostatic pressure increases linearly with depth, the centre of pressure on any submerged plane (vertical or inclined) always lies below the centroid.",
+    "citation": {
+      "label": "Wikipedia — Center of pressure",
+      "url": "https://en.wikipedia.org/wiki/Center_of_pressure_(fluid_mechanics)"
+    },
+    "index": 0
+  },
+  "sem3_fluid_2023_48_q1_s5": {
+    "text": "The buoyancy force is",
+    "options": [
+      "Equal to volume of liquid displace",
+      "Force necessary to maintain equilibrium of a submerged body",
+      "The resultant force acting on a floating body",
+      "The resultant force on a body due to the fluid surrounding it"
+    ],
+    "body": "The buoyant force is the net resultant vertical upward force exerted on a body by the surrounding fluid.",
+    "citation": {
+      "label": "Wikipedia — Buoyancy",
+      "url": "https://en.wikipedia.org/wiki/Buoyancy"
+    },
+    "index": 3
+  },
+  "sem3_fluid_2023_48_q1_s6": {
+    "text": "The flow in pipe whose valve is being opened or closed gradually is an example of",
+    "options": [
+      "steady flow",
+      "nonsteady flow",
+      "steady uniform flow",
+      "steady nonuniform flow"
+    ],
+    "body": "Opening or closing a valve changes the velocity with time at a given section, so the flow is unsteady (nonsteady).",
+    "citation": {
+      "label": "Wikipedia — Fluid dynamics",
+      "url": "https://en.wikipedia.org/wiki/Fluid_dynamics"
+    },
+    "index": 1
+  },
+  "sem3_fluid_2023_48_q1_s7": {
+    "text": "Which one of the following is measured by a rotameter?",
+    "options": [
+      "Velocity of fluids",
+      "Discharge of fluids",
+      "Viscosity of fluids",
+      "Rotational speed of solid shafts"
+    ],
+    "body": "A rotameter is a variable-area flowmeter used to measure volumetric discharge (flow rate) of fluids.",
+    "citation": {
+      "label": "Wikipedia — Rotameter",
+      "url": "https://en.wikipedia.org/wiki/Rotameter"
+    },
+    "index": 1
+  },
+  "sem3_fluid_2023_48_q1_s8": {
+    "text": "In flow through a pipe, the transition from laminar to turbulent flow does not depend on",
+    "options": [
+      "density of fluid",
+      "length of pipe",
+      "diameter of pipe",
+      "velocity of the fluid"
+    ],
+    "body": "The Reynolds number \\(Re = \\rho v d / \\mu\\) depends on density, velocity, diameter, and viscosity—not on the length of the pipe.",
+    "citation": {
+      "label": "Wikipedia — Reynolds number",
+      "url": "https://en.wikipedia.org/wiki/Reynolds_number"
+    },
+    "index": 1
+  },
+  "sem3_fluid_2023_48_q1_s9": {
+    "text": "The laminar flow is characterized by Reynolds number which is",
+    "options": [
+      "equal to critical value",
+      "less than the critical value",
+      "more than the critical value",
+      "zero critical value"
+    ],
+    "body": "Laminar flow occurs when the Reynolds number is less than the critical value (typically \\(Re < 2000\\) in circular pipes).",
+    "citation": {
+      "label": "Wikipedia — Laminar flow",
+      "url": "https://en.wikipedia.org/wiki/Laminar_flow"
+    },
+    "index": 1
+  },
+  "sem3_fluid_2023_48_q1_s10": {
+    "text": "Kinematic similarity between model and prototype is the similarity of",
+    "options": [
+      "shape",
+      "discharge",
+      "stream",
+      "forces"
+    ],
+    "body": "Kinematic similarity between model and prototype requires identical ratios of velocities, accelerations, and discharges at corresponding points.",
+    "citation": {
+      "label": "Wikipedia — Similitude (model)",
+      "url": "https://en.wikipedia.org/wiki/Similitude_(model)"
+    },
+    "index": 1
+  },
+  "sem2_geology_2022_101403_q1_s1": {
+    "text": "Which is the longest dam in India?",
+    "options": [
+      "Hirakud dam",
+      "Bhakra dam",
+      "Krishna Raja Sagar dam",
+      "Nagarjuna Sagar dam"
+    ],
+    "body": "Hirakud Dam (across the Mahanadi River in Odisha) is the longest dam in India (~25.8 km total length).",
+    "citation": {
+      "label": "Wikipedia — Hirakud Dam",
+      "url": "https://en.wikipedia.org/wiki/Hirakud_Dam"
+    },
+    "index": 0
+  },
+  "sem2_geology_2022_101403_q1_s2": {
+    "text": "The measure of the volume of water that can be drawn from a given reservoir in a certain interval of time is called",
+    "options": [
+      "surface yield",
+      "drawable yield",
+      "reservoir yield",
+      "pool yield"
+    ],
+    "body": "Reservoir yield is the volume of water that can be reliably drawn from a reservoir during a specified interval of time.",
+    "citation": {
+      "label": "Wikipedia — Reservoir",
+      "url": "https://en.wikipedia.org/wiki/Reservoir"
+    },
+    "index": 2
+  },
+  "sem2_geology_2022_101403_q1_s3": {
+    "text": "Rocks formed from molten magma are known as",
+    "options": [
+      "sedimentary rocks",
+      "igneous rocks",
+      "metamorphic rocks",
+      "None of the above"
+    ],
+    "body": "Igneous rocks form from the cooling and solidification of molten magma or lava.",
+    "citation": {
+      "label": "Wikipedia — Igneous rock",
+      "url": "https://en.wikipedia.org/wiki/Igneous_rock"
+    },
+    "index": 1
+  },
+  "sem2_geology_2022_101403_q1_s4": {
+    "text": "Limestone is not a",
+    "options": [
+      "sedimentary rock",
+      "stratified rock",
+      "aqueous rock",
+      "metamorphic rock"
+    ],
+    "body": "Limestone is a sedimentary (stratified, aqueous) rock; its metamorphosed equivalent is marble.",
+    "citation": {
+      "label": "Wikipedia — Limestone",
+      "url": "https://en.wikipedia.org/wiki/Limestone"
+    },
+    "index": 3
+  },
+  "sem2_geology_2022_101403_q1_s5": {
+    "text": "The softest and hardest rocks (in that order) are",
+    "options": [
+      "marble and diamond",
+      "gypsum and orthoclase",
+      "talc and diamond",
+      "quartz and topaz"
+    ],
+    "body": "On the Mohs scale of mineral hardness, talc is the softest (1) and diamond is the hardest (10).",
+    "citation": {
+      "label": "Wikipedia — Mohs scale",
+      "url": "https://en.wikipedia.org/wiki/Mohs_scale"
+    },
+    "index": 2
+  },
+  "sem2_geology_2022_101403_q1_s6": {
+    "text": "The mineral which is almost black but gives brown streak is",
+    "options": [
+      "magnetite",
+      "garnet",
+      "hornblende",
+      "chromite"
+    ],
+    "body": "Chromite is iron-black to brownish-black in hand specimen but characteristically leaves a brown streak on a porcelain plate.",
+    "citation": {
+      "label": "Wikipedia — Chromite",
+      "url": "https://en.wikipedia.org/wiki/Chromite"
+    },
+    "index": 3
+  },
+  "sem2_geology_2022_101403_q1_s7": {
+    "text": "Fractures along which there has been no relative displacement are called",
+    "options": [
+      "Faults",
+      "Joints",
+      "Folds",
+      "Intrusions"
+    ],
+    "body": "Joints are rock fractures along which there has been no appreciable relative displacement parallel to the fracture plane.",
+    "citation": {
+      "label": "Wikipedia — Joint (geology)",
+      "url": "https://en.wikipedia.org/wiki/Joint_(geology)"
+    },
+    "index": 1
+  },
+  "sem2_geology_2022_101403_q1_s8": {
+    "text": "The type of fault where the faulted blocks have been moved against each other in horizontal direction is",
+    "options": [
+      "reverse fault",
+      "hinge fault",
+      "strike-slip fault",
+      "vertical fault"
+    ],
+    "body": "In a strike-slip (tear/wrench) fault, adjacent rock blocks move predominantly horizontally past one another.",
+    "citation": {
+      "label": "Wikipedia — Fault (geology)",
+      "url": "https://en.wikipedia.org/wiki/Fault_(geology)"
+    },
+    "index": 2
+  },
+  "sem2_geology_2022_101403_q1_s9": {
+    "text": "What is the other name for upright fold?",
+    "options": [
+      "Symmetrical fold",
+      "Asymmetrical fold",
+      "Overturned fold",
+      "Isoclinal fold"
+    ],
+    "body": "An upright fold has a vertical axial plane and limbs dipping equally in opposite directions, so it is also called a symmetrical fold.",
+    "citation": {
+      "label": "Wikipedia — Fold (geology)",
+      "url": "https://en.wikipedia.org/wiki/Fold_(geology)"
+    },
+    "index": 0
+  },
+  "sem2_geology_2022_101403_q1_s10": {
+    "text": "Which of the following theories are related to the origin of the earth?",
+    "options": [
+      "The tidal hypothesis",
+      "The nebular hypothesis",
+      "The planetesimal hypothesis",
+      "All of the above"
+    ],
+    "body": "The tidal, nebular, and planetesimal hypotheses are all classical theories proposed to explain the origin of the Earth and solar system.",
+    "citation": {
+      "label": "Wikipedia — Origin of the Earth",
+      "url": "https://en.wikipedia.org/wiki/Origin_of_the_Earth"
+    },
+    "index": 3
+  },
+  "sem2_geology_2024_101403_q1_s1": {
+    "text": "The property of a mineral by virtue of which it can be cut with a knife is",
+    "options": [
+      "Parting",
+      "Sectile",
+      "Malleable",
+      "Ductile"
+    ],
+    "body": "Sectility is the tenacity property by which a mineral can be cut into thin shavings with a knife (e.g., gypsum, talc).",
+    "citation": {
+      "label": "Wikipedia — Tenacity (mineralogy)",
+      "url": "https://en.wikipedia.org/wiki/Tenacity_(mineralogy)"
+    },
+    "index": 1
+  },
+  "sem2_geology_2024_101403_q1_s2": {
+    "text": "When the mineral occurs in flattened or square form, it is called",
+    "options": [
+      "Tabular",
+      "Elongated",
+      "Botroidal",
+      "Box"
+    ],
+    "body": "A tabular crystal habit describes minerals occurring in flattened, broad, plate-like or square forms.",
+    "citation": {
+      "label": "Wikipedia — Crystal habit",
+      "url": "https://en.wikipedia.org/wiki/Crystal_habit"
+    },
+    "index": 0
+  },
+  "sem2_geology_2024_101403_q1_s3": {
+    "text": "Kyanite shows which form?",
+    "options": [
+      "Columnar",
+      "Elongated",
+      "Bladed",
+      "Tabular"
+    ],
+    "body": "Kyanite characteristically forms elongated, flattened, bladed crystals.",
+    "citation": {
+      "label": "Wikipedia — Kyanite",
+      "url": "https://en.wikipedia.org/wiki/Kyanite"
+    },
+    "index": 2
+  },
+  "sem2_geology_2024_101403_q1_s4": {
+    "text": "The arrangement made near top of dam for passage of excess water from the reservoir is",
+    "options": [
+      "Sluice way",
+      "Spillway",
+      "Gallery",
+      "Abutments"
+    ],
+    "body": "A spillway is the structure constructed near the top of a dam to safely discharge excess flood water from the reservoir.",
+    "citation": {
+      "label": "Wikipedia — Spillway",
+      "url": "https://en.wikipedia.org/wiki/Spillway"
+    },
+    "index": 1
+  },
+  "sem2_geology_2024_101403_q1_s5": {
+    "text": "Chromite shows which type of structure?",
+    "options": [
+      "Granular",
+      "Globular",
+      "Reniform",
+      "Mammillary"
+    ],
+    "body": "Chromite typically occurs in granular or massive crystalline aggregates.",
+    "citation": {
+      "label": "Wikipedia — Chromite",
+      "url": "https://en.wikipedia.org/wiki/Chromite"
+    },
+    "index": 0
+  },
+  "sem2_geology_2024_101403_q1_s6": {
+    "text": "A temporary dam constructed to exclude water from a specific area is",
+    "options": [
+      "Debris dam",
+      "Diversion dam",
+      "Cofferdam",
+      "Storage dam"
+    ],
+    "body": "A cofferdam is a temporary watertight enclosure built to exclude water from a construction area.",
+    "citation": {
+      "label": "Wikipedia — Cofferdam",
+      "url": "https://en.wikipedia.org/wiki/Cofferdam"
+    },
+    "index": 2
+  },
+  "sem2_geology_2024_101403_q1_s7": {
+    "text": "What occurs due to fall of big rock blocks due to release of stresses during tunneling?",
+    "options": [
+      "Rock fall",
+      "Rock burst",
+      "Blockage",
+      "Water rush"
+    ],
+    "body": "A rock burst is a sudden, violent failure and ejection of rock blocks caused by the abrupt release of high stored stress during deep tunneling or mining.",
+    "citation": {
+      "label": "Wikipedia — Rock burst",
+      "url": "https://en.wikipedia.org/wiki/Rock_burst"
+    },
+    "index": 1
+  },
+  "sem2_geology_2024_101403_q1_s8": {
+    "text": "Mica is",
+    "options": [
+      "Flexible",
+      "Rigid",
+      "Flexible and elastic",
+      "Elastic"
+    ],
+    "body": "Thin sheets of mica are both flexible and elastic—they can be bent and spring back when released.",
+    "citation": {
+      "label": "Wikipedia — Mica",
+      "url": "https://en.wikipedia.org/wiki/Mica"
+    },
+    "index": 2
+  },
+  "sem2_geology_2024_101403_q1_s9": {
+    "text": "Granite is which type of rock?",
+    "options": [
+      "Igneous Rock",
+      "Sedimentary Rock",
+      "Metamorphic Rock",
+      "All of these"
+    ],
+    "body": "Granite is a coarse-grained, felsic, intrusive (plutonic) igneous rock.",
+    "citation": {
+      "label": "Wikipedia — Granite",
+      "url": "https://en.wikipedia.org/wiki/Granite"
+    },
+    "index": 0
+  },
+  "sem2_geology_2024_101403_q1_s10": {
+    "text": "Hardness of human finger nail is",
+    "options": [
+      "5",
+      "2",
+      "3",
+      "None of these"
+    ],
+    "body": "The Mohs hardness of a human fingernail is approximately 2.5, which lies between 2 and 3. Since 2.5 is not listed, None of these is correct.",
+    "citation": {
+      "label": "Wikipedia — Mohs scale",
+      "url": "https://en.wikipedia.org/wiki/Mohs_scale"
+    },
+    "index": 3
+  },
+  "sem2_geology_2025_101403_q1_s1": {
+    "text": "A solid barrier constructed at a suitable location across a river valley to impound water is called",
+    "options": [
+      "Reservoir",
+      "Dam",
+      "Bridge",
+      "Retaining wall"
+    ],
+    "body": "A dam is a solid barrier built across a river valley to impound water and form a reservoir.",
+    "citation": {
+      "label": "Wikipedia — Dam",
+      "url": "https://en.wikipedia.org/wiki/Dam"
+    },
+    "index": 1
+  },
+  "sem2_geology_2025_101403_q1_s2": {
+    "text": "Which type of dam usually has a triangular profile and can resist the forces by its own weight?",
+    "options": [
+      "Gravity dam",
+      "Arch dam",
+      "Geotechnical dam",
+      "Embankment dam"
+    ],
+    "body": "A gravity dam typically has a triangular cross-section and resists hydrostatic and other forces primarily through its own weight.",
+    "citation": {
+      "label": "Wikipedia — Gravity dam",
+      "url": "https://en.wikipedia.org/wiki/Gravity_dam"
+    },
+    "index": 0
+  },
+  "sem2_geology_2025_101403_q1_s3": {
+    "text": "Which type of rocks is classified based on geometry?",
+    "options": [
+      "Pseudo-stratified",
+      "Stratified",
+      "Non-stratified",
+      "Anisotropic"
+    ],
+    "body": "Based on geological structure/geometry of bedding, sedimentary rocks are commonly classified as stratified rocks.",
+    "citation": {
+      "label": "Wikipedia — Stratification",
+      "url": "https://en.wikipedia.org/wiki/Stratification_(water)"
+    },
+    "index": 1
+  },
+  "sem2_geology_2025_101403_q1_s4": {
+    "text": "Joints parallel to bedding planes are called",
+    "options": [
+      "Strike joints",
+      "Bedding joints",
+      "Dip joints",
+      "Oblique joints"
+    ],
+    "body": "Bedding joints lie parallel to the bedding planes of stratified rocks.",
+    "citation": {
+      "label": "Wikipedia — Joint (geology)",
+      "url": "https://en.wikipedia.org/wiki/Joint_(geology)"
+    },
+    "index": 1
+  },
+  "sem2_geology_2025_101403_q1_s5": {
+    "text": "Example for elongated structure is",
+    "options": [
+      "Calcite",
+      "Beryl",
+      "Orthoclase",
+      "Barite"
+    ],
+    "body": "Beryl typically forms elongated hexagonal prismatic crystals.",
+    "citation": {
+      "label": "Wikipedia — Crystal habit",
+      "url": "https://en.wikipedia.org/wiki/Crystal_habit"
+    },
+    "index": 1
+  },
+  "sem2_geology_2025_101403_q1_s6": {
+    "text": "The water which is in a state of downward movement under gravity is",
+    "options": [
+      "Groundwater",
+      "Vadose water",
+      "Connate water",
+      "Juvenile water"
+    ],
+    "body": "Vadose water is subsurface water in the unsaturated zone moving downward under gravity toward the water table.",
+    "citation": {
+      "label": "Wikipedia — Vadose zone",
+      "url": "https://en.wikipedia.org/wiki/Vadose_zone"
+    },
+    "index": 1
+  },
+  "sem2_geology_2025_101403_q1_s7": {
+    "text": "What is the process of movement downwards of vadose water called?",
+    "options": [
+      "Infiltration",
+      "Filtration",
+      "Deposition",
+      "Down-flow"
+    ],
+    "body": "Infiltration is the downward entry and movement of surface water into soil and rock (the vadose zone).",
+    "citation": {
+      "label": "Wikipedia — Infiltration (hydrology)",
+      "url": "https://en.wikipedia.org/wiki/Infiltration_(hydrology)"
+    },
+    "index": 0
+  },
+  "sem2_geology_2025_101403_q1_s8": {
+    "text": "The branch or study which deals with behaviour of rocks under applied forces is called",
+    "options": [
+      "Soil mechanics",
+      "Rock mechanics",
+      "Lithology",
+      "Geology"
+    ],
+    "body": "Rock mechanics is the engineering discipline studying the mechanical behavior of rocks and rock masses under applied forces.",
+    "citation": {
+      "label": "Wikipedia — Rock mechanics",
+      "url": "https://en.wikipedia.org/wiki/Rock_mechanics"
+    },
+    "index": 1
+  },
+  "sem2_geology_2025_101403_q1_s9": {
+    "text": "Which rock possesses very high compressive strength",
+    "options": [
+      "Igneous",
+      "Sedimentary",
+      "Metamorphic",
+      "Sedimentary and metamorphic"
+    ],
+    "body": "Dense, unweathered crystalline igneous rocks (such as granite and basalt) generally possess very high compressive strength.",
+    "citation": {
+      "label": "Wikipedia — Igneous rock",
+      "url": "https://en.wikipedia.org/wiki/Igneous_rock"
+    },
+    "index": 0
+  },
+  "sem2_geology_2025_101403_q1_s10": {
+    "text": "The rock-mineral insoluble in water is",
+    "options": [
+      "Rock salt",
+      "Gypsum",
+      "Calcite",
+      "Pyrite"
+    ],
+    "body": "Pyrite (FeS₂) is essentially insoluble in water, unlike halite (rock salt), gypsum, and calcite.",
+    "citation": {
+      "label": "Wikipedia — Pyrite",
+      "url": "https://en.wikipedia.org/wiki/Pyrite"
+    },
+    "index": 3
+  },
+  "sem2_geology_2026_101406_q1_s1": {
+    "text": "According to Darcy's law, groundwater discharge through saturated rock or soil is directly proportional to",
+    "options": [
+      "Hydraulic gradient and cross-sectional area",
+      "Sample length alone",
+      "Rock colour and mineral composition",
+      "Atmospheric pressure alone"
+    ],
+    "body": "Darcy's law states \\(Q = K i A\\), so discharge is directly proportional to hydraulic gradient \\(i\\) and cross-sectional area \\(A\\).",
+    "citation": {
+      "label": "Wikipedia — Darcy's law",
+      "url": "https://en.wikipedia.org/wiki/Darcy%27s_law"
+    },
+    "index": 0
+  },
+  "sem2_geology_2026_101406_q1_s2": {
+    "text": "A rock formation has a hydraulic conductivity of 2×10^(−4) m/s, a hydraulic gradient of 0.5 and a cross-sectional area of 4 m^(2). Calculate the groundwater discharge",
+    "options": [
+      "2×10^(−4) m^(3)/s",
+      "6×10^(−4) m^(3)/s",
+      "4×10^(−4) m^(3)/s",
+      "8×10^(−4) m^(3)/s"
+    ],
+    "body": "By Darcy's law, \\(Q = K i A = (2\\times 10^{-4})(0.5)(4) = 4\\times 10^{-4}\\text{ m}^3/\\text{s}\\).",
+    "citation": {
+      "label": "Wikipedia — Darcy's law",
+      "url": "https://en.wikipedia.org/wiki/Darcy%27s_law"
+    },
+    "index": 2
+  },
+  "sem2_geology_2026_101406_q1_s3": {
+    "text": "The difference in hydraulic head between two points is 6 m, and the distance between them is 30 m. Calculate the hydraulic gradient",
+    "options": [
+      "10",
+      "30",
+      "20",
+      "50"
+    ],
+    "body": "Ungraded due to missing decimal points in the options (`10, 30, 20, 50`). The hydraulic gradient is \\(i = \\frac{\\Delta h}{L} = \\frac{6}{30} = 0.2\\).",
+    "citation": {
+      "label": "Wikipedia — Hydraulic gradient",
+      "url": "https://en.wikipedia.org/wiki/Hydraulic_gradient"
+    }
+  },
+  "sem2_geology_2026_101406_q1_s4": {
+    "text": "A drill-core run has a total length of 1.5 m. The combined length of qualifying sound core pieces, each at least 100 mm long, is 1.2 m. Calculate the RQD",
+    "options": [
+      "60%",
+      "80%",
+      "70%",
+      "90%"
+    ],
+    "body": "\\(\\text{RQD} = \\frac{\\sum \\text{sound core pieces } \\ge 100\\text{ mm}}{\\text{total core run length}} \\times 100\\% = \\frac{1.2}{1.5} \\times 100\\% = 80\\%\\).",
+    "citation": {
+      "label": "Wikipedia — Rock mechanics",
+      "url": "https://en.wikipedia.org/wiki/Rock_mechanics"
+    },
+    "index": 1
+  },
+  "sem2_geology_2026_101406_q1_s5": {
+    "text": "Identification of crystalline mineral phases in a rock sample is commonly performed using",
+    "options": [
+      "X-ray diffraction",
+      "Slump testing",
+      "Sieve analysis",
+      "Liquid limit testing"
+    ],
+    "body": "X-ray diffraction (XRD) is the standard analytical technique for identifying crystalline mineral phases in rock samples.",
+    "citation": {
+      "label": "Wikipedia — X-ray crystallography",
+      "url": "https://en.wikipedia.org/wiki/X-ray_crystallography"
+    },
+    "index": 0
+  },
+  "sem2_geology_2026_101406_q1_s6": {
+    "text": "Which seismic waves generally arrive first at a seismic recording station?",
+    "options": [
+      "S-waves",
+      "P-waves",
+      "Surface waves",
+      "Tsunami waves"
+    ],
+    "body": "P-waves (primary/compressional waves) are the fastest seismic waves and therefore arrive first at a recording station.",
+    "citation": {
+      "label": "Wikipedia — P wave",
+      "url": "https://en.wikipedia.org/wiki/P_wave"
+    },
+    "index": 1
+  },
+  "sem2_geology_2026_101406_q1_s7": {
+    "text": "Rock Quality Designation is primarily used to assess",
+    "options": [
+      "The colour of a rock mass",
+      "The chemical composition of groundwater",
+      "The quality of a rock mass using drill-core recovery information",
+      "The age of a mineral deposit directly"
+    ],
+    "body": "Rock Quality Designation (RQD) evaluates rock mass quality and fracturing using drill-core recovery lengths.",
+    "citation": {
+      "label": "Wikipedia — Rock mechanics",
+      "url": "https://en.wikipedia.org/wiki/Rock_mechanics"
+    },
+    "index": 2
+  },
+  "sem2_geology_2026_101406_q1_s8": {
+    "text": "The angle that a geological plane makes with the horizontal, measured in the direction of maximum inclination, is called",
+    "options": [
+      "Strike",
+      "Outcrop",
+      "Dip",
+      "Fold axis"
+    ],
+    "body": "Dip is the angle between a geological plane and the horizontal plane, measured in the direction of steepest inclination.",
+    "citation": {
+      "label": "Wikipedia — Strike and dip",
+      "url": "https://en.wikipedia.org/wiki/Strike_and_dip"
+    },
+    "index": 2
+  },
+  "sem2_geology_2026_101406_q1_s9": {
+    "text": "According to Darcy's law, the discharge through a saturated soil or rock sample is directly proportional to",
+    "options": [
+      "Hydraulic gradient and cross-sectional area",
+      "Total length of the sample only",
+      "Porosity alone",
+      "Atmospheric temperature only"
+    ],
+    "body": "Darcy's law states \\(Q = K i A\\), directly proportional to hydraulic gradient and cross-sectional area.",
+    "citation": {
+      "label": "Wikipedia — Darcy's law",
+      "url": "https://en.wikipedia.org/wiki/Darcy%27s_law"
+    },
+    "index": 0
+  },
+  "sem2_geology_2026_101406_q1_s10": {
+    "text": "Which of the following techniques is commonly used to study the crystalline phases present in a rock or mineral sample?",
+    "options": [
+      "X-ray diffraction",
+      "Slump test",
+      "Sieve analysis",
+      "Liquid limit test"
+    ],
+    "body": "X-ray diffraction (XRD) is used to identify crystalline phases in rock and mineral samples.",
+    "citation": {
+      "label": "Wikipedia — X-ray crystallography",
+      "url": "https://en.wikipedia.org/wiki/X-ray_crystallography"
+    },
+    "index": 0
+  },
+  "sem3_geology_2014_64_q1_s1": {
+    "text": "Loess is the name given to",
+    "options": [
+      "heaps of sand accumulated in and around town due to wind transport",
+      "extensive deposits of silt and clay made by wind in many areas over the years",
+      "a depression in a desert where groundwater has appeared due to excessive erosion",
+      "None of the above"
+    ],
+    "body": "Loess is an extensive wind-blown (aeolian) deposit consisting predominantly of silt-sized particles (with minor clay and fine sand).",
+    "citation": {
+      "label": "Wikipedia — Loess",
+      "url": "https://en.wikipedia.org/wiki/Loess"
+    },
+    "index": 1
+  },
+  "sem3_geology_2014_64_q1_s2": {
+    "text": "A fault is essentially a fracture",
+    "options": [
+      "with or without relative displacement having taken place at its surface",
+      "along with some definite amount of relative displacement",
+      "the opening without displacement",
+      "None of the above"
+    ],
+    "body": "A fault is a fracture or zone of fractures along which measurable relative displacement of the rock blocks has occurred.",
+    "citation": {
+      "label": "Wikipedia — Fault (geology)",
+      "url": "https://en.wikipedia.org/wiki/Fault_(geology)"
+    },
+    "index": 1
+  },
+  "sem3_geology_2014_64_q1_s3": {
+    "text": "Streak of a mineral is",
+    "options": [
+      "its appearance in diffused light obtained by rotating it",
+      "its appearance in thin section as seen under a polarizing microscope",
+      "colour of the powder of a coloured mineral as obtained by rubbing it on a porcelain plate",
+      "None of the above"
+    ],
+    "body": "The streak of a mineral is the color of its finely powdered form, typically observed by rubbing it across an unglazed porcelain streak plate.",
+    "citation": {
+      "label": "Wikipedia — Streak (mineralogy)",
+      "url": "https://en.wikipedia.org/wiki/Streak_(mineralogy)"
+    },
+    "index": 2
+  },
+  "sem3_geology_2014_64_q1_s4": {
+    "text": "Felspars are formed by",
+    "options": [
+      "process of crystallization from igneous melts",
+      "condensation of vapours from volcanic emanations",
+      "evaporation and precipitation from saturated solutions over the surface of the earth",
+      "None of the above"
+    ],
+    "body": "Feldspars are the most abundant rock-forming minerals and crystallize directly from cooling igneous melts (magma).",
+    "citation": {
+      "label": "Wikipedia — Feldspar",
+      "url": "https://en.wikipedia.org/wiki/Feldspar"
+    },
+    "index": 0
+  },
+  "sem3_geology_2014_64_q1_s5": {
+    "text": "Flint is a variety of sedimentary rocks formed by",
+    "options": [
+      "mechanical processes like erosion, transport, deposition and welding",
+      "organic process like accumulation of remains of siliceous-bodied animals",
+      "chemical process of precipitation from seawater rich in amorphous silica",
+      "None of the above"
+    ],
+    "body": "Flint is a dense cryptocrystalline variety of quartz (chert) formed mainly by chemical/diagenetic precipitation of silica in sedimentary environments.",
+    "citation": {
+      "label": "Wikipedia — Flint",
+      "url": "https://en.wikipedia.org/wiki/Flint"
+    },
+    "index": 2
+  },
+  "sem3_geology_2014_64_q1_s6": {
+    "text": "Coal deposits are formed due to",
+    "options": [
+      "thermal metamorphism of organic source material",
+      "accumulation of vegetable matter in a proper sedimentary environment and its subsequent biochemical and mechanical transformation",
+      "some undefined igneous process which is yet to be understood",
+      "None of the above"
+    ],
+    "body": "Coal forms from the accumulation of plant (vegetable) matter in swampy sedimentary environments followed by biochemical peatification and burial/compaction (coalification).",
+    "citation": {
+      "label": "Wikipedia — Coal",
+      "url": "https://en.wikipedia.org/wiki/Coal"
+    },
+    "index": 1
+  },
+  "sem3_geology_2014_64_q1_s7": {
+    "text": "An aquifer is a rock formation which is",
+    "options": [
+      "porous and not necessarily permeable",
+      "highly porous and impermeable",
+      "porous and essentially permeable",
+      "None of the above"
+    ],
+    "body": "An aquifer is a saturated geological formation that is both porous and sufficiently permeable to store and transmit usable quantities of groundwater.",
+    "citation": {
+      "label": "Wikipedia — Aquifer",
+      "url": "https://en.wikipedia.org/wiki/Aquifer"
+    },
+    "index": 2
+  },
+  "sem3_geology_2014_64_q1_s8": {
+    "text": "The stratified rocks are more likely to fail, when other things being same, the dip is",
+    "options": [
+      "towards the free side of the valley or road cut",
+      "backwards, deep into the hills",
+      "parallel with the road cut",
+      "None of the above"
+    ],
+    "body": "Stratified rocks are most vulnerable to slope failure/landslides when bedding planes dip toward the free face of a valley or road cut.",
+    "citation": {
+      "label": "Wikipedia — Strike and dip",
+      "url": "https://en.wikipedia.org/wiki/Strike_and_dip"
+    },
+    "index": 0
+  },
+  "sem3_geology_2014_64_q1_s9": {
+    "text": "Rock quality designation (RQD) indicates",
+    "options": [
+      "velocity of seismic waves in rock",
+      "resistivity to electric current in rocks",
+      "percentage recovery of unbroken solid core from a borehole",
+      "None of the above"
+    ],
+    "body": "RQD measures the percentage recovery of intact, sound core pieces (≥100 mm) from a borehole run.",
+    "citation": {
+      "label": "Wikipedia — Rock mechanics",
+      "url": "https://en.wikipedia.org/wiki/Rock_mechanics"
+    },
+    "index": 2
+  },
+  "sem3_geology_2014_64_q1_s10": {
+    "text": "A geological formation, which is essentially impermeable for flow of water even though it may contain water in its pores, is called",
+    "options": [
+      "aquiclude",
+      "aquifer",
+      "aquifuge",
+      "equiflow"
+    ],
+    "body": "An aquiclude (e.g., clay) is porous and may hold water, but is essentially impermeable and does not transmit significant water.",
+    "citation": {
+      "label": "Wikipedia — Aquiclude",
+      "url": "https://en.wikipedia.org/wiki/Aquiclude"
+    },
+    "index": 0
+  },
+  "sem3_geology_2015_63_q1_s1": {
+    "text": "The ozone layer is located in",
+    "options": [
+      "the troposphere",
+      "the stratosphere",
+      "the ionosphere",
+      "the exosphere"
+    ],
+    "body": "The ozone layer is concentrated primarily in the lower portion of the stratosphere (about 15–35 km altitude).",
+    "citation": {
+      "label": "Wikipedia — Ozone layer",
+      "url": "https://en.wikipedia.org/wiki/Ozone_layer"
+    },
+    "index": 1
+  },
+  "sem3_geology_2015_63_q1_s2": {
+    "text": "The base level of river erosion means",
+    "options": [
+      "the lowest level of a river valley in a given region",
+      "the lowest level upto which a stream can theoretically cut down its channel",
+      "the capacity of a river to erode its base",
+      "None of the above"
+    ],
+    "body": "Base level is the lowest elevation to which a river or stream can theoretically erode its channel (ultimate base level is sea level).",
+    "citation": {
+      "label": "Wikipedia — Base level",
+      "url": "https://en.wikipedia.org/wiki/Base_level"
+    },
+    "index": 1
+  },
+  "sem3_geology_2015_63_q1_s3": {
+    "text": "Tectonic valleys are",
+    "options": [
+      "caused by river erosion",
+      "glacial deposition",
+      "subsidence of a central block along parallel faults or due to synclinal folding",
+      "None of the above"
+    ],
+    "body": "Tectonic valleys (e.g., rift valleys/grabens or synclinal valleys) form by subsidence along parallel faults or down-warping/folding.",
+    "citation": {
+      "label": "Wikipedia — Graben",
+      "url": "https://en.wikipedia.org/wiki/Graben"
+    },
+    "index": 2
+  },
+  "sem3_geology_2015_63_q1_s4": {
+    "text": "An interfacial angle is",
+    "options": [
+      "an external angle between a given face and the extension of the adjoining face",
+      "an internal angle between two adjoining faces",
+      "an angle between any twin faces on the same side of a crystal",
+      "None of the above"
+    ],
+    "body": "In crystallography, the interfacial angle is the external angle between the normals to two adjoining crystal faces (equivalently, between one face and the extension of the adjoining face).",
+    "citation": {
+      "label": "Wikipedia — Crystal habit",
+      "url": "https://en.wikipedia.org/wiki/Crystal_habit"
+    },
+    "index": 0
+  },
+  "sem3_geology_2015_63_q1_s5": {
+    "text": "Plutonic rocks are always formed from the cooling of",
+    "options": [
+      "the lava under water",
+      "magma just below the surface of the earth",
+      "lava over the surface of the earth",
+      "magma at great depths below the surface of the earth"
+    ],
+    "body": "Plutonic (intrusive) igneous rocks crystallize slowly from magma at great depths beneath the Earth's surface.",
+    "citation": {
+      "label": "Wikipedia — Pluton",
+      "url": "https://en.wikipedia.org/wiki/Pluton"
+    },
+    "index": 3
+  },
+  "sem3_geology_2015_63_q1_s6": {
+    "text": "Stress minerals are characterised with",
+    "options": [
+      "flaky, platy and elongated shapes",
+      "angular, regular and polyhedral outlines",
+      "perfectly rounded and granular minerals",
+      "None of the above"
+    ],
+    "body": "Stress minerals formed under directed metamorphic pressure typically exhibit flaky, platy, fibrous, or elongated habits (e.g., mica, kyanite, chlorite).",
+    "citation": {
+      "label": "Wikipedia — Metamorphic rock",
+      "url": "https://en.wikipedia.org/wiki/Metamorphic_rock"
+    },
+    "index": 0
+  },
+  "sem3_geology_2015_63_q1_s7": {
+    "text": "The capacity of a stone to withstand scratching or indenting action is defined as its",
+    "options": [
+      "strength",
+      "durability",
+      "hardness",
+      "None of the above"
+    ],
+    "body": "Hardness is the resistance of a mineral or stone to scratching, abrasion, or indentation.",
+    "citation": {
+      "label": "Wikipedia — Hardness",
+      "url": "https://en.wikipedia.org/wiki/Hardness"
+    },
+    "index": 2
+  },
+  "sem3_geology_2015_63_q1_s8": {
+    "text": "S-wave do not pass through",
+    "options": [
+      "sedimentary rocks",
+      "ore bodies",
+      "liquids",
+      "solidified igneous masses"
+    ],
+    "body": "S-waves (shear/transverse waves) cannot propagate through liquids because fluids cannot sustain static shear stress.",
+    "citation": {
+      "label": "Wikipedia — S wave",
+      "url": "https://en.wikipedia.org/wiki/S_wave"
+    },
+    "index": 2
+  },
+  "sem3_geology_2015_63_q1_s9": {
+    "text": "Transported soils are those",
+    "options": [
+      "which are brought from another place by man after digging and transporting them by artificial methods",
+      "which are covered by vegetable and other materials brought by river during floods",
+      "which are themselves brought by wind, water and ice from far-off places and are deposited at a place of accumulation",
+      "None of the above"
+    ],
+    "body": "Transported soils are carried away from their parent rock by natural agents such as wind, water, or glaciers and deposited elsewhere.",
+    "citation": {
+      "label": "Wikipedia — Soil",
+      "url": "https://en.wikipedia.org/wiki/Soil"
+    },
+    "index": 2
+  },
+  "sem3_geology_2015_63_q1_s10": {
+    "text": "Richter scale measures",
+    "options": [
+      "radio activity",
+      "temperature",
+      "pressure",
+      "intensity of earthquake"
+    ],
+    "body": "Among the printed choices, the intended answer is earthquake strength (\"intensity of earthquake\"); strictly, the Richter scale measures earthquake *magnitude* (energy release), while the Mercalli scale measures *intensity*.",
+    "citation": {
+      "label": "Wikipedia — Richter scale",
+      "url": "https://en.wikipedia.org/wiki/Richter_scale"
+    },
+    "index": 3
+  },
+  "sem3_geology_2018_60_q1_s1": {
+    "text": "S-wave does not pass through",
+    "options": [
+      "sedimentary rocks",
+      "ore bodies",
+      "liquids",
+      "solidified igneous masses"
+    ],
+    "body": "S-waves are shear waves and cannot pass through liquids (which have zero shear modulus).",
+    "citation": {
+      "label": "Wikipedia — S wave",
+      "url": "https://en.wikipedia.org/wiki/S_wave"
+    },
+    "index": 2
+  },
+  "sem3_geology_2018_60_q1_s2": {
+    "text": "The record of propagation of seismic waves as recorded at the specific purpose station is called",
+    "options": [
+      "seismograph",
+      "seismogram",
+      "S-P travel-time curve",
+      "None of the above"
+    ],
+    "body": "A seismogram is the graphical record of ground motion produced by a seismograph.",
+    "citation": {
+      "label": "Wikipedia — Seismogram",
+      "url": "https://en.wikipedia.org/wiki/Seismogram"
+    },
+    "index": 1
+  },
+  "sem3_geology_2018_60_q1_s3": {
+    "text": "An aquifer is a rock formation which is",
+    "options": [
+      "porous and not necessarily permeable",
+      "porous and essentially permeable",
+      "highly porous and impermeable",
+      "None of the above"
+    ],
+    "body": "An aquifer is both porous and permeable, capable of yielding groundwater in usable quantities.",
+    "citation": {
+      "label": "Wikipedia — Aquifer",
+      "url": "https://en.wikipedia.org/wiki/Aquifer"
+    },
+    "index": 1
+  },
+  "sem3_geology_2018_60_q1_s4": {
+    "text": "Kankar is a variety of",
+    "options": [
+      "sandstone",
+      "limestone",
+      "shale",
+      "coal"
+    ],
+    "body": "Kankar is an impure nodular variety of calcium carbonate / limestone commonly found in the Indo-Gangetic plains.",
+    "citation": {
+      "label": "Wikipedia — Kankar",
+      "url": "https://en.wikipedia.org/wiki/Kankar"
+    },
+    "index": 1
+  },
+  "sem3_geology_2018_60_q1_s5": {
+    "text": "Rocks are __________ so far as their elastic constants are considered.",
+    "options": [
+      "isotropic",
+      "anisotropic",
+      "partly isotropic",
+      "None of the above"
+    ],
+    "body": "Due to bedding, foliation, joints, and preferred mineral orientation, most natural rocks are anisotropic with respect to elastic constants.",
+    "citation": {
+      "label": "Wikipedia — Anisotropy",
+      "url": "https://en.wikipedia.org/wiki/Anisotropy"
+    },
+    "index": 1
+  },
+  "sem3_geology_2018_60_q1_s6": {
+    "text": "The capacity of a stone to withstand scratching action is defined as",
+    "options": [
+      "strength",
+      "hardness",
+      "durability",
+      "None of the above"
+    ],
+    "body": "Hardness is defined as resistance to scratching or indentation.",
+    "citation": {
+      "label": "Wikipedia — Hardness",
+      "url": "https://en.wikipedia.org/wiki/Hardness"
+    },
+    "index": 1
+  },
+  "sem3_geology_2018_60_q1_s7": {
+    "text": "In a natural soil profile, the rock zone will be",
+    "options": [
+      "at the surface",
+      "somewhere in middle",
+      "at the base",
+      "absent"
+    ],
+    "body": "In a natural soil profile, unweathered bedrock (R horizon) lies at the base beneath the topsoil and subsoil horizons.",
+    "citation": {
+      "label": "Wikipedia — Soil horizon",
+      "url": "https://en.wikipedia.org/wiki/Soil_horizon"
+    },
+    "index": 2
+  },
+  "sem3_geology_2018_60_q1_s8": {
+    "text": "Loss angles test is used for",
+    "options": [
+      "toughness test",
+      "abrasion test",
+      "attrition test",
+      "density test"
+    ],
+    "body": "The Los Angeles test is a standard laboratory abrasion test used to measure the wear/abrasion resistance of aggregates.",
+    "citation": {
+      "label": "Wikipedia — Los Angeles abrasion test",
+      "url": "https://en.wikipedia.org/wiki/Los_Angeles_abrasion_test"
+    },
+    "index": 1
+  },
+  "sem3_geology_2018_60_q1_s9": {
+    "text": "A good quality stone must absorb water less than",
+    "options": [
+      "2-5%",
+      "5%",
+      "10%",
+      "20%"
+    ],
+    "body": "A good quality building stone should absorb less than 5% of its dry weight in water.",
+    "citation": {
+      "label": "Wikipedia — Building stone",
+      "url": "https://en.wikipedia.org/wiki/Building_stone"
+    },
+    "index": 1
+  },
+  "sem3_geology_2018_60_q1_s10": {
+    "text": "Stone generally used for railway ballast is",
+    "options": [
+      "sandstone",
+      "limestone",
+      "marble",
+      "basalt or trap basalt"
+    ],
+    "body": "Hard, tough, angular igneous rocks such as basalt or trap basalt (and granite) are preferred for railway ballast.",
+    "citation": {
+      "label": "Wikipedia — Track ballast",
+      "url": "https://en.wikipedia.org/wiki/Track_ballast"
+    },
+    "index": 3
   }
 }

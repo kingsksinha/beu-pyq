@@ -11,13 +11,13 @@ Run `npm test` (or `node scripts/audit_answers.mjs`) to reproduce:
 | Examination papers | 508 | 508 | 0 |
 | Subjects | 125 | 125 | 0 |
 | Total subquestions | 12,738 | 12,738 | 0 |
-| Total `src/data/solutions.json` entries | **2,289** | 2,214 | +75 |
-| Referenced MCQ answers | **1,576** | 1,510 | +66 |
+| Total `src/data/solutions.json` entries | **2,439** | 2,289 | +150 |
+| Referenced MCQ answers | **1,722** | 1,576 | +146 |
 | Referenced written answers | **585** | 585 | 0 |
-| Referenced but ungraded MCQs | **128** | 119 | +9 |
+| Referenced but ungraded MCQs | **132** | 128 | +4 |
 | Unverified study notes | **0** | 0 | 0 |
 | Missing question statements | 110 | 110 | 0 |
-| Missing solutions | **10,339** | 10,414 | -75 |
+| Missing solutions | **10,189** | 10,339 | -150 |
 
 Note: Solutions are academically referenced study solutions, not official BEU answer keys.
 
@@ -130,9 +130,15 @@ Downloaded and visually read 7 original PDFs from `Beuconnect/beu-pyq-pdfs` (`10
 - **Formal Languages & Automata Theory (`formal`)**: Completed all **68/68** remaining MCQs (**65 graded**, **3 ungraded**: `2019_58_q1_s3` two equivalent regex pairs, `2019_58_q1_s7` contradictory recursive/RE typo, `2021_56_q1_s1` malformed option array).
 - All 37 Wikipedia citation URLs verified HTTP 200 before writing.
 
-### Batch 22 (current) — 75 Engineering Mathematics-3 MCQs
+### Batch 22 (`d4898aa`) — 75 Engineering Mathematics-3 MCQs
 - **Engineering Mathematics-3 (`math3`)**: Completed all **75/75** remaining MCQs (**66 graded**, **9 ungraded** due to printed typos, missing decimals, all-four-true dispersion options, missing degree `3`, missing curl value, missing separable ODE solution, corrupted Legendre symbols, open-vs-closed bracket).
 - All 46 Wikipedia citation URLs verified HTTP 200 before writing.
+
+### Batch 23 & 24 (current) — 150 Fluid Mechanics & Engineering Geology MCQs (**Crossed 2,400+ Total Solutions!**)
+- **Fluid Mechanics (`fluid`)**: Completed all **80/80** remaining MCQs (**77 graded**, **3 ungraded**: `2015_53_q1_s9` lift depends on shape/size/density, `2017_51_q1_s7` Fanning `16/Re` vs Darcy `64/Re` convention, `2022_49_q1_s6` `kN` vs `N` unit error).
+- **Engineering Geology (`geology`)**: Completed all **70/70** remaining MCQs (**69 graded**, **1 ungraded**: `2026_101406_q1_s3` missing decimal point in hydraulic gradient options).
+- Verified all numericals in Node (`6 units`, `7.2 g/cm³`, `0.0252 N·s/m²`, `80%`, `0.2`).
+- All 96 Wikipedia citation URLs verified HTTP 200 before writing.
 
 ## Unresolved Diagram & Stem Issues
 - **Missing `100212` (BEE 2026) diagrams**: `Q2(a)` partial (supply voltage missing), `Q4(a)` missing, `Q5(b)` missing, `Q7(b)` missing. No alternate source found online; no values fabricated.
@@ -140,7 +146,7 @@ Downloaded and visually read 7 original PDFs from `Beuconnect/beu-pyq-pdfs` (`10
 - **Missing question statements**: **110** empty-text rows, mostly `q9_s1` / `q8_s1` short-note extractor artifacts.
 
 ## Recommended Next Steps
-1. **Phase 3 (Core Engineering MCQs)**: `fluid` (80), `geology` (70), `hydraulic` (70), `hydro` (70), `em` (60).
+1. **Phase 3 (Core Engineering MCQs)**: `hydraulic` (70), `hydro` (70), `em` (60), `geotech1` (60), `structure` (60).
 2. **Phase 2**: Audit remaining BEU Connect PDFs for truncated options & recover the **110 empty `q9_s1`/`q8_s1` short-note stems**.
 2. Audit/clean/restore the 110 empty `q9_s1`/`q8_s1` short-note stems.
 3. Continue recovering or annotating the 305 missing legacy diagram files under `public/img/beu/diagram/`.
