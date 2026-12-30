@@ -140,10 +140,13 @@ const PracticeMode: React.FC<{ id?: string }> = ({ id }) => {
 
   const handleOptionSelect = (optIndex: number) => {
     if (!currentItem) return;
-    setUserAnswers(prev => ({
-      ...prev,
-      [currentItem.id]: optIndex
-    }));
+    setUserAnswers(prev => {
+      if (prev[currentItem.id] !== undefined) return prev;
+      return {
+        ...prev,
+        [currentItem.id]: optIndex
+      };
+    });
   };
 
   const handleToggleDescriptive = () => {
@@ -525,8 +528,9 @@ const PracticeMode: React.FC<{ id?: string }> = ({ id }) => {
                     <button
                       key={optIdx}
                       type="button"
+                      disabled={hasAnswered}
                       onClick={() => handleOptionSelect(optIdx)}
-                      className={`w-full text-left flex items-start gap-3 p-3.5 rounded-xl border text-sm transition ${optionStyle}`}
+                      className={`w-full text-left flex items-start gap-3 p-3.5 rounded-xl border text-sm transition ${hasAnswered ? 'cursor-default' : 'cursor-pointer'} ${optionStyle}`}
                     >
                       <span className={`w-6 h-6 rounded-lg flex items-center justify-center font-mono text-xs font-semibold shrink-0 ${
                         hasAnswered && key !== null && isOptionKey
