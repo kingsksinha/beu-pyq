@@ -11,19 +11,25 @@ Run `npm test` (or `node scripts/audit_answers.mjs`) to reproduce:
 | Examination papers | 508 | 508 | 0 |
 | Subjects | 125 | 125 | 0 |
 | Total subquestions | 12,738 | 12,738 | 0 |
-| Total `src/data/solutions.json` entries | **6,243** | 6,124 | +119 |
+| Total `src/data/solutions.json` entries | **6,348** | 6,243 | +105 |
 | Referenced MCQ answers | **3,731** | 3,731 | 0 |
-| Referenced written answers | **2,305** | 2,186 | +119 |
+| Referenced written answers | **2,410** | 2,305 | +105 |
 | Referenced but ungraded MCQs | **207** | 207 | 0 |
 | Unverified study notes | **0** | 0 | 0 |
 | Missing question statements | 110 | 110 | 0 |
-| Missing solutions | **6,385** | 6,504 | -119 |
+| Missing solutions | **6,280** | 6,385 | -105 |
 
 Note: Solutions are academically referenced study solutions, not official BEU answer keys.
 
 ## Completed Batches
 
-### Written Batches 124–126 (current) — 119 Discrete Mathematics (`sem2_discrete`, 2015–2025) Solutions (100% of `sem2_discrete`!)
+### Written Batches 127–129 (current) — 105 Computer Organization & Architecture (`sem2_coa`, 2017–2026) Solutions (100% of `sem2_coa`!)
+- **Batch 127** (+34): **`sem2_coa_2026_105401`** (18/18) & **`sem2_coa_2025_105401`** (16/16). Functional blocks, RTL execution, signed representations, Booth `(+5)×(-3) = 11110001 (-15)`, restoring division `1101÷0011 = 0100 R 0001`, RCA vs CLA, hardwired vs microprogrammed CU, I/O modes & DMA, privileged ops, pipelining/hazards, cache coherency (MESI), direct-mapped cache addr `37` (`Line 1, Word Offset 1, Tag 1`), addressing modes, IEEE 754, x86, SRAM vs DRAM, USB, superscalar, and memory interleaving.
+- **Batch 128** (+38): **`sem2_coa_2024_46`** (12/12), **`sem2_coa_2023_47`** (14/14), **`sem2_coa_2022_48`** (12/12). Pipeline speedup (`4.76`), 4-way set-associative cache (`TAG 20, SET 7, Offset 5`), direct-mapped cache final state (`L0:24..L7:63`), Booth `20×(-19) = 111010000100 (-380)`, stage-delay throughput (`+33.33%`), 10's complement `72530-13250 = 59280`, x86 DAA, MIPS/speedup (`625 / 2000 MIPS, 3.20×`), RISC register windows, 20-bit control word, and Amdahl effective MIPS derivation.
+- **Batch 129** (+33): **`sem2_coa_2019_49`** (16/16) & **`sem2_coa_2017_50`** (17/17). CPU perf equation, paging/TLB, daisy-chaining vs polling vs independent arbitration, autoincrement/autodecrement, 32 × 16:1 MUX bus (4 select lines), IEEE 754 `+46.25 = 0x42390000`, SIMD array processors, DMA cycle-stealing slowdown (`0.12%`), von Neumann bottleneck, page faults, and ROM expansion (flagged omitted chip size cleanly).
+- **MILESTONE:** **100% completion of `sem2_coa`** (`0` remaining across all 7 papers) — **4th core Year-2 subject done (`sem2_cn`, `sem2_de`, `sem2_discrete`, `sem2_coa`)!** **6,348 total solutions (2,410 written answers)!**
+
+### Written Batches 124–126 (`cb9c019`) — 119 Discrete Mathematics (`sem2_discrete`, 2015–2025) Solutions (100% of `sem2_discrete`!)
 - **Batch 124** (+34): **`sem2_discrete_2025_105304`** (18/18) & **`sem2_discrete_2024_77`** (16/16). Induction telescoping sum, recurrence (`-(5/3)2^n + (3/2)3^n + (1/6)5^n`, verified!), lattice LUB/GLB, Lagrange's theorem & `A4` counterexample, abelian group `(R*, ab/2)`, max edges `(n-k)(n-k+1)/2`, Euler graph iff, dual poset, `(gof)^-1`, quantifiers, relation inverse/complement, Euclidean GCD (`30, 2`), non-planarity of `K5`, and `(xy)^2 = x^2y^2` commutativity (unital). Flagged non-tautology typo on `2025_105304 q6_s2` with exact counterexample `(T,F,F)`.
 - **Batch 125** (+46): **`sem2_discrete_2023_78`** (11/11), **`sem2_discrete_2022_79`** (19/19), **`sem2_discrete_2019_80`** (16/16). Cantor diagonal argument, division algorithm, sum of cubes, pie-throwing induction, Bernoulli inequality, baseball & Erdős–Szekeres Pigeonhole proofs, minimax pseudocode, spanning-tree basis exchange, PDNF/PCNF (`Σm(0,7)` / `ΠM(1..6)`), 7 Boolean relation matrices (all verified in Node!), Hasse diagram of `P({a,b,c})`, order-3 cyclic groups, subgroup test, `Z[√2]` integral domain, and tree `n-1` edges. Flagged `2^n` typo (true count `n^2`) on `2019_80 q3_s2`!
 - **Batch 126** (+39): **`sem2_discrete_2018_81`** (14/14), **`sem2_discrete_2016_82`** (15/15), **`sem2_discrete_2015_83`** (10/10). Function commutativity, concentric-circle equivalence classes, logical equivalence tautology, non-standard ring `(Z, ∘, *)`, cyclic groups mod 5 & 7, relation compositions (verified in Node!), inclusion–exclusion (`34` no-fault cars, `106` none / `60` CS-only), Whitney inequality, radical ideal `√I` (flagged commutative ring & `rn→r^n`), Boolean ring `P(X)`, binary tree `n0 = n2 + 1`, and odd-degree connectivity. Missing graph figures flagged honestly.

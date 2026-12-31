@@ -77256,5 +77256,845 @@
       "label": "Wikipedia · Graph theory",
       "url": "https://en.wikipedia.org/wiki/Graph_theory"
     }
+  },
+  "sem2_coa_2026_105401_q2_s1": {
+    "text": "Explain the major functional blocks of a computer, including the CPU, memory, input-output subsystems and control unit, with a suitable block diagram.",
+    "body": "**Major Functional Blocks of a Digital Computer (von Neumann Model):**\n1. **Input Subsystem:** Accepts external data/instructions (keyboard, mouse, sensors, NIC) and converts them into binary.\n2. **CPU (Central Processing Unit):**\n   - **ALU (Arithmetic Logic Unit):** Executes arithmetic ($+, -, \\times, \\div$) and logic (AND, OR, XOR, shifts).\n   - **Registers:** Ultra-fast internal storage (**PC, IR, MAR, MBR/MDR, ACC, GPRs**).\n   - **Control Unit (CU):** Fetches, decodes, and generates timed control signals coordinating all units.\n3. **Memory Subsystem:** Stores instructions and data (**primary RAM/ROM + cache** and **secondary SSD/HDD**).\n4. **Output Subsystem:** Converts binary results into human-readable/physical form (display, printer, actuators).\nAll blocks communicate over **Data, Address, and Control buses**.",
+    "citation": {
+      "label": "Wikipedia · Von Neumann architecture",
+      "url": "https://en.wikipedia.org/wiki/Von_Neumann_architecture"
+    }
+  },
+  "sem2_coa_2026_105401_q2_s2": {
+    "text": "Apply Register Transfer Language to demonstrate the execution of a simple CPU instruction using suitable registers and an example.",
+    "body": "**Register Transfer Language (RTL)** concisely specifies micro-operations inside a CPU.\n**Example — Executing ADD R1, X (add memory word at address X to register R1):**\n- **Fetch phase:**\n  - $T_0:\\; \\text{MAR} \\leftarrow \\text{PC}$\n  - $T_1:\\; \\text{MBR} \\leftarrow M[\\text{MAR}],\\quad \\text{PC} \\leftarrow \\text{PC} + 1$\n  - $T_2:\\; \\text{IR} \\leftarrow \\text{MBR}$\n- **Decode & Execute phase:**\n  - $T_3:\\; \\text{MAR} \\leftarrow \\text{IR}(\\text{addr})$ *(address X)*\n  - $T_4:\\; \\text{MBR} \\leftarrow M[\\text{MAR}]$\n  - $T_5:\\; R_1 \\leftarrow R_1 + \\text{MBR}$",
+    "citation": {
+      "label": "Wikipedia · Register transfer language",
+      "url": "https://en.wikipedia.org/wiki/Register_transfer_language"
+    }
+  },
+  "sem2_coa_2026_105401_q3_s1": {
+    "text": "Explain the different methods used for signed integer representation in digital computers (Signed-Magnitude, 1's Complement, and 2's Complement) with suitable examples. Highlight their respective numerical ranges and compare how they handle the representation of zero.",
+    "body": "For an **$n$-bit** signed integer representation:\n| Representation | Zero Representation | Numerical Range | Example (**$-5$**, 4-bit) |\n|---|---|---|---|\n| **Sign–Magnitude** | **Two zeros** (+0: 0000, -0: 1000) | $-(2^{n-1}-1)$ to $+(2^{n-1}-1)$ | **1101** |\n| **1's Complement** | **Two zeros** (+0: 0000, -0: 1111) | $-(2^{n-1}-1)$ to $+(2^{n-1}-1)$ | **1010** |\n| **2's Complement** | **Unique single zero** (0000) | $-2^{n-1}$ to $+(2^{n-1}-1)$ | **1011** |\n\n**Why 2's Complement Dominates:** Unique zero eliminates redundant comparisons, addition/subtraction share the exact same adder hardware with no end-around carry, and it gives one extra negative value.",
+    "citation": {
+      "label": "Wikipedia · Signed number representations",
+      "url": "https://en.wikipedia.org/wiki/Signed_number_representations"
+    }
+  },
+  "sem2_coa_2026_105401_q3_s2": {
+    "text": "Apply Booth's multiplication algorithm to multiply the signed binary numbers (+5) and (−3). Show the intermediate steps and obtain the final product in binary.",
+    "body": "**Booth's Algorithm: $(+5) \\times (-3)$ in 4-bit signed 2's complement**\n- Multiplicand $M = +5 = \\mathbf{0101}$, $-M = \\mathbf{1011}$\n- Multiplier $Q = -3 = \\mathbf{1101}$, Accumulator $A = \\mathbf{0000}$, $Q_{-1} = \\mathbf{0}$\n\n| Step | Action ($Q_0 Q_{-1}$) | $A$ | $Q$ | $Q_{-1}$ |\n|---|---|---|---|---|\n| Init | — | 0000 | 1101 | 0 |\n| 1 | $10 \\implies A \\leftarrow A - M$, then ASR | 1101 | 1110 | 1 |\n| 2 | $01 \\implies A \\leftarrow A + M$, then ASR | 0001 | 0111 | 0 |\n| 3 | $10 \\implies A \\leftarrow A - M$, then ASR | 1110 | 0011 | 1 |\n| 4 | $11 \\implies$ No-op, then ASR | **1111** | **0001** | 1 |\n\n**Final Product $(A\\,Q)$:** **11110001** *(verified signed decimal = **$-15$**!)*",
+    "citation": {
+      "label": "Wikipedia · Booth's multiplication algorithm",
+      "url": "https://en.wikipedia.org/wiki/Booth%27s_multiplication_algorithm"
+    }
+  },
+  "sem2_coa_2026_105401_q4_s1": {
+    "text": "Apply the restoring division algorithm to divide (1101)_(2) by (0011)_(2). Show the intermediate steps and determine the quotient and remainder.",
+    "body": "**Restoring Division: $(1101)_2 \\div (0011)_2$ ($13 \\div 3$)**\n- Dividend $Q = \\mathbf{1101}$, Divisor $M = \\mathbf{0011}$, $A = \\mathbf{0000}$, Count $= 4$.\n\n| Step | Shift Left $(A, Q)$ | $A - M$ Result | Action | $A$ | $Q$ |\n|---|---|---|---|---|---|\n| 1 | 0001, 1010 | $< 0$ | Restore, $Q_0=0$ | 0001 | 1010 |\n| 2 | 0011, 0100 | $0000 \\ge 0$ | Keep, $Q_0=1$ | 0000 | 0101 |\n| 3 | 0000, 1010 | $< 0$ | Restore, $Q_0=0$ | 0000 | 1010 |\n| 4 | 0001, 0100 | $< 0$ | Restore, $Q_0=0$ | **0001** | **0100** |\n\n**Final Result** *(verified in Node)*:\n- **Quotient ($Q$):** **$(0100)_2 = 4$**\n- **Remainder ($A$):** **$(0001)_2 = 1$** *(Check: $4 \\times 3 + 1 = 13$.)*",
+    "citation": {
+      "label": "Wikipedia · Division algorithm",
+      "url": "https://en.wikipedia.org/wiki/Division_algorithm"
+    }
+  },
+  "sem2_coa_2026_105401_q4_s2": {
+    "text": "Compare ripple carry adders and carry look-ahead adders in terms of their working principles, carry propagation and speed.",
+    "body": "| Criterion | Ripple-Carry Adder (RCA) | Carry Look-Ahead Adder (CLA) |\n|---|---|---|\n| **Working Principle** | Full adders chained serially; $C_{i+1}$ waits for $C_i$ | Computes carries **in parallel** using generate ($G_i = A_i B_i$) and propagate ($P_i = A_i \\oplus B_i$) |\n| **Carry Propagation Delay** | **$O(n)$** (linear with bit width) | **$O(\\log n)$** (constant for small blocks like 4-bit) |\n| **Hardware Cost** | Simple, minimal gates | More complex, larger gate fan-in/area |\n| **Speed** | Slower for wide operands (32/64-bit) | **Much faster** (standard inside modern ALUs) |",
+    "citation": {
+      "label": "Wikipedia · Carry-lookahead adder",
+      "url": "https://en.wikipedia.org/wiki/Carry-lookahead_adder"
+    }
+  },
+  "sem2_coa_2026_105401_q5_s1": {
+    "text": "Explain the differences between hardwired and microprogrammed control unit design, with suitable examples",
+    "body": "| Feature | Hardwired Control Unit | Microprogrammed Control Unit |\n|---|---|---|\n| **Implementation** | Fixed combinational **logic gates, decoders, FSM** | **Control memory (ROM/RAM)** storing **microinstructions** |\n| **Speed** | **Faster** | Slower (control-store fetch overhead) |\n| **Flexibility / Updates** | Rigid — requires hardware redesign | **Highly flexible** — update microcode firmware |\n| **Complexity** | Hard for large ISAs | Scales cleanly to complex ISAs |\n| **Examples** | **RISC** CPUs (ARM, MIPS, RISC-V) | **CISC** CPUs (x86 microcode patches, IBM zSeries) |",
+    "citation": {
+      "label": "Wikipedia · Control unit",
+      "url": "https://en.wikipedia.org/wiki/Control_unit"
+    }
+  },
+  "sem2_coa_2026_105401_q5_s2": {
+    "text": "Apply the concepts of a simple hypothetical CPU to demonstrate the execution of an instruction using suitable registers, control signals and Register Transfer Language notation.",
+    "body": "**Hypothetical CPU Execution of LOAD R1, [ADDR]:**\n- $T_0$: **MAR ← PC** (*Control: PCout, MARin*)\n- $T_1$: **MBR ← M[MAR]; PC ← PC + 1** (*Control: Read, MBRin, IncPC*)\n- $T_2$: **IR ← MBR** (*Control: MBRout, IRin*)\n- $T_3$: **MAR ← IR(addr)** (*Control: IRaddrout, MARin*)\n- $T_4$: **MBR ← M[MAR]** (*Control: Read, MBRin*)\n- $T_5$: **R1 ← MBR** (*Control: MBRout, R1in*)",
+    "citation": {
+      "label": "Wikipedia · Instruction cycle",
+      "url": "https://en.wikipedia.org/wiki/Instruction_cycle"
+    }
+  },
+  "sem2_coa_2026_105401_q6_s1": {
+    "text": "Compare Program-Controlled I/O, Interrupt-Driven I/O and Direct Memory Access in terms of CPU utilization and transfer mechanisms.",
+    "body": "| Feature | Program-Controlled (Polling) I/O | Interrupt-Driven I/O | Direct Memory Access (DMA) |\n|---|---|---|---|\n| **Transfer Mechanism** | CPU repeatedly polls status flag & copies words | Device sends **interrupt** when ready; CPU runs ISR | **DMA controller** transfers blocks **directly I/O ↔ RAM** |\n| **CPU Utilization** | **Very poor** (busy-waiting) | Better (CPU works until IRQ arrives) | **Highest** (CPU only sets up & handles completion IRQ) |\n| **Best For** | Simple slow embedded devices | Keyboards, mice, low-rate sensors | High-speed disks, SSDs, NICs, GPUs |",
+    "citation": {
+      "label": "Wikipedia · Direct memory access",
+      "url": "https://en.wikipedia.org/wiki/Direct_memory_access"
+    }
+  },
+  "sem2_coa_2026_105401_q6_s2": {
+    "text": "Analyse the differences between privileged and non-privileged instructions and explain their role in protecting system resources.",
+    "body": "- **Privileged Instructions** (executed **only in Kernel/Supervisor mode**): Directly modify hardware/protection state (I/O control, interrupt disable, page-table base CR3, HLT). Attempting one in User mode triggers a **trap/protection fault**.\n- **Non-Privileged Instructions** (allowed in **User mode**): Normal arithmetic, logic, branches, register moves, memory loads/stores within the process's virtual address space.\n**Role in Protection:** Enforces **OS isolation**, prevents buggy or malicious user programs from crashing the kernel, reading other processes' memory, or hijacking hardware.",
+    "citation": {
+      "label": "Wikipedia · Interrupt",
+      "url": "https://en.wikipedia.org/wiki/Interrupt"
+    }
+  },
+  "sem2_coa_2026_105401_q7_s1": {
+    "text": "Explain the basic concept of instruction pipelining and describe how it improves processor performance.",
+    "body": "**Instruction Pipelining** divides instruction execution into overlapped assembly-line stages (classic 5-stage RISC: **IF → ID → EX → MEM → WB**). Instead of waiting for one instruction to finish completely before starting the next, a new instruction enters the pipeline **every clock cycle**.\n- **Performance Gain:** Ideal throughput approaches **1 instruction per cycle (CPI ≈ 1)**, giving ideal speedup $S = \\dfrac{k\\cdot n}{k + n - 1} \\xrightarrow{n\\to\\infty} k$ (where $k$ = number of stages).",
+    "citation": {
+      "label": "Wikipedia · Instruction pipelining",
+      "url": "https://en.wikipedia.org/wiki/Instruction_pipelining"
+    }
+  },
+  "sem2_coa_2026_105401_q7_s2": {
+    "text": "Analyze the role of parallel processors in improving system performance and explain the challenges associated with concurrent memory access and cache coherency.",
+    "body": "**Parallel Processors** (multicore CPUs, SMP, GPUs) boost throughput by executing multiple threads/instructions simultaneously when single-core clock scaling hits power/thermal limits.\n**Key Challenges:**\n- **Concurrent Memory Access:** Race conditions and memory-bus contention require atomic ops, locks, barriers, and relaxed consistency models.\n- **Cache Coherency:** When Core A updates a cached copy of address **X**, Core B's private cache may hold a **stale copy**. Solved using **snooping protocols (MESI / MOESI)** or **directory-based** coherency.",
+    "citation": {
+      "label": "Wikipedia · CPU cache",
+      "url": "https://en.wikipedia.org/wiki/CPU_cache"
+    }
+  },
+  "sem2_coa_2026_105401_q8_s1": {
+    "text": "Explain the concept of memory hierarchy and describe the characteristics of different levels of memory in terms of speed, capacity and cost.",
+    "body": "**Memory Hierarchy** leverages **temporal and spatial locality** to balance speed, capacity, and cost per bit:\n**Registers → L1/L2/L3 Cache (SRAM) → Main Memory (DRAM) → Secondary Storage (SSD/HDD) → Archival (Tape/Cloud)**.\n- Moving **up** (toward CPU): **faster access**, **smaller capacity**, **higher cost/bit**.\n- Moving **down**: **slower access**, **larger capacity**, **lower cost/bit**.",
+    "citation": {
+      "label": "Wikipedia · Memory hierarchy",
+      "url": "https://en.wikipedia.org/wiki/Memory_hierarchy"
+    }
+  },
+  "sem2_coa_2026_105401_q8_s2": {
+    "text": "Explain direct mapping in cache memory. Assume a word-addressable memory with zero-based addressing. A cache has 8 lines, and each block contains 4 words. Determine the cache line and word offset for memory address 37.",
+    "body": "In **Direct-Mapped Cache**, each main-memory block maps to **exactly one unique cache line**: $\\text{Line} = (\\text{Block Number}) \\bmod (\\text{Number of Lines})$.\n\n**Given:** Word-addressable memory, cache = **8 lines**, block size = **4 words**, address = **37** ($100101_2$).\n- **Word offset** $= 37 \\bmod 4 = \\mathbf{1}$ *(last 2 bits: 01)*\n- **Block number** $= \\lfloor 37 / 4 \\rfloor = \\mathbf{9}$\n- **Cache line** $= 9 \\bmod 8 = \\mathbf{1}$ *(middle 3 bits: 001)*\n- **Tag** $= \\lfloor 9 / 8 \\rfloor = \\mathbf{1}$ *(upper bit: 1)*\n\n**Answer:** **Cache Line = 1**, **Word Offset = 1** *(Tag = 1)*.",
+    "citation": {
+      "label": "Wikipedia · CPU cache",
+      "url": "https://en.wikipedia.org/wiki/CPU_cache"
+    }
+  },
+  "sem2_coa_2026_105401_q9_s1": {
+    "text": "Semiconductor Memories",
+    "body": "**Semiconductor Memories:** Solid-state IC storage including **volatile RAM** (**SRAM**: 6T flip-flops, fast cache; **DRAM**: 1T-1C cells, needs refresh, main RAM) and **non-volatile ROM/Flash** (**Mask ROM, PROM, EPROM, EEPROM, NAND/NOR Flash**).",
+    "citation": {
+      "label": "Wikipedia · Memory hierarchy",
+      "url": "https://en.wikipedia.org/wiki/Memory_hierarchy"
+    }
+  },
+  "sem2_coa_2026_105401_q9_s2": {
+    "text": "USB Interface",
+    "body": "**USB (Universal Serial Bus):** Plug-and-play serial I/O interface supporting **hot-swapping**, packetized differential signaling (D+/D−), tiered star topology (up to 127 devices), and power delivery (USB 2.0: 480 Mbps; USB 3.x: 5–20 Gbps; USB4: 40+ Gbps).",
+    "citation": {
+      "label": "Wikipedia · Bus (computing)",
+      "url": "https://en.wikipedia.org/wiki/Bus_(computing)"
+    }
+  },
+  "sem2_coa_2026_105401_q9_s3": {
+    "text": "Superscalar Processors",
+    "body": "**Superscalar Processors** replicate execution units (multiple ALUs/FPUs/load-store pipelines) to **fetch, decode, issue, and retire more than 1 instruction per clock cycle** (IPC > 1), exploiting instruction-level parallelism (ILP) dynamically with out-of-order scheduling.",
+    "citation": {
+      "label": "Wikipedia · Instruction pipelining",
+      "url": "https://en.wikipedia.org/wiki/Instruction_pipelining"
+    }
+  },
+  "sem2_coa_2026_105401_q9_s4": {
+    "text": "Memory Interleaving",
+    "body": "**Memory Interleaving** splits main memory into **$m$ independent banks** so consecutive addresses live in **different banks** (low-order interleaving). Multiple banks can service reads/writes **in parallel**, hiding DRAM latency and multiplying effective memory bandwidth.",
+    "citation": {
+      "label": "Wikipedia · Memory hierarchy",
+      "url": "https://en.wikipedia.org/wiki/Memory_hierarchy"
+    }
+  },
+  "sem2_coa_2025_105401_q2_s1": {
+    "text": "Explain the functional blocks of a computer with neat diagrams: CPU, Memory, and I/O subsystems.",
+    "body": "**Functional Blocks:** **Input** (data/program entry) → **CPU** (**ALU** for compute, **Registers** for fast temp storage, **Control Unit** for sequencing/signals) ↔ **Memory** (RAM/ROM + cache + storage) → **Output** (results), interconnected via **Data, Address, and Control buses**.",
+    "citation": {
+      "label": "Wikipedia · Von Neumann architecture",
+      "url": "https://en.wikipedia.org/wiki/Von_Neumann_architecture"
+    }
+  },
+  "sem2_coa_2025_105401_q2_s2": {
+    "text": "Explain addressing modes with examples. Compare at least five different addressing techniques.",
+    "body": "**Five Key Addressing Modes (with Examples):**\n1. **Immediate:** Operand encoded inside instruction (*ADD R1, #5*).\n2. **Direct (Absolute):** Instruction holds exact memory address (*LOAD R1, [2000]*).\n3. **Indirect:** Address field points to a memory word holding the real effective address (*LOAD R1, ([2000])*).\n4. **Register / Register-Indirect:** Operand in register (*ADD R1, R2*) or register holds address (*LOAD R1, [R2]*).\n5. **Indexed / Displacement:** $EA = \\text{Base/Addr} + \\text{Index Register}$ (*LOAD R1, 100(R2)* — ideal for arrays/structs).",
+    "citation": {
+      "label": "Wikipedia · Addressing mode",
+      "url": "https://en.wikipedia.org/wiki/Addressing_mode"
+    }
+  },
+  "sem2_coa_2025_105401_q3_s1": {
+    "text": "Explain all types of number representations: signed integers, fixed point, floating point, and character codes.",
+    "body": "- **Signed Integers:** Sign–magnitude, 1's complement, and **2's complement** (standard; unique zero, single adder).\n- **Fixed-Point:** Binary point locked at a fixed bit position (*e.g., Q-format in DSPs*).\n- **Floating-Point (IEEE 754):** $(-1)^s \\times 1.m \\times 2^{e - \\text{bias}}$ (single 32-bit: 1s/8e/23m; double 64-bit: 1s/11e/52m).\n- **Character Codes:** **ASCII** (7-bit, 128 chars), **UTF-8 / Unicode** (universal multilingual text).",
+    "citation": {
+      "label": "Wikipedia · IEEE 754",
+      "url": "https://en.wikipedia.org/wiki/IEEE_754"
+    }
+  },
+  "sem2_coa_2025_105401_q3_s2": {
+    "text": "Describe floating point arithmetic and explain overflow, underflow, normalization, and rounding.",
+    "body": "**Floating-Point Arithmetic Steps** (add/sub: align exponents → add/sub significands → normalize → round; mul/div: add/sub exponents → mul/div significands → normalize → round):\n- **Normalization:** Shifts mantissa so the leading non-zero bit is **1** (hidden bit $1.m$), preserving max precision.\n- **Overflow:** Result exponent exceeds max representable value (**$\\to \\pm\\infty$**).\n- **Underflow:** Result exponent falls below min normal value (**$\\to$ subnormal / $\\pm 0$**).\n- **Rounding:** Fits infinite/extra result bits into finite mantissa (**round-to-nearest-even**, truncate, floor, ceil).",
+    "citation": {
+      "label": "Wikipedia · IEEE 754",
+      "url": "https://en.wikipedia.org/wiki/IEEE_754"
+    }
+  },
+  "sem2_coa_2025_105401_q4_s1": {
+    "text": "Describe shift-and-add multiplication and Booth’s multiplication algorithm with examples.",
+    "body": "- **Shift-and-Add (Unsigned):** Inspect multiplier LSB $Q_0$; if **1**, add multiplicand $M$ to accumulator $A$; right-shift $(A, Q)$ by 1 bit; repeat $n$ times.\n- **Booth's Algorithm (Signed 2's Complement):** Inspect pair $(Q_0, Q_{-1})$: **10** $\\implies A \\leftarrow A - M$; **01** $\\implies A \\leftarrow A + M$; **00/11** $\\implies$ no-op; then **arithmetic shift right** $(A, Q, Q_{-1})$. Handles both positive & negative numbers directly and speeds up runs of consecutive 1s. *Example:* $(+5)\\times(-3) = \\mathbf{11110001_2 = -15}$.",
+    "citation": {
+      "label": "Wikipedia · Booth's multiplication algorithm",
+      "url": "https://en.wikipedia.org/wiki/Booth%27s_multiplication_algorithm"
+    }
+  },
+  "sem2_coa_2025_105401_q4_s2": {
+    "text": "Explain the architecture of x86 processors. Discuss its registers, addressing modes, and instruction format.",
+    "body": "**x86 Architecture (CISC, Intel/AMD):**\n- **Registers:** General-purpose (**EAX/RAX, EBX/RBX, ECX/RCX, EDX/RDX, ESI, EDI, EBP, ESP**), instruction pointer (**EIP/RIP**), status flags (**EFLAGS**), segment registers (**CS, DS, SS, ES, FS, GS**), and SIMD (**XMM/YMM/ZMM**).\n- **Addressing Modes:** Rich set supporting **Base + Index×Scale + Displacement** (*[EBX + ESI*4 + 16]*).\n- **Instruction Format:** **Variable length (1–15 bytes)**: Prefixes → Opcode (1–3 B) → ModR/M → SIB → Displacement (0–4 B) → Immediate (0–4 B).",
+    "citation": {
+      "label": "Wikipedia · Addressing mode",
+      "url": "https://en.wikipedia.org/wiki/Addressing_mode"
+    }
+  },
+  "sem2_coa_2025_105401_q5_s1": {
+    "text": "Describe the design of a simple hypothetical CPU including instruction set, datapath, and control design.",
+    "body": "A **simple hypothetical CPU** includes: (1) **Instruction Set** (e.g., *LOAD, STORE, ADD, SUB, JMP, HLT*), (2) **Datapath** (PC, IR, MAR, MBR, ACC/GPRs, ALU, internal bus), and (3) **Control Unit** (hardwired FSM or microprogrammed ROM sequencing RTL micro-operations across Fetch → Decode → Execute cycles).",
+    "citation": {
+      "label": "Wikipedia · Instruction cycle",
+      "url": "https://en.wikipedia.org/wiki/Instruction_cycle"
+    }
+  },
+  "sem2_coa_2025_105401_q5_s2": {
+    "text": "Explain semiconductor memory organization with diagrams.",
+    "body": "**Semiconductor Memory Organization:** Arranged as a **2D array of bit cells** addressed by **row decoder** (word lines) and **column mux/sense amps** (bit lines), wrapped with **address buffers**, **bidirectional data I/O buffers**, **Chip Select ($\\overline{\\text{CS}}$)**, **Output Enable ($\\overline{\\text{OE}}$)**, and **Write Enable ($\\overline{\\text{WE}}$)** control pins. Chips scale via **width** and **depth expansion**.",
+    "citation": {
+      "label": "Wikipedia · Memory hierarchy",
+      "url": "https://en.wikipedia.org/wiki/Memory_hierarchy"
+    }
+  },
+  "sem2_coa_2025_105401_q6_s1": {
+    "text": "Explain I/O transfer techniques: program-controlled I/O, interrupt-driven I/O, and DMA.",
+    "body": "- **Program-Controlled I/O:** CPU polls device ready flag in a loop (simple, wastes CPU cycles).\n- **Interrupt-Driven I/O:** Device raises IRQ when ready; CPU saves context, runs ISR, resumes work (good for slow/sporadic I/O).\n- **DMA (Direct Memory Access):** Dedicated DMA controller takes bus control (burst or cycle-stealing mode) to move whole blocks **RAM ↔ I/O** directly, interrupting CPU only at completion.",
+    "citation": {
+      "label": "Wikipedia · Direct memory access",
+      "url": "https://en.wikipedia.org/wiki/Direct_memory_access"
+    }
+  },
+  "sem2_coa_2025_105401_q6_s2": {
+    "text": "Describe different types of interrupts: hardware, software, vectored, non-vectored, and exceptions.",
+    "body": "- **Hardware Interrupts:** Asynchronous external signals (keyboard, timer, disk controller).\n- **Software Interrupts / Traps:** Synchronous instructions triggered by program (**INT**, syscalls).\n- **Vectored Interrupts:** Device/hardware supplies exact ISR jump address directly (**fast**).\n- **Non-Vectored Interrupts:** Jump to a **single fixed address**; CPU polls to find which device interrupted.\n- **Exceptions:** Internal CPU faults/traps (divide-by-zero, page fault, illegal opcode).",
+    "citation": {
+      "label": "Wikipedia · Interrupt",
+      "url": "https://en.wikipedia.org/wiki/Interrupt"
+    }
+  },
+  "sem2_coa_2025_105401_q7_s1": {
+    "text": "Explain the basic concepts of pipelining, including speedup and throughput. Discuss pipeline hazards.",
+    "body": "**Pipelining** overlaps instruction stages (IF, ID, EX, MEM, WB): ideal speedup $S = \\dfrac{k\\,n}{k + n - 1} \\to k$ and throughput $\\to 1\\text{ IPC}$.\n**Three Pipeline Hazards:**\n1. **Structural Hazards:** Hardware resource conflicts (e.g., single memory for IF & MEM → *fix:* split I/D caches).\n2. **Data Hazards:** RAW/WAR/WAW dependencies (*fix:* **forwarding/bypassing**, stalls).\n3. **Control Hazards:** Branches change PC (*fix:* **branch prediction**, delayed branching).",
+    "citation": {
+      "label": "Wikipedia · Hazard (computer architecture)",
+      "url": "https://en.wikipedia.org/wiki/Hazard_(computer_architecture)"
+    }
+  },
+  "sem2_coa_2025_105401_q7_s2": {
+    "text": "Describe parallel processors and the problem of cache coherency in shared memory systems.",
+    "body": "In **shared-memory parallel processors**, multiple cores hold private caches of the same main memory. **Cache Coherency Problem:** When Core 1 writes to a shared variable **X**, Core 2 may continue reading an **outdated stale value** from its own cache. Solved via **write-invalidate / write-update snooping protocols (MESI)** on a shared bus or **directory-based coherency** for large core counts.",
+    "citation": {
+      "label": "Wikipedia · CPU cache",
+      "url": "https://en.wikipedia.org/wiki/CPU_cache"
+    }
+  },
+  "sem2_coa_2025_105401_q8_s1": {
+    "text": "Explain cache memory organization. Discuss mapping techniques (direct, associative, set-associative), replacement algorithms, and write policies.",
+    "body": "- **Mapping Techniques:** **Direct-mapped** (1 fixed line per block), **Fully associative** (any block in any line, needs CAM search), **Set-associative** ($k$-way compromise balancing hit rate & cost).\n- **Replacement Algorithms:** **LRU** (Least Recently Used), **FIFO**, **LFU**, **Random**.\n- **Write Policies:** **Write-through** (updates cache & RAM together — simpler, more bus traffic) vs. **Write-back** (updates RAM only on eviction using a **dirty bit** — faster).",
+    "citation": {
+      "label": "Wikipedia · CPU cache",
+      "url": "https://en.wikipedia.org/wiki/CPU_cache"
+    }
+  },
+  "sem2_coa_2025_105401_q8_s2": {
+    "text": "Explain signed number representation using sign-magnitude, 1’s complement, and 2’s complement. Include advantages and disadvantages of each.",
+    "body": "- **Sign–Magnitude:** Intuitive sign bit; *drawback:* **two zeros**, separate add/sub logic.\n- **1's Complement:** Flip bits to negate; *drawback:* **two zeros**, requires **end-around carry**.\n- **2's Complement:** Flip bits + 1; *advantages:* **unique zero**, single adder handles both add/sub with no end-around carry, extra negative value ($-2^{n-1}$).",
+    "citation": {
+      "label": "Wikipedia · Signed number representations",
+      "url": "https://en.wikipedia.org/wiki/Signed_number_representations"
+    }
+  },
+  "sem2_coa_2025_105401_q9_s1": {
+    "text": "Explain the organization of semiconductor memories such as SRAM and DRAM. Discuss refresh cycles, access times, and their applications.",
+    "body": "- **SRAM (Static RAM):** **6-transistor flip-flop** cell; **no refresh needed**, ultra-fast (~1–5 ns), expensive/low density → **CPU L1/L2/L3 caches**.\n- **DRAM (Dynamic RAM):** **1-transistor + 1-capacitor (1T-1C)** cell; charge leaks so requires **periodic refresh (~64 ms)**, slower (~30–60 ns), **very dense & cheap** → **main system memory (DDR4/DDR5)**.",
+    "citation": {
+      "label": "Wikipedia · Memory hierarchy",
+      "url": "https://en.wikipedia.org/wiki/Memory_hierarchy"
+    }
+  },
+  "sem2_coa_2025_105401_q9_s2": {
+    "text": "Discuss memory hierarchy design principles. Explain how access time, cost, and size influence memory organization.",
+    "body": "**Memory Hierarchy Design Principles:** Exploits **temporal locality** (recently used data reused soon) and **spatial locality** (nearby addresses accessed soon). By placing tiny, fast, costly **SRAM** nearest the CPU, medium **DRAM** below, and huge, cheap, slow **SSD/HDD** at the bottom, the system achieves **effective speed close to cache** at a **cost per bit close to secondary storage**.",
+    "citation": {
+      "label": "Wikipedia · Memory hierarchy",
+      "url": "https://en.wikipedia.org/wiki/Memory_hierarchy"
+    }
+  },
+  "sem2_coa_2024_46_q2_s1": {
+    "text": "Describe the instruction execution cycle in a CPU. Explain some key features of the x86 architecture.",
+    "body": "**Instruction Execution Cycle:** (1) **Fetch** (MAR ← PC, IR ← M[MAR], PC ← PC+1) → (2) **Decode** opcode & addressing mode → (3) **Fetch Operands** (if memory-based) → (4) **Execute** (ALU/branch/load/store) → (5) **Write-Back** result & check pending **Interrupts**.\n**Key x86 Features (CISC):** Variable-length instructions (1–15 B), rich addressing modes (Base + Index×Scale + Disp), backward compatibility across 16/32/64-bit modes, microcoded complex ops, SIMD extensions (SSE/AVX), and segmented/paged memory protection.",
+    "citation": {
+      "label": "Wikipedia · Instruction cycle",
+      "url": "https://en.wikipedia.org/wiki/Instruction_cycle"
+    }
+  },
+  "sem2_coa_2024_46_q2_s2": {
+    "text": "Explain different addressing modes in a CPU with an examples.",
+    "body": "**Common Addressing Modes:**\n1. **Immediate:** Constant in instruction (*MOV R1, #10*).\n2. **Register:** Operand inside register (*ADD R1, R2*).\n3. **Direct:** Effective address explicitly in instruction (*LOAD R1, [500]*).\n4. **Indirect:** Address field points to location containing $EA$ (*LOAD R1, ([500])*).\n5. **Indexed / Displacement:** $EA = \\text{Base} + \\text{Offset}$ (*LOAD R1, 8(R2)*).\n6. **Implied:** Operand implicitly fixed (*CLC, CMA*).",
+    "citation": {
+      "label": "Wikipedia · Addressing mode",
+      "url": "https://en.wikipedia.org/wiki/Addressing_mode"
+    }
+  },
+  "sem2_coa_2024_46_q3_s1": {
+    "text": "Explain the Addition and Subtraction Algorithm with the help of flowchart.",
+    "body": "**Signed Magnitude Addition & Subtraction Algorithm:**\n- **Same signs (add) / opposite signs (sub):** Add magnitudes ($A + B$); retain sign of $A$; overflow occurs if carry-out = 1.\n- **Opposite signs (add) / same signs (sub):** Subtract magnitudes via **2's complement** ($A + \\overline{B} + 1$). If end-carry = 1, result $\\ge 0$ (keep sign of $A$); if end-carry = 0, take 2's complement of magnitude and flip sign. Zero result is normalized to $+0$. *(With 2's complement storage directly, a single adder handles both signs with overflow detected by $C_{\\text{in}} \\oplus C_{\\text{out}}$ at MSB.)*",
+    "citation": {
+      "label": "Wikipedia · Signed number representations",
+      "url": "https://en.wikipedia.org/wiki/Signed_number_representations"
+    }
+  },
+  "sem2_coa_2024_46_q3_s2": {
+    "text": "What is a Carry-look ahead fast adder? Draw the circuit of an 8-bit carry-look ahead adder using 4-bit carry look ahead adder.",
+    "body": "A **Carry Look-Ahead (CLA) Adder** eliminates linear ripple delay by computing carries in parallel using:\n$$G_i = A_i B_i \\quad (\\text{generate}), \\qquad P_i = A_i \\oplus B_i \\quad (\\text{propagate})$$\n$$C_{i+1} = G_i + P_i C_i$$\nFor a 4-bit block: $C_1 = G_0 + P_0 C_0$, $C_2 = G_1 + P_1 G_0 + P_1 P_0 C_0$, etc.\n**8-Bit CLA Using Two 4-Bit CLAs:** Cascade the lower 4-bit CLA ($A_{3..0}, B_{3..0}, C_0$) whose **group carry-out $C_4$** (or group $P_G, G_G$ via a second-level CLA unit) feeds **$C_{\\text{in}}$** of the upper 4-bit CLA ($A_{7..4}, B_{7..4}$).",
+    "citation": {
+      "label": "Wikipedia · Carry-lookahead adder",
+      "url": "https://en.wikipedia.org/wiki/Carry-lookahead_adder"
+    }
+  },
+  "sem2_coa_2024_46_q4_s1": {
+    "text": "Explain different cache replacement algorithms used in memory management.",
+    "body": "**Cache Replacement Algorithms** (select victim line on miss in associative/set-associative cache):\n1. **LRU (Least Recently Used):** Evicts the line unused for the **longest time** — exploits temporal locality best; higher tracking hardware cost.\n2. **FIFO (First-In First-Out):** Evicts the **oldest loaded** line (circular queue); simple, ignores recent reuse.\n3. **LFU (Least Frequently Used):** Evicts the line with **fewest hits**; requires frequency counters.\n4. **Random:** Evicts an arbitrary line uniformly — zero tracking overhead, surprisingly competitive in large caches.",
+    "citation": {
+      "label": "Wikipedia · CPU cache",
+      "url": "https://en.wikipedia.org/wiki/CPU_cache"
+    }
+  },
+  "sem2_coa_2024_46_q4_s2": {
+    "text": "What are the different types of Registers? With the diagram show how the basic computer register connected to a common Bus.",
+    "body": "**Basic Computer Registers** (Mano architecture): **AR** (Address, 12b), **PC** (Program Counter, 12b), **DR** (Data, 16b), **AC** (Accumulator, 16b), **IR** (Instruction, 16b), **TR** (Temporary, 16b), **INPR** (Input, 8b), **OUTR** (Output, 8b).\n**Common Bus Connection:** A **16-bit common bus** driven by a 3-bit selection code ($S_2 S_1 S_0$) chooses which register (or Memory) outputs onto the bus via tri-state buffers/MUXes; the destination register loads simultaneously via its **LD** control pin.",
+    "citation": {
+      "label": "Wikipedia · Bus (computing)",
+      "url": "https://en.wikipedia.org/wiki/Bus_(computing)"
+    }
+  },
+  "sem2_coa_2024_46_q5_s1": {
+    "text": "Illustrate what are the challenges associated with concurrent access to memory in parallel processing?",
+    "body": "**Concurrent Memory Access Challenges in Parallel Processing:**\n1. **Data Races & Lost Updates:** Two cores reading/modifying/writing the same address simultaneously corrupt data (*fix:* locks, atomic compare-and-swap).\n2. **Cache Coherency:** Private caches hold stale copies after remote writes (*fix:* MESI/directory protocols).\n3. **Memory Contention / Bandwidth Bottleneck:** Multiple cores saturating the shared bus (*fix:* interleaved banks, NUMA, L3 caches).\n4. **Memory Consistency Ordering:** Out-of-order execution/write buffers reorder visibility across cores (*fix:* memory fences/barriers).",
+    "citation": {
+      "label": "Wikipedia · CPU cache",
+      "url": "https://en.wikipedia.org/wiki/CPU_cache"
+    }
+  },
+  "sem2_coa_2024_46_q5_s2": {
+    "text": "Describe different cache coherence protocols used in parallel processors.",
+    "body": "**Cache Coherence Protocols:**\n- **Snooping Protocols** (bus-based SMP): Every cache monitors bus transactions. **MESI** tracks 4 states per line: **Modified (M)**, **Exclusive (E)**, **Shared (S)**, **Invalid (I)** (write-invalidate ensures only one writer). Variants include **MSI**, **MOESI**, and **Dragon** (write-update).\n- **Directory-Based Protocols** (scalable many-core/NUMA): A centralized/distributed **directory** records which cores cache each block and sends targeted point-to-point invalidations instead of broadcasting.",
+    "citation": {
+      "label": "Wikipedia · CPU cache",
+      "url": "https://en.wikipedia.org/wiki/CPU_cache"
+    }
+  },
+  "sem2_coa_2024_46_q6_s1": {
+    "text": "A non-pipeline system takes 50ns to process a task. The same task can be processed in a six-segment pipeline with a clock cycle of 10ns. Determine the speedup ratio of the pipeline for 100 task.",
+    "body": "**Given:** Non-pipelined task time $t_n = 50\\text{ ns}$; $k = 6$-stage pipeline with clock cycle $t_p = 10\\text{ ns}$; $n = 100$ tasks.\n- Non-pipelined total time: $n \\times t_n = 100 \\times 50 = 5000\\text{ ns}$.\n- Pipelined total time: $(k + n - 1) t_p = (6 + 100 - 1) \\times 10 = 1050\\text{ ns}$.\n- **Speedup Ratio:**\n  $$S = \\frac{5000}{1050} \\approx \\mathbf{4.76}$$",
+    "citation": {
+      "label": "Wikipedia · Instruction pipelining",
+      "url": "https://en.wikipedia.org/wiki/Instruction_pipelining"
+    }
+  },
+  "sem2_coa_2024_46_q6_s2": {
+    "text": "What are pipeline hazards? Explain different types of hazards in pipelining.",
+    "body": "**Pipeline Hazards** stall overlapped execution:\n1. **Structural Hazards:** Resource collision (e.g., single memory port for IF & MEM → split I/D caches).\n2. **Data Hazards:** Dependency between instructions — **RAW** (true), **WAR** (anti), **WAW** (output) (*fix:* operand forwarding, stalls, register renaming).\n3. **Control Hazards:** Branches redirect PC (*fix:* branch prediction, branch target buffer, delayed branches).",
+    "citation": {
+      "label": "Wikipedia · Hazard (computer architecture)",
+      "url": "https://en.wikipedia.org/wiki/Hazard_(computer_architecture)"
+    }
+  },
+  "sem2_coa_2024_46_q7_s1": {
+    "text": "Explain Booth's algorithm for multiplication with the help of flowchart. Provide an example for its implementation.",
+    "body": "**Booth's Algorithm** multiplies signed 2's-complement integers: initialize $A=0, Q_{-1}=0, \\text{Count}=n$. Inspect $(Q_0, Q_{-1})$:\n- **10:** $A \\leftarrow A - M$\n- **01:** $A \\leftarrow A + M$\n- **00 / 11:** No-op\nPerform **Arithmetic Shift Right (ASR)** on $(A, Q, Q_{-1})$, decrement Count, repeat until 0. *Example:* $(+5) \\times (-3) \\implies (A, Q) = \\mathbf{11110001_2 = -15}$.",
+    "citation": {
+      "label": "Wikipedia · Booth's multiplication algorithm",
+      "url": "https://en.wikipedia.org/wiki/Booth%27s_multiplication_algorithm"
+    }
+  },
+  "sem2_coa_2024_46_q8_s1": {
+    "text": "Describe different types of Input/Output transfers. Explain how data transfer take place through DMA.",
+    "body": "**I/O Transfer Modes:** Program-controlled (polling), Interrupt-driven, and **DMA**.\n**How DMA Works:** CPU writes **source/destination address, byte count, and direction** to the DMA controller registers and continues other work. The DMA controller requests the system bus (**HOLD/HLDA**), transfers data blocks directly between **I/O device and RAM** (via **burst**, **cycle-stealing**, or **transparent** mode), and raises **one completion interrupt** when the block finishes.",
+    "citation": {
+      "label": "Wikipedia · Direct memory access",
+      "url": "https://en.wikipedia.org/wiki/Direct_memory_access"
+    }
+  },
+  "sem2_coa_2023_47_q2_s1": {
+    "text": "What are the hazards in pipeline architecture? Explain its types with suitable example.",
+    "body": "**Three Pipeline Hazards (with Examples):**\n1. **Structural:** Two instructions need the same hardware unit simultaneously (*e.g., IF and MEM sharing one RAM port*).\n2. **Data (RAW/WAR/WAW):** *ADD R1, R2, R3* followed immediately by *SUB R4, R1, R5* (RAW dependency on **R1**; mitigated by **forwarding**).\n3. **Control:** Conditional branch *BEQ R1, R2, LABEL* invalidates speculatively fetched instructions if taken (mitigated by **branch prediction**).",
+    "citation": {
+      "label": "Wikipedia · Hazard (computer architecture)",
+      "url": "https://en.wikipedia.org/wiki/Hazard_(computer_architecture)"
+    }
+  },
+  "sem2_coa_2023_47_q2_s2": {
+    "text": "What is addressing mode? Why do computers use addressing mode techniques? Explain two modes with example, which do not use address fields.",
+    "body": "**Addressing modes** specify how to locate an instruction's effective operand address — enabling compact code, array/pointer access, and position-independent programs.\n**Two Modes Without Address Fields:**\n1. **Implied (Implicit) Mode:** Operand fixed by the opcode itself (*e.g., **CMA** — complement accumulator; **CLC** — clear carry*).\n2. **Immediate (or Stack) Mode:** For **stack (zero-address)** machines, operands sit implicitly on top of the stack (*e.g., **ADD** pops top 2 items, pushes sum*).",
+    "citation": {
+      "label": "Wikipedia · Addressing mode",
+      "url": "https://en.wikipedia.org/wiki/Addressing_mode"
+    }
+  },
+  "sem2_coa_2023_47_q3_s1": {
+    "text": "A 4-way set associative cache memory unit with a capacity of 16 KB is built using a block size of 8 words. The word length is 32 bits. The size of the physical address space is 4GB. Find the number of bits for TAG, SET, and WORD fields in the address generated by CPU.",
+    "body": "**Given:** 4-way set-associative cache, capacity = **16 KB**, block size = **8 words**, word = **32 bits (4 B)**, physical address space = **4 GB ($2^{32}$ B $\\implies$ 32-bit address)**.\n- Block size $= 8 \\times 4 = 32\\text{ B} = 2^5\\text{ B} \\implies$ **WORD (byte offset) = 5 bits** *(or 3-bit word offset + 2-bit byte offset)*.\n- Total cache lines $= \\dfrac{16\\text{ KB}}{32\\text{ B}} = 512$ lines.\n- Number of sets $= \\dfrac{512}{4} = 128 = 2^7 \\implies$ **SET = 7 bits**.\n- **TAG** $= 32 - 7 - 5 = \\mathbf{20\\text{ bits}}$.\n\n**Address Format:** **TAG = 20 bits | SET = 7 bits | WORD/Offset = 5 bits** *(sum = 32 bits)*.",
+    "citation": {
+      "label": "Wikipedia · CPU cache",
+      "url": "https://en.wikipedia.org/wiki/CPU_cache"
+    }
+  },
+  "sem2_coa_2023_47_q3_s2": {
+    "text": "How is the virtual address mapped into physical address? What are the different methods of writing into cache?",
+    "body": "**Virtual → Physical Address Mapping:** CPU emits a virtual address split into **(Virtual Page Number, Page Offset)**. Hardware checks the **TLB** (fast cache of page-table entries); on a miss, the **MMU** walks the OS **Page Table** in RAM (handling a page fault if not present), replaces VPN with the **Physical Frame Number (PFN)**, and concatenates the unchanged **Page Offset**.\n**Cache Write Policies:**\n- **Write-Through:** Updates cache and main memory simultaneously (simpler coherency, higher bus traffic).\n- **Write-Back:** Updates only cache and sets a **dirty bit**; writes to RAM only upon eviction (faster, less traffic).",
+    "citation": {
+      "label": "Wikipedia · Virtual memory",
+      "url": "https://en.wikipedia.org/wiki/Virtual_memory"
+    }
+  },
+  "sem2_coa_2023_47_q4_s1": {
+    "text": "What are the different types of instruction formats?",
+    "body": "**Instruction Formats (by address field count):**\n- **3-Address:** *ADD R1, R2, R3* (compact programs, long instructions).\n- **2-Address:** *ADD R1, R2* ($R_1 \\leftarrow R_1 + R_2$; standard CISC/x86).\n- **1-Address:** *ADD X* ($ACC \\leftarrow ACC + M[X]$; accumulator machines).\n- **0-Address:** *ADD* (stack-based machines, e.g., JVM bytecode).",
+    "citation": {
+      "label": "Wikipedia · Addressing mode",
+      "url": "https://en.wikipedia.org/wiki/Addressing_mode"
+    }
+  },
+  "sem2_coa_2023_47_q4_s2": {
+    "text": "Discuss the different mapping techniques used in cache memories and their relative merits and demerits.",
+    "body": "| Mapping | Advantage | Disadvantage |\n|---|---|---|\n| **Direct-Mapped** | Simplest, fastest lookup, lowest tag cost | High **conflict misses** |\n| **Fully Associative** | Lowest conflict misses, full flexibility | Expensive parallel **CAM** tag search |\n| **Set-Associative ($k$-way)** | Best hit-rate vs. cost balance (industry standard) | Slightly slower mux/compare than direct |",
+    "citation": {
+      "label": "Wikipedia · CPU cache",
+      "url": "https://en.wikipedia.org/wiki/CPU_cache"
+    }
+  },
+  "sem2_coa_2023_47_q5_s1": {
+    "text": "Design a 4-bit carry-look ahead adder and explain its operation with an example.",
+    "body": "**4-Bit Carry Look-Ahead (CLA) Adder:** Computes $G_i = A_i B_i$ and $P_i = A_i \\oplus B_i$ for bits $i = 0..3$:\n- $C_1 = G_0 + P_0 C_0$\n- $C_2 = G_1 + P_1 G_0 + P_1 P_0 C_0$\n- $C_3 = G_2 + P_2 G_1 + P_2 P_1 G_0 + P_2 P_1 P_0 C_0$\n- $C_4 = G_3 + P_3 G_2 + P_3 P_2 G_1 + P_3 P_2 P_1 G_0 + P_3 P_2 P_1 P_0 C_0$\nSum bits: $S_i = P_i \\oplus C_i$. *Example:* $A=1011, B=0101, C_0=0$ produces all propagates $P=1111$, rippling $C_4$ in constant gate delay to yield **10000** ($16$).",
+    "citation": {
+      "label": "Wikipedia · Carry-lookahead adder",
+      "url": "https://en.wikipedia.org/wiki/Carry-lookahead_adder"
+    }
+  },
+  "sem2_coa_2023_47_q5_s2": {
+    "text": "Consider a direct mapped cache with 8 cache blocks (numbered 0-7). If the memory block requests are in the following order 3, 5, 2, 8, 0, 63, 9, 16, 20, 17, 25, 18, 30, 24, 2, 63, 5, 82, 17, 24. What would be the status of cache blocks (block numbers residing in cache) at the end of the sequence.",
+    "body": "In direct-mapped cache with **8 blocks**, block $b$ maps to line **$b \\bmod 8$** (last access to each line wins):\nSequence: **3, 5, 2, 8, 0, 63, 9, 16, 20, 17, 25, 18, 30, 24, 2, 63, 5, 82, 17, 24**.\n\n*(Verified in Node.)* **Final Cache Contents:**\n| Line | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 |\n|---|---|---|---|---|---|---|---|---|\n| **Block #** | **24** | **17** | **82** | **3** | **20** | **5** | **30** | **63** |",
+    "citation": {
+      "label": "Wikipedia · CPU cache",
+      "url": "https://en.wikipedia.org/wiki/CPU_cache"
+    }
+  },
+  "sem2_coa_2023_47_q6_s1": {
+    "text": "What is DMA? Describe how DMA is used to transfer data from peripherals.",
+    "body": "**DMA (Direct Memory Access)** bypasses the CPU to transfer large data blocks directly between peripherals and RAM. CPU initializes **Address, Word Count, and Control registers** in the DMA controller; DMA asserts **HOLD/BR**, receives **HLDA/BG**, executes transfers (burst/cycle-stealing), and interrupts CPU **once** upon completion.",
+    "citation": {
+      "label": "Wikipedia · Direct memory access",
+      "url": "https://en.wikipedia.org/wiki/Direct_memory_access"
+    }
+  },
+  "sem2_coa_2023_47_q6_s2": {
+    "text": "Differentiate between hardwired and micro programmed control unit. Explain each component of hardwired control unit organization.",
+    "body": "**Hardwired vs. Microprogrammed Control Unit:** Hardwired uses fixed gates/FSM (faster, rigid, RISC); microprogrammed uses control memory storing microinstructions (flexible, easy updates, CISC).\n**Hardwired Components:** **Instruction Register (IR)**, **Opcode Decoder**, **Sequence/Step Counter (SC)** + **Timing Decoder**, **Condition/Status Flags**, and **Control Logic Matrix** driving output control signals directly.",
+    "citation": {
+      "label": "Wikipedia · Control unit",
+      "url": "https://en.wikipedia.org/wiki/Control_unit"
+    }
+  },
+  "sem2_coa_2023_47_q7_s1": {
+    "text": "What do you mean by asynchronous data transfer? Explain strobe control and hand shaking mechanism.",
+    "body": "**Asynchronous Data Transfer** links two units running on **independent clocks** (no shared clock):\n- **Strobe Control:** One single control line (**Source-initiated** or **Destination-initiated**) signals data validity on the bus. *Limitation:* Sender never knows if receiver actually latched data.\n- **Handshaking:** Uses **two signals** (**Data Valid** + **Data Accepted / ACK**) so both units confirm receipt reliably before ending the transfer.",
+    "citation": {
+      "label": "Wikipedia · Bus (computing)",
+      "url": "https://en.wikipedia.org/wiki/Bus_(computing)"
+    }
+  },
+  "sem2_coa_2023_47_q7_s2": {
+    "text": "Show the systematic multiplication process of \\( (20) \\times (-19) \\) using Booth's algorithm.",
+    "body": "**Booth's Algorithm: $(20) \\times (-19)$** in **6-bit signed 2's complement** ($-32$ to $+31$):\n- $M = +20 = \\mathbf{010100}$, $-M = \\mathbf{101100}$, $Q = -19 = \\mathbf{101101}$, $A = \\mathbf{000000}$, $Q_{-1} = 0$.\n- Running all 6 iterations (test $(Q_0, Q_{-1})$, add/sub $M$, arithmetic shift right):\n  - Step 1 ($10$): $A \\leftarrow A - M$, ASR\n  - Step 2 ($01$): $A \\leftarrow A + M$, ASR\n  - Step 3 ($10$): $A \\leftarrow A - M$, ASR\n  - Step 4 ($11$): ASR\n  - Step 5 ($01$): $A \\leftarrow A + M$, ASR\n  - Step 6 ($10$): $A \\leftarrow A - M$, ASR\n\n**Final 12-bit Product** *(verified in Node)*: **111010000100** = **$-380$**.",
+    "citation": {
+      "label": "Wikipedia · Booth's multiplication algorithm",
+      "url": "https://en.wikipedia.org/wiki/Booth%27s_multiplication_algorithm"
+    }
+  },
+  "sem2_coa_2023_47_q8_s1": {
+    "text": "The stage delays in a four stages pipeline are 800, 500, 400 and 300 picoseconds. The first stage (with delay 800 picoseconds) is replaced with a functionally equivalent design involving two stages with respective delays 600 and 350 picoseconds. What would be the throughput increases (in percentage) of the pipeline?",
+    "body": "**Clock period = max stage delay (neglecting latch overhead):**\n- **Old 4-stage pipeline** `[800, 500, 400, 300]` ps: $T_{\\text{old}} = \\mathbf{800\\text{ ps}}$.\n- **New 5-stage pipeline** `[600, 350, 500, 400, 300]` ps: $T_{\\text{new}} = \\mathbf{600\\text{ ps}}$.\n\n**Throughput Increase:**\n$$\\frac{f_{\\text{new}} - f_{\\text{old}}}{f_{\\text{old}}} \\times 100\\% = \\left(\\frac{800}{600} - 1\\right) \\times 100\\% = \\frac{1}{3}\\times 100\\% \\approx \\mathbf{33.33\\%}$$",
+    "citation": {
+      "label": "Wikipedia · Instruction pipelining",
+      "url": "https://en.wikipedia.org/wiki/Instruction_pipelining"
+    }
+  },
+  "sem2_coa_2023_47_q8_s2": {
+    "text": "Explain IEEE standard for floating point representation with example.",
+    "body": "**IEEE 754 Floating-Point Standard:** $(-1)^s \\times (1.m)_2 \\times 2^{e - \\text{bias}}$:\n- **Single Precision (32-bit):** 1-bit sign, 8-bit exponent (**bias = 127**), 23-bit mantissa.\n- **Double Precision (64-bit):** 1-bit sign, 11-bit exponent (**bias = 1023**), 52-bit mantissa.\n*Example (**$-6.5$** in single precision):* $6.5 = 110.1_2 = 1.101_2 \\times 2^2 \\implies$ $s = 1$, $e = 2 + 127 = 129 = 10000001_2$, $m = 101000\\dots0$ $\\implies$ **C0D00000$_{16}$**.",
+    "citation": {
+      "label": "Wikipedia · IEEE 754",
+      "url": "https://en.wikipedia.org/wiki/IEEE_754"
+    }
+  },
+  "sem2_coa_2022_48_q2_s1": {
+    "text": "List and briefly define the main structural components of a computer.",
+    "body": "**Four Main Structural Components of a Computer:** (1) **CPU** (controls operation & executes data processing), (2) **Main Memory** (stores instructions and data), (3) **I/O Subsystem** (moves data between computer & external environment), and (4) **System Interconnection (Buses)** linking CPU, memory, and I/O.",
+    "citation": {
+      "label": "Wikipedia · Von Neumann architecture",
+      "url": "https://en.wikipedia.org/wiki/Von_Neumann_architecture"
+    }
+  },
+  "sem2_coa_2022_48_q2_s2": {
+    "text": "Discuss the design and logic of a microprogram sequence.",
+    "body": "A **microprogram sequencer** generates the **next microinstruction address** in control memory (CAR) based on: (1) **Increment** ($\text{CAR} + 1$) for sequential micro-ops, (2) **Branch / Jump** address (conditional on status flags), (3) **Subroutine call/return** (via SBR register), or (4) **Mapping logic** from the fetched macro-instruction opcode.",
+    "citation": {
+      "label": "Wikipedia · Microcode",
+      "url": "https://en.wikipedia.org/wiki/Microcode"
+    }
+  },
+  "sem2_coa_2022_48_q3_s1": {
+    "text": "Consider a hypothetical 32-bit microprocessor having 32-bit instructions composed of two fields the first contains the opcode and the remainder the immediate operand or an operand address.<br/>What is the maximum directly addressable memory capacity (in bytes)?",
+    "body": "**Given:** 32-bit instruction composed of **two fields**: **Opcode** and **Operand Address**.\nLet opcode width be $k$ bits, leaving **$32 - k$ bits** for the address field.\n- If the memory is byte-addressable, maximum directly addressable memory is **$2^{32 - k}$ bytes**. *(For example, a classic 8-bit opcode leaves 24 address bits $\\implies 2^{24}\\text{ B} = \\mathbf{16\\text{ MB}}$; note the exact opcode bit count $k$ is not specified in the prompt, so state the general formula $2^{32-k}$ bytes.)*",
+    "citation": {
+      "label": "Wikipedia · Addressing mode",
+      "url": "https://en.wikipedia.org/wiki/Addressing_mode"
+    }
+  },
+  "sem2_coa_2022_48_q4_s1": {
+    "text": "A set-associative cache has a block size of four 16-bit words and a set size of 2. The cache can accommodate a total of 4096 words. The main memory size that is cacheable is 64K 32 bits. Design the cache structure and show how the processor's addresses are interpreted.",
+    "body": "**Given:** 2-way set-associative cache; block size = **4 words** (word = 16-bit for cache wording, 64K × 32-bit main memory note: 64K words = $2^{16}$ word addresses → **16-bit word address**; if byte-addressable 64K×4 B = 256 KB → 18-bit byte address).\n- Total cache blocks = $4096 / 4 = 1024$ blocks.\n- Number of **sets** (2-way) = $1024 / 2 = \\mathbf{512} = 2^9 \\implies$ **SET = 9 bits**.\n- **Word Offset** (4 words/block) = $\\log_2 4 = \\mathbf{2\\text{ bits}}$.\n- **TAG** (for 16-bit word address) = $16 - 9 - 2 = \\mathbf{5\\text{ bits}}$. *(If 18-bit byte address with 4 B words: Tag = 5, Set = 9, Word = 2, Byte = 2.)*",
+    "citation": {
+      "label": "Wikipedia · CPU cache",
+      "url": "https://en.wikipedia.org/wiki/CPU_cache"
+    }
+  },
+  "sem2_coa_2022_48_q4_s2": {
+    "text": "Explain two techniques for enhancing the performance of computers with multiple execution pipelines.",
+    "body": "**Two Techniques for Multiple Execution Pipelines (Superscalar):**\n1. **Dynamic Instruction Scheduling / Out-of-Order Execution (Tomasulo's algorithm):** Executes independent ready instructions ahead of stalled ones while preserving program semantics via **register renaming** and a **reorder buffer (ROB)**.\n2. **Branch Prediction & Speculative Execution:** Predicts branch outcomes early using branch history/target buffers so pipelines stay full without stalling on control hazards.",
+    "citation": {
+      "label": "Wikipedia · Instruction pipelining",
+      "url": "https://en.wikipedia.org/wiki/Instruction_pipelining"
+    }
+  },
+  "sem2_coa_2022_48_q5_s1": {
+    "text": "Calculate (72530-13250) using ten's complement arithmetic. Assume rules similar to those for two's complement arithmetic.",
+    "body": "**10's Complement Subtraction: $72530 - 13250$** (5 digits):\n1. 10's complement of $13250 = 100000 - 13250 = \\mathbf{86750}$.\n2. Add: $72530 + 86750 = \\mathbf{1\\,59280}$.\n3. **End carry `1` is present** $\\implies$ result is **positive**; discard the carry:\n$$\\boxed{72530 - 13250 = 59280}$$",
+    "citation": {
+      "label": "Wikipedia · Signed number representations",
+      "url": "https://en.wikipedia.org/wiki/Signed_number_representations"
+    }
+  },
+  "sem2_coa_2022_48_q5_s2": {
+    "text": "List and briefly explain five important instruction set design issues.",
+    "body": "**Five Important Instruction Set Design Issues:**\n1. **Operation Repertoire:** Which & how many operations (data transfer, ALU, branch, I/O).\n2. **Data Types:** Integers, floats, characters, packed BCD, vectors.\n3. **Instruction Formats:** Length (fixed vs. variable), opcode width, number of operand fields.\n4. **Registers:** Number and organization (GPR vs. special-purpose, register windows).\n5. **Addressing Modes:** Direct, indirect, immediate, register, indexed, PC-relative.",
+    "citation": {
+      "label": "Wikipedia · RISC",
+      "url": "https://en.wikipedia.org/wiki/RISC"
+    }
+  },
+  "sem2_coa_2022_48_q6_s1": {
+    "text": "The x86 architecture includes an instruction called decimal adjust after addition (DAA). DAA performs the following sequence of instructions :<br/> if((AL AND OFH)&gt;9) OR \\( (AF=1) \\) then \\( AL \\leftarrow AL+6 \\); AF 1; else AF 0; endif;<br/> if (AL&gt; 9FH) OR \\( (CF=1) \\) then \\( AL \\leftarrow AL+60H \\); CF-1; else CF 0; endif.<br/> \"H\" indicates hexadecimal. AL is an 8-bit register that holds the result of addition of two unsigned 8-bit integers. AF is a flag set if there is a carry from bit 3 to bit 4 in the result of an addition. CF is a flag set if there is a carry from bit 7 to bit 8. Explain the function performed by the DAA instruction.",
+    "body": "**DAA (Decimal Adjust AL after Addition)** corrects the binary sum left in register **AL** after adding two **packed BCD** (two decimal digits per byte, 0–9 per nibble) numbers so the result returns to valid **packed BCD**:\n- **Lower nibble check:** If **$(AL \\& \\text{0x0F}) > 9$** or auxiliary carry **AF = 1**, adding **6** skips the 6 invalid hex codes (`A–F`) into the next decimal decade and sets **AF = 1**.\n- **Upper nibble check:** If **$AL > \\text{0x9F}$** or carry **CF = 1**, adding **0x60** corrects the tens digit identically and sets **CF = 1** (decimal carry-out).",
+    "citation": {
+      "label": "Wikipedia · Signed number representations",
+      "url": "https://en.wikipedia.org/wiki/Signed_number_representations"
+    }
+  },
+  "sem2_coa_2022_48_q7_s1": {
+    "text": "A non-pipelined processor has a clock rate of 2.5 GHz and an average CPI (cycles per instruction) of 4. An upgrade to the processor introduces a five-stage pipeline. However, due to internal pipeline delays, such as latch delay, the clock rate of the new processor has to be reduced to 2 GHz.<br/>1. What is the speedup achieved for a typical program?<br/>2. What is the MIPS rate for each processor?",
+    "body": "**Given:** Non-pipelined: **2.5 GHz**, CPI = **4**. Pipelined (5-stage, ideal CPI = **1**): **2.0 GHz**.\n1. **MIPS Rate:**\n   - Non-pipelined: $\\text{MIPS}_{\\text{old}} = \\dfrac{2500\\text{ MHz}}{4} = \\mathbf{625\\text{ MIPS}}$.\n   - Pipelined (ideal): $\\text{MIPS}_{\\text{new}} = \\dfrac{2000\\text{ MHz}}{1} = \\mathbf{2000\\text{ MIPS}}$.\n2. **Speedup Achieved:**\n   $$S = \\frac{\\text{MIPS}_{\\text{new}}}{\\text{MIPS}_{\\text{old}}} = \\frac{2000}{625} = \\mathbf{3.20}$$",
+    "citation": {
+      "label": "Wikipedia · Instruction pipelining",
+      "url": "https://en.wikipedia.org/wiki/Instruction_pipelining"
+    }
+  },
+  "sem2_coa_2022_48_q8_s1": {
+    "text": "Briefly explain the two basic approaches used to minimize register-memory operations on RISC machines.",
+    "body": "**Two RISC Approaches to Minimize Register–Memory Operations:**\n1. **Large Register File / Register Windows** (e.g., SPARC): Keeps more local variables & procedure parameters on-chip, reducing stack spills.\n2. **Compiler-Based Graph-Coloring Register Allocation:** Maps the most frequently accessed live variables directly into the large GPR bank across loops and calls.",
+    "citation": {
+      "label": "Wikipedia · RISC",
+      "url": "https://en.wikipedia.org/wiki/RISC"
+    }
+  },
+  "sem2_coa_2022_48_q8_s2": {
+    "text": "A computer has 16 registers, an ALU with 32 operations, and a shifter with 8 operations, all connected to a common bus system. (i) Formulate a control word for micro-operation. (ii) Show the bits of the control word that specify the micro-operation \\( R4 \\leftarrow R5+R6 \\).",
+    "body": "**Control Word Format** (16 registers = **4 bits each**; 32 ALU ops = **5 bits**; 8 shift ops = **3 bits**):\n- **Fields:** **SELA (4b) | SELB (4b) | SELD (4b) | ALU OPR (5b) | SHF (3b)** = **20 bits total**.\n- **For $R4 \\leftarrow R5 + R6$:**\n  - `SELA` = $R_5 = \\mathbf{0101}$\n  - `SELB` = $R_6 = \\mathbf{0110}$\n  - `SELD` = $R_4 = \\mathbf{0100}$\n  - `OPR` = ADD (e.g., `00010` — depends on ALU opcode assignment)\n  - `SHF` = No shift (`000`)",
+    "citation": {
+      "label": "Wikipedia · Microcode",
+      "url": "https://en.wikipedia.org/wiki/Microcode"
+    }
+  },
+  "sem2_coa_2022_48_q9_s1": {
+    "text": "Let a be the percentage of a program code that can be executed simultaneously by n processors in a computer system. Assume that the remaining code must be executed sequentially by a single processor. Each processor has an execution rate of x MIPS.<br/>Derive an expression for the effective MIPS rate when using the system for exclusive execution of this program, in terms of n, a and x.",
+    "body": "**Amdahl's Law Derivation for Effective MIPS:**\nLet fraction $p = a/100$ execute in parallel across **$n$ processors** (combined rate $nx$ MIPS), and remaining fraction $1 - p$ execute sequentially on **1 processor** (rate $x$ MIPS). Total execution time for $I$ instructions:\n$$T = \\frac{(1 - p)I}{x} + \\frac{pI}{nx} = \\frac{I}{x}\\left[(1 - p) + \\frac{p}{n}\\right]$$\nEffective MIPS rate $= I / T$:\n$$\\boxed{\\text{MIPS}_{\\text{eff}} = \\frac{n\\,x}{n(1 - p) + p} = \\frac{100\\,n\\,x}{n(100 - a) + a}}$$",
+    "citation": {
+      "label": "Wikipedia · Amdahl's law",
+      "url": "https://en.wikipedia.org/wiki/Amdahl%27s_law"
+    }
+  },
+  "sem2_coa_2019_49_q2_s1": {
+    "text": "How do instruction set, compiler technology, CPU implementation and control, and cache and memory hierarchy affect the CPU performance? Justify the effects in terms of program length, clock rate and effective CPI.",
+    "body": "Using the classic CPU Performance Equation:\n$$T_{\\text{CPU}} = \\frac{\\text{Instruction Count (IC)} \\times \\text{CPI}}{\\text{Clock Rate}}$$\n- **Instruction Set (ISA):** Determines **IC** (CISC lowers IC) and **CPI** (RISC lowers CPI & simplifies pipelining).\n- **Compiler Technology:** Optimizes code generation to cut **IC** and eliminate stalls (lowering effective **CPI**).\n- **CPU Implementation & Control:** Pipelining, superscalar issue, and hardwired control directly boost **clock rate** and reduce **CPI**.\n- **Cache & Memory Hierarchy:** Raising hit rate drastically reduces average memory access time (**AMAT**), keeping effective **CPI** low.",
+    "citation": {
+      "label": "Wikipedia · Instruction pipelining",
+      "url": "https://en.wikipedia.org/wiki/Instruction_pipelining"
+    }
+  },
+  "sem2_coa_2019_49_q2_s2": {
+    "text": "How is virtual memory managed using paging and TLB? Explain with suitable example.",
+    "body": "**Virtual Memory Using Paging + TLB:** Programs generate virtual addresses split into **(Virtual Page Number, Page Offset)**.\n1. Hardware checks the fast **TLB** (associative cache of recent VPN → PFN mappings).\n2. On a **TLB hit**, the physical frame number (PFN) combines with the unchanged page offset in ~1 cycle.\n3. On a **TLB miss**, the **MMU** searches the **Page Table** in RAM (loading the page from disk via OS **page fault** if invalid), updates the TLB, and completes the translation.\n*Example:* With 4 KB pages (12-bit offset), virtual address **0x0040102A** has VPN **0x00401** and offset **0x02A**; if frame is **0x0007F**, physical address = **0x0007F02A**.",
+    "citation": {
+      "label": "Wikipedia · Virtual memory",
+      "url": "https://en.wikipedia.org/wiki/Virtual_memory"
+    }
+  },
+  "sem2_coa_2019_49_q3_s1": {
+    "text": "Explain register reference and memory reference instructions in detail with suitable examples.",
+    "body": "- **Memory-Reference Instructions** (Mano opcode **000–110**, bit 15 = I indirect flag): Access RAM via a 12-bit address field—e.g., **LDA** (load AC), **STA** (store AC), **ADD**, **AND**, **BUN** (branch), **BSA** (call subroutine), **ISZ**.\n- **Register-Reference Instructions** (opcode **111**, I = **0**): Operate solely on AC/E/status bits with **no memory access**—e.g., **CLA** (clear AC), **CMA** (complement AC), **INC** (increment AC), **CIR/CIL** (shift), **HLT** (halt).",
+    "citation": {
+      "label": "Wikipedia · Instruction cycle",
+      "url": "https://en.wikipedia.org/wiki/Instruction_cycle"
+    }
+  },
+  "sem2_coa_2019_49_q3_s2": {
+    "text": "Draw the block diagram of control unit of basic computer. Explain in detail with control timing diagrams.",
+    "body": "**Basic Computer Control Unit (Hardwired):** Contains **IR** (16b) → **3×8 Opcode Decoder** ($D_0\\text{–}D_7$), indirect bit **$I$**, **4-bit Sequence Counter (SC)** → **4×16 Timing Decoder** ($T_0\\text{–}T_{15}$), and **Control Logic Gates** generating read/write/load/clear signals.\n- $T_0$: **AR ← PC**\n- $T_1$: **IR ← M[AR]; PC ← PC + 1**\n- $T_2$: Decode $D_0\\text{–}D_7$, $I$, and **AR ← IR(0–11)**\n- $T_3$: Indirect fetch (if $D_7' I = 1$) or execute register/I/O instruction; $T_4\\text{–}T_6$: Execute memory-reference instruction and **CLR SC**.",
+    "citation": {
+      "label": "Wikipedia · Control unit",
+      "url": "https://en.wikipedia.org/wiki/Control_unit"
+    }
+  },
+  "sem2_coa_2019_49_q4_s1": {
+    "text": "Explain one, two and three-address instruction with suitable examples.",
+    "body": "Evaluating $X = (A + B) \\times (C + D)$:\n- **3-Address** (*dest, src1, src2*): **ADD R1, A, B; ADD R2, C, D; MUL X, R1, R2** (3 instructions, longest format).\n- **2-Address** (*dest/src1, src2*): **MOV R1, A; ADD R1, B; MOV R2, C; ADD R2, D; MUL R1, R2; MOV X, R1** (6 instructions).\n- **1-Address** (uses **AC** implicitly): **LOAD A; ADD B; STORE T; LOAD C; ADD D; MUL T; STORE X** (7 instructions).",
+    "citation": {
+      "label": "Wikipedia · Addressing mode",
+      "url": "https://en.wikipedia.org/wiki/Addressing_mode"
+    }
+  },
+  "sem2_coa_2019_49_q4_s2": {
+    "text": "Give an integrated diagram, showing the TLB and cache operations for a logical/virtual address generated by a processor.",
+    "body": "**Integrated TLB + Cache Lookup Flow:**\nCPU outputs **Virtual Address = [VPN | Offset]** → (1) **TLB** translates VPN → **PFN** (on miss, Page Table walk / page fault) → (2) Form **Physical Address = [PFN | Offset]** → (3) Split PA into **[Tag | Index | Block Offset]** → (4) Lookup **Cache** (on hit, return word directly; on miss, fetch block from **Main Memory** into cache and deliver word to CPU). *(VIPT caches overlap TLB lookup with cache-set indexing using page-offset bits!)*",
+    "citation": {
+      "label": "Wikipedia · Translation lookaside buffer",
+      "url": "https://en.wikipedia.org/wiki/Translation_lookaside_buffer"
+    }
+  },
+  "sem2_coa_2019_49_q5_s1": {
+    "text": "Explain the daisy chaining mechanism for bus arbitration. Analzye the three bus arbitration methods-daisy chaining, polling and independent requesting with respect to communication reliability in the even of hardware failures.",
+    "body": "**Daisy-Chaining Bus Arbitration:** All devices share a single **Bus Request (BR)** line; **Bus Grant (BG)** passes serially from highest-priority device to lowest. First requesting device blocks BG downstream and claims **Bus Busy**.\n**Reliability Comparison under Hardware Failures:**\n- **Daisy Chaining:** Cheapest/simplest, but **poor reliability** — one dead device in the chain breaks BG for **all lower-priority devices** (single point of failure) and risks starvation.\n- **Polling:** Controller cycles device addresses on poll lines; if one device fails, others keep working (better fault isolation), though limited by controller failure.\n- **Independent Requesting:** Each device has dedicated **BR_i / BG_i** lines to arbiter; **highest reliability & speed** (fault in one device never blocks others), at highest pin/wiring cost.",
+    "citation": {
+      "label": "Wikipedia · Bus (computing)",
+      "url": "https://en.wikipedia.org/wiki/Bus_(computing)"
+    }
+  },
+  "sem2_coa_2019_49_q5_s2": {
+    "text": "Give the block diagram of microprogram sequencer for a control memory and explain it properly.",
+    "body": "**Microprogram Sequencer** (control-memory address generator): Feeds the **Control Address Register (CAR)** via a 4:1 MUX selecting from: (1) **CAR + 1** (next sequential microinstruction), (2) **Branch address** (from microinstruction field gated by status/condition bits), (3) **Subroutine Register (SBR)** (return from micro-subroutine), or (4) **Mapping logic** (converts opcode bits into starting micro-routine address).",
+    "citation": {
+      "label": "Wikipedia · Microcode",
+      "url": "https://en.wikipedia.org/wiki/Microcode"
+    }
+  },
+  "sem2_coa_2019_49_q6_s1": {
+    "text": "What do you understand by hardwired control? Give various methods to design hardwired control unit. Describe any one with suitable example.",
+    "body": "**Hardwired Control** generates control signals directly via **fixed combinational logic gates and flip-flops** (fastest, suited to RISC).\n**Design Methods:** (1) **State-table method** (classical FSM), (2) **Delay-element method**, (3) **Sequence-counter (one-hot/timing-decoder) method** (Mano's basic computer — uses $T_0\\text{–}T_{15}$ and opcode decoder $D_0\\text{–}D_7$ combined into direct Boolean equations like $\\text{LD(AR)} = T_0 + T_2 + D_7' I T_3$).",
+    "citation": {
+      "label": "Wikipedia · Control unit",
+      "url": "https://en.wikipedia.org/wiki/Control_unit"
+    }
+  },
+  "sem2_coa_2019_49_q6_s2": {
+    "text": "Describe autoincrement and autodecrement addressing modes with proper examples.",
+    "body": "- **Autoincrement Mode:** Register holds effective address $EA$, and **after** accessing the operand, the register is incremented by operand size ($EA = R;\\; R \\leftarrow R + d$). *Example:* **MOV R1, (R2)+** (reads array element and advances pointer to next element).\n- **Autodecrement Mode:** Register is decremented **before** accessing memory ($R \\leftarrow R - d;\\; EA = R$). *Example:* **MOV -(SP), R1** (standard **stack PUSH** operation).",
+    "citation": {
+      "label": "Wikipedia · Addressing mode",
+      "url": "https://en.wikipedia.org/wiki/Addressing_mode"
+    }
+  },
+  "sem2_coa_2019_49_q7_s1": {
+    "text": "What is direct memory access? Explain. Give block diagram of circuitry required for direct memory access.",
+    "body": "**Direct Memory Access (DMA)** allows high-speed peripherals to transfer data blocks directly to/from RAM without involving the CPU for every word. **DMA Controller Block Diagram:** Includes **Address Register**, **Word Count Register**, **Control/Status Register**, **Data Register**, **Address/Data/Control bus interfaces**, **DMA Request (DREQ) / Acknowledge (DACK)** to device, and **HOLD (BR) / HLDA (BG)** plus **INT** lines to the CPU.",
+    "citation": {
+      "label": "Wikipedia · Direct memory access",
+      "url": "https://en.wikipedia.org/wiki/Direct_memory_access"
+    }
+  },
+  "sem2_coa_2019_49_q7_s2": {
+    "text": "A digital computer has a common bus system of 16 registers of 32 bits each. The bus is constructed with multiplexers. (i) How many selection inputs are there in each multiplexer? (ii) What size of multiplexers is needed?",
+    "body": "**Given:** Common bus connecting **16 registers** of **32 bits** each using multiplexers.\n- **(i) Selection inputs per multiplexer:** $\\log_2(16) = \\mathbf{4\\text{ select lines}}$ ($S_3 S_2 S_1 S_0$).\n- **(ii) Size & count of multiplexers:** **32 multiplexers**, each of size **16 × 1 (16:1 MUX)** (one MUX per bit position across all 16 registers).",
+    "citation": {
+      "label": "Wikipedia · Bus (computing)",
+      "url": "https://en.wikipedia.org/wiki/Bus_(computing)"
+    }
+  },
+  "sem2_coa_2019_49_q8_s1": {
+    "text": "When do you say the floating point number is normalized? Explain how floating point representation of number is done. Represent the number (+46.25) as floating point binary number with 32 bits.",
+    "body": "A binary floating-point number is **normalized** when its significand has a **single leading 1** before the binary point (**$1.m \\times 2^e$**), maximizing precision and ensuring unique representation.\n\n**IEEE 754 32-Bit Single-Precision Representation of $+46.25$:**\n1. Sign bit: **s = 0** (positive).\n2. Convert to binary: $46 = 32+8+4+2 = 101110_2$; $0.25 = .01_2$ $\\implies 46.25 = 101110.01_2$.\n3. Normalize: $1.0111001_2 \\times 2^{\\mathbf{5}}$.\n4. Biased exponent: $e = 5 + 127 = 132 = \\mathbf{10000100_2}$.\n5. Mantissa (23 bits, drop leading 1): **01110010000000000000000**.\n\n**Final 32-bit Binary** *(verified in Node)*:\n**0 10000100 01110010000000000000000** = **0x42390000**",
+    "citation": {
+      "label": "Wikipedia · IEEE 754",
+      "url": "https://en.wikipedia.org/wiki/IEEE_754"
+    }
+  },
+  "sem2_coa_2019_49_q8_s2": {
+    "text": "What are hazards in pipeline architecture? Explain its type with suitable example.",
+    "body": "**Pipeline Hazards:** (1) **Structural** (shared hardware conflict, e.g., single memory port); (2) **Data** (**RAW/WAR/WAW** dependencies, e.g., *ADD R1,R2,R3* then *SUB R4,R1,R5* → fixed by forwarding); (3) **Control** (branches flush wrong prefetched instructions → fixed by branch prediction).",
+    "citation": {
+      "label": "Wikipedia · Hazard (computer architecture)",
+      "url": "https://en.wikipedia.org/wiki/Hazard_(computer_architecture)"
+    }
+  },
+  "sem2_coa_2019_49_q9_s1": {
+    "text": "What is array processor? Explain SIMD array processor with suitable example.",
+    "body": "An **Array Processor (SIMD — Single Instruction, Multiple Data)** contains **multiple synchronized Processing Elements (PEs)** controlled by a single Control Unit that broadcasts the **same instruction** simultaneously to all PEs operating on **different data elements**. *Example:* **Vector/matrix addition**, image pixel filtering, **GPUs / AVX-512** SIMD lanes, and scientific simulations.",
+    "citation": {
+      "label": "Wikipedia · Flynn's taxonomy",
+      "url": "https://en.wikipedia.org/wiki/Flynn%27s_taxonomy"
+    }
+  },
+  "sem2_coa_2019_49_q9_s2": {
+    "text": "A DMA controller transfers 16-bit words to memory using cycle stealing. The words are assembled from a device that transmits characters at the rate of 2400 characters per second. The CPU is fetching and executing instructions at an average rate of 1 million instructions per second. By how much will the CPU be slowed down because of DMA transfer?",
+    "body": "**Given:** 2400 characters/s (= 2400 bytes/s) packed into **16-bit (2-byte) words**; CPU executes **1,000,000 instructions/s** (1 MIPS).\n- **DMA word transfer rate:** $2400 / 2 = \\mathbf{1200\\text{ words/s}}$ (steals 1200 memory cycles/s).\n- **CPU slowdown fraction:**\n  $$\\frac{1200}{1{,}000{,}000} \\times 100\\% = \\mathbf{0.12\\%}$$\n*(CPU runs **0.12% slower** due to cycle-stealing DMA.)*",
+    "citation": {
+      "label": "Wikipedia · Direct memory access",
+      "url": "https://en.wikipedia.org/wiki/Direct_memory_access"
+    }
+  },
+  "sem2_coa_2017_50_q1_s1": {
+    "text": "Write the range of decimal integer can be represented by n-bit 2's complement representation.",
+    "body": "Range of an **$n$-bit 2's complement signed integer**:\n$$\\mathbf{-2^{n-1} \\quad \\text{to} \\quad +(2^{n-1} - 1)}$$",
+    "citation": {
+      "label": "Wikipedia · Signed number representations",
+      "url": "https://en.wikipedia.org/wiki/Signed_number_representations"
+    }
+  },
+  "sem2_coa_2017_50_q1_s2": {
+    "text": "Justify the statement \"Stack computer consists of an operation code only with no address field\".",
+    "body": "A **stack (zero-address) computer** evaluates instructions implicitly using the **top one or two elements of the hardware stack** (e.g., **ADD** pops $A$ and $B$, pushes $A+B$). Only **PUSH/POP** need a memory address; ALU instructions require **only the opcode**.",
+    "citation": {
+      "label": "Wikipedia · Addressing mode",
+      "url": "https://en.wikipedia.org/wiki/Addressing_mode"
+    }
+  },
+  "sem2_coa_2017_50_q1_s3": {
+    "text": "What do you mean by Arithmetic shift left operation?",
+    "body": "**Arithmetic Shift Left (ASL):** Shifts all bits one position left and inserts **0** into the LSB, effectively **multiplying a signed integer by 2**. Overflow occurs if the **sign bit (MSB) changes** after shifting.",
+    "citation": {
+      "label": "Wikipedia · Signed number representations",
+      "url": "https://en.wikipedia.org/wiki/Signed_number_representations"
+    }
+  },
+  "sem2_coa_2017_50_q1_s4": {
+    "text": "What do you mean by locality of reference?",
+    "body": "**Locality of Reference** is the tendency of programs to access a relatively small subset of memory repeatedly: **temporal locality** (recently used items reused soon, e.g., loop counters) and **spatial locality** (nearby addresses accessed soon, e.g., array elements). It is what makes **caches** effective.",
+    "citation": {
+      "label": "Wikipedia · CPU cache",
+      "url": "https://en.wikipedia.org/wiki/CPU_cache"
+    }
+  },
+  "sem2_coa_2017_50_q1_s5": {
+    "text": "What are the properties of an ideal instruction set computer.",
+    "body": "**Properties of an Ideal Instruction Set:** **Complete** (expresses any computation), **Efficient** (fast, compact code), **Regular / Orthogonal** (uniform rules across opcodes & registers), and **Backward-compatible** with minimal redundant instructions.",
+    "citation": {
+      "label": "Wikipedia · Addressing mode",
+      "url": "https://en.wikipedia.org/wiki/Addressing_mode"
+    }
+  },
+  "sem2_coa_2017_50_q1_s6": {
+    "text": "Define the term hardware polling.",
+    "body": "**Hardware Polling:** The CPU (or dedicated controller) **periodically queries each I/O device's status/ready flag** in sequence to check which device needs servicing — simple, but wastes CPU time compared to interrupts.",
+    "citation": {
+      "label": "Wikipedia · Interrupt",
+      "url": "https://en.wikipedia.org/wiki/Interrupt"
+    }
+  },
+  "sem2_coa_2017_50_q1_s7": {
+    "text": "What do you mean by data hazards in pipelining?",
+    "body": "**Data hazards** occur when closely spaced pipelined instructions share a register/memory operand before the earlier instruction finishes writing it (**RAW**, **WAR**, **WAW** dependencies), causing stale reads unless resolved by **forwarding** or **stalls**.",
+    "citation": {
+      "label": "Wikipedia · Hazard (computer architecture)",
+      "url": "https://en.wikipedia.org/wiki/Hazard_(computer_architecture)"
+    }
+  },
+  "sem2_coa_2017_50_q1_s8": {
+    "text": "Explain indirect address mode, and how the effective address in calculated in this case.",
+    "body": "In **Indirect Addressing Mode**, the instruction's address field points to a **memory location containing the actual effective address** of the operand:\n$$EA = M[A]$$",
+    "citation": {
+      "label": "Wikipedia · Addressing mode",
+      "url": "https://en.wikipedia.org/wiki/Addressing_mode"
+    }
+  },
+  "sem2_coa_2017_50_q1_s9": {
+    "text": "Explain the use of subroutine with the help of suitable example.",
+    "body": "A **subroutine** is a reusable block of instructions called via **CALL/BSA** (which saves the return address) and exited via **RET**. *Example:* Calling a **printf()** or **sort()** helper from multiple places eliminates code duplication and simplifies maintenance.",
+    "citation": {
+      "label": "Wikipedia · Instruction cycle",
+      "url": "https://en.wikipedia.org/wiki/Instruction_cycle"
+    }
+  },
+  "sem2_coa_2017_50_q2_s1": {
+    "text": "Why is read and write control lines in a DMA controller bidirectional? Under what condition and for what purpose are they used as inputs?",
+    "body": "A DMA controller's **RD** and **WR** lines are **bidirectional** because it alternates between two roles:\n- **As Inputs (Slave / Idle mode):** When the **CPU is configuring** the DMA's internal address, word-count, and control registers (CPU drives RD/WR).\n- **As Outputs (Master / Active DMA mode):** Once **HLDA** is granted, the DMA controller itself drives **RD/WR** on the system bus to transfer data directly between **RAM and the I/O peripheral**.",
+    "citation": {
+      "label": "Wikipedia · Direct memory access",
+      "url": "https://en.wikipedia.org/wiki/Direct_memory_access"
+    }
+  },
+  "sem2_coa_2017_50_q3_s1": {
+    "text": "Explain the concept of virtual memory with the help of diagram. Explain how virtual address in mapped to actual physical address.",
+    "body": "**Virtual Memory** gives each process an illusion of a huge contiguous private address space larger than physical RAM by paging inactive blocks to disk (**swap space**). CPU generates **Virtual Address = [VPN | Offset]** → **TLB** lookup (fast cache) → on miss, **MMU Page Table** lookup in RAM translates **VPN → PFN** → **Physical Address = [PFN | Offset]** (if page isn't in RAM, OS handles a **page fault**).",
+    "citation": {
+      "label": "Wikipedia · Virtual memory",
+      "url": "https://en.wikipedia.org/wiki/Virtual_memory"
+    }
+  },
+  "sem2_coa_2017_50_q4_s1": {
+    "text": "What is meant by Addressing Mode? Explain at least five different Addressing Modes with an example.",
+    "body": "**Addressing Modes:** Specify how the effective address is computed. Five examples: (1) **Immediate** (*MOV R1, #5*), (2) **Register** (*ADD R1, R2*), (3) **Direct** (*LOAD R1, [1000]*), (4) **Indirect** (*LOAD R1, ([1000])*), (5) **Indexed** (*LOAD R1, 4(R2)*).",
+    "citation": {
+      "label": "Wikipedia · Addressing mode",
+      "url": "https://en.wikipedia.org/wiki/Addressing_mode"
+    }
+  },
+  "sem2_coa_2017_50_q5_s1": {
+    "text": "What are the different conflicts that will arise in pipeline (elaborate)? How do you remove the conflicts?",
+    "body": "**Pipeline Conflicts (Hazards) & Solutions:**\n1. **Structural conflicts** (hardware contention) → *Fix:* duplicate hardware / split I-cache and D-cache.\n2. **Data conflicts** (RAW/WAR/WAW) → *Fix:* **operand forwarding/bypassing**, **register renaming**, compiler scheduling, or stalls.\n3. **Control conflicts** (branches) → *Fix:* **branch prediction**, delayed branches, branch target buffer.",
+    "citation": {
+      "label": "Wikipedia · Hazard (computer architecture)",
+      "url": "https://en.wikipedia.org/wiki/Hazard_(computer_architecture)"
+    }
+  },
+  "sem2_coa_2017_50_q6_s1": {
+    "text": "Explain Von Neumann Architecture. What are its drawbacks?",
+    "body": "**Von Neumann Architecture:** Stored-program computer keeping **both instructions and data in the same shared memory**, fetched sequentially over a single shared bus by the CPU (CU + ALU + Registers).\n**Drawbacks:** **Von Neumann bottleneck** (CPU stalls waiting on single shared memory bus for both instruction fetch and data access) and risk of accidental code/data overwriting without protection.",
+    "citation": {
+      "label": "Wikipedia · Von Neumann architecture",
+      "url": "https://en.wikipedia.org/wiki/Von_Neumann_architecture"
+    }
+  },
+  "sem2_coa_2017_50_q7_s1": {
+    "text": "What is a page fault? What does a page fault signify? Explain the different page replacement algorithms which determine the page to be removed in case of full memory.",
+    "body": "A **page fault** occurs when a process accesses a virtual page whose **valid/present bit is 0** (not currently loaded in physical RAM). It signifies the OS must pause the process, **load the missing page from disk**, update the page table (evicting a victim page if RAM is full), and resume.\n**Page Replacement Algorithms:** **OPT (Belady's optimal)**, **FIFO** (suffers Belady's anomaly), **LRU** (Least Recently Used — best practical locality), **Clock / Second-Chance**.",
+    "citation": {
+      "label": "Wikipedia · Virtual memory",
+      "url": "https://en.wikipedia.org/wiki/Virtual_memory"
+    }
+  },
+  "sem2_coa_2017_50_q8_s1": {
+    "text": "Why does I/O interrupt make more efficient use of the CPU? Explain the sequence of operations that take place in an interrupt driven I/O transfer.",
+    "body": "**Interrupt-driven I/O** avoids wasteful busy-wait polling loops, letting the CPU execute useful instructions until the device is actually ready.\n**Sequence:** (1) Device asserts **INT** → (2) CPU finishes current instruction → (3) CPU saves **PC & PSW/flags** on stack → (4) CPU sends **INTA**, jumps to **ISR** via interrupt vector → (5) ISR services device & clears flag → (6) **IRET** restores PC/PSW and resumes interrupted program.",
+    "citation": {
+      "label": "Wikipedia · Interrupt",
+      "url": "https://en.wikipedia.org/wiki/Interrupt"
+    }
+  },
+  "sem2_coa_2017_50_q9_s1": {
+    "text": "How many ROM chips are required to produce a memory capacity of 4096 bytes? How many address lines are required to access the 4096 bytes? How many of these addresses will be common to all these chips?",
+    "body": "*Note: The **individual ROM chip capacity** (e.g., 128×8 or 512×8) was **omitted** in the digitized prompt text.*\n\n- **Total address lines for 4096 bytes ($2^{12}$):** **$log_2(4096) = mathbf{12}$ address lines** ($A_0\\text{–}A_{11}$).\n- **General formulas** for a chip of size **$2^m \\times 8$ bytes**:\n  - Chips needed $= \\dfrac{4096}{2^m}$\n  - Common address lines to all chips $= m$ (remaining $12 - m$ lines feed a chip-select decoder).\n- *Classic Mano textbook example (if each ROM chip is **128 × 8** bytes, $2^7$):* **$4096 / 128 = \\mathbf{32}$ chips**, **7 common address lines** ($A_0\\text{–}A_6$), and **5 decoder lines** ($A_7\\text{–}A_{11}$).",
+    "citation": {
+      "label": "Wikipedia · Memory hierarchy",
+      "url": "https://en.wikipedia.org/wiki/Memory_hierarchy"
+    }
   }
 }
