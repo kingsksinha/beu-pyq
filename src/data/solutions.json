@@ -63496,5 +63496,157 @@
       "url": "https://en.wikipedia.org/wiki/Sustainable_development"
     },
     "index": 3
+  },
+  "sem1_iwd_2026_100219_q2_s1": {
+    "text": "Define Internet. Describe Client-Server Architecture and 3-Tier Web Architecture with neat diagrams.",
+    "body": "**Definition of Internet:** The Internet is a global network of interconnected computer networks that communicate using the standardized TCP/IP protocol suite to exchange data, host services, and connect billions of devices worldwide.\n\n**1. Client-Server Architecture (2-Tier):**\n- **Client:** The user-facing device or application (e.g., web browser) that sends HTTP/HTTPS requests.\n- **Server:** A dedicated host that processes requests, executes logic, accesses files/databases, and sends back responses.\n- **Diagram:**\n```text\n[ Client (Browser) ]  --- HTTP Request --->  [ Web Server + Data ]\n                      <-- HTTP Response ---\n```\n- **Advantage:** Centralized control, easier maintenance, and security. **Limitation:** Server can become a bottleneck under heavy load.\n\n**2. 3-Tier Web Architecture:** Separates an application into three independent logical and physical layers:\n1. **Presentation Tier (Client):** HTML/CSS/JS running in the browser; handles UI and user input.\n2. **Application / Logic Tier (App Server):** Processes business rules, authentication, and API routing.\n3. **Data Tier (Database Server):** Stores, indexes, and retrieves persistent data (e.g., PostgreSQL, MySQL).\n- **Diagram:**\n```text\n[ Presentation Tier ] <---> [ Application Tier ] <---> [ Data Tier ]\n    (Web Browser)            (Server / API)             (Database)\n```\n- **Advantages:** Independent scalability, improved security (database is never directly exposed to clients), and easier maintenance and updates.",
+    "citation": {
+      "label": "MDN Web Docs — How does the Internet work?",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Howto/Web_mechanics/How_does_the_Internet_work"
+    }
+  },
+  "sem1_iwd_2026_100219_q2_s2": {
+    "text": "Discuss URL, HTTP Protocol, MIME Types and Web Hosting.",
+    "body": "**1. URL (Uniform Resource Locator):** The unique address used to locate and access a resource on the web. General syntax: `scheme://host:port/path?query#fragment` (e.g., `https://example.com:443/docs/index.html?page=2#intro`).\n- *Scheme:* Protocol (`http`, `https`).\n- *Host:* Domain name or IP address of the server.\n- *Port:* Optional port number (default `80` for HTTP, `443` for HTTPS).\n- *Path / Query / Fragment:* Resource location, key-value parameters, and in-page anchor.\n\n**2. HTTP (HyperText Transfer Protocol):** A stateless application-layer request–response protocol built on TCP/IP for transferring hypermedia resources. Common methods include `GET` (retrieve), `POST` (submit/create), `PUT` (replace), `PATCH` (update), and `DELETE` (remove). Responses carry status codes such as `200 OK`, `301 Moved Permanently`, `404 Not Found`, and `500 Internal Server Error`. HTTPS wraps HTTP in TLS encryption.\n\n**3. MIME Types (Multipurpose Internet Mail Extensions):** Standardized labels (`type/subtype`) sent in the `Content-Type` header so browsers know how to interpret a file regardless of its extension. Examples: `text/html`, `text/css`, `application/javascript`, `application/json`, `image/png`, `video/mp4`.\n\n**4. Web Hosting:** A service that stores website files on internet-connected servers so users can access them 24/7 via a domain name. Common hosting models include shared hosting, VPS (Virtual Private Server), dedicated server hosting, and cloud hosting.",
+    "citation": {
+      "label": "MDN Web Docs — Overview of HTTP",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Overview"
+    }
+  },
+  "sem1_iwd_2026_100219_q3_s1": {
+    "text": "Explain the structure of an HTML document. Discuss HTML elements, headings, paragraphs, hyperlinks, lists and images with examples.",
+    "body": "**Structure of an HTML5 Document:**\n```html\n<!DOCTYPE html>\n<html lang=\"en\">\n  <head>\n    <meta charset=\"UTF-8\">\n    <title>Sample Page</title>\n  </head>\n  <body>\n    <h1>Main Heading</h1>\n    <p>This is a paragraph with a <a href=\"https://example.com\">hyperlink</a>.</p>\n    <ul>\n      <li>Unordered item 1</li>\n      <li>Unordered item 2</li>\n    </ul>\n    <ol>\n      <li>Ordered item 1</li>\n    </ol>\n    <img src=\"photo.jpg\" alt=\"Descriptive text\" width=\"300\">\n  </body>\n</html>\n```\n**Key Components:**\n- `<!DOCTYPE html>`: Declares HTML5 standards mode.\n- `<html>`: Root element enclosing the entire document.\n- `<head>`: Metadata container (`<meta>`, `<title>`, `<link>`, `<style>`). Not displayed directly in the page body.\n- `<body>`: Contains all visible content rendered by the browser.\n- **HTML Elements:** Consist of an opening tag, content, and closing tag (e.g., `<p>Hello</p>`). Void elements such as `<img ...>`, `<br>`, and `<hr>` have no closing tag.\n- **Headings (`<h1>`–`<h6>`):** Define semantic hierarchy from most important (`<h1>`) to least (`<h6>`).\n- **Paragraphs (`<p>`):** Define blocks of running text with vertical spacing.\n- **Hyperlinks (`<a>`):** Use the `href` attribute to link to external URLs, internal pages, or `#id` anchors.\n- **Lists:** Unordered (`<ul>` with `<li>`), ordered (`<ol>` with `<li>`), and description lists (`<dl>`, `<dt>`, `<dd>`).\n- **Images (`<img>`):** Embed graphics using `src` (file path/URL) and `alt` (accessibility fallback text).",
+    "citation": {
+      "label": "MDN Web Docs — Basic HTML syntax",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content/Basic_HTML_syntax"
+    }
+  },
+  "sem1_iwd_2026_100219_q3_s2": {
+    "text": "Explain HTML tables, frames, Div and Span tags, Character Entities and URL Encoding with suitable examples.",
+    "body": "**1. HTML Tables:** Organize tabular data into rows (`<tr>`), header cells (`<th>`), and data cells (`<td>`), optionally grouped with `<thead>`, `<tbody>`, and `<tfoot>`. `colspan` and `rowspan` merge cells across columns or rows.\n```html\n<table border=\"1\">\n  <thead><tr><th>Subject</th><th>Marks</th></tr></thead>\n  <tbody><tr><td>IWD</td><td>88</td></tr></tbody>\n</table>\n```\n\n**2. Frames (`<iframe>`):** Legacy HTML4 used `<frameset>`/`<frame>` (now obsolete in HTML5). Modern HTML5 uses `<iframe>` to embed an external page or document inline:\n```html\n<iframe src=\"https://example.com\" width=\"400\" height=\"250\" title=\"Embedded Page\"></iframe>\n```\n\n**3. `<div>` and `<span>`:**\n- `<div>` is a **block-level** generic container used to group sections for layout and CSS styling (starts on a new line).\n- `<span>` is an **inline** generic container used to style a small portion of text inside a line without breaking the flow.\n\n**4. Character Entities:** Used to display reserved HTML characters or symbols safely: `&lt;` (`<`), `&gt;` (`>`), `&amp;` (`&`), `&quot;` (`\"`), `&nbsp;` (non-breaking space), `&copy;` (`©`).\n\n**5. URL Encoding (Percent-Encoding):** Converts unsafe or non-ASCII characters in URLs into `%` followed by two hexadecimal digits. For example, a space becomes `%20`, `&` becomes `%26`, and `?` becomes `%3F`.",
+    "citation": {
+      "label": "MDN Web Docs — HTML table basics",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content/HTML_table_basics"
+    }
+  },
+  "sem1_iwd_2026_100219_q4_s1": {
+    "text": "Explain HTML Forms and Form Controls with suitable examples.",
+    "body": "**HTML Forms:** Collect user input and submit it to a server endpoint specified by `action` using an HTTP `method` (`GET` or `POST`).\n**Common Form Controls:**\n- **Text / Email / Password inputs:** `<input type=\"text\">`, `<input type=\"email\">`, `<input type=\"password\">`.\n- **Radio buttons:** Mutually exclusive choices sharing the same `name`.\n- **Checkboxes:** Multiple independent selections.\n- **Dropdown list:** `<select>` with `<option>` items.\n- **Multi-line text:** `<textarea>`.\n- **Buttons:** `<button type=\"submit\">`, `<input type=\"reset\">`.\n- **Labels:** `<label for=\"id\">` links accessible text to its control.\n\n**Example:**\n```html\n<form action=\"/register\" method=\"POST\">\n  <label for=\"name\">Name:</label>\n  <input id=\"name\" name=\"name\" type=\"text\" required><br>\n\n  <label for=\"email\">Email:</label>\n  <input id=\"email\" name=\"email\" type=\"email\" required><br>\n\n  <input type=\"radio\" name=\"gender\" value=\"M\"> Male\n  <input type=\"radio\" name=\"gender\" value=\"F\"> Female<br>\n\n  <label for=\"branch\">Branch:</label>\n  <select id=\"branch\" name=\"branch\">\n    <option value=\"CSE\">CSE</option>\n    <option value=\"ECE\">ECE</option>\n  </select><br>\n\n  <textarea name=\"bio\" rows=\"3\" cols=\"25\" placeholder=\"Short bio\"></textarea><br>\n  <button type=\"submit\">Submit</button>\n</form>\n```",
+    "citation": {
+      "label": "MDN Web Docs — HTML forms",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content/HTML_forms"
+    }
+  },
+  "sem1_iwd_2026_100219_q4_s2": {
+    "text": "Explain HTML5 Canvas and describe how audio and video are embedded in a web page.",
+    "body": "**1. HTML5 Canvas (`<canvas>`):** Provides a scriptable bitmap drawing surface for rendering 2D graphics, charts, animations, and games via the JavaScript Canvas API.\n```html\n<canvas id=\"myCanvas\" width=\"300\" height=\"150\"></canvas>\n<script>\n  const ctx = document.getElementById(\"myCanvas\").getContext(\"2d\");\n  ctx.fillStyle = \"#2563eb\";\n  ctx.fillRect(20, 20, 120, 70);\n</script>\n```\n\n**2. Embedding Audio (`<audio>`):**\n```html\n<audio controls preload=\"metadata\">\n  <source src=\"track.mp3\" type=\"audio/mpeg\">\n  <source src=\"track.ogg\" type=\"audio/ogg\">\n  Your browser does not support the audio element.\n</audio>\n```\nUseful attributes: `controls`, `autoplay` (usually requires `muted`), `loop`, `muted`, `preload`.\n\n**3. Embedding Video (`<video>`):**\n```html\n<video width=\"480\" height=\"270\" controls poster=\"thumb.jpg\">\n  <source src=\"lecture.mp4\" type=\"video/mp4\">\n  <source src=\"lecture.webm\" type=\"video/webm\">\n  Your browser does not support the video tag.\n</video>\n```\nMultiple `<source>` elements allow fallback formats so different browsers play the first supported codec.",
+    "citation": {
+      "label": "MDN Web Docs — Canvas API",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API"
+    }
+  },
+  "sem1_iwd_2026_100219_q5_s1": {
+    "text": "Explain CSS. Discuss Inline, Internal and External Style Sheets with suitable examples.",
+    "body": "**CSS (Cascading Style Sheets):** A stylesheet language used to control the presentation, layout, typography, colors, and responsiveness of HTML documents, separating content from design.\n\n**1. Inline CSS:** Applied directly to an individual HTML element via the `style` attribute. Highest normal specificity, but poor reusability and maintainability.\n```html\n<p style=\"color: blue; font-size: 16px;\">Inline styled text</p>\n```\n\n**2. Internal (Embedded) CSS:** Placed inside a `<style>` tag within the `<head>` section. Applies to a single HTML document.\n```html\n<head>\n  <style>\n    p { color: green; font-family: Arial, sans-serif; }\n  </style>\n</head>\n```\n\n**3. External CSS:** Stored in a separate `.css` file and linked with `<link>` inside `<head>`. Best practice for multi-page websites because styles can be cached by the browser and updated in one place.\n```html\n<link rel=\"stylesheet\" href=\"styles.css\">\n```\n```css\n/* styles.css */\np { color: navy; line-height: 1.6; }\n```\n**Cascade Order (highest to lowest for equal origin):** Inline > Internal/External (later rule wins when specificity is equal).",
+    "citation": {
+      "label": "MDN Web Docs — Getting started with CSS",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics/Getting_started"
+    }
+  },
+  "sem1_iwd_2026_100219_q5_s2": {
+    "text": "Explain CSS properties related to text, fonts, tables, buttons and display.",
+    "body": "**1. Text Properties:**\n- `color`: Foreground text color (e.g., `#1e293b`).\n- `text-align`: Horizontal alignment (`left`, `right`, `center`, `justify`).\n- `text-decoration`: `none`, `underline`, `line-through`, `overline`.\n- `text-transform`: `uppercase`, `lowercase`, `capitalize`.\n- `line-height`, `letter-spacing`, `word-spacing`, `text-indent`.\n\n**2. Font Properties:**\n- `font-family`: Prioritized list of fonts with generic fallback (e.g., `\"Inter\", sans-serif`).\n- `font-size`: Size in `px`, `em`, `rem`, `%`.\n- `font-weight`: `normal`, `bold`, or `100`–`900`.\n- `font-style`: `normal`, `italic`, `oblique`.\n\n**3. Table Properties:**\n- `border-collapse`: `collapse` (merges adjacent borders) or `separate`.\n- `border-spacing`: Space between cells when separated.\n- `caption-side`: `top` or `bottom`.\n- `empty-cells`: `show` or `hide`.\n\n**4. Button Styling Properties:** Common combinations include `background-color`, `color`, `padding`, `border`, `border-radius`, `cursor: pointer`, and pseudo-classes like `:hover`, `:focus`, and `:active`.\n\n**5. Display Property (`display`):** Controls box generation and layout flow:\n- `block`: Starts on a new line, accepts `width`/`height`.\n- `inline`: Flows with text, ignores `width`/`height`.\n- `inline-block`: Flows inline while respecting `width`/`height`/`padding`.\n- `none`: Removes the element from the layout flow.\n- `flex` / `grid`: Modern one- and two-dimensional layout systems.",
+    "citation": {
+      "label": "MDN Web Docs — CSS text",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_text"
+    }
+  },
+  "sem1_iwd_2026_100219_q6_s1": {
+    "text": "Explain JavaScript data types, variables, operators and operator precedence with examples.",
+    "body": "**1. JavaScript Data Types:**\n- **Primitive (immutable):** `String`, `Number`, `BigInt`, `Boolean`, `Undefined`, `Null`, `Symbol`.\n- **Non-primitive (reference):** `Object` (including plain objects, arrays, functions, dates).\n\n**2. Variables:** Declared using:\n- `let`: Block-scoped, reassignable, cannot be redeclared in the same scope.\n- `const`: Block-scoped, cannot be reassigned (binding is constant).\n- `var`: Function-scoped (legacy), hoisted with `undefined`.\n```js\nconst PI = 3.14159;\nlet count = 0;\n```\n\n**3. Operators:**\n- **Arithmetic:** `+`, `-`, `*`, `/`, `%`, `**` (exponentiation), `++`, `--`.\n- **Assignment:** `=`, `+=`, `-=`, `*=`, `/=`.\n- **Comparison:** `==` (loose), `===` (strict value + type), `!=`, `!==`, `<`, `>`, `<=`, `>=`.\n- **Logical:** `&&` (AND), `||` (OR), `!` (NOT).\n- **Ternary:** `condition ? exprIfTrue : exprIfFalse`.\n- **Type:** `typeof`, `instanceof`.\n\n**4. Operator Precedence (highest to lowest among common operators):**\nParentheses `()` → Member/Call `.`, `[]` → Postfix `++`/`--` → Unary `!`, `typeof`, `-` → Exponentiation `**` (right-to-left) → `*`, `/`, `%` → `+`, `-` → Relational `<`, `<=`, `>`, `>=` → Equality `===`, `!==` → Logical `&&` → Logical `||` → Ternary `?:` → Assignment `=`.",
+    "citation": {
+      "label": "MDN Web Docs — JavaScript data types and data structures",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Data_structures"
+    }
+  },
+  "sem1_iwd_2026_100219_q6_s2": {
+    "text": "Explain conditional statements and looping statements in JavaScript with suitable programs.",
+    "body": "**1. Conditional Statements:** Control branching based on boolean expressions.\n- `if`, `else if`, `else` for general conditions.\n- `switch` for matching one expression against multiple discrete `case` values (use `break` to prevent fall-through).\n```js\nlet score = 78;\nif (score >= 90) {\n  console.log(\"Grade A\");\n} else if (score >= 75) {\n  console.log(\"Grade B\");\n} else {\n  console.log(\"Grade C\");\n}\n```\n\n**2. Looping Statements:** Repeat a block of code while a condition holds.\n- **`for`:** Entry-controlled loop with initialization, condition, and update.\n- **`while`:** Entry-controlled loop checking condition before each iteration.\n- **`do...while`:** Exit-controlled loop; executes at least once.\n- **`for...of`:** Iterates over values of iterables (arrays, strings).\n- **`for...in`:** Iterates over enumerable property keys of an object.\n```js\n// Sum of first 5 natural numbers\nlet sum = 0;\nfor (let i = 1; i <= 5; i++) {\n  sum += i;\n}\nconsole.log(\"Sum =\", sum); // 15\n```",
+    "citation": {
+      "label": "MDN Web Docs — Control flow and error handling",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Control_flow_and_error_handling"
+    }
+  },
+  "sem1_iwd_2026_100219_q7_s1": {
+    "text": "Explain JavaScript Objects. Discuss Array, String, Number and Boolean objects with examples.",
+    "body": "**JavaScript Objects:** Collections of key–value pairs (properties and methods). Objects can be created with object literals `{}` or constructor functions/classes.\n\n**1. `Array` Object:** Ordered, zero-indexed list with built-in methods like `push()`, `pop()`, `map()`, `filter()`, and `reduce()`.\n```js\nconst nums = [1, 2, 3];\nnums.push(4);\nconst squares = nums.map(x => x * x); // [1, 4, 9, 16]\n```\n\n**2. `String` Object:** Represents text and provides methods such as `length`, `toUpperCase()`, `slice()`, `includes()`, and `replace()`.\n```js\nconst s = \"BEU Vault\";\nconsole.log(s.toUpperCase()); // \"BEU VAULT\"\nconsole.log(s.slice(0, 3));   // \"BEU\"\n```\n\n**3. `Number` Object:** Handles numeric values, constants (`Number.MAX_VALUE`, `Number.NaN`), and formatting/parsing (`toFixed()`, `Number.isInteger()`, `parseFloat()`).\n```js\nconst n = 3.14159;\nconsole.log(n.toFixed(2)); // \"3.14\"\n```\n\n**4. `Boolean` Object:** Represents truth values `true` or `false`. `Boolean(val)` converts any value to its truthiness (`0`, `\"\"`, `null`, `undefined`, `NaN` are falsy; all others are truthy).",
+    "citation": {
+      "label": "MDN Web Docs — Working with objects",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Working_with_objects"
+    }
+  },
+  "sem1_iwd_2026_100219_q7_s2": {
+    "text": "Explain JavaScript Event Handling and Form Validation with suitable examples.",
+    "body": "**1. JavaScript Event Handling:** Events are actions or occurrences (e.g., `click`, `input`, `change`, `submit`, `keydown`) that trigger callback functions registered with `addEventListener()`.\n```js\nconst btn = document.getElementById(\"saveBtn\");\nbtn.addEventListener(\"click\", (event) => {\n  console.log(\"Clicked:\", event.target.id);\n});\n```\nPrefer `addEventListener()` over inline `onclick` attributes because it separates markup from script and supports multiple handlers.\n\n**2. Form Validation:** Checks user input before submitting to the server so errors are caught immediately. Using `event.preventDefault()` stops submission when validation fails:\n```html\n<form id=\"loginForm\">\n  <input id=\"email\" type=\"text\" placeholder=\"Email\">\n  <input id=\"pwd\" type=\"password\" placeholder=\"Password (min 6)\">\n  <button type=\"submit\">Login</button>\n  <p id=\"err\"></p>\n</form>\n<script>\n  document.getElementById(\"loginForm\").addEventListener(\"submit\", (e) => {\n    const email = document.getElementById(\"email\").value.trim();\n    const pwd = document.getElementById(\"pwd\").value;\n    const err = document.getElementById(\"err\");\n    if (!email.includes(\"@\") || pwd.length < 6) {\n      e.preventDefault();\n      err.textContent = \"Enter a valid email and a password of at least 6 characters.\";\n    }\n  });\n</script>\n```\nNote: Client-side validation improves UX, while **server-side validation** is still mandatory for security.",
+    "citation": {
+      "label": "MDN Web Docs — Introduction to events",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/Events"
+    }
+  },
+  "sem1_iwd_2026_100219_q8_s1": {
+    "text": "Describe the evolution of the Internet and the World Wide Web.",
+    "body": "**Evolution of the Internet:**\n1. **1960s–1970s (ARPANET & Packet Switching):** Research networks connected universities and defense labs using packet switching.\n2. **1983 (TCP/IP Adoption):** ARPANET standardized on TCP/IP, establishing the architectural foundation of the modern Internet.\n3. **1980s–1990s (NSFNET & Commercialization):** Backbone expansion and commercialization allowed ISPs to connect homes and businesses.\n4. **2000s–Present (Broadband, Mobile & Cloud):** Fiber optics, 4G/5G, IPv6, cloud computing, and IoT scaled the Internet to billions of devices.\n\n**Evolution of the World Wide Web (WWW):**\n1. **1989–1991 (Birth of the Web):** Tim Berners-Lee at CERN proposed and launched HTTP, HTML, and URLs along with the first web browser/server.\n2. **Web 1.0 (Static Web, 1990s):** Read-only static HTML pages served directly from files.\n3. **Web 2.0 (Social & Dynamic Web, 2000s):** User-generated content, AJAX, web apps, social media, and REST APIs.\n4. **Modern Web (Responsive, Real-Time & Semantic):** HTML5, CSS3, ES6+, Progressive Web Apps (PWAs), HTTPS everywhere, and rich interactive cloud applications.",
+    "citation": {
+      "label": "MDN Web Docs — World Wide Web",
+      "url": "https://developer.mozilla.org/en-US/docs/Glossary/World_Wide_Web"
+    }
+  },
+  "sem1_iwd_2026_100219_q8_s2": {
+    "text": "Explain the concept of Web Hosting. Discuss different types of web hosting services and domain name registration.",
+    "body": "**Web Hosting:** Renting server space, bandwidth, and software infrastructure from a hosting provider so a website’s files and databases remain accessible over the Internet 24/7.\n\n**Types of Web Hosting Services:**\n1. **Shared Hosting:** Multiple websites share one physical server and its CPU/RAM. Low cost, suitable for small sites/blogs, but limited control and noisy-neighbor performance issues.\n2. **VPS (Virtual Private Server) Hosting:** One physical server is partitioned into isolated virtual machines with dedicated resource allocations and root access.\n3. **Dedicated Server Hosting:** An entire physical server is leased to a single customer. High performance, security, and cost.\n4. **Cloud Hosting:** Resources scale dynamically across a cluster of networked servers with pay-as-you-go pricing and high availability.\n5. **Managed / PaaS Hosting:** Provider automates OS patching, scaling, TLS, and deployments (e.g., static/serverless web platforms).\n\n**Domain Name Registration:**\n1. Choose an available human-readable domain (e.g., `example.org`).\n2. Register it through an ICANN-accredited **domain registrar** for an annual term.\n3. Configure **DNS records** (such as `A`/`AAAA` pointing to the host IP or `CNAME` pointing to a hostname) so browsers resolve the domain name to the hosting server.",
+    "citation": {
+      "label": "MDN Web Docs — Publishing and hosting overview",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Howto/Tools_and_setup/How_much_does_it_cost"
+    }
+  },
+  "sem1_iwd_2026_100219_q9_s1": {
+    "text": "CSS Box Model",
+    "body": "**CSS Box Model:** Every HTML element is rendered as a rectangular box consisting of four concentric layers from inside out:\n1. **Content:** The text, image, or nested elements (`width` and `height`).\n2. **Padding:** Transparent inner space between the content and the border.\n3. **Border:** Visible outline surrounding the padding (`border-width`, `border-style`, `border-color`).\n4. **Margin:** Transparent outer space separating the element from neighboring elements.\n\n```text\n+----------- Margin -----------+\n|  +-------- Border --------+  |\n|  |  +----- Padding ----+  |  |\n|  |  |     Content      |  |  |\n|  |  +------------------+  |  |\n|  +------------------------+  |\n+------------------------------+\n```\n**`box-sizing`:**\n- `content-box` (default): `width`/`height` apply only to content; padding and border add to total size.\n- `border-box`: `width`/`height` include content, padding, and border, simplifying responsive layouts.",
+    "citation": {
+      "label": "MDN Web Docs — Introduction to the CSS box model",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_box_model/Introduction_to_the_CSS_box_model"
+    }
+  },
+  "sem1_iwd_2026_100219_q9_s2": {
+    "text": "JavaScript Scope",
+    "body": "**JavaScript Scope:** Scope defines the region of code where a declared variable or function is accessible. JavaScript uses **lexical (static) scoping**, meaning visibility is determined by where code is written.\n\n**Types of Scope:**\n1. **Global Scope:** Variables declared outside all functions/blocks are accessible everywhere in the script.\n2. **Function (Local) Scope:** Variables declared with `var`, `let`, or `const` inside a function are accessible only within that function.\n3. **Block Scope:** Variables declared with `let` or `const` inside `{ ... }` (e.g., `if`, `for`) exist only inside that block. `var` ignores block scope.\n\n**Example:**\n```js\nconst globalVar = \"everywhere\";\nfunction demo() {\n  var fnVar = \"function\";\n  if (true) {\n    let blockVar = \"block\";\n    console.log(globalVar, fnVar, blockVar);\n  }\n  // blockVar is ReferenceError here\n}\n```\nInner scopes can access outer scopes via the **scope chain**; outer scopes cannot access inner ones.",
+    "citation": {
+      "label": "MDN Web Docs — Scope",
+      "url": "https://developer.mozilla.org/en-US/docs/Glossary/Scope"
+    }
+  },
+  "sem1_iwd_2026_100219_q9_s3": {
+    "text": "Client-side form validation using JavaScript",
+    "body": "**Client-Side Form Validation using JavaScript:** Verifies user-entered form fields inside the browser before an HTTP request is sent to the server, giving instant feedback and reducing unnecessary server load.\n\n**Common Checks:**\n- Required fields are non-empty (`.trim() !== \"\"`).\n- Format validation with regular expressions (e.g., email, phone, PIN code).\n- Range and length checks (e.g., password ≥ 8 characters, age between 18 and 60).\n- Matching fields (e.g., password and confirm password).\n\n**Minimal Example:**\n```js\nform.addEventListener(\"submit\", (e) => {\n  const phone = document.getElementById(\"phone\").value.trim();\n  if (!/^[0-9]{10}$/.test(phone)) {\n    e.preventDefault();\n    alert(\"Please enter a valid 10-digit phone number.\");\n  }\n});\n```\nAlways pair client-side validation with **server-side validation**, because browser checks can be bypassed.",
+    "citation": {
+      "label": "MDN Web Docs — Client-side form validation",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Forms/Form_validation"
+    }
+  },
+  "sem1_iwd_2026_100219_q9_s4": {
+    "text": "HTML vs. XHTML",
+    "body": "**HTML vs. XHTML:**\n\n| Feature | HTML (HTML5) | XHTML (1.0 / 1.1) |\n|---|---|---|\n| Base syntax | SGML-inspired, HTML5 standard | XML-based reformulation of HTML |\n| Error handling | Lenient; browsers recover from errors | Strict; well-formedness error halts XML parsing |\n| Tag case | Case-insensitive | Strictly lowercase |\n| Closing tags | Optional for some elements | Every non-empty element must close |\n| Empty elements | `<br>`, `<img>` allowed | Self-closing `<br />`, `<img />` required |\n| Attribute quotes | Optional in simple cases | Mandatory (`class=\"box\"`) |\n| Attribute minimization | Allowed (`checked`) | Must be explicit (`checked=\"checked\"`) |\n| MIME type | `text/html` | `application/xhtml+xml` |\n\nModern web development primarily uses **HTML5**, which combines semantic clarity with standardized parsing rules.",
+    "citation": {
+      "label": "MDN Web Docs — XHTML",
+      "url": "https://developer.mozilla.org/en-US/docs/Glossary/XHTML"
+    }
+  },
+  "sem1_pp_2025_12_q8_s1": {
+    "text": "What are nested loops? Write a program to print the following pattern using nested for loops:",
+    "body": "**Nested Loops in Python:** A nested loop is a loop placed inside the body of another loop. For every single iteration of the **outer loop**, the **inner loop** executes all of its iterations from start to finish. If the outer loop runs $m$ times and the inner loop runs $n$ times, the inner body runs $m \\times n$ times.\n\n**Missing Pattern Note:** The digitized paper (`sem1_pp_2025_12`) states *\"Write a program to print the following pattern using nested for loops:\"* but the target pattern figure/text was not preserved in the question paper dataset. Rather than fabricating an unverified exam pattern, the general structure of a nested `for` loop in Python is shown below:\n```python\nrows = 4\nfor i in range(1, rows + 1):      # outer loop: controls rows\n    for j in range(1, i + 1):     # inner loop: controls columns\n        print(\"*\", end=\" \")\n    print()                       # move to next line after each row\n```\n**Sample Output (illustrative generic right-triangle pattern):**\n```text\n* \n* * \n* * * \n* * * * \n```",
+    "citation": {
+      "label": "Python Documentation — More Control Flow Tools",
+      "url": "https://docs.python.org/3/tutorial/controlflow.html"
+    }
   }
 }
