@@ -31,7 +31,7 @@ export const QuestionItem: React.FC<QuestionItemProps> = ({
   const cleanTitle = (question.title || '').replace(/^(?:Q|Question)\.?\s*\d+[\s.:-]*/i, '').trim();
 
   return (
-    <div className="question-block bg-white dark:bg-slate-900/90 border border-slate-200 dark:border-slate-800 rounded-2xl p-4 sm:p-7 shadow-xs space-y-4 max-w-full overflow-hidden">
+    <div id={"exam-question-" + question.number} className="question-block bg-white dark:bg-slate-900/90 border border-slate-200 dark:border-slate-800 rounded-2xl p-4 sm:p-7 shadow-xs space-y-4 max-w-full overflow-hidden">
       {/* Question Title & Marks */}
       <div className="flex items-start justify-between gap-2.5 sm:gap-4 pb-3 border-b border-slate-100 dark:border-slate-800/80">
         <div className="flex-1 min-w-0">
@@ -174,7 +174,7 @@ const SubQuestionRow: React.FC<SubQuestionRowProps> = ({
               <MathText
                 question
                 text={cleanSubText || sub.text}
-                className="text-sm sm:text-[15px] text-slate-800 dark:text-slate-100 leading-relaxed print:text-black break-words"
+                className="text-base text-slate-800 dark:text-slate-100 leading-relaxed print:text-black break-words"
               />
             ) : (
               <p className="text-sm italic text-slate-500 dark:text-slate-400 leading-relaxed">
@@ -239,7 +239,7 @@ const SubQuestionRow: React.FC<SubQuestionRowProps> = ({
                 key={optIdx}
                 type="button"
                 onClick={() => setSelectedOption(optIdx)}
-                className={`mcq-option w-full text-left flex items-start gap-2.5 p-2.5 sm:p-3 rounded-xl text-xs sm:text-sm border transition cursor-pointer print:border-none print:p-0 print:gap-1.5 print:rounded-none print:bg-transparent ${
+                className={`mcq-option w-full text-left flex items-start gap-2.5 p-2.5 sm:p-3 rounded-xl text-[15px] border transition cursor-pointer print:border-none print:p-0 print:gap-1.5 print:rounded-none print:bg-transparent ${
                   isSelected
                     ? 'border-indigo-500 bg-indigo-50/80 dark:bg-slate-800/90 shadow-2xs font-medium text-indigo-950 dark:text-indigo-100'
                     : 'border-slate-200 dark:border-slate-800 bg-slate-50/50 dark:bg-slate-900/40 hover:bg-slate-100/70 dark:hover:bg-slate-800/60 text-slate-700 dark:text-slate-300'

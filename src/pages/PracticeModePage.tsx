@@ -1,8 +1,10 @@
+import './study.css';
 import React, { useEffect, useMemo, useState } from 'react';
 import { Link, useParams } from 'react-router-dom';
 import { 
   ArrowLeft, 
   ArrowRight, 
+  LayoutGrid,
   Award, 
   Bookmark, 
   CheckCircle2, 
@@ -120,6 +122,11 @@ const PracticeMode: React.FC<{ id?: string }> = ({ id }) => {
     setCurrentIndex(0);
   };
 
+  const jumpDialog = React.useRef<HTMLDialogElement>(null);
+  useEffect(() => {
+    window.scrollTo({ top: 0, behavior: 'instant' });
+  }, [safeIndex]);
+
   const handleNext = () => {
     if (safeIndex < activeItems.length - 1) {
       setCurrentIndex(safeIndex + 1);
@@ -135,7 +142,7 @@ const PracticeMode: React.FC<{ id?: string }> = ({ id }) => {
   useEffect(() => {
     const navigateQuestions = (event: KeyboardEvent) => {
       if (event.defaultPrevented || event.altKey || event.ctrlKey || event.metaKey || event.shiftKey ||
-          document.querySelector('[role="dialog"]') ||
+          document.querySelector('[role="dialog"], dialog[open]') ||
           (event.target instanceof Element && event.target.closest('input, textarea, select, [contenteditable]'))) return;
       if (event.key !== 'ArrowLeft' && event.key !== 'ArrowRight') return;
       event.preventDefault();
@@ -331,31 +338,76 @@ const PracticeMode: React.FC<{ id?: string }> = ({ id }) => {
   const isMcq = !!(currentItem.sub.options && currentItem.sub.options.length > 0);
   const selectedOption = userAnswers[currentItem.id];
   const isSolved = isMcq ? selectedOption !== undefined : !!descriptiveSolved[currentItem.id];
-  const progressPercent = Math.round(((safeIndex + 1) / activeItems.length) * 100);
+  const progressPercent = Math.round(scoreStats.totalAttempted / activeItems.length * 100);
+  const navigatorGrid = (
+      <div className="bg-white dark:bg-slate-900/90 border border-slate-200 dark:border-slate-800 rounded-2xl p-4 sm:p-5 shadow-xs space-y-3">
+        <div className="flex items-center justify-between">
+          <span className="text-xs font-bold text-slate-400 uppercase tracking-wider">
+            Questions
+          </span>
+          <span className="text-[11px] text-slate-400 font-mono">
+            {scoreStats.totalAttempted} Attempted
+          </span>
+        </div>
+
+        <div className="flex flex-wrap gap-1.5">
+          {activeItems.map((item, idx) => {
+            const isCurrent = idx === safeIndex;
+            const itemIsMcq = item.sub.options && item.sub.options.length > 0;
+            const chosen = userAnswers[item.id];
+            const isDescDone = descriptiveSolved[item.id];
+            const isDone = itemIsMcq ? chosen !== undefined : isDescDone;
+            const isRev = revisionList.includes(item.id);
+
+            let btnStyle = 'bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-700';
+
+            if (isCurrent) {
+              btnStyle = 'bg-indigo-600 text-white ring-2 ring-indigo-400';
+            } else if (itemIsMcq && chosen !== undefined) {
+              const gradedKey = answerKeyService.resolveAnswerKey(item.id, item.sub.options, item.sub.text, item.sub.subNumber);
+              if (gradedKey !== null) {
+                const isCorr = chosen === gradedKey.correctOptionIndex;
+                btnStyle = isCorr
+                  ? 'bg-emerald-500/20 text-emerald-600 dark:text-emerald-400 border border-emerald-500/30'
+                  : 'bg-rose-500/20 text-rose-600 dark:text-rose-400 border border-rose-500/30';
+              } else {
+                btnStyle = 'bg-indigo-500/20 text-indigo-600 dark:text-indigo-400 border border-indigo-500/30';
+              }
+            } else if (isDone) {
+              btnStyle = 'bg-emerald-500/20 text-emerald-600 dark:text-emerald-400 border border-emerald-500/30';
+            } else if (isRev) {
+              btnStyle = 'bg-amber-500/20 text-amber-600 dark:text-amber-400 border border-amber-500/30';
+            }
+
+            return (
+              <button
+                key={item.id}
+                onClick={() => { jumpDialog.current?.close(); setCurrentIndex(idx); }}
+                className={`w-10 h-10 rounded-lg text-xs font-mono font-bold flex items-center justify-center transition ${btnStyle}`}
+                title={`Jump to Q.${item.questionNumber}(${item.sub.subNumber})`}
+              >
+                {idx + 1}
+              </button>
+            );
+          })}
+        </div>
+      </div>
+  );
 
   return (
-    <div className="max-w-4xl mx-auto space-y-6 pb-28 sm:pb-16">
-      {/* Top Controls Bar */}
-      <div className="flex flex-wrap items-center justify-between gap-4 pb-3 border-b border-slate-200 dark:border-slate-800">
-        <div className="flex items-center gap-3">
+    <div className="practice-session max-w-4xl mx-auto space-y-3 sm:space-y-5">
+      <div className="session-tools flex items-center justify-between">
           <Link
             to={`/paper/${paper.id}`}
             className="inline-flex items-center gap-1.5 text-xs font-bold text-slate-500 hover:text-indigo-600 dark:hover:text-indigo-400 transition"
           >
             <ArrowLeft className="w-4 h-4" />
-            <span>Paper View</span>
+            <span>Paper</span>
           </Link>
-          <span className="text-slate-300 dark:text-slate-700">|</span>
-          <span className="text-xs font-bold text-slate-800 dark:text-slate-200 truncate max-w-[200px] sm:max-w-xs">
-            {paper.subject_name} ({paper.year})
-          </span>
-        </div>
-
-        {/* Right Action Controls */}
         <div className="flex items-center gap-2">
           {/* High Yield Toggle */}
           <button
-            onClick={handleToggleHighYield}
+            aria-pressed={highYieldOnly} aria-label="High-yield questions" onClick={handleToggleHighYield}
             className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-bold border cursor-pointer transition ${
               highYieldOnly
                 ? 'bg-rose-500/10 border-rose-500/30 text-rose-500'
@@ -377,31 +429,21 @@ const PracticeMode: React.FC<{ id?: string }> = ({ id }) => {
         </div>
       </div>
 
-      {/* Progress & Live Score Indicator Bar */}
-      <div className="flex flex-wrap items-center justify-between gap-y-1 gap-x-2 text-xs font-semibold text-slate-500 dark:text-slate-400">
-        <div className="flex items-center gap-2 sm:gap-3">
+
+      <section className="study-banner">
+        <div className="text-xs font-semibold text-cyan-200 tracking-wide">Practice · {paper.year}</div>
+        <h1 className="mt-1 text-xl sm:text-2xl font-bold tracking-tight">{paper.subject_name}</h1>
+        <div className="flex justify-between gap-2 mt-4 text-xs font-semibold tabular-nums">
           <span>Q.{safeIndex + 1} of {activeItems.length}</span>
-          <span className="text-slate-300 dark:text-slate-700">·</span>
-          <span className="text-slate-800 dark:text-slate-200 font-mono font-bold">
-            Score: {scoreStats.totalMarksEarned}/{scoreStats.totalPossibleMarks}M
-          </span>
+          <span>{scoreStats.totalAttempted} attempted</span>
+          <span>{scoreStats.totalMarksEarned}/{scoreStats.totalPossibleMarks} marks</span>
         </div>
-        <div className="flex items-center gap-2">
-          <span>{scoreStats.totalAttempted} Done</span>
-          <span className="text-slate-300 dark:text-slate-700">·</span>
-          <span className="font-mono">{progressPercent}%</span>
+        <div className="mt-2 rounded-full h-1.5 bg-white/20 overflow-hidden">
+          <div className="bg-cyan-300 h-full rounded-full transition-all" style={{ width: progressPercent + '%' }} />
         </div>
-      </div>
-
-      <div className="h-1.5 w-full bg-slate-200 dark:bg-slate-800 rounded-full overflow-hidden">
-        <div
-          className="h-full bg-indigo-600 transition-all duration-300 rounded-full"
-          style={{ width: `${progressPercent}%` }}
-        />
-      </div>
-
+      </section>
       {/* Main Question Card (Clean Slate Midnight Theme) */}
-      <div className="bg-white dark:bg-slate-900/90 border border-slate-200 dark:border-slate-800 rounded-2xl p-4 sm:p-8 shadow-xs space-y-5 sm:space-y-6 max-w-full overflow-hidden">
+      <div className="bg-white dark:bg-slate-900/90 border border-slate-200 dark:border-slate-800 rounded-2xl p-4 sm:p-8 shadow-xs space-y-4 sm:space-y-6 max-w-full overflow-hidden">
         {/* Question Header & Star Frequency */}
         <div className="flex items-start justify-between gap-4 pb-4 border-b border-slate-100 dark:border-slate-800/80">
           <div>
@@ -465,7 +507,7 @@ const PracticeMode: React.FC<{ id?: string }> = ({ id }) => {
         </div>
 
         {/* Question Text */}
-        <div className="text-base sm:text-lg leading-relaxed text-slate-900 dark:text-slate-100">
+        <div className="text-[17px] sm:text-lg leading-relaxed text-slate-900 dark:text-slate-100">
           <MathText question text={currentItem.sub.text} />
         </div>
 
@@ -539,7 +581,7 @@ const PracticeMode: React.FC<{ id?: string }> = ({ id }) => {
                       type="button"
                       disabled={hasAnswered}
                       onClick={() => handleOptionSelect(optIdx)}
-                      className={`w-full text-left flex items-start gap-3 p-3.5 rounded-xl border text-sm transition ${hasAnswered ? 'cursor-default' : 'cursor-pointer'} ${optionStyle}`}
+                      className={`w-full text-left flex items-start gap-3 p-3.5 rounded-xl border text-base transition ${hasAnswered ? 'cursor-default' : 'cursor-pointer'} ${optionStyle}`}
                     >
                       <span className={`w-6 h-6 rounded-lg flex items-center justify-center font-mono text-xs font-semibold shrink-0 ${
                         hasAnswered && key !== null && isOptionKey
@@ -627,7 +669,7 @@ const PracticeMode: React.FC<{ id?: string }> = ({ id }) => {
       </div>
 
       {/* Navigation Buttons Row */}
-      <div className="flex items-center justify-between gap-4">
+      <div className="hidden lg:flex items-center justify-between gap-4">
         <button
           title="Previous question (←)" onClick={handlePrev}
           disabled={safeIndex === 0}
@@ -662,60 +704,25 @@ const PracticeMode: React.FC<{ id?: string }> = ({ id }) => {
         </button>
       </div>
 
-      {/* Question Quick-Jump Grid */}
-      <div className="bg-white dark:bg-slate-900/90 border border-slate-200 dark:border-slate-800 rounded-2xl p-4 sm:p-5 shadow-xs space-y-3">
-        <div className="flex items-center justify-between">
-          <span className="text-xs font-bold text-slate-400 uppercase tracking-wider">
-            Quick Question Navigator
-          </span>
-          <span className="text-[11px] text-slate-400 font-mono">
-            {scoreStats.totalAttempted} Attempted
-          </span>
-        </div>
 
-        <div className="flex flex-wrap gap-1.5">
-          {activeItems.map((item, idx) => {
-            const isCurrent = idx === safeIndex;
-            const itemIsMcq = item.sub.options && item.sub.options.length > 0;
-            const chosen = userAnswers[item.id];
-            const isDescDone = descriptiveSolved[item.id];
-            const isDone = itemIsMcq ? chosen !== undefined : isDescDone;
-            const isRev = revisionList.includes(item.id);
-
-            let btnStyle = 'bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-700';
-
-            if (isCurrent) {
-              btnStyle = 'bg-indigo-600 text-white ring-2 ring-indigo-400';
-            } else if (itemIsMcq && chosen !== undefined) {
-              const gradedKey = answerKeyService.resolveAnswerKey(item.id, item.sub.options, item.sub.text, item.sub.subNumber);
-              if (gradedKey !== null) {
-                const isCorr = chosen === gradedKey.correctOptionIndex;
-                btnStyle = isCorr 
-                  ? 'bg-emerald-500/20 text-emerald-600 dark:text-emerald-400 border border-emerald-500/30'
-                  : 'bg-rose-500/20 text-rose-600 dark:text-rose-400 border border-rose-500/30';
-              } else {
-                btnStyle = 'bg-indigo-500/20 text-indigo-600 dark:text-indigo-400 border border-indigo-500/30';
-              }
-            } else if (isDone) {
-              btnStyle = 'bg-emerald-500/20 text-emerald-600 dark:text-emerald-400 border border-emerald-500/30';
-            } else if (isRev) {
-              btnStyle = 'bg-amber-500/20 text-amber-600 dark:text-amber-400 border border-amber-500/30';
-            }
-
-            return (
-              <button
-                key={item.id}
-                onClick={() => setCurrentIndex(idx)}
-                className={`w-8 h-8 rounded-lg text-xs font-mono font-bold flex items-center justify-center transition ${btnStyle}`}
-                title={`Jump to Q.${item.questionNumber}(${item.sub.subNumber})`}
-              >
-                {idx + 1}
-              </button>
-            );
-          })}
-        </div>
+      <div className="hidden lg:block">{navigatorGrid}</div>
+      <div className="practice-dock lg:hidden fixed bottom-0 inset-x-0 z-40 grid grid-cols-3 gap-2 bg-white dark:bg-slate-900 border-t border-slate-200 dark:border-slate-700">
+        <button onClick={handlePrev} disabled={!safeIndex} className="bg-slate-100 dark:bg-slate-800 disabled:opacity-50">
+          <ArrowLeft size={17} /> Prev
+        </button>
+        <button onClick={() => jumpDialog.current?.showModal()} aria-label="Jump to question">
+          <LayoutGrid size={17} /> {safeIndex + 1}/{activeItems.length}
+        </button>
+        {safeIndex === activeItems.length - 1 ?
+          <button className="bg-indigo-600 text-white" onClick={handleSubmitAndShowScore}>Finish</button> :
+          <button className="bg-indigo-600 text-white" onClick={handleNext}>Next <ArrowRight size={17} /></button>}
       </div>
-
+      <dialog ref={jumpDialog} aria-label="Questions" className="m-auto bg-white dark:bg-slate-900 dark:text-white w-11/12 max-w-md max-h-[80dvh] rounded-2xl backdrop:bg-slate-950/60">
+        <div className="sticky top-0 flex justify-end bg-white dark:bg-slate-900">
+          <button className="p-3" aria-label="Close" onClick={() => jumpDialog.current?.close()}><X size={20} /></button>
+        </div>
+        {navigatorGrid}
+      </dialog>
       {/* --- SUBMIT SCORE CARD MODAL --- */}
       {showScoreModal && (
         <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-slate-950/70 backdrop-blur-sm animate-in fade-in">

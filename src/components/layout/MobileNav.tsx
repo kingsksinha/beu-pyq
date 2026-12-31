@@ -106,7 +106,7 @@ export const MobileNav: React.FC<MobileNavProps> = ({
       )}
 
       {/* Bottom Sticky Tab Bar (Mobile only) */}
-      <nav className="lg:hidden fixed bottom-0 left-0 right-0 z-40 h-16 bg-white/95 dark:bg-slate-900/95 backdrop-blur-lg border-t border-slate-200/80 dark:border-slate-800/80 flex items-center justify-around px-2 shadow-lg">
+      <nav className="global-mobile-bar lg:hidden fixed bottom-0 left-0 right-0 z-40 h-16 bg-white/95 dark:bg-slate-900/95 backdrop-blur-lg border-t border-slate-200/80 dark:border-slate-800/80 flex items-center justify-around px-2 shadow-lg">
         <NavLink
           to="/"
           end

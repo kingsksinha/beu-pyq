@@ -1,3 +1,4 @@
+import './study.css';
 import React, { useEffect, useState } from 'react';
 import { Link, useLocation, useNavigate, useParams } from 'react-router-dom';
 import { 
@@ -7,7 +8,7 @@ import {
   Copy, 
   Download,
   FileText, 
-  HelpCircle, 
+  ChevronDown,
   PlayCircle, 
   Printer 
 } from 'lucide-react';
@@ -29,6 +30,7 @@ const PaperDetail: React.FC<{ id?: string }> = ({ id }) => {
   const { hash } = useLocation();
   const questionId = hash.slice(1);
 
+  const [expanded, setExpanded] = useState(false);
   const [paper, setPaper] = useState<PaperDetail | null>(null);
   const [relatedPapers, setRelatedPapers] = useState<PaperCatalogItem[]>([]);
   const [isBookmarked, setIsBookmarked] = useState(false);
@@ -144,11 +146,11 @@ const PaperDetail: React.FC<{ id?: string }> = ({ id }) => {
   return (
     <div className="space-y-6 pb-28 sm:pb-16">
       {/* Printable Area Wrapper */}
-      <div id="printable-paper" className="space-y-6">
+      <div id="printable-paper" className="study-paper space-y-3 sm:space-y-5">
         {/* Navigation Breadcrumb & Actions Bar (Hidden during print) */}
-        <div className="print:hidden flex flex-wrap items-center justify-between gap-3 pb-2 border-b border-slate-200 dark:border-slate-800">
+        <div className="paper-tools print:hidden flex flex-wrap items-center justify-between gap-3 pb-2 border-b border-slate-200 dark:border-slate-800">
           <button
-            onClick={() => window.history.state?.idx > 0 ? navigate(-1) : navigate('/papers', { replace: true })}
+            aria-label="Back" onClick={() => window.history.state?.idx > 0 ? navigate(-1) : navigate('/papers', { replace: true })}
             className="inline-flex items-center gap-1.5 text-xs font-semibold text-slate-500 hover:text-slate-800 dark:hover:text-slate-200 transition cursor-pointer"
           >
             <ArrowLeft className="w-4 h-4" />
@@ -162,7 +164,7 @@ const PaperDetail: React.FC<{ id?: string }> = ({ id }) => {
               className="inline-flex items-center gap-1.5 px-2.5 sm:px-3.5 py-1.5 rounded-xl text-xs font-semibold bg-indigo-600 hover:bg-indigo-500 text-white shadow-xs transition"
             >
               <PlayCircle className="w-4 h-4 shrink-0" />
-              <span>Practice Mode</span>
+              <span>Practice</span>
             </Link>
 
             {/* Download Offline Paper Button */}
@@ -219,13 +221,15 @@ const PaperDetail: React.FC<{ id?: string }> = ({ id }) => {
         {/* Paper Main Header */}
         <PaperHeader paper={paper} />
 
-        {/* Paper Instructions */}
+
         {paper.instructions && paper.instructions.length > 0 && (
-          <div className="paper-instructions-card bg-white dark:bg-slate-900/90 border border-slate-200 dark:border-slate-800 rounded-2xl p-5 sm:p-6 shadow-xs space-y-2">
-            <h4 className="text-xs font-bold uppercase tracking-wider text-slate-400 dark:text-slate-300 flex items-center gap-1.5">
-              <HelpCircle className="w-3.5 h-3.5 text-indigo-500 dark:text-indigo-400" />
-              <span>Official Examination Instructions</span>
-            </h4>
+          <div className="paper-instructions-card rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900">
+            <button aria-expanded={expanded} onClick={() => setExpanded(!expanded)}
+              className="w-full flex items-center justify-between px-4 py-3 text-sm font-semibold">
+              Exam instructions
+              <ChevronDown size={18} className={expanded ? 'rotate-180' : ''} />
+            </button>
+            <div className={expanded ? 'px-4 pb-4' : 'hidden print:block'}>
             <ol className="list-decimal list-inside space-y-1 text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed pl-1">
               {paper.instructions.map((inst, idx) => (
                 <li key={idx} className="marker:font-semibold marker:text-indigo-400">
@@ -233,9 +237,11 @@ const PaperDetail: React.FC<{ id?: string }> = ({ id }) => {
                 </li>
               ))}
             </ol>
+
+            </div>
           </div>
         )}
-
+        <QuestionRail paper={paper} />
         {/* Question Blocks List */}
         <div className="space-y-6">
           {paper.questions.map(q => (
@@ -309,3 +315,32 @@ const PaperDetail: React.FC<{ id?: string }> = ({ id }) => {
     </div>
   );
 };
+
+function QuestionRail({ paper }: { paper: PaperDetail }) {
+  const [current, setCurrent] = useState(0);
+  useEffect(() => {
+    const blocks = paper.questions.map(q => document.getElementById('exam-question-' + q.number));
+    const update = () => {
+      let index = 0;
+      blocks.forEach((block, i) => {
+        if (block && block.getBoundingClientRect().top <= 150) index = i;
+      });
+      setCurrent(index);
+    };
+    update();
+    window.addEventListener('scroll', update, { passive: true });
+    return () => window.removeEventListener('scroll', update);
+  }, [paper]);
+  return (
+    <nav aria-label="Jump to question" className="question-rail print:hidden sticky top-16 z-20 flex gap-1 p-1 overflow-x-auto rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 shadow-sm">
+      {paper.questions.map((q, i) => (
+        <button key={q.id} aria-current={current === i ? 'step' : undefined}
+          aria-label={'Question ' + q.number}
+          className="grow min-w-8 h-10 rounded-lg font-semibold text-sm hover:bg-indigo-100 dark:hover:bg-indigo-950"
+          onClick={() => document.getElementById('exam-question-' + q.number)?.scrollIntoView({ behavior: 'instant' })}>
+          {q.number}
+        </button>
+      ))}
+    </nav>
+  );
+}

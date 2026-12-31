@@ -35,7 +35,7 @@ export const Topbar: React.FC<TopbarProps> = ({
       </div>
 
       {/* Desktop Search trigger bar (Linear style) */}
-      <div className="hidden sm:flex flex-1 max-w-lg mx-4">
+      <div className="hidden lg:flex flex-1 max-w-lg mx-4">
         <button
           onClick={onOpenSearch}
           className="w-full flex items-center justify-between gap-2 px-3.5 py-2 text-xs text-slate-400 bg-slate-100 dark:bg-slate-800/80 hover:bg-slate-200/70 dark:hover:bg-slate-800 border border-slate-200 dark:border-slate-700/80 rounded-xl transition shadow-2xs text-left cursor-pointer"
@@ -55,7 +55,7 @@ export const Topbar: React.FC<TopbarProps> = ({
         {/* Mobile Search Icon Button */}
         <button
           onClick={onOpenSearch}
-          className="sm:hidden p-2 rounded-xl text-slate-500 hover:text-slate-900 dark:hover:text-slate-100 hover:bg-slate-100 dark:hover:bg-slate-800 transition cursor-pointer"
+          className="lg:hidden p-2 rounded-xl text-slate-500 hover:text-slate-900 dark:hover:text-slate-100 hover:bg-slate-100 dark:hover:bg-slate-800 transition cursor-pointer"
           aria-label="Open Search"
           title="Search"
         >
