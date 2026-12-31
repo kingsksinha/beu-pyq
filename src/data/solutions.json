@@ -56922,5 +56922,2310 @@
       "url": "https://en.wikipedia.org/wiki/NTU_method"
     },
     "index": 0
+  },
+  "sem3_digital-cmos-vlsi-design_2024_104606_q1_s1": {
+    "text": "Which is the first step in CMOS fabrication?",
+    "options": [
+      "Lithography",
+      "Oxidation",
+      "Diffusion",
+      "Ion implantation"
+    ],
+    "body": "In planar CMOS fabrication, thermal oxidation (growing a protective silicon dioxide layer on the cleaned silicon wafer) is performed first before patterning and doping.",
+    "citation": {
+      "label": "Wikipedia — CMOS",
+      "url": "https://en.wikipedia.org/wiki/CMOS"
+    },
+    "index": 1
+  },
+  "sem3_digital-cmos-vlsi-design_2024_104606_q1_s2": {
+    "text": "nWell process is commonly used in:",
+    "options": [
+      "PMOS fabrication",
+      "NMOS fabrication",
+      "CMOS fabrication",
+      "Bipolar fabrication"
+    ],
+    "body": "The n-well process forms an n-type well inside a p-type substrate to house PMOS transistors alongside NMOS transistors, making it one of the most widely used CMOS fabrication processes.",
+    "citation": {
+      "label": "Wikipedia — CMOS",
+      "url": "https://en.wikipedia.org/wiki/CMOS"
+    },
+    "index": 2
+  },
+  "sem3_digital-cmos-vlsi-design_2024_104606_q1_s3": {
+    "text": "In a MOS transistor, the current between drain and source flows due to the movement of:",
+    "options": [
+      "Electrons only",
+      "Holes only",
+      "Electrons and holes",
+      "Neither electrons nor holes"
+    ],
+    "body": "Across MOS transistors generally, current flows due to electrons (in n-channel NMOS devices) and holes (in p-channel PMOS devices).",
+    "citation": {
+      "label": "Wikipedia — MOSFET",
+      "url": "https://en.wikipedia.org/wiki/MOSFET"
+    },
+    "index": 2
+  },
+  "sem3_digital-cmos-vlsi-design_2024_104606_q1_s4": {
+    "text": "What controls the conductivity in a MOSFET?",
+    "options": [
+      "Source voltage",
+      "Drain voltage",
+      "Gate voltage",
+      "Substrate"
+    ],
+    "body": "In a MOSFET, the electric field produced by the gate-to-source voltage controls the inversion channel and thus the conductivity between drain and source.",
+    "citation": {
+      "label": "Wikipedia — MOSFET",
+      "url": "https://en.wikipedia.org/wiki/MOSFET"
+    },
+    "index": 2
+  },
+  "sem3_digital-cmos-vlsi-design_2024_104606_q1_s5": {
+    "text": "Which of the following loads is used in a CMOS inverter?",
+    "options": [
+      "Resistor",
+      "Depletion-mode MOSFET",
+      "Enhancement-mode MOSFET",
+      "Capacitor"
+    ],
+    "body": "A standard static CMOS inverter pairs an enhancement-mode NMOS pull-down transistor with a complementary enhancement-mode PMOS pull-up transistor.",
+    "citation": {
+      "label": "Wikipedia — Inverter (logic gate)",
+      "url": "https://en.wikipedia.org/wiki/Inverter_(logic_gate)"
+    },
+    "index": 2
+  },
+  "sem3_digital-cmos-vlsi-design_2024_104606_q1_s6": {
+    "text": "Inverter delay time can be minimized by:",
+    "options": [
+      "Increasing supply voltage",
+      "Reducing load capacitance",
+      "Both a and b",
+      "None of the above"
+    ],
+    "body": "The propagation delay of a CMOS inverter scales approximately as \\(C_L / V_{DD}\\) (for moderate-to-high \\(V_{DD}\\)), so it can be reduced by increasing the supply voltage and/or decreasing the load capacitance.",
+    "citation": {
+      "label": "Wikipedia — Propagation delay",
+      "url": "https://en.wikipedia.org/wiki/Propagation_delay"
+    },
+    "index": 2
+  },
+  "sem3_digital-cmos-vlsi-design_2024_104606_q1_s7": {
+    "text": "Which of the following gates is a basic building block of CMOS logic?",
+    "options": [
+      "AND gate",
+      "NOT gate",
+      "XOR gate",
+      "NAND gate"
+    ],
+    "body": "The CMOS inverter (NOT gate) is the simplest fundamental building block of CMOS logic. (NAND and NOR are the universal gates built by extending the inverter structure.)",
+    "citation": {
+      "label": "Wikipedia — Inverter (logic gate)",
+      "url": "https://en.wikipedia.org/wiki/Inverter_(logic_gate)"
+    },
+    "index": 1
+  },
+  "sem3_digital-cmos-vlsi-design_2024_104606_q1_s8": {
+    "text": "The logic level of a MOS circuit is determined by:",
+    "options": [
+      "Gate voltage",
+      "Source voltage",
+      "Drain voltage",
+      "Substrate voltage"
+    ],
+    "body": "In a standard MOS logic gate, the output logic level (HIGH or LOW) is determined by the voltage at the output node (the drain terminal).",
+    "citation": {
+      "label": "Wikipedia — MOSFET",
+      "url": "https://en.wikipedia.org/wiki/MOSFET"
+    },
+    "index": 2
+  },
+  "sem3_digital-cmos-vlsi-design_2024_104606_q1_s9": {
+    "text": "In MOS logic circuits, a pass gate is constructed using:",
+    "options": [
+      "Only PMOS",
+      "Only NMOS",
+      "Both NMOS and PMOS",
+      "None of the above"
+    ],
+    "body": "A CMOS transmission (pass) gate connects an NMOS and a PMOS transistor in parallel so it can pass both logic 0 and logic 1 without threshold-voltage drop.",
+    "citation": {
+      "label": "Wikipedia — Transmission gate",
+      "url": "https://en.wikipedia.org/wiki/Transmission_gate"
+    },
+    "index": 2
+  },
+  "sem3_digital-cmos-vlsi-design_2024_104606_q1_s10": {
+    "text": "What does MOS stand for in MOSFET?",
+    "options": [
+      "Metal Oxide Semiconductor",
+      "Metal Oxide Silicon",
+      "Metal Organic Semiconductor",
+      "Metal Oxide Structure"
+    ],
+    "body": "MOS stands for Metal–Oxide–Semiconductor in MOSFET (Metal–Oxide–Semiconductor Field-Effect Transistor).",
+    "citation": {
+      "label": "Wikipedia — MOSFET",
+      "url": "https://en.wikipedia.org/wiki/MOSFET"
+    },
+    "index": 0
+  },
+  "sem3_digital-cmos-vlsi-design_2026_104606_q1_s1": {
+    "text": "For an n-channel enhancement MOSFET, a conducting channel between source and drain is formed when",
+    "options": [
+      "V_(GS) = 0",
+      "V_(GS) < 0",
+      "V_(GS) > V_(TH)",
+      "V_(DS) = 0"
+    ],
+    "body": "In an n-channel enhancement MOSFET, an electron inversion channel forms between source and drain when the gate-to-source voltage exceeds the threshold voltage: \\(V_{GS} > V_{TH}\\).",
+    "citation": {
+      "label": "Wikipedia — MOSFET",
+      "url": "https://en.wikipedia.org/wiki/MOSFET"
+    },
+    "index": 2
+  },
+  "sem3_digital-cmos-vlsi-design_2026_104606_q1_s2": {
+    "text": "The primary purpose of photolithography in IC fabrication is",
+    "options": [
+      "Increase transistor current",
+      "Transfer a geometric pattern onto the wafer",
+      "Measure transistor resistance",
+      "Remove all oxide from the wafer"
+    ],
+    "body": "Photolithography uses light through a photomask onto a light-sensitive photoresist to transfer intricate geometric circuit patterns onto the semiconductor wafer.",
+    "citation": {
+      "label": "Wikipedia — Photolithography",
+      "url": "https://en.wikipedia.org/wiki/Photolithography"
+    },
+    "index": 1
+  },
+  "sem3_digital-cmos-vlsi-design_2026_104606_q1_s3": {
+    "text": "Increasing the interconnect capacitance in a CMOS circuit generally",
+    "options": [
+      "Reduces propagation delay",
+      "Eliminates static power",
+      "Increases threshold voltage",
+      "Increases propagation delay"
+    ],
+    "body": "Higher interconnect capacitance increases the RC charging/discharging time constant, which directly increases propagation delay.",
+    "citation": {
+      "label": "Wikipedia — Propagation delay",
+      "url": "https://en.wikipedia.org/wiki/Propagation_delay"
+    },
+    "index": 3
+  },
+  "sem3_digital-cmos-vlsi-design_2026_104606_q1_s4": {
+    "text": "For a simple lumped RC interconnect, the approximate 50%-transition delay is",
+    "options": [
+      "RC",
+      "5RC",
+      "69RC",
+      "2RC"
+    ],
+    "body": "Ungraded: The 50% transition delay of a first-order lumped RC network is \\(\\ln(2)\\,RC \\approx 0.69\\,RC\\). The printed option \"69RC\" is missing the leading decimal point (`0.`).",
+    "citation": {
+      "label": "Wikipedia — Propagation delay",
+      "url": "https://en.wikipedia.org/wiki/Propagation_delay"
+    }
+  },
+  "sem3_digital-cmos-vlsi-design_2026_104606_q1_s5": {
+    "text": "The major advantage of CMOS logic over conventional NMOS logic is",
+    "options": [
+      "Higher static power consumption",
+      "Very low static power dissipation",
+      "Zero transistor count",
+      "Absence of complementary devices"
+    ],
+    "body": "In steady state, CMOS gates turn off either the pull-up or pull-down network, resulting in very low static power dissipation compared with conventional NMOS logic.",
+    "citation": {
+      "label": "Wikipedia — CMOS",
+      "url": "https://en.wikipedia.org/wiki/CMOS"
+    },
+    "index": 1
+  },
+  "sem3_digital-cmos-vlsi-design_2026_104606_q1_s6": {
+    "text": "An edge-triggered flip-flop changes its stored state",
+    "options": [
+      "Only near a specified clock edge",
+      "Throughout the entire clock LOW period",
+      "Throughout the entire clock HIGH period",
+      "Only when both inputs are HIGH"
+    ],
+    "body": "An edge-triggered flip-flop samples its inputs and updates its output state only at the active (rising or falling) transition edge of the clock signal.",
+    "citation": {
+      "label": "Wikipedia — Flip-flop (electronics)",
+      "url": "https://en.wikipedia.org/wiki/Flip-flop_(electronics)"
+    },
+    "index": 0
+  },
+  "sem3_digital-cmos-vlsi-design_2026_104606_q1_s7": {
+    "text": "Which parameter is commonly used to represent the transconductance of a MOSFET?",
+    "options": [
+      "g_(m)",
+      "r_(o)",
+      "C_(ox)",
+      "V_(th)"
+    ],
+    "body": "Transconductance of a MOSFET is denoted by \\(g_m = \\frac{\\partial I_D}{\\partial V_{GS}}\\).",
+    "citation": {
+      "label": "Wikipedia — Transconductance",
+      "url": "https://en.wikipedia.org/wiki/Transconductance"
+    },
+    "index": 0
+  },
+  "sem3_digital-cmos-vlsi-design_2026_104606_q1_s8": {
+    "text": "Layout design rules specify",
+    "options": [
+      "Only transistor threshold voltage",
+      "Only supply voltage",
+      "Geometrical constraints between different layout layer",
+      "Only transistor gain"
+    ],
+    "body": "VLSI layout design rules specify minimum widths, spacings, enclosures, and overlaps between different fabrication mask layers to ensure manufacturability and yield.",
+    "citation": {
+      "label": "Wikipedia — Design rule checking",
+      "url": "https://en.wikipedia.org/wiki/Design_rule_checking"
+    },
+    "index": 2
+  },
+  "sem3_digital-cmos-vlsi-design_2026_104606_q1_s9": {
+    "text": "The dominant parasitic capacitance of a long on-chip interconnect is generally",
+    "options": [
+      "Wire-to-substrate and wire-to-wire capacitance",
+      "Oxide capacitance only",
+      "Junction capacitance only",
+      "Gate capacitance"
+    ],
+    "body": "For long on-chip metal interconnects, parasitic capacitance is dominated by wire-to-substrate capacitance and lateral wire-to-wire (coupling) capacitance.",
+    "citation": {
+      "label": "Wikipedia — Interconnect (integrated circuits)",
+      "url": "https://en.wikipedia.org/wiki/Interconnect_(integrated_circuits)"
+    },
+    "index": 0
+  },
+  "sem3_digital-cmos-vlsi-design_2026_104606_q1_s10": {
+    "text": "In an active-HIGH NOR-based SR latch, the condition S=R=1 is",
+    "options": [
+      "Set",
+      "Reset",
+      "Hold",
+      "Invalid/forbidden"
+    ],
+    "body": "In an active-HIGH cross-coupled NOR SR latch, asserting both \\(S = 1\\) and \\(R = 1\\) forces both outputs \\(Q\\) and \\(\\overline{Q}\\) to 0 simultaneously, which is an invalid/forbidden state.",
+    "citation": {
+      "label": "Wikipedia — Flip-flop (electronics)",
+      "url": "https://en.wikipedia.org/wiki/Flip-flop_(electronics)"
+    },
+    "index": 3
+  },
+  "sem3_mains_2025_110601_q1_s1": {
+    "text": "The smallest change in a measured variable to which the instrument responds is",
+    "options": [
+      "Sensitivity",
+      "Drift",
+      "Resolution",
+      "Dead-band"
+    ],
+    "body": "Resolution is the smallest detectable increment or change in a measured quantity to which an instrument can respond reliably.",
+    "citation": {
+      "label": "Wikipedia — Accuracy and precision",
+      "url": "https://en.wikipedia.org/wiki/Accuracy_and_precision"
+    },
+    "index": 2
+  },
+  "sem3_mains_2025_110601_q1_s2": {
+    "text": "Which type of error cannot be eliminated?",
+    "options": [
+      "Gross",
+      "Random",
+      "Systematic",
+      "Zero error"
+    ],
+    "body": "Random errors arise from unpredictable fluctuations and cannot be completely eliminated from a measurement (though their effect on the mean can be reduced by repeated readings).",
+    "citation": {
+      "label": "Wikipedia — Observational error",
+      "url": "https://en.wikipedia.org/wiki/Observational_error"
+    },
+    "index": 1
+  },
+  "sem3_mains_2025_110601_q1_s3": {
+    "text": "Higher C_(p) value means",
+    "options": [
+      "Better process capability",
+      "High variation",
+      "Poor capability",
+      "Low precision"
+    ],
+    "body": "A higher process capability index (\\(C_p = \\frac{\\text{USL}-\\text{LSL}}{6\\sigma}\\)) indicates lower process spread relative to tolerance limits, i.e., better process capability.",
+    "citation": {
+      "label": "Wikipedia — Process capability index",
+      "url": "https://en.wikipedia.org/wiki/Process_capability_index"
+    },
+    "index": 0
+  },
+  "sem3_mains_2025_110601_q1_s4": {
+    "text": "Hall sensor is used for measuring",
+    "options": [
+      "Temperature",
+      "Pressure",
+      "Magnetic field",
+      "Flow"
+    ],
+    "body": "A Hall effect sensor outputs a voltage proportional to the strength of an applied magnetic field.",
+    "citation": {
+      "label": "Wikipedia — Hall effect sensor",
+      "url": "https://en.wikipedia.org/wiki/Hall_effect_sensor"
+    },
+    "index": 2
+  },
+  "sem3_mains_2025_110601_q1_s5": {
+    "text": "Hot wire anemometer is used for",
+    "options": [
+      "Air velocity",
+      "Pressure",
+      "Displacement",
+      "Torque"
+    ],
+    "body": "A hot-wire anemometer measures air or gas flow velocity from the convective cooling of a heated fine wire.",
+    "citation": {
+      "label": "Wikipedia — Anemometer",
+      "url": "https://en.wikipedia.org/wiki/Anemometer"
+    },
+    "index": 0
+  },
+  "sem3_mains_2025_110601_q1_s6": {
+    "text": "Loading effect is lower in",
+    "options": [
+      "High resistance voltmeter",
+      "High resistance ammeter",
+      "Low resistance voltmeter",
+      "None"
+    ],
+    "body": "Because a voltmeter is connected in parallel, a high input resistance draws minimal current from the measured circuit and therefore minimizes the loading effect.",
+    "citation": {
+      "label": "Wikipedia — Voltmeter",
+      "url": "https://en.wikipedia.org/wiki/Voltmeter"
+    },
+    "index": 0
+  },
+  "sem3_mains_2025_110601_q1_s7": {
+    "text": "Moving iron instrument is used for",
+    "options": [
+      "AC only",
+      "Both AC and DC",
+      "DC only",
+      "None"
+    ],
+    "body": "A moving-iron instrument develops deflecting torque proportional to \\(I^2\\), so it measures both DC and RMS AC quantities.",
+    "citation": {
+      "label": "Wikipedia — Ammeter",
+      "url": "https://en.wikipedia.org/wiki/Ammeter"
+    },
+    "index": 1
+  },
+  "sem3_mains_2025_110601_q1_s8": {
+    "text": "LCR meter is used to measure",
+    "options": [
+      "Voltage",
+      "Inductance & Capacitance",
+      "Resistance",
+      "All"
+    ],
+    "body": "An LCR meter measures inductance (L), capacitance (C), and resistance (R) — it is not used to measure voltage.",
+    "citation": {
+      "label": "Wikipedia — LCR meter",
+      "url": "https://en.wikipedia.org/wiki/LCR_meter"
+    },
+    "index": 1
+  },
+  "sem3_mains_2025_110601_q1_s9": {
+    "text": "Which instrument measures peak voltage?",
+    "options": [
+      "DMM",
+      "Megger",
+      "CRO",
+      "Clamp meter"
+    ],
+    "body": "A Cathode Ray Oscilloscope (CRO) displays the actual waveform over time, allowing direct measurement of peak voltage, period, and phase.",
+    "citation": {
+      "label": "Wikipedia — Oscilloscope",
+      "url": "https://en.wikipedia.org/wiki/Oscilloscope"
+    },
+    "index": 2
+  },
+  "sem3_mains_2025_110601_q1_s10": {
+    "text": "Sonography is based on",
+    "options": [
+      "Ultrasound",
+      "Magnetic resonance",
+      "X-rays",
+      "CT techniques"
+    ],
+    "body": "Sonography (medical ultrasonography) creates diagnostic images using reflected high-frequency ultrasound waves.",
+    "citation": {
+      "label": "Wikipedia — Ultrasound",
+      "url": "https://en.wikipedia.org/wiki/Ultrasound"
+    },
+    "index": 0
+  },
+  "sem4_mains_2024_9_q1_s1": {
+    "text": "Which system analyzes brain wave activity?",
+    "options": [
+      "EOG",
+      "EMG",
+      "ECG",
+      "EEG"
+    ],
+    "body": "An Electroencephalogram (EEG) records and analyzes the electrical wave activity of the brain using scalp electrodes.",
+    "citation": {
+      "label": "Wikipedia — Electroencephalography",
+      "url": "https://en.wikipedia.org/wiki/Electroencephalography"
+    },
+    "index": 3
+  },
+  "sem4_mains_2024_9_q1_s2": {
+    "text": "Which type of sensor is used to measure flow?",
+    "options": [
+      "Potentiometer",
+      "Venturi tube",
+      "Hall effect sensor",
+      "Thermocouple"
+    ],
+    "body": "A Venturi tube is a differential-pressure flow sensor used to measure fluid flow rate in a pipe.",
+    "citation": {
+      "label": "Wikipedia — Venturi effect",
+      "url": "https://en.wikipedia.org/wiki/Venturi_effect"
+    },
+    "index": 1
+  },
+  "sem4_mains_2024_9_q1_s3": {
+    "text": "What does \"Six Sigma\" focus on?",
+    "options": [
+      "Enhancing resolution",
+      "Improving precision",
+      "Reducing defects in processes",
+      "Minimizing systematic errors"
+    ],
+    "body": "Six Sigma is a quality management methodology focused on reducing process variation and minimizing defects (targeting ≤ 3.4 defects per million opportunities).",
+    "citation": {
+      "label": "Wikipedia — Six Sigma",
+      "url": "https://en.wikipedia.org/wiki/Six_Sigma"
+    },
+    "index": 2
+  },
+  "sem4_mains_2024_9_q1_s4": {
+    "text": "What is the mean of the following data set: 4, 6, 8, 10?",
+    "options": [
+      "6",
+      "2",
+      "8",
+      "9"
+    ],
+    "body": "Ungraded: The arithmetic mean of \\(\\{4, 6, 8, 10\\}\\) is \\(\\frac{4 + 6 + 8 + 10}{4} = \\frac{28}{4} = 7\\), which is not listed among the printed options (`6, 2, 8, 9`).",
+    "citation": {
+      "label": "Wikipedia — Arithmetic mean",
+      "url": "https://en.wikipedia.org/wiki/Arithmetic_mean"
+    }
+  },
+  "sem4_mains_2024_9_q1_s5": {
+    "text": "Which instrument is used for ultrasonic diagnostic measurement?",
+    "options": [
+      "Thermocouple",
+      "Oscilloscope",
+      "Ultrasound transducer",
+      "Megger"
+    ],
+    "body": "An ultrasound transducer both emits high-frequency acoustic pulses and detects the returning echoes for ultrasonic diagnostic imaging.",
+    "citation": {
+      "label": "Wikipedia — Ultrasound",
+      "url": "https://en.wikipedia.org/wiki/Ultrasound"
+    },
+    "index": 2
+  },
+  "sem4_mains_2024_9_q1_s6": {
+    "text": "What is an example of a non-invasive Cardiac output measurement diagnosis?",
+    "options": [
+      "Temperature measurement",
+      "Blood pressure measurement",
+      "ECG",
+      "All of the above"
+    ],
+    "body": "Among the listed options, electrocardiography (ECG) is the standard non-invasive cardiac diagnostic test recording the electrical activity of the heart.",
+    "citation": {
+      "label": "Wikipedia — Electrocardiography",
+      "url": "https://en.wikipedia.org/wiki/Electrocardiography"
+    },
+    "index": 2
+  },
+  "sem4_mains_2024_9_q1_s7": {
+    "text": "What is the function of a transducer in bio-medical instruments?",
+    "options": [
+      "Convert electrical signals into light",
+      "Measure electric current",
+      "Measure pressure",
+      "Convert biological signals into electrical signals"
+    ],
+    "body": "In biomedical instrumentation, a transducer converts physiological/biological variables (pressure, temperature, biopotentials, flow) into measurable electrical signals.",
+    "citation": {
+      "label": "Wikipedia — Transducer",
+      "url": "https://en.wikipedia.org/wiki/Transducer"
+    },
+    "index": 3
+  },
+  "sem4_mains_2024_9_q1_s8": {
+    "text": "What does a Megger measure?",
+    "options": [
+      "Current",
+      "Insulation resistance",
+      "Capacitance",
+      "Voltage"
+    ],
+    "body": "A Megger (megohmmeter) applies a high DC test voltage to measure very high insulation resistance in cables, motors, and transformers.",
+    "citation": {
+      "label": "Wikipedia — Insulation resistance",
+      "url": "https://en.wikipedia.org/wiki/Megohmmeter"
+    },
+    "index": 1
+  },
+  "sem4_mains_2024_9_q1_s9": {
+    "text": "What does a digital multi-meter measure?",
+    "options": [
+      "Only current",
+      "Only resistance",
+      "Only voltage",
+      "Voltage, current, and resistance"
+    ],
+    "body": "A digital multimeter (DMM) combines voltmeter, ammeter, and ohmmeter functions to measure voltage, current, and resistance.",
+    "citation": {
+      "label": "Wikipedia — Multimeter",
+      "url": "https://en.wikipedia.org/wiki/Multimeter"
+    },
+    "index": 3
+  },
+  "sem4_mains_2024_9_q1_s10": {
+    "text": "What type of instrument is used to measure inductance?",
+    "options": [
+      "Ohmmeter",
+      "LCR meter",
+      "Ammeter",
+      "Voltmeter"
+    ],
+    "body": "An LCR meter is specifically designed to measure inductance (L), capacitance (C), and resistance (R).",
+    "citation": {
+      "label": "Wikipedia — LCR meter",
+      "url": "https://en.wikipedia.org/wiki/LCR_meter"
+    },
+    "index": 1
+  },
+  "sem3_micro_2025_100504_q1_s1": {
+    "text": "Which of the following is the brain of a microcomputer system?",
+    "options": [
+      "RAM",
+      "Microprocessor",
+      "ROM",
+      "ALU"
+    ],
+    "body": "The microprocessor (CPU) fetches, decodes, and executes instructions and controls all other units, acting as the brain of a microcomputer system.",
+    "citation": {
+      "label": "Wikipedia — Microprocessor",
+      "url": "https://en.wikipedia.org/wiki/Microprocessor"
+    },
+    "index": 1
+  },
+  "sem3_micro_2025_100504_q1_s2": {
+    "text": "Which company developed the 8051 microcontroller?",
+    "options": [
+      "Intel",
+      "AMD",
+      "IBM",
+      "Motorola"
+    ],
+    "body": "Intel developed and introduced the 8051 (MCS-51 family) 8-bit microcontroller in 1980.",
+    "citation": {
+      "label": "Wikipedia — Intel MCS-51",
+      "url": "https://en.wikipedia.org/wiki/Intel_MCS-51"
+    },
+    "index": 0
+  },
+  "sem3_micro_2025_100504_q1_s3": {
+    "text": "The Stack Pointer points to",
+    "options": [
+      "Program memory",
+      "Top of stack",
+      "Data memory",
+      "I/O port"
+    ],
+    "body": "The Stack Pointer (SP) register holds the memory address of the current top of the stack.",
+    "citation": {
+      "label": "Wikipedia — Stack register",
+      "url": "https://en.wikipedia.org/wiki/Stack_register"
+    },
+    "index": 1
+  },
+  "sem3_micro_2025_100504_q1_s4": {
+    "text": "Which port has dual functionality in 8051?",
+    "options": [
+      "Port 0",
+      "Port 2",
+      "Port 1",
+      "Port 3"
+    ],
+    "body": "In the 8051, Port 3 provides alternate peripheral functions on every pin (serial RXD/TXD, external interrupts INT0/INT1, timers T0/T1, and RD/WR strobes). (Ports 0 and 2 also multiplex external memory address/data buses.)",
+    "citation": {
+      "label": "Wikipedia — Intel MCS-51",
+      "url": "https://en.wikipedia.org/wiki/Intel_MCS-51"
+    },
+    "index": 3
+  },
+  "sem3_micro_2025_100504_q1_s5": {
+    "text": "Indexed addressing mode is mainly used for",
+    "options": [
+      "Arrays",
+      "Arithmetic",
+      "Stack",
+      "Logic"
+    ],
+    "body": "Indexed addressing mode adds an index/offset register to a base address, making it ideal for accessing arrays and lookup tables.",
+    "citation": {
+      "label": "Wikipedia — Addressing mode",
+      "url": "https://en.wikipedia.org/wiki/Addressing_mode"
+    },
+    "index": 0
+  },
+  "sem3_micro_2025_100504_q1_s6": {
+    "text": "The 8051 has how many I/O ports?",
+    "options": [
+      "1",
+      "4",
+      "2",
+      "5"
+    ],
+    "body": "The standard 8051 microcontroller provides four 8-bit bidirectional I/O ports: P0, P1, P2, and P3.",
+    "citation": {
+      "label": "Wikipedia — Intel MCS-51",
+      "url": "https://en.wikipedia.org/wiki/Intel_MCS-51"
+    },
+    "index": 1
+  },
+  "sem3_micro_2025_100504_q1_s7": {
+    "text": "Which instruction decrements and jumps if not zero?",
+    "options": [
+      "DJNZ",
+      "AJMP",
+      "CJNE",
+      "NOP"
+    ],
+    "body": "In 8051 assembly, `DJNZ` (\"Decrement and Jump if Not Zero\") decrements a register or memory byte and branches if the result is nonzero.",
+    "citation": {
+      "label": "Wikipedia — Intel MCS-51",
+      "url": "https://en.wikipedia.org/wiki/Intel_MCS-51"
+    },
+    "index": 0
+  },
+  "sem3_micro_2025_100504_q1_s8": {
+    "text": "I2C uses how many lines?",
+    "options": [
+      "1",
+      "4",
+      "2",
+      "8"
+    ],
+    "body": "The I²C (Inter-Integrated Circuit) serial bus uses exactly two bidirectional lines: SDA (Serial Data) and SCL (Serial Clock).",
+    "citation": {
+      "label": "Wikipedia — I²C",
+      "url": "https://en.wikipedia.org/wiki/I%C2%B2C"
+    },
+    "index": 2
+  },
+  "sem3_micro_2025_100504_q1_s9": {
+    "text": "Interfacing a DC motor generally requires",
+    "options": [
+      "Driver circuit",
+      "Counter",
+      "Keyboard",
+      "Crystal oscillator"
+    ],
+    "body": "Microcontroller pins cannot supply the high current or handle inductive kickback of a DC motor directly, so a driver circuit (e.g., transistor, L293D, or H-bridge) is required.",
+    "citation": {
+      "label": "Wikipedia — H-bridge",
+      "url": "https://en.wikipedia.org/wiki/H-bridge"
+    },
+    "index": 0
+  },
+  "sem3_micro_2025_100504_q1_s10": {
+    "text": "Which protocol is commonly used for sensor interfacing?",
+    "options": [
+      "I2C",
+      "FTP",
+      "HTTP",
+      "SMTP"
+    ],
+    "body": "I²C is a widely used short-distance serial communication protocol for interfacing sensors and peripherals with microcontrollers.",
+    "citation": {
+      "label": "Wikipedia — I²C",
+      "url": "https://en.wikipedia.org/wiki/I%C2%B2C"
+    },
+    "index": 0
+  },
+  "sem4_micro_2022_16_q1_s1": {
+    "text": "Intel 8085 is a",
+    "options": [
+      "microprocessor",
+      "microcontroller",
+      "Both (i) and (ii)",
+      "None of the above"
+    ],
+    "body": "The Intel 8085 is an 8-bit general-purpose microprocessor (requiring external RAM, ROM, and I/O chips), not a microcontroller.",
+    "citation": {
+      "label": "Wikipedia — Intel 8085",
+      "url": "https://en.wikipedia.org/wiki/Intel_8085"
+    },
+    "index": 0
+  },
+  "sem4_micro_2022_16_q1_s2": {
+    "text": "On reset of 8051, stack pointer points to _______ address.",
+    "options": [
+      "00H",
+      "05H",
+      "07H",
+      "0AH"
+    ],
+    "body": "On hardware reset of the 8051, the Stack Pointer (SP) is initialized to `07H` (so the first push stores data at `08H`).",
+    "citation": {
+      "label": "Wikipedia — Intel MCS-51",
+      "url": "https://en.wikipedia.org/wiki/Intel_MCS-51"
+    },
+    "index": 2
+  },
+  "sem4_micro_2022_16_q1_s3": {
+    "text": "When 8051 wakes up, then 0x00 is loaded to which register?",
+    "options": [
+      "DPTR",
+      "SP",
+      "PC",
+      "PSW"
+    ],
+    "body": "On reset/wake-up of the 8051, the Program Counter (PC) is loaded with `0000H`, so execution begins from address 0.",
+    "citation": {
+      "label": "Wikipedia — Intel MCS-51",
+      "url": "https://en.wikipedia.org/wiki/Intel_MCS-51"
+    },
+    "index": 2
+  },
+  "sem4_micro_2022_16_q1_s4": {
+    "text": "The register whose bits represent status flags is",
+    "options": [
+      "DPTR",
+      "SP",
+      "PC",
+      "PSW"
+    ],
+    "body": "The Program Status Word (PSW) register holds the 8051's arithmetic and status flags (CY, AC, F0, RS1, RS0, OV, P).",
+    "citation": {
+      "label": "Wikipedia — Intel MCS-51",
+      "url": "https://en.wikipedia.org/wiki/Intel_MCS-51"
+    },
+    "index": 3
+  },
+  "sem4_micro_2022_16_q1_s5": {
+    "text": "MOVC is used in _______ addressing mode.",
+    "options": [
+      "direct",
+      "indirect",
+      "index",
+      "None of the above"
+    ],
+    "body": "The `MOVC` instruction reads bytes from program (code) memory using indexed addressing (`@A+DPTR` or `@A+PC`).",
+    "citation": {
+      "label": "Wikipedia — Intel MCS-51",
+      "url": "https://en.wikipedia.org/wiki/Intel_MCS-51"
+    },
+    "index": 2
+  },
+  "sem4_micro_2022_16_q1_s6": {
+    "text": "Device pins XTAL1 and XTAL2 of 8051 are used for connections to",
+    "options": [
+      "external oscillator",
+      "external power",
+      "external peripheral",
+      "external memory"
+    ],
+    "body": "Pins `XTAL1` and `XTAL2` on the 8051 connect to an external quartz crystal oscillator (with load capacitors) to generate the system clock.",
+    "citation": {
+      "label": "Wikipedia — Intel MCS-51",
+      "url": "https://en.wikipedia.org/wiki/Intel_MCS-51"
+    },
+    "index": 0
+  },
+  "sem4_micro_2022_16_q1_s7": {
+    "text": "Which of the 8051 variant architectures does not have ROM?",
+    "options": [
+      "8051",
+      "8052",
+      "8031",
+      "None of the above"
+    ],
+    "body": "The Intel 8031 is the ROM-less variant of the 8051 family and must execute program code from external ROM.",
+    "citation": {
+      "label": "Wikipedia — Intel MCS-51",
+      "url": "https://en.wikipedia.org/wiki/Intel_MCS-51"
+    },
+    "index": 2
+  },
+  "sem4_micro_2022_16_q1_s8": {
+    "text": "SWAP instruction works on _______ register.",
+    "options": [
+      "any",
+      "accumulator",
+      "general purpose",
+      "special function"
+    ],
+    "body": "In the 8051 instruction set, `SWAP A` exchanges the upper and lower 4-bit nibbles of the Accumulator register only.",
+    "citation": {
+      "label": "Wikipedia — Intel MCS-51",
+      "url": "https://en.wikipedia.org/wiki/Intel_MCS-51"
+    },
+    "index": 1
+  },
+  "sem4_micro_2022_16_q1_s9": {
+    "text": "8051 can handle _______ interrupt sources.",
+    "options": [
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "body": "The standard 8051 supports 5 interrupt sources: INT0, Timer 0, INT1, Timer 1, and Serial Port (RI/TI).",
+    "citation": {
+      "label": "Wikipedia — Intel MCS-51",
+      "url": "https://en.wikipedia.org/wiki/Intel_MCS-51"
+    },
+    "index": 2
+  },
+  "sem4_micro_2022_16_q1_s10": {
+    "text": "Name the architecture and the instruction set for microcontroller.",
+    "options": [
+      "von-Neumann architecture with CISC instruction set",
+      "Harvard architecture with CISC instruction set",
+      "von-Neumann architecture with RISC instruction set",
+      "Harvard architecure with RISC instruction set"
+    ],
+    "body": "The classic 8051 microcontroller uses a Harvard architecture (separate code and data address spaces) with a CISC instruction set.",
+    "citation": {
+      "label": "Wikipedia — Harvard architecture",
+      "url": "https://en.wikipedia.org/wiki/Harvard_architecture"
+    },
+    "index": 1
+  },
+  "sem4_cloud-computing_2025_100817_q1_s1": {
+    "text": "Which of the following is the basis for cloud computing?",
+    "options": [
+      "Modulation.",
+      "Hybridization.",
+      "Virtualization.",
+      "Transmutation."
+    ],
+    "body": "Virtualization is the foundational enabling technology of cloud computing, allowing physical hardware to be abstracted and shared across multiple isolated virtual machines.",
+    "citation": {
+      "label": "Wikipedia — Virtualization",
+      "url": "https://en.wikipedia.org/wiki/Virtualization"
+    },
+    "index": 2
+  },
+  "sem4_cloud-computing_2025_100817_q1_s2": {
+    "text": "PaaS stands for?",
+    "options": [
+      "Platform as a service.",
+      "Platform as a software.",
+      "Parallel as a service.",
+      "None of the given options."
+    ],
+    "body": "PaaS stands for Platform as a Service.",
+    "citation": {
+      "label": "Wikipedia — Platform as a service",
+      "url": "https://en.wikipedia.org/wiki/Platform_as_a_service"
+    },
+    "index": 0
+  },
+  "sem4_cloud-computing_2025_100817_q1_s3": {
+    "text": "Which of the following is examples of SaaS cloud computing?",
+    "options": [
+      "Dropbox.",
+      "Salesforce.",
+      "Google workshop.",
+      "All of the given options."
+    ],
+    "body": "Dropbox, Salesforce, and Google Workspace (printed \"Google workshop\") are all cloud-delivered Software as a Service (SaaS) applications.",
+    "citation": {
+      "label": "Wikipedia — Software as a service",
+      "url": "https://en.wikipedia.org/wiki/Software_as_a_service"
+    },
+    "index": 3
+  },
+  "sem4_cloud-computing_2025_100817_q1_s4": {
+    "text": "What is the primary purpose of a hypervisor in virtualization?",
+    "options": [
+      "To create virtual hard disks.",
+      "To manage network connections.",
+      "To allocate hardware resources and manage virtual machines (VM).",
+      "To manage the guest operating systems (OS)."
+    ],
+    "body": "A hypervisor (virtual machine monitor) creates, schedules, and manages virtual machines by allocating physical CPU, memory, storage, and I/O resources.",
+    "citation": {
+      "label": "Wikipedia — Hypervisor",
+      "url": "https://en.wikipedia.org/wiki/Hypervisor"
+    },
+    "index": 2
+  },
+  "sem4_cloud-computing_2025_100817_q1_s5": {
+    "text": "What is the most important concern of cloud computing?",
+    "options": [
+      "Cost.",
+      "Security.",
+      "Space.",
+      "Platform."
+    ],
+    "body": "Security and data privacy on shared third-party infrastructure are consistently cited as the top concern in cloud computing adoption.",
+    "citation": {
+      "label": "Wikipedia — Cloud computing security",
+      "url": "https://en.wikipedia.org/wiki/Cloud_computing_security"
+    },
+    "index": 1
+  },
+  "sem4_cloud-computing_2025_100817_q1_s6": {
+    "text": "Which of the following is the most appropriate basis for utility computing?",
+    "options": [
+      "Virtual isolation model.",
+      "Grid computing model.",
+      "Pay-per-use model.",
+      "Service-oriented architecture."
+    ],
+    "body": "Utility computing meters and bills computing resources like a public utility under a pay-per-use (pay-as-you-go) model.",
+    "citation": {
+      "label": "Wikipedia — Utility computing",
+      "url": "https://en.wikipedia.org/wiki/Utility_computing"
+    },
+    "index": 2
+  },
+  "sem4_cloud-computing_2025_100817_q1_s7": {
+    "text": "Which of the following is the correct relationship of cloud services to customers?",
+    "options": [
+      "One-one.",
+      "One-many.",
+      "Many-one.",
+      "Many-many."
+    ],
+    "body": "In a cloud ecosystem, many cloud service providers serve many customers, forming a many-to-many relationship.",
+    "citation": {
+      "label": "Wikipedia — Cloud computing",
+      "url": "https://en.wikipedia.org/wiki/Cloud_computing"
+    },
+    "index": 3
+  },
+  "sem4_cloud-computing_2025_100817_q1_s8": {
+    "text": "Which of the following is the most important use of cloud computing?",
+    "options": [
+      "Data storage.",
+      "Data privacy.",
+      "Reliability.",
+      "All of the given options."
+    ],
+    "body": "Among the listed options, data storage is a primary functional use of cloud computing (while privacy and reliability are quality/security attributes).",
+    "citation": {
+      "label": "Wikipedia — Cloud computing",
+      "url": "https://en.wikipedia.org/wiki/Cloud_computing"
+    },
+    "index": 0
+  },
+  "sem4_cloud-computing_2025_100817_q1_s9": {
+    "text": "What is a common security concern related to multi-tenancy in cloud computing?",
+    "options": [
+      "Lack of internet connectivity.",
+      "Insufficient processing power.",
+      "Data segregation.",
+      "Limited scalability."
+    ],
+    "body": "In multi-tenant clouds where multiple customers share the same physical infrastructure, proper data segregation/isolation is essential to prevent cross-tenant leakage.",
+    "citation": {
+      "label": "Wikipedia — Multitenancy",
+      "url": "https://en.wikipedia.org/wiki/Multitenancy"
+    },
+    "index": 2
+  },
+  "sem4_cloud-computing_2025_100817_q1_s10": {
+    "text": "What is the name of a security attack, where an attacker intercepts and alters communication between two parties in a cloud environment?",
+    "options": [
+      "Brute force attack.",
+      "Man-in-the-Middle (MitM) attack.",
+      "Drive-by attacks.",
+      "Eavesdropping attack."
+    ],
+    "body": "A Man-in-the-Middle (MitM) attack intercepts and secretly relays or alters communication between two parties who believe they are communicating directly.",
+    "citation": {
+      "label": "Wikipedia — Man-in-the-middle attack",
+      "url": "https://en.wikipedia.org/wiki/Man-in-the-middle_attack"
+    },
+    "index": 1
+  },
+  "sem4_cloud-computing_2026_100817_q1_s1": {
+    "text": "Cloud computing mainly provides",
+    "options": [
+      "Localized computing",
+      "Shared computing resources",
+      "Offline processing",
+      "Manual scheduling"
+    ],
+    "body": "Cloud computing provides on-demand access to a shared pool of configurable computing resources over a network.",
+    "citation": {
+      "label": "Wikipedia — Cloud computing",
+      "url": "https://en.wikipedia.org/wiki/Cloud_computing"
+    },
+    "index": 1
+  },
+  "sem4_cloud-computing_2026_100817_q1_s2": {
+    "text": "Which service model provides virtual machines and storage?",
+    "options": [
+      "SaaS",
+      "PaaS",
+      "IaaS",
+      "DaaS"
+    ],
+    "body": "Infrastructure as a Service (IaaS) delivers virtualized compute (VMs), storage, and networking resources on demand.",
+    "citation": {
+      "label": "Wikipedia — Infrastructure as a service",
+      "url": "https://en.wikipedia.org/wiki/Infrastructure_as_a_service"
+    },
+    "index": 2
+  },
+  "sem4_cloud-computing_2026_100817_q1_s3": {
+    "text": "A company requires 20 virtual machines each with 4 GB RAM. Total RAM required is",
+    "options": [
+      "40 GB",
+      "60 GB",
+      "80 GB",
+      "100 GB"
+    ],
+    "body": "Total RAM required = \\(20 \\times 4\\text{ GB} = 80\\text{ GB}\\).",
+    "citation": {
+      "label": "Wikipedia — Cloud computing",
+      "url": "https://en.wikipedia.org/wiki/Cloud_computing"
+    },
+    "index": 2
+  },
+  "sem4_cloud-computing_2026_100817_q1_s4": {
+    "text": "Which hypervisor runs directly on hardware?",
+    "options": [
+      "Type-1 Hypervisor",
+      "Type-2 Hypervisor",
+      "Container Engine",
+      "Virtual Switch"
+    ],
+    "body": "A Type-1 (bare-metal) hypervisor runs directly on the host's physical hardware without an underlying general-purpose operating system.",
+    "citation": {
+      "label": "Wikipedia — Hypervisor",
+      "url": "https://en.wikipedia.org/wiki/Hypervisor"
+    },
+    "index": 0
+  },
+  "sem4_cloud-computing_2026_100817_q1_s5": {
+    "text": "If 5 tasks require 10 ms each and are executed sequentially, total execution time is",
+    "options": [
+      "10 ms",
+      "20 ms",
+      "50 ms",
+      "100 ms"
+    ],
+    "body": "Executed sequentially, 5 tasks of 10 ms each require \\(5 \\times 10\\text{ ms} = 50\\text{ ms}\\).",
+    "citation": {
+      "label": "Wikipedia — Cloud computing",
+      "url": "https://en.wikipedia.org/wiki/Cloud_computing"
+    },
+    "index": 2
+  },
+  "sem4_cloud-computing_2026_100817_q1_s6": {
+    "text": "Spot instances in cloud computing are mainly used for",
+    "options": [
+      "High-cost reserved workloads",
+      "Low-cost temporary workloads",
+      "Permanent storage",
+      "Security enhancement"
+    ],
+    "body": "Spot instances offer unused cloud compute capacity at steep discounts for interruptible, low-cost, temporary/fault-tolerant workloads.",
+    "citation": {
+      "label": "Wikipedia — Cloud computing",
+      "url": "https://en.wikipedia.org/wiki/Cloud_computing"
+    },
+    "index": 1
+  },
+  "sem4_cloud-computing_2026_100817_q1_s7": {
+    "text": "Which cloud model is owned by a single organization?",
+    "options": [
+      "Public Cloud",
+      "Community Cloud",
+      "Private Cloud",
+      "Hybrid Cloud"
+    ],
+    "body": "A private cloud is operated and dedicated exclusively for a single organization.",
+    "citation": {
+      "label": "Wikipedia — Cloud computing",
+      "url": "https://en.wikipedia.org/wiki/Cloud_computing"
+    },
+    "index": 2
+  },
+  "sem4_cloud-computing_2026_100817_q1_s8": {
+    "text": "Fog computing mainly reduces",
+    "options": [
+      "Latency",
+      "Encryption",
+      "Storage",
+      "Virtualization"
+    ],
+    "body": "Fog computing pushes processing closer to edge devices and data sources, primarily reducing network latency and backhaul bandwidth.",
+    "citation": {
+      "label": "Wikipedia — Fog computing",
+      "url": "https://en.wikipedia.org/wiki/Fog_computing"
+    },
+    "index": 0
+  },
+  "sem4_cloud-computing_2026_100817_q1_s9": {
+    "text": "The major security issue in multi-tenancy is",
+    "options": [
+      "Data isolation",
+      "Compilation error",
+      "CPU speed",
+      "Routing delay"
+    ],
+    "body": "The major security challenge in multi-tenant environments is enforcing strict data isolation between tenants sharing the same hardware.",
+    "citation": {
+      "label": "Wikipedia — Multitenancy",
+      "url": "https://en.wikipedia.org/wiki/Multitenancy"
+    },
+    "index": 0
+  },
+  "sem4_cloud-computing_2026_100817_q1_s10": {
+    "text": "Advance reservation in cloud computing means",
+    "options": [
+      "Dynamic scheduling",
+      "Reserving resources before use",
+      "Deleting resources",
+      "VM shutdown"
+    ],
+    "body": "Advance reservation guarantees availability by reserving specified compute/network resources ahead of the scheduled execution time.",
+    "citation": {
+      "label": "Wikipedia — Cloud computing",
+      "url": "https://en.wikipedia.org/wiki/Cloud_computing"
+    },
+    "index": 1
+  },
+  "sem4_cyber-security_2022_105713_q1_s1": {
+    "text": "Which of the following is not a type of cybercrime?",
+    "options": [
+      "Data Theft",
+      "Forgery",
+      "Damage to data and systems",
+      "Installing antivirus for protection"
+    ],
+    "body": "Installing antivirus software is a defensive cybersecurity measure to protect systems, not a type of cybercrime.",
+    "citation": {
+      "label": "Wikipedia — Cybercrime",
+      "url": "https://en.wikipedia.org/wiki/Cybercrime"
+    },
+    "index": 3
+  },
+  "sem4_cyber-security_2022_105713_q1_s2": {
+    "text": "Which of the following is considered as the unsolicited commercial email?",
+    "options": [
+      "Malware",
+      "Spam",
+      "Virus",
+      "All of the above"
+    ],
+    "body": "Spam refers to unsolicited bulk or commercial email messages sent without recipient consent.",
+    "citation": {
+      "label": "Wikipedia — Email spam",
+      "url": "https://en.wikipedia.org/wiki/Email_spam"
+    },
+    "index": 1
+  },
+  "sem4_cyber-security_2022_105713_q1_s3": {
+    "text": "__________ is the act of determining whether a particular user ( or computer system) has the right to carry out a certain activity, such as reading a file or running a programme.",
+    "options": [
+      "Non-repudiation",
+      "Authorization",
+      "Authentication",
+      "All of the above"
+    ],
+    "body": "Authorization determines what permissions or access rights an authenticated user or system has (such as reading a file or executing a program).",
+    "citation": {
+      "label": "Wikipedia — Authorization",
+      "url": "https://en.wikipedia.org/wiki/Authorization"
+    },
+    "index": 1
+  },
+  "sem4_cyber-security_2022_105713_q1_s4": {
+    "text": "Among the following, identify the one which does not need any host program and is independent.",
+    "options": [
+      "Trap door",
+      "Virus",
+      "Trojan Horse",
+      "Worm"
+    ],
+    "body": "A computer worm is a standalone, self-replicating piece of malware that spreads across networks without needing to attach itself to a host program.",
+    "citation": {
+      "label": "Wikipedia — Computer worm",
+      "url": "https://en.wikipedia.org/wiki/Computer_worm"
+    },
+    "index": 3
+  },
+  "sem4_cyber-security_2022_105713_q1_s5": {
+    "text": "Identify the element which is not considered in the triad, according to the CIA.",
+    "options": [
+      "Availability",
+      "Authenticity",
+      "Integrity",
+      "Confidentiality"
+    ],
+    "body": "The classic CIA triad of information security consists of Confidentiality, Integrity, and Availability — not Authenticity.",
+    "citation": {
+      "label": "Wikipedia — Information security",
+      "url": "https://en.wikipedia.org/wiki/Information_security"
+    },
+    "index": 1
+  },
+  "sem4_cyber-security_2022_105713_q1_s6": {
+    "text": "When information is modified in authorized ways, the result is known as______",
+    "options": [
+      "Loss of confidentiality",
+      "Loss of integrity",
+      "Loss of availability",
+      "All of the above"
+    ],
+    "body": "Improper or unauthorized modification/corruption of information constitutes a loss of integrity. (The printed paper has a typo writing \"authorized\" instead of \"unauthorized\".)",
+    "citation": {
+      "label": "Wikipedia — Information security",
+      "url": "https://en.wikipedia.org/wiki/Information_security"
+    },
+    "index": 1
+  },
+  "sem4_cyber-security_2022_105713_q1_s7": {
+    "text": "Under which section of IT act, stealing any digital asset or information is written as cyber crime.",
+    "options": [
+      "65",
+      "65-D",
+      "67",
+      "70"
+    ],
+    "body": "Among the listed sections of India's Information Technology Act, 2000, Section 65 deals with tampering with computer source documents/code.",
+    "citation": {
+      "label": "Wikipedia — Information Technology Act, 2000",
+      "url": "https://en.wikipedia.org/wiki/Information_Technology_Act,_2000"
+    },
+    "index": 0
+  },
+  "sem4_cyber-security_2022_105713_q1_s8": {
+    "text": "What is the full form for ITA-2000?",
+    "options": [
+      "Information Tech Act-2000",
+      "Indian Technology Act-2000",
+      "International Technology Act-2000",
+      "Information Technology Act-2000"
+    ],
+    "body": "ITA-2000 stands for the Information Technology Act, 2000 (India's primary legislation governing cybercrime and electronic commerce).",
+    "citation": {
+      "label": "Wikipedia — Information Technology Act, 2000",
+      "url": "https://en.wikipedia.org/wiki/Information_Technology_Act,_2000"
+    },
+    "index": 3
+  },
+  "sem4_cyber-security_2022_105713_q1_s9": {
+    "text": "_____ is a technique used by penetration testers to compromise any system within a network for targeting other systems.",
+    "options": [
+      "Exploiting",
+      "Cracking",
+      "Hacking",
+      "Pivoting"
+    ],
+    "body": "Pivoting is a penetration-testing technique that uses a compromised host inside a network as a launchpad to access and test other internal systems.",
+    "citation": {
+      "label": "Wikipedia — Penetration test",
+      "url": "https://en.wikipedia.org/wiki/Penetration_test"
+    },
+    "index": 3
+  },
+  "sem4_cyber-security_2022_105713_q1_s10": {
+    "text": "Which of the following is not a vulnerability of the network layer:",
+    "options": [
+      "Route spoofing",
+      "Identity & Resource ID vulnerability",
+      "IP address spoofing",
+      "Weak or non-existent authentication."
+    ],
+    "body": "Route spoofing, IP address spoofing, and weak authentication are classic network-layer (IP/routing) vulnerabilities, whereas identity & resource ID vulnerability is not specifically classified as a network-layer vulnerability.",
+    "citation": {
+      "label": "Wikipedia — Network security",
+      "url": "https://en.wikipedia.org/wiki/Network_security"
+    },
+    "index": 1
+  },
+  "sem4_cyber-security_2025_105713_q1_s1": {
+    "text": "Which phase comes first in ethical hacking?",
+    "options": [
+      "Gaining access",
+      "Scanning",
+      "Reconnaissance",
+      "Maintaining access"
+    ],
+    "body": "The first phase of ethical hacking (penetration testing) is Reconnaissance (information gathering / footprinting), followed by scanning and gaining access.",
+    "citation": {
+      "label": "Wikipedia — Penetration test",
+      "url": "https://en.wikipedia.org/wiki/Penetration_test"
+    },
+    "index": 2
+  },
+  "sem4_cyber-security_2025_105713_q1_s2": {
+    "text": "Which cryptographic technique provides non-repudiation?",
+    "options": [
+      "Encryption",
+      "Digital signature",
+      "Hashing",
+      "Firewall"
+    ],
+    "body": "A digital signature uses the signer's private key to prove origin and integrity, providing cryptographic non-repudiation.",
+    "citation": {
+      "label": "Wikipedia — Digital signature",
+      "url": "https://en.wikipedia.org/wiki/Digital_signature"
+    },
+    "index": 1
+  },
+  "sem4_cyber-security_2025_105713_q1_s3": {
+    "text": "Which technique captures packets for analysis?",
+    "options": [
+      "Encryption",
+      "Firewalling",
+      "Hashing",
+      "Packet sniffing"
+    ],
+    "body": "Packet sniffing (using a packet analyzer such as Wireshark) captures and inspects network traffic packets for monitoring, troubleshooting, or analysis.",
+    "citation": {
+      "label": "Wikipedia — Packet analyzer",
+      "url": "https://en.wikipedia.org/wiki/Packet_analyzer"
+    },
+    "index": 3
+  },
+  "sem4_cyber-security_2025_105713_q1_s4": {
+    "text": "Which is a major cause of security vulnerability?",
+    "options": [
+      "Strong passwords",
+      "Weak authentication",
+      "Firewall",
+      "Encryption"
+    ],
+    "body": "Weak authentication (such as poor passwords or missing multi-factor authentication) is a major cause of security breaches and vulnerabilities.",
+    "citation": {
+      "label": "Wikipedia — Vulnerability (computing)",
+      "url": "https://en.wikipedia.org/wiki/Vulnerability_(computing)"
+    },
+    "index": 1
+  },
+  "sem4_cyber-security_2025_105713_q1_s5": {
+    "text": "Which malware hides attacker presence?",
+    "options": [
+      "Rootkit",
+      "Virus",
+      "Worm",
+      "Trojan"
+    ],
+    "body": "A rootkit is stealth malware specifically designed to conceal an attacker's presence and privileged access on a compromised system.",
+    "citation": {
+      "label": "Wikipedia — Rootkit",
+      "url": "https://en.wikipedia.org/wiki/Rootkit"
+    },
+    "index": 0
+  },
+  "sem4_cyber-security_2025_105713_q1_s6": {
+    "text": "Which is a major IoT security challenge?",
+    "options": [
+      "Large storage",
+      "Weak security controls",
+      "Fast processors",
+      "Large memory"
+    ],
+    "body": "Resource-constrained IoT devices often ship with default credentials, unpatched firmware, and weak security controls, creating major security challenges.",
+    "citation": {
+      "label": "Wikipedia — Internet of things",
+      "url": "https://en.wikipedia.org/wiki/Internet_of_things"
+    },
+    "index": 1
+  },
+  "sem4_cyber-security_2025_105713_q1_s7": {
+    "text": "Which security mechanism verifies identity first?",
+    "options": [
+      "Authorization",
+      "Authentication",
+      "Encryption",
+      "Firewall"
+    ],
+    "body": "Authentication verifies *who* a user or entity is before authorization decides what that verified identity is permitted to do.",
+    "citation": {
+      "label": "Wikipedia — Authentication",
+      "url": "https://en.wikipedia.org/wiki/Authentication"
+    },
+    "index": 1
+  },
+  "sem4_cyber-security_2025_105713_q1_s8": {
+    "text": "OWASP is mainly concerned with",
+    "options": [
+      "Hardware security",
+      "Network security",
+      "Web application security",
+      "Physical security"
+    ],
+    "body": "OWASP (Open Worldwide Application Security Project) is best known for standards and guides (such as the OWASP Top 10) focused on web application security.",
+    "citation": {
+      "label": "Wikipedia — OWASP",
+      "url": "https://en.wikipedia.org/wiki/OWASP"
+    },
+    "index": 2
+  },
+  "sem4_cyber-security_2025_105713_q1_s9": {
+    "text": "Which malware provides attacker remote control?",
+    "options": [
+      "Adware",
+      "Spyware",
+      "Bot/Zombie",
+      "Antivirus"
+    ],
+    "body": "A bot/zombie is malware that enrols a compromised machine into a botnet, giving the attacker remote command-and-control over it.",
+    "citation": {
+      "label": "Wikipedia — Botnet",
+      "url": "https://en.wikipedia.org/wiki/Botnet"
+    },
+    "index": 2
+  },
+  "sem4_cyber-security_2025_105713_q1_s10": {
+    "text": "Hash functions are used to ensure",
+    "options": [
+      "Confidentiality",
+      "Integrity",
+      "Availability",
+      "Authorization"
+    ],
+    "body": "Cryptographic hash functions generate fixed-size message digests used to detect any unauthorized alteration, thereby ensuring data integrity.",
+    "citation": {
+      "label": "Wikipedia — Cryptographic hash function",
+      "url": "https://en.wikipedia.org/wiki/Cryptographic_hash_function"
+    },
+    "index": 1
+  },
+  "sem4_mantech_2022_8_q1_s1": {
+    "text": "Which of the following is/are the function(s) of a jig?",
+    "options": [
+      "Holding",
+      "Locating",
+      "Guiding",
+      "All of the above"
+    ],
+    "body": "A jig holds the workpiece, locates it accurately, and guides the cutting tool (e.g., drill bit) relative to the workpiece.",
+    "citation": {
+      "label": "Wikipedia — Jig (tool)",
+      "url": "https://en.wikipedia.org/wiki/Jig_(tool)"
+    },
+    "index": 3
+  },
+  "sem4_mantech_2022_8_q1_s2": {
+    "text": "Which of the following materials is commonly used for making locating and clamping devices?",
+    "options": [
+      "High-carbon steel",
+      "Low-carbon steel",
+      "High-speed steel",
+      "Die steel"
+    ],
+    "body": "Locating and clamping devices in jigs and fixtures are commonly made from hardened high-carbon steel to resist wear and repeated contact.",
+    "citation": {
+      "label": "Wikipedia — Carbon steel",
+      "url": "https://en.wikipedia.org/wiki/Carbon_steel"
+    },
+    "index": 0
+  },
+  "sem4_mantech_2022_8_q1_s3": {
+    "text": "Why tolerances are given to the parts?",
+    "options": [
+      "To reduce amount of material used",
+      "Because it is impossible to make perfect settings",
+      "To reduce weight of the component",
+      "Because of friction at the interface"
+    ],
+    "body": "Manufacturing processes cannot produce exact nominal dimensions economically every time, so tolerances specify the permissible variation while preserving function and interchangeability.",
+    "citation": {
+      "label": "Wikipedia — Engineering tolerance",
+      "url": "https://en.wikipedia.org/wiki/Engineering_tolerance"
+    },
+    "index": 1
+  },
+  "sem4_mantech_2022_8_q1_s4": {
+    "text": "What is mean clearance?",
+    "options": [
+      "Maximum size of hole minus maximum size of shaft",
+      "Minimum size of hole minus minimum size of shaft",
+      "Average of both size of shaft and hole",
+      "Mean size of hole minus mean size of shaft"
+    ],
+    "body": "Mean clearance between a mating hole and shaft equals the mean size of the hole minus the mean size of the shaft.",
+    "citation": {
+      "label": "Wikipedia — Engineering tolerance",
+      "url": "https://en.wikipedia.org/wiki/Engineering_tolerance"
+    },
+    "index": 3
+  },
+  "sem4_mantech_2022_8_q1_s5": {
+    "text": "Nearest deviation between hole and shaft from the basic value is known as",
+    "options": [
+      "tolerance",
+      "clearance",
+      "fundamental deviation",
+      "interference"
+    ],
+    "body": "Fundamental deviation is the upper or lower deviation closest to the zero (basic size) line in an ISO limit-and-fit system.",
+    "citation": {
+      "label": "Wikipedia — Engineering tolerance",
+      "url": "https://en.wikipedia.org/wiki/Engineering_tolerance"
+    },
+    "index": 2
+  },
+  "sem4_mantech_2022_8_q1_s6": {
+    "text": "Economy in material handling can be achieved by",
+    "options": [
+      "employing gravity feed movements",
+      "minimizing distance of travel",
+      "carrying material to destination without using manual labour",
+      "All of the above"
+    ],
+    "body": "Economy in material handling is achieved by using gravity feeds, minimizing travel distances, and automating/mechanizing transport instead of manual labour.",
+    "citation": {
+      "label": "Wikipedia — Material handling",
+      "url": "https://en.wikipedia.org/wiki/Material_handling"
+    },
+    "index": 3
+  },
+  "sem4_mantech_2022_8_q1_s7": {
+    "text": "What is the generally considered value of pulse time used in EBM?",
+    "options": [
+      "0.004 \\( \\mu s \\) to 0.064 \\( \\mu s \\)",
+      "0.4 \\( \\mu s \\) to 640 \\( \\mu s \\)",
+      "4 \\( \\mu s \\) to 64000 \\( \\mu s \\)",
+      "0.04 \\( \\mu s \\) to 0.64 \\( \\mu s \\)"
+    ],
+    "body": "Ungraded: Typical pulse durations reported for electron-beam machining (EBM) span roughly microseconds to milliseconds depending on the source and operation (both `0.4–640 μs` and `4–64,000 μs` appear in different textbook variants).",
+    "citation": {
+      "label": "Wikipedia — Electron-beam machining",
+      "url": "https://en.wikipedia.org/wiki/Electron-beam_machining"
+    }
+  },
+  "sem4_mantech_2022_8_q1_s8": {
+    "text": "Wheelbarrows is used for",
+    "options": [
+      "vertical transportation",
+      "lifting and lowering",
+      "Both (i) and (ii)",
+      "None of the above"
+    ],
+    "body": "A wheelbarrow is used for short-distance horizontal transport of bulk materials, not vertical lifting/lowering.",
+    "citation": {
+      "label": "Wikipedia — Material handling",
+      "url": "https://en.wikipedia.org/wiki/Material_handling"
+    },
+    "index": 3
+  },
+  "sem4_mantech_2022_8_q1_s9": {
+    "text": "Masks, which are used to confine the jet stream location on workpiece are made of",
+    "options": [
+      "copper",
+      "glass",
+      "rubber",
+      "All of the above"
+    ],
+    "body": "Masks used in abrasive jet machining (AJM) to confine the abrasive stream to the desired area can be made from wear-resistant materials such as copper, glass, or rubber.",
+    "citation": {
+      "label": "Wikipedia — Abrasive jet machining",
+      "url": "https://en.wikipedia.org/wiki/Abrasive_jet_machining"
+    },
+    "index": 3
+  },
+  "sem4_mantech_2022_8_q1_s10": {
+    "text": "What is the temperature reached by cathode in order to produce plasma beam?",
+    "options": [
+      "\\( 12000^{\\circ}C \\)",
+      "\\( 1800^{\\circ}C \\)",
+      "\\( 28000^{\\circ}C \\)",
+      "\\( 40000^{\\circ}C \\)"
+    ],
+    "body": "In plasma arc machining/beam generation, the core plasma temperature reaches roughly \\(28{,}000^\\circ\\text{C}\\) (commonly quoted up to ~20,000–28,000 °C).",
+    "citation": {
+      "label": "Wikipedia — Plasma arc welding",
+      "url": "https://en.wikipedia.org/wiki/Plasma_arc_welding"
+    },
+    "index": 2
+  },
+  "sem4_mantech_2024_7_q1_s1": {
+    "text": "Which of the following process is not grouped under metal removal process?",
+    "options": [
+      "boring",
+      "milling",
+      "tumbling",
+      "rolling"
+    ],
+    "body": "Rolling is a bulk plastic-deformation (metal-forming) process, not a metal-removal (machining) process like boring, milling, or tumbling.",
+    "citation": {
+      "label": "Wikipedia — Rolling (metalworking)",
+      "url": "https://en.wikipedia.org/wiki/Rolling_(metalworking)"
+    },
+    "index": 3
+  },
+  "sem4_mantech_2024_7_q1_s2": {
+    "text": "Machine tools can be classified as",
+    "options": [
+      "geometric shape of the work piece",
+      "number of the work piece",
+      "function of the machine",
+      "all of the mentioned"
+    ],
+    "body": "Machine tools can be classified by the geometric shape produced, the number of workpieces handled, or the primary function of the machine.",
+    "citation": {
+      "label": "Wikipedia — Machine tool",
+      "url": "https://en.wikipedia.org/wiki/Machine_tool"
+    },
+    "index": 3
+  },
+  "sem4_mantech_2024_7_q1_s3": {
+    "text": "Structural sections such as rails, angles, I-beams are made by",
+    "options": [
+      "Hot rolling",
+      "Hot drawing",
+      "Hot piercing",
+      "Hot extrusion"
+    ],
+    "body": "Long structural steel sections such as rails, angles, channels, and I-beams are produced primarily by hot rolling through shaped rolls.",
+    "citation": {
+      "label": "Wikipedia — Rolling (metalworking)",
+      "url": "https://en.wikipedia.org/wiki/Rolling_(metalworking)"
+    },
+    "index": 0
+  },
+  "sem4_mantech_2024_7_q1_s4": {
+    "text": "Ultrasonic machining is best suited for",
+    "options": [
+      "Non-ferrous metal",
+      "Brittle materials",
+      "Amorphous solids",
+      "Dielectrics"
+    ],
+    "body": "Ultrasonic machining (USM) removes material by micro-chipping with abrasive slurry and is best suited for hard, brittle materials (such as glass, ceramics, and carbides).",
+    "citation": {
+      "label": "Wikipedia — Ultrasonic machining",
+      "url": "https://en.wikipedia.org/wiki/Ultrasonic_machining"
+    },
+    "index": 1
+  },
+  "sem4_mantech_2024_7_q1_s5": {
+    "text": "Which of the following processes has the highest metal removal rate?",
+    "options": [
+      "Chemical machining",
+      "Abrasive machining",
+      "Ultrasonic machining",
+      "Electron beam machining"
+    ],
+    "body": "Among the listed processes (chemical, abrasive, ultrasonic, and electron-beam machining), conventional abrasive machining generally achieves the highest bulk metal removal rate.",
+    "citation": {
+      "label": "Wikipedia — Abrasive jet machining",
+      "url": "https://en.wikipedia.org/wiki/Abrasive_jet_machining"
+    },
+    "index": 1
+  },
+  "sem4_mantech_2024_7_q1_s6": {
+    "text": "In abrasive jet machining metal removal takes place due to",
+    "options": [
+      "evaporation",
+      "erosion",
+      "corrosion",
+      "melting"
+    ],
+    "body": "In abrasive jet machining (AJM), material is removed mechanically through micro-abrasive erosion caused by high-velocity abrasive particles impacting the workpiece.",
+    "citation": {
+      "label": "Wikipedia — Abrasive jet machining",
+      "url": "https://en.wikipedia.org/wiki/Abrasive_jet_machining"
+    },
+    "index": 1
+  },
+  "sem4_mantech_2024_7_q1_s7": {
+    "text": "Taylor's principle is concerned with",
+    "options": [
+      "Pneumatic comparators",
+      "Interferometric measurements",
+      "Gauging measurements",
+      "Angular measurement"
+    ],
+    "body": "Taylor's principle of gauge design governs limit (go/no-go) gauging: the GO gauge checks the maximum material condition over full form, while the NO-GO gauge checks the minimum material condition at individual points.",
+    "citation": {
+      "label": "Wikipedia — Go/no-go gauge",
+      "url": "https://en.wikipedia.org/wiki/Go/no-go_gauge"
+    },
+    "index": 2
+  },
+  "sem4_mantech_2024_7_q1_s8": {
+    "text": "Limit Gauge",
+    "options": [
+      "checks whether the part is made within the specified tolerance",
+      "measures both upper and lower specification limit",
+      "measures the value of the lower specification limit",
+      "measures the value of the upper specification limit"
+    ],
+    "body": "A limit (go/no-go) gauge is an attribute inspection tool that quickly checks whether a part lies within its specified tolerance limits without giving an exact numeric measurement.",
+    "citation": {
+      "label": "Wikipedia — Go/no-go gauge",
+      "url": "https://en.wikipedia.org/wiki/Go/no-go_gauge"
+    },
+    "index": 0
+  },
+  "sem4_mantech_2024_7_q1_s9": {
+    "text": "Tachometers are used to measure:",
+    "options": [
+      "Acceleration",
+      "Angular velocity",
+      "Time",
+      "Force"
+    ],
+    "body": "A tachometer measures the rotational speed (angular velocity, typically in RPM or rad/s) of a shaft or rotating machine.",
+    "citation": {
+      "label": "Wikipedia — Tachometer",
+      "url": "https://en.wikipedia.org/wiki/Tachometer"
+    },
+    "index": 1
+  },
+  "sem4_mantech_2024_7_q1_s10": {
+    "text": "Tolerance of gauges can be checked by",
+    "options": [
+      "optical flat",
+      "sine bar",
+      "auto collimator",
+      "spirit level"
+    ],
+    "body": "Optical flats use light interference (monochromatic fringes) to inspect the flatness and very tight dimensional tolerances of precision gauge blocks and gauging surfaces.",
+    "citation": {
+      "label": "Wikipedia — Optical flat",
+      "url": "https://en.wikipedia.org/wiki/Optical_flat"
+    },
+    "index": 0
+  },
+  "sem3_linear-control-system_2022_104503_q1_s1": {
+    "text": "The transfer function of a linear system is the",
+    "options": [
+      "Ratio of the output υ_(0)(t) and the input υ_(i)(t)",
+      "Ratio of the derivatives of the output and the input",
+      "Ratio of the Laplace transform of the output and that of the input with all initial conditions assumed to be zero",
+      "None of the above"
+    ],
+    "body": "The transfer function of a linear time-invariant system is defined as the ratio of the Laplace transform of the output to the Laplace transform of the input, assuming all initial conditions are zero.",
+    "citation": {
+      "label": "Wikipedia — Transfer function",
+      "url": "https://en.wikipedia.org/wiki/Transfer_function"
+    },
+    "index": 2
+  },
+  "sem3_linear-control-system_2022_104503_q1_s2": {
+    "text": "Signal flow graph is used to find:-",
+    "options": [
+      "Stability of the system",
+      "Controllability of the system",
+      "Transfer of the system",
+      "Poles of the system"
+    ],
+    "body": "Signal-flow graphs (combined with Mason's gain formula) are used to find the overall transfer function of a control system.",
+    "citation": {
+      "label": "Wikipedia — Signal-flow graph",
+      "url": "https://en.wikipedia.org/wiki/Signal-flow_graph"
+    },
+    "index": 2
+  },
+  "sem3_linear-control-system_2022_104503_q1_s3": {
+    "text": "In the characteristic equation\n1 + k/[s(s+1)(s+2)] = 0\nThe centroid of the asymptotes (in root locus) is given by",
+    "options": [
+      "1",
+      "-1",
+      "2",
+      "-2"
+    ],
+    "body": "With open-loop poles at \\(0, -1, -2\\) and no finite zeros, the centroid of the root-locus asymptotes is \\(\\sigma_a = \\frac{0 + (-1) + (-2) - 0}{3 - 0} = \\frac{-3}{3} = -1\\).",
+    "citation": {
+      "label": "Wikipedia — Root locus",
+      "url": "https://en.wikipedia.org/wiki/Root_locus"
+    },
+    "index": 1
+  },
+  "sem3_linear-control-system_2022_104503_q1_s4": {
+    "text": "Negative feedback in a closed-loop control system does not",
+    "options": [
+      "Reduce the overall gain",
+      "Reduce bandwidth",
+      "Improve disturbance rejection",
+      "Reduce sensitivity to parameter variation"
+    ],
+    "body": "Negative feedback *increases* (widens) the bandwidth of a closed-loop system while reducing gain, improving disturbance rejection, and lowering sensitivity to parameter variations.",
+    "citation": {
+      "label": "Wikipedia — Negative feedback",
+      "url": "https://en.wikipedia.org/wiki/Negative_feedback"
+    },
+    "index": 1
+  },
+  "sem3_linear-control-system_2022_104503_q1_s5": {
+    "text": "The final value theorem is used to find the",
+    "options": [
+      "Steady state value of the system output",
+      "Initial value of the system output",
+      "Transient behaviour of the system output",
+      "None of these"
+    ],
+    "body": "The final value theorem (\\(\\lim_{t\\to\\infty} y(t) = \\lim_{s\\to 0} sY(s)\\)) determines the steady-state value of a stable system's output.",
+    "citation": {
+      "label": "Wikipedia — Final value theorem",
+      "url": "https://en.wikipedia.org/wiki/Final_value_theorem"
+    },
+    "index": 0
+  },
+  "sem3_linear-control-system_2022_104503_q1_s6": {
+    "text": "If a characteristic equation of a closed-loop system is s^(2) + 2s + 2 = 0 then the system is",
+    "options": [
+      "over damped",
+      "critically damped",
+      "under damped",
+      "undamped"
+    ],
+    "body": "Comparing \\(s^2 + 2s + 2 = 0\\) with \\(s^2 + 2\\zeta\\omega_n s + \\omega_n^2 = 0\\): \\(\\omega_n = \\sqrt{2}\\) and \\(\\zeta = \\frac{1}{\\sqrt{2}} \\approx 0.707 < 1\\), so the system is underdamped.",
+    "citation": {
+      "label": "Wikipedia — Damping",
+      "url": "https://en.wikipedia.org/wiki/Damping"
+    },
+    "index": 2
+  },
+  "sem3_linear-control-system_2022_104503_q1_s7": {
+    "text": "If an amplifier with resistive negative feedback has two left half planes poles in its open-loop transfer function then amplifier",
+    "options": [
+      "will always be unstable at high frequencies",
+      "will be stable for all frequencies",
+      "may be unstable, depending upon the feedback factor",
+      "will oscillate at low frequencies."
+    ],
+    "body": "A two-pole system with both poles in the left-half plane never reaches \\(-180^\\circ\\) phase lag at any finite frequency, so with resistive negative feedback it remains stable for all frequencies.",
+    "citation": {
+      "label": "Wikipedia — Negative feedback",
+      "url": "https://en.wikipedia.org/wiki/Negative_feedback"
+    },
+    "index": 1
+  },
+  "sem3_linear-control-system_2022_104503_q1_s8": {
+    "text": "In a Bode magnitude plot, which one of the following slopes would be exhibited at high frequencies by a 4^(th) order all-pole system?",
+    "options": [
+      "-80dB/decade",
+      "-40 dB/decade",
+      "+40 dB/decade",
+      "+80 dB/decade"
+    ],
+    "body": "Each pole contributes \\(-20\\text{ dB/decade}\\) to the high-frequency Bode magnitude slope, so a 4th-order all-pole system has a slope of \\(-80\\text{ dB/decade}\\).",
+    "citation": {
+      "label": "Wikipedia — Bode plot",
+      "url": "https://en.wikipedia.org/wiki/Bode_plot"
+    },
+    "index": 0
+  },
+  "sem3_linear-control-system_2022_104503_q1_s9": {
+    "text": "The type 0 system has ____ at the origin",
+    "options": [
+      "no pole",
+      "net pole",
+      "simple pole",
+      "two poles"
+    ],
+    "body": "A Type-0 control system has zero open-loop poles at the origin (\\(s = 0\\)).",
+    "citation": {
+      "label": "Wikipedia — Control theory",
+      "url": "https://en.wikipedia.org/wiki/Control_theory"
+    },
+    "index": 0
+  },
+  "sem3_linear-control-system_2025_104503_q1_s1": {
+    "text": "At high frequency, the asymptotic slope of the Bode magnitude plot for the transfer function G(s) = 100/[s(1+0.2s)(1+0.02s)]",
+    "options": [
+      "−30 dB/decade",
+      "+60 dB/decade",
+      "−60 dB/decade",
+      "+20 dB/decade"
+    ],
+    "body": "The transfer function has 3 poles and 0 finite zeros, so at high frequency (above all corner frequencies) the Bode magnitude slope is \\(3 \\times (-20) = -60\\text{ dB/decade}\\).",
+    "citation": {
+      "label": "Wikipedia — Bode plot",
+      "url": "https://en.wikipedia.org/wiki/Bode_plot"
+    },
+    "index": 2
+  },
+  "sem3_linear-control-system_2025_104503_q1_s2": {
+    "text": "The characteristic equation of a system is s^(3) + 5s^(2) + 8s + K = 0 for marginal stability, the value of K is",
+    "options": [
+      "8",
+      "20",
+      "40",
+      "50"
+    ],
+    "body": "For the cubic characteristic equation \\(s^3 + 5s^2 + 8s + K = 0\\), the Routh–Hurwitz condition for marginal stability is \\(K = 5 \\times 8 = 40\\).",
+    "citation": {
+      "label": "Wikipedia — Routh–Hurwitz stability criterion",
+      "url": "https://en.wikipedia.org/wiki/Routh%E2%80%93Hurwitz_stability_criterion"
+    },
+    "index": 2
+  },
+  "sem3_linear-control-system_2025_104503_q1_s3": {
+    "text": "For the transfer function G(s) = 1/(s+1) the magnitude at ω = 1 rad/s is",
+    "options": [
+      "0 dB",
+      "−3 dB",
+      "−6 dB",
+      "−10 dB"
+    ],
+    "body": "At the corner frequency \\(\\omega = 1\\text{ rad/s}\\), \\(|G(j1)| = \\frac{1}{\\sqrt{1^2 + 1^2}} = \\frac{1}{\\sqrt{2}}\\), so \\(20\\log_{10}(1/\\sqrt{2}) \\approx -3\\text{ dB}\\).",
+    "citation": {
+      "label": "Wikipedia — Bode plot",
+      "url": "https://en.wikipedia.org/wiki/Bode_plot"
+    },
+    "index": 1
+  },
+  "sem3_linear-control-system_2025_104503_q1_s4": {
+    "text": "For a system with an open-loop transfer function G(s)H(s) = K/[s(s+2)(s+4)] the number of asymptotes in the root locus is",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "body": "The number of asymptotes equals the number of open-loop poles minus the number of finite zeros: \\(P - Z = 3 - 0 = 3\\).",
+    "citation": {
+      "label": "Wikipedia — Root locus",
+      "url": "https://en.wikipedia.org/wiki/Root_locus"
+    },
+    "index": 2
+  },
+  "sem3_linear-control-system_2025_104503_q1_s5": {
+    "text": "The root locus technique graphically shows the movement of",
+    "options": [
+      "Zeros only",
+      "Closed-loop poles with varying gain",
+      "Poles only",
+      "Open-loop zeros with varying damping"
+    ],
+    "body": "A root locus plots the trajectories of the closed-loop poles in the \\(s\\)-plane as a system gain parameter \\(K\\) varies from 0 to \\(\\infty\\).",
+    "citation": {
+      "label": "Wikipedia — Root locus",
+      "url": "https://en.wikipedia.org/wiki/Root_locus"
+    },
+    "index": 1
+  },
+  "sem3_linear-control-system_2025_104503_q1_s6": {
+    "text": "A system is completely controllable if",
+    "options": [
+      "The rank of the controllability matrix is less than the system order",
+      "Determinant of the system matrix is zero",
+      "The rank of the controllability matrix equals the system order",
+      "All eigenvalues are positive"
+    ],
+    "body": "By Kalman's rank criterion, an \\(n\\)-th order LTI state-space system is completely state-controllable if and only if the controllability matrix has full rank \\(n\\) (equals the system order).",
+    "citation": {
+      "label": "Wikipedia — Controllability",
+      "url": "https://en.wikipedia.org/wiki/Controllability"
+    },
+    "index": 2
+  },
+  "sem3_linear-control-system_2025_104503_q1_s7": {
+    "text": "For a unity feedback system with an open-loop transfer function G(s) = 20/[s(s+4)] the velocity error constant, K_(v)",
+    "options": [
+      "2",
+      "4",
+      "5",
+      "20"
+    ],
+    "body": "The velocity error constant is \\(K_v = \\lim_{s\\to 0} s G(s) = \\lim_{s\\to 0} \\frac{20}{s+4} = \\frac{20}{4} = 5\\).",
+    "citation": {
+      "label": "Wikipedia — Control theory",
+      "url": "https://en.wikipedia.org/wiki/Control_theory"
+    },
+    "index": 2
+  },
+  "sem3_linear-control-system_2025_104503_q1_s8": {
+    "text": "For a minimum phase system, all zeros lie in",
+    "options": [
+      "Right half plane",
+      "Left half plane",
+      "Imaginary axis only",
+      "Origin only"
+    ],
+    "body": "A minimum-phase system has all of its poles and zeros strictly in the left-half \\(s\\)-plane.",
+    "citation": {
+      "label": "Wikipedia — Minimum phase",
+      "url": "https://en.wikipedia.org/wiki/Minimum_phase"
+    },
+    "index": 1
+  },
+  "sem3_linear-control-system_2025_104503_q1_s9": {
+    "text": "Which of the following devices converts shaft angular position into an electrical signal used for error detection in servo systems?",
+    "options": [
+      "Tacho generator",
+      "Synchro",
+      "Stepper motor",
+      "Magnetic amplifier"
+    ],
+    "body": "A synchro (transmitter–control transformer pair) converts angular shaft position into a proportional AC electrical error signal in servo systems.",
+    "citation": {
+      "label": "Wikipedia — Synchro",
+      "url": "https://en.wikipedia.org/wiki/Synchro"
+    },
+    "index": 1
+  },
+  "sem3_linear-control-system_2025_104503_q1_s10": {
+    "text": "The steady-state error for a Type-1 system subjected to unit step input is",
+    "options": [
+      "Infinite",
+      "Unity",
+      "Zero",
+      "Depends on damping ratio"
+    ],
+    "body": "A Type-1 unity-feedback system has one pole at the origin (\\(K_p = \\infty\\)), so its steady-state error for a unit step input is zero.",
+    "citation": {
+      "label": "Wikipedia — Control theory",
+      "url": "https://en.wikipedia.org/wiki/Control_theory"
+    },
+    "index": 2
+  },
+  "sem3_kom_2013_88_q1_s1": {
+    "text": "(a) Piston, piston rod and cross head of a steam engine",
+    "options": [
+      "(i) constitute one link",
+      "(ii) constitute two links",
+      "(iii) constitute three links",
+      "(iv) do not conform to the concept of the link"
+    ],
+    "body": "The piston, piston rod, and crosshead of a steam engine are rigidly fastened together with no relative motion between them, so they constitute a single kinematic link.",
+    "citation": {
+      "label": "Wikipedia — Kinematic chain",
+      "url": "https://en.wikipedia.org/wiki/Kinematic_chain"
+    },
+    "index": 0
+  },
+  "sem3_kom_2013_88_q1_s2": {
+    "text": "(b) Which amongst the following constitutes higher pair?",
+    "options": [
+      "(i) A ball and a socket joint",
+      "(ii) A toothed gearing",
+      "(iii) Universal joint",
+      "(iv) Cycle wheels turning on their axles"
+    ],
+    "body": "Meshing gear teeth make line/point contact (not surface contact) as they transmit motion, forming a higher kinematic pair.",
+    "citation": {
+      "label": "Wikipedia — Kinematic pair",
+      "url": "https://en.wikipedia.org/wiki/Kinematic_pair"
+    },
+    "index": 1
+  },
+  "sem3_kom_2013_88_q1_s4": {
+    "text": "(d) The total number of instantaneous centres for a mechanism with n links is",
+    "options": [
+      "(i) n/2",
+      "(ii) n",
+      "(iii) (n-1)/2",
+      "(iv) n(n-1)/2"
+    ],
+    "body": "For a planar mechanism with \\(n\\) links, the total number of instantaneous centres equals the number of pairs of links: \\(\\binom{n}{2} = \\frac{n(n-1)}{2}\\).",
+    "citation": {
+      "label": "Wikipedia — Instant centre of rotation",
+      "url": "https://en.wikipedia.org/wiki/Instant_centre_of_rotation"
+    },
+    "index": 3
+  },
+  "sem3_kom_2013_88_q1_s7": {
+    "text": "(g) Which one of the following is a spring-controlled centrifugal governor?",
+    "options": [
+      "(i) Pickering governor",
+      "(ii) Porter governor",
+      "(iii) Proell governor",
+      "(iv) Watt governor"
+    ],
+    "body": "The Pickering governor is a spring-controlled centrifugal governor (used on steam engines), whereas Watt, Porter, and Proell governors are pendulum/dead-weight governors.",
+    "citation": {
+      "label": "Wikipedia — Centrifugal governor",
+      "url": "https://en.wikipedia.org/wiki/Centrifugal_governor"
+    },
+    "index": 0
+  },
+  "sem3_kom_2013_88_q1_s8": {
+    "text": "(h) Two parallel and coplanar shafts are connected by",
+    "options": [
+      "(i) spur gears",
+      "(ii) bevel gears",
+      "(iii) spiral gears",
+      "(iv) double-helical gears"
+    ],
+    "body": "Ungraded: Both spur gears (i) and double-helical/herringbone gears (iv) are used to connect two parallel, coplanar shafts.",
+    "citation": {
+      "label": "Wikipedia — Gear",
+      "url": "https://en.wikipedia.org/wiki/Gear"
+    }
+  },
+  "sem3_kom_2018_87_q1_s1": {
+    "text": "(a) The ratio of maximum fluctuation of energy to the work done per cycle is called",
+    "options": [
+      "(i) fluctuation of energy",
+      "(ii) maximum fluctuation of energy",
+      "(iii) coefficient of fluctuation of energy",
+      "(iv) None of the above"
+    ],
+    "body": "The ratio of maximum fluctuation of energy to the work done per cycle is defined as the coefficient of fluctuation of energy (\\(C_E\\)).",
+    "citation": {
+      "label": "Wikipedia — Flywheel",
+      "url": "https://en.wikipedia.org/wiki/Flywheel"
+    },
+    "index": 2
+  },
+  "sem3_kom_2018_87_q1_s2": {
+    "text": "(b) A rigid body, under the action of external forces, can be replaced by two masses placed at a fixed distance apart. The two masses form an equivalent dynamical system, if",
+    "options": [
+      "(i) the sum of the two masses is equal to the total mass of the body",
+      "(ii) the center of gravity of the two masses coincides with that of the body",
+      "(iii) the sum of mass moment of inertia of the masses about their center of gravity is equal to the mass moment of inertia of the body",
+      "(iv) All of the above"
+    ],
+    "body": "Two lumped masses form a dynamically equivalent system for a rigid body when (i) total mass matches, (ii) their center of gravity coincides with the body's CG, and (iii) their combined mass moment of inertia about the CG equals that of the body.",
+    "citation": {
+      "label": "Wikipedia — Engine balance",
+      "url": "https://en.wikipedia.org/wiki/Engine_balance"
+    },
+    "index": 3
+  },
+  "sem3_kom_2018_87_q1_s3": {
+    "text": "(c) Angle of ascent of cam is defined as the angle",
+    "options": [
+      "(i) during which the follower returns to its initial position",
+      "(ii) of rotation of the cam for a definite displacement of the follower",
+      "(iii) through which the cam rotates during the period in which the follower remains in highest position",
+      "(iv) moved by the cam from the instant the follower begins to rise, till it reaches its highest position"
+    ],
+    "body": "The angle of ascent (rise angle) of a cam is the angle through which the cam rotates from the instant the follower starts to rise until it reaches its highest position.",
+    "citation": {
+      "label": "Wikipedia — Cam",
+      "url": "https://en.wikipedia.org/wiki/Cam"
+    },
+    "index": 3
+  },
+  "sem3_kom_2018_87_q1_s4": {
+    "text": "(d) The centrifugal tension in belts",
+    "options": [
+      "(i) increases power transmission",
+      "(ii) decreases power transmission",
+      "(iii) have no effect on power transmission",
+      "(iv) increases power transmission up to a certain speed and then decreases"
+    ],
+    "body": "Centrifugal tension acts equally on both the tight and slack sides of a belt (\\(T_c = m v^2\\)), so it cancels out in the net tension difference \\(T_1 - T_2\\) and has no direct effect on power transmitted at a fixed effective tension (though it reduces allowable working tension when maximum belt tension is fixed).",
+    "citation": {
+      "label": "Wikipedia — Belt (mechanical)",
+      "url": "https://en.wikipedia.org/wiki/Belt_(mechanical)"
+    },
+    "index": 2
+  },
+  "sem3_kom_2018_87_q1_s5": {
+    "text": "(e) In a spring controlled governor, when the controlling force ______ as the radius of rotation increases, it is said to be a stable governor.",
+    "options": [
+      "(i) remains constant",
+      "(ii) decreases",
+      "(iii) increases",
+      "(iv) None of the above"
+    ],
+    "body": "A spring-controlled governor is stable when its controlling force increases faster than the radius of rotation (i.e., controlling force increases with radius such that the curve lies above the origin line on the \\(F\\text{–}r\\) plot).",
+    "citation": {
+      "label": "Wikipedia — Centrifugal governor",
+      "url": "https://en.wikipedia.org/wiki/Centrifugal_governor"
+    },
+    "index": 2
+  },
+  "sem3_kom_2018_87_q1_s6": {
+    "text": "(f) A rotor supported at A and B carries two masses as shown in the figure given below : [Figure: rotor with masses]. The rotor is",
+    "options": [
+      "(i) dynamically balanced",
+      "(ii) statically balanced",
+      "(iii) statically and dynamically balanced",
+      "(iv) not balanced"
+    ],
+    "body": "Ungraded: The referenced rotor figure showing the masses, radii, and axial positions is missing from the imported paper data.",
+    "citation": {
+      "label": "Wikipedia — Balancing of rotating masses",
+      "url": "https://en.wikipedia.org/wiki/Balancing_of_rotating_masses"
+    }
+  },
+  "sem3_kom_2018_87_q1_s7": {
+    "text": "(g) Idler pulley is used",
+    "options": [
+      "(i) for changing the direction of motion of the belt",
+      "(ii) for applying tension",
+      "(iii) for increasing velocity ratio",
+      "(iv) All of the above"
+    ],
+    "body": "An idler (jockey) pulley is used in a belt drive to maintain or apply proper belt tension and increase the angle of wrap.",
+    "citation": {
+      "label": "Wikipedia — Belt (mechanical)",
+      "url": "https://en.wikipedia.org/wiki/Belt_(mechanical)"
+    },
+    "index": 1
+  },
+  "sem3_kom_2018_87_q1_s8": {
+    "text": "(h) The primary unbalanced force due to inertia of reciprocating parts in a reciprocating engine is given by (where m = mass of reciprocating parts, ω = angular speed of crank, r = radius of crank, θ = angle of inclination of crank with the line of stroke, and n = ratio of the length of connecting rod to radius of crank)",
+    "options": [
+      "(i) \\( m \\omega^2 r \\sin \\theta \\)",
+      "(ii) \\( m \\omega^2 r \\cos \\theta \\)",
+      "(iii) \\( m \\omega^2 r (\\sin 2\\theta / n) \\)",
+      "(iv) \\( m \\omega^2 r (\\cos 2\\theta / n) \\)"
+    ],
+    "body": "The primary unbalanced reciprocating inertia force along the line of stroke is \\(F_p = m \\omega^2 r \\cos\\theta\\). (The secondary force is \\(m \\omega^2 r \\frac{\\cos 2\\theta}{n}\\).)",
+    "citation": {
+      "label": "Wikipedia — Engine balance",
+      "url": "https://en.wikipedia.org/wiki/Engine_balance"
+    },
+    "index": 1
+  },
+  "sem3_kom_2018_87_q1_s9": {
+    "text": "(i) The height of a Watt governor is",
+    "options": [
+      "(i) directly proportional to speed",
+      "(ii) directly proportional to (speed)²",
+      "(iii) inversely proportional to speed",
+      "(iv) inversely proportional to (speed)²"
+    ],
+    "body": "The height of a simple Watt governor is \\(h = \\frac{895}{N^2}\\text{ m}\\), so it is inversely proportional to the square of the rotational speed (\\(\\text{speed}^2\\)).",
+    "citation": {
+      "label": "Wikipedia — Centrifugal governor",
+      "url": "https://en.wikipedia.org/wiki/Centrifugal_governor"
+    },
+    "index": 3
+  },
+  "sem3_kom_2018_87_q1_s10": {
+    "text": "(j) When brakes are applied to all the four wheels of a moving car, the distance travelled by the car before it is brought to rest, will be",
+    "options": [
+      "(i) maximum",
+      "(ii) minimum",
+      "(iii) zero",
+      "(iv) None of the above"
+    ],
+    "body": "Applying brakes to all four wheels utilizes the full normal weight of the vehicle for retarding friction, producing the maximum deceleration and the minimum stopping distance.",
+    "citation": {
+      "label": "Wikipedia — Braking distance",
+      "url": "https://en.wikipedia.org/wiki/Braking_distance"
+    },
+    "index": 1
   }
 }

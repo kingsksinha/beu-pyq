@@ -11,13 +11,13 @@ Run `npm test` (or `node scripts/audit_answers.mjs`) to reproduce:
 | Examination papers | 508 | 508 | 0 |
 | Subjects | 125 | 125 | 0 |
 | Total subquestions | 12,738 | 12,738 | 0 |
-| Total `src/data/solutions.json` entries | **4,084** | 3,884 | +200 |
-| Referenced MCQ answers | **3,304** | 3,110 | +194 |
+| Total `src/data/solutions.json` entries | **4,238** | 4,084 | +154 |
+| Referenced MCQ answers | **3,453** | 3,304 | +149 |
 | Referenced written answers | **585** | 585 | 0 |
-| Referenced but ungraded MCQs | **195** | 189 | +6 |
+| Referenced but ungraded MCQs | **200** | 195 | +5 |
 | Unverified study notes | **0** | 0 | 0 |
 | Missing question statements | 110 | 110 | 0 |
-| Missing solutions | **8,544** | 8,744 | -200 |
+| Missing solutions | **8,390** | 8,544 | -154 |
 
 Note: Solutions are academically referenced study solutions, not official BEU answer keys.
 
@@ -221,7 +221,7 @@ Downloaded and visually read 7 original PDFs from `Beuconnect/beu-pyq-pdfs` (`10
 - Verified numericals in Node (`2`, `3.645 W`, `205°`, `335°`, `4.33×10⁻⁴`, `17.24`, `COP=5`).
 - All 62 Wikipedia citation URLs verified HTTP 200 before writing.
 
-### Batch 60–69 (current) — 200 CEM, CNS, Digicom, ETC, Mech, Trans, Adcom, DSP, Geotech-2 & Heat Transfer MCQs (**Crossed 4,000+ Total Solutions!**)
+### Batch 60–69 (`8042500`) — 200 CEM, CNS, Digicom, ETC, Mech, Trans, Adcom, DSP, Geotech-2 & Heat Transfer MCQs (**Crossed 4,000+ Total Solutions!**)
 - **Construction Eng & Mgmt (`cem`)**: 20/20 (19 graded, 1 ungraded: `2022_31_q1_s9` misprinted "None of the above").
 - **Computer Network Security (`cns`)**: 20/20 (all graded).
 - **Digital Communication (`digicom`)**: 20/20 (all graded).
@@ -233,6 +233,18 @@ Downloaded and visually read 7 original PDFs from `Beuconnect/beu-pyq-pdfs` (`10
 - **Geotechnical Engineering-2 (`geotech2`)**: 20/20 (all graded).
 - **Heat Transfer (`heat`)**: 20/20 (all graded).
 - Verified all numericals in Node (`3.5`, `25/36`, `3480`, `64.94`, `90 kJ`, `650 K`, `1 in 60`, `100 kN/m²`, `2`, `0.1 m`).
+- All Wikipedia citation URLs verified HTTP 200 before writing.
+
+### Batch 70–77 (current) — 154 CMOS VLSI, MAINS, Micro/8051, Cloud, Cyber, Mantech, LCS & KOM MCQs (**Only 285 MCQs Left!**)
+- **Digital CMOS VLSI (`digital-cmos-vlsi-design`)**: 20/20 (19 graded, 1 ungraded: `2026_104606_q1_s4` missing `0.` in `0.69RC`).
+- **Measurement & Instrumentation (`mains`)**: 20/20 (19 graded, 1 ungraded: `2024_9_q1_s4` mean `7` missing).
+- **Microprocessors & 8051 (`micro`)**: 20/20 (all graded).
+- **Cloud Computing (`cloud-computing`)**: 20/20 (all graded).
+- **Cyber Security (`cyber-security`)**: 20/20 (all graded).
+- **Manufacturing Tech (`mantech`)**: 20/20 (19 graded, 1 ungraded: `2022_8_q1_s7` EBM pulse-time range ambiguity).
+- **Linear Control System (`linear-control-system`)**: 19/19 (all graded).
+- **Kinematics of Machines (`kom`)**: 15/15 (13 graded, 2 ungraded: `2013_88_q1_s8` spur & double-helical both true, `2018_87_q1_s6` missing rotor figure).
+- Verified numericals in Node (`80 GB`, `50 ms`, `-1`, `40`, `-3.01 dB`, `5`).
 - All Wikipedia citation URLs verified HTTP 200 before writing.
 
 ## Unresolved Diagram & Stem Issues
