@@ -11,13 +11,13 @@ Run `npm test` (or `node scripts/audit_answers.mjs`) to reproduce:
 | Examination papers | 508 | 508 | 0 |
 | Subjects | 125 | 125 | 0 |
 | Total subquestions | 12,738 | 12,738 | 0 |
-| Total `src/data/solutions.json` entries | **4,672** | 4,654 | +18 |
+| Total `src/data/solutions.json` entries | **4,702** | 4,672 | +30 |
 | Referenced MCQ answers | **3,731** | 3,731 | 0 |
-| Referenced written answers | **734** | 716 | +18 |
+| Referenced written answers | **764** | 734 | +30 |
 | Referenced but ungraded MCQs | **207** | 207 | 0 |
 | Unverified study notes | **0** | 0 | 0 |
 | Missing question statements | 110 | 110 | 0 |
-| Missing solutions | **7,956** | 7,974 | -18 |
+| Missing solutions | **7,926** | 7,956 | -30 |
 
 Note: Solutions are academically referenced study solutions, not official BEU answer keys.
 
@@ -26,7 +26,10 @@ Note: Solutions are academically referenced study solutions, not official BEU an
 ### Lint Cleanup (`32c8426`) — 0 Warnings, 0 Errors
 - Fixed all 14 pre-existing `oxlint` warnings across `scripts/audit_math_formatting.cjs`, `scripts/extract_data.cjs`, `scripts/verify_app.cjs`, `src/utils/formatters.ts`, `src/context/ThemeContext.tsx`, `src/pages/BookmarksPage.tsx`, `src/pages/HistoryPage.tsx`, `src/pages/PracticeModePage.tsx`, and `src/components/search/SearchModal.tsx`.
 
-### Written Batch 88 (current) — 18 Engineering Physics (2026) Solutions
+### Written Batch 89 (current) — 30 Engineering Physics (2025) Solutions
+- **`sem1_phy_2025_20`** (15/15) & **`sem1_phy_2025_22`** (15/15): Phonons, indirect bandgap semiconductors, Potassium Fermi velocity ($8.59 \times 10^5\text{ m/s}$), wave function conditions, mobility, Sodium $f(E)=0.50 \Rightarrow E=E_F=3.13\text{ eV}$ (flagged printed `k_B` vs "Planck's constant" typo), effective mass derivation & negative effective mass, solar cells, photodetectors, conduction-band electron density $n_0 = N_c e^{-(E_c-E_F)/k_BT}$, LEDs, PIN & APD photodiodes, metastable state, Bragg's law, string wave speed ($89.44\text{ m/s}$), interference ratio ($9:4$), damped oscillator, SHM elliptical phase portrait, Newton's rings & liquid factor $1/\sqrt{\mu}$, single-slit & grating Fraunhofer diffraction, quantum tunneling & alpha decay, Michelson interferometer, Bloch's theorem, and Fermi energy concentration dependence. All numericals verified in Node; all 14 new Wikipedia citation URLs verified HTTP 200.
+
+### Written Batch 88 (`b75f8fa`) — 18 Engineering Physics (2026) Solutions
 - **`sem1_phy_2026_100201`** (18/18): He–Ne laser with schematic energy-level diagram, Coriolis effect, damped harmonic oscillator derivation & regimes, diffraction grating intensity derivation, Michelson interferometer, Kronig–Penney model, Bloch's theorem, torque on magnetic dipole, dia/para/ferro comparison, Poynting theorem derivation, Maxwell's four equations, 1D infinite potential well eigenvalues ($n^2h^2/8ma^2$), Einstein photoelectric equation, resonance, dielectric polarization mechanisms, Compton scattering, and Newton's rings. All 17 Wikipedia citation URLs verified HTTP 200.
 
 ### Written Batch 87 (`23f3756`) — 25 Engineering Mathematics-2 (2019) Solutions (100% of `math2`!)

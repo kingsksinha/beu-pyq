@@ -64688,5 +64688,245 @@
       "label": "Wikipedia — Newton's rings",
       "url": "https://en.wikipedia.org/wiki/Newton%27s_rings"
     }
+  },
+  "sem1_phy_2025_20_q1_s3": {
+    "text": "What are phonons?",
+    "body": "**Phonon:** A quantized collective vibrational mode of atoms/ions in a crystal lattice, carrying energy $E = \\hbar\\omega$ and crystal momentum $\\vec{p} = \\hbar\\vec{q}$. Phonons govern thermal conduction, specific heat, and electron scattering in solids.",
+    "citation": {
+      "label": "Wikipedia — Phonon",
+      "url": "https://en.wikipedia.org/wiki/Phonon"
+    }
+  },
+  "sem1_phy_2025_20_q1_s4": {
+    "text": "Give an example of indirect bandgap semiconductor.",
+    "body": "**Examples of Indirect Bandgap Semiconductors:** **Silicon (Si)** ($E_g \\approx 1.12\\text{ eV}$) and **Germanium (Ge)** ($E_g \\approx 0.67\\text{ eV}$). Because the conduction-band minimum and valence-band maximum occur at different $k$-values, optical transitions require a phonon to conserve momentum.",
+    "citation": {
+      "label": "Wikipedia — Fermi–Dirac statistics",
+      "url": "https://en.wikipedia.org/wiki/Fermi%E2%80%93Dirac_statistics"
+    }
+  },
+  "sem1_phy_2025_20_q1_s5": {
+    "text": "Fermi level of Potassium is 2.1 eV. Calculate the speed of electron at Fermi level. (mass of electron \\( = 9.1 \\times 10^{-31} kg \\))",
+    "body": "**Given:** $E_F = 2.1\\text{ eV} = 2.1 \\times 1.6 \\times 10^{-19} = 3.36 \\times 10^{-19}\\text{ J}$, $m = 9.1 \\times 10^{-31}\\text{ kg}$.\n$$E_F = \\frac{1}{2}m v_F^2 \\implies v_F = \\sqrt{\\frac{2E_F}{m}} = \\sqrt{\\frac{2 \\times 3.36 \\times 10^{-19}}{9.1 \\times 10^{-31}}} = \\mathbf{8.59 \\times 10^5\\text{ m/s}}$$",
+    "citation": {
+      "label": "Wikipedia — Fermi–Dirac statistics",
+      "url": "https://en.wikipedia.org/wiki/Fermi%E2%80%93Dirac_statistics"
+    }
+  },
+  "sem1_phy_2025_20_q1_s6": {
+    "text": "Write down any two characteristics of wave function.",
+    "body": "**Two Key Characteristics of a Physically Acceptable Wave Function $\\psi(x)$:**\n1. **Single-valued and continuous** (and its first derivative $\\psi'$ is continuous wherever potential is finite).\n2. **Square-integrable (normalizable):** $\\int_{-\\infty}^{\\infty} |\\psi(x)|^2\\,dx = 1$, so $\\psi(x) \\to 0$ as $|x| \\to \\infty$.",
+    "citation": {
+      "label": "Wikipedia — Wave function",
+      "url": "https://en.wikipedia.org/wiki/Wave_function"
+    }
+  },
+  "sem1_phy_2025_20_q1_s10": {
+    "text": "Define mobility of a charge carrier. Give its S.I. Unit.",
+    "body": "**Mobility ($\\mu$):** The magnitude of average drift velocity acquired by a charge carrier per unit applied electric field: $\\mu = \\dfrac{|v_d|}{E}$.\n- **SI Unit:** $\\text{m}^2\\,\\text{V}^{-1}\\,\\text{s}^{-1}$ (commonly quoted in $\\text{cm}^2/(\\text{V}\\cdot\\text{s})$).",
+    "citation": {
+      "label": "Wikipedia — Electron mobility",
+      "url": "https://en.wikipedia.org/wiki/Electron_mobility"
+    }
+  },
+  "sem1_phy_2025_20_q2_s2": {
+    "text": "Find out the energy level in Sodium for which the probability of occupation at 300K is 0.50. (Given Fermi energy for Sodium is 3.13 eV. Planck's constant \\( = 1.38 \\times 10^{-23} \\) in S.I. Units)",
+    "body": "**Given:** $E_F = 3.13\\text{ eV}$, $T = 300\\text{ K}$, $f(E) = 0.50$.\n*(Note: the printed question writes \"Planck's constant $= 1.38 \\times 10^{-23}$\", which is actually **Boltzmann's constant $k_B = 1.38 \\times 10^{-23}\\text{ J/K}$**.)*\n\nFrom the Fermi–Dirac distribution:\n$$f(E) = \\frac{1}{1 + e^{(E - E_F)/(k_B T)}} = 0.50 \\implies e^{(E - E_F)/(k_B T)} = 1 \\implies E - E_F = 0$$\n**Final Answer:** **$E = E_F = 3.13\\text{ eV}$** (valid at any temperature $T > 0$).",
+    "citation": {
+      "label": "Wikipedia — Fermi–Dirac statistics",
+      "url": "https://en.wikipedia.org/wiki/Fermi%E2%80%93Dirac_statistics"
+    }
+  },
+  "sem1_phy_2025_20_q4_s1": {
+    "text": "Derive an expression for effective mass of an electron.",
+    "body": "**Derivation of Effective Mass ($m^*$):**\nFor an electron wave packet with group velocity $v_g = \\frac{d\\omega}{dk} = \\frac{1}{\\hbar}\\frac{dE}{dk}$, an external electric field $\\mathcal{E}$ supplies force $F_{\\text{ext}} = -e\\mathcal{E}$. By work–energy:\n$$dE = F_{\\text{ext}}\\,v_g\\,dt \\implies \\frac{dE}{dk}dk = F_{\\text{ext}}\\frac{1}{\\hbar}\\frac{dE}{dk}dt \\implies \\hbar\\frac{dk}{dt} = F_{\\text{ext}}$$\nDifferentiate $v_g$ with respect to time to find acceleration $a$:\n$$a = \\frac{dv_g}{dt} = \\frac{1}{\\hbar}\\frac{d^2 E}{dk^2}\\frac{dk}{dt} = \\frac{1}{\\hbar^2}\\frac{d^2 E}{dk^2} F_{\\text{ext}}$$\nComparing with Newton's second law $a = \\frac{F_{\\text{ext}}}{m^*}$:\n$$\\mathbf{m^* = \\frac{\\hbar^2}{d^2 E / dk^2}}$$",
+    "citation": {
+      "label": "Wikipedia — Effective mass (solid-state physics)",
+      "url": "https://en.wikipedia.org/wiki/Effective_mass_(solid-state_physics)"
+    }
+  },
+  "sem1_phy_2025_20_q4_s2": {
+    "text": "Explain the significance of negative effective mass.",
+    "body": "**Significance of Negative Effective Mass:** Near the top of a Brillouin zone (valence band maximum), the $E$–$k$ curve is **concave downward** ($\\frac{d^2 E}{dk^2} < 0$), so $m^* < 0$. Physically, an applied electric field accelerates the electron in the **opposite** direction to a free electron because coherent **Bragg reflection** from the lattice transfers more momentum to the crystal than the field gives the electron. The collective absence of a negative-mass electron near the top of an almost-filled band behaves as a positively charged **hole** with positive effective mass $m_h^* = -m_e^* > 0$.",
+    "citation": {
+      "label": "Wikipedia — Effective mass (solid-state physics)",
+      "url": "https://en.wikipedia.org/wiki/Effective_mass_(solid-state_physics)"
+    }
+  },
+  "sem1_phy_2025_20_q5_s1": {
+    "text": "Advantages and Disadvantages of solar cell",
+    "body": "**Advantages of Solar Cells:**\n1. Clean, renewable, silent energy source with zero operational greenhouse emissions.\n2. Low maintenance (no moving parts) and long service life (20–30 years).\n3. Modular and ideal for remote/off-grid power and satellites.\n\n**Disadvantages of Solar Cells:**\n1. Intermittent output (depends on daylight, weather, and season); requires battery storage.\n2. Moderate conversion efficiency (~15–25% for commercial silicon panels) and high upfront land/installation area.\n3. High initial capital cost and energy-intensive wafer manufacturing.",
+    "citation": {
+      "label": "Wikipedia — Solar cell",
+      "url": "https://en.wikipedia.org/wiki/Solar_cell"
+    }
+  },
+  "sem1_phy_2025_20_q5_s2": {
+    "text": "Photodetectors and its application",
+    "body": "**Photodetectors:** Optoelectronic devices that convert incident optical radiation (photons with $h\\nu \\ge E_g$) into measurable electrical current or voltage via the internal photoelectric effect (e.g., photodiodes, PIN diodes, APDs, phototransistors, LDRs).\n- **Applications:** Fiber-optic communications, barcode scanners, cameras/image sensors, solar tracking, optical smoke detectors, LIDAR, and medical pulse oximetry.",
+    "citation": {
+      "label": "Wikipedia — Photodetector",
+      "url": "https://en.wikipedia.org/wiki/Photodetector"
+    }
+  },
+  "sem1_phy_2025_20_q6_s1": {
+    "text": "Derive the expression for the equilibrium concentration of electrons in the conduction band.",
+    "body": "**Equilibrium Electron Concentration in the Conduction Band ($n_0$):**\n$$n_0 = \\int_{E_c}^{\\infty} g_c(E)\\,f(E)\\,dE$$\nwhere the 3D density of states is $g_c(E) = \\frac{1}{2\\pi^2}\\left(\\frac{2m_e^*}{\\hbar^2}\\right)^{3/2}(E - E_c)^{1/2}$ and for non-degenerate semiconductors ($E_c - E_F \\gg k_B T$), $f(E) \\approx e^{-(E - E_F)/(k_B T)}$.\nSubstitute $x = \\frac{E - E_c}{k_B T}$ and use $\\int_0^{\\infty} x^{1/2} e^{-x}\\,dx = \\frac{\\sqrt{\\pi}}{2}$:\n$$n_0 = N_c\\,e^{-(E_c - E_F)/(k_B T)}, \\qquad N_c = 2\\left(\\frac{2\\pi m_e^* k_B T}{h^2}\\right)^{3/2}$$\nwhere $N_c$ is the **effective density of states** in the conduction band.",
+    "citation": {
+      "label": "Wikipedia — Fermi–Dirac statistics",
+      "url": "https://en.wikipedia.org/wiki/Fermi%E2%80%93Dirac_statistics"
+    }
+  },
+  "sem1_phy_2025_20_q7_s2": {
+    "text": "Bloch Theorem",
+    "body": "**Bloch's Theorem:** For an electron in a periodic crystal potential $V(x + a) = V(x)$, solutions of the Schrödinger equation have the form $\\psi_k(x) = u_k(x)e^{ikx}$, where $u_k(x + a) = u_k(x)$ has the periodicity of the lattice. Consequently $\\psi_k(x + a) = e^{ika}\\psi_k(x)$, so $|\\psi_k(x)|^2$ is strictly periodic with period $a$. This explains allowed and forbidden electronic energy bands in solids.",
+    "citation": {
+      "label": "Wikipedia — Bloch's theorem",
+      "url": "https://en.wikipedia.org/wiki/Bloch%27s_theorem"
+    }
+  },
+  "sem1_phy_2025_20_q7_s3": {
+    "text": "Dependence of Fermi energy on carrier concentration",
+    "body": "**Dependence of Fermi Energy on Carrier Concentration:**\n- In a **free-electron metal** (3D): $E_F = \\frac{\\hbar^2}{2m}(3\\pi^2 n)^{2/3}$, so $E_F \\propto n^{2/3}$ (increases with electron density $n$).\n- In an **n-type semiconductor** (non-degenerate): $E_F = E_c - k_B T\\ln\\frac{N_c}{n} \\approx E_c - k_B T\\ln\\frac{N_c}{N_d}$, so $E_F$ shifts closer to the conduction band edge $E_c$ as donor concentration $N_d$ increases.\n- In a **p-type semiconductor**: $E_F = E_v + k_B T\\ln\\frac{N_v}{p} \\approx E_v + k_B T\\ln\\frac{N_v}{N_a}$, shifting closer to $E_v$ as acceptor concentration $N_a$ increases.",
+    "citation": {
+      "label": "Wikipedia — Fermi–Dirac statistics",
+      "url": "https://en.wikipedia.org/wiki/Fermi%E2%80%93Dirac_statistics"
+    }
+  },
+  "sem1_phy_2025_20_q8_s1": {
+    "text": "What are LEDs? Sketch the relative eye response as a function of wavelength. Describe device structure and materials used for LED with its characteristics.",
+    "body": "**LED (Light-Emitting Diode):** A forward-biased direct-bandgap p–n junction diode that emits incoherent narrow-band light via **electroluminescence** (radiative electron–hole recombination). Emitted wavelength: $\\lambda \\approx \\dfrac{hc}{E_g} = \\dfrac{1240}{E_g\\text{ (eV)}}\\text{ nm}$.\n- **Structure:** Heavily doped n- and p-type layers forming an active junction mounted on a reflective cup with a transparent dome/lens to reduce total internal reflection.\n- **Materials:** **GaAs** (IR), **GaAsP / AlGaAs** (red), **GaP** (green/yellow), **InGaN / GaN** (blue, green, white with phosphor).\n- **Relative Eye Response (Photopic Sensitivity):** Bell-shaped curve spanning ~400–700 nm with peak sensitivity at **~555 nm (yellow-green)**.\n- **Characteristics:** Low operating voltage (1.8–3.5 V), high efficiency, fast switching (ns), unidirectional current–voltage diode curve.",
+    "citation": {
+      "label": "Wikipedia — Light-emitting diode",
+      "url": "https://en.wikipedia.org/wiki/Light-emitting_diode"
+    }
+  },
+  "sem1_phy_2025_20_q9_s1": {
+    "text": "Discuss the structure, working principle and characteristics of PIN and Avalanche Photodiodes.",
+    "body": "**1. PIN Photodiode:** Adds a wide **intrinsic (`i`) layer** between `p+` and `n+` regions under reverse bias.\n- *Working:* Most incident photons are absorbed inside the wide depletion (`i`) region, generating electron–hole pairs swept rapidly by the electric field.\n- *Characteristics:* Low junction capacitance, fast response, high quantum efficiency, unity internal gain ($M = 1$).\n\n**2. Avalanche Photodiode (APD):** Operated at high reverse bias close to breakdown voltage so photogenerated carriers acquire enough kinetic energy to trigger **impact ionization (avalanche multiplication)**.\n- *Characteristics:* High internal current gain ($M = 10$–$100+$), higher sensitivity for weak optical signals, requires tightly regulated high bias voltage and exhibits excess multiplication noise.",
+    "citation": {
+      "label": "Wikipedia — PIN diode",
+      "url": "https://en.wikipedia.org/wiki/PIN_diode"
+    }
+  },
+  "sem1_phy_2025_22_q1_s4": {
+    "text": "What is metastable state?",
+    "body": "**Metastable State:** An excited atomic or molecular energy state with a **much longer lifetime** (typically $10^{-3}\\text{ s}$ to $10^{-6}\\text{ s}$) than an ordinary excited state ($\\sim 10^{-8}\\text{ s}$), because electric-dipole transition to lower states is forbidden. It is essential for achieving **population inversion** in lasers.",
+    "citation": {
+      "label": "Wikipedia — Metastability",
+      "url": "https://en.wikipedia.org/wiki/Metastability"
+    }
+  },
+  "sem1_phy_2025_22_q1_s5": {
+    "text": "State Bragg's law of diffraction.",
+    "body": "**Bragg's Law:** Constructive interference of X-rays diffracted from parallel crystal planes separated by interplanar spacing $d$ occurs when:\n$$2d\\sin\\theta = n\\lambda, \\qquad n = 1, 2, 3, \\dots$$\nwhere $\\theta$ is the glancing angle and $\\lambda$ is the X-ray wavelength.",
+    "citation": {
+      "label": "Wikipedia — Bragg's law",
+      "url": "https://en.wikipedia.org/wiki/Bragg%27s_law"
+    }
+  },
+  "sem1_phy_2025_22_q1_s6": {
+    "text": "A uniform string of length 2m and mass 200 gram is under a tension of 800N. Calculate the speed of transverse wave in the string.",
+    "body": "**Given:** $L = 2\\text{ m}$, $m = 200\\text{ g} = 0.2\\text{ kg}$, $T = 800\\text{ N}$.\n- Linear mass density: $\\mu = \\frac{m}{L} = \\frac{0.2}{2} = 0.1\\text{ kg/m}$.\n- Wave speed: $v = \\sqrt{\\frac{T}{\\mu}} = \\sqrt{\\frac{800}{0.1}} = \\sqrt{8000} \\approx \\mathbf{89.44\\text{ m/s}}$.",
+    "citation": {
+      "label": "Wikipedia — Damped harmonic oscillator",
+      "url": "https://en.wikipedia.org/wiki/Harmonic_oscillator#Damped_harmonic_oscillator"
+    }
+  },
+  "sem1_phy_2025_22_q1_s7": {
+    "text": "What is the ratio of intensities of maxima and minima in interference if the intensity ratio is 25:1?",
+    "body": "Given $\\frac{I_1}{I_2} = \\frac{25}{1} \\implies \\frac{A_1}{A_2} = \\sqrt{\\frac{25}{1}} = \\frac{5}{1}$.\n$$\\frac{I_{\\max}}{I_{\\min}} = \\left(\\frac{A_1 + A_2}{A_1 - A_2}\\right)^2 = \\left(\\frac{5 + 1}{5 - 1}\\right)^2 = \\left(\\frac{6}{4}\\right)^2 = \\mathbf{\\frac{9}{4} = 9 : 4}$$",
+    "citation": {
+      "label": "Wikipedia — Newton's rings",
+      "url": "https://en.wikipedia.org/wiki/Newton%27s_rings"
+    }
+  },
+  "sem1_phy_2025_22_q2_s1": {
+    "text": "Derive the differential equation of motion of damped harmonic oscillator. Discuss the cases of under damping, over damping and critical damping with displacement-time plots.",
+    "body": "Starting from $m\\ddot{x} + b\\dot{x} + kx = 0$, divide by $m$ and set $2\\gamma = b/m$, $\\omega_0^2 = k/m$:\n$$\\ddot{x} + 2\\gamma\\dot{x} + \\omega_0^2 x = 0$$\nCharacteristic roots: $\\alpha = -\\gamma \\pm \\sqrt{\\gamma^2 - \\omega_0^2}$.\n- **Underdamped ($\\gamma < \\omega_0$):** $x(t) = A_0 e^{-\\gamma t}\\cos(\\omega_d t + \\phi)$ with $\\omega_d = \\sqrt{\\omega_0^2 - \\gamma^2}$; decays while oscillating.\n- **Critically damped ($\\gamma = \\omega_0$):** $x(t) = (A + Bt)e^{-\\gamma t}$; fastest non-oscillatory return to equilibrium.\n- **Overdamped ($\\gamma > \\omega_0$):** $x(t) = Ae^{\\alpha_1 t} + Be^{\\alpha_2 t}$; slow non-oscillatory decay.",
+    "citation": {
+      "label": "Wikipedia — Damped harmonic oscillator",
+      "url": "https://en.wikipedia.org/wiki/Harmonic_oscillator#Damped_harmonic_oscillator"
+    }
+  },
+  "sem1_phy_2025_22_q2_s2": {
+    "text": "Prove that displacement and velocity graph of SHM is elliptical.",
+    "body": "For Simple Harmonic Motion: $x(t) = A\\sin(\\omega t + \\phi)$ and $v(t) = \\frac{dx}{dt} = A\\omega\\cos(\\omega t + \\phi)$.\nDivide and square both equations:\n$$\\frac{x^2}{A^2} = \\sin^2(\\omega t + \\phi), \\qquad \\frac{v^2}{A^2\\omega^2} = \\cos^2(\\omega t + \\phi)$$\nAdd them using $\\sin^2\\theta + \\cos^2\\theta = 1$:\n$$\\mathbf{\\frac{x^2}{A^2} + \\frac{v^2}{(A\\omega)^2} = 1}$$\nThis is the standard equation of an **ellipse** in the $(x, v)$ phase plane with semi-axes $A$ and $A\\omega$. $\\blacksquare$",
+    "citation": {
+      "label": "Wikipedia — Damped harmonic oscillator",
+      "url": "https://en.wikipedia.org/wiki/Harmonic_oscillator#Damped_harmonic_oscillator"
+    }
+  },
+  "sem1_phy_2025_22_q4_s1": {
+    "text": "Draw a ray diagram for formation of rings in Newton's ring experiment. Derive the expressions for the diameters of nth bright and dark rings in reflected light condition.",
+    "body": "**Newton's Rings in Reflected Light:** Monochromatic light falls normally on a plano-convex lens (radius of curvature $R$) resting on a flat glass plate, creating a wedge-shaped air film of thickness $t$ at radius $r$.\n- By chord geometry: $r^2 \\approx 2Rt \\implies t = \\frac{r^2}{2R} = \\frac{D^2}{8R}$.\n- Effective optical path difference (including $\\lambda/2$ phase change on reflection at the lower glass surface): $\\Delta = 2t + \\frac{\\lambda}{2}$.\n- **Dark rings** ($\\Delta = (2n+1)\\frac{\\lambda}{2}$): $2t = n\\lambda \\implies \\mathbf{D_n^2 = 4n\\lambda R}$ ($n = 0, 1, 2, \\dots$).\n- **Bright rings** ($\\Delta = n\\lambda$): $2t = (2n-1)\\frac{\\lambda}{2} \\implies \\mathbf{D_n^2 = 2(2n-1)\\lambda R}$ ($n = 1, 2, 3, \\dots$).",
+    "citation": {
+      "label": "Wikipedia — Newton's rings",
+      "url": "https://en.wikipedia.org/wiki/Newton%27s_rings"
+    }
+  },
+  "sem1_phy_2025_22_q4_s2": {
+    "text": "By what factor the diameter of Newton's rings changes on using a liquid of refractive index \\( \\mu \\) in-between the glass plate and plano-convex lens.",
+    "body": "When a liquid of refractive index $\\mu$ fills the gap, the optical path becomes $2\\mu t$, so for dark rings $2\\mu t = n\\lambda \\implies D_{n,\\text{liq}}^2 = \\frac{4n\\lambda R}{\\mu} = \\frac{D_{n,\\text{air}}^2}{\\mu}$.\nTherefore the diameter **shrinks by a factor of $\\dfrac{1}{\\sqrt{\\mu}}$**: $D_{n,\\text{liq}} = \\dfrac{D_{n,\\text{air}}}{\\sqrt{\\mu}}$.",
+    "citation": {
+      "label": "Wikipedia — Newton's rings",
+      "url": "https://en.wikipedia.org/wiki/Newton%27s_rings"
+    }
+  },
+  "sem1_phy_2025_22_q5_s1": {
+    "text": "Explain the formation of diffraction pattern in Fraunhofer's diffraction due to a single slit. Obtain the expression for its resultant intensity. Determine the conditions for its maximum and minima.",
+    "body": "**Fraunhofer Single-Slit Diffraction (slit width $a$, wavelength $\\lambda$):**\nDivide the slit into infinitesimal Huygens wavelets; total phase difference across the slit at angle $\\theta$ is $\\phi = \\frac{2\\pi a\\sin\\theta}{\\lambda} = 2\\alpha$. Integrating phasors gives:\n$$I(\\theta) = I_0 \\left(\\frac{\\sin\\alpha}{\\alpha}\\right)^2, \\qquad \\alpha = \\frac{\\pi a\\sin\\theta}{\\lambda}$$\n- **Central Maximum:** $\\theta = 0$ ($\\alpha = 0$), intensity $I_0$.\n- **Minima:** $a\\sin\\theta = m\\lambda$ ($m = \\pm 1, \\pm 2, \\pm 3, \\dots$).\n- **Secondary Maxima:** Approximately at $\\alpha \\approx \\left(m + \\frac{1}{2}\\right)\\pi$ ($m = \\pm 1, \\pm 2, \\dots$), with rapidly falling intensities $\\approx \\frac{4}{9\\pi^2}I_0, \\frac{4}{25\\pi^2}I_0, \\dots$.",
+    "citation": {
+      "label": "Wikipedia — Fraunhofer diffraction",
+      "url": "https://en.wikipedia.org/wiki/Fraunhofer_diffraction"
+    }
+  },
+  "sem1_phy_2025_22_q5_s2": {
+    "text": "Draw the intensity distribution plot for Fraunhofer's multiple slit diffraction or a grating.",
+    "body": "**Fraunhofer Multiple-Slit / Grating Intensity Distribution:**\n$$I(\\theta) = I_0\\left(\\frac{\\sin\\alpha}{\\alpha}\\right)^2\\left(\\frac{\\sin N\\beta}{\\sin\\beta}\\right)^2$$\n```text\nI(theta)\n  |            |                   \n  |     |      |      |            (tall, sharp principal maxima at m=0, +/-1, ...)\n  |  .  |  .   |   .  |  .         (tiny secondary maxima between them)\n--+--+--+---+--+---+--+--+---> sin(theta)\n     m=-1      m=0    m=+1\n```\nAs the number of slits $N$ increases, principal maxima become **sharper and brighter** ($\\propto N^2$) while secondary maxima become negligible.",
+    "citation": {
+      "label": "Wikipedia — Diffraction grating",
+      "url": "https://en.wikipedia.org/wiki/Diffraction_grating"
+    }
+  },
+  "sem1_phy_2025_22_q7_s1": {
+    "text": "Explain Quantum Mechanical Tunneling. Apply it to explain Alpha Decay.",
+    "body": "**Quantum Mechanical Tunneling:** A quantum particle of energy $E$ can penetrate and transmit through a potential barrier of height $V_0 > E$ because its wave function decays exponentially inside the barrier ($\\psi \\propto e^{-\\kappa x}$, $\\kappa = \\frac{\\sqrt{2m(V_0 - E)}}{\\hbar}$) rather than dropping abruptly to zero.\n\n**Application to Alpha Decay (Gamow Theory):** An $\\alpha$-particle trapped inside a heavy nucleus faces a high Coulomb barrier $V(r) = \\frac{2Ze^2}{4\\pi\\varepsilon_0 r}$ whose peak (~25–30 MeV) exceeds the $\\alpha$-particle energy (~4–9 MeV). Classically it can never escape; quantum tunneling yields a small finite transmission probability $T \\approx \\exp(-2G)$, accurately explaining the **Geiger–Nuttall law** relating half-life and decay energy.",
+    "citation": {
+      "label": "Wikipedia — Quantum tunnelling",
+      "url": "https://en.wikipedia.org/wiki/Quantum_tunnelling"
+    }
+  },
+  "sem1_phy_2025_22_q7_s2": {
+    "text": "Find out the energy level in Sodium for which the probability of occupation at 300K is 0.50. (Given Fermi energy for Sodium is 3.13 eV. Planck's constant \\( = 1.38 \\times 10^{-23} \\) in S.I. Units.)",
+    "body": "**Given:** $E_F = 3.13\\text{ eV}$, $T = 300\\text{ K}$, $f(E) = 0.50$.\n*(Note: the printed question writes \"Planck's constant $= 1.38 \\times 10^{-23}$\", which is actually **Boltzmann's constant $k_B = 1.38 \\times 10^{-23}\\text{ J/K}$**.)*\n\nFrom the Fermi–Dirac distribution:\n$$f(E) = \\frac{1}{1 + e^{(E - E_F)/(k_B T)}} = 0.50 \\implies e^{(E - E_F)/(k_B T)} = 1 \\implies E - E_F = 0$$\n**Final Answer:** **$E = E_F = 3.13\\text{ eV}$** (valid at any temperature $T > 0$).",
+    "citation": {
+      "label": "Wikipedia — Fermi–Dirac statistics",
+      "url": "https://en.wikipedia.org/wiki/Fermi%E2%80%93Dirac_statistics"
+    }
+  },
+  "sem1_phy_2025_22_q9_s1": {
+    "text": "Michelson's interferometer",
+    "body": "**Michelson Interferometer:** Splits a coherent light beam by amplitude into two orthogonal arms (fixed mirror $M_1$, movable mirror $M_2$) using a beam splitter and compensating plate, then recombines them to produce circular/straight interference fringes. Moving $M_2$ by $\\Delta d$ shifts $N$ fringes according to $2\\Delta d = N\\lambda$. Used for precision wavelength, thin-film thickness, and refractive-index measurements.",
+    "citation": {
+      "label": "Wikipedia — Michelson interferometer",
+      "url": "https://en.wikipedia.org/wiki/Michelson_interferometer"
+    }
+  },
+  "sem1_phy_2025_22_q9_s2": {
+    "text": "Bloch Theorem",
+    "body": "**Bloch's Theorem:** For an electron in a periodic crystal potential $V(x + a) = V(x)$, solutions of the Schrödinger equation have the form $\\psi_k(x) = u_k(x)e^{ikx}$, where $u_k(x + a) = u_k(x)$ has the periodicity of the lattice. Consequently $\\psi_k(x + a) = e^{ika}\\psi_k(x)$, so $|\\psi_k(x)|^2$ is strictly periodic with period $a$. This explains allowed and forbidden electronic energy bands in solids.",
+    "citation": {
+      "label": "Wikipedia — Bloch's theorem",
+      "url": "https://en.wikipedia.org/wiki/Bloch%27s_theorem"
+    }
+  },
+  "sem1_phy_2025_22_q9_s3": {
+    "text": "Dependence of Fermi energy on carrier concentration",
+    "body": "**Dependence of Fermi Energy on Carrier Concentration:**\n- In a **free-electron metal** (3D): $E_F = \\frac{\\hbar^2}{2m}(3\\pi^2 n)^{2/3}$, so $E_F \\propto n^{2/3}$ (increases with electron density $n$).\n- In an **n-type semiconductor** (non-degenerate): $E_F = E_c - k_B T\\ln\\frac{N_c}{n} \\approx E_c - k_B T\\ln\\frac{N_c}{N_d}$, so $E_F$ shifts closer to the conduction band edge $E_c$ as donor concentration $N_d$ increases.\n- In a **p-type semiconductor**: $E_F = E_v + k_B T\\ln\\frac{N_v}{p} \\approx E_v + k_B T\\ln\\frac{N_v}{N_a}$, shifting closer to $E_v$ as acceptor concentration $N_a$ increases.",
+    "citation": {
+      "label": "Wikipedia — Fermi–Dirac statistics",
+      "url": "https://en.wikipedia.org/wiki/Fermi%E2%80%93Dirac_statistics"
+    }
   }
 }
