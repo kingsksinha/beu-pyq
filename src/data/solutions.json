@@ -69096,5 +69096,317 @@
       "label": "Wikipedia — Isometric projection",
       "url": "https://en.wikipedia.org/wiki/Isometric_projection"
     }
+  },
+  "sem1_eme_2026_100204_q2_s1": {
+    "text": "Distinguish between non-renewable and renewable energy resources with suitable example.",
+    "body": "| Feature | Renewable Energy | Non-Renewable Energy |\n|---|---|---|\n| Replenishment | Naturally replenished rapidly | Finite stock; takes millions of years |\n| Emissions | Very low / zero operational carbon | High greenhouse gas & pollutant emissions |\n| Cost profile | Higher upfront, near-zero fuel cost | Lower upfront, ongoing fuel cost |\n| Examples | Solar, wind, hydro, biomass, geothermal | Coal, petroleum, natural gas, uranium |",
+    "citation": {
+      "label": "Wikipedia — Renewable energy",
+      "url": "https://en.wikipedia.org/wiki/Renewable_energy"
+    }
+  },
+  "sem1_eme_2026_100204_q2_s2": {
+    "text": "What is biomass? How the biomass energy is obtained?",
+    "body": "**Biomass:** Organic matter derived from living or recently living organisms (wood, crop residues, animal dung, municipal organic waste, algae).\n**Conversion to Energy:** (1) **Direct combustion** (steam boilers for power/heat); (2) **Biochemical conversion** (anaerobic digestion → **biogas/methane**, fermentation → **bioethanol**); (3) **Thermochemical conversion** (gasification → **syngas**, pyrolysis → **bio-oil/char**).",
+    "citation": {
+      "label": "Wikipedia — Biomass",
+      "url": "https://en.wikipedia.org/wiki/Biomass"
+    }
+  },
+  "sem1_eme_2026_100204_q3_s1": {
+    "text": "Define thermodynamic system and its properties, state and processes. What do you mean by a thermodynamic cycle?",
+    "body": "- **Thermodynamic System:** A defined quantity of matter or region of space chosen for study (open, closed, or isolated), separated from surroundings by a boundary.\n- **Properties:** Measurable macroscopic characteristics (**intensive**: $P, T, \\rho$; **extensive**: $V, U, H$).\n- **State:** Exact condition of a system uniquely fixed by its properties.\n- **Process:** Path/transformation from one equilibrium state to another.\n- **Cycle:** Sequence of processes that returns the system to its **initial state** ($\\Delta U = 0$).",
+    "citation": {
+      "label": "Wikipedia — Thermodynamics",
+      "url": "https://en.wikipedia.org/wiki/Thermodynamics"
+    }
+  },
+  "sem1_eme_2026_100204_q3_s2": {
+    "text": "Air initially at a pressure of 75 kPa and temperature of 1000 K and occupying a volume of 0.12 m³ is compressed isothermally until the volume is halved. Subsequently, the volume undergoes further compression at constant pressure till it is halved again. Calculate the work done.",
+    "body": "**Given:** $P_1 = 75\\text{ kPa}$, $T_1 = 1000\\text{ K}$, $V_1 = 0.12\\text{ m}^3$.\n- **Process 1→2 (Isothermal compression to $V_2 = 0.06\\text{ m}^3$):**\n  - $P_2 = P_1\\dfrac{V_1}{V_2} = 75 \\times 2 = 150\\text{ kPa}$.\n  - $W_{12} = P_1 V_1 \\ln\\!\\left(\\dfrac{V_2}{V_1}\\right) = (75)(0.12)\\ln(0.5) = \\mathbf{-6.24\\text{ kJ}}$.\n- **Process 2→3 (Isobaric compression at $P_2 = 150\\text{ kPa}$ to $V_3 = 0.03\\text{ m}^3$):**\n  - $W_{23} = P_2(V_3 - V_2) = 150(0.03 - 0.06) = \\mathbf{-4.50\\text{ kJ}}$.\n- **Total Work Done:** $W = W_{12} + W_{23} = -6.238 - 4.500 = \\mathbf{-10.74\\text{ kJ}}$ (**10.74 kJ of work done ON the air**).",
+    "citation": {
+      "label": "Wikipedia — First law of thermodynamics",
+      "url": "https://en.wikipedia.org/wiki/First_law_of_thermodynamics"
+    }
+  },
+  "sem1_eme_2026_100204_q4_s1": {
+    "text": "Differentiate between internally and externally fired boilers.",
+    "body": "- **Internally Fired Boiler:** Furnace is located **inside** the boiler shell/water space (e.g., Lancashire, Cornish, Locomotive, Scotch marine boilers); better heat transfer, compact.\n- **Externally Fired Boiler:** Furnace is built **outside** the boiler shell in brick masonry (e.g., Babcock–Wilcox, Stirling water-tube boilers); easy maintenance and suitable for high-capacity power stations.",
+    "citation": {
+      "label": "Wikipedia — Boiler",
+      "url": "https://en.wikipedia.org/wiki/Boiler"
+    }
+  },
+  "sem1_eme_2026_100204_q4_s2": {
+    "text": "Explain the difference between boiler mounting and accessories.",
+    "body": "- **Boiler Mountings (Mandatory for Safety):** Water-level indicator, pressure gauge, safety valve, fusible plug, blow-off cock, steam stop valve, feed check valve.\n- **Boiler Accessories (Improve Efficiency):** Economiser, air preheater, superheater, feed pump, steam injector, steam trap.",
+    "citation": {
+      "label": "Wikipedia — Boiler",
+      "url": "https://en.wikipedia.org/wiki/Boiler"
+    }
+  },
+  "sem1_eme_2026_100204_q4_s3": {
+    "text": "(‌c‌) Give the compression between fire tube and water tube boiler. Can a fire tube boiler be used for high pressure steam generation? Explain with reasons.",
+    "body": "| Feature | Fire-Tube Boiler | Water-Tube Boiler |\n|---|---|---|\n| Fluid inside tubes | Hot flue gases | Water / steam |\n| Max pressure | Low–medium (~20–25 bar) | **Very high (>165 bar / supercritical)** |\n| Steam rate | Slow, small capacity | Rapid, large power-plant output |\n| Examples | Cochran, Lancashire, Locomotive | Babcock–Wilcox, Stirling, Benson |\n\n**Why fire-tube boilers cannot be used for high-pressure steam:** For a given wall thickness, a large-diameter outer shell experiences high hoop stress ($\\sigma = \\frac{Pd}{2t}$), risking catastrophic explosion at high pressure.",
+    "citation": {
+      "label": "Wikipedia — Boiler",
+      "url": "https://en.wikipedia.org/wiki/Boiler"
+    }
+  },
+  "sem1_eme_2026_100204_q5_s1": {
+    "text": "Describe with a neat diagram the essential components of vapour compression refrigeration system.",
+    "body": "**Vapour Compression Refrigeration (VCR) Components:**\n```text\n[Evaporator (absorbs Q_L)] -> [Compressor (adds W)] -> [Condenser (rejects Q_H)] -> [Expansion Valve (throttles)] -> back\n```\n1. **Evaporator:** Low-pressure liquid refrigerant boils, absorbing heat from the refrigerated space.\n2. **Compressor:** Compresses low-pressure vapour to high-pressure, high-temperature vapour.\n3. **Condenser:** Rejects latent heat to ambient air/water, condensing vapour into high-pressure liquid.\n4. **Expansion Valve:** Throttles liquid adiabatically (isenthalpic), dropping pressure and temperature before entering the evaporator.",
+    "citation": {
+      "label": "Wikipedia — Vapor-compression refrigeration",
+      "url": "https://en.wikipedia.org/wiki/Vapor-compression_refrigeration"
+    }
+  },
+  "sem1_eme_2026_100204_q5_s2": {
+    "text": "Sketch and explain a generalized air conditioning system.",
+    "body": "**Generalized Air-Conditioning System:** Conditions indoor air for thermal comfort (temperature, humidity, purity, and motion):\n`[Fresh + Return Air] → [Filter] → [Cooling / Heating Coil] → [Humidifier / Dehumidifier] → [Supply Fan & Ducts] → [Conditioned Space]`.",
+    "citation": {
+      "label": "Wikipedia — Heat pump and refrigeration cycle",
+      "url": "https://en.wikipedia.org/wiki/Heat_pump_and_refrigeration_cycle"
+    }
+  },
+  "sem1_eme_2026_100204_q6_s1": {
+    "text": "Explain the working operation of a closed cycle gas turbine with neat sketches. Show all the processes on p-V and T-S diagram.",
+    "body": "**Closed-Cycle Gas Turbine (Joule / Brayton Cycle):** Working gas (e.g., helium/air) circulates continuously in a closed loop:\n1. **1→2 (Isentropic compression):** Compressor raises pressure and temperature.\n2. **2→3 (Isobaric heat addition):** Heat exchanger warms gas from an external source.\n3. **3→4 (Isentropic expansion):** Turbine expands gas, generating shaft work.\n4. **4→1 (Isobaric heat rejection):** Cooler rejects heat to cooling medium before returning to compressor.\n- Thermal efficiency: $\\eta = 1 - \\dfrac{1}{r_p^{(\\gamma - 1)/\\gamma}}$ (where $r_p = P_2/P_1$).",
+    "citation": {
+      "label": "Wikipedia — Brayton cycle",
+      "url": "https://en.wikipedia.org/wiki/Brayton_cycle"
+    }
+  },
+  "sem1_eme_2026_100204_q6_s2": {
+    "text": "Differentiate between two stroke and four-stroke engines.",
+    "body": "| Feature | 2-Stroke Engine | 4-Stroke Engine |\n|---|---|---|\n| Power strokes per rev | **1 per revolution** (2 strokes) | 1 per **2 revolutions** (4 strokes) |\n| Valves / Ports | Ports (no valve train) | Poppet inlet & exhaust valves |\n| Power-to-weight ratio | Higher | Lower |\n| Thermal efficiency & emissions | Lower, higher unburnt HC | **Higher efficiency, cleaner** |\n| Applications | Chainsaws, small mopeds | Cars, trucks, heavy generators |",
+    "citation": {
+      "label": "Wikipedia — Internal combustion engine",
+      "url": "https://en.wikipedia.org/wiki/Internal_combustion_engine"
+    }
+  },
+  "sem1_eme_2026_100204_q7_s1": {
+    "text": "Explain with a neat sketch the working principle of nuclear power plant.",
+    "body": "**Nuclear Power Plant:** Controlled nuclear fission of $^{235}\\text{U}$ inside the **reactor core** (with **moderator** like water/graphite and **control rods** of boron/cadmium) heats primary coolant → **heat exchanger / steam generator** boils secondary water → **steam turbine** drives **electrical generator** → **condenser & cooling tower** cycle water back to the steam generator. Thick concrete **containment shield** blocks ionizing radiation.",
+    "citation": {
+      "label": "Wikipedia — Nuclear power plant",
+      "url": "https://en.wikipedia.org/wiki/Nuclear_power_plant"
+    }
+  },
+  "sem1_eme_2026_100204_q7_s2": {
+    "text": "Explain with a neat sketch the working principle of thermal power plant.",
+    "body": "**Thermal (Steam) Power Plant (Rankine Cycle):** `[Coal/Fuel Boiler] → [Superheater] → [Steam Turbine] → [Generator]`; exhaust steam enters `[Condenser + Cooling Tower] → [Feed Pump] → [Economiser] → back to Boiler`. **Air preheater** recovers flue-gas heat to warm combustion air.",
+    "citation": {
+      "label": "Wikipedia — Rankine cycle",
+      "url": "https://en.wikipedia.org/wiki/Rankine_cycle"
+    }
+  },
+  "sem1_eme_2026_100204_q8_s1": {
+    "text": "Distinguish between ferrous and non-ferrous metals.",
+    "body": "| Property | Ferrous Metals | Non-Ferrous Metals |\n|---|---|---|\n| Main constituent | **Iron (Fe)** | No appreciable iron |\n| Magnetism | Generally magnetic | Generally non-magnetic |\n| Corrosion resistance | Prone to rust (except stainless) | Generally higher corrosion resistance |\n| Weight & cost | Heavier, economical, strong | Often lighter, higher cost |\n| Examples | Mild steel, cast iron, alloy steel | Aluminium, copper, brass, titanium |",
+    "citation": {
+      "label": "Wikipedia — Carbon steel",
+      "url": "https://en.wikipedia.org/wiki/Carbon_steel"
+    }
+  },
+  "sem1_eme_2026_100204_q8_s2": {
+    "text": "Define the following properties of material (i) Hardness (ii) Strength (iii) Toughness",
+    "body": "- **(i) Hardness:** Resistance of a material to localized plastic deformation, scratching, indentation, or wear (measured by Brinell, Rockwell, Vickers).\n- **(ii) Strength:** Ability to withstand applied external loads without yielding or fracturing (yield strength, UTS).\n- **(iii) Toughness:** Ability to absorb energy and deform plastically **before fracturing** (total area under the stress–strain curve; measured by Charpy/Izod impact test).",
+    "citation": {
+      "label": "Wikipedia — Stress–strain curve",
+      "url": "https://en.wikipedia.org/wiki/Stress%E2%80%93strain_curve"
+    }
+  },
+  "sem1_eme_2026_100204_q9_s1": {
+    "text": "What are the advantages of heat treatments?",
+    "body": "**Advantages of Heat Treatment:** (1) Increases hardness and wear resistance; (2) Improves strength and toughness; (3) Relieves residual internal stresses from welding/casting/machining; (4) Refines grain structure; (5) Improves machinability, ductility, and electrical/magnetic properties.",
+    "citation": {
+      "label": "Wikipedia — Heat treating",
+      "url": "https://en.wikipedia.org/wiki/Heat_treating"
+    }
+  },
+  "sem1_eme_2026_100204_q9_s2": {
+    "text": "Define and explain the heat treatment process, annealing, tempering and quenching?",
+    "body": "- **Annealing:** Heat above critical temperature, soak, and **cool very slowly inside the furnace** → softens metal, maximizes ductility, relieves internal stresses, refines coarse grains.\n- **Quenching:** Heat to austenitic region and **cool very rapidly** (in water, oil, or brine) → traps hard, brittle **martensite** structure.\n- **Tempering:** Reheat quenched steel **below the lower critical temperature** ($150\\text{–}650^\\circ\\text{C}$) and cool → reduces brittleness and internal stresses while restoring toughness at a small cost in hardness.",
+    "citation": {
+      "label": "Wikipedia — Heat treating",
+      "url": "https://en.wikipedia.org/wiki/Heat_treating"
+    }
+  },
+  "sem1_eme_2025_4_q8_s2": {
+    "text": "Explain the mechanical properties of engineering materials such as strength, hardness, and resilience with suitable examples.",
+    "body": "- **Strength:** Resistance to breaking/yielding under load (e.g., structural steel in bridges).\n- **Hardness:** Resistance to indentation, scratching, and wear (e.g., diamond cutting tips, high-carbon file steel).\n- **Resilience:** Capacity to absorb energy elastically and release it completely upon unloading (modulus of resilience $= \\frac{\\sigma_y^2}{2E}$; e.g., **coil/leaf springs**).",
+    "citation": {
+      "label": "Wikipedia — Stress–strain curve",
+      "url": "https://en.wikipedia.org/wiki/Stress%E2%80%93strain_curve"
+    }
+  },
+  "sem1_eme_2025_4_q9_s2": {
+    "text": "Define case-hardening. Explain its methods and applications in engineering components.",
+    "body": "**Case-Hardening (Surface Hardening):** Hardens only the thin outer surface layer (\"case\") of low-carbon steel for wear resistance while keeping the inner \"core\" soft, ductile, and shock-resistant.\n- **Methods:** (1) **Carburizing** (pack, gas, or liquid carbon diffusion); (2) **Nitriding** (ammonia nitrogen diffusion); (3) **Cyaniding / Carbonitriding**; (4) **Induction & Flame Hardening**.\n- **Applications:** Gears, camshafts, crankshafts, piston pins, ball/roller bearings, and splines.",
+    "citation": {
+      "label": "Wikipedia — Case-hardening",
+      "url": "https://en.wikipedia.org/wiki/Case-hardening"
+    }
+  },
+  "sem1_eme_2016_90_q1_s1": {
+    "text": "Give two examples of secondary energy sources.",
+    "body": "**Two Examples of Secondary Energy Sources:** **Electricity** and **refined petroleum fuels** (petrol/diesel) — produced by converting primary energy sources (coal, sun, wind, crude oil).",
+    "citation": {
+      "label": "Wikipedia — Renewable energy",
+      "url": "https://en.wikipedia.org/wiki/Renewable_energy"
+    }
+  },
+  "sem1_eme_2016_90_q2_s1": {
+    "text": "What are the advantages and disadvantages of renewable sources of energy?",
+    "body": "**Advantages:** Inexhaustible/naturally replenished, very low operational emissions, reduced fossil-fuel import dependence, modular distributed generation.\n**Disadvantages:** Intermittency (solar/wind depend on weather/daylight), higher upfront capital/storage cost, lower energy density requiring larger land area.",
+    "citation": {
+      "label": "Wikipedia — Renewable energy",
+      "url": "https://en.wikipedia.org/wiki/Renewable_energy"
+    }
+  },
+  "sem1_eme_2016_90_q2_s2": {
+    "text": "What are the applications of solar energy? Discuss the working of a solar plate collector with the help of a suitable neat sketch.",
+    "body": "**Applications of Solar Energy:** Water/space heating, PV electricity generation, solar drying, desalination, and solar cooking.\n**Flat-Plate Solar Collector:** Insulated box topped with transparent **glazing** (lets short-wave sunlight in, traps long-wave IR heat) over a blackened **absorber plate** bonded to copper fluid tubes. Absorbed solar heat warms the circulating water/glycol for domestic or industrial use.",
+    "citation": {
+      "label": "Wikipedia — Renewable energy",
+      "url": "https://en.wikipedia.org/wiki/Renewable_energy"
+    }
+  },
+  "sem1_eme_2016_90_q3_s1": {
+    "text": "Explain the thermodynamic equilibrium.",
+    "body": "**Thermodynamic Equilibrium:** A system is in complete thermodynamic equilibrium when it simultaneously satisfies:\n1. **Thermal equilibrium** (uniform temperature, no heat flow).\n2. **Mechanical equilibrium** (balanced forces/pressure, no unbalanced expansion).\n3. **Chemical equilibrium** (no net chemical reaction or mass diffusion).",
+    "citation": {
+      "label": "Wikipedia — Thermodynamics",
+      "url": "https://en.wikipedia.org/wiki/Thermodynamics"
+    }
+  },
+  "sem1_eme_2016_90_q3_s2": {
+    "text": "Air initially at a pressure of 75 kPa and temperature of 1000 K and occupying a volume of 0·12 m\\(^3\\) is compressed isothermally until the volume is halved. Subsequently, the volume undergoes further compression at constant pressure till it is halved again. Calculate the work done.",
+    "body": "**Given:** $P_1 = 75\\text{ kPa}$, $T_1 = 1000\\text{ K}$, $V_1 = 0.12\\text{ m}^3$.\n- **Process 1→2 (Isothermal compression to $V_2 = 0.06\\text{ m}^3$):**\n  - $P_2 = P_1\\dfrac{V_1}{V_2} = 75 \\times 2 = 150\\text{ kPa}$.\n  - $W_{12} = P_1 V_1 \\ln\\!\\left(\\dfrac{V_2}{V_1}\\right) = (75)(0.12)\\ln(0.5) = \\mathbf{-6.24\\text{ kJ}}$.\n- **Process 2→3 (Isobaric compression at $P_2 = 150\\text{ kPa}$ to $V_3 = 0.03\\text{ m}^3$):**\n  - $W_{23} = P_2(V_3 - V_2) = 150(0.03 - 0.06) = \\mathbf{-4.50\\text{ kJ}}$.\n- **Total Work Done:** $W = W_{12} + W_{23} = -6.238 - 4.500 = \\mathbf{-10.74\\text{ kJ}}$ (**10.74 kJ of work done ON the air**).",
+    "citation": {
+      "label": "Wikipedia — First law of thermodynamics",
+      "url": "https://en.wikipedia.org/wiki/First_law_of_thermodynamics"
+    }
+  },
+  "sem1_eme_2016_90_q4_s1": {
+    "text": "Define a boiler as per IBR. What are the purposes of steam generation?",
+    "body": "**Boiler (Indian Boilers Act, IBR):** A closed vessel exceeding **22.75 litres** capacity used expressly for generating steam under pressure greater than atmospheric, including any mounting or fitting attached to it.\n**Purposes of Steam Generation:** Power generation (turbines), industrial process heating (textiles, sugar, paper, refineries), sterilization, and space heating.",
+    "citation": {
+      "label": "Wikipedia — Boiler",
+      "url": "https://en.wikipedia.org/wiki/Boiler"
+    }
+  },
+  "sem1_eme_2016_90_q4_s2": {
+    "text": "What is natural and forced circulation boiler?",
+    "body": "- **Natural Circulation Boiler:** Water/steam circulates solely due to **density difference** between cooler dense downcomer water and hotter less-dense riser steam–water mixture (low/medium pressure, up to ~160 bar).\n- **Forced Circulation Boiler:** Uses an external **pump** to circulate water through the tubes at high velocity (essential for **high-pressure and supercritical** power boilers).",
+    "citation": {
+      "label": "Wikipedia — Boiler",
+      "url": "https://en.wikipedia.org/wiki/Boiler"
+    }
+  },
+  "sem1_eme_2016_90_q4_s3": {
+    "text": "Explain the working of water level indicator with suitable diagram.",
+    "body": "**Water-Level Indicator:** Mounted on the front of the boiler drum at normal water level. Connects to the **steam space** (top cock) and **water space** (bottom cock) through a strong **thick glass tube** protected by a guard. A **drain cock** at the bottom allows blowing down sediment. When both cocks are open, water rises in the glass tube to match the exact level inside the drum.",
+    "citation": {
+      "label": "Wikipedia — Boiler",
+      "url": "https://en.wikipedia.org/wiki/Boiler"
+    }
+  },
+  "sem1_eme_2016_90_q5_s1": {
+    "text": "Explain the working principle of reaction turbine.",
+    "body": "**Reaction Steam Turbine:** Steam expands **gradually across both fixed (stator) nozzles and moving (rotor) blades**. The continuous pressure drop inside the moving blade passages accelerates steam backward relative to the blade, generating **reaction force** (plus impulse component) that turns the rotor (degree of reaction typically 50% in Parsons turbine).",
+    "citation": {
+      "label": "Wikipedia — Steam turbine",
+      "url": "https://en.wikipedia.org/wiki/Steam_turbine"
+    }
+  },
+  "sem1_eme_2016_90_q5_s2": {
+    "text": "State the merits of gas turbine over IC engine.",
+    "body": "**Merits of Gas Turbine over IC Engine:** (1) Continuous rotary motion (no reciprocating vibration/balancing issues); (2) Much higher **power-to-weight ratio**; (3) Fewer moving parts and lower lubrication consumption; (4) Multi-fuel capability; (5) Higher mechanical efficiency at steady high loads.",
+    "citation": {
+      "label": "Wikipedia — Brayton cycle",
+      "url": "https://en.wikipedia.org/wiki/Brayton_cycle"
+    }
+  },
+  "sem1_eme_2016_90_q5_s3": {
+    "text": "What are the applications of gas turbine?",
+    "body": "**Applications of Gas Turbines:** Aircraft jet propulsion (turbojet/turbofan/turboprop), peak-load and combined-cycle power generation, marine ship propulsion, natural-gas pipeline compressors, and locomotive drives.",
+    "citation": {
+      "label": "Wikipedia — Brayton cycle",
+      "url": "https://en.wikipedia.org/wiki/Brayton_cycle"
+    }
+  },
+  "sem1_eme_2016_90_q6_s1": {
+    "text": "How do you classify IC engines? Represent Otto and Diesel cycle on \\(p-v\\) and \\(T-S\\) plot.",
+    "body": "**IC Engine Classification:** By **cycle** (Otto/SI, Diesel/CI), **strokes** (2-stroke, 4-stroke), **fuel** (petrol, diesel, CNG, LPG), **cylinders** (single/multi, inline/V/radial), **cooling** (air, water), **ignition** (spark, compression).\n- **Otto cycle:** 2 isentropic + 2 **constant-volume** heat transfer processes.\n- **Diesel cycle:** 2 isentropic + 1 **constant-pressure** heat addition + 1 **constant-volume** heat rejection.",
+    "citation": {
+      "label": "Wikipedia — Internal combustion engine",
+      "url": "https://en.wikipedia.org/wiki/Internal_combustion_engine"
+    }
+  },
+  "sem1_eme_2016_90_q6_s2": {
+    "text": "Derive an expression for air standard efficiency of Otto cycle.",
+    "body": "**Air-Standard Efficiency of Otto Cycle (compression ratio $r = V_1/V_2$):**\n- Heat added (2→3, constant $V$): $Q_s = m c_v(T_3 - T_2)$.\n- Heat rejected (4→1, constant $V$): $Q_r = m c_v(T_4 - T_1)$.\n- Efficiency: $\\eta = 1 - \\dfrac{Q_r}{Q_s} = 1 - \\dfrac{T_4 - T_1}{T_3 - T_2}$.\n- From isentropic processes 1→2 and 3→4: $\\dfrac{T_2}{T_1} = \\dfrac{T_3}{T_4} = r^{\\gamma - 1} \\implies \\dfrac{T_4 - T_1}{T_3 - T_2} = \\dfrac{T_1}{T_2} = \\dfrac{1}{r^{\\gamma - 1}}$.\n$$\\mathbf{\\eta_{\\text{Otto}} = 1 - \\frac{1}{r^{\\gamma - 1}}}$$",
+    "citation": {
+      "label": "Wikipedia — Otto cycle",
+      "url": "https://en.wikipedia.org/wiki/Otto_cycle"
+    }
+  },
+  "sem1_eme_2016_90_q7_s1": {
+    "text": "Give the complete layout of steam power plant showing the appropriate position of economiser, air preheater, cooling tower and feed pump.",
+    "body": "**Steam Power Plant Layout:**\n- **Water–Steam Circuit:** `[Feed Pump] → [Economiser] → [Boiler] → [Superheater] → [Steam Turbine] → [Condenser] → back to Feed Pump`.\n- **Flue-Gas Circuit:** `[Furnace] → [Boiler] → [Superheater] → [Economiser] → [Air Preheater] → [Chimney]`.\n- **Cooling-Water Circuit:** `[Condenser] ↔ [Cooling Tower]`.",
+    "citation": {
+      "label": "Wikipedia — Rankine cycle",
+      "url": "https://en.wikipedia.org/wiki/Rankine_cycle"
+    }
+  },
+  "sem1_eme_2016_90_q7_s2": {
+    "text": "What are the advantages and disadvantages of hydroelectric power plant?",
+    "body": "**Hydroelectric Power Plant:**\n- **Advantages:** Renewable/zero fuel cost, clean zero-emission operation, fast peak-load startup, very long plant life, flood control & irrigation co-benefits.\n- **Disadvantages:** Very high initial dam construction cost, long gestation period, ecological displacement/flooding of habitats, site-dependent and vulnerable to droughts.",
+    "citation": {
+      "label": "Wikipedia — Renewable energy",
+      "url": "https://en.wikipedia.org/wiki/Renewable_energy"
+    }
+  },
+  "sem1_eme_2016_90_q8_s1": {
+    "text": "What is the principle of refrigeration?",
+    "body": "**Principle of Refrigeration:** Extracting heat continuously from a low-temperature space ($T_L$) and rejecting it to a higher-temperature surrounding ($T_H$) by supplying external work or heat input (Clausius statement of the Second Law). Measured by **COP** $= \\dfrac{Q_L}{W}$.",
+    "citation": {
+      "label": "Wikipedia — Heat pump and refrigeration cycle",
+      "url": "https://en.wikipedia.org/wiki/Heat_pump_and_refrigeration_cycle"
+    }
+  },
+  "sem1_eme_2016_90_q8_s2": {
+    "text": "Compare the vapour absorption refrigeration system with vapour compression refrigeration system.",
+    "body": "| Feature | Vapour Compression (VCR) | Vapour Absorption (VAR) |\n|---|---|---|\n| Energy input | High-grade **mechanical work** (compressor) | Low-grade **thermal energy** (generator) |\n| Moving parts | Compressor (noisy, wear) | Small liquid pump (quiet) |\n| COP | Higher (**2.5–5**) | Lower (**0.5–1.5**) |\n| Typical use | Domestic fridges, split/central AC | Waste-heat / solar / off-grid cooling |",
+    "citation": {
+      "label": "Wikipedia — Vapor-compression refrigeration",
+      "url": "https://en.wikipedia.org/wiki/Vapor-compression_refrigeration"
+    }
+  },
+  "sem1_eme_2016_90_q8_s3": {
+    "text": "Define air-conditioning.",
+    "body": "**Air-Conditioning:** The simultaneous control of **temperature, humidity, cleanliness (filtration), and air motion/distribution** inside an enclosed space to achieve human comfort or meet industrial process requirements.",
+    "citation": {
+      "label": "Wikipedia — Heat pump and refrigeration cycle",
+      "url": "https://en.wikipedia.org/wiki/Heat_pump_and_refrigeration_cycle"
+    }
+  },
+  "sem1_eme_2016_90_q9_s1": {
+    "text": "What is heat treatment of metals? What is quenching?",
+    "body": "**Heat Treatment:** Controlled heating and cooling of solid metals to alter their microstructure and mechanical properties (hardness, toughness, ductility) without changing shape.\n**Quenching:** Rapid cooling of heated steel (in water, oil, or brine) from the austenitic zone to trap hard **martensite**.",
+    "citation": {
+      "label": "Wikipedia — Heat treating",
+      "url": "https://en.wikipedia.org/wiki/Heat_treating"
+    }
+  },
+  "sem1_eme_2016_90_q9_s2": {
+    "text": "What are the classifications of plain carbon steel? What are their properties and applications?",
+    "body": "**Classification of Plain Carbon Steels (by carbon content):**\n1. **Low-Carbon / Mild Steel (<0.25% C):** Soft, ductile, easily weldable/formable → sheets, wires, structural beams, car bodies.\n2. **Medium-Carbon Steel (0.25%–0.60% C):** Balanced strength & toughness, heat-treatable → shafts, axles, gears, rails.\n3. **High-Carbon Steel (0.60%–1.50% C):** Very hard, wear-resistant, brittle → cutting tools, springs, files, dies.",
+    "citation": {
+      "label": "Wikipedia — Carbon steel",
+      "url": "https://en.wikipedia.org/wiki/Carbon_steel"
+    }
   }
 }
