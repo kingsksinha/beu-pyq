@@ -68432,5 +68432,261 @@
       "label": "Wikipedia — Digital electronics",
       "url": "https://en.wikipedia.org/wiki/Digital_electronics"
     }
+  },
+  "sem1_egd_2026_100217_q2_s1": {
+    "text": "The R.F. of a scale showing yard, feet and inch is 1/36. Draw a scale to read upto 5\nyards and show on it, the length representing 3 yard, 2 foot and 9 inch.",
+    "body": "**Diagonal Scale Design ($\text{RF} = 1/36$, max 5 yards):**\n- **Length of Scale (LOS):** $\\text{RF} \\times \\text{Max Length} = \\frac{1}{36} \\times (5 \\times 36\\text{ in}) = \\mathbf{5\\text{ inches (127.0 mm)}}$.\n- **Construction:**\n  1. Draw a rectangle $127\\text{ mm}$ long and divide it into **5 equal main divisions** (each = **1 yard**). Mark `0` after the first division.\n  2. Divide the leftmost yard division into **3 equal sub-divisions** (each = **1 foot**).\n  3. Erect verticals divided diagonally into **12 equal vertical levels** (each = **1 inch**).\n- **Marking `3 yd 2 ft 9 in`:** Take **3 main divisions** to the right of `0` (3 yd), **2 sub-divisions** left of `0` (2 ft), and climb **9 diagonal steps** up (9 in). Total scaled length = **$3.917\\text{ in}$** ($99.5\\text{ mm}$).",
+    "citation": {
+      "label": "Wikipedia — Scale (ratio)",
+      "url": "https://en.wikipedia.org/wiki/Scale_(ratio)"
+    }
+  },
+  "sem1_egd_2026_100217_q2_s2": {
+    "text": "The major axis of an ellipse is 110 mm long and the minor axis is 70 mm long. Find\nthe focii and draw the ellipse by 'arcs of circles method'. Draw a tangent to the ellipse\nat a point on it 25 mm above the major axis.",
+    "body": "**Ellipse by Arcs of Circles Method (Major $AB = 110\\text{ mm}$, Minor $CD = 70\\text{ mm}$):**\n- Semi-axes: $a = 55\\text{ mm}$, $b = 35\\text{ mm}$.\n- **Focus distance from center $O$:** $c = \\sqrt{a^2 - b^2} = \\sqrt{55^2 - 35^2} = \\mathbf{42.43\\text{ mm}}$.\n- **Construction:**\n  1. Draw $AB = 110\\text{ mm}$ and perpendicular bisector $CD = 70\\text{ mm}$ meeting at $O$.\n  2. With center $C$ (or $D$) and radius $a = 55\\text{ mm}$, strike arcs cutting $AB$ at foci **$F_1$ and $F_2$**.\n  3. Mark points $1, 2, 3, \\dots$ between $F_1$ and $O$. For each point $k$, strike arcs centered at $F_1$ with radius $A\\text{–}k$ and at $F_2$ with radius $B\\text{–}k$ (and vice versa) above and below $AB$.\n  4. Join all intersections smoothly to form the ellipse.\n- **Tangent at point $P$ (25 mm above $AB$):** Draw lines $PF_1$ and $PF_2$. The **external angle bisector** of $\\angle F_1 P F_2$ is the required tangent (internal bisector is the normal).",
+    "citation": {
+      "label": "Wikipedia — Conic section",
+      "url": "https://en.wikipedia.org/wiki/Conic_section"
+    }
+  },
+  "sem1_egd_2026_100217_q3_s1": {
+    "text": "A circle of 40 mm diameter which rolls inside another circle of 200 mm diameter for one\nrevolution. Name the curve. Draw a tangent and normal at any point on it.",
+    "body": "**Curve Name:** **Hypocycloid** (a point on a circle of diameter $d = 40\\text{ mm}$ rolling **inside** a directing circle of diameter $D = 200\\text{ mm}$).\n- **Central angle subtended by directing arc:** $\\theta = \\dfrac{d}{D} \\times 360^\\circ = \\dfrac{40}{200} \\times 360^\\circ = \\mathbf{72^\\circ}$.\n- **Construction:** Draw sector of radius $R = 100\\text{ mm}$ spanning $72^\\circ$, divide into 12 equal parts, trace loci of rolling-circle center ($R - r = 80\\text{ mm}$) and intersect with corresponding circle arcs of radius $r = 20\\text{ mm}$.\n- **Normal & Tangent at point $M$:** Strike an arc centered at $M$ with radius $r = 20\\text{ mm}$ cutting the center locus at $C_m$. Join $O C_m$ and extend to meet the directing circle at contact point $N_m$. Line **$M N_m$ is the normal**; the perpendicular to $M N_m$ through $M$ is the **tangent**.",
+    "citation": {
+      "label": "Wikipedia — Cycloid",
+      "url": "https://en.wikipedia.org/wiki/Cycloid"
+    }
+  },
+  "sem1_egd_2026_100217_q4_s1": {
+    "text": "A line AB has its end point A 16 mm above the H.P. and 25 mm infront of the V.P. The\nlength of the line in the plan is 60 mm and length of the line in elevation is 65 mm. Distance\nbetween the projectors of end points A and B is 45 mm. Draw the projections of the line.\nFind true length of the line and its inclination with H.P. and V.P.",
+    "body": "**Given:** End $A$: $16\\text{ mm}$ above HP, $25\\text{ mm}$ in front of VP. Plan $ab = 60\\text{ mm}$, Elevation $a'b' = 65\\text{ mm}$, projector distance $d = 45\\text{ mm}$.\n- Depth difference: $\\Delta y = \\sqrt{60^2 - 45^2} = \\mathbf{39.69\\text{ mm}}$.\n- Height difference: $\\Delta z = \\sqrt{65^2 - 45^2} = \\mathbf{46.90\\text{ mm}}$.\n- **True Length (TL):** $\\text{TL} = \\sqrt{45^2 + 39.69^2 + 46.90^2} = \\mathbf{76.16\\text{ mm}}$.\n- **Inclination with HP ($\\theta$):** $\\sin\\theta = \\dfrac{\\Delta z}{\\text{TL}} = \\dfrac{46.90}{76.16} \\implies \\mathbf{\\theta \\approx 38.0^\\circ}$.\n- **Inclination with VP ($\\phi$):** $\\sin\\phi = \\dfrac{\\Delta y}{\\text{TL}} = \\dfrac{39.69}{76.16} \\implies \\mathbf{\\phi \\approx 31.4^\\circ}$.",
+    "citation": {
+      "label": "Wikipedia — Descriptive geometry",
+      "url": "https://en.wikipedia.org/wiki/Descriptive_geometry"
+    }
+  },
+  "sem1_egd_2026_100217_q5_s1": {
+    "text": "A regular hexagonal plane of 30 mm side has one of its corners on the H.P. The surface\nof the plane is inclined at 30° to HP. Draw the projection of the plane when diagonal passing\nthrough the corner on H.P. makes angle of 45° to the V.P.",
+    "body": "**Projection of Regular Hexagonal Plane (side 30 mm):**\n1. **Stage 1 (Simple position):** Draw true hexagon in top view (`a–b–c–d–e–f`) with a corner `a` on the left so diagonal `ad` is parallel to XY. Project front view `a'-d'` on the XY line.\n2. **Stage 2 (Surface inclined $30^\\circ$ to HP):** Tilt the front view line `a'd'` at **$30^\\circ$ above XY** keeping `a'` on XY. Project down to get the reduced top view.\n3. **Stage 3 (Diagonal inclined $45^\\circ$ to VP):** Re-draw the reduced top view with diagonal `ad` oriented at **$45^\\circ$ to XY** (find apparent angle $\\beta$ via locus method if strictly true inclination is required). Project upward to obtain the final front view.",
+    "citation": {
+      "label": "Wikipedia — Descriptive geometry",
+      "url": "https://en.wikipedia.org/wiki/Descriptive_geometry"
+    }
+  },
+  "sem1_egd_2026_100217_q6_s1": {
+    "text": "A pentagonal pyramid side of base 30 mm and axis length 60 mm kept on the H.P. on its\nbase with a side of base parallel to V.P. and nearer to it. It is cut by a vertical section\nplane which is parallel to V.P. and 10 mm infront of the axis of the pyramid. Draw top view,\nsectional front view and true shape of section.",
+    "body": "**Sectioned Pentagonal Pyramid (base 30 mm, axis 60 mm):**\n1. Draw top view of pentagon centered at `o` with one base edge parallel and nearer to XY (VP). Project front view triangle (height $60\\text{ mm}$).\n2. Draw the vertical cutting-plane trace **VT/HT parallel to XY and $10\\text{ mm}$ in front of axis `o`**.\n3. Mark the intersection points on the cut base/slant edges in the top view and project upward onto corresponding slant edges in the front view.\n4. Join the cut points with straight lines, hatch at **$45^\\circ$**, and show the **true shape** (directly equals the sectional front view because the section plane is parallel to VP).",
+    "citation": {
+      "label": "Wikipedia — Cross section (geometry)",
+      "url": "https://en.wikipedia.org/wiki/Cross_section_(geometry)"
+    }
+  },
+  "sem1_egd_2026_100217_q7_s1": {
+    "text": "A cylinder of diameter 50 mm and height 60 mm is resting vertically on one of its ends\non the H.P. It is cut by a plane perpendicular to the V.P. and inclined at 30° to the HP.\nThe plane meets the axis at a point 30 mm from base. Draw the development of the lateral\nsurface of the lower portion of the cylinder.",
+    "body": "**Lateral Surface Development of Truncated Cylinder ($d = 50\\text{ mm}, h = 60\\text{ mm}$):**\n- **Rectangle dimensions:** Width = circumference $= \\pi d = \\pi(50) = \\mathbf{157.08\\text{ mm}}$; height $= 60\\text{ mm}$.\n- Divide the circumference into **12 equal generators** (each spacing $13.09\\text{ mm}$).\n- Draw the section plane inclined at **$30^\\circ$ to XY** passing through the axis midpoint ($30\\text{ mm}$ from base). Maximum/minimum cut heights at outer generators: $30 \\pm 25\\tan 30^\\circ = 30 \\pm 14.43\\text{ mm}$ (**$15.57\\text{ mm}$ to $44.43\\text{ mm}$**).\n- Project each generator cut height horizontally onto the development rectangle and join with a smooth **sinusoidal curve**.",
+    "citation": {
+      "label": "Wikipedia — Cross section (geometry)",
+      "url": "https://en.wikipedia.org/wiki/Cross_section_(geometry)"
+    }
+  },
+  "sem1_egd_2026_100217_q8_s1": {
+    "text": "Draw the front view looking in the direction X, left-side view and top view of the\nobject by first angle projection method.",
+    "body": "**First-Angle Projection Procedure (figure verified in `public/img/beu/diagram/` if present):**\n- **Front View (looking along X):** Placed **top-right** (or top-left if paired with right-side view) above the XY reference line.\n- **Top View:** Placed **directly below** the Front View (aligned by vertical projectors).\n- **Left-Side View:** Placed to the **RIGHT** of the Front View (first-angle convention: view from left goes on the right). Use continuous thick lines for visible edges and short-dashed lines for hidden features.",
+    "citation": {
+      "label": "Wikipedia — Orthographic projection",
+      "url": "https://en.wikipedia.org/wiki/Orthographic_projection"
+    }
+  },
+  "sem1_egd_2026_100217_q9_s1": {
+    "text": "Write the sequence of CAD commands required to create a 150 mm × 150 mm square with a\ncircle of 50 mm radius at its centre.",
+    "body": "**AutoCAD Command Sequence (150 × 150 mm square + centered R50 mm circle):**\n```text\nCommand: RECTANG\nSpecify first corner point: 0,0\nSpecify other corner point: 150,150\n\nCommand: CIRCLE\nSpecify center point for circle: 75,75\nSpecify radius of circle: 50\n\nCommand: ZOOM   ->   E (Extents)\n```\n*(Alternate: use `OSNAP` midpoint/M2P tracking across opposite corners `(0,0)` and `(150,150)` to locate center `(75,75)`.)*",
+    "citation": {
+      "label": "Wikipedia — AutoCAD",
+      "url": "https://en.wikipedia.org/wiki/AutoCAD"
+    }
+  },
+  "sem1_egd_2025_15_q8_s1": {
+    "text": "Describe the concept and purpose of layers in CAD software. Explain how layers can be created, edited, and customized to organize complex drawings efficiently.",
+    "body": "**Layers in CAD Software:** Transparent digital overlays used to organize distinct drawing categories (outlines, dimensions, hidden lines, hatching, text, electrical, plumbing) independently.\n- **Creation & Editing (`LAYER` command):** Click *New Layer*, assign a **Name**, **Color**, **Linetype** (Continuous, Hidden, Center), and **Lineweight**.\n- **Controls:** **On/Off** (visibility), **Freeze/Thaw** (excludes from regeneration/plotting), **Lock/Unlock** (visible but protected from accidental edits), and **Plot/No-Plot** (for construction lines).",
+    "citation": {
+      "label": "Wikipedia — Computer-aided design",
+      "url": "https://en.wikipedia.org/wiki/Computer-aided_design"
+    }
+  },
+  "sem1_egd_2025_15_q8_s2": {
+    "text": "Write a detailed note on planar projection theory.",
+    "body": "**Planar Projection Theory:** Represents a 3D object onto a 2D picture plane by projecting lines of sight (projectors) from object vertices onto the plane.\n- **Parallel Projection:** Projectors are parallel (center of projection at infinity): **Orthographic** (projectors $\\perp$ plane — multi-view, isometric, dimetric, trimetric) and **Oblique** (projectors inclined to plane — cavalier, cabinet).\n- **Perspective Projection:** Projectors converge to a finite vanishing point/eye position (1-point, 2-point, 3-point perspective).",
+    "citation": {
+      "label": "Wikipedia — Orthographic projection",
+      "url": "https://en.wikipedia.org/wiki/Orthographic_projection"
+    }
+  },
+  "sem1_egd_2025_15_q9_s1": {
+    "text": "What are the key steps involved in creating a detailed floor plan using CAD software?",
+    "body": "**Key Steps to Create a Floor Plan in CAD:**\n1. Set **Units** (`UNITS` — mm or m) and drawing **Limits**.\n2. Create dedicated **Layers** (`WALLS`, `DOORS`, `WINDOWS`, `FURNITURE`, `TEXT`, `DIMENSIONS`).\n3. Draft **centerlines/grid**, offset exterior/interior wall thicknesses (`OFFSET`, `TRIM`).\n4. Cut openings and insert **Door/Window blocks** (`BLOCK`/`INSERT`).\n5. Add fixtures/furniture, hatching (`HATCH`), room labels (`MTEXT`), and dimensions (`DIMLINEAR`).\n6. Arrange title block on a **Layout** tab and plot to scale (e.g., 1:50 or 1:100).",
+    "citation": {
+      "label": "Wikipedia — Computer-aided design",
+      "url": "https://en.wikipedia.org/wiki/Computer-aided_design"
+    }
+  },
+  "sem1_egd_2025_15_q9_s2": {
+    "text": "Explain the process of creating an engineering model and describe how it is presented in both 2D blueprint form and 3D wireframe or shaded solid representations.",
+    "body": "**Engineering Modeling Process:**\n1. **2D Sketch & Constraints:** Create dimensioned profiles with geometric constraints.\n2. **3D Solid Creation:** Extrude, revolve, sweep, or loft sketches into solid features; add fillets, chamfers, and holes.\n3. **Representation Forms:**\n   - **Wireframe:** Edges and vertices only (ambiguous, lowest compute cost).\n   - **Shaded Solid:** Watertight volume with mass properties, hidden-line removal, and realistic lighting.\n   - **2D Blueprint:** Associative orthographic front/top/side views with sections, tolerances, and title block generated directly from the 3D model.",
+    "citation": {
+      "label": "Wikipedia — Computer-aided design",
+      "url": "https://en.wikipedia.org/wiki/Computer-aided_design"
+    }
+  },
+  "sem1_egd_2025_11_q8_s1": {
+    "text": "Isometric view of an object is given. Draw the front view looking in the direction X, right-side view looking in the direction Y and top view of the object by first angle projection method.",
+    "body": "**Missing Isometric Figure Note:** The isometric object figure for `sem1_egd_2025_11_q8_s1` is missing from the digitized dataset.\n**First-Angle Layout:** Front view (looking along X) above XY; Top view directly below Front View; **Right-Side View (looking along Y) placed to the LEFT of the Front View**.",
+    "citation": {
+      "label": "Wikipedia — Orthographic projection",
+      "url": "https://en.wikipedia.org/wiki/Orthographic_projection"
+    }
+  },
+  "sem1_egd_2025_11_q9_s1": {
+    "text": "The following figure shows two orthographic views of an object [refer to paper image]. Draw the isometric projection of the object.",
+    "body": "**Missing Orthographic Figure Note:** The two orthographic views referenced by `sem1_egd_2025_11_q9_s1` are missing from the digitized dataset.\n**Isometric Projection Method:** Draw isometric axes at $30^\\circ$ left, $30^\\circ$ right, and vertical ($90^\\circ$); scale true lengths by **$\\mathbf{0.816}$** (or construct an isometric scale using $45^\\circ$ true line vs. $30^\\circ$ isometric line) and transfer bounding box dimensions.",
+    "citation": {
+      "label": "Wikipedia — Isometric projection",
+      "url": "https://en.wikipedia.org/wiki/Isometric_projection"
+    }
+  },
+  "sem1_egd_2024_33_q3_s1": {
+    "text": "A line AB 65 mm long has its end A 25 mm above HP and 15 mm in front of VP. The line is inclined at \\( 35^{\\circ} \\) to the HP and \\( 55^{\\circ} \\) to the VP. Draw its projections.",
+    "body": "**Projection of Line $AB$ (TL $= 65\\text{ mm}$, $\\theta = 35^\\circ$, $\\phi = 55^\\circ$):**\nNote **$\\theta + \\phi = 35^\\circ + 55^\\circ = 90^\\circ$** — the line lies entirely in a **profile plane** (projectors `a'b'` and `ab` are both vertical lines along the same projector!).\n- Elevation length: $a'b' = 65\\cos 55^\\circ = 37.28\\text{ mm}$ ($\\Delta z = 65\\sin 35^\\circ = 37.28\\text{ mm}$ above `a'`).\n- Plan length: $ab = 65\\cos 35^\\circ = 53.24\\text{ mm}$ ($\\Delta y = 65\\sin 55^\\circ = 53.24\\text{ mm}$ in front of `a`).\n- Start `a'` at $25\\text{ mm}$ above XY and `a` at $15\\text{ mm}$ below XY.",
+    "citation": {
+      "label": "Wikipedia — Descriptive geometry",
+      "url": "https://en.wikipedia.org/wiki/Descriptive_geometry"
+    }
+  },
+  "sem1_egd_2024_33_q4_s1": {
+    "text": "A regular pentagon of 25mm side has one side on the ground. Its plane is inclined to the HP and perpendicular to the VP. Draw its projection and show its traces.",
+    "body": "**Regular Pentagon Plane (25 mm side, one side on HP/ground, inclined to HP, $\\perp$ to VP):**\n1. Draw true pentagon in top view with one edge `ab` perpendicular to XY (on the left).\n2. Project front view as a line segment on XY; tilt it at the required inclination angle $\\theta$ to HP about point `a'b'`.\n3. Project down to get the foreshortened top view. The tilted front-view line extended to XY gives the **Vertical Trace (VT)**; the line through `ab` perpendicular to XY is the **Horizontal Trace (HT)**.",
+    "citation": {
+      "label": "Wikipedia — Descriptive geometry",
+      "url": "https://en.wikipedia.org/wiki/Descriptive_geometry"
+    }
+  },
+  "sem1_egd_2024_33_q5_s1": {
+    "text": "A square Pyramid base side of 40 mm and axis length of 60 mm is kept on the V.P. on an edge of its base such that its axis makes an angle of \\( 30^{\\circ} \\) to V.P. and parallel to the H.P. Draw the projection of the pyramid.",
+    "body": "**Square Pyramid on VP (base side 40 mm, axis 60 mm, axis $30^\\circ$ to VP and $\\parallel$ to HP):**\n1. Begin with base resting on VP: draw true $40\\text{ mm}$ square in **front view** (with one edge vertical/horizontal as desired), project triangle **top view** pointing downward from XY (height $60\\text{ mm}$).\n2. Tilt the top view so the axis makes **$30^\\circ$ with XY** while keeping one base edge on XY.\n3. Project upward from the tilted top view and horizontally from the Stage-1 front view to obtain the final front view.",
+    "citation": {
+      "label": "Wikipedia — Descriptive geometry",
+      "url": "https://en.wikipedia.org/wiki/Descriptive_geometry"
+    }
+  },
+  "sem1_egd_2024_33_q6_s1": {
+    "text": "A hexagonal prism of 30 mm sides and axis 60 mm long is resting on HP on one of its rectangular faces, with its axis perpendicular to VP. It is cut by a plane inclined at \\( 45^{\\circ} \\) to HP and perpendicular to VP, and is 12 mm away from the axis. Draw its front view, sectional top view, and true shape of the section.",
+    "body": "**Sectioned Hexagonal Prism (side 30 mm, axis 60 mm, resting on rectangular face on HP, axis $\\perp$ VP):**\n1. Draw true hexagon in **front view** resting on a flat bottom edge on XY; project rectangular **top view** ($60\\text{ mm}$ deep).\n2. Draw the cutting-plane line (VT) at **$45^\\circ$ to XY**, passing **$12\\text{ mm}$ away from the center axis**.\n3. Project cut edge intersections downward onto corresponding prism edges in the top view and hatch at $45^\\circ$.\n4. Project perpendicular to the $45^\\circ$ VT line to construct the **true shape of section**.",
+    "citation": {
+      "label": "Wikipedia — Cross section (geometry)",
+      "url": "https://en.wikipedia.org/wiki/Cross_section_(geometry)"
+    }
+  },
+  "sem1_egd_2024_33_q7_s1": {
+    "text": "A cone of base of diameter 60 mm and height 70 mm is resting on its base on HP. It is cut by a plane perpendicular to both the HP and VP at a distance 15 mm to the left of the axis. Draw the development of the lateral surface of the right remaining portion.",
+    "body": "**Development of Cut Cone ($d = 60\\text{ mm} \\implies r = 30\\text{ mm}$, $h = 70\\text{ mm}$):**\n- **Slant height:** $l = \\sqrt{r^2 + h^2} = \\sqrt{30^2 + 70^2} = \\mathbf{76.16\\text{ mm}}$.\n- **Sector angle:** $\\theta = \\dfrac{r}{l} \\times 360^\\circ = \\dfrac{30}{76.16} \\times 360^\\circ = \\mathbf{141.81^\\circ}$.\n- Draw the sector of radius $76.16\\text{ mm}$ spanning $141.81^\\circ$ divided into 12 equal generators. Draw the vertical cutting plane $15\\text{ mm}$ left of the axis, transfer true cut-generator lengths from the front view onto the sector rays, and join smoothly to outline the remaining right portion.",
+    "citation": {
+      "label": "Wikipedia — Cross section (geometry)",
+      "url": "https://en.wikipedia.org/wiki/Cross_section_(geometry)"
+    }
+  },
+  "sem1_egd_2024_33_q8_s1": {
+    "text": "An isometric view of an object is given. Draw the front, top, and right-side views of this object by the first-angle projection method.",
+    "body": "**Missing Isometric Figure Note:** The isometric object figure for `sem1_egd_2024_33_q8_s1` is missing from the digitized dataset.\n**First-Angle Convention:** Front view above XY; Top view directly below Front View; Right-Side View placed to the **LEFT** of the Front View.",
+    "citation": {
+      "label": "Wikipedia — Orthographic projection",
+      "url": "https://en.wikipedia.org/wiki/Orthographic_projection"
+    }
+  },
+  "sem1_egd_2024_33_q9_s1": {
+    "text": "Draw the isometric projection of a pentagonal prism of 22 mm base edges and axis 50 mm long when it has one of its rectangular faces on HP and axis perpendicular to the VP.",
+    "body": "**Isometric Projection of Pentagonal Prism (edge 22 mm, axis 50 mm, rectangular face on HP, axis $\\perp$ VP):**\n1. Construct the true front-view pentagon (`22 mm` side) enclosed inside a **bounding rectangle**.\n2. Scale dimensions by the isometric factor **$0.816$** (via an isometric scale).\n3. Plot the front bounding box on the $30^\\circ$ left (or right) vertical plane and transfer the 5 pentagon vertices by offset coordinates.\n4. Extrude all 5 vertices along the opposite $30^\\circ$ axis by isometric length $50 \\times 0.816 = \\mathbf{40.8\\text{ mm}}$; darken visible edges and omit/dash hidden ones.",
+    "citation": {
+      "label": "Wikipedia — Isometric projection",
+      "url": "https://en.wikipedia.org/wiki/Isometric_projection"
+    }
+  },
+  "sem1_egd_2024_25_q2_s1": {
+    "text": "Write the following sentence using free hand Vertical Capital letters in lettering B (h=7) usually using single stroke.",
+    "body": "**Missing Sentence Note:** The specific sentence to be lettered in `sem1_egd_2024_25_q2_s1` was not preserved in the digitized dataset.\n**IS 9609 Single-Stroke Vertical Lettering (Type B, $h = 7\\text{ mm}$):** Height $h = 7\\text{ mm}$, stroke thickness $d = h/10 = 0.7\\text{ mm}$, typical letter width $\\approx 4\\text{–}5\\text{ mm}$ (except `I`, `M`, `W`), gap between letters $= 1.4\\text{ mm}$, word space $= 4.2\\text{ mm}$.",
+    "citation": {
+      "label": "Wikipedia — Engineering drawing",
+      "url": "https://en.wikipedia.org/wiki/Engineering_drawing"
+    }
+  },
+  "sem1_egd_2024_25_q2_s2": {
+    "text": "Using the provided AutoCAD commands below, create the final drawing on your sheet.",
+    "body": "**Missing Command List Note:** The provided AutoCAD command list for `sem1_egd_2024_25_q2_s2` is missing from the digitized dataset. Execute each coordinate/entity sequentially using absolute `(x,y)` or relative `(@dx,dy)` / polar `(@L<angle)` input.",
+    "citation": {
+      "label": "Wikipedia — AutoCAD",
+      "url": "https://en.wikipedia.org/wiki/AutoCAD"
+    }
+  },
+  "sem1_egd_2024_25_q3_s1": {
+    "text": "Construct a hypocycloid, rolling circle 50 mm diameter and directing circle 175 mm diameter. Draw a tangent and a normal to it at a point 50 mm from the centre of the directing circle.",
+    "body": "**Hypocycloid ($d = 50\\text{ mm}$, $D = 175\\text{ mm}$):**\n- **Central angle:** $\\theta = \\dfrac{50}{175} \\times 360^\\circ = \\mathbf{102.86^\\circ}$.\n- Trace rolling-circle center arc at radius $R - r = 87.5 - 25 = 62.5\\text{ mm}$ over $102.86^\\circ$, divide into 12 parts, and mark intersections with arcs of radius $25\\text{ mm}$.\n- **Normal/Tangent at $P$ ($50\\text{ mm}$ from directing center):** Draw arc from $O$ of radius $50\\text{ mm}$ cutting the curve at $P$. From $P$ strike radius $25\\text{ mm}$ cutting the center locus at $C_p$; line $O C_p$ extended hits the directing circle at $N_p$. **$P N_p$ is the normal**; perpendicular to $P N_p$ at $P$ is the **tangent**.",
+    "citation": {
+      "label": "Wikipedia — Cycloid",
+      "url": "https://en.wikipedia.org/wiki/Cycloid"
+    }
+  },
+  "sem1_egd_2024_25_q4_s1": {
+    "text": "Figure 1 shows two touching circles placed in the corner made by two lines which are perpendicular to one another. Draw the view shown and state the diameter of the smaller circle. Your construction must show clearly the method of obtaining the centre of the smaller circle.",
+    "body": "**Missing Figure 1 Note:** The radius of the larger circle touching both perpendicular lines is not preserved in the digitized dataset.\n**Standard Corner-Tangent Formula:** If the larger circle of radius $R$ touches both perpendicular axes, its center is $(R, R)$ and a smaller circle of radius $r$ tucked into the corner satisfies $(R + r)^2 = 2(R - r)^2 \\implies \\mathbf{r = R(3 - 2\\sqrt{2}) \\approx 0.1716 R}$ (diameter $d = 2r \\approx 0.343 R$).",
+    "citation": {
+      "label": "Wikipedia — Engineering drawing",
+      "url": "https://en.wikipedia.org/wiki/Engineering_drawing"
+    }
+  },
+  "sem1_egd_2024_25_q4_s2": {
+    "text": "Construct a regular heptagon within a circle, radius 60 mm. The corners of the heptagon must lie on the circumference of the circle.",
+    "body": "**Regular Heptagon Inscribed in Circle ($R = 60\\text{ mm}$):**\n- **Exact side length:** $s = 2R\\sin\\!\\left(\\dfrac{180^\\circ}{7}\\right) = 120\\sin(25.714^\\circ) = \\mathbf{52.07\\text{ mm}}$ (central angle $= 51.43^\\circ$ per side).\n- **Construction:** Draw circle $R = 60\\text{ mm}$ with diameter $AB$; divide $AB$ into **7 equal parts**. Using $AB$ as radius, strike arcs from $A$ and $B$ meeting at $P$. Draw line from $P$ through division `2` to hit the circle at $C$. Chord **$AC$** is the heptagon side; step it 7 times around the circle.",
+    "citation": {
+      "label": "Wikipedia — Engineering drawing",
+      "url": "https://en.wikipedia.org/wiki/Engineering_drawing"
+    }
+  },
+  "sem1_egd_2024_25_q5_s1": {
+    "text": "Draw the development of the lateral surface for the hexagonal pyramid as shown in Fig. 2.",
+    "body": "**Missing Figure 2 Note:** The base edge length and axis height of the hexagonal pyramid in Fig. 2 are missing from the digitized dataset.\n**Lateral Development Method:** Find true slant length $L$ of one outer edge from the front view, strike an arc of radius $L$ from apex $O$, step off **6 equal chords** equal to base edge $s$ along the arc, and join all corners back to $O$ and consecutively.",
+    "citation": {
+      "label": "Wikipedia — Cross section (geometry)",
+      "url": "https://en.wikipedia.org/wiki/Cross_section_(geometry)"
+    }
+  },
+  "sem1_egd_2024_25_q6_s1": {
+    "text": "Figure 3 shows the projected elevation of a line AB which has a true length of 100 mm. End B of the line is 12 mm in front of the VP; end A is also in front of the VP. Draw the plan a, b and elevation of this line and determine and indicate its VT and HT. Measure, state and indicate the angle of inclination of the line to the HP.",
+    "body": "**Missing Figure 3 Note:** The elevation angle/height of line $AB$ from Fig. 3 is missing from the digitized dataset.\n**Method:** Project `a'b'` horizontally and find the plan length $ab = \\sqrt{\\text{TL}^2 - (\\Delta z)^2}$. Extend elevation `a'b'` to meet XY at `h'`, drop perpendicular to plan `ab` extended to locate **HT**. Extend plan `ab` to meet XY at `v`, erect perpendicular to elevation `a'b'` extended to locate **VT**.",
+    "citation": {
+      "label": "Wikipedia — Descriptive geometry",
+      "url": "https://en.wikipedia.org/wiki/Descriptive_geometry"
+    }
+  },
+  "sem1_egd_2024_25_q7_s1": {
+    "text": "A hollow square prism, base 50 mm side (outside), length 75 mm and thickness 9 mm is lying on the H.P. on one of its rectangular faces, with the axis inclined at 30° to the V.P. A section plane, parallel to the V.P. cuts the prism, intersecting the axis at a point 25 mm from one of its ends. Draw the top view and sectional front view of the prism.",
+    "body": "**Sectioned Hollow Square Prism (outer 50 mm, wall 9 mm $\\implies$ inner 32 mm, length 75 mm, axis $30^\\circ$ to VP):**\n1. Draw true hollow square (outer $50\\text{ mm}$, inner $32\\text{ mm}$) resting flat on HP, project $75\\text{ mm}$ rectangle top view.\n2. Tilt top view so axis makes **$30^\\circ$ with XY**.\n3. Draw the horizontal cutting-plane line parallel to XY passing through the axis **$25\\text{ mm}$ from one end**.\n4. Project both **outer and inner wall intersections** upward to the front view and hatch only the **solid wall material** (leave the hollow core blank).",
+    "citation": {
+      "label": "Wikipedia — Cross section (geometry)",
+      "url": "https://en.wikipedia.org/wiki/Cross_section_(geometry)"
+    }
+  },
+  "sem1_egd_2024_25_q8_s1": {
+    "text": "Construct an isometric scale and use it to make a true isometric view of the casting shown in Fig. 4. Corner X is to be the lowest corner of your drawing.",
+    "body": "**Missing Figure 4 Note:** The casting dimensions from Fig. 4 are missing from the digitized dataset.\n**Isometric Scale Construction:** Draw a horizontal line, then a **$30^\\circ$ line (isometric length)** and a **$45^\\circ$ line (true length)** from the same origin. Mark true dimensions on the $45^\\circ$ line and drop verticals down to the $30^\\circ$ line to read isometric lengths ($0.816 \\times$ true length). Start drawing from corner **X** as the lowest vertex.",
+    "citation": {
+      "label": "Wikipedia — Isometric projection",
+      "url": "https://en.wikipedia.org/wiki/Isometric_projection"
+    }
+  },
+  "sem1_egd_2024_25_q9_s1": {
+    "text": "Construct a diagonal scale of \\( R.F. = 1/4000 \\) to show meters and long enough to measure up to 500 meters. Show the length of 394 metres on it.",
+    "body": "**Diagonal Scale ($\text{RF} = 1/4000$, max 500 m, read 394 m):**\n- **Length of Scale (LOS):** $\\text{RF} \\times 500\\text{ m} = \\dfrac{500 \\times 100\\text{ cm}}{4000} = \\mathbf{12.5\\text{ cm (125 mm)}}$.\n- **Construction:**\n  1. Divide `125 mm` into **5 main divisions** (each = **100 m**); label `0` after the first.\n  2. Divide the leftmost division into **10 sub-divisions** (each = **10 m**).\n  3. Divide the vertical height into **10 diagonal levels** (each = **1 m**).\n- **Marking `394 m`:** **3 main divisions** right of `0` (300 m) + **9 sub-divisions** left of `0` (90 m) + **4 diagonal steps** up (4 m) $= \\mathbf{98.5\\text{ mm}}$.",
+    "citation": {
+      "label": "Wikipedia — Scale (ratio)",
+      "url": "https://en.wikipedia.org/wiki/Scale_(ratio)"
+    }
   }
 }
