@@ -11,19 +11,25 @@ Run `npm test` (or `node scripts/audit_answers.mjs`) to reproduce:
 | Examination papers | 508 | 508 | 0 |
 | Subjects | 125 | 125 | 0 |
 | Total subquestions | 12,738 | 12,738 | 0 |
-| Total `src/data/solutions.json` entries | **6,437** | 6,348 | +89 |
+| Total `src/data/solutions.json` entries | **6,534** | 6,437 | +97 |
 | Referenced MCQ answers | **3,731** | 3,731 | 0 |
-| Referenced written answers | **2,499** | 2,410 | +89 |
+| Referenced written answers | **2,596** | 2,499 | +97 |
 | Referenced but ungraded MCQs | **207** | 207 | 0 |
 | Unverified study notes | **0** | 0 | 0 |
 | Missing question statements | 110 | 110 | 0 |
-| Missing solutions | **6,191** | 6,280 | -89 |
+| Missing solutions | **6,094** | 6,191 | -97 |
 
 Note: Solutions are academically referenced study solutions, not official BEU answer keys.
 
 ## Completed Batches
 
-### Written Batches 130–131 (current) — 89 Design & Analysis of Algorithms (`sem2_daa`, 2018–2026) Solutions (100% of `sem2_daa`!)
+### Written Batches 132–134 (current) — 97 Object-Oriented Programming / C++ (`sem2_cpp`, 2013–2024) Solutions (100% of `sem2_cpp`!)
+- **Batch 132** (+30): **`sem2_cpp_2024_100313`** (16/16) & **`sem2_cpp_2022_55`** (14/14). OOP vs procedural, loop comparisons & Fibonacci, overloaded `area()`, `std::string` operations, `struct` vs `class`, constructors/destructors (`Account`), operator overloading (`Complex` `+`/`-`, unary `-`), function template `maximum()`, virtual base class (diamond problem), single/multiple inheritance, abstract class & pure virtual functions (`BEU Patna`), `void*`, pointer-to-member-function, array/pointer arithmetic, exception handling & stack unwinding, downcasting safety, access modifiers, friend functions, dangling pointers, and base-member hiding.
+- **Batch 133** (+26): **`sem2_cpp_2020_56`** (26/26). File input (`ifstream::open`), derived classes, access protection, abstract class vs interface, `catch`, multiple outputs via reference, mutators, default constructor, multiple inheritance, compile-time vs run-time polymorphism, name reversal, 4-function calculator, duplicate-filtering array, file character count, dynamic binding, `Circle` & `BankAccount` (10 customers), dynamic init, overloaded `==`, `protected` vs `private`, hierarchical inheritance, `maxOfThree` template, class templates + inheritance, and exception restrictions (`throw(...)` vs `noexcept`).
+- **Batch 134** (+41): **`sem2_cpp_2020_57`** (26/26) & **`sem2_cpp_2013_58`** (15/15). `void*` vs typed pointers, operator precedence, avoiding `goto`, `::` scope resolution, multilevel inheritance, currency converter, CLI factorial, `zeroSmaller`, word replacement, `new/delete` vs `malloc/free`, series `∑(1/k)^k ≈ 1.29128583`, validated `Rectangle`, base ctor initializer list, why `operator=` cannot be friend, `minVal` template, C-string vs `std::string`, char frequency, STL & `std::count`, sync vs async exceptions, multiple `catch`, streams (`put`/`get`/`width`/`getline`/`fill`), array of pointers sum, `this` pointer, virtual functions, friend function, and type conversions.
+- **MILESTONE:** **100% completion of `sem2_cpp`** (`0` remaining across all 5 papers) — **6th core Year-2 subject done (`sem2_cn`, `sem2_de`, `sem2_discrete`, `sem2_coa`, `sem2_daa`, `sem2_cpp`)!** **6,534 total solutions (2,596 written answers)!**
+
+### Written Batches 130–131 (`e8733de`) — 89 Design & Analysis of Algorithms (`sem2_daa`, 2018–2026) Solutions (100% of `sem2_daa`!)
 - **Batch 130** (+36): **`sem2_daa_2026_105403`** (18/18) & **`sem2_daa_2025_105402`** (18/18). Recursion tree (`Θ(n log n)`), asymptotic notations, Merge vs Quick Sort, bottom-up max-heap (`[33,28,25,15,7,12,18]`), fractional knapsack (`240` & `260`), job sequencing (`[J3,J1,J5], 142`), LCS (`ABCBDAB, BDCABA` → `4`), bin-packing, BFS/DFS, Bellman–Ford (`S:0,A:4,B:2,C:5` & matrix from 3: `6,7,0,5,3`), Matrix Chain (`2,173, ((F1(F2(F3F4)))F5)`), 5-city Held–Karp TSP (`85, 1→2→4→5→3→1`), Master theorem (`Θ(n^{log_2 3})`), Kruskal, Dijkstra, DP Fibonacci, P/NP/NPC/Cook–Levin, and Huffman/heuristics.
 - **Batch 131** (+53): **`sem2_daa_2023_59`** (16/16), **`sem2_daa_2022_60`** (9/9), **`sem2_daa_2020_61`** (7/7), **`sem2_daa_2019_62`** (10/10), **`sem2_daa_2018_63`** (11/11). Huffman tree (`WPL = 778 bits`, avg `3.05`), `T(n)=2T(√n)+log n = Θ(log n log log n)`, MCM (`2,200` & `2,060`), job seq (`23`), KMP, N-Queens, Max-Flow Min-Cut, `T(n)=√n T(√n)+n = Θ(n log log n)`, activity selection proof, Strassen (`Θ(n^{log_2 7})`), Order-Statistic BST (17th smallest `38`, rank of `28` = `14`), shifted Counting Sort, DAG shortest path `O(V+E)`, and Held–Karp vs Greedy TSP. Missing graph figures flagged honestly.
 - **MILESTONE:** **100% completion of `sem2_daa`** (`0` remaining across all 7 papers) — **5th core Year-2 subject done (`sem2_cn`, `sem2_de`, `sem2_discrete`, `sem2_coa`, `sem2_daa`)!** **6,437 total solutions (2,499 written answers)!**

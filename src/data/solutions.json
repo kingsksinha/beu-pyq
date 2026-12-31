@@ -78808,5 +78808,781 @@
       "label": "Wikipedia · Dynamic programming",
       "url": "https://en.wikipedia.org/wiki/Dynamic_programming"
     }
+  },
+  "sem2_cpp_2024_100313_q2_s1": {
+    "text": "Explain the features of Object-Oriented Programming (OOP). How does OOP differ from the procedural programming paradigm? Also, list the advantages of using OOP in C++.",
+    "body": "**Features of Object-Oriented Programming (OOP):**\n- **Encapsulation:** Bundles data and the member functions operating on it into a single class; hides internal state via `private`/`protected` access.\n- **Abstraction:** Exposes only essential interfaces while hiding implementation details (e.g., abstract classes / pure virtual functions).\n- **Inheritance:** Enables a derived class to reuse and extend attributes and behavior of a base class.\n- **Polymorphism:** Allows one interface to represent multiple forms — compile-time (function/operator overloading) and run-time (virtual functions).\n- **Modularity & Message Passing:** Objects communicate by invoking each other's member functions.\n\n**OOP vs. Procedural Programming:**\n| Aspect | Procedural (e.g., C) | Object-Oriented (e.g., C++) |\n|---|---|---|\n| Focus | Functions / step-by-step procedures | Objects combining data & behavior |\n| Data security | Global/shared data easily modified | Data hidden via access specifiers |\n| Design approach | Top-down decomposition | Bottom-up modeling |\n| Reusability | Function libraries only | Inheritance, composition, templates |\n| Extensibility | Harder to modify large systems | Easier via polymorphism |\n\n**Advantages of OOP in C++:** Code reusability, easier maintenance and debugging, stronger data security, modular architecture, real-world modeling, and support for generic programming alongside OOP.",
+    "citation": {
+      "label": "Wikipedia · Object-oriented programming",
+      "url": "https://en.wikipedia.org/wiki/Object-oriented_programming"
+    }
+  },
+  "sem2_cpp_2024_100313_q2_s2": {
+    "text": "Differentiate between while, do-while, and for loops in C++. Write a program to print the Fibonacci series using any loop. Hint: Fibonacci series: 0, 1, 1, 2, 3, 5, 8, 13, 21….",
+    "body": "**Comparison of `while`, `do-while`, and `for` loops:**\n| Feature | `while` | `do-while` | `for` |\n|---|---|---|---|\n| Entry/Exit controlled | Entry-controlled | Exit-controlled | Entry-controlled |\n| Minimum iterations | 0 | 1 | 0 |\n| Syntax focus | Condition only | Condition at end (`;`) | Init; condition; update |\n| Best suited for | Unknown count | Menu / at-least-once logic | Known count / index traversal |\n\n**C++ Program — Fibonacci Series using `for` loop:**\n```cpp\n#include <iostream>\nusing namespace std;\n\nint main() {\n    int n;\n    cout << \"Enter number of terms: \";\n    cin >> n;\n    long long a = 0, b = 1;\n    for (int i = 0; i < n; ++i) {\n        cout << a << (i + 1 < n ? \" \" : \"\\n\");\n        long long next = a + b;\n        a = b;\n        b = next;\n    }\n    return 0;\n}\n```\n**Sample Output** (`n = 9`): `0 1 1 2 3 5 8 13 21`",
+    "citation": {
+      "label": "Wikipedia · Control flow",
+      "url": "https://en.wikipedia.org/wiki/Control_flow"
+    }
+  },
+  "sem2_cpp_2024_100313_q3_s1": {
+    "text": "Write a C++ program using function overloading to calculate the area of a square, rectangle, and circle using three overloaded area() functions. Demonstrate all three in main() and explain how function overloading works.",
+    "body": "**Function Overloading:** Defining multiple functions with the **same name** in the same scope, distinguished by the **number, types, or order of parameters** (return type alone cannot overload). The compiler resolves the call at compile time (**static binding / name mangling**).\n\n```cpp\n#include <iostream>\nusing namespace std;\n\n// Square: one double parameter\ndouble area(double side) {\n    return side * side;\n}\n\n// Rectangle: two double parameters\ndouble area(double length, double width) {\n    return length * width;\n}\n\n// Circle: int radius with tag char (distinguishes signature from square)\ndouble area(double radius, char shape) {\n    const double PI = 3.14159265358979;\n    return (shape == 'c' || shape == 'C') ? PI * radius * radius : 0.0;\n}\n\nint main() {\n    cout << \"Square (5): \" << area(5.0) << endl;\n    cout << \"Rectangle (4x6): \" << area(4.0, 6.0) << endl;\n    cout << \"Circle (r=3): \" << area(3.0, 'c') << endl;\n    return 0;\n}\n```\n**Sample Output:**\n`Square (5): 25`\n`Rectangle (4x6): 24`\n`Circle (r=3): 28.2743`\n\n*Note:* Using a distinct parameter list (e.g., `double radius, char`) avoids ambiguity with the square overload `area(double side)`.",
+    "citation": {
+      "label": "cppreference · Overload resolution",
+      "url": "https://en.cppreference.com/w/cpp/language/overload_resolution"
+    }
+  },
+  "sem2_cpp_2024_100313_q3_s2": {
+    "text": "Write a C++ program using the string class to input two strings, concatenate them, compare them, and find the length of the resulting string.",
+    "body": "```cpp\n#include <iostream>\n#include <string>\nusing namespace std;\n\nint main() {\n    string s1, s2;\n    cout << \"Enter first string: \";\n    getline(cin, s1);\n    cout << \"Enter second string: \";\n    getline(cin, s2);\n\n    string combined = s1 + s2;\n    cout << \"Concatenated: \" << combined << endl;\n    cout << \"Length: \" << combined.length() << endl;\n\n    if (s1 == s2)\n        cout << \"Strings are equal.\" << endl;\n    else if (s1 < s2)\n        cout << \"First string is lexicographically smaller.\" << endl;\n    else\n        cout << \"First string is lexicographically greater.\" << endl;\n\n    return 0;\n}\n```\n**Sample Run** (`s1 = \"BEU\"`, `s2 = \"Patna\"`):\n`Concatenated: BEUPatna`\n`Length: 8`\n`First string is lexicographically smaller.`",
+    "citation": {
+      "label": "cppreference · std::basic_string",
+      "url": "https://en.cppreference.com/w/cpp/string/basic_string"
+    }
+  },
+  "sem2_cpp_2024_100313_q4_s1": {
+    "text": "Differentiate between a struct and a class in C++. Explain with examples how data hiding and default access specifiers differ between the two.",
+    "body": "In C++, `struct` and `class` are nearly identical except for **default access** and **default inheritance** specifiers:\n\n| Feature | `struct` | `class` |\n|---|---|---|\n| Default member access | `public` | `private` |\n| Default inheritance | `public` | `private` |\n| Conventional use | Plain data aggregates (PODs) | Encapsulated OOP types with invariants |\n| Can have methods/ctors? | Yes | Yes |\n\n**Example showing data hiding:**\n```cpp\nstruct Point {\n    int x, y; // public by default\n};\n\nclass BankAccount {\n    double balance; // private by default (data hiding)\npublic:\n    BankAccount(double b) : balance(b >= 0 ? b : 0) {}\n    double getBalance() const { return balance; }\n};\n\nint main() {\n    Point p; p.x = 10;              // Allowed: public\n    BankAccount a(500);\n    // a.balance = -100;            // Compile error: private!\n    double b = a.getBalance();      // Controlled read access\n    (void)b;\n}\n```",
+    "citation": {
+      "label": "cppreference · Classes",
+      "url": "https://en.cppreference.com/w/cpp/language/classes"
+    }
+  },
+  "sem2_cpp_2024_100313_q4_s2": {
+    "text": "Write a C++ program to define a class Account with data members like accountNumber, holderName, and balance. Include a default constructor to initialize default values, a parameterized constructor to assign specific values, and a destructor to display a message when the object is destroyed. In the main() function, create objects using both constructors. Also, briefly explain the role of constructors and destructors in C++.",
+    "body": "**Role of Constructors & Destructors:**\n- **Constructor:** Special member function with the same name as the class and no return type; invoked **automatically** when an object is created to initialize data members and establish invariants.\n- **Destructor:** Prefixed with `~`, takes no arguments, cannot be overloaded; invoked **automatically** when an object goes out of scope or is deleted to release resources.\n\n```cpp\n#include <iostream>\n#include <string>\nusing namespace std;\n\nclass Account {\n    int accountNumber;\n    string holderName;\n    double balance;\npublic:\n    // Default constructor\n    Account() : accountNumber(0), holderName(\"Unknown\"), balance(0.0) {\n        cout << \"Default constructor called.\\n\";\n    }\n    // Parameterized constructor\n    Account(int num, const string& name, double bal)\n        : accountNumber(num), holderName(name), balance(bal) {\n        cout << \"Parameterized constructor called for \" << holderName << \".\\n\";\n    }\n    void display() const {\n        cout << \"Acc#\" << accountNumber << \" | \" << holderName\n             << \" | Balance: \" << balance << \"\\n\";\n    }\n    ~Account() {\n        cout << \"Destructor called for Acc#\" << accountNumber << \".\\n\";\n    }\n};\n\nint main() {\n    Account a1;\n    Account a2(101, \"Ananya\", 5000.0);\n    a1.display();\n    a2.display();\n    return 0;\n}\n```\n**Sample Output:**\n`Default constructor called.`\n`Parameterized constructor called for Ananya.`\n`Acc#0 | Unknown | Balance: 0`\n`Acc#101 | Ananya | Balance: 5000`\n`Destructor called for Acc#101.`\n`Destructor called for Acc#0.`",
+    "citation": {
+      "label": "Wikipedia · Constructor (OOP)",
+      "url": "https://en.wikipedia.org/wiki/Constructor_(object-oriented_programming)"
+    }
+  },
+  "sem2_cpp_2024_100313_q5_s1": {
+    "text": "Write a program to overload the + operator to add two complex numbers using a class Complex. Also, discuss the rules and limitations of operator overloading.",
+    "body": "```cpp\n#include <iostream>\nusing namespace std;\n\nclass Complex {\n    double real, imag;\npublic:\n    Complex(double r = 0, double i = 0) : real(r), imag(i) {}\n    Complex operator+(const Complex& rhs) const {\n        return Complex(real + rhs.real, imag + rhs.imag);\n    }\n    void display() const {\n        cout << real << \" + \" << imag << \"i\\n\";\n    }\n};\n\nint main() {\n    Complex c1(3.5, 2.0), c2(1.5, 4.0);\n    Complex c3 = c1 + c2;\n    c3.display();\n    return 0;\n}\n```\n**Output:** `5 + 6i`\n\n**Rules and Limitations of Operator Overloading:**\n1. Only **existing** C++ operators can be overloaded; new symbols cannot be invented.\n2. **Precedence, associativity, and arity** cannot be changed.\n3. At least one operand must be a user-defined type (class/enum).\n4. **Cannot overload:** `.`, `.*`, `::`, `?:`, and `sizeof` (and `typeid`, `alignof`).\n5. `=`, `[]`, `()`, and `->` must be overloaded as **non-static member functions**.\n6. Default arguments are not allowed for overloaded operators (except `operator()`).",
+    "citation": {
+      "label": "cppreference · Operator overloading",
+      "url": "https://en.cppreference.com/w/cpp/language/operators"
+    }
+  },
+  "sem2_cpp_2024_100313_q5_s2": {
+    "text": "What is a function template in C++? Write a template function maximum() that returns the larger of two values. Demonstrate its use with integers, floats, and characters.",
+    "body": "**Function Template:** A blueprint for generating type-independent functions. The compiler instantiates a concrete function for each data type used (**compile-time generic programming**).\n\n```cpp\n#include <iostream>\nusing namespace std;\n\ntemplate <typename T>\nT maximum(T a, T b) {\n    return (a > b) ? a : b;\n}\n\nint main() {\n    cout << \"int: \" << maximum(12, 25) << \"\\n\";\n    cout << \"float: \" << maximum(3.14f, 2.71f) << \"\\n\";\n    cout << \"char: \" << maximum('A', 'Z') << \"\\n\";\n    return 0;\n}\n```\n**Output:**\n`int: 25`\n`float: 3.14`\n`char: Z`",
+    "citation": {
+      "label": "cppreference · Function template",
+      "url": "https://en.cppreference.com/w/cpp/language/function_template"
+    }
+  },
+  "sem2_cpp_2024_100313_q6_s1": {
+    "text": "What is a virtual base class in C++? Explain its role in resolving the diamond problem with an example involving classes A, B, C, and D, where D inherits from both B and C, and B and C inherit from A.",
+    "body": "**Diamond Problem:** When `B` and `C` both inherit from `A`, and `D` inherits from both `B` and `C`, a `D` object normally contains **two separate subobjects of `A`**, causing ambiguous access to `A`'s members (`d.x` is ambiguous).\n\n**Solution — Virtual Base Class:** Inheriting `A` with the `virtual` keyword ensures `D` shares a **single common instance** of `A`.\n\n```cpp\n#include <iostream>\nusing namespace std;\n\nclass A {\npublic:\n    int value = 42;\n};\n\nclass B : virtual public A {};\nclass C : virtual public A {};\n\nclass D : public B, public C {};\n\nint main() {\n    D obj;\n    cout << obj.value << \"\\n\"; // Unambiguous: single A subobject\n    return 0;\n}\n```\n**Output:** `42`\n*Note:* In virtual inheritance, the **most derived class** (`D`) is responsible for initializing the virtual base class `A`.",
+    "citation": {
+      "label": "Wikipedia · Virtual inheritance",
+      "url": "https://en.wikipedia.org/wiki/Virtual_inheritance"
+    }
+  },
+  "sem2_cpp_2024_100313_q6_s2": {
+    "text": "Explain single and multiple inheritance in C++ with suitable examples. Write a program to demonstrate both types of inheritance. Also, discuss how ambiguity is handled in multiple inheritance.",
+    "body": "**Single Inheritance:** A derived class inherits from exactly **one** base class (`B : public A`).\n**Multiple Inheritance:** A derived class inherits from **two or more** base classes (`D : public B, public C`).\n\n```cpp\n#include <iostream>\nusing namespace std;\n\nclass Base1 {\npublic:\n    void show() { cout << \"Base1::show\\n\"; }\n};\n\nclass SingleDerived : public Base1 {\npublic:\n    void extra() { cout << \"SingleDerived::extra\\n\"; }\n};\n\nclass Base2 {\npublic:\n    void show() { cout << \"Base2::show\\n\"; }\n};\n\nclass MultiDerived : public Base1, public Base2 {};\n\nint main() {\n    SingleDerived s;\n    s.show();\n    s.extra();\n\n    MultiDerived m;\n    // m.show();         // Ambiguous!\n    m.Base1::show();     // Resolved with scope resolution\n    m.Base2::show();\n    return 0;\n}\n```\n**Handling Ambiguity in Multiple Inheritance:**\n1. Use the **scope resolution operator** (`m.Base1::show()`).\n2. Override the ambiguous function in the derived class and forward explicitly.\n3. For the **diamond problem**, use **virtual inheritance** (`virtual public A`).",
+    "citation": {
+      "label": "cppreference · Derived classes",
+      "url": "https://en.cppreference.com/w/cpp/language/derived_class"
+    }
+  },
+  "sem2_cpp_2024_100313_q7_s1": {
+    "text": "Write a C++ program to demonstrate the use of an abstract class with a pure virtual function. Explain how this supports runtime polymorphism.",
+    "body": "**Abstract Class:** A class containing at least one **pure virtual function** (`= 0`). It cannot be instantiated directly and serves as a common interface for derived classes.\n\n```cpp\n#include <iostream>\nusing namespace std;\n\nclass Shape {\npublic:\n    virtual double area() const = 0; // Pure virtual function\n    virtual ~Shape() = default;\n};\n\nclass Circle : public Shape {\n    double r;\npublic:\n    Circle(double radius) : r(radius) {}\n    double area() const override { return 3.14159 * r * r; }\n};\n\nclass Square : public Shape {\n    double s;\npublic:\n    Square(double side) : s(side) {}\n    double area() const override { return s * s; }\n};\n\nint main() {\n    Shape* p1 = new Circle(2.0);\n    Shape* p2 = new Square(3.0);\n    cout << \"Circle area: \" << p1->area() << \"\\n\";\n    cout << \"Square area: \" << p2->area() << \"\\n\";\n    delete p1;\n    delete p2;\n    return 0;\n}\n```\n**How it supports Runtime Polymorphism:** Calling `area()` through a `Shape*` pointer dispatches via the object's **vtable (virtual table)** at runtime to the concrete override (`Circle::area` or `Square::area`).",
+    "citation": {
+      "label": "cppreference · Abstract class",
+      "url": "https://en.cppreference.com/w/cpp/language/abstract_class"
+    }
+  },
+  "sem2_cpp_2024_100313_q7_s2": {
+    "text": "What is a void pointer in C++? Explain its use with an example. Also, demonstrate how a void pointer can be typecast to access different data types.",
+    "body": "**Void Pointer (`void*`):** A generic pointer that can hold the memory address of **any object type** without knowing its type at compile time. Because it has no associated type, it **cannot be dereferenced directly** and cannot participate in pointer arithmetic until explicitly cast back to the original type.\n\n```cpp\n#include <iostream>\nusing namespace std;\n\nint main() {\n    int i = 10;\n    double d = 3.14;\n    char c = 'B';\n\n    void* ptr = &i;\n    cout << \"int: \" << *static_cast<int*>(ptr) << \"\\n\";\n\n    ptr = &d;\n    cout << \"double: \" << *static_cast<double*>(ptr) << \"\\n\";\n\n    ptr = &c;\n    cout << \"char: \" << *static_cast<char*>(ptr) << \"\\n\";\n    return 0;\n}\n```\n**Output:**\n`int: 10`\n`double: 3.14`\n`char: B`",
+    "citation": {
+      "label": "cppreference · Pointer declaration",
+      "url": "https://en.cppreference.com/w/cpp/language/pointer"
+    }
+  },
+  "sem2_cpp_2024_100313_q8_s1": {
+    "text": "Write a C++ program to demonstrate a pointer to a class and a pointer to an object. Create a class Student and use a pointer to access its member functions. Explain the concept of dynamic object access using pointers.",
+    "body": "**Pointer to an Object:** Stores the address of a `Student` instance (`Student* ptr = &s;`), accessing members via `->`.\n**Pointer to a Class Member Function:** Stores a relative member-function pointer (`void (Student::*pmf)() const = &Student::display;`), invoked on an object via `(ptr->*pmf)()`.\n\n```cpp\n#include <iostream>\n#include <string>\nusing namespace std;\n\nclass Student {\n    string name;\n    int roll;\npublic:\n    Student(string n, int r) : name(n), roll(r) {}\n    void display() const {\n        cout << \"Roll \" << roll << \": \" << name << \"\\n\";\n    }\n};\n\nint main() {\n    // Dynamic object via pointer\n    Student* sPtr = new Student(\"Rohan\", 12);\n    sPtr->display();\n\n    // Pointer to member function\n    void (Student::*fnPtr)() const = &Student::display;\n    (sPtr->*fnPtr)();\n\n    delete sPtr;\n    return 0;\n}\n```\n**Dynamic Object Access:** Allocating objects on the heap with `new` returns a pointer, allowing lifetime beyond the current scope and polymorphic dispatch through base-class pointers; always pair with `delete` to prevent memory leaks.",
+    "citation": {
+      "label": "cppreference · Pointer declaration",
+      "url": "https://en.cppreference.com/w/cpp/language/pointer"
+    }
+  },
+  "sem2_cpp_2024_100313_q8_s2": {
+    "text": "Explain how arrays and pointers are related in C++. Write a program to process an array using pointers (e.g., calculate the sum of elements). Discuss pointer arithmetic with arrays.",
+    "body": "**Arrays and Pointers:** In most expressions, an array name decays to a pointer to its **first element** (`arr == &arr[0]`). Subscripting `arr[i]` is equivalent to `*(arr + i)`. However, an array name is **not modifiable** (cannot be incremented) and `sizeof(arr)` returns the total array size, unlike `sizeof(ptr)`.\n\n**Pointer Arithmetic:** Adding `1` to an `int*` advances the address by `sizeof(int)` bytes (not 1 byte), automatically scaling to the element size.\n\n```cpp\n#include <iostream>\nusing namespace std;\n\nint main() {\n    int arr[] = {10, 20, 30, 40, 50};\n    int n = sizeof(arr) / sizeof(arr[0]);\n    int* p = arr;\n    int sum = 0;\n\n    for (int i = 0; i < n; ++i) {\n        sum += *(p + i);\n    }\n    cout << \"Sum = \" << sum << \"\\n\";\n    return 0;\n}\n```\n**Output:** `Sum = 150`",
+    "citation": {
+      "label": "cppreference · Pointer declaration",
+      "url": "https://en.cppreference.com/w/cpp/language/pointer"
+    }
+  },
+  "sem2_cpp_2024_100313_q9_s1": {
+    "text": "What is exception handling in C++? Explain the purpose and working of the try, throw, and catch keywords with proper syntax. Also, briefly explain the concept of stack unwinding in the context of exceptions.",
+    "body": "**Exception Handling:** Separates normal logic from runtime error handling using three keywords:\n- **`try`:** Encloses code that might throw an exception.\n- **`throw`:** Raises an exception object when an error is detected.\n- **`catch`:** Handles a matching exception type thrown from the preceding `try` block.\n\n**Syntax:**\n```cpp\ntry {\n    if (error) throw std::runtime_error(\"Failure\");\n} catch (const std::runtime_error& e) {\n    // Handle error\n}\n```\n\n**Stack Unwinding:** When an exception is thrown and no matching handler exists in the current function, C++ exits active scopes up the call stack one frame at a time until a matching `catch` is found, **automatically calling destructors** for all local automatic objects constructed in those exited scopes (the foundation of RAII).",
+    "citation": {
+      "label": "cppreference · Exceptions",
+      "url": "https://en.cppreference.com/w/cpp/language/exceptions"
+    }
+  },
+  "sem2_cpp_2024_100313_q9_s2": {
+    "text": "Write a program to handle division by zero using exception handling. Also, describe how control is transferred during an exception.",
+    "body": "```cpp\n#include <iostream>\n#include <stdexcept>\nusing namespace std;\n\ndouble divide(double a, double b) {\n    if (b == 0.0)\n        throw runtime_error(\"Division by zero error\");\n    return a / b;\n}\n\nint main() {\n    try {\n        cout << divide(10.0, 2.0) << \"\\n\";\n        cout << divide(10.0, 0.0) << \"\\n\";\n        cout << \"This line is skipped.\\n\";\n    } catch (const runtime_error& e) {\n        cout << \"Caught: \" << e.what() << \"\\n\";\n    }\n    cout << \"Program continues normally.\\n\";\n    return 0;\n}\n```\n**Output:**\n`5`\n`Caught: Division by zero error`\n`Program continues normally.`\n\n**Control Transfer:** Once `throw` executes inside `divide()`, remaining statements in `divide()` and the `try` block are skipped; the stack unwinds to the first matching `catch` handler, executes it, and resumes execution right after the `catch` block.",
+    "citation": {
+      "label": "cppreference · Exceptions",
+      "url": "https://en.cppreference.com/w/cpp/language/exceptions"
+    }
+  },
+  "sem2_cpp_2022_55_q2_s1": {
+    "text": "What are the advantages of using exception handling mechanism in a program? Explain the uses of try, throw and catch keywords using example.",
+    "body": "**Advantages of Exception Handling:**\n1. Separates error-handling code from normal business logic, improving readability.\n2. Propagates errors cleanly across multiple call frames without tedious return-code checks.\n3. Guarantees cleanup of local objects via **stack unwinding** (RAII).\n4. Prevents silent failures and supports grouping/catching related errors via exception hierarchies.\n\n**Uses of `try`, `throw`, and `catch`:**\n- **`try`:** Protects statements that may trigger errors.\n- **`throw`:** Signals an error by sending an exception value/object.\n- **`catch`:** Intercepts and handles matching thrown exceptions.\n\n```cpp\n#include <iostream>\nusing namespace std;\n\nint main() {\n    int age = -5;\n    try {\n        if (age < 0) throw age;\n        cout << \"Valid age: \" << age << \"\\n\";\n    } catch (int badAge) {\n        cout << \"Invalid age caught: \" << badAge << \"\\n\";\n    }\n    return 0;\n}\n```",
+    "citation": {
+      "label": "cppreference · Exceptions",
+      "url": "https://en.cppreference.com/w/cpp/language/exceptions"
+    }
+  },
+  "sem2_cpp_2022_55_q2_s2": {
+    "text": "Write a C++ program to find the sum of the series \\( 1+3+5+......+n \\).",
+    "body": "For the sum of odd integers $1 + 3 + 5 + \\dots + n$ (where $n$ is odd; or all odd terms $\\le n$):\n```cpp\n#include <iostream>\nusing namespace std;\n\nint main() {\n    int n;\n    cout << \"Enter n: \";\n    cin >> n;\n    long long sum = 0;\n    for (int i = 1; i <= n; i += 2) {\n        sum += i;\n    }\n    cout << \"Sum = \" << sum << \"\\n\";\n    return 0;\n}\n```\n**Sample Output** (`n = 9`): `1 + 3 + 5 + 7 + 9 = 25` ($k^2$ where $k = \\frac{n+1}{2} = 5$).",
+    "citation": {
+      "label": "Wikipedia · C++",
+      "url": "https://en.wikipedia.org/wiki/C%2B%2B"
+    }
+  },
+  "sem2_cpp_2022_55_q3_s1": {
+    "text": "What is inheritance? Discuss different types of inheritance with examples.",
+    "body": "**Inheritance:** An OOP mechanism where a **derived class** acquires data members and member functions of a **base class**, enabling code reuse and hierarchical modeling.\n\n**Five Types of Inheritance in C++:**\n1. **Single:** `class B : public A {};` — one base, one derived.\n2. **Multiple:** `class C : public A, public B {};` — one derived from multiple bases.\n3. **Multilevel:** `class A {}; class B : public A {}; class C : public B {};` — chain of derivation.\n4. **Hierarchical:** `class B : public A {}; class C : public A {};` — multiple derived classes sharing one base.\n5. **Hybrid:** Combination of two or more of the above (e.g., diamond structure, resolved with `virtual` inheritance).",
+    "citation": {
+      "label": "cppreference · Derived classes",
+      "url": "https://en.cppreference.com/w/cpp/language/derived_class"
+    }
+  },
+  "sem2_cpp_2022_55_q3_s2": {
+    "text": "What is operator overloading? Write a program in C++ to overload unary minus operator.",
+    "body": "**Operator Overloading:** Giving user-defined meanings to existing C++ operators when applied to class objects, enabling natural syntax (e.g., `-p`, `c1 + c2`).\n\n**Unary Minus (`-`) Overloading:**\n```cpp\n#include <iostream>\nusing namespace std;\n\nclass Point {\n    int x, y;\npublic:\n    Point(int a = 0, int b = 0) : x(a), y(b) {}\n    Point operator-() const {\n        return Point(-x, -y);\n    }\n    void show() const { cout << \"(\" << x << \", \" << y << \")\\n\"; }\n};\n\nint main() {\n    Point p(3, -5);\n    Point q = -p;\n    q.show();\n    return 0;\n}\n```\n**Output:** `(-3, 5)`",
+    "citation": {
+      "label": "cppreference · Operator overloading",
+      "url": "https://en.cppreference.com/w/cpp/language/operators"
+    }
+  },
+  "sem2_cpp_2022_55_q4_s1": {
+    "text": "What is pure virtual function? Write a C++ program that prints 'BEU Patna' from inside a member function of a subclass overriding a pure virtual function.",
+    "body": "**Pure Virtual Function:** A virtual function declared with `= 0` in a base class, having no required implementation there. It makes the base class **abstract** and forces derived classes to override it to be instantiated.\n\n```cpp\n#include <iostream>\nusing namespace std;\n\nclass University {\npublic:\n    virtual void printName() const = 0; // Pure virtual function\n    virtual ~University() = default;\n};\n\nclass BEU : public University {\npublic:\n    void printName() const override {\n        cout << \"BEU Patna\\n\";\n    }\n};\n\nint main() {\n    BEU obj;\n    University* u = &obj;\n    u->printName();\n    return 0;\n}\n```\n**Output:** `BEU Patna`",
+    "citation": {
+      "label": "cppreference · Abstract class",
+      "url": "https://en.cppreference.com/w/cpp/language/abstract_class"
+    }
+  },
+  "sem2_cpp_2022_55_q4_s2": {
+    "text": "Discuss why converting a base-class pointer to a derived-class pointer is considered dangerous by compiler.",
+    "body": "Converting a **base-class pointer to a derived-class pointer (downcasting)** is considered dangerous because:\n1. A base pointer can point to either a genuine `Derived` object, a plain `Base` object, or a **sibling** class object.\n2. If it does **not** actually point to a `Derived` object, accessing derived-only data members or functions causes **undefined behavior** (out-of-bounds reads, memory corruption, or crashes).\n3. Implicit downcasting is therefore forbidden by the compiler; safe downcasting requires explicit **`dynamic_cast<Derived*>(basePtr)`** on a polymorphic base class, which returns `nullptr` if the cast fails at runtime.",
+    "citation": {
+      "label": "Wikipedia · Downcasting",
+      "url": "https://en.wikipedia.org/wiki/Downcasting"
+    }
+  },
+  "sem2_cpp_2022_55_q5_s1": {
+    "text": "Differentiate between abstract class and interface with suitable examples.",
+    "body": "In C++, there is no separate `interface` keyword; an **interface** is modeled as an abstract class with **only** pure virtual functions and no data members.\n\n| Feature | Abstract Class | Interface (Pure Abstract Class) |\n|---|---|---|\n| Pure virtual functions | At least one | All functions are pure virtual (`= 0`) |\n| Concrete methods | Allowed | Typically none |\n| Data members | Allowed | None |\n| Constructors | Allowed | Typically only a `virtual` destructor |\n| Relationship | \"is-a\" with shared base state | \"can-do\" capability contract |\n\n```cpp\nclass Printable { // Interface style\npublic:\n    virtual void print() const = 0;\n    virtual ~Printable() = default;\n};\n\nclass Shape { // Abstract class with state\nprotected:\n    double x = 0, y = 0;\npublic:\n    virtual double area() const = 0;\n    void move(double dx, double dy) { x += dx; y += dy; }\n    virtual ~Shape() = default;\n};\n```",
+    "citation": {
+      "label": "cppreference · Abstract class",
+      "url": "https://en.cppreference.com/w/cpp/language/abstract_class"
+    }
+  },
+  "sem2_cpp_2022_55_q5_s2": {
+    "text": "What is access modifier in C++? Differentiate between each type.",
+    "body": "**Access Modifiers (Specifiers)** control visibility and encapsulation of class members:\n\n| Modifier | Same Class | Derived Class | Outside Class |\n|---|---|---|---|\n| `public` | Yes | Yes | Yes |\n| `protected` | Yes | Yes | No |\n| `private` | Yes | No | No |\n\n- **`private`** enforces strict data hiding (default in `class`).\n- **`protected`** exposes implementation helpers to subclasses without making them public.\n- **`public`** defines the external interface (default in `struct`).",
+    "citation": {
+      "label": "cppreference · Access specifiers",
+      "url": "https://en.cppreference.com/w/cpp/language/access"
+    }
+  },
+  "sem2_cpp_2022_55_q6_s1": {
+    "text": "Differentiate between a class and an object. Write an example (syntax) to define a class in C++.",
+    "body": "| Aspect | Class | Object |\n|---|---|---|\n| Definition | Blueprint / user-defined type | Concrete instance of a class |\n| Memory allocation | No memory allocated when defined | Memory allocated upon instantiation |\n| Multiplicity | Defined once | Many objects can exist per class |\n| Nature | Logical entity | Physical/runtime entity |\n\n**Syntax to Define a Class:**\n```cpp\nclass Car {\nprivate:\n    int speed;\npublic:\n    Car(int s = 0) : speed(s) {}\n    void showSpeed() const { cout << speed << \" km/h\\n\"; }\n};\n\nint main() {\n    Car myCar(80); // 'myCar' is an object of class Car\n    myCar.showSpeed();\n}\n```",
+    "citation": {
+      "label": "Wikipedia · Class (computer programming)",
+      "url": "https://en.wikipedia.org/wiki/Class_(computer_programming)"
+    }
+  },
+  "sem2_cpp_2022_55_q6_s2": {
+    "text": "With an example, explain the terms constructor and destructor.",
+    "body": "- **Constructor:** Automatically called upon object creation to initialize members; same name as class, no return type, can be overloaded.\n- **Destructor:** Automatically called when an object's lifetime ends to release resources; prefixed with `~`, no arguments, no return type, cannot be overloaded.\n\n```cpp\n#include <iostream>\nusing namespace std;\n\nclass Demo {\n    int id;\npublic:\n    Demo(int i) : id(i) { cout << \"Constructed \" << id << \"\\n\"; }\n    ~Demo() { cout << \"Destroyed \" << id << \"\\n\"; }\n};\n\nint main() {\n    Demo d1(1);\n    {\n        Demo d2(2);\n    } // d2 destroyed here\n    return 0;\n} // d1 destroyed here\n```\n**Output:** `Constructed 1`, `Constructed 2`, `Destroyed 2`, `Destroyed 1`.",
+    "citation": {
+      "label": "Wikipedia · Constructor (OOP)",
+      "url": "https://en.wikipedia.org/wiki/Constructor_(object-oriented_programming)"
+    }
+  },
+  "sem2_cpp_2022_55_q7_s1": {
+    "text": "What is a friend function and what are its advantages? What are the guidelines that should be followed while using friend function?",
+    "body": "**Friend Function:** A non-member function granted access to a class's `private` and `protected` members using the `friend` declaration inside the class.\n\n**Advantages:**\n1. Enables binary operator overloading where the left operand is not a class object (e.g., `cout << obj`, `2 * vec`).\n2. Allows a single function to bridge and operate on private internals of **two different classes**.\n\n**Guidelines:**\n- Friendship is **not symmetric** (`A` befriending `B` does not befriend `A` in `B`).\n- Friendship is **not transitive** and **not inherited**.\n- It is unaffected by whether it is declared under `public`, `protected`, or `private`.\n- Use sparingly to avoid weakening encapsulation.",
+    "citation": {
+      "label": "cppreference · Friend declaration",
+      "url": "https://en.cppreference.com/w/cpp/language/friend"
+    }
+  },
+  "sem2_cpp_2022_55_q7_s2": {
+    "text": "Explain dangling pointer with the help of an example.",
+    "body": "**Dangling Pointer:** A pointer that continues to hold the address of memory that has **already been freed or gone out of scope**. Dereferencing it causes **undefined behavior**.\n\n**Example 1 — After `delete`:**\n```cpp\nint* p = new int(42);\ndelete p;\n// p is now dangling!\np = nullptr; // Safe practice: nullify after delete\n```\n\n**Example 2 — Returning address of local variable:**\n```cpp\nint* bad() {\n    int local = 10;\n    return &local; // local is destroyed when bad() returns -> dangling!\n}\n```",
+    "citation": {
+      "label": "Wikipedia · Dangling pointer",
+      "url": "https://en.wikipedia.org/wiki/Dangling_pointer"
+    }
+  },
+  "sem2_cpp_2022_55_q8_s1": {
+    "text": "Explain how base class member functions can be involved in a derived class if the derived class also has a member function with the same name.",
+    "body": "When a derived class defines a member function with the **same name** as one in the base class, the derived version **hides** (or overrides, if `virtual`) the base version. To invoke the base class version explicitly:\n\n1. **Inside the derived class:** Use the **scope resolution operator** `Base::func()`.\n2. **Outside (via a derived object):** Use `derivedObj.Base::func()`.\n3. **Un-hiding overloads:** Place `using Base::func;` inside the derived class so non-overridden overloads remain visible.\n\n```cpp\n#include <iostream>\nusing namespace std;\n\nclass Base {\npublic:\n    void display() { cout << \"Base::display\\n\"; }\n};\n\nclass Derived : public Base {\npublic:\n    void display() {\n        Base::display(); // Explicit base call\n        cout << \"Derived::display\\n\";\n    }\n};\n\nint main() {\n    Derived d;\n    d.display();\n    d.Base::display();\n    return 0;\n}\n```",
+    "citation": {
+      "label": "cppreference · Derived classes",
+      "url": "https://en.cppreference.com/w/cpp/language/derived_class"
+    }
+  },
+  "sem2_cpp_2022_55_q8_s2": {
+    "text": "Crate a class complex and implement the following:<br/> (i) Define suitable constructors and destructors<br/> (ii) Overload the operators + and -<br/> (iii) Write a friend function sum which adds the real and imaginary parts of a complex object.",
+    "body": "```cpp\n#include <iostream>\nusing namespace std;\n\nclass Complex {\n    double real, imag;\npublic:\n    // Constructors & Destructor\n    Complex(double r = 0.0, double i = 0.0) : real(r), imag(i) {}\n    ~Complex() {}\n\n    // Operator overloading for + and -\n    Complex operator+(const Complex& o) const {\n        return Complex(real + o.real, imag + o.imag);\n    }\n    Complex operator-(const Complex& o) const {\n        return Complex(real - o.real, imag - o.imag);\n    }\n\n    // Friend function summing real and imaginary parts of one object\n    friend double sum(const Complex& c);\n\n    void display() const {\n        cout << real << (imag >= 0 ? \" + \" : \" - \")\n             << (imag >= 0 ? imag : -imag) << \"i\\n\";\n    }\n};\n\ndouble sum(const Complex& c) {\n    return c.real + c.imag;\n}\n\nint main() {\n    Complex a(4.0, 3.0), b(1.0, 2.0);\n    Complex c = a + b;\n    Complex d = a - b;\n    c.display();                  // 5 + 5i\n    d.display();                  // 3 + 1i\n    cout << \"sum(a) = \" << sum(a) << \"\\n\"; // 7\n    return 0;\n}\n```",
+    "citation": {
+      "label": "cppreference · Operator overloading",
+      "url": "https://en.cppreference.com/w/cpp/language/operators"
+    }
+  },
+  "sem2_cpp_2020_56_q1_s1": {
+    "text": "Write the name of the function in C++ used for opening a file for input only.",
+    "body": "The `open()` member function of `std::ifstream` (with mode `std::ios::in`, which is the default for `ifstream`), or directly the `ifstream` constructor:\n```cpp\nstd::ifstream fin;\nfin.open(\"data.txt\", std::ios::in);\n```",
+    "citation": {
+      "label": "cppreference · std::basic_ifstream",
+      "url": "https://en.cppreference.com/w/cpp/io/basic_ifstream"
+    }
+  },
+  "sem2_cpp_2020_56_q1_s2": {
+    "text": "What is the purpose of using a derived class?",
+    "body": "A **derived class** inherits data members and member functions from a base class to:\n1. Promote **code reuse** without duplicating existing logic.\n2. **Extend or specialize** behavior by adding new members or overriding virtual functions.\n3. Model \"is-a\" hierarchical relationships and enable **runtime polymorphism**.",
+    "citation": {
+      "label": "cppreference · Derived classes",
+      "url": "https://en.cppreference.com/w/cpp/language/derived_class"
+    }
+  },
+  "sem2_cpp_2020_56_q1_s3": {
+    "text": "Is there any difference between public protection and private protection?",
+    "body": "Yes:\n- **`public` members** are accessible from anywhere (same class, derived classes, and external code via objects).\n- **`private` members** are accessible **only** inside the same class (and its `friend`s), enforcing encapsulation and data hiding.",
+    "citation": {
+      "label": "cppreference · Access specifiers",
+      "url": "https://en.cppreference.com/w/cpp/language/access"
+    }
+  },
+  "sem2_cpp_2020_56_q1_s4": {
+    "text": "How does abstract class differ from interface?",
+    "body": "An **abstract class** contains at least one pure virtual function (`= 0`) and **may** include data members, constructors, and concrete member functions. An **interface** (modeled in C++ as a pure abstract class) contains **only** pure virtual functions (plus a virtual destructor) and no state/data members.",
+    "citation": {
+      "label": "cppreference · Abstract class",
+      "url": "https://en.cppreference.com/w/cpp/language/abstract_class"
+    }
+  },
+  "sem2_cpp_2020_56_q1_s5": {
+    "text": "What is the role of catch block in the exception handling?",
+    "body": "The **`catch` block** immediately follows a `try` block and intercepts exceptions whose type matches its parameter. It executes recovery, logging, or cleanup logic so the program handles runtime errors gracefully instead of terminating abruptly.",
+    "citation": {
+      "label": "cppreference · Exceptions",
+      "url": "https://en.cppreference.com/w/cpp/language/exceptions"
+    }
+  },
+  "sem2_cpp_2020_56_q1_s6": {
+    "text": "Is it possible to return more than one value from a function? Explain with a small example.",
+    "body": "A C++ `return` statement returns **one** value directly, but you can effectively return multiple values using **pass-by-reference output parameters**, pointers, `std::pair`/`std::tuple`, or a `struct`:\n```cpp\nvoid minMax(int a, int b, int& mn, int& mx) {\n    mn = (a < b) ? a : b;\n    mx = (a > b) ? a : b;\n}\n```",
+    "citation": {
+      "label": "Wikipedia · Pass by reference",
+      "url": "https://en.wikipedia.org/wiki/Pass_by_reference"
+    }
+  },
+  "sem2_cpp_2020_56_q1_s7": {
+    "text": "What are the mutator functions? Give an example.",
+    "body": "**Mutator functions (setters)** are public member functions that safely modify the value of a `private` data member while enforcing validation invariants:\n```cpp\nclass Student {\n    int age = 0;\npublic:\n    void setAge(int a) { if (a >= 0) age = a; } // mutator\n};\n```",
+    "citation": {
+      "label": "Wikipedia · Mutator method",
+      "url": "https://en.wikipedia.org/wiki/Mutator_method"
+    }
+  },
+  "sem2_cpp_2020_56_q1_s8": {
+    "text": "Discuss the role of default constructor when an object of a class is created.",
+    "body": "The **default constructor** (takes no arguments, or all parameters have defaults) is invoked automatically whenever an object is created without explicit arguments (e.g., `MyClass obj;` or arrays of objects `MyClass arr[10];`). It initializes members to a valid, predictable initial state.",
+    "citation": {
+      "label": "Wikipedia · Constructor (OOP)",
+      "url": "https://en.wikipedia.org/wiki/Constructor_(object-oriented_programming)"
+    }
+  },
+  "sem2_cpp_2020_56_q1_s9": {
+    "text": "Write a small code which illustrates the concept of multiple inheritance.",
+    "body": "```cpp\n#include <iostream>\nusing namespace std;\n\nclass Father { public: void f() { cout << \"Father\\n\"; } };\nclass Mother { public: void m() { cout << \"Mother\\n\"; } };\nclass Child : public Father, public Mother {};\n\nint main() {\n    Child c;\n    c.f();\n    c.m();\n    return 0;\n}\n```",
+    "citation": {
+      "label": "cppreference · Derived classes",
+      "url": "https://en.cppreference.com/w/cpp/language/derived_class"
+    }
+  },
+  "sem2_cpp_2020_56_q1_s10": {
+    "text": "Differentiate between compile-time polymorphism and run-time polymorphism.",
+    "body": "| Aspect | Compile-Time Polymorphism | Run-Time Polymorphism |\n|---|---|---|\n| Mechanism | Function/operator overloading, templates | Virtual functions & overriding |\n| Binding | Static (early) binding | Dynamic (late) binding via vtable |\n| Performance | Faster (zero dispatch overhead) | Slight indirection overhead |\n| Decision time | Resolved by compiler | Resolved at runtime from actual object type |",
+    "citation": {
+      "label": "Wikipedia · Polymorphism (CS)",
+      "url": "https://en.wikipedia.org/wiki/Polymorphism_(computer_science)"
+    }
+  },
+  "sem2_cpp_2020_56_q2_s1": {
+    "text": "Write a language program in C++ which accepts the user's first and last name and print them in reverse order with a space between them.",
+    "body": "```cpp\n#include <iostream>\n#include <string>\nusing namespace std;\n\nint main() {\n    string firstName, lastName;\n    cout << \"Enter first name: \";\n    cin >> firstName;\n    cout << \"Enter last name: \";\n    cin >> lastName;\n    cout << \"Name in reverse: \" << lastName << \" \" << firstName << \"\\n\";\n    return 0;\n}\n```\n**Sample Output:** Input `Aarav` `Kumar` → `Name in reverse: Kumar Aarav`",
+    "citation": {
+      "label": "cppreference · std::basic_string",
+      "url": "https://en.cppreference.com/w/cpp/string/basic_string"
+    }
+  },
+  "sem2_cpp_2020_56_q2_s2": {
+    "text": "Create the equivalent of a four-function calculator. The program should ask the user to enter a number, an operator and another number. (Use floating point.) It should then carry out the specified arithmetical operation: adding, subtracting, multiplying or dividing the two numbers. Use a switch statement to select the operation. Finally, display the result. When it finishes the calculation, the program should ask whether the user wants to do another calculation. The response can be 'y' or 'n'.",
+    "body": "```cpp\n#include <iostream>\nusing namespace std;\n\nint main() {\n    double a, b;\n    char op, again;\n    do {\n        cout << \"Enter first number, operator (+,-,*,/), second number: \";\n        cin >> a >> op >> b;\n        switch (op) {\n            case '+': cout << \"Answer = \" << (a + b) << \"\\n\"; break;\n            case '-': cout << \"Answer = \" << (a - b) << \"\\n\"; break;\n            case '*': cout << \"Answer = \" << (a * b) << \"\\n\"; break;\n            case '/':\n                if (b != 0) cout << \"Answer = \" << (a / b) << \"\\n\";\n                else cout << \"Error: Division by zero.\\n\";\n                break;\n            default: cout << \"Invalid operator.\\n\";\n        }\n        cout << \"Do another (y/n)? \";\n        cin >> again;\n    } while (again == 'y' || again == 'Y');\n    return 0;\n}\n```",
+    "citation": {
+      "label": "Wikipedia · Control flow",
+      "url": "https://en.wikipedia.org/wiki/Control_flow"
+    }
+  },
+  "sem2_cpp_2020_56_q3_s1": {
+    "text": "Use a single-subscripted array to solve the following problem: Read in 20 numbers, each of which is between 10 and 100, inclusive. As each number is read, print it only if it is not a duplicate of a number already read. Provide for the 'worst case' in which all 20 numbers are different. Use the smallest possible array to solve this problem.",
+    "body": "Using a single-subscripted array of size `20` (worst case: all 20 entries are distinct):\n```cpp\n#include <iostream>\nusing namespace std;\n\nint main() {\n    int unique[20];\n    int count = 0, num;\n    cout << \"Enter 20 integers between 10 and 100:\\n\";\n    for (int i = 0; i < 20; ++i) {\n        cin >> num;\n        if (num < 10 || num > 100) {\n            cout << \"Out of range (10-100), skipped.\\n\";\n            --i;\n            continue;\n        }\n        bool duplicate = false;\n        for (int j = 0; j < count; ++j) {\n            if (unique[j] == num) {\n                duplicate = true;\n                break;\n            }\n        }\n        if (!duplicate) {\n            unique[count++] = num;\n            cout << num << \" \";\n        }\n    }\n    cout << \"\\n\";\n    return 0;\n}\n```",
+    "citation": {
+      "label": "Wikipedia · C++",
+      "url": "https://en.wikipedia.org/wiki/C%2B%2B"
+    }
+  },
+  "sem2_cpp_2020_56_q3_s2": {
+    "text": "Write a program in C++ to read text file and display count of character in file.",
+    "body": "```cpp\n#include <iostream>\n#include <fstream>\nusing namespace std;\n\nint main() {\n    ifstream fin(\"input.txt\");\n    if (!fin) {\n        cout << \"Unable to open file.\\n\";\n        return 1;\n    }\n    char ch;\n    long long count = 0;\n    while (fin.get(ch)) {\n        ++count;\n    }\n    fin.close();\n    cout << \"Total characters in file: \" << count << \"\\n\";\n    return 0;\n}\n```\n*Note:* `fin.get(ch)` counts **every** character including spaces, tabs, and newlines (unlike `>>`, which skips whitespace).",
+    "citation": {
+      "label": "cppreference · std::basic_ifstream",
+      "url": "https://en.cppreference.com/w/cpp/io/basic_ifstream"
+    }
+  },
+  "sem2_cpp_2020_56_q4_s1": {
+    "text": "What is the main advantage of passing arguments by reference? When do we need to use default arguments in a function?",
+    "body": "**Advantages of Passing Arguments by Reference (`T&`):**\n1. Avoids expensive copying of large objects (e.g., `std::string`, vectors, structs).\n2. Allows the called function to modify the caller's original variable directly (multiple outputs).\n3. Using `const T&` gives zero-copy efficiency **plus** protection against accidental modification.\n\n**When to Use Default Arguments:** When a function is commonly called with the same trailing parameter value(s) but occasionally needs custom values — reducing redundant overloads (e.g., `double power(double base, int exp = 2);`). Default values must be provided **right-to-left**.",
+    "citation": {
+      "label": "Wikipedia · Pass by reference",
+      "url": "https://en.wikipedia.org/wiki/Pass_by_reference"
+    }
+  },
+  "sem2_cpp_2020_56_q4_s2": {
+    "text": "What do you mean by dynamic binding? How is it useful in OOP?",
+    "body": "**Dynamic Binding (Late Binding):** Resolving a function call at **runtime** rather than compile time, based on the actual object type pointed to or referenced (achieved in C++ using **`virtual` functions** and a **vtable**).\n\n**Usefulness in OOP:**\n- Enables **extensibility**: new derived classes work with existing base-pointer code without modification.\n- Supports clean **polymorphic interfaces** (e.g., calling `shape->draw()` on heterogeneous collections).\n- Follows the **Open/Closed Principle** (open for extension, closed for modification).",
+    "citation": {
+      "label": "Wikipedia · Dynamic dispatch",
+      "url": "https://en.wikipedia.org/wiki/Dynamic_dispatch"
+    }
+  },
+  "sem2_cpp_2020_56_q5_s1": {
+    "text": "What is constructor? Write a program in C++ to find the area of the circle using constructor.",
+    "body": "**Constructor:** A special member function sharing the class name with no return type, called automatically when an object is instantiated to initialize its data members.\n\n```cpp\n#include <iostream>\nusing namespace std;\n\nclass Circle {\n    double radius;\npublic:\n    Circle(double r) : radius(r) {}\n    double area() const { return 3.14159265 * radius * radius; }\n};\n\nint main() {\n    double r;\n    cout << \"Enter radius: \";\n    cin >> r;\n    Circle c(r);\n    cout << \"Area = \" << c.area() << \"\\n\";\n    return 0;\n}\n```\n**Sample Output** (`r = 5`): `Area = 78.5398`",
+    "citation": {
+      "label": "Wikipedia · Constructor (OOP)",
+      "url": "https://en.wikipedia.org/wiki/Constructor_(object-oriented_programming)"
+    }
+  },
+  "sem2_cpp_2020_56_q5_s2": {
+    "text": "Define a class to represent a bank account. Include the following members:<br/> Data members: 1. Name of the depositor 2. Account number 3. Type of account 4. Balance amount in the account<br/> Member functions: 1. To assign initial values 2. To deposit an amount 3. To withdraw an amount after checking the balance 4. To display name and balance.<br/> Write a main program which handles 10 customers.",
+    "body": "```cpp\n#include <iostream>\n#include <string>\nusing namespace std;\n\nclass BankAccount {\n    string depositorName;\n    int accountNumber;\n    string accountType;\n    double balance;\npublic:\n    void init(const string& name, int accNo, const string& type, double bal) {\n        depositorName = name;\n        accountNumber = accNo;\n        accountType = type;\n        balance = bal;\n    }\n    void deposit(double amt) {\n        if (amt > 0) balance += amt;\n    }\n    void withdraw(double amt) {\n        if (amt > 0 && amt <= balance) balance -= amt;\n        else cout << \"Insufficient balance.\\n\";\n    }\n    void display() const {\n        cout << \"Name: \" << depositorName << \" | Balance: \" << balance << \"\\n\";\n    }\n};\n\nint main() {\n    const int N = 10;\n    BankAccount accounts[N];\n    for (int i = 0; i < N; ++i) {\n        string name, type;\n        int accNo;\n        double bal;\n        cout << \"Customer \" << (i + 1) << \" (name accNo type balance): \";\n        cin >> name >> accNo >> type >> bal;\n        accounts[i].init(name, accNo, type, bal);\n    }\n    accounts[0].deposit(500);\n    accounts[0].withdraw(200);\n    for (int i = 0; i < N; ++i) accounts[i].display();\n    return 0;\n}\n```",
+    "citation": {
+      "label": "cppreference · Classes",
+      "url": "https://en.cppreference.com/w/cpp/language/classes"
+    }
+  },
+  "sem2_cpp_2020_56_q6_s1": {
+    "text": "What do you mean by dynamic initialization of objects? Why do we need to do this? How is dynamic initialization of objects achieved?",
+    "body": "**Dynamic Initialization of Objects:** Initializing an object's data members at **runtime** using values supplied by user input, expressions, or function calls (instead of hardcoded compile-time constants).\n\n**Why Needed:** Allows flexible object creation tailored to runtime data (e.g., interest rates, dimensions, user records) and supports multiple initialization formats via constructor overloading.\n\n**How Achieved:** By passing runtime variables to overloaded parameterized constructors (or using `new` for heap allocation):\n```cpp\ndouble r; cin >> r;\nCircle c(r);          // Dynamic initialization on stack\nCircle* p = new Circle(r); // Dynamic initialization on heap\ndelete p;\n```",
+    "citation": {
+      "label": "Wikipedia · Constructor (OOP)",
+      "url": "https://en.wikipedia.org/wiki/Constructor_(object-oriented_programming)"
+    }
+  },
+  "sem2_cpp_2020_56_q6_s2": {
+    "text": "Write a C++ program to define a class string and use overloaded == operator to compare two strings.",
+    "body": "```cpp\n#include <iostream>\n#include <cstring>\nusing namespace std;\n\nclass MyString {\n    char str[100];\npublic:\n    MyString(const char* s = \"\") {\n        strncpy(str, s, 99);\n        str[99] = '\\0';\n    }\n    bool operator==(const MyString& rhs) const {\n        return strcmp(str, rhs.str) == 0;\n    }\n};\n\nint main() {\n    MyString s1(\"BEU\"), s2(\"BEU\"), s3(\"Patna\");\n    cout << (s1 == s2 ? \"Equal\\n\" : \"Not equal\\n\");\n    cout << (s1 == s3 ? \"Equal\\n\" : \"Not equal\\n\");\n    return 0;\n}\n```\n**Output:** `Equal`, `Not equal`",
+    "citation": {
+      "label": "cppreference · Operator overloading",
+      "url": "https://en.cppreference.com/w/cpp/language/operators"
+    }
+  },
+  "sem2_cpp_2020_56_q7_s1": {
+    "text": "Some programmers prefer not to use protected access because it breaks the encapsulation of the base class. Discuss the relative merits of using protected access vs. insisting on using private access in base classes.",
+    "body": "**Merits of `protected` Access:**\n- Allows derived classes direct, convenient access to base helper data/methods without exposing them to the public.\n- Avoids writing trivial getter/setter boilerplate for tightly coupled class hierarchies.\n\n**Merits of Strict `private` Access:**\n- **Stronger encapsulation:** Derived classes cannot bypass base invariants or break internal representation.\n- **Easier maintenance:** Changing a `private` member affects only the base class, not unknown external subclasses.\n- **Guideline:** Prefer `private` data members with `protected` accessor/hook functions when subclasses genuinely need controlled access.",
+    "citation": {
+      "label": "cppreference · Access specifiers",
+      "url": "https://en.cppreference.com/w/cpp/language/access"
+    }
+  },
+  "sem2_cpp_2020_56_q7_s2": {
+    "text": "Write a C++ program to demonstrate example of hierarchical inheritance to get square and cube of a number.",
+    "body": "```cpp\n#include <iostream>\nusing namespace std;\n\nclass Number {\nprotected:\n    int num;\npublic:\n    void setNumber(int n) { num = n; }\n};\n\nclass Square : public Number {\npublic:\n    int getSquare() const { return num * num; }\n};\n\nclass Cube : public Number {\npublic:\n    int getCube() const { return num * num * num; }\n};\n\nint main() {\n    Square s; s.setNumber(4);\n    Cube c;   c.setNumber(4);\n    cout << \"Square: \" << s.getSquare() << \"\\n\";\n    cout << \"Cube: \" << c.getCube() << \"\\n\";\n    return 0;\n}\n```\n**Output:** `Square: 16`, `Cube: 64`",
+    "citation": {
+      "label": "cppreference · Derived classes",
+      "url": "https://en.cppreference.com/w/cpp/language/derived_class"
+    }
+  },
+  "sem2_cpp_2020_56_q8_s1": {
+    "text": "We knew that a private member of a base class is not inheritable. Is it anyway possible for the objects of a derived class to access the private members of the base class? If yes, how?",
+    "body": "**Yes — indirectly** (never directly by name in the derived class):\n1. Through **public or protected member functions** inherited from the base class (getters/setters that access the base's `private` members).\n2. Through a **`friend` function or `friend` class** declared inside the base class.\n*Note:* The `private` members still physically exist inside the derived object's memory layout; they are simply **inaccessible** by name to derived class code.",
+    "citation": {
+      "label": "cppreference · Access specifiers",
+      "url": "https://en.cppreference.com/w/cpp/language/access"
+    }
+  },
+  "sem2_cpp_2020_56_q8_s2": {
+    "text": "Write a program that uses a function template called max to determine the largest of three arguments. Test the program using integer, character and floating-point number pairs.",
+    "body": "```cpp\n#include <iostream>\nusing namespace std;\n\ntemplate <typename T>\nT maxOfThree(T a, T b, T c) {\n    T m = (a > b) ? a : b;\n    return (c > m) ? c : m;\n}\n\nint main() {\n    cout << \"int: \" << maxOfThree(10, 25, 17) << \"\\n\";\n    cout << \"char: \" << maxOfThree('g', 'z', 'a') << \"\\n\";\n    cout << \"double: \" << maxOfThree(3.5, 9.2, 4.8) << \"\\n\";\n    return 0;\n}\n```\n**Output:** `int: 25`, `char: z`, `double: 9.2`\n*(Named `maxOfThree` to avoid clashing with `std::max` in `using namespace std;`.)*",
+    "citation": {
+      "label": "cppreference · Function template",
+      "url": "https://en.cppreference.com/w/cpp/language/function_template"
+    }
+  },
+  "sem2_cpp_2020_56_q9_s1": {
+    "text": "Describe the relationship between class templates and inheritance. Why is it appropriate to call a class template a parameterized type?",
+    "body": "**Relationship between Class Templates and Inheritance:**\n- A class template can **inherit** from a regular class or another class template (e.g., `template<typename T> class Derived : public Base<T> {};`).\n- A non-template class can inherit from a **specific instantiation** of a class template (e.g., `class IntBox : public Box<int> {};`).\n- Both enable reuse: **inheritance** reuses behavior across related types at runtime/design time, while **templates** reuse algorithms/containers across unrelated types at compile time.\n\n**Why Called a Parameterized Type:** A class template takes one or more **type (or value) parameters** (like `T` in `template<typename T> class Stack`), acting as a family of types generated only when concrete arguments such as `int` or `double` are supplied.",
+    "citation": {
+      "label": "Wikipedia · Template (C++)",
+      "url": "https://en.wikipedia.org/wiki/Template_(C%2B%2B)"
+    }
+  },
+  "sem2_cpp_2020_56_q9_s2": {
+    "text": "Write a program that demonstrates how certain exception types are not allowed to be thrown.",
+    "body": "Prior to C++17, dynamic exception specifications (`throw(int, char)`) restricted which types a function could throw; throwing any other type invoked `std::unexpected()`. **In C++17 and later, dynamic `throw(type)` lists were removed** — modern C++ uses **`noexcept`** (meaning *no* exception is allowed to escape; throwing calls `std::terminate()`).\n\n```cpp\n#include <iostream>\n#include <stdexcept>\nusing namespace std;\n\n// Legacy C++98/11 syntax (removed in C++17):\n// void restricted(int x) throw(int) { ... }\n\n// Modern C++: allow only handled types inside, or forbid ALL via noexcept\nvoid onlyIntAllowed(int x) {\n    try {\n        if (x == 1) throw 42;\n        if (x == 2) throw runtime_error(\"disallowed\");\n    } catch (int v) {\n        cout << \"Allowed int exception: \" << v << \"\\n\";\n    } catch (...) {\n        cout << \"Blocked/caught unexpected exception type.\\n\";\n    }\n}\n\nint main() {\n    onlyIntAllowed(1);\n    onlyIntAllowed(2);\n    return 0;\n}\n```\n**Exam Note:** Mentioning both legacy `throw(type_list)` (with `std::unexpected`) and its modern replacement `noexcept` (C++11/17+) covers both classic syllabus answers and current C++ standards.",
+    "citation": {
+      "label": "cppreference · Exceptions",
+      "url": "https://en.cppreference.com/w/cpp/language/exceptions"
+    }
+  },
+  "sem2_cpp_2020_57_q1_s1": {
+    "text": "How void pointers differ from general pointers?",
+    "body": "| Feature | Void Pointer (`void*`) | Typed / General Pointer (`T*`) |\n|---|---|---|\n| Type info | Untyped (holds address of any object) | Knows exact pointed-to type `T` |\n| Direct dereferencing | **Not allowed** — must cast first | Allowed (`*ptr`) |\n| Pointer arithmetic | **Not allowed** (size unknown) | Allowed (scaled by `sizeof(T)`) |\n| Typical use | Generic memory buffers, `malloc` | Normal typed object/array access |",
+    "citation": {
+      "label": "cppreference · Pointer declaration",
+      "url": "https://en.cppreference.com/w/cpp/language/pointer"
+    }
+  },
+  "sem2_cpp_2020_57_q1_s2": {
+    "text": "Is it possible to access data without any member function in the class? Justify your reason.",
+    "body": "**Yes, if the data members are declared `public`** (or in a `struct`, where members default to `public`), external code can access them directly via the dot (`.`) or arrow (`->`) operator. However, `private` or `protected` data members **cannot** be accessed directly without a member function (or `friend`).",
+    "citation": {
+      "label": "cppreference · Access specifiers",
+      "url": "https://en.cppreference.com/w/cpp/language/access"
+    }
+  },
+  "sem2_cpp_2020_57_q1_s3": {
+    "text": "How precedence of operators effects evaluation of an expression?",
+    "body": "**Operator precedence** determines which operators bind more tightly when multiple operators appear in an expression without parentheses (e.g., `2 + 3 * 4` evaluates as `2 + (3 * 4) = 14`, not `20`). When operators share equal precedence, **associativity** breaks ties (left-to-right for `+`, `-`; right-to-left for `=`).",
+    "citation": {
+      "label": "Wikipedia · Order of operations",
+      "url": "https://en.wikipedia.org/wiki/Order_of_operations"
+    }
+  },
+  "sem2_cpp_2020_57_q1_s4": {
+    "text": "Write the advantage of object-oriented programming over procedural programming.",
+    "body": "1. **Encapsulation & data security:** Protects internal state from accidental modification.\n2. **Code reusability:** Inheritance and polymorphism avoid duplication.\n3. **Modularity & maintainability:** Changes stay localized inside classes.\n4. **Real-world modeling:** Maps software entities directly to problem-domain objects.",
+    "citation": {
+      "label": "Wikipedia · Object-oriented programming",
+      "url": "https://en.wikipedia.org/wiki/Object-oriented_programming"
+    }
+  },
+  "sem2_cpp_2020_57_q1_s5": {
+    "text": "Why we generally avoid goto in the programming?",
+    "body": "`goto` is generally avoided because it creates **unstructured \"spaghetti code\"** that jumps arbitrarily across a function, making control flow hard to read, debug, prove correct, and maintain. Structured constructs (`if/else`, loops, `break`, `continue`, exceptions, and functions) express intent far more clearly.",
+    "citation": {
+      "label": "Wikipedia · Goto",
+      "url": "https://en.wikipedia.org/wiki/Goto"
+    }
+  },
+  "sem2_cpp_2020_57_q1_s6": {
+    "text": "What is the role of try block in the exception handling?",
+    "body": "The **`try` block** encloses code that might raise a runtime exception. If an exception is thrown inside the `try` block (or a function it calls), normal execution stops immediately and control transfers to the first matching `catch` block following it.",
+    "citation": {
+      "label": "cppreference · Exceptions",
+      "url": "https://en.cppreference.com/w/cpp/language/exceptions"
+    }
+  },
+  "sem2_cpp_2020_57_q1_s7": {
+    "text": "Write the difference between class and structure.",
+    "body": "| Aspect | `class` | `struct` |\n|---|---|---|\n| Default member access | `private` | `public` |\n| Default base-class inheritance | `private` | `public` |\n| Conventional usage | Encapsulated OOP abstractions | Plain data records/aggregates |",
+    "citation": {
+      "label": "cppreference · Classes",
+      "url": "https://en.cppreference.com/w/cpp/language/classes"
+    }
+  },
+  "sem2_cpp_2020_57_q1_s8": {
+    "text": "What is the use of scope resolution operator?",
+    "body": "The **scope resolution operator (`::`)** is used to:\n1. Access a **global** variable hidden by a local variable (`::x`).\n2. Define class **member functions outside** the class body (`void MyClass::show()`).\n3. Access **static** class members (`MyClass::count`) or **namespace** members (`std::cout`).\n4. Disambiguate inherited members in **multiple inheritance** (`Base1::show()`).",
+    "citation": {
+      "label": "Wikipedia · Scope resolution operator",
+      "url": "https://en.wikipedia.org/wiki/Scope_resolution_operator"
+    }
+  },
+  "sem2_cpp_2020_57_q1_s9": {
+    "text": "Why we require derive data types in the programming when we already have different data types?",
+    "body": "Primitive types (`int`, `float`, `char`) hold only a **single scalar value**. **Derived data types** (arrays, pointers, references, functions) let programs store collections of values, share/reference memory dynamically, pass callbacks, and represent complex real-world structures efficiently.",
+    "citation": {
+      "label": "Wikipedia · C++",
+      "url": "https://en.wikipedia.org/wiki/C%2B%2B"
+    }
+  },
+  "sem2_cpp_2020_57_q1_s10": {
+    "text": "Write a small code which illustrates the concept of multilevel inheritance.",
+    "body": "```cpp\n#include <iostream>\nusing namespace std;\n\nclass GrandParent { public: void gp() { cout << \"GrandParent\\n\"; } };\nclass Parent : public GrandParent { public: void p() { cout << \"Parent\\n\"; } };\nclass Child : public Parent { public: void c() { cout << \"Child\\n\"; } };\n\nint main() {\n    Child obj;\n    obj.gp(); obj.p(); obj.c();\n    return 0;\n}\n```",
+    "citation": {
+      "label": "cppreference · Derived classes",
+      "url": "https://en.cppreference.com/w/cpp/language/derived_class"
+    }
+  },
+  "sem2_cpp_2020_57_q2_s1": {
+    "text": "On a certain day the British pound was equivalent to $1.487 US, the French franc was $0.172, the German deutschemark was $0.584, and the Japanese yen was $0.00955. Write a program in C++ that allows the user to enter an amount in dollars, and then displays this value converted to these four other monetary units.",
+    "body": "Given 1 unit in USD: Pound = $1.487, Franc = $0.172, Deutschemark = $0.584, Yen = $0.00955. To convert USD **into** each currency, divide the dollar amount by the unit rate:\n```cpp\n#include <iostream>\n#include <iomanip>\nusing namespace std;\n\nint main() {\n    double usd;\n    cout << \"Enter amount in USD: \";\n    cin >> usd;\n    cout << fixed << setprecision(2);\n    cout << \"British Pounds: \" << (usd / 1.487) << \"\\n\";\n    cout << \"French Francs:  \" << (usd / 0.172) << \"\\n\";\n    cout << \"Deutschemarks:  \" << (usd / 0.584) << \"\\n\";\n    cout << \"Japanese Yen:   \" << (usd / 0.00955) << \"\\n\";\n    return 0;\n}\n```\n**Sample Check** (`usd = 100`): Pounds `67.25`, Francs `581.40`, Deutschemarks `171.23`, Yen `10471.20`.",
+    "citation": {
+      "label": "Wikipedia · C++",
+      "url": "https://en.wikipedia.org/wiki/C%2B%2B"
+    }
+  },
+  "sem2_cpp_2020_57_q2_s2": {
+    "text": "What are command line arguments? Write a program in C++ to finding factorial for a given number using command line argument.",
+    "body": "**Command-line arguments** are inputs passed to a program when it is launched from the terminal, received by `int main(int argc, char* argv[])`:\n- `argc`: total argument count (including program name).\n- `argv[0]`: program name; `argv[1..argc-1]`: user-supplied string arguments.\n\n```cpp\n#include <iostream>\n#include <cstdlib>\nusing namespace std;\n\nint main(int argc, char* argv[]) {\n    if (argc < 2) {\n        cout << \"Usage: \" << argv[0] << \" <non-negative integer>\\n\";\n        return 1;\n    }\n    int n = atoi(argv[1]);\n    if (n < 0) {\n        cout << \"Factorial undefined for negative numbers.\\n\";\n        return 1;\n    }\n    unsigned long long fact = 1;\n    for (int i = 2; i <= n; ++i) fact *= i;\n    cout << n << \"! = \" << fact << \"\\n\";\n    return 0;\n}\n```\n**Sample Run:** `./fact 5` → `5! = 120`",
+    "citation": {
+      "label": "Wikipedia · Command-line interface",
+      "url": "https://en.wikipedia.org/wiki/Command-line_interface"
+    }
+  },
+  "sem2_cpp_2020_57_q3_s1": {
+    "text": "What is a principal reason for passing arguments by reference? Write a function called zeroSmaller() that is passed two int arguments by reference and then sets the smaller of the two numbers to 0. Write a main() program to exercise this function.",
+    "body": "**Principal Reason:** Passing by reference lets a function **modify the caller's actual arguments directly** (and avoids copying large objects).\n\n```cpp\n#include <iostream>\nusing namespace std;\n\nvoid zeroSmaller(int& a, int& b) {\n    if (a < b) a = 0;\n    else if (b < a) b = 0;\n}\n\nint main() {\n    int x = 15, y = 7;\n    zeroSmaller(x, y);\n    cout << \"After zeroSmaller: x = \" << x << \", y = \" << y << \"\\n\";\n    return 0;\n}\n```\n**Output:** `After zeroSmaller: x = 15, y = 0`",
+    "citation": {
+      "label": "Wikipedia · Pass by reference",
+      "url": "https://en.wikipedia.org/wiki/Pass_by_reference"
+    }
+  },
+  "sem2_cpp_2020_57_q3_s2": {
+    "text": "Write a C++ program to which replace all the words \"dog\" with \"cat\".",
+    "body": "```cpp\n#include <iostream>\n#include <string>\nusing namespace std;\n\nint main() {\n    string text;\n    cout << \"Enter a line of text: \";\n    getline(cin, text);\n\n    const string target = \"dog\", replacement = \"cat\";\n    size_t pos = 0;\n    while ((pos = text.find(target, pos)) != string::npos) {\n        text.replace(pos, target.length(), replacement);\n        pos += replacement.length();\n    }\n    cout << \"Updated text: \" << text << \"\\n\";\n    return 0;\n}\n```\n**Sample Output:** `\"my dog chased another dog\"` → `\"my cat chased another cat\"`. *(For strict whole-word matching, verify surrounding characters are non-alphanumeric.)*",
+    "citation": {
+      "label": "cppreference · std::basic_string",
+      "url": "https://en.cppreference.com/w/cpp/string/basic_string"
+    }
+  },
+  "sem2_cpp_2020_57_q4_s1": {
+    "text": "Compare and contrast dynamic memory allocation using the C++ operators new and delete, with dynamic memory allocation using the C standard library functions malloc and free.",
+    "body": "| Feature | `new` / `delete` (C++) | `malloc` / `free` (C) |\n|---|---|---|\n| Kind | Operators (built into language) | Standard library functions (`<cstdlib>`) |\n| Constructors / Destructors | **Calls** ctors/dtors automatically | Does **not** call ctors/dtors |\n| Return type | Strongly typed (`T*`), no cast needed | Returns `void*`, requires explicit cast |\n| Size calculation | Automatic from type | Must pass `sizeof(T)` manually |\n| On failure | Throws `std::bad_alloc` (default) | Returns `NULL` |\n| Array form | `new T[n]` paired with `delete[]` | Single `free()` call |\n*Never mix `new` with `free()` or `malloc()` with `delete`.*",
+    "citation": {
+      "label": "cppreference · new expression",
+      "url": "https://en.cppreference.com/w/cpp/language/new"
+    }
+  },
+  "sem2_cpp_2020_57_q4_s2": {
+    "text": "Write programs to evaluate the following function to 0.0001% accuracy:<br/> \\( SUM = 1 + \\left(\\frac{1}{2}\\right)^{2} + \\left(\\frac{1}{3}\\right)^{3} + \\left(\\frac{1}{4}\\right)^{4} + \\dots \\)",
+    "body": "Series: $\\text{SUM} = \\sum_{k=1}^{\\infty} \\left(\\frac{1}{k}\\right)^k = 1 + \\frac{1}{4} + \\frac{1}{27} + \\frac{1}{256} + \\dots$\nStop when the next term relative to the running sum drops below $0.0001\\% = 10^{-6}$:\n```cpp\n#include <iostream>\n#include <iomanip>\n#include <cmath>\nusing namespace std;\n\nint main() {\n    double sum = 0.0;\n    for (int k = 1; ; ++k) {\n        double term = pow(1.0 / k, k);\n        sum += term;\n        if (term / sum < 1e-6) break;\n    }\n    cout << fixed << setprecision(8) << \"SUM = \" << sum << \"\\n\";\n    return 0;\n}\n```\n**Converged Value:** `SUM ≈ 1.29128583` (reached by `k = 8`, where $(1/8)^8 \\approx 5.96 \\times 10^{-8} < 10^{-6}$).",
+    "citation": {
+      "label": "Wikipedia · C++",
+      "url": "https://en.wikipedia.org/wiki/C%2B%2B"
+    }
+  },
+  "sem2_cpp_2020_57_q5_s1": {
+    "text": "Create a class Rectangle. The class has attributes length and width, each of which defaults to 1. It has member functions that calculate the perimeter and the area of the rectangle. It has set and get functions for both length and width. The set functions should verify that length and width are each floating-point numbers larger than 0.0 and less than 20.0.",
+    "body": "```cpp\n#include <iostream>\nusing namespace std;\n\nclass Rectangle {\n    double length, width;\npublic:\n    Rectangle(double l = 1.0, double w = 1.0) : length(1.0), width(1.0) {\n        setLength(l);\n        setWidth(w);\n    }\n    void setLength(double l) {\n        if (l > 0.0 && l < 20.0) length = l;\n        else cout << \"Invalid length (must be in (0, 20)).\\n\";\n    }\n    void setWidth(double w) {\n        if (w > 0.0 && w < 20.0) width = w;\n        else cout << \"Invalid width (must be in (0, 20)).\\n\";\n    }\n    double getLength() const { return length; }\n    double getWidth() const { return width; }\n    double perimeter() const { return 2.0 * (length + width); }\n    double area() const { return length * width; }\n};\n\nint main() {\n    Rectangle r(5.0, 3.0);\n    cout << \"Perimeter: \" << r.perimeter() << \", Area: \" << r.area() << \"\\n\";\n    return 0;\n}\n```\n**Output:** `Perimeter: 16, Area: 15`",
+    "citation": {
+      "label": "cppreference · Classes",
+      "url": "https://en.cppreference.com/w/cpp/language/classes"
+    }
+  },
+  "sem2_cpp_2020_57_q5_s2": {
+    "text": "Assume that there is a class Derv that is derived from a base class Base. Write the decelerator for a derived-class constructor that takes one argument and passes this argument along to the constructor in the base class.",
+    "body": "The derived-class constructor forwards the argument to the base constructor using a **member initializer list**:\n```cpp\nclass Derv : public Base {\npublic:\n    Derv(int x) : Base(x) {\n        // Derived initialization here\n    }\n};\n```\n*(Note: \"decelerator\" in the paper is a typo for \"declarator\".)*",
+    "citation": {
+      "label": "Wikipedia · Constructor (OOP)",
+      "url": "https://en.wikipedia.org/wiki/Constructor_(object-oriented_programming)"
+    }
+  },
+  "sem2_cpp_2020_57_q6_s1": {
+    "text": "What is operator overloading? Write a program in C++ to overload unary minus operator.",
+    "body": "**Operator Overloading:** Redefining existing C++ operators for user-defined types so objects can be used with intuitive algebraic/stream syntax.\n```cpp\n#include <iostream>\nusing namespace std;\n\nclass Number {\n    int x;\npublic:\n    Number(int v = 0) : x(v) {}\n    Number operator-() const { return Number(-x); }\n    void show() const { cout << x << \"\\n\"; }\n};\n\nint main() {\n    Number a(15);\n    Number b = -a;\n    b.show(); // -15\n    return 0;\n}\n```",
+    "citation": {
+      "label": "cppreference · Operator overloading",
+      "url": "https://en.cppreference.com/w/cpp/language/operators"
+    }
+  },
+  "sem2_cpp_2020_57_q6_s2": {
+    "text": "A friend function cannot be used to overload the assignment operator =. Explain why.",
+    "body": "By C++ language rules, the **assignment operator (`=`) must be a non-static member function** (never a `friend` or free function) because:\n1. If you do not declare one, the compiler **automatically synthesizes** a default copy-assignment member `operator=`.\n2. If a non-member `friend operator=` were also allowed, every assignment `a = b;` would be **ambiguous** between the compiler-generated member version and the `friend` version.\n3. Assignment inherently requires a modifiable **lvalue** object of the class (`*this`) as its left-hand operand.",
+    "citation": {
+      "label": "cppreference · Operator overloading",
+      "url": "https://en.cppreference.com/w/cpp/language/operators"
+    }
+  },
+  "sem2_cpp_2020_57_q7_s1": {
+    "text": "Discuss why converting a base-class pointer to a derived-class pointer is considered dangerous by the compiler.",
+    "body": "Implicitly converting a **base-class pointer to a derived-class pointer (downcasting)** is unsafe because the base pointer may point to a plain `Base` object or a different derived class. Treating it as `Derived*` lets code access derived members that **do not exist**, causing **undefined behavior** (memory corruption or crashes). Use explicit `dynamic_cast<Derived*>(basePtr)` on polymorphic classes and check for `nullptr`.",
+    "citation": {
+      "label": "Wikipedia · Downcasting",
+      "url": "https://en.wikipedia.org/wiki/Downcasting"
+    }
+  },
+  "sem2_cpp_2020_57_q7_s2": {
+    "text": "What is a virtual function? Why we need virtual functions?",
+    "body": "**Virtual Function:** A member function declared with the `virtual` keyword in a base class that is intended to be overridden in derived classes.\n**Why Needed:** Without `virtual`, calling a method through a base pointer uses **static binding** (always calling the base version). With `virtual`, C++ performs **dynamic dispatch** via the vtable at runtime, calling the override matching the **actual object type** — enabling true runtime polymorphism.",
+    "citation": {
+      "label": "Wikipedia · Virtual function",
+      "url": "https://en.wikipedia.org/wiki/Virtual_function"
+    }
+  },
+  "sem2_cpp_2020_57_q8_s1": {
+    "text": "What are the different forms of inheritance? Give an example for each.",
+    "body": "1. **Single:** `class B : public A {};`\n2. **Multiple:** `class C : public A, public B {};`\n3. **Multilevel:** `class A {}; class B : public A {}; class C : public B {};`\n4. **Hierarchical:** `class B : public A {}; class C : public A {};`\n5. **Hybrid:** Combination of multiple forms (e.g., diamond: `B, C` inherit `virtual public A`, and `D` inherits `B, C`).",
+    "citation": {
+      "label": "cppreference · Derived classes",
+      "url": "https://en.cppreference.com/w/cpp/language/derived_class"
+    }
+  },
+  "sem2_cpp_2020_57_q8_s2": {
+    "text": "Write a program that uses a function template called min to determine the smaller of two arguments. Test the program using integer, character and floating-point number pairs.",
+    "body": "```cpp\n#include <iostream>\nusing namespace std;\n\ntemplate <typename T>\nT minVal(T a, T b) {\n    return (a < b) ? a : b;\n}\n\nint main() {\n    cout << \"int: \" << minVal(14, 9) << \"\\n\";\n    cout << \"char: \" << minVal('k', 'c') << \"\\n\";\n    cout << \"double: \" << minVal(4.5, 2.1) << \"\\n\";\n    return 0;\n}\n```\n**Output:** `int: 9`, `char: c`, `double: 2.1`\n*(Named `minVal` to avoid conflict with `std::min`.)*",
+    "citation": {
+      "label": "cppreference · Function template",
+      "url": "https://en.cppreference.com/w/cpp/language/function_template"
+    }
+  },
+  "sem2_cpp_2020_57_q9_s1": {
+    "text": "What is the relationship between function templates and overloading? Explain with the help of an example",
+    "body": "Both **function templates** and **function overloading** let multiple operations share one name, and they work together seamlessly:\n- Overloading writes **distinct bodies** for different parameter lists.\n- A function template generates **identical logic** across different types.\n- **Resolution order:** An **exact-match non-template overload** is preferred over a template instantiation; if none matches better, the template is instantiated.\n\n```cpp\n#include <iostream>\nusing namespace std;\n\ntemplate <typename T>\nvoid show(T x) { cout << \"Template: \" << x << \"\\n\"; }\n\nvoid show(int x) { cout << \"Non-template int: \" << x << \"\\n\"; }\n\nint main() {\n    show(5);    // Calls non-template int overload\n    show(3.14); // Instantiates template<double>\n    return 0;\n}\n```",
+    "citation": {
+      "label": "cppreference · Overload resolution",
+      "url": "https://en.cppreference.com/w/cpp/language/overload_resolution"
+    }
+  },
+  "sem2_cpp_2020_57_q9_s2": {
+    "text": "What are the advantages of using exception handling mechanism in a program? Explain with an example.",
+    "body": "**Advantages:** Clean separation of error-handling and normal logic, automatic propagation across call frames, deterministic resource cleanup via stack unwinding (RAII), and prevention of silent errors or crashes.\n```cpp\n#include <iostream>\n#include <stdexcept>\nusing namespace std;\n\nint main() {\n    double a = 10, b = 0;\n    try {\n        if (b == 0) throw runtime_error(\"Cannot divide by zero\");\n        cout << a / b << \"\\n\";\n    } catch (const runtime_error& e) {\n        cout << \"Error: \" << e.what() << \"\\n\";\n    }\n    return 0;\n}\n```",
+    "citation": {
+      "label": "cppreference · Exceptions",
+      "url": "https://en.cppreference.com/w/cpp/language/exceptions"
+    }
+  },
+  "sem2_cpp_2013_58_q2_s1": {
+    "text": "Define string. How does a string type differ from C type string?",
+    "body": "A **string** is a sequence of characters representing text.\n\n| Feature | C-style String (`char[]`) | C++ `std::string` |\n|---|---|---|\n| Storage | Fixed-size null-terminated `char` array (`'\\0'`) | Dynamically resized class object |\n| Concatenation / Copy | `strcat()`, `strcpy()` (risk of overflow) | `+`, `=` operators (memory-safe) |\n| Length | `strlen()` — $O(n)$ scan | `.length()` / `.size()` — $O(1)$ |\n| Comparison | `strcmp()` | `==`, `!=`, `<`, `>` operators |",
+    "citation": {
+      "label": "cppreference · std::basic_string",
+      "url": "https://en.cppreference.com/w/cpp/string/basic_string"
+    }
+  },
+  "sem2_cpp_2013_58_q2_s2": {
+    "text": "WAP in C++ that reads a particular string and displays the frequency of each character in the string.",
+    "body": "```cpp\n#include <iostream>\n#include <string>\nusing namespace std;\n\nint main() {\n    string s;\n    cout << \"Enter a string: \";\n    getline(cin, s);\n\n    int freq[256] = {0};\n    for (unsigned char ch : s) freq[ch]++;\n\n    for (int i = 0; i < 256; ++i) {\n        if (freq[i] > 0)\n            cout << \"'\" << static_cast<char>(i) << \"' : \" << freq[i] << \"\\n\";\n    }\n    return 0;\n}\n```",
+    "citation": {
+      "label": "cppreference · std::basic_string",
+      "url": "https://en.cppreference.com/w/cpp/string/basic_string"
+    }
+  },
+  "sem2_cpp_2013_58_q3_s1": {
+    "text": "What is ST? Describe with example.",
+    "body": "*(Note: \"ST\" in the paper is a typo for **STL — Standard Template Library**.)*\nThe **STL** is a generic library of C++ template components:\n1. **Containers:** Store data (`vector`, `list`, `deque`, `set`, `map`).\n2. **Algorithms:** Operate on ranges (`sort`, `find`, `count`, `binary_search`).\n3. **Iterators:** Connect algorithms and containers uniformly (like generalized pointers).\n\n```cpp\n#include <iostream>\n#include <vector>\n#include <algorithm>\nusing namespace std;\n\nint main() {\n    vector<int> v = {30, 10, 20};\n    sort(v.begin(), v.end());\n    for (int x : v) cout << x << \" \";\n    return 0;\n}\n```\n**Output:** `10 20 30`",
+    "citation": {
+      "label": "Wikipedia · Standard Template Library",
+      "url": "https://en.wikipedia.org/wiki/Standard_Template_Library"
+    }
+  },
+  "sem2_cpp_2013_58_q3_s2": {
+    "text": "WAP in C++ using the function count() to how many elements in a container have a specified value.",
+    "body": "```cpp\n#include <iostream>\n#include <vector>\n#include <algorithm>\nusing namespace std;\n\nint main() {\n    vector<int> nums = {2, 5, 3, 5, 8, 5, 1};\n    int target = 5;\n    auto occurrences = count(nums.begin(), nums.end(), target);\n    cout << target << \" appears \" << occurrences << \" times.\\n\";\n    return 0;\n}\n```\n**Output:** `5 appears 3 times.`",
+    "citation": {
+      "label": "cppreference · std::count",
+      "url": "https://en.cppreference.com/w/cpp/algorithm/count"
+    }
+  },
+  "sem2_cpp_2013_58_q4_s1": {
+    "text": "Explain exception handling and their types.",
+    "body": "**Exception Handling** detects and recovers from runtime anomalies using `try`, `throw`, and `catch`.\n**Types of Exceptions:**\n1. **Synchronous exceptions:** Caused by faulty program logic/data inside the execution flow (e.g., division by zero, out-of-range index, invalid cast) — **handled by C++ `try/catch`**.\n2. **Asynchronous exceptions:** Originate outside normal program flow (e.g., hardware interrupts, keyboard signals like `Ctrl+C`) — **not** handled by standard C++ `try/catch` (handled via OS signals/handlers).",
+    "citation": {
+      "label": "cppreference · Exceptions",
+      "url": "https://en.cppreference.com/w/cpp/language/exceptions"
+    }
+  },
+  "sem2_cpp_2013_58_q4_s2": {
+    "text": "WAP in C++ to demonstrate the use of multiple Catch statements.",
+    "body": "```cpp\n#include <iostream>\nusing namespace std;\n\nvoid test(int x) {\n    try {\n        if (x == 1) throw x;\n        else if (x == 2) throw 'A';\n        else if (x == 3) throw 3.14;\n    } catch (int i) {\n        cout << \"Caught int: \" << i << \"\\n\";\n    } catch (char c) {\n        cout << \"Caught char: \" << c << \"\\n\";\n    } catch (...) {\n        cout << \"Caught unknown/default exception.\\n\";\n    }\n}\n\nint main() {\n    test(1); test(2); test(3);\n    return 0;\n}\n```",
+    "citation": {
+      "label": "cppreference · Exceptions",
+      "url": "https://en.cppreference.com/w/cpp/language/exceptions"
+    }
+  },
+  "sem2_cpp_2013_58_q5_s1": {
+    "text": "Describe streams.",
+    "body": "In C++, a **stream** is an abstraction representing a sequential flow of bytes between a program and an I/O device (keyboard, console, file, or memory buffer).\n- **Input streams** (`istream`, `cin`, `ifstream`): flow data *into* the program.\n- **Output streams** (`ostream`, `cout`, `ofstream`): flow data *out of* the program.\n- **Bidirectional streams** (`iostream`, `fstream`): support both input and output.",
+    "citation": {
+      "label": "Wikipedia · Stream (computing)",
+      "url": "https://en.wikipedia.org/wiki/Stream_(computing)"
+    }
+  },
+  "sem2_cpp_2013_58_q5_s2": {
+    "text": "Write about the following functions: put(); get(); width(); getline(); fill().",
+    "body": "- **`put(ch)`:** Member of `ostream`; writes a **single character** `ch` to the output stream (e.g., `cout.put('A')`).\n- **`get(ch)`:** Member of `istream`; reads a **single character** (including whitespace/newlines) from the input stream.\n- **`width(n)`:** Sets the minimum field width for the **next** formatted I/O operation only (resets to 0 afterward).\n- **`getline(buf, size)`:** Reads an entire line of text (including spaces) up to `size - 1` characters or a newline delimiter.\n- **`fill(ch)`:** Sets the padding character (default space) used when output is narrower than the current field `width()`.",
+    "citation": {
+      "label": "Wikipedia · Stream (computing)",
+      "url": "https://en.wikipedia.org/wiki/Stream_(computing)"
+    }
+  },
+  "sem2_cpp_2013_58_q6_s1": {
+    "text": "Describe polymorphism with suitable examples.",
+    "body": "**Polymorphism (\"many forms\")** allows the same interface or function name to behave differently depending on types or objects:\n1. **Compile-time (Static):** Function overloading (`add(int,int)` vs `add(double,double)`), operator overloading (`c1 + c2`), and templates.\n2. **Run-time (Dynamic):** Method overriding using **`virtual` functions** invoked through a base-class pointer/reference, selecting the derived override at runtime via the vtable.",
+    "citation": {
+      "label": "Wikipedia · Polymorphism (CS)",
+      "url": "https://en.wikipedia.org/wiki/Polymorphism_(computer_science)"
+    }
+  },
+  "sem2_cpp_2013_58_q6_s2": {
+    "text": "WAP in C++ using array of pointers to accept desired number of integers and display their sum.",
+    "body": "```cpp\n#include <iostream>\n#include <vector>\nusing namespace std;\n\nint main() {\n    int n;\n    cout << \"Enter count of integers: \";\n    cin >> n;\n    vector<int> values(n);\n    vector<int*> ptrs(n);\n    for (int i = 0; i < n; ++i) {\n        cin >> values[i];\n        ptrs[i] = &values[i];\n    }\n    int sum = 0;\n    for (int i = 0; i < n; ++i) sum += *ptrs[i];\n    cout << \"Sum = \" << sum << \"\\n\";\n    return 0;\n}\n```",
+    "citation": {
+      "label": "cppreference · Pointer declaration",
+      "url": "https://en.cppreference.com/w/cpp/language/pointer"
+    }
+  },
+  "sem2_cpp_2013_58_q7_s1": {
+    "text": "What is inheritance? Describe its types with examples.",
+    "body": "**Inheritance** allows a derived class to reuse and extend a base class's properties and methods.\n**Types:**\n1. **Single** (`B : public A`)\n2. **Multiple** (`C : public A, public B`)\n3. **Multilevel** (`A → B → C`)\n4. **Hierarchical** (`B : public A`, `C : public A`)\n5. **Hybrid** (combination of two or more, e.g., diamond with `virtual public A`).",
+    "citation": {
+      "label": "cppreference · Derived classes",
+      "url": "https://en.cppreference.com/w/cpp/language/derived_class"
+    }
+  },
+  "sem2_cpp_2013_58_q8_s1": {
+    "text": "Explain 'this' pointer. Differentiate between overloaded functions and function templates.",
+    "body": "**`this` Pointer:** An implicit constant pointer available inside every non-static member function pointing to the **invoking object** itself. Used to disambiguate shadowed names (`this->x = x;`), support method chaining (`return *this;`), and check self-assignment (`if (this == &rhs)`).\n\n**Overloaded Functions vs. Function Templates:**\n| Aspect | Overloaded Functions | Function Templates |\n|---|---|---|\n| Code written | Separate definition per signature | Single generic definition |\n| Logic across types | Can differ completely | Same algorithm for all types |\n| Maintenance | Must update every overload | Update once |",
+    "citation": {
+      "label": "Wikipedia · this (computer programming)",
+      "url": "https://en.wikipedia.org/wiki/This_(computer_programming)"
+    }
+  },
+  "sem2_cpp_2013_58_q8_s2": {
+    "text": "What is a virtual function? WAP to demonstrate use of virtual functions.",
+    "body": "**Virtual Function:** A member function declared `virtual` in a base class so derived overrides are resolved at **runtime** via base pointers/references.\n```cpp\n#include <iostream>\nusing namespace std;\n\nclass Animal {\npublic:\n    virtual void sound() const { cout << \"Generic sound\\n\"; }\n    virtual ~Animal() = default;\n};\n\nclass Dog : public Animal {\npublic:\n    void sound() const override { cout << \"Bark\\n\"; }\n};\n\nint main() {\n    Animal* a = new Dog();\n    a->sound(); // Bark (dynamic dispatch)\n    delete a;\n    return 0;\n}\n```",
+    "citation": {
+      "label": "Wikipedia · Virtual function",
+      "url": "https://en.wikipedia.org/wiki/Virtual_function"
+    }
+  },
+  "sem2_cpp_2013_58_q9_s1": {
+    "text": "Explain friend function along with example.",
+    "body": "**Friend Function:** A non-member function granted access to a class's `private` and `protected` members using the `friend` keyword inside the class.\n```cpp\n#include <iostream>\nusing namespace std;\n\nclass Box {\n    int width;\npublic:\n    Box(int w) : width(w) {}\n    friend void printWidth(const Box& b);\n};\n\nvoid printWidth(const Box& b) {\n    cout << \"Width: \" << b.width << \"\\n\";\n}\n\nint main() {\n    Box b(10);\n    printWidth(b);\n    return 0;\n}\n```",
+    "citation": {
+      "label": "cppreference · Friend declaration",
+      "url": "https://en.cppreference.com/w/cpp/language/friend"
+    }
+  },
+  "sem2_cpp_2013_58_q9_s2": {
+    "text": "Describe type conversion with examples.",
+    "body": "**Type Conversion** converts a value from one data type to another:\n1. **Implicit (automatic):** Performed by the compiler (e.g., `int i = 5; double d = i;`).\n2. **Explicit (type casting):** Requested by the programmer via `static_cast<int>(3.9)`, `dynamic_cast`, `const_cast`, or `reinterpret_cast`.\n3. **Class conversions:**\n   - *Basic → Class:* Single-argument converting constructor (`Distance(double m)`).\n   - *Class → Basic:* Conversion operator (`operator double() const`).\n   - *Class → Class:* Converting constructor or conversion operator.",
+    "citation": {
+      "label": "Wikipedia · Type conversion",
+      "url": "https://en.wikipedia.org/wiki/Type_conversion"
+    }
   }
 }
