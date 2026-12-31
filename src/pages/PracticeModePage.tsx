@@ -132,6 +132,21 @@ const PracticeMode: React.FC<{ id?: string }> = ({ id }) => {
     }
   };
 
+  useEffect(() => {
+    const navigateQuestions = (event: KeyboardEvent) => {
+      if (event.defaultPrevented || event.altKey || event.ctrlKey || event.metaKey || event.shiftKey ||
+          document.querySelector('[role="dialog"]') ||
+          (event.target instanceof Element && event.target.closest('input, textarea, select, [contenteditable]'))) return;
+      if (event.key !== 'ArrowLeft' && event.key !== 'ArrowRight') return;
+      event.preventDefault();
+      const step = event.key === 'ArrowRight' ? 1 : -1;
+      setCurrentIndex(i => Math.max(0, Math.min(activeItems.length - 1, i + step)));
+    };
+    if (showScoreModal || !activeItems.length) return;
+    window.addEventListener('keydown', navigateQuestions);
+    return () => window.removeEventListener('keydown', navigateQuestions);
+  }, [activeItems.length, showScoreModal]);
+
   const handleOptionSelect = (optIndex: number) => {
     if (!currentItem) return;
     setUserAnswers(prev => {
@@ -614,7 +629,7 @@ const PracticeMode: React.FC<{ id?: string }> = ({ id }) => {
       {/* Navigation Buttons Row */}
       <div className="flex items-center justify-between gap-4">
         <button
-          onClick={handlePrev}
+          title="Previous question (←)" onClick={handlePrev}
           disabled={safeIndex === 0}
           className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:bg-slate-50 dark:hover:bg-slate-800 text-slate-700 dark:text-slate-200 disabled:opacity-40 disabled:cursor-not-allowed transition shadow-xs cursor-pointer"
         >
@@ -638,7 +653,7 @@ const PracticeMode: React.FC<{ id?: string }> = ({ id }) => {
         )}
 
         <button
-          onClick={handleNext}
+          title="Next question (→)" onClick={handleNext}
           disabled={safeIndex === activeItems.length - 1}
           className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-indigo-600 text-white hover:bg-indigo-500 disabled:opacity-40 disabled:cursor-not-allowed transition shadow-md shadow-indigo-500/20 cursor-pointer"
         >

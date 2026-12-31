@@ -15,11 +15,12 @@ import { StarFrequency } from '../ui/StarFrequency';
 import { formatBTechYear } from '../../utils/formatters';
 
 interface PaperCardProps {
+  compact?: boolean;
   paper: PaperCatalogItem;
   onBookmarkChange?: () => void;
 }
 
-export const PaperCard: React.FC<PaperCardProps> = ({ paper, onBookmarkChange }) => {
+export const PaperCard: React.FC<PaperCardProps> = ({ paper, onBookmarkChange, compact }) => {
   const [isBookmarked, setIsBookmarked] = useState(() => storageService.isPaperBookmarked(paper.id));
 
   const branchKey = paper.branch || curriculumService.detectBranch(paper.exam_code, paper.subject_code);
@@ -52,6 +53,22 @@ export const PaperCard: React.FC<PaperCardProps> = ({ paper, onBookmarkChange })
     setIsBookmarked(added);
     if (onBookmarkChange) onBookmarkChange();
   };
+
+  if (compact) return (
+    <article className="flex items-center gap-2 sm:gap-4 bg-white dark:bg-slate-900 hover:bg-indigo-50 dark:hover:bg-slate-800 px-3 sm:px-5 py-3">
+      <span className="font-mono text-sm font-semibold text-indigo-700 dark:text-indigo-300">{paper.year}</span>
+      <Link className="min-w-0 flex-1" to={`/paper/${paper.id}`} onClick={recordHistory}>
+        <h3 className="text-sm sm:text-base font-semibold dark:text-white">{paper.subject_name}{paper.variant && " · " + paper.variant}</h3>
+        <p className="mt-1 text-xs text-slate-600 dark:text-slate-300">{paper.exam_code}{paper.alternateCode && ' / ' + paper.alternateCode} · {branchMeta.shortName} · {formatBTechYear(paper.semester)}<span className="hidden sm:inline"> · {paper.question_count} questions</span></p>
+      </Link>
+      <button type="button" className="cursor-pointer p-2 text-indigo-600 dark:text-indigo-300" aria-pressed={isBookmarked} aria-label={`Bookmark ${paper.subject_name} ${paper.year}`} onClick={handleBookmarkToggle}>
+        <Bookmark size={18} fill={isBookmarked ? 'currentColor' : 'none'} />
+      </button>
+      <Link to={`/practice/${paper.id}`} onClick={recordHistory} className="flex items-center gap-2 rounded-lg px-3 py-2.5 text-sm font-medium bg-indigo-600 text-white hover:bg-indigo-500" aria-label={`Practice ${paper.subject_name}`}>
+        <PlayCircle size={17}/><span className="hidden sm:inline">Practice</span>
+      </Link>
+    </article>
+  );
 
   return (
     <div className="group relative bg-white dark:bg-slate-900/90 border border-slate-200 dark:border-slate-800/90 hover:border-slate-400 dark:hover:border-slate-600 rounded-2xl p-4 sm:p-5 shadow-xs hover:shadow-sm transition-all flex flex-col justify-between max-w-full overflow-hidden">

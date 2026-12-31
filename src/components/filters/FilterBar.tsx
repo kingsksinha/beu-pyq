@@ -28,6 +28,7 @@ export const FilterBar: React.FC<FilterBarProps> = ({
   onResetFilters
 }) => {
   // Count matches for each possible subject with the other filters applied.
+  const [expanded, setExpanded] = React.useState(false);
   const availableSubjects = useMemo(() => {
     const pool = dataService.filterAndSort(catalog, { ...filters, subject: 'ALL' });
     const counts = new Map<string, number>();
@@ -82,9 +83,13 @@ export const FilterBar: React.FC<FilterBarProps> = ({
       <div className="flex flex-wrap items-center justify-between gap-3">
         <div className="flex items-center gap-2">
           <Filter className="w-4 h-4 text-slate-700 dark:text-slate-300" />
-          <h2 className="font-bold text-sm text-slate-900 dark:text-white">Filter & Sort Papers</h2>
+          <h2 className="hidden sm:block font-bold text-sm text-slate-900 dark:text-white">Filters</h2>
+          <button type="button" className="sm:hidden py-2 text-sm font-semibold text-indigo-600 dark:text-indigo-300"
+            aria-expanded={expanded} aria-controls="paper-filters" onClick={() => setExpanded(!expanded)}>
+            {expanded ? 'Hide filters' : 'Show filters'}
+          </button>
           <span className="text-xs text-slate-500 dark:text-slate-400 font-medium">
-            (Showing {totalMatches} of {totalPapers})
+            {totalMatches} of {totalPapers} papers
           </span>
         </div>
 
@@ -104,7 +109,7 @@ export const FilterBar: React.FC<FilterBarProps> = ({
         </div>
       </div>
 
-      {/* Select Controls Grid */}
+      <div id="paper-filters" className={expanded ? "space-y-4" : "hidden sm:block space-y-4"}>
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-2.5 sm:gap-3">
         {/* Academic Year Filter (1st to 4th Year) */}
         <div>
@@ -228,6 +233,7 @@ export const FilterBar: React.FC<FilterBarProps> = ({
         </label>
       </div>
 
+      </div>
       {/* Active Filter Chips */}
       <ActiveFilterChips
         filters={filters}

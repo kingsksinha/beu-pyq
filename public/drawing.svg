@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 320" fill="none" stroke-linejoin="round">
+  <defs>
+    <pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse"><path d="M0 7L7 0" stroke="#9aeaff" opacity=".25"/></pattern>
+    <marker id="tip" viewBox="0 0 8 8" refX="7" refY="4" orient="auto-start-reverse" markerWidth="7" markerHeight="7"><path d="M0 0L8 4 0 8 2 4Z" fill="#9aeaff"/></marker>
+  </defs>
+  <g stroke="#9aeaff" opacity=".46" stroke-dasharray="5 6">
+    <path d="M8 154L354 316M64 311L438 136M36 102L392 268M44 252L433 70M144 6V296M278 4V265"/>
+  </g>
+  <g stroke="#b6edff" stroke-width="1.8">
+    <path fill="#2c4997" d="M40 168L182 102 390 199 248 265Z"/>
+    <path fill="#233979" d="M40 168L248 265V287L40 190Z"/>
+    <path fill="url(#hatch)" d="M40 168L248 265V287L40 190Z"/>
+    <path fill="#1c306c" d="M248 265L390 199V221L248 287Z"/>
+    <path fill="#395fae" d="M102 197V139C102 86 129 64 159 78L266 28C306 10 345 66 345 129V178L238 228V207Z"/>
+    <path fill="#1c326f" d="M102 197V139C102 77 133 56 170 84S238 155 238 207V260Z"/>
+    <path fill="#4266ad" d="M238 260V207C238 155 207 112 170 84L159 78 266 28C306 10 345 66 345 129V210Z"/>
+    <path fill="#152755" d="M136 152C136 124 152 112 170 121S204 158 204 184 188 224 170 215 136 178 136 152Z"/>
+    <path d="M154 201Q151 154 193 151M238 207L345 157" opacity=".6"/>
+    <path fill="#152755" d="M255 236L310 210 335 222 280 248Z"/>
+  </g>
+  <g stroke="#98f3ff" stroke-width="1.3">
+    <path stroke-dasharray="9 4 2 4" d="M170 56V250M104 137L226 194M92 204L382 69"/>
+    <path d="M37 202L12 231M243 294L228 313M350 48L401 24M360 204L434 170"/>
+    <path marker-start="url(#tip)" marker-end="url(#tip)" d="M23 221L216 311M392 51L392 188M62 68L134 112"/>
+  </g>
+  <g font-family="monospace" font-size="15" fill="#a5f3fc"><text x="28" y="62">R20</text><text x="85" y="271" transform="rotate(25 85 271)">100</text><text x="402" y="125">50</text></g>
+</svg>

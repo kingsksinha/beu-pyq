@@ -1,6 +1,6 @@
 import React, { useEffect, useMemo, useState } from 'react';
 import { useSearchParams } from 'react-router-dom';
-import { Compass, FileQuestion } from 'lucide-react';
+import { Search, LayoutGrid, List, FileQuestion } from 'lucide-react';
 import { FilterBar } from '../components/filters/FilterBar';
 import { PaperCard } from '../components/paper/PaperCard';
 import { dataService, matchesBranch } from '../services/dataService';
@@ -8,6 +8,9 @@ import type { FilterState, PaperCatalogItem, SortMode, SubjectItem } from '../ty
 
 export const PapersExplorerPage: React.FC = () => {
   const [searchParams, setSearchParams] = useSearchParams();
+  const [compact, setCompact] = useState(() => {
+    try { return localStorage.getItem('pyq-layout') === 'list'; } catch { return false; }
+  });
   const [catalog, setCatalog] = useState<PaperCatalogItem[]>([]);
   const [subjects, setSubjects] = useState<SubjectItem[]>([]);
   const [loading, setLoading] = useState(true);
@@ -130,16 +133,28 @@ export const PapersExplorerPage: React.FC = () => {
     <div className="space-y-6">
       {/* Header */}
       <div>
-        <div className="flex items-center gap-2 text-indigo-600 dark:text-indigo-400 text-xs font-bold uppercase tracking-wider">
-          <Compass className="w-4 h-4" />
-          <span>Complete Repository Archive</span>
+        <h1 className="text-2xl sm:text-3xl font-bold tracking-tight text-slate-900 dark:text-white">Question papers</h1>
+        <p className="mt-1 text-sm text-slate-600 dark:text-slate-400">Bihar Engineering University · {catalog.length} papers across {subjects.length} subjects</p>
+        <div className="mt-5 flex items-center gap-2">
+          <div className="flex flex-1 min-w-0 items-center gap-2 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 px-3 focus-within:ring-2 focus-within:ring-indigo-500">
+            <Search size={19} className="shrink-0 text-slate-500" />
+            <input type="search" aria-label="Search papers" placeholder="Subject, code or year" value={filters.query}
+              onChange={e => handleFilterChange({ query: e.target.value })}
+              className="min-w-0 w-full bg-transparent py-3 text-base outline-none dark:text-white" />
+          </div>
+          <div className="flex rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 p-1">
+            {[false, true].map(list => (
+              <button key={String(list)} aria-pressed={compact === list} title={list ? 'List view' : 'Grid view'}
+                onClick={() => {
+                  setCompact(list);
+                  try { localStorage.setItem('pyq-layout', list ? 'list' : 'grid'); } catch { /* Session only */ }
+                }}
+                className="p-2.5 rounded-lg text-slate-500 dark:text-slate-300 aria-pressed:bg-indigo-600 aria-pressed:text-white cursor-pointer">
+                {list ? <List size={18}/> : <LayoutGrid size={18}/>}
+              </button>
+            ))}
+          </div>
         </div>
-        <h1 className="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white mt-1">
-          All Question Papers
-        </h1>
-        <p className="text-xs sm:text-sm text-slate-500 dark:text-slate-400 mt-1">
-          Filter and sort across all {catalog.length} B.Tech examination papers from Bihar Engineering University
-        </p>
       </div>
 
       {/* Filter and Sort Bar */}
@@ -156,9 +171,9 @@ export const PapersExplorerPage: React.FC = () => {
 
       {/* Papers Grid */}
       {filteredPapers.length > 0 ? (
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+        <div className={compact ? "divide-y divide-slate-200 dark:divide-slate-800 border border-slate-200 dark:border-slate-800 rounded-xl overflow-hidden" : "grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-4"}>
           {filteredPapers.map(paper => (
-            <PaperCard key={paper.id} paper={paper} />
+            <PaperCard compact={compact} key={paper.id} paper={paper} />
           ))}
         </div>
       ) : (

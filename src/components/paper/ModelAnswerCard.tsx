@@ -4,6 +4,22 @@ import { modelAnswerService } from '../../services/modelAnswerService';
 import type { ModelAnswer } from '../../services/modelAnswerService';
 import { MathText } from '../ui/MathText';
 
+// A single preference keeps every open solution in the same reading size.
+const readerListeners = new Set<() => void>();
+let largeText = false;
+try { largeText = localStorage.getItem('pyq-reader') === 'large'; } catch { /* Storage disabled */ }
+
+function subscribeReader(listener: () => void) {
+  readerListeners.add(listener);
+  return () => { readerListeners.delete(listener); };
+}
+
+function toggleReader() {
+  largeText = !largeText;
+  try { localStorage.setItem('pyq-reader', largeText ? 'large' : 'normal'); } catch { /* Session only */ }
+  readerListeners.forEach(listener => listener());
+}
+
 interface ModelAnswerCardProps {
   questionId: string;
   questionText: string;
@@ -27,6 +43,7 @@ export const ModelAnswerCard: React.FC<ModelAnswerCardProps> = ({
   isAttempted = true,
   onReveal
 }) => {
+  const large = React.useSyncExternalStore(subscribeReader, () => largeText);
   const [isExpanded, setIsExpanded] = useState(defaultExpanded);
   const [manualUnlocked, setManualUnlocked] = useState(false);
 
@@ -293,14 +310,17 @@ export const ModelAnswerCard: React.FC<ModelAnswerCardProps> = ({
             </div>
           )}
 
-          {/* Step-by-Step Points */}
+          <button type="button" aria-pressed={large} onClick={toggleReader}
+            className="print:hidden rounded-lg border border-indigo-300 dark:border-indigo-700 px-3 py-2 text-sm text-indigo-700 dark:text-indigo-300 cursor-pointer">
+            {large ? 'Standard text' : 'Larger text'}
+          </button>
           <div className="space-y-3">
             {modelAnswer.points.map((pt, idx) => (
               <div key={idx} className="space-y-1">
                 <h5 className="text-xs font-bold text-slate-900 dark:text-slate-100">
                   <MathText text={pt.heading} inline />
                 </h5>
-                <div className={`text-xs sm:text-sm text-slate-700 dark:text-slate-300 leading-relaxed pl-2.5 border-l-2 ${
+                <div className={`${large ? "text-lg" : "text-sm sm:text-base"} max-w-[76ch] text-slate-700 dark:text-slate-300 leading-relaxed pl-2.5 border-l-2 ${
                   isMcq ? 'border-emerald-300 dark:border-emerald-600' : 'border-indigo-300 dark:border-indigo-600'
                 }`}>
                   <MathText className="whitespace-pre-wrap" text={pt.body} />
