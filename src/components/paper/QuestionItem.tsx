@@ -170,11 +170,17 @@ const SubQuestionRow: React.FC<SubQuestionRowProps> = ({
           </span>
 
           <div className="flex-1 min-w-0">
-            <MathText
-              question
-              text={cleanSubText || sub.text}
-              className="text-sm sm:text-[15px] text-slate-800 dark:text-slate-100 leading-relaxed print:text-black break-words"
-            />
+            {(cleanSubText || sub.text).trim() ? (
+              <MathText
+                question
+                text={cleanSubText || sub.text}
+                className="text-sm sm:text-[15px] text-slate-800 dark:text-slate-100 leading-relaxed print:text-black break-words"
+              />
+            ) : (
+              <p className="text-sm italic text-slate-500 dark:text-slate-400 leading-relaxed">
+                Question text unavailable in this transcript — refer to the original exam paper.
+              </p>
+            )}
           </div>
           <span className="hidden print:inline-block font-mono text-xs font-bold text-black shrink-0">
             [{resolvedMarks}]
