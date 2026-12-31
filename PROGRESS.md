@@ -11,19 +11,24 @@ Run `npm test` (or `node scripts/audit_answers.mjs`) to reproduce:
 | Examination papers | 508 | 508 | 0 |
 | Subjects | 125 | 125 | 0 |
 | Total subquestions | 12,738 | 12,738 | 0 |
-| Total `src/data/solutions.json` entries | **6,534** | 6,437 | +97 |
+| Total `src/data/solutions.json` entries | **6,601** | 6,534 | +67 |
 | Referenced MCQ answers | **3,731** | 3,731 | 0 |
-| Referenced written answers | **2,596** | 2,499 | +97 |
+| Referenced written answers | **2,663** | 2,596 | +67 |
 | Referenced but ungraded MCQs | **207** | 207 | 0 |
 | Unverified study notes | **0** | 0 | 0 |
 | Missing question statements | 110 | 110 | 0 |
-| Missing solutions | **6,094** | 6,191 | -97 |
+| Missing solutions | **6,027** | 6,094 | -67 |
 
 Note: Solutions are academically referenced study solutions, not official BEU answer keys.
 
 ## Completed Batches
 
-### Written Batches 132–134 (current) — 97 Object-Oriented Programming / C++ (`sem2_cpp`, 2013–2024) Solutions (100% of `sem2_cpp`!)
+### Written Batches 135–136 (current) — 67 Analog Electronics (`sem2_analog`, 2023–2024) Solutions
+- **Batch 135** (+34): **`sem2_analog_2024_100302`** (18/18) & **`sem2_analog_2024_11`** (16/16). BJT differential amplifier, Wien bridge oscillator, 5.1 V Zener regulator design, Schmitt trigger, clamping circuit, MOSFET CLM, triangular wave generator, first-order Butterworth LPF, FWR ripple/PIV, BJT biasing comparison, current mirror, MOSFET $g_m$, Zener/avalanche breakdown, hybrid-$\pi$ model, 30-0-30 V FWR numerical (`24.55 V, 6.03 W, 8.18 W, 73.69%, 10%`), CE characteristics, exact voltage-divider bias, ideal op-amp, R–2R ladder DAC, SAR ADC, JFET, Colpitts & RC phase-shift oscillators, D-MOSFET, Class-A/B power amplifiers (`25%/50%/78.5%`). 3 missing-figure prompts (`q2_s2`, `q4_s2`, `q6_s2`) flagged honestly with general methods.
+- **Batch 136** (+33): **`sem2_analog_2023_12`** (25/25) & **`sem2_analog_2023_13`** (8/8). FWR advantages, diode equation, CB/CE/CC configs, stability factor, MOSFET classification, pinch-off, slew rate, instrumentation amplifier, p–n junction depletion layer, HWR, BJT $\alpha/\beta$ numerical (`6.38 mA, 0.9969, 319`), CE hybrid model, E-MOSFET, FET small-signal model, oscillator frequency stability, differential amplifier configs, active LPF design, MOS switch, op-amp block diagram, series clipper, BJT vs FET, ZCD & precision rectifier, Hartley oscillator, voltage-series/shunt/current-series feedback, current mirror transfer ratio, and multistage bandwidth.
+- **Remaining in `sem2_analog`:** `sem2_analog_2022_14` (25) & `sem2_analog_2020_15` (32) = 57 remaining!
+
+### Written Batches 132–134 (`c979d95`) — 97 Object-Oriented Programming / C++ (`sem2_cpp`, 2013–2024) Solutions (100% of `sem2_cpp`!)
 - **Batch 132** (+30): **`sem2_cpp_2024_100313`** (16/16) & **`sem2_cpp_2022_55`** (14/14). OOP vs procedural, loop comparisons & Fibonacci, overloaded `area()`, `std::string` operations, `struct` vs `class`, constructors/destructors (`Account`), operator overloading (`Complex` `+`/`-`, unary `-`), function template `maximum()`, virtual base class (diamond problem), single/multiple inheritance, abstract class & pure virtual functions (`BEU Patna`), `void*`, pointer-to-member-function, array/pointer arithmetic, exception handling & stack unwinding, downcasting safety, access modifiers, friend functions, dangling pointers, and base-member hiding.
 - **Batch 133** (+26): **`sem2_cpp_2020_56`** (26/26). File input (`ifstream::open`), derived classes, access protection, abstract class vs interface, `catch`, multiple outputs via reference, mutators, default constructor, multiple inheritance, compile-time vs run-time polymorphism, name reversal, 4-function calculator, duplicate-filtering array, file character count, dynamic binding, `Circle` & `BankAccount` (10 customers), dynamic init, overloaded `==`, `protected` vs `private`, hierarchical inheritance, `maxOfThree` template, class templates + inheritance, and exception restrictions (`throw(...)` vs `noexcept`).
 - **Batch 134** (+41): **`sem2_cpp_2020_57`** (26/26) & **`sem2_cpp_2013_58`** (15/15). `void*` vs typed pointers, operator precedence, avoiding `goto`, `::` scope resolution, multilevel inheritance, currency converter, CLI factorial, `zeroSmaller`, word replacement, `new/delete` vs `malloc/free`, series `∑(1/k)^k ≈ 1.29128583`, validated `Rectangle`, base ctor initializer list, why `operator=` cannot be friend, `minVal` template, C-string vs `std::string`, char frequency, STL & `std::count`, sync vs async exceptions, multiple `catch`, streams (`put`/`get`/`width`/`getline`/`fill`), array of pointers sum, `this` pointer, virtual functions, friend function, and type conversions.
