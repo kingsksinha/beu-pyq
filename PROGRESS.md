@@ -11,19 +11,23 @@ Run `npm test` (or `node scripts/audit_answers.mjs`) to reproduce:
 | Examination papers | 508 | 508 | 0 |
 | Subjects | 125 | 125 | 0 |
 | Total subquestions | 12,738 | 12,738 | 0 |
-| Total `src/data/solutions.json` entries | **6,601** | 6,534 | +67 |
+| Total `src/data/solutions.json` entries | **6,658** | 6,601 | +57 |
 | Referenced MCQ answers | **3,731** | 3,731 | 0 |
-| Referenced written answers | **2,663** | 2,596 | +67 |
+| Referenced written answers | **2,720** | 2,663 | +57 |
 | Referenced but ungraded MCQs | **207** | 207 | 0 |
 | Unverified study notes | **0** | 0 | 0 |
 | Missing question statements | 110 | 110 | 0 |
-| Missing solutions | **6,027** | 6,094 | -67 |
+| Missing solutions | **5,970** | 6,027 | -57 |
 
 Note: Solutions are academically referenced study solutions, not official BEU answer keys.
 
 ## Completed Batches
 
-### Written Batches 135–136 (current) — 67 Analog Electronics (`sem2_analog`, 2023–2024) Solutions
+### Written Batch 137 (current) — 57 Analog Electronics (`sem2_analog`, 2020 & 2022) Solutions (100% of `sem2_analog`!)
+- **Batch 137** (+57): **`sem2_analog_2022_14`** (25/25) & **`sem2_analog_2020_15`** (32/32). Avalanche/Zener breakdown, series reverse-biased diode numerical (90 V & 110 V with/without 10 MΩ shunts), ripple/TUF/PIV/efficiency, HWR capacitor filter, Ebers–Moll model, hybrid-$\pi$ ($f_T = 100\text{ MHz}, r_{b'e} = 500\,\Omega, r_{bb'} = 100\,\Omega$), inverting/non-inverting amp design, fixed-bias stability factors, Miller's theorem, voltage-divider bias Q-point (flagged printed `R1=39k, R2=82k` saturates BJT: `I_C,sat ≈ 4.14 mA, V_CE ≈ 0.2 V, S = 22.51`!), op-amp GBP (`30 kHz, 75`), 3-op-amp instrumentation amp derivation, JFET Shockley (`V_GS = -1.90 V, g_m = 2.31 mS`), CC emitter follower, cascaded gain (`8000 / 78.06 dB`), high-freq emitter follower, $f_T$ numerical (`50 MHz, 250, 5, 0.5`), phase-shift oscillator (`64.97 Hz`), negative feedback (`A_f = 8, 13.98 dB, T = 4`), and bandwidth extension proof. 4 missing-figure prompts (`2022_14 q4_s2, q5_s2, q7_s1, q8_s1`) flagged honestly with exact general formulas.
+- **MILESTONE:** **100% completion of `sem2_analog`** (`0` remaining across all 6 papers) — **7th core Year-2 subject done (`sem2_cn`, `sem2_de`, `sem2_discrete`, `sem2_coa`, `sem2_daa`, `sem2_cpp`, `sem2_analog`)!** **6,658 total solutions — crossed `< 6,000` missing solutions (`5,970` left)!**
+
+### Written Batches 135–136 (`2ce7f6a`) — 67 Analog Electronics (`sem2_analog`, 2023–2024) Solutions
 - **Batch 135** (+34): **`sem2_analog_2024_100302`** (18/18) & **`sem2_analog_2024_11`** (16/16). BJT differential amplifier, Wien bridge oscillator, 5.1 V Zener regulator design, Schmitt trigger, clamping circuit, MOSFET CLM, triangular wave generator, first-order Butterworth LPF, FWR ripple/PIV, BJT biasing comparison, current mirror, MOSFET $g_m$, Zener/avalanche breakdown, hybrid-$\pi$ model, 30-0-30 V FWR numerical (`24.55 V, 6.03 W, 8.18 W, 73.69%, 10%`), CE characteristics, exact voltage-divider bias, ideal op-amp, R–2R ladder DAC, SAR ADC, JFET, Colpitts & RC phase-shift oscillators, D-MOSFET, Class-A/B power amplifiers (`25%/50%/78.5%`). 3 missing-figure prompts (`q2_s2`, `q4_s2`, `q6_s2`) flagged honestly with general methods.
 - **Batch 136** (+33): **`sem2_analog_2023_12`** (25/25) & **`sem2_analog_2023_13`** (8/8). FWR advantages, diode equation, CB/CE/CC configs, stability factor, MOSFET classification, pinch-off, slew rate, instrumentation amplifier, p–n junction depletion layer, HWR, BJT $\alpha/\beta$ numerical (`6.38 mA, 0.9969, 319`), CE hybrid model, E-MOSFET, FET small-signal model, oscillator frequency stability, differential amplifier configs, active LPF design, MOS switch, op-amp block diagram, series clipper, BJT vs FET, ZCD & precision rectifier, Hartley oscillator, voltage-series/shunt/current-series feedback, current mirror transfer ratio, and multistage bandwidth.
 - **Remaining in `sem2_analog`:** `sem2_analog_2022_14` (25) & `sem2_analog_2020_15` (32) = 57 remaining!

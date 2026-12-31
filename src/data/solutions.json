@@ -80120,5 +80120,461 @@
       "label": "Wikipedia · Negative-feedback amplifier",
       "url": "https://en.wikipedia.org/wiki/Negative-feedback_amplifier"
     }
+  },
+  "sem2_analog_2022_14_q1_s1": {
+    "text": "What is avalanche multiplication?",
+    "body": "**Avalanche multiplication** occurs in a strongly reverse-biased p–n junction when thermally generated minority carriers accelerate under the high electric field, collide with crystal lattice atoms, and knock out new electron–hole pairs (**impact ionization**). These secondary carriers cause further ionizing collisions, multiplying reverse current rapidly.",
+    "citation": {
+      "label": "Wikipedia · Zener diode",
+      "url": "https://en.wikipedia.org/wiki/Zener_diode"
+    }
+  },
+  "sem2_analog_2022_14_q1_s2": {
+    "text": "Compare CE, CC and CB for current gain, voltage gain, input and output impedance.",
+    "body": "| Parameter | CE | CC (Emitter Follower) | CB |\n|---|---|---|---|\n| Current gain $A_i$ | High ($\\beta$) | High ($\\beta + 1$) | $< 1$ ($\\alpha$) |\n| Voltage gain $A_v$ | High | $\\approx 1$ | High |\n| Input impedance $Z_i$ | Moderate (k$\\Omega$) | Very high | Low ($\\Omega$) |\n| Output impedance $Z_o$ | High | Low | Very high |\n| Phase shift | $180^\\circ$ | $0^\\circ$ | $0^\\circ$ |",
+    "citation": {
+      "label": "Wikipedia · Bipolar junction transistor",
+      "url": "https://en.wikipedia.org/wiki/Bipolar_junction_transistor"
+    }
+  },
+  "sem2_analog_2022_14_q1_s3": {
+    "text": "Junction transistor is an active device. Justify.",
+    "body": "A BJT is an **active device** because it can draw DC power from an external supply and deliver **power gain** ($P_{\\text{out}} > P_{\\text{in}}$) to an AC signal, controlling a large collector current with a small base current ($I_C = \\beta I_B$).",
+    "citation": {
+      "label": "Wikipedia · Bipolar junction transistor",
+      "url": "https://en.wikipedia.org/wiki/Bipolar_junction_transistor"
+    }
+  },
+  "sem2_analog_2022_14_q1_s4": {
+    "text": "Write the equation of a diode and draw its VI characteristics.",
+    "body": "**Shockley diode equation:**\n$$I = I_s \\left(e^{\\frac{V}{\\eta V_T}} - 1\\right)$$\nwhere $I_s$ = reverse saturation current, $V$ = applied voltage, $\\eta$ = ideality factor ($1$ for Ge, $1\\text{–}2$ for Si), and $V_T = kT/q \\approx 26\\text{ mV}$ at $300\\text{ K}$.\n- *Forward ($V>0$):* Exponential rise above cut-in ($0.7\\text{ V}$ Si).\n- *Reverse ($V<0$):* Small flat $-I_s$ until breakdown $V_{BR}$.",
+    "citation": {
+      "label": "Wikipedia · Diode",
+      "url": "https://en.wikipedia.org/wiki/Diode"
+    }
+  },
+  "sem2_analog_2022_14_q1_s5": {
+    "text": "What is early effect in bipolar junction transistors?",
+    "body": "**Early effect (Base-width modulation):** As reverse-bias collector-base voltage $V_{CB}$ increases, the CB depletion region widens into the base, **narrowing the effective base width**. This reduces base recombination, increases $\\alpha$ and $\\beta$, increases $I_C$ slightly with $V_{CE}$ (causing finite output resistance $r_o = V_A/I_C$), and can eventually cause **punch-through**.",
+    "citation": {
+      "label": "Wikipedia · Bipolar junction transistor",
+      "url": "https://en.wikipedia.org/wiki/Bipolar_junction_transistor"
+    }
+  },
+  "sem2_analog_2022_14_q1_s6": {
+    "text": "Draw an npn transistor in CB configuration and draw its input characteristics.",
+    "body": "In **Common-Base (CB)** configuration for an NPN transistor, the **base** is grounded/common, input is applied between **emitter and base** ($V_{EB}$), and output is taken across **collector and base** ($V_{CB}$).\n- **Input characteristics ($I_E$ vs $V_{EB}$ at constant $V_{CB}$):** Resemble a forward-biased diode curve; increasing $V_{CB}$ shifts the curve slightly toward smaller $V_{EB}$ because of the **Early effect** (narrower base width).",
+    "citation": {
+      "label": "Wikipedia · Bipolar junction transistor",
+      "url": "https://en.wikipedia.org/wiki/Bipolar_junction_transistor"
+    }
+  },
+  "sem2_analog_2022_14_q1_s7": {
+    "text": "BJT has higher driving capability as compared to MOSFET. Justify.",
+    "body": "At the same bias current, a BJT has a **much higher transconductance ($g_m$)** than a MOSFET:\n- BJT: $g_m = \\frac{I_C}{V_T}$ (exponential $I_C$–$V_{BE}$ law)\n- MOSFET: $g_m = \\frac{2I_D}{V_{GS} - V_{th}}$ (square-law $I_D$–$V_{GS}$)\nBecause $V_T \\approx 26\\text{ mV} \\ll (V_{GS}-V_{th})/2$, a BJT delivers larger output current swing and driving capability per volt of input.",
+    "citation": {
+      "label": "Wikipedia · MOSFET",
+      "url": "https://en.wikipedia.org/wiki/MOSFET"
+    }
+  },
+  "sem2_analog_2022_14_q1_s8": {
+    "text": "For an ideal negative feedback configuration, there is a virtual short circuit between the input terminals. Why?",
+    "body": "For an op-amp with **negative feedback**, $V_o = A_{OL}(V_+ - V_-)$, so:\n$$V_+ - V_- = \\frac{V_o}{A_{OL}}$$\nFor an ideal op-amp, open-loop gain $A_{OL} \\to \\infty$. For any finite output $V_o$, this forces **$V_+ - V_- \\to 0$** (**virtual short circuit**), while $Z_{\\text{in}} \\to \\infty$ means no current flows between the terminals (not a physical short).",
+    "citation": {
+      "label": "Wikipedia · Operational amplifier",
+      "url": "https://en.wikipedia.org/wiki/Operational_amplifier"
+    }
+  },
+  "sem2_analog_2022_14_q1_s9": {
+    "text": "Draw a circuit which can be used as limiter or clamper or both.",
+    "body": "A **diode + capacitor + resistor network** can act as either or both:\n- **Limiter (Clipper):** Series resistor + shunt diode (with optional DC bias $V_R$) clips waveform peaks above/below the threshold.\n- **Clamper:** Series capacitor ($\tau = RC \\gg T$) + shunt diode shifts the DC baseline without changing peak-to-peak shape.\n- **Combined:** Cascading a clamping stage ($C, D_1$) followed by a shunt clipper stage ($R, D_2, V_R$) performs both DC restoration and peak limiting.",
+    "citation": {
+      "label": "Wikipedia · Clamper (electronics)",
+      "url": "https://en.wikipedia.org/wiki/Clamper_(electronics)"
+    }
+  },
+  "sem2_analog_2022_14_q2_s1": {
+    "text": "Write brief notes on: (i) Avalanche breakdown (ii) Zener breakdown",
+    "body": "**(i) Avalanche Breakdown ($V_{BR} > 7\\text{ V}$):** Lightly doped, wide depletion region. High reverse field accelerates minority carriers causing **impact ionization** and carrier multiplication. Positive temperature coefficient.\n**(ii) Zener Breakdown ($V_Z < 5\\text{ V}$):** Heavily doped, very narrow depletion region. Intense electric field ($>10^6\\text{ V/cm}$) breaks covalent bonds directly via **quantum mechanical tunneling**. Negative temperature coefficient.",
+    "citation": {
+      "label": "Wikipedia · Zener diode",
+      "url": "https://en.wikipedia.org/wiki/Zener_diode"
+    }
+  },
+  "sem2_analog_2022_14_q2_s2": {
+    "text": "The saturation currents of the diodes are 1 \\( \\mu A \\) and 2 \\( \\mu A \\). The breakdown voltages of the diodes are the same and are equal to 100 V: (i) Calculate the current and voltage for each diode if V = 90 V and V = 110 V (ii) Repeat part (i) if each diode is shunted by 10 M\\( \\Omega \\) resistor.",
+    "body": "Two series reverse-biased diodes with $I_{s1} = 1\\,\\mu\\text{A}$, $I_{s2} = 2\\,\\mu\\text{A}$, both with $V_{BR} = 100\\text{ V}$:\n**(i) No shunt resistors:**\n- **At $V = 90\\text{ V}$:** Current is limited by the **smaller** saturation current: $I = I_{s1} = \\mathbf{1\\,\\mu\\text{A}}$. Since $I < I_{s2}$, diode 2 behaves nearly as a very small reverse drop ($V_2 \\approx 0\\text{ V}$, exact Shockley: $V_2 \\approx \\eta V_T \\ln(2) \\approx 0.018\\text{–}0.036\\text{ V}$), so diode 1 absorbs almost the entire voltage: **$V_1 \\approx 90\\text{ V},\\, V_2 \\approx 0\\text{ V}$** (note: both $< 100\\text{ V}$, so no breakdown yet).\n- **At $V = 110\\text{ V}$:** Diode 1 reaches breakdown at **$V_1 = 100\\text{ V}$**, leaving **$V_2 = 110 - 100 = 10\\text{ V}$** across diode 2. Now diode 2 limits the series current to **$I = I_{s2} = 2\\,\\mu\\text{A}$** (diode 1 conducts $2\\,\\mu\\text{A}$ in breakdown).\n\n**(ii) Each shunted by $R = 10\\text{ M}\\Omega$:**\n- **At $V = 90\\text{ V}$:** By KVL and KCL ($I_{R1} + I_{s1} = I_{R2} + I_{s2}$):\n  $\\frac{V_1}{10\\text{ M}} + 1\\,\\mu\\text{A} = \\frac{90 - V_1}{10\\text{ M}} + 2\\,\\mu\\text{A} \\implies 2V_1 = 100 \\implies \\mathbf{V_1 = 50\\text{ V},\\, V_2 = 40\\text{ V}}$.\n  Total current: $I = 50/10\\text{ M} + 1\\,\\mu\\text{A} = \\mathbf{6\\,\\mu\\text{A}}$ (diode 1: $1\\,\\mu\\text{A}$, diode 2: $2\\,\\mu\\text{A}$).\n- **At $V = 110\\text{ V}$:** Same equation gives $2V_1 = 120 \\implies \\mathbf{V_1 = 60\\text{ V},\\, V_2 = 50\\text{ V}}$, both below $100\\text{ V}$ breakdown! Total current: $I = 60/10\\text{ M} + 1\\,\\mu\\text{A} = \\mathbf{7\\,\\mu\\text{A}}$ (equalizing resistors prevent breakdown!).",
+    "citation": {
+      "label": "Wikipedia · Zener diode",
+      "url": "https://en.wikipedia.org/wiki/Zener_diode"
+    }
+  },
+  "sem2_analog_2022_14_q3_s1": {
+    "text": "With reference to rectifying circuits, explain- (i) ripple factor (\\( \\gamma \\)); (ii) transformer utility factor (TUF); (iii) peak inverse voltage (PIV); (iv) rectifier efficiency (\\( \\eta \\)).",
+    "body": "**(i) Ripple Factor ($\\gamma$):** Ratio of RMS AC ripple component to DC average value: $\\gamma = \\frac{V_{r,\\text{rms}}}{V_{\\text{dc}}} = \\sqrt{\\left(\\frac{V_{\\text{rms}}}{V_{\\text{dc}}}\\right)^2 - 1}$ ($1.21$ for HWR, $0.482$ for FWR).\n**(ii) Transformer Utilization Factor (TUF):** Ratio of DC output power delivered to the load to the AC VA rating of the transformer secondary: $\\text{TUF} = \\frac{P_{\\text{dc}}}{V_{s,\\text{rms}} I_{s,\\text{rms}}}$ ($0.287$ HWR, $0.693$ center-tap FWR, $0.812$ bridge).\n**(iii) Peak Inverse Voltage (PIV):** Maximum reverse voltage a diode must withstand without breakdown ($V_m$ for HWR and bridge FWR, $2V_m$ for center-tap FWR).\n**(iv) Rectifier Efficiency ($\\eta$):** $\\eta = \\frac{P_{\\text{dc}}}{P_{\\text{ac}}} \\times 100\\%$ (max $40.6\\%$ HWR, $81.2\\%$ FWR).",
+    "citation": {
+      "label": "Wikipedia · Rectifier",
+      "url": "https://en.wikipedia.org/wiki/Rectifier"
+    }
+  },
+  "sem2_analog_2022_14_q3_s2": {
+    "text": "For HW rectifier and capacitor filter- (i) draw the circuit diagram; (ii) draw the waveforms; (iii) give a brief explanation of the functioning of the circuit.",
+    "body": "**Half-Wave Rectifier with Shunt Capacitor Filter:** Connects a large electrolytic capacitor $C$ in parallel with load $R_L$ after the rectifying diode $D$.\n- **Charging interval:** When $v_s > v_C$, diode conducts briefly near the positive peak, rapidly charging $C$ up to $V_m$.\n- **Discharging interval:** Once $v_s$ drops below $v_C$, diode becomes reverse-biased (OFF); $C$ slowly supplies load current through $R_L$ with time constant $\\tau = R_L C \\gg T$.\n- Produces a nearly constant DC voltage close to $V_m$ with small sawtooth ripple $\\Delta V_r \\approx \\frac{I_{\\text{dc}}}{fC}$.",
+    "citation": {
+      "label": "Wikipedia · Rectifier",
+      "url": "https://en.wikipedia.org/wiki/Rectifier"
+    }
+  },
+  "sem2_analog_2022_14_q4_s1": {
+    "text": "Draw Ebers Moll model for pnp transistor and show that transistor action is not possible by connecting two diodes back to back.",
+    "body": "**Ebers–Moll Model (PNP):** Represents the BJT as two back-to-back junctions (EB and CB) coupled by two current-controlled current sources: $\\alpha_F I_{EF}$ across the collector junction and $\\alpha_R I_{CR}$ across the emitter junction:\n$$I_E = I_{ES}\\left(e^{V_{EB}/V_T}-1\\right) - \\alpha_R I_{CS}\\left(e^{V_{CB}/V_T}-1\\right)$$\n$$I_C = -\\alpha_F I_{ES}\\left(e^{V_{EB}/V_T}-1\\right) + I_{CS}\\left(e^{V_{CB}/V_T}-1\\right)$$\n\n**Why Two Discrete Back-to-Back Diodes Cannot Produce Transistor Action:**\nIn a discrete diode pair, the two p–n junctions are separated by a thick metallic wire/lead. Carriers injected by the forward-biased junction **recombine completely** before reaching the second junction, so $\\alpha_F = \\alpha_R = 0$ — the coupled current sources vanish completely. Real transistor action requires a **single ultra-thin shared base region** ($W_B \\ll L_B$, typically $<1\\,\\mu\\text{m}$).",
+    "citation": {
+      "label": "Wikipedia · Bipolar junction transistor",
+      "url": "https://en.wikipedia.org/wiki/Bipolar_junction_transistor"
+    }
+  },
+  "sem2_analog_2022_14_q4_s2": {
+    "text": "For the transistor shown below, \\( \\alpha = 0.98 \\) and \\( V_{BB} = 0.7 \\), find \\( R_1 \\) for an emitter current \\( I_E = -2 mA \\). Neglect \\( I_{CO} \\).",
+    "body": "*Note:* The circuit diagram showing the supply voltage $V_{EE}/V_{CC}$ and where $R_1$ is connected is missing from this dataset entry, so the exact numerical value of $R_1$ cannot be computed without fabricating the missing supply values.\n\n**General Method (given $\\alpha = 0.98$, $I_E = -2\\text{ mA}$, $V_{BE} = 0.7\\text{ V}$, $I_{CO} = 0$):**\n- $\\beta = \\frac{\\alpha}{1-\\alpha} = \\frac{0.98}{0.02} = 49$.\n- $I_C = -\\alpha I_E = 1.96\\text{ mA}$, $I_B = -\\frac{I_E}{\\beta+1} = 0.04\\text{ mA} = 40\\,\\mu\\text{A}$.\n- Apply KVL around the emitter–base loop containing $R_1$ and solve $R_1 = \\frac{V_{\\text{supply}} - V_{BE}}{I_{\\text{branch}}}$.",
+    "citation": {
+      "label": "Wikipedia · Bipolar transistor biasing",
+      "url": "https://en.wikipedia.org/wiki/Bipolar_transistor_biasing"
+    }
+  },
+  "sem2_analog_2022_14_q5_s1": {
+    "text": "Given the following measurements made at \\( I_C = 5 mA \\), \\( V_{CE} = 10 V \\) and at room temperature \\( h_{fe} = 100 \\), \\( h_{ie} = 600 \\Omega \\), \\( A_{ie} = 10 \\) at 10 MHz, \\( C_C = 3 pF \\). Find \\( f_T \\), \\( f_\\alpha \\), \\( r_{b'e} \\) and \\( r_{bb'} \\) for the transistor.",
+    "body": "Given $I_C = 5\\text{ mA}$, $V_{CE} = 10\\text{ V}$, $h_{fe} = 100$, $h_{ie} = 600\\,\\Omega$, $|A_{ie}| = 10$ at $f = 10\\text{ MHz}$, $C_c = 3\\text{ pF}$:\n1. **Unity-gain frequency ($f_T$):** Since $f \\gg f_\\beta$, $|A_{ie}(f)| \\approx f_T / f$:\n   $$f_T = 10 \\times 10\\text{ MHz} = \\mathbf{100\\text{ MHz}}$$\n   *(and $f_\\beta = f_T / h_{fe} = 1\\text{ MHz}$.)*\n2. **Common-base cutoff ($f_\\alpha$):** $f_\\alpha \\approx f_T \\approx \\mathbf{100\\text{ MHz}}$ (more precisely $f_\\alpha \\approx 1.2\\,f_T$ depending on excess phase factor).\n3. **Transconductance ($g_m$) & $r_{b'e}$** (using $V_T = 25\\text{ mV}$; with $26\\text{ mV}$ note in parentheses):\n   $$g_m = \\frac{I_C}{V_T} = \\frac{5\\text{ mA}}{25\\text{ mV}} = 0.20\\text{ S} \\implies r_{b'e} = \\frac{h_{fe}}{g_m} = \\frac{100}{0.20} = \\mathbf{500\\,\\Omega} \\quad (520\\,\\Omega \\text{ at } 26\\text{ mV})$$\n4. **Base spreading resistance ($r_{bb'}$):**\n   $$r_{bb'} = h_{ie} - r_{b'e} = 600 - 500 = \\mathbf{100\\,\\Omega} \\quad (80\\,\\Omega \\text{ at } 26\\text{ mV})$$",
+    "citation": {
+      "label": "Wikipedia · Hybrid-pi model",
+      "url": "https://en.wikipedia.org/wiki/Hybrid-pi_model"
+    }
+  },
+  "sem2_analog_2022_14_q5_s2": {
+    "text": "A silicon transistor with \\( \\beta = h_{FE} = 100 \\), \\( V_{BE}(sat) = 0.8V \\), \\( V_{CE}(sat) = 0.2 V \\) is used in the circuit shown. Find the minimum value of \\( R_C \\) for which transistor remains in saturation.",
+    "body": "*Note:* The circuit diagram showing $V_{CC}$, $V_{BB}$, and $R_B$ is missing from this dataset entry, so the exact numerical $R_{C,\\min}$ cannot be computed without inventing values.\n\n**General Saturation Condition (with $\\beta = 100$, $V_{BE(\\text{sat})} = 0.8\\text{ V}$, $V_{CE(\\text{sat})} = 0.2\\text{ V}$):**\n1. Find base current: $I_B = \\frac{V_{BB} - V_{BE(\\text{sat})}}{R_B}$.\n2. At the edge of saturation, $I_{C(\\text{sat})} = \\beta I_B = 100 I_B$.\n3. Apply collector KVL: $V_{CC} - I_{C(\\text{sat})} R_{C,\\min} = V_{CE(\\text{sat})} \\implies R_{C,\\min} = \\frac{V_{CC} - 0.2}{\\beta I_B}$.",
+    "citation": {
+      "label": "Wikipedia · Bipolar junction transistor",
+      "url": "https://en.wikipedia.org/wiki/Bipolar_junction_transistor"
+    }
+  },
+  "sem2_analog_2022_14_q6_s1": {
+    "text": "Compare the performance of MOSFET and BJT.",
+    "body": "| Parameter | MOSFET | BJT |\n|---|---|---|\n| Control | Voltage-controlled ($V_{GS}$) | Current-controlled ($I_B$) |\n| Input impedance | Extremely high ($10^{12}\\text{–}10^{14}\\,\\Omega$) | Moderate (k$\\Omega$) |\n| Carriers | Unipolar (majority only) | Bipolar (electrons & holes) |\n| Switching speed | Fast (no minority storage delay) | Slower due to charge storage |\n| Transconductance ($g_m$) | Lower at same current | Higher ($I_C/V_T$) |\n| IC packing density | Very high (CMOS) | Lower |",
+    "citation": {
+      "label": "Wikipedia · MOSFET",
+      "url": "https://en.wikipedia.org/wiki/MOSFET"
+    }
+  },
+  "sem2_analog_2022_14_q6_s2": {
+    "text": "Explain the construction of p-channel MOSFET. Draw and explain both depletion and enhancement mode MOSFET.",
+    "body": "**p-Channel MOSFET Construction:** Uses heavily doped $p^+$ source and drain regions inside an **n-type substrate** (body), with an insulated $\\text{SiO}_2$ gate dielectric. Majority carriers are **holes**, so gate and drain voltages are **negative** relative to the source.\n- **p-Channel Depletion Mode (D-MOSFET):** Has a physically diffused p-channel (normally ON). Negative $V_{GS}$ **enhances** holes (increases $|I_D|$); positive $V_{GS}$ **depletes** holes until pinch-off.\n- **p-Channel Enhancement Mode (E-MOSFET):** No physical channel (normally OFF). Applying $V_{GS} < V_{th}$ (more negative than negative threshold) induces a p-type inversion layer, turning the device ON.",
+    "citation": {
+      "label": "Wikipedia · MOSFET",
+      "url": "https://en.wikipedia.org/wiki/MOSFET"
+    }
+  },
+  "sem2_analog_2022_14_q7_s1": {
+    "text": "Calculate \\( v_0 \\) and the op-amp's output current as shown in the circuit and if \\( E_i \\) equals (i) +5 V and (ii) -2 V. For each situation, state if the op-amp sources or sinks current.",
+    "body": "*Note:* The circuit diagram showing the resistor values ($R_1, R_f, R_L$) and topology (inverting vs non-inverting) is missing from this dataset entry, so exact numerical values of $v_o$ and op-amp output current cannot be computed without inventing the circuit.\n\n**General Method:**\n1. Compute $v_o$ for $E_i = +5\\text{ V}$ and $E_i = -2\\text{ V}$ using ideal op-amp rules ($V_+ = V_-$, $I_+ = I_- = 0$).\n2. Compute output current via KCL at the op-amp output node: $I_{\\text{out}} = I_f + I_L$.\n3. **Direction convention:** Positive $I_{\\text{out}}$ flowing *out of* the output pin = op-amp **sources** current; negative $I_{\\text{out}}$ flowing *into* the output pin = op-amp **sinks** current.",
+    "citation": {
+      "label": "Wikipedia · Operational amplifier",
+      "url": "https://en.wikipedia.org/wiki/Operational_amplifier"
+    }
+  },
+  "sem2_analog_2022_14_q7_s2": {
+    "text": "(i) Design an inverting amplifier with a gain of -5 and an input resistance of 10 k\\( \\Omega \\). (ii) Design a non-inverting amplifier with a gain of 5.",
+    "body": "**(i) Inverting Amplifier ($A_v = -5$, $R_{\\text{in}} = 10\\text{ k}\\Omega$):**\n- Input resistance of an inverting amplifier equals $R_1$: choose **$R_1 = 10\\text{ k}\\Omega$**.\n- Gain: $A_v = -\\frac{R_f}{R_1} = -5 \\implies R_f = 5 \\times 10\\text{ k}\\Omega = \\mathbf{50\\text{ k}\\Omega}$ (use standard $49.9\\text{ k}\\Omega$ 1% or two $100\\text{ k}\\Omega$ in parallel).\n\n**(ii) Non-Inverting Amplifier ($A_v = +5$):**\n- Gain: $A_v = 1 + \\frac{R_f}{R_1} = 5 \\implies \\frac{R_f}{R_1} = 4$.\n- Choose **$R_1 = 10\\text{ k}\\Omega$**, then **$R_f = 40\\text{ k}\\Omega$** (e.g., two $20\\text{ k}\\Omega$ in series or $39\\text{ k}\\Omega + 1\\text{ k}\\Omega$).",
+    "citation": {
+      "label": "Wikipedia · Operational amplifier",
+      "url": "https://en.wikipedia.org/wiki/Operational_amplifier"
+    }
+  },
+  "sem2_analog_2022_14_q8_s1": {
+    "text": "The circuit shown is required to supply on average voltage of 120 V. Determine the r.m.s. value of secondary voltage, average current delivered to the load, peak current through each diode and PIV of diodes.",
+    "body": "*Note:* The circuit diagram specifying the rectifier topology (half-wave, center-tapped full-wave, or bridge) and load resistance $R_L$ is missing from this dataset entry, so exact current values cannot be calculated without fabricating them.\n\n**Formulas for $V_{\\text{dc}} = 120\\text{ V}$ (ideal diodes):**\n- **Half-Wave:** $V_m = \\pi V_{\\text{dc}} = 377.0\\text{ V}$, $V_{\\text{rms}} = V_m/\\sqrt{2} = 266.6\\text{ V}$, $\\text{PIV} = V_m$.\n- **Full-Wave (Bridge / Center-Tap):** $V_m = \\frac{\\pi}{2} V_{\\text{dc}} = 188.5\\text{ V}$, $V_{\\text{rms}} = V_m/\\sqrt{2} = 133.3\\text{ V}$ (per half-secondary for center-tap). $\\text{PIV} = 188.5\\text{ V}$ (bridge) or $377.0\\text{ V}$ (center-tap).\n- Load current: $I_{\\text{dc}} = 120 / R_L$; peak diode current $I_m = V_m / R_L$.",
+    "citation": {
+      "label": "Wikipedia · Rectifier",
+      "url": "https://en.wikipedia.org/wiki/Rectifier"
+    }
+  },
+  "sem2_analog_2022_14_q8_s2": {
+    "text": "Explain different amplifiers with suitable example.",
+    "body": "**Classification of Amplifiers:**\n1. **By function:** *Voltage amplifier* (e.g., CE/CS RC-coupled), *Current amplifier* (CC emitter follower), *Power amplifier* (Class-A/B/AB push-pull).\n2. **By frequency range:** Audio (20 Hz–20 kHz), RF/tuned, Video/wideband, DC amplifiers (op-amps).\n3. **By conduction angle (power):** Class-A ($360^\\circ$), Class-B ($180^\\circ$), Class-AB ($180^\\circ\\text{–}360^\\circ$), Class-C ($<180^\\circ$).\n4. **By coupling:** RC-coupled, transformer-coupled, direct-coupled.",
+    "citation": {
+      "label": "Wikipedia · Bipolar junction transistor",
+      "url": "https://en.wikipedia.org/wiki/Bipolar_junction_transistor"
+    }
+  },
+  "sem2_analog_2022_14_q9_s1": {
+    "text": "Precision comparator",
+    "body": "A **precision comparator** compares an input voltage against a reference voltage ($V_{\\text{ref}}$) and produces a crisp rail-to-rail digital output ($+V_{\\text{sat}}$ or $-V_{\\text{sat}}$). Using a dedicated high-gain comparator IC (or op-amp with low input offset voltage, fast response, and minimal input bias current) yields accurate switching within millivolts of $V_{\\text{ref}}$.",
+    "citation": {
+      "label": "Wikipedia · Operational amplifier",
+      "url": "https://en.wikipedia.org/wiki/Operational_amplifier"
+    }
+  },
+  "sem2_analog_2022_14_q9_s2": {
+    "text": "Zero crossing detector with hysteresis",
+    "body": "A **zero-crossing detector with hysteresis (Schmitt trigger)** adds positive feedback ($R_1, R_2$) around an op-amp comparator centered at $0\\text{ V}$. Instead of a single noisy threshold at $0\\text{ V}$, it creates symmetric thresholds:\n$$V_{\\text{UT}} = +\\frac{R_2}{R_1+R_2}V_{\\text{sat}}, \\qquad V_{\\text{LT}} = -\\frac{R_2}{R_1+R_2}V_{\\text{sat}}$$\nThis prevents multiple false output transitions when a slow or noisy input crosses zero.",
+    "citation": {
+      "label": "Wikipedia · Schmitt trigger",
+      "url": "https://en.wikipedia.org/wiki/Schmitt_trigger"
+    }
+  },
+  "sem2_analog_2020_15_q1_s1": {
+    "text": "What is the function of clamping circuits?",
+    "body": "A **clamping circuit (DC restorer)** shifts the DC level of an AC input waveform upward or downward (so its positive or negative peak is pinned to a fixed reference voltage) **without distorting its peak-to-peak shape**.",
+    "citation": {
+      "label": "Wikipedia · Clamper (electronics)",
+      "url": "https://en.wikipedia.org/wiki/Clamper_(electronics)"
+    }
+  },
+  "sem2_analog_2020_15_q1_s2": {
+    "text": "Explain diode positive shunt clipper circuit with waveforms.",
+    "body": "A **positive shunt clipper** connects a diode in parallel across the output (anode to input side via series resistor $R$, cathode to ground/reference). During the positive half-cycle ($v_i > 0$ ideal, or $>0.7\\text{ V}$ Si), the diode conducts and **clips** the output flat at $0\\text{ V}$ ($+0.7\\text{ V}$); during the negative half-cycle, the diode is OFF and $v_o = v_i$.",
+    "citation": {
+      "label": "Wikipedia · Clipper (electronics)",
+      "url": "https://en.wikipedia.org/wiki/Clipper_(electronics)"
+    }
+  },
+  "sem2_analog_2020_15_q1_s3": {
+    "text": "Explain the half-wave rectifier with suitable diagram.",
+    "body": "A **half-wave rectifier** uses one diode in series with load $R_L$. It conducts only during the positive half-cycle ($v_o \\approx v_s$) and blocks the negative half-cycle ($v_o = 0$). Key metrics: $V_{\\text{dc}} = V_m/\\pi$, $\\eta_{\\max} = 40.6\\%$, $\\gamma = 1.21$, $\\text{PIV} = V_m$.",
+    "citation": {
+      "label": "Wikipedia · Rectifier",
+      "url": "https://en.wikipedia.org/wiki/Rectifier"
+    }
+  },
+  "sem2_analog_2020_15_q1_s4": {
+    "text": "What is integrator circuit?",
+    "body": "An **integrator circuit** (op-amp with input resistor $R$ and feedback capacitor $C$) produces an output proportional to the time integral of the input voltage:\n$$v_{\\text{out}}(t) = -\\frac{1}{RC} \\int_0^t v_{\\text{in}}(\\tau)\\,d\\tau + v_{\\text{out}}(0)$$\nConverts a square wave into a triangular wave.",
+    "citation": {
+      "label": "Wikipedia · Operational amplifier",
+      "url": "https://en.wikipedia.org/wiki/Operational_amplifier"
+    }
+  },
+  "sem2_analog_2020_15_q1_s5": {
+    "text": "Write down the three differences between BJT and JFET.",
+    "body": "1. **Control:** BJT is **current-controlled** ($I_B$); JFET is **voltage-controlled** ($V_{GS}$).\n2. **Carriers:** BJT is **bipolar** (electrons + holes); JFET is **unipolar** (majority carriers only).\n3. **Input impedance:** BJT has low–moderate $Z_{\\text{in}}$ (k$\\Omega$); JFET has very high $Z_{\\text{in}}$ ($>10^8\\,\\Omega$).",
+    "citation": {
+      "label": "Wikipedia · JFET",
+      "url": "https://en.wikipedia.org/wiki/JFET"
+    }
+  },
+  "sem2_analog_2020_15_q1_s6": {
+    "text": "Explain the important characteristics of Darlington emitter-follower.",
+    "body": "**Darlington Emitter-Follower** cascades two BJTs with tied collectors and the first emitter driving the second base:\n- Extremely **high current gain:** $\\beta_D \\approx \\beta_1 \\beta_2$\n- Very **high input impedance:** $Z_{\\text{in}} \\approx \\beta_1 \\beta_2 R_E$\n- **Low output impedance**, voltage gain $A_v \\approx 1$, no phase inversion\n- Drawback: double base-emitter turn-on drop ($V_{BE,D} \\approx 1.4\\text{ V}$ for Si).",
+    "citation": {
+      "label": "Wikipedia · Bipolar junction transistor",
+      "url": "https://en.wikipedia.org/wiki/Bipolar_junction_transistor"
+    }
+  },
+  "sem2_analog_2020_15_q1_s7": {
+    "text": "What is precision rectifier circuit?",
+    "body": "A **precision rectifier (superdiode)** places a diode inside the negative feedback loop of an op-amp. The high open-loop gain reduces the effective forward voltage drop from $0.7\\text{ V}$ to $\\sim 0.7\\text{ V}/A_{OL} \\approx \\mu\\text{V}$, enabling accurate rectification of very small (millivolt) signals.",
+    "citation": {
+      "label": "Wikipedia · Precision rectifier",
+      "url": "https://en.wikipedia.org/wiki/Precision_rectifier"
+    }
+  },
+  "sem2_analog_2020_15_q1_s8": {
+    "text": "What are the advantages of h-parameters?",
+    "body": "1. Real numbers at audio/low frequencies.\n2. Easy to measure experimentally (open-circuit/short-circuit tests).\n3. Accurately model input–output coupling ($h_{re}$) and output admittance ($h_{oe}$).\n4. Provide straightforward, general formulas for $A_i, A_v, Z_i, Z_o$.",
+    "citation": {
+      "label": "Wikipedia · Hybrid-pi model",
+      "url": "https://en.wikipedia.org/wiki/Hybrid-pi_model"
+    }
+  },
+  "sem2_analog_2020_15_q2_s1": {
+    "text": "Derive the expression for stability factor for fix bias circuit with respect to \\( I_{CO} \\), \\( V_{BE} \\) and \\( \\beta \\).",
+    "body": "For a **fixed-bias circuit**, $I_B = \\frac{V_{CC} - V_{BE}}{R_B}$ (independent of $I_C$) and $I_C = \\beta I_B + (1+\\beta)I_{CO}$:\n1. **With respect to $I_{CO}$:** $S(I_{CO}) = \\left.\\frac{\\partial I_C}{\\partial I_{CO}}\\right|_{V_{BE},\\beta} = \\mathbf{1 + \\beta}$ (poor stability).\n2. **With respect to $V_{BE}$:** $S'(V_{BE}) = \\left.\\frac{\\partial I_C}{\\partial V_{BE}}\\right|_{I_{CO},\\beta} = \\mathbf{-\\frac{\\beta}{R_B}}$.\n3. **With respect to $\\beta$:** $S''(\\beta) = \\left.\\frac{\\partial I_C}{\\partial \\beta}\\right|_{I_{CO},V_{BE}} = I_B + I_{CO} \\approx \\mathbf{\\frac{I_C}{\\beta}}$.",
+    "citation": {
+      "label": "Wikipedia · Bipolar transistor biasing",
+      "url": "https://en.wikipedia.org/wiki/Bipolar_transistor_biasing"
+    }
+  },
+  "sem2_analog_2020_15_q2_s2": {
+    "text": "State and prove Miller's theorem.",
+    "body": "**Miller's Theorem:** A floating impedance $Z$ connected between input node $1$ (voltage $V_1$) and output node $2$ (voltage $V_2 = A_v V_1$) can be replaced by two grounded equivalent impedances:\n$$Z_1 = \\frac{Z}{1 - A_v}, \\qquad Z_2 = \\frac{Z}{1 - 1/A_v} = \\frac{A_v Z}{A_v - 1}$$\n**Proof:** Current leaving node 1 through $Z$ is $I_1 = \\frac{V_1 - V_2}{Z} = \\frac{V_1(1 - A_v)}{Z} = \\frac{V_1}{Z/(1-A_v)} \\implies Z_1 = \\frac{Z}{1-A_v}$. Similarly, current leaving node 2 is $I_2 = \\frac{V_2 - V_1}{Z} = \\frac{V_2(1 - 1/A_v)}{Z} \\implies Z_2 = \\frac{Z}{1 - 1/A_v}$.",
+    "citation": {
+      "label": "Wikipedia · Hybrid-pi model",
+      "url": "https://en.wikipedia.org/wiki/Hybrid-pi_model"
+    }
+  },
+  "sem2_analog_2020_15_q2_s3": {
+    "text": "A voltage divider biased circuit has \\( R_1=39k\\Omega \\), \\( R_2=82 k\\Omega \\), \\( R_C=3.3k\\Omega \\), \\( R_E=1k\\Omega \\) and \\( V_{CC}=18V \\). The silicon transistor has used \\( \\beta=120 \\) Find Q-point and stability factor.",
+    "body": "Given $R_1 = 39\\text{ k}\\Omega$, $R_2 = 82\\text{ k}\\Omega$, $R_C = 3.3\\text{ k}\\Omega$, $R_E = 1\\text{ k}\\Omega$, $V_{CC} = 18\\text{ V}$, $\\beta = 120$, $V_{BE} = 0.7\\text{ V}$:\n1. **Thevenin equivalent at base:**\n   $$V_{TH} = 18 \\times \\frac{82}{39+82} = 12.20\\text{ V}, \\qquad R_{TH} = 39 \\parallel 82 = 26.43\\text{ k}\\Omega$$\n2. **Active-region trial:**\n   $$I_B = \\frac{12.20 - 0.7}{26.43 + 121(1)} = 78.0\\,\\mu\\text{A}, \\qquad I_C = 120 I_B = 9.36\\text{ mA}$$\n   Check $V_{CE} = 18 - 9.36(3.3) - 9.44(1) = \\mathbf{-22.32\\text{ V} < 0}$ (**impossible!**).\n3. **Actual operating point (Saturation):** Because $R_2 > R_1$ drives the base very high, the transistor is **deeply saturated** ($V_{CE,\\text{sat}} \\approx 0.2\\text{ V}$):\n   $$I_{C,\\text{sat}} \\approx \\frac{V_{CC} - V_{CE,\\text{sat}}}{R_C + R_E} = \\frac{18 - 0.2}{3.3 + 1.0} = \\mathbf{4.14\\text{ mA}}, \\qquad V_{CEQ} \\approx \\mathbf{0.2\\text{ V}}$$\n4. **Stability factor (formula for voltage-divider bias):**\n   $$S = \\frac{(\\beta+1)(1 + R_{TH}/R_E)}{\\beta + 1 + R_{TH}/R_E} = \\frac{121(27.43)}{147.43} = \\mathbf{22.51}$$",
+    "citation": {
+      "label": "Wikipedia · Bipolar transistor biasing",
+      "url": "https://en.wikipedia.org/wiki/Bipolar_transistor_biasing"
+    }
+  },
+  "sem2_analog_2020_15_q3_s1": {
+    "text": "An op-amp has gain bandwidth product of 15 MHz. Determine the bandwidth of op-amp when \\( A_{CL}=500 \\). Also, find the maximum value of \\( A_{CL} \\) when frequency is 200 KHz.",
+    "body": "For a compensated op-amp, **Gain–Bandwidth Product (GBP)** $= A_{CL} \\times \\text{BW} = 15\\text{ MHz}$:\n1. When $A_{CL} = 500$: $\\text{BW} = \\frac{15\\text{ MHz}}{500} = \\mathbf{30\\text{ kHz}}$.\n2. At $f = 200\\text{ kHz}$: $A_{CL,\\max} = \\frac{15\\text{ MHz}}{200\\text{ kHz}} = \\mathbf{75}$.",
+    "citation": {
+      "label": "Wikipedia · Operational amplifier",
+      "url": "https://en.wikipedia.org/wiki/Operational_amplifier"
+    }
+  },
+  "sem2_analog_2020_15_q3_s2": {
+    "text": "What are the advantages and features of instrumentation amplifier? Derive the expression for output voltage of instrumentation amplifier.",
+    "body": "**Features & Advantages:** Very high input impedance on both inputs, very high CMRR, single-resistor ($R_G$) gain adjustment, low offset/drift/noise.\n**Output Voltage Derivation (3-op-amp topology):**\n- Input buffer stage ($A_1, A_2$ with shared $R_G$ and feedback resistors $R_1$): virtual short forces $V_2 - V_1$ across $R_G$, producing output difference:\n  $$V_{o1} - V_{o2} = \\left(1 + \\frac{2R_1}{R_G}\\right)(V_2 - V_1)$$\n- Output difference amplifier ($R_2$ input, $R_3$ feedback):\n  $$\\boxed{V_{\\text{out}} = \\frac{R_3}{R_2}\\left(1 + \\frac{2R_1}{R_G}\\right)(V_2 - V_1)}$$",
+    "citation": {
+      "label": "Wikipedia · Instrumentation amplifier",
+      "url": "https://en.wikipedia.org/wiki/Instrumentation_amplifier"
+    }
+  },
+  "sem2_analog_2020_15_q3_s3": {
+    "text": "The data sheet of N-channel JFET gives the following details: \\( I_{DSS}=9mA \\) and pinch-off voltage = -4.5V (i) At what value of \\( V_{GS} \\) will \\( I_D \\) be equal to 3 mA? (ii) What is its \\( g_m \\) at this \\( I_D \\)?",
+    "body": "Given $I_{DSS} = 9\\text{ mA}$, $V_P = -4.5\\text{ V}$, $I_D = 3\\text{ mA}$:\n**(i) Find $V_{GS}$** using Shockley's equation $I_D = I_{DSS}\\left(1 - \\frac{V_{GS}}{V_P}\\right)^2$:\n$$\\frac{3}{9} = \\left(1 - \\frac{V_{GS}}{-4.5}\\right)^2 \\implies 1 - \\frac{V_{GS}}{-4.5} = \\frac{1}{\\sqrt{3}} = 0.5774$$\n$$V_{GS} = -4.5(1 - 0.5774) = \\mathbf{-1.90\\text{ V}}$$\n**(ii) Find $g_m$:**\n$$g_{m0} = \\frac{2I_{DSS}}{|V_P|} = \\frac{18\\text{ mA}}{4.5\\text{ V}} = 4.0\\text{ mS}$$\n$$g_m = g_{m0}\\left(1 - \\frac{V_{GS}}{V_P}\\right) = 4.0 \\times \\frac{1}{\\sqrt{3}} = \\mathbf{2.31\\text{ mS}}$$",
+    "citation": {
+      "label": "Wikipedia · JFET",
+      "url": "https://en.wikipedia.org/wiki/JFET"
+    }
+  },
+  "sem2_analog_2020_15_q4_s1": {
+    "text": "Derive an expression for input impedance voltage gain, current gain and output impedance for an emitter-follower circuit using h-parameter model for the transistor.",
+    "body": "For the **Emitter Follower (Common-Collector, CC)** using $h$-parameters ($h_{ic} = h_{ie}, h_{fc} = -(1+h_{fe}), h_{rc} \\approx 1, h_{oc} = h_{oe}$):\n1. **Current Gain:** $A_i = \\frac{1 + h_{fe}}{1 + h_{oe} R_E} \\approx 1 + h_{fe}$\n2. **Input Impedance:** $Z_i = h_{ie} + A_i R_E \\approx h_{ie} + (1 + h_{fe})R_E$ (very high)\n3. **Voltage Gain:** $A_v = \\frac{A_i R_E}{Z_i} = \\frac{1}{1 + h_{ie}/(A_i R_E)} \\approx 1$ (slightly $<1$, non-inverting)\n4. **Output Impedance:** $Z_o = \\frac{R_s + h_{ie}}{1 + h_{fe}} \\parallel R_E$ (very low).",
+    "citation": {
+      "label": "Wikipedia · Hybrid-pi model",
+      "url": "https://en.wikipedia.org/wiki/Hybrid-pi_model"
+    }
+  },
+  "sem2_analog_2020_15_q4_s2": {
+    "text": "Explain the need of cascading amplifier. Draw and explain the block diagram of two-stage cascade amplifier.",
+    "body": "A single amplifier stage rarely achieves sufficient **gain, input/output impedance matching, and bandwidth** simultaneously. **Cascading** connects the output of stage 1 to the input of stage 2 (via coupling capacitor, transformer, or direct connection) so total voltage gain multiplies: $A_v = A_{v1} A_{v2}$. For example, stage 1 provides high $Z_{\\text{in}}$/voltage gain while stage 2 provides power/low-$Z_{\\text{out}}$ drive.",
+    "citation": {
+      "label": "Wikipedia · Negative-feedback amplifier",
+      "url": "https://en.wikipedia.org/wiki/Negative-feedback_amplifier"
+    }
+  },
+  "sem2_analog_2020_15_q4_s3": {
+    "text": "Derive an expression for frequency of oscillators in Wien bridge oscillator.",
+    "body": "For a symmetric Wien bridge ($R_1 = R_2 = R$, $C_1 = C_2 = C$), series impedance $Z_s = R + \\frac{1}{j\\omega C}$ and parallel impedance $Z_p = \\frac{R}{1 + j\\omega RC}$:\n$$\\beta(j\\omega) = \\frac{Z_p}{Z_s + Z_p} = \\frac{1}{3 + j\\left(\\omega RC - \\frac{1}{\\omega RC}\\right)}$$\nSetting the imaginary part to zero for $0^\\circ$ phase shift:\n$$\\omega_0 RC = \\frac{1}{\\omega_0 RC} \\implies \\omega_0 = \\frac{1}{RC} \\implies \\boxed{f_0 = \\frac{1}{2\\pi RC}}$$\nAnd $|A_v\\beta| = 1$ requires $A_v \\ge 3$.",
+    "citation": {
+      "label": "Wikipedia · Wien bridge oscillator",
+      "url": "https://en.wikipedia.org/wiki/Wien_bridge_oscillator"
+    }
+  },
+  "sem2_analog_2020_15_q5_s1": {
+    "text": "Explain the principle of operation of oscillator and effect of loop gain (A\\( \\beta \\)) on the output of oscillator.",
+    "body": "An **oscillator** uses positive feedback to convert DC supply power into a continuous AC output starting from thermal noise.\n**Effect of Loop Gain ($A\\beta$):**\n- **$|A\\beta| < 1$:** Oscillations **decay exponentially** to zero (damped).\n- **$|A\\beta| = 1$ (with $\\angle A\\beta = 0^\\circ/360^\\circ$):** **Sustained, constant-amplitude** sinusoidal oscillations (Barkhausen criterion).\n- **$|A\\beta| > 1$:** Oscillations **grow** until clipped/limited by amplifier non-linearity or saturation.",
+    "citation": {
+      "label": "Wikipedia · Electronic oscillator",
+      "url": "https://en.wikipedia.org/wiki/Electronic_oscillator"
+    }
+  },
+  "sem2_analog_2020_15_q5_s2": {
+    "text": "With the help of neat diagram, explain the construction working and characteristics of N-channel depletion-type MOSFET.",
+    "body": "An **n-channel depletion-type MOSFET (D-MOSFET)** contains a physically diffused n-channel between source and drain beneath an insulated $\\text{SiO}_2$ gate.\n- At $V_{GS} = 0$, current flows normally ($I_D = I_{DSS}$).\n- **Depletion mode ($V_{GS} < 0$):** Repels electrons, narrowing the channel and reducing $I_D$ toward pinch-off $V_P$.\n- **Enhancement mode ($V_{GS} > 0$):** Attracts extra electrons, raising $I_D > I_{DSS}$.\n- Obeys Shockley's law: $I_D = I_{DSS}(1 - V_{GS}/V_P)^2$.",
+    "citation": {
+      "label": "Wikipedia · MOSFET",
+      "url": "https://en.wikipedia.org/wiki/MOSFET"
+    }
+  },
+  "sem2_analog_2020_15_q5_s3": {
+    "text": "A given amplifier arrangement has the following voltage gains: \\( A_{v1}=10 \\), \\( A_{v2}=20 \\) and \\( A_{v3}=40 \\). Calculate the overall voltage gain and determine the total voltage gain in dB.",
+    "body": "For three cascaded stages ($A_{v1} = 10, A_{v2} = 20, A_{v3} = 40$):\n1. **Overall voltage gain:** $A_v = 10 \\times 20 \\times 40 = \\mathbf{8000}$\n2. **Gain in dB:** $A_{v,\\text{dB}} = 20 \\log_{10}(8000) = 20(3.9031) = \\mathbf{78.06\\text{ dB}}$",
+    "citation": {
+      "label": "Wikipedia · Negative-feedback amplifier",
+      "url": "https://en.wikipedia.org/wiki/Negative-feedback_amplifier"
+    }
+  },
+  "sem2_analog_2020_15_q6_s1": {
+    "text": "Determine \\( Z_{in} \\), \\( Z_{out} \\) and \\( A_v \\) for JFET common source amplifier with fixed bias configuration using AC equivalent small signal model.",
+    "body": "For a **fixed-bias JFET Common-Source (CS) amplifier** using the small-signal AC equivalent model (coupling capacitors shorted, $V_{DD}$ grounded):\n1. **Input Impedance:** $\\boxed{Z_{\\text{in}} = R_G}$ (typically $1\\text{ M}\\Omega$ since gate draws zero current).\n2. **Output Impedance:** $\\boxed{Z_{\\text{out}} = R_D \\parallel r_d}$ (approximates to $R_D$ if $r_d \\gg R_D$).\n3. **Voltage Gain:** $\\boxed{A_v = -g_m (R_D \\parallel r_d)}$ (approximates to $-g_m R_D$; minus sign indicates $180^\\circ$ phase inversion).",
+    "citation": {
+      "label": "Wikipedia · JFET",
+      "url": "https://en.wikipedia.org/wiki/JFET"
+    }
+  },
+  "sem2_analog_2020_15_q6_s2": {
+    "text": "With the help of neat diagram, explain the construction working and characteristics of N-channel JFET.",
+    "body": "An **n-channel JFET** has an n-type semiconductor bar (drain D and source S at the ends) surrounded by heavily doped p-type gate regions (G). Applying reverse bias ($V_{GS} \\le 0$) widens the depletion regions and pinches down channel width, controlling $I_D$.\n- **Ohmic region:** $I_D$ rises roughly linearly with $V_{DS}$.\n- **Saturation region:** $I_D = I_{DSS}(1 - V_{GS}/V_P)^2$ (nearly constant with $V_{DS}$).\n- **Breakdown region:** Excessive $V_{DS}$ triggers avalanche breakdown.",
+    "citation": {
+      "label": "Wikipedia · JFET",
+      "url": "https://en.wikipedia.org/wiki/JFET"
+    }
+  },
+  "sem2_analog_2020_15_q6_s3": {
+    "text": "Explain the law frequency response of single-stage RC-coupled amplifier.",
+    "body": "At **low frequencies** *(note: \"law\" in the prompt is a typo for \"low\")*, the gain of a single-stage **RC-coupled amplifier** drops off at $-20\\text{ dB/decade}$ per capacitor because the reactances of the **input coupling ($C_{C1}$)**, **output coupling ($C_{C2}$)**, and **emitter bypass ($C_E$)** capacitors ($X_C = \\frac{1}{2\\pi fC}$) become **large** as $f$ decreases, dropping signal voltage across them and introducing unbypassed emitter degeneration.",
+    "citation": {
+      "label": "Wikipedia · Bipolar junction transistor",
+      "url": "https://en.wikipedia.org/wiki/Bipolar_junction_transistor"
+    }
+  },
+  "sem2_analog_2020_15_q7_s1": {
+    "text": "Obtain an h-parameter equivalent circuit of CB and CE configurations.",
+    "body": "**CE $h$-parameter model:** $v_{be} = h_{ie} i_b + h_{re} v_{ce}$, $i_c = h_{fe} i_b + h_{oe} v_{ce}$ (input: series $h_{ie}$ + voltage source $h_{re}v_{ce}$; output: current source $h_{fe}i_b$ in parallel with $1/h_{oe}$).\n\n**CB $h$-parameter model:** $v_{eb} = h_{ib} i_e + h_{rb} v_{cb}$, $i_c = h_{fb} i_e + h_{ob} v_{cb}$ (same two-port topology using common-base parameters, with $h_{fb} = -\\alpha \\approx -1$).",
+    "citation": {
+      "label": "Wikipedia · Hybrid-pi model",
+      "url": "https://en.wikipedia.org/wiki/Hybrid-pi_model"
+    }
+  },
+  "sem2_analog_2020_15_q7_s2": {
+    "text": "With the help of block diagram, explain the concept of feedback.",
+    "body": "A **feedback system** feeds a fraction $\\beta$ of the output signal back to the input mixer:\n- Input error signal: $X_i = X_s \\mp \\beta X_o$ ($-$ for **negative feedback**, $+$ for **positive feedback**).\n- Closed-loop gain: $A_f = \\frac{A}{1 \\pm A\\beta}$.\nNegative feedback stabilizes gain, widens bandwidth, and cuts distortion; positive feedback generates oscillations.",
+    "citation": {
+      "label": "Wikipedia · Negative-feedback amplifier",
+      "url": "https://en.wikipedia.org/wiki/Negative-feedback_amplifier"
+    }
+  },
+  "sem2_analog_2020_15_q7_s3": {
+    "text": "Discuss with the help of circuit example, the purpose of providing- (i) negative feedback; (ii) positive feedback in amplifier.",
+    "body": "**(i) Negative Feedback** (e.g., **inverting op-amp** with resistor $R_f$ from output to `-` input): stabilizes gain against device variations, lowers distortion and noise, widens bandwidth, and tailors $Z_{\\text{in}}/Z_{\\text{out}}$.\n**(ii) Positive Feedback** (e.g., **Wien bridge oscillator** or **Schmitt trigger**): reinforces the input signal in phase to sustain sinusoidal oscillations ($|A\\beta|=1, \\angle=0^\\circ$) or create crisp bistable hysteresis switching.",
+    "citation": {
+      "label": "Wikipedia · Negative-feedback amplifier",
+      "url": "https://en.wikipedia.org/wiki/Negative-feedback_amplifier"
+    }
+  },
+  "sem2_analog_2020_15_q8_s1": {
+    "text": "Draw the high frequency equivalent circuit of an emitter follower and derive the expression of upper cut-off frequency \\( f_H \\).",
+    "body": "In the **high-frequency hybrid-$\\pi$ equivalent circuit** of an emitter follower (with $C_\\pi$ between base and emitter, $C_\\mu$ between base and AC-ground collector), the collector is grounded so **$C_\\mu$ does not experience Miller multiplication** — giving the emitter follower a much **wider bandwidth** than CE.\nUsing open-circuit time constants ($R_{s}' = R_s + r_x$):\n$$f_H \\approx \\frac{1}{2\\pi \\left(R_{\\pi,\\text{eq}} C_\\pi + R_{\\mu,\\text{eq}} C_\\mu\\right)}$$\nwhere $R_{\\mu,\\text{eq}} \\approx R_s' \\parallel Z_{\\text{in,low}}$ and $C_\\pi$ is bootstrapped across $V_{be}$, making $f_H$ approach $f_T$.",
+    "citation": {
+      "label": "Wikipedia · Hybrid-pi model",
+      "url": "https://en.wikipedia.org/wiki/Hybrid-pi_model"
+    }
+  },
+  "sem2_analog_2020_15_q8_s2": {
+    "text": "Transistor's short circuit current gain is measured to be 25 at a frequency of 2 MHz. If \\( f_\\beta=200 \\) kHz, calculate the following: (i) The current gain bandwidth product (ii) \\( h_{fe} \\) at low frequency (iii) Short circuit current gain at 10 MHz and 100 MHz.",
+    "body": "Given $|h_{fe}(f)| = 25$ at $f = 2\\text{ MHz}$ and $f_\\beta = 200\\text{ kHz}$ ($f \\gg f_\\beta$):\n**(i) Current gain–bandwidth product ($f_T$):**\n$$f_T \\approx |h_{fe}(f)| \\cdot f = 25 \\times 2\\text{ MHz} = \\mathbf{50\\text{ MHz}}$$\n**(ii) Low-frequency current gain ($h_{feo}$):**\n$$h_{feo} = \\frac{f_T}{f_\\beta} = \\frac{50\\text{ MHz}}{200\\text{ kHz}} = \\mathbf{250}$$\n**(iii) Short-circuit current gain:**\n- At $10\\text{ MHz}$: $|h_{fe}| \\approx \\frac{50}{10} = \\mathbf{5}$\n- At $100\\text{ MHz}$: $|h_{fe}| \\approx \\frac{50}{100} = \\mathbf{0.5}$",
+    "citation": {
+      "label": "Wikipedia · Hybrid-pi model",
+      "url": "https://en.wikipedia.org/wiki/Hybrid-pi_model"
+    }
+  },
+  "sem2_analog_2020_15_q8_s3": {
+    "text": "A phase-shift oscillator uses three identical R-C sections in feedback network. The value of components are \\( R=100 K\\Omega \\) and \\( C=0.01 \\mu F \\). Calculate the frequency of oscillator.",
+    "body": "Given $R = 100\\text{ k}\\Omega = 10^5\\,\\Omega$ and $C = 0.01\\,\\mu\\text{F} = 10^{-8}\\text{ F}$:\n$$f_0 = \\frac{1}{2\\pi RC \\sqrt{6}} = \\frac{1}{2\\pi (10^5)(10^{-8})\\sqrt{6}} = \\frac{1}{2\\pi (10^{-3})(2.4495)} = \\mathbf{64.97\\text{ Hz}}$$",
+    "citation": {
+      "label": "Wikipedia · Phase-shift oscillator",
+      "url": "https://en.wikipedia.org/wiki/Phase-shift_oscillator"
+    }
+  },
+  "sem2_analog_2020_15_q9_s1": {
+    "text": "An amplifier has a voltage gain of 40. The amplifier is now modified to provide a 10% negative feedback in series with the input. Determine the following: (i) Voltage gain with feedback (ii) Amount of feedback in dB (iii) Loop gain.",
+    "body": "Given $A = 40$ and negative feedback fraction $\\beta = 10\\% = 0.10$:\n**(i) Closed-loop voltage gain:** $A_f = \\frac{A}{1 + A\\beta} = \\frac{40}{1 + 4} = \\mathbf{8}$\n**(ii) Amount of feedback (dB):** $20 \\log_{10}(1 + A\\beta) = 20 \\log_{10}(5) = \\mathbf{13.98\\text{ dB}}$ (or $-13.98\\text{ dB}$ gain reduction)\n**(iii) Loop gain:** $T = A\\beta = 40 \\times 0.10 = \\mathbf{4}$",
+    "citation": {
+      "label": "Wikipedia · Negative-feedback amplifier",
+      "url": "https://en.wikipedia.org/wiki/Negative-feedback_amplifier"
+    }
+  },
+  "sem2_analog_2020_15_q9_s2": {
+    "text": "Write the important advantage of a negative feedback amplifier and show that how bandwidth of an amplifier increases with negative feedback.",
+    "body": "**Advantages of Negative Feedback:** Stabilizes gain, reduces non-linear distortion and noise, increases bandwidth, and improves input/output impedance matching.\n\n**Bandwidth Extension Proof:**\nFor a single-pole amplifier with midband gain $A_0$ and upper cutoff $f_H$:\n$$A(f) = \\frac{A_0}{1 + j(f/f_H)}$$\nWith negative feedback $\\beta$:\n$$A_f(f) = \\frac{A(f)}{1 + \\beta A(f)} = \\frac{A_0 / (1 + A_0\\beta)}{1 + j\\frac{f}{f_H(1 + A_0\\beta)}} \\implies \\boxed{f_{Hf} = f_H (1 + A_0\\beta)}$$\nSimilarly $f_{Lf} = f_L / (1 + A_0\\beta)$. Thus bandwidth expands by the desensitivity factor $(1 + A_0\\beta)$, keeping the **gain–bandwidth product constant**.",
+    "citation": {
+      "label": "Wikipedia · Negative-feedback amplifier",
+      "url": "https://en.wikipedia.org/wiki/Negative-feedback_amplifier"
+    }
+  },
+  "sem2_analog_2020_15_q9_s3": {
+    "text": "What is transistor biasing? Explain emitter bias circuit with relevant circuit and equations.",
+    "body": "**Transistor Biasing:** Establishing a stable DC operating point (**Q-point**: $I_{CQ}, V_{CEQ}$) inside the active region so AC signals are amplified cleanly without clipping or thermal runaway.\n\n**Emitter Bias (Dual-Supply or $R_E$-Stabilized):** Places resistor $R_E$ in the emitter leg to provide negative DC feedback:\n$$I_B = \\frac{V_{BB} - V_{BE}}{R_B + (\\beta+1)R_E}, \\qquad I_C = \\beta I_B, \\qquad V_{CE} = V_{CC} - I_C R_C - I_E R_E$$\nIf temperature raises $I_C$, $V_E = I_E R_E$ rises, reducing $V_{BE}$ and $I_B$, which pulls $I_C$ back down — greatly stabilizing the Q-point.",
+    "citation": {
+      "label": "Wikipedia · Bipolar transistor biasing",
+      "url": "https://en.wikipedia.org/wiki/Bipolar_transistor_biasing"
+    }
   }
 }
