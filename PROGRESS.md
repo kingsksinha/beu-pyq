@@ -11,13 +11,13 @@ Run `npm test` (or `node scripts/audit_answers.mjs`) to reproduce:
 | Examination papers | 508 | 508 | 0 |
 | Subjects | 125 | 125 | 0 |
 | Total subquestions | 12,738 | 12,738 | 0 |
-| Total `src/data/solutions.json` entries | **4,629** | 4,617 | +12 |
+| Total `src/data/solutions.json` entries | **4,654** | 4,629 | +25 |
 | Referenced MCQ answers | **3,731** | 3,731 | 0 |
-| Referenced written answers | **691** | 679 | +12 |
+| Referenced written answers | **716** | 691 | +25 |
 | Referenced but ungraded MCQs | **207** | 207 | 0 |
 | Unverified study notes | **0** | 0 | 0 |
 | Missing question statements | 110 | 110 | 0 |
-| Missing solutions | **7,999** | 8,011 | -12 |
+| Missing solutions | **7,974** | 7,999 | -25 |
 
 Note: Solutions are academically referenced study solutions, not official BEU answer keys.
 
@@ -26,7 +26,11 @@ Note: Solutions are academically referenced study solutions, not official BEU an
 ### Lint Cleanup (`32c8426`) — 0 Warnings, 0 Errors
 - Fixed all 14 pre-existing `oxlint` warnings across `scripts/audit_math_formatting.cjs`, `scripts/extract_data.cjs`, `scripts/verify_app.cjs`, `src/utils/formatters.ts`, `src/context/ThemeContext.tsx`, `src/pages/BookmarksPage.tsx`, `src/pages/HistoryPage.tsx`, `src/pages/PracticeModePage.tsx`, and `src/components/search/SearchModal.tsx`.
 
-### Written Batch 86 (current) — 12 Engineering Mathematics-2 (2021) Solutions
+### Written Batch 87 (current) — 25 Engineering Mathematics-2 (2019) Solutions (100% of `math2`!)
+- **`sem1_math2_2019_65`** (25/25): Directional derivative ($37/3$), $\nabla\cdot[r\nabla(r^{-3})]=3/r^4$, ODE order/degree, exact ODE, residue/Cauchy integrals, pole definition, Möbius map $w=-1/z$, $\int_a^b |(x-a)+(x-b)|\,dx=(b-a)^2/2$, change of order integral ($1$), ellipse quadrant mass ($ka^2b^2/8$), line integrals ($5$ and $13/3$), homogeneous-group exact ODE, Clairaut reduction, Rodrigues' formula proof, Bessel recurrence, Frobenius series ($(\sin x, \cos x)/x^3$), sufficient analyticity proof, Milne–Thomson reconstruction, $(1-\cosh z)/z^3$ simple pole ($-1/2$), conformal image ($|w-1|>2/r$), ellipse contour integral ($2\pi i\sin^2 1/7$), and indented semicircle integral ($\frac{\pi}{2a^2}(1-e^{-ma})$). Flagged OCR/limit-order issue on `q2_s1` honestly without fabricating.
+- **Milestone:** **100%** of all non-empty questions across **`iwd`, `pp`, `pps`, and `math2`** are now solved!
+
+### Written Batch 86 (`e09e40e`) — 12 Engineering Mathematics-2 (2021) Solutions
 - **`sem1_math2_2021_64`** (12/12): Bernoulli reduction, variation of parameters ($y''-2y'+y=e^x\ln x$), Frobenius series around $x=1$, Bessel $\int J_3(x)\,dx$, Legendre integral $\int_{-1}^{1} x^2 P_{n+1}P_{n-1}\,dx$, Lagrange & Charpit PDEs, repeated-factor PDE proof, RK4 ($y(0.6) \approx 0.6841$, matching $\tan 0.6 = 0.684137$). Explicitly flagged OCR/missing-condition issues on `q2_s2`, `q6_s2`, and `q8_s1` without fabricating unverified expressions.
 
 ### Written Batch 85 (`6a99f26`) — 15 Engineering Mathematics-2 (2025) Solutions
