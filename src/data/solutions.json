@@ -74352,5 +74352,1029 @@
       "label": "Wikipedia · Diels–Alder reaction",
       "url": "https://en.wikipedia.org/wiki/Diels%E2%80%93Alder_reaction"
     }
+  },
+  "sem2_cn_2026_105406_q2_s1": {
+    "text": "Explain the OSI Reference Model and describe the functions of each of its seven layers.",
+    "body": "The **OSI (Open Systems Interconnection) Reference Model** standardizes network communication into **7 layered abstractions** (bottom to top):\n1. **Physical Layer (Bits):** Mechanical/electrical specs, voltages, modulation, bit rates, cables/wireless media.\n2. **Data Link Layer (Frames):** Framing, MAC physical addressing, error detection/correction (CRC), flow control (ARQ), and media access control.\n3. **Network Layer (Packets):** Logical addressing (IPv4/IPv6), routing across multiple networks, and fragmentation.\n4. **Transport Layer (Segments/Datagrams):** Process-to-process delivery via port numbers, reliability/flow/congestion control (TCP) or fast connectionless transfer (UDP).\n5. **Session Layer:** Establishes, manages, synchronizes (checkpoints), and terminates communication dialogues.\n6. **Presentation Layer:** Translation (encoding), encryption/decryption (TLS), and data compression.\n7. **Application Layer:** User-facing network services (HTTP, DNS, SMTP, FTP, SSH).",
+    "citation": {
+      "label": "Wikipedia · OSI model",
+      "url": "https://en.wikipedia.org/wiki/OSI_model"
+    }
+  },
+  "sem2_cn_2026_105406_q2_s2": {
+    "text": "Explain star and mesh topologies with suitable diagrams, advantages and disadvantages.",
+    "body": "- **Star Topology:** All hosts connect via dedicated point-to-point links to a **central hub/switch**. *Advantages:* Easy to install/troubleshoot; one cable failure isolates only that node. *Disadvantages:* Central switch is a single point of failure; more cabling than bus.\n- **Mesh Topology:** Every node connects directly to **every other node** (full mesh requires $\\frac{n(n-1)}{2}$ links and $n-1$ ports/node). *Advantages:* Extreme fault tolerance, privacy, no shared-link congestion. *Disadvantages:* Very expensive cabling and complex installation/expansion.",
+    "citation": {
+      "label": "Wikipedia · Network topology",
+      "url": "https://en.wikipedia.org/wiki/Network_topology"
+    }
+  },
+  "sem2_cn_2026_105406_q3_s1": {
+    "text": "Explain the different types of transmission impairments and their effects on signal quality.",
+    "body": "**Three Major Transmission Impairments:**\n1. **Attenuation:** Loss of signal energy/amplitude over distance ($\\text{dB} = 10\\log_{10}(P_2/P_1)$); high frequencies attenuate faster. *Effect:* Weak signal falls below receiver threshold → *Remedy:* Amplifiers/repeaters.\n2. **Distortion:** Change in waveform shape because different frequency components travel at **different phase velocities** (delay distortion). *Effect:* Inter-symbol interference (ISI) corrupting digital bits.\n3. **Noise:** Unwanted random energy (**thermal, induced, crosstalk, impulse**) added to the signal. *Effect:* Reduces **SNR**, increasing bit-error rate (BER) and limiting Shannon capacity $C = B\\log_2(1 + \\text{SNR})$.",
+    "citation": {
+      "label": "Wikipedia · Transmission (telecommunications)",
+      "url": "https://en.wikipedia.org/wiki/Transmission_(telecommunications)"
+    }
+  },
+  "sem2_cn_2026_105406_q3_s2": {
+    "text": "Explain the different techniques used for Analog-to-Digital conversion with suitable examples.",
+    "body": "**Analog-to-Digital Conversion (ADC):**\n1. **Pulse Code Modulation (PCM):** Three steps—(a) **Sampling** at or above the Nyquist rate ($f_s \\ge 2 f_{\\max}$), (b) **Quantization** (rounding samples to discrete levels, introducing quantization error), and (c) **Binary Encoding** ($n$ bits/sample → bit rate $= n f_s$). *Example:* Telephony voice (8 kHz × 8 bits = 64 kbps).\n2. **Delta Modulation (DM):** Encodes only **1 bit per sample** indicating whether the current signal is above (+1) or below (−1) a staircase approximation—simpler hardware, though prone to slope overload and granular noise.",
+    "citation": {
+      "label": "Wikipedia · Analog-to-digital converter",
+      "url": "https://en.wikipedia.org/wiki/Analog-to-digital_converter"
+    }
+  },
+  "sem2_cn_2026_105406_q4_s1": {
+    "text": "Explain the physical construction, operating principles, categories and applications of coaxial cable.",
+    "body": "**Coaxial Cable:**\n- **Construction (inner→outer):** Solid copper inner conductor → insulating dielectric spacer → braided/foil metallic shield (outer conductor, blocks EMI) → protective plastic PVC jacket.\n- **Operating Principle:** High-frequency signal propagates in the dielectric between inner conductor and grounded outer shield (**TEM mode**), containing electromagnetic fields and minimizing radiation/crosstalk.\n- **Categories (RG standards):** **RG-59** (short analog CCTV/video, 75 Ω), **RG-6** (cable TV/broadband internet, 75 Ω), **RG-58** (Thinnet Ethernet, 50 Ω), **RG-11** (long backbone runs, 75 Ω).\n- **Applications:** Cable TV/DOCSIS broadband, CCTV surveillance, RF antenna feeders, and legacy LANs.",
+    "citation": {
+      "label": "Wikipedia · Coaxial cable",
+      "url": "https://en.wikipedia.org/wiki/Coaxial_cable"
+    }
+  },
+  "sem2_cn_2026_105406_q4_s2": {
+    "text": "Differentiate between circuit switching and packet switching in terms of connection establishment, resource allocation, delay and applications.",
+    "body": "| Criterion | Circuit Switching | Packet Switching |\n|---|---|---|\n| **Connection Setup** | Mandatory dedicated path setup before transfer | Optional (datagram: none; VC: setup) |\n| **Resource Allocation** | **Reserved exclusively** for entire call (idle capacity wasted) | **Shared dynamically** on demand (statistical multiplexing) |\n| **Delay** | Setup delay initially; **fixed/predictable** transfer delay | Variable **queueing & jitter** per packet |\n| **Reliability** | Path failure drops entire call | Packets reroute dynamically around failed nodes |\n| **Applications** | Legacy PSTN voice telephony | The Internet (HTTP, email, streaming, VoIP) |",
+    "citation": {
+      "label": "Wikipedia · Packet switching",
+      "url": "https://en.wikipedia.org/wiki/Packet_switching"
+    }
+  },
+  "sem2_cn_2026_105406_q5_s1": {
+    "text": "Explain the concepts of flow control and error control in the Data Link Layer.",
+    "body": "- **Flow Control:** Prevents a **fast sender from overwhelming a slow receiver** with finite buffer memory. Implemented via **Stop-and-Wait** (one frame at a time) or **Sliding Window** protocols (**Go-Back-N**, **Selective Repeat**).\n- **Error Control:** Detects and recovers from **corrupted, lost, or duplicated frames** using checksums/CRC, acknowledgments (**ACK/NAK**), sequence numbers, and **retransmission timeouts** (ARQ mechanisms).",
+    "citation": {
+      "label": "Wikipedia · Data link layer",
+      "url": "https://en.wikipedia.org/wiki/Data_link_layer"
+    }
+  },
+  "sem2_cn_2026_105406_q5_s2": {
+    "text": "Compare FDMA, TDMA and CDMA in terms of resource allocation, synchronization and applications.",
+    "body": "| Feature | FDMA | TDMA | CDMA |\n|---|---|---|---|\n| **Resource Allocation** | Separate **frequency bands** simultaneously | Same frequency, separate **time slots** | Same frequency & time, unique orthogonal **spreading codes** |\n| **Synchronization** | Guard bands needed; minimal time sync | **Strict time synchronization** required | Code synchronization at receiver |\n| **Applications** | 1G analog cellular, radio/TV broadcast | 2G GSM, satellite links | 3G (WCDMA/CDMA2000), GPS |",
+    "citation": {
+      "label": "Wikipedia · Channel access method",
+      "url": "https://en.wikipedia.org/wiki/Channel_access_method"
+    }
+  },
+  "sem2_cn_2026_105406_q6_s1": {
+    "text": "Explain the IPv4 packet header format and the functions of its fields.",
+    "body": "**IPv4 Header Format** (20 bytes fixed + up to 40 bytes options = 20–60 bytes):\n- **Version (4b):** `4` for IPv4 | **IHL (4b):** Header length in 32-bit words (min 5 = 20 B).\n- **DSCP/ECN (8b):** QoS priority & congestion notification | **Total Length (16b):** Header + payload (max 65,535 B).\n- **Identification (16b), Flags (3b: DF, MF), Fragment Offset (13b):** Control IP fragmentation & reassembly (offset in 8-byte units).\n- **TTL (8b):** Hop limit decremented by each router (prevents loops) | **Protocol (8b):** Upper-layer protocol (TCP=6, UDP=17, ICMP=1).\n- **Header Checksum (16b):** Error detection for header only (recomputed per hop).\n- **Source IP (32b) & Destination IP (32b):** End-to-end logical host addresses.",
+    "citation": {
+      "label": "Wikipedia · IPv4",
+      "url": "https://en.wikipedia.org/wiki/IPv4"
+    }
+  },
+  "sem2_cn_2026_105406_q6_s2": {
+    "text": "Explain the working of the Address Resolution Protocol with a suitable example.",
+    "body": "**ARP (Address Resolution Protocol)** maps a known **32-bit IPv4 logical address** to its corresponding **48-bit MAC physical address** within the same LAN segment.\n**Example:** Host A (`192.168.1.10`) wants to send a packet to Host B (`192.168.1.20`):\n1. Host A checks its **ARP cache**; on a miss, it broadcasts an **ARP Request** (`FF:FF:FF:FF:FF:FF`): *\"Who has 192.168.1.20? Tell 192.168.1.10.\"*\n2. All hosts on the LAN receive it; only Host B matches its IP and sends a **unicast ARP Reply** containing its MAC address.\n3. Host A caches the mapping (`192.168.1.20 → MAC_B`) and encapsulates the frame.",
+    "citation": {
+      "label": "Wikipedia · Address Resolution Protocol",
+      "url": "https://en.wikipedia.org/wiki/Address_Resolution_Protocol"
+    }
+  },
+  "sem2_cn_2026_105406_q7_s1": {
+    "text": "Explain the three-way handshake mechanism used by TCP to establish a connection.",
+    "body": "**TCP Three-Way Handshake** (establishes full-duplex reliable connection and synchronizes initial sequence numbers):\n1. **SYN (Client → Server):** Client picks random initial sequence number $x$, sends `SYN=1, Seq=x`.\n2. **SYN-ACK (Server → Client):** Server picks its own ISN $y$, acknowledges client, sends `SYN=1, ACK=1, Seq=y, Ack=x+1`.\n3. **ACK (Client → Server):** Client confirms server's ISN, sends `ACK=1, Seq=x+1, Ack=y+1`.\nConnection is now **ESTABLISHED** and bidirectional data transfer begins.",
+    "citation": {
+      "label": "Wikipedia · Transmission Control Protocol",
+      "url": "https://en.wikipedia.org/wiki/Transmission_Control_Protocol"
+    }
+  },
+  "sem2_cn_2026_105406_q7_s2": {
+    "text": "Explain Quality of Service and describe its major performance parameters.",
+    "body": "**Quality of Service (QoS)** is a network's ability to guarantee predictable performance levels for diverse traffic classes (VoIP, video, web, bulk downloads).\n**Four Major Parameters:**\n1. **Bandwidth (Throughput):** Maximum reliable data rate available (bps).\n2. **Delay (Latency):** End-to-end time for a packet to travel source → destination.\n3. **Jitter:** Variation in packet arrival delay (critical for smooth audio/video).\n4. **Packet Loss / Reliability:** Percentage of packets dropped due to congestion or bit errors.",
+    "citation": {
+      "label": "Wikipedia · Quality of service",
+      "url": "https://en.wikipedia.org/wiki/Quality_of_service"
+    }
+  },
+  "sem2_cn_2026_105406_q8_s1": {
+    "text": "Explain the Domain Name System, its hierarchy and the process of domain name resolution.",
+    "body": "**DNS (Domain Name System)** is a hierarchical, distributed database translating human-readable domain names (e.g., `www.example.com`) into IP addresses.\n**Hierarchy:** Root (`.`) → **TLD servers** (`.com, .org, .in, .edu`) → **Authoritative servers** (`example.com`).\n**Resolution Process:** Browser checks local cache → queries **Recursive Resolver** (ISP/8.8.8.8) → on cache miss, resolver queries **Root** → referred to **TLD** → referred to **Authoritative server** → receives IP, caches it (per TTL), and returns it to the client.",
+    "citation": {
+      "label": "Wikipedia · Domain Name System",
+      "url": "https://en.wikipedia.org/wiki/Domain_Name_System"
+    }
+  },
+  "sem2_cn_2026_105406_q8_s2": {
+    "text": "Explain the working of electronic mail and describe the roles of SMTP and POP.",
+    "body": "**Email Architecture:** User Agent (UA) composes mail → **Mail Transfer Agent (MTA)** routes across servers → Receiver's mailbox → **Mail Access Agent (MAA)** retrieves mail.\n- **SMTP (Simple Mail Transfer Protocol, TCP port 25/587):** **Push** protocol used to *send* mail from sender UA to mail server and relay between MTAs.\n- **POP3 (Post Office Protocol v3, TCP port 110/995):** **Pull** protocol used by receiver UA to download emails from the server to local device (typically removing server copy; contrast with IMAP, which syncs folders across devices).",
+    "citation": {
+      "label": "Wikipedia · Simple Mail Transfer Protocol",
+      "url": "https://en.wikipedia.org/wiki/Simple_Mail_Transfer_Protocol"
+    }
+  },
+  "sem2_cn_2026_105406_q9_s1": {
+    "text": "Multiplexing",
+    "body": "**Multiplexing** combines multiple independent signals/streams onto a single shared high-capacity link to maximize bandwidth utilization (demultiplexing separates them at receiver). Main types: **FDM** (frequency bands), **WDM** (optical wavelengths), **TDM** (synchronous & statistical time slots), and **CDM**.",
+    "citation": {
+      "label": "Wikipedia · Multiplexing",
+      "url": "https://en.wikipedia.org/wiki/Multiplexing"
+    }
+  },
+  "sem2_cn_2026_105406_q9_s2": {
+    "text": "Stop-and-Wait ARQ",
+    "body": "**Stop-and-Wait ARQ:** Simplest reliable Data Link flow/error-control protocol: sender transmits **one frame**, starts a timer, and waits for **ACK** before sending the next. If ACK times out (lost frame/ACK), sender retransmits. Uses 1-bit sequence numbers (`0/1`) to detect duplicates. Efficiency: $\\eta = \\frac{1}{1 + 2a}$, where $a = T_p/T_t$.",
+    "citation": {
+      "label": "Wikipedia · Stop-and-wait ARQ",
+      "url": "https://en.wikipedia.org/wiki/Stop-and-wait_ARQ"
+    }
+  },
+  "sem2_cn_2026_105406_q9_s3": {
+    "text": "UDP",
+    "body": "**UDP (User Datagram Protocol):** Lightweight, **connectionless, unreliable** Transport Layer protocol (8-byte header: Src Port, Dst Port, Length, Checksum). Offers no handshake, ordering, or retransmission—minimizing overhead and latency for **DNS, DHCP, VoIP, gaming, and live streaming**.",
+    "citation": {
+      "label": "Wikipedia · User Datagram Protocol",
+      "url": "https://en.wikipedia.org/wiki/User_Datagram_Protocol"
+    }
+  },
+  "sem2_cn_2026_105406_q9_s4": {
+    "text": "HTTP",
+    "body": "**HTTP (HyperText Transfer Protocol):** Stateless Application Layer request–response protocol (TCP port 80; **HTTPS** uses TLS on port 443) powering the World Wide Web. Uses methods like `GET, POST, PUT, DELETE` and numeric status codes (`200 OK`, `404 Not Found`, `500 Server Error`).",
+    "citation": {
+      "label": "Wikipedia · HTTP",
+      "url": "https://en.wikipedia.org/wiki/HTTP"
+    }
+  },
+  "sem2_cn_2023_40_q2_s1": {
+    "text": "List, in order, the layers of the TCP/IP protocol stack, and briefly write the functions provided by each layer. Also give an example of a protocol or networking technology associated with each layer.",
+    "body": "**TCP/IP Protocol Stack (4-layer / 5-layer model):**\n1. **Link / Network Interface Layer:** Frame delivery over a single physical hop (*Ethernet, Wi-Fi, ARP*).\n2. **Internet Layer:** Logical addressing, packet forwarding, routing (*IPv4, IPv6, ICMP*).\n3. **Transport Layer:** End-to-end process delivery via ports, reliability (*TCP, UDP*).\n4. **Application Layer:** User services & data formatting (*HTTP, DNS, SMTP, FTP, SSH*).",
+    "citation": {
+      "label": "Wikipedia · Internet protocol suite",
+      "url": "https://en.wikipedia.org/wiki/Internet_protocol_suite"
+    }
+  },
+  "sem2_cn_2023_40_q2_s2": {
+    "text": "Draw the IPV4 Datagram Header Format and explain it.",
+    "body": "**IPv4 Header Format (20–60 bytes):**\n`+`\n[Version(4) | IHL(4) | DSCP/ECN(8) | Total Length(16)]\n[Identification(16) | Flags(3) | Fragment Offset(13)]\n[TTL(8) | Protocol(8) | Header Checksum(16)]\n[Source IP Address (32)]\n[Destination IP Address (32)]\n[Options (0–40 bytes, optional)]\n`+`\n*Key roles:* `TTL` stops routing loops; `Protocol` demultiplexes TCP(6)/UDP(17)/ICMP(1); `ID/Flags/Offset` handle fragmentation; `Header Checksum` verifies header integrity per hop.",
+    "citation": {
+      "label": "Wikipedia · IPv4",
+      "url": "https://en.wikipedia.org/wiki/IPv4"
+    }
+  },
+  "sem2_cn_2023_40_q3_s1": {
+    "text": "What are the differences in the treatment of collisions in CSMA/CD (Carrier Sense Multiple Access, with Collision Detection) and CSMA/CA (Carrier Sense Multiple Access, with Collision Avoidance)?",
+    "body": "| Feature | CSMA/CD (Ethernet IEEE 802.3) | CSMA/CA (Wi-Fi IEEE 802.11) |\n|---|---|---|\n| **Strategy** | **Detects** collisions *after* they start | **Prevents** collisions *before* sending |\n| **Action on Collision** | Immediately aborts, sends **jam signal**, runs **binary exponential backoff** | Avoids via **IFS (DIFS/SIFS)**, random backoff, optional **RTS/CTS** handshake, and **ACK** |\n| **Why Used** | Wired half-duplex coaxial/hub links can monitor signal voltage | Wireless nodes **cannot reliably listen while transmitting** (high TX power drowns RX, hidden terminal problem) |",
+    "citation": {
+      "label": "Wikipedia · CSMA/CD",
+      "url": "https://en.wikipedia.org/wiki/Carrier-sense_multiple_access_with_collision_detection"
+    }
+  },
+  "sem2_cn_2023_40_q3_s2": {
+    "text": "Write down the sender-side steps and the receiver-side steps in Cyclic Redundancy Check (CRC) method, with examples.",
+    "body": "**Cyclic Redundancy Check (CRC):**\n- **Sender side:** (1) Choose generator polynomial $G(x)$ of degree $r$ ($r+1$ bits). (2) Append $r$ **zeros** to dataword $D$. (3) Divide $D\\cdot 2^r$ by $G$ using **modulo-2 (XOR) division** to obtain $r$-bit remainder $R$ (CRC). (4) Transmit codeword $T = D\\|R$.\n- **Receiver side:** Divide received codeword $T'$ by the **same** $G$ using modulo-2 division. If remainder $= \\mathbf{0}$, accept (no detected error); else **reject/discard**.\n- **Example:** Data `1001`, divisor `1011` ($r=3$) → divide `1001000` by `1011` → remainder `110` → send `1001110`. Dividing `1001110` by `1011` yields remainder `000` (valid).",
+    "citation": {
+      "label": "Wikipedia · Cyclic redundancy check",
+      "url": "https://en.wikipedia.org/wiki/Cyclic_redundancy_check"
+    }
+  },
+  "sem2_cn_2023_40_q4_s1": {
+    "text": "Explain why Slotted ALOHA approach performs better than pure ALOHA approach?",
+    "body": "In **Pure ALOHA**, stations transmit anytime, so a frame of duration $T_f$ suffers collision if *any* other station starts in the **vulnerable period of $2T_f$** → max throughput $S_{\\max} = \\frac{1}{2e} \\approx \\mathbf{18.4\\%}$.\n\nIn **Slotted ALOHA**, time is divided into synchronized slots of length $T_f$ and stations transmit **only at slot boundaries**, **halving the vulnerable period to $T_f$** → doubling max throughput to $S_{\\max} = \\frac{1}{e} \\approx \\mathbf{36.8\\%}$.",
+    "citation": {
+      "label": "Wikipedia · ALOHAnet",
+      "url": "https://en.wikipedia.org/wiki/ALOHAnet"
+    }
+  },
+  "sem2_cn_2023_40_q4_s2": {
+    "text": "In a Slotted ALOHA system, suppose there are 5 nodes, in which each node transmits a frame with probability \\( p \\). What is the probability that in a given time slot, one of the nodes successfully transmits a frame?",
+    "body": "With $N = 5$ independent nodes each transmitting with probability $p$, a **single node succeeds** if exactly **1** node transmits and the other **4** remain silent (5 mutually exclusive choices of which node succeeds):\n$$P(\\text{success}) = \\binom{5}{1} p(1 - p)^4 = \\mathbf{5p(1 - p)^4}$$\n*(Maximized at $p = 1/5 = 0.2$, yielding $P_{\\max} = 5(0.2)(0.8)^4 = \\mathbf{0.4096}$.)*",
+    "citation": {
+      "label": "Wikipedia · ALOHAnet",
+      "url": "https://en.wikipedia.org/wiki/ALOHAnet"
+    }
+  },
+  "sem2_cn_2023_40_q4_s3": {
+    "text": "Consider a sender S and a receiver R that are connected on a network, where the one-way latency is 250 milliseconds. The data rate of that network is 32000 bits per second, and size of each frame in that network is 1000 bits. Assume that S and R are using sliding windows with Selective Repeat. How large must the sliding window for S be in order to maximize the utilization?",
+    "body": "**Given:** One-way propagation delay $T_p = 250\\text{ ms} = 0.25\\text{ s}$, data rate $R = 32{,}000\\text{ bps}$, frame size $L = 1000\\text{ bits}$.\n- **Transmission time:** $T_t = \\dfrac{L}{R} = \\dfrac{1000}{32{,}000} = 0.03125\\text{ s} = 31.25\\text{ ms}$.\n- **Propagation-to-transmission ratio:** $a = \\dfrac{T_p}{T_t} = \\dfrac{0.25}{0.03125} = 8$.\n- **Minimum sender window size for 100% utilization:**\n  $$W_S \\ge 1 + 2a = 1 + 2(8) = \\mathbf{17\\text{ frames}}$$\n*(In Selective Repeat, $2W_S \\le 2^m \\implies m = \\lceil \\log_2(34) \\rceil = \\mathbf{6}$ sequence-number bits.)*",
+    "citation": {
+      "label": "Wikipedia · Selective Repeat ARQ",
+      "url": "https://en.wikipedia.org/wiki/Selective_Repeat_ARQ"
+    }
+  },
+  "sem2_cn_2023_40_q5_s1": {
+    "text": "Discuss Link-State routing protocol with an example.",
+    "body": "**Link-State Routing (e.g., OSPF):** Every router (1) discovers directly connected **neighbors** and link costs (*Hello* packets), (2) constructs a **Link-State Advertisement (LSA)**, (3) **floods** its LSA to all routers in the area so every router holds an identical **global topology graph**, and (4) runs **Dijkstra's shortest-path algorithm** locally to build its routing table. *Advantage:* Fast convergence, loop-free. *Disadvantage:* Higher CPU/memory & flooding overhead.",
+    "citation": {
+      "label": "Wikipedia · Link-state routing protocol",
+      "url": "https://en.wikipedia.org/wiki/Link-state_routing_protocol"
+    }
+  },
+  "sem2_cn_2023_40_q5_s2": {
+    "text": "Explain count-to-infinity problem associated with distance vector routing. Discuss the countermeasures taken in Split Horizon and Poison Reverse techniques.",
+    "body": "**Count-to-Infinity Problem:** In Distance Vector routing (e.g., RIP), when a link fails, neighboring routers exchange outdated second-hand distance estimates and repeatedly increment hop counts (`2 → 3 → 4 → ... → ∞`) before realizing the destination is unreachable—causing routing loops and slow convergence.\n- **Split Horizon:** Never advertise a route back out the **same interface** from which it was learned.\n- **Poison Reverse:** Explicitly advertise that route back with distance **$\\infty$** (e.g., `16` hops in RIP), immediately preventing the neighbor from routing through the sender.",
+    "citation": {
+      "label": "Wikipedia · Distance-vector routing protocol",
+      "url": "https://en.wikipedia.org/wiki/Distance-vector_routing_protocol"
+    }
+  },
+  "sem2_cn_2023_40_q6_s1": {
+    "text": "An ISP is granted the block 80.70.56.0/21. The ISP needs to allocate addresses for 2 organizations each 500 addresses, 2 organizations each with 250 addresses and 3 organizations each with 50 addresses. Design a subnet and find the range of addresses and unallocated addresses for each organization.",
+    "body": "**ISP Block:** `80.70.56.0/21` → **2,048 total addresses** (`80.70.56.0` to `80.70.63.255`). Allocate **largest-first (VLSM)**:\n\n| Organization | Need | Prefix (Block) | Assigned Range |\n|---|---:|---|---|\n| **Org 1** | 500 | `/23` (512) | `80.70.56.0` – `80.70.57.255` |\n| **Org 2** | 500 | `/23` (512) | `80.70.58.0` – `80.70.59.255` |\n| **Org 3** | 250 | `/24` (256) | `80.70.60.0` – `80.70.60.255` |\n| **Org 4** | 250 | `/24` (256) | `80.70.61.0` – `80.70.61.255` |\n| **Org 5** | 50 | `/26` (64) | `80.70.62.0` – `80.70.62.63` |\n| **Org 6** | 50 | `/26` (64) | `80.70.62.64` – `80.70.62.127` |\n| **Org 7** | 50 | `/26` (64) | `80.70.62.128` – `80.70.62.191` |\n\n- **Total allocated:** $2(512) + 2(256) + 3(64) = \\mathbf{1{,}728}$ addresses.\n- **Unallocated remaining:** $2{,}048 - 1{,}728 = \\mathbf{320\\text{ addresses}}$ (`80.70.62.192` – `80.70.63.255`).",
+    "citation": {
+      "label": "Wikipedia · Classless Inter-Domain Routing",
+      "url": "https://en.wikipedia.org/wiki/Classless_Inter-Domain_Routing"
+    }
+  },
+  "sem2_cn_2023_40_q6_s2": {
+    "text": "Compare any two the following: (i) TCP and UDP. (ii) Packet switching and Circuit switching (iii) Bit-stuffing and Byte-stuffing",
+    "body": "**(i) TCP vs. UDP:** TCP is connection-oriented, reliable, ordered, byte-stream with flow/congestion control (20 B header; HTTP, FTP, SMTP). UDP is connectionless, unreliable, datagram-based, low-latency (8 B header; DNS, VoIP, DHCP).\n\n**(ii) Packet Switching vs. Circuit Switching:** Circuit switching reserves a dedicated physical/virtual channel for the whole call (fixed delay, wastes idle capacity). Packet switching splits data into independent packets sharing links dynamically (high efficiency, variable queueing delay/jitter).\n\n**(iii) Bit-Stuffing vs. Byte-Stuffing:** Bit-stuffing inserts a `0` after five consecutive `1`s in bit-oriented framing (HDLC). Byte-stuffing inserts an escape byte (`ESC`) before any flag/escape byte inside data payloads in character-oriented framing (PPP).",
+    "citation": {
+      "label": "Wikipedia · Transmission Control Protocol",
+      "url": "https://en.wikipedia.org/wiki/Transmission_Control_Protocol"
+    }
+  },
+  "sem2_cn_2023_40_q7_s1": {
+    "text": "Consider a router receiving an IP packet of header size 20 Bytes (having no optional fields) and payload size of 4000 Bytes. Now the router must now transmit this packet across an Ethernet network, which has Maximum Transmission Unit (MTU) of 1500 Bytes. If the router attempts to send the maximum payload bits permissible in each attempt, how fragmentation is to be carried out to transmit the IP packet in the Ethernet network?",
+    "body": "**Given:** IP header = `20 B`, payload = `4000 B` (total = `4020 B`), Ethernet MTU = `1500 B`.\n- **Max payload per fragment** (must be multiple of **8 bytes**): $\\lfloor(1500 - 20)/8\\rfloor \\times 8 = \\mathbf{1480\\text{ B}}$.\n\n| Fragment | Payload Bytes | Total Len | Fragment Offset ($\\div 8$) | MF Flag |\n|---|---|---|---|---|\n| **1** | `1480` (`0–1479`) | `1500 B` | **`0`** | **`1`** |\n| **2** | `1480` (`1480–2959`) | `1500 B` | **`185`** | **`1`** |\n| **3** | `1040` (`2960–3999`) | `1060 B` | **`370`** | **`0`** |\n\n*(Check: $1480 + 1480 + 1040 = 4000\\text{ B}$ exact.)*",
+    "citation": {
+      "label": "Wikipedia · IPv4",
+      "url": "https://en.wikipedia.org/wiki/IPv4"
+    }
+  },
+  "sem2_cn_2023_40_q7_s2": {
+    "text": "What are the differences between leaky bucket algorithm and token bucket algorithm?",
+    "body": "| Criterion | Leaky Bucket | Token Bucket |\n|---|---|---|\n| **Output Rate** | Strictly **constant** smooth rate (drops overflow) | Allows **bursts** up to saved token capacity |\n| **Idle Period** | Saves **no** credit | Accumulates **tokens** for later bursty traffic |\n| **Use Case** | Traffic **shaping** requiring rigid uniform rate (ATM) | Rate limiting allowing bursty IP/web traffic |",
+    "citation": {
+      "label": "Wikipedia · Leaky bucket",
+      "url": "https://en.wikipedia.org/wiki/Leaky_bucket"
+    }
+  },
+  "sem2_cn_2023_40_q8_s1": {
+    "text": "Write down the handshaking steps required to setup a TCP connection between two applications running on two end-hosts A and B. Also, write down the purpose of each data unit of TCP that is sent and received for establishing TCP connection.",
+    "body": "**TCP Three-Way Handshake (Hosts A → B):**\n1. **SYN** (`SYN=1, Seq=x`): A requests connection and shares its initial sequence number $x$.\n2. **SYN-ACK** (`SYN=1, ACK=1, Seq=y, Ack=x+1`): B acknowledges A's ISN ($x+1$) and sends its own ISN $y$.\n3. **ACK** (`ACK=1, Seq=x+1, Ack=y+1`): A acknowledges B's ISN ($y+1$), completing full-duplex setup so data segments can flow reliably.",
+    "citation": {
+      "label": "Wikipedia · Transmission Control Protocol",
+      "url": "https://en.wikipedia.org/wiki/Transmission_Control_Protocol"
+    }
+  },
+  "sem2_cn_2023_40_q8_s2": {
+    "text": "Write down the similarities and differences between Hyper-Text Transfer Protocol (HTTP) and File Transfer Protocol (FTP).",
+    "body": "**Similarities:** Both run at the **Application Layer** over **TCP** (reliable transport) and follow client–server request/response architecture.\n**Differences:**\n| Feature | HTTP | FTP |\n|---|---|---|\n| **Ports** | TCP `80` (HTTPS `443`) | **Two ports:** `21` (control) + `20` (data) |\n| **State** | **Stateless** | **Stateful** (tracks cwd/login session) |\n| **Mode** | **In-band** control & data | **Out-of-band** (separate control & data TCP connections) |\n| **Primary Purpose** | Serving web pages/APIs | Uploading/downloading bulk files |",
+    "citation": {
+      "label": "Wikipedia · File Transfer Protocol",
+      "url": "https://en.wikipedia.org/wiki/File_Transfer_Protocol"
+    }
+  },
+  "sem2_cn_2023_40_q9_s1": {
+    "text": "Hamming distance",
+    "body": "**Hamming Distance** $d(x, y)$ between two equal-length binary codewords is the **number of bit positions in which they differ** (weight of $x \\oplus y$). A code with minimum Hamming distance $d_{\\min}$ can **detect** up to $d_{\\min} - 1$ errors and **correct** up to $\\lfloor (d_{\\min}-1)/2 \\rfloor$ errors.",
+    "citation": {
+      "label": "Wikipedia · Hamming distance",
+      "url": "https://en.wikipedia.org/wiki/Hamming_distance"
+    }
+  },
+  "sem2_cn_2023_40_q9_s2": {
+    "text": "DNS",
+    "body": "**DNS (Domain Name System):** Hierarchical, distributed naming service translating domain names into IP addresses (Root → TLD → Authoritative; UDP/TCP port `53`).",
+    "citation": {
+      "label": "Wikipedia · Domain Name System",
+      "url": "https://en.wikipedia.org/wiki/Domain_Name_System"
+    }
+  },
+  "sem2_cn_2023_40_q9_s3": {
+    "text": "DHCP",
+    "body": "**DHCP (Dynamic Host Configuration Protocol):** Automatically assigns IP addresses, subnet masks, default gateways, and DNS servers to LAN hosts using the 4-step **DORA** exchange (**Discover, Offer, Request, Acknowledge**) over UDP ports `67/68`.",
+    "citation": {
+      "label": "Wikipedia · DHCP",
+      "url": "https://en.wikipedia.org/wiki/Dynamic_Host_Configuration_Protocol"
+    }
+  },
+  "sem2_cn_2023_40_q9_s4": {
+    "text": "Telnet",
+    "body": "**Telnet:** Legacy Application Layer protocol (TCP port `23`) providing interactive remote terminal/CLI login to a host. Because it transmits credentials and commands in **plaintext**, it has been replaced by encrypted **SSH (port `22`)** in modern networks.",
+    "citation": {
+      "label": "Wikipedia · Telnet",
+      "url": "https://en.wikipedia.org/wiki/Telnet"
+    }
+  },
+  "sem2_cn_2019_41_q2_s1": {
+    "text": "Draw a neat diagram of TCP/IP protocol stack with the protocols and functionality implemented on each layer. Also explain, why there is a need for having a layered architecture (like OSI and TCP/IP) in networks.",
+    "body": "**TCP/IP Protocol Stack:**\n1. **Application Layer:** HTTP, DNS, SMTP, FTP, SSH — user services & message syntax.\n2. **Transport Layer:** TCP, UDP — process-to-process delivery (ports), reliability, flow/congestion control.\n3. **Internet Layer:** IPv4, IPv6, ICMP — logical addressing, routing, fragmentation.\n4. **Network Access / Link Layer:** Ethernet, Wi-Fi, ARP, PPP — hop-by-hop framing & physical delivery.\n\n**Need for Layered Architecture:** Decomposes complex networking into **modular, independent layers** with clean interfaces—simplifying design, enabling **interoperability** across vendors, allowing upgrades to one layer without rewriting others, and easing debugging.",
+    "citation": {
+      "label": "Wikipedia · Internet protocol suite",
+      "url": "https://en.wikipedia.org/wiki/Internet_protocol_suite"
+    }
+  },
+  "sem2_cn_2019_41_q3_s1": {
+    "text": "We know that there are 2 types of address schemes (i.e. IP address and MAC address) in computer networks. Explain what the need of having two types of addresses. What will happen if we use only IP address in computer networks?",
+    "body": "**Why Both IP and MAC Addresses Are Needed:**\n- **MAC (48-bit physical address):** Identifies a specific **network interface card (NIC) on a single LAN hop**; flat (burned-in), used by Layer-2 switches for fast local forwarding.\n- **IP (32/128-bit logical address):** Hierarchical address enabling **end-to-end routing across different networks** worldwide.\n\n**What If Only IP Addresses Were Used?** Moving a laptop to a new network would either force non-hierarchical flat routing tables of billions of devices (unscalable!) or require NIC hardware replacement/re-burning whenever IP changes. Separating logical location (IP) from hardware identity (MAC) enables scalable global routing + fast local switching.",
+    "citation": {
+      "label": "Wikipedia · Address Resolution Protocol",
+      "url": "https://en.wikipedia.org/wiki/Address_Resolution_Protocol"
+    }
+  },
+  "sem2_cn_2019_41_q4_s1": {
+    "text": "What do you mean by Random Access Protocols? Explain the limitations of using ALOHA as random access protocol.",
+    "body": "**Random Access Protocols** allow multiple stations on a shared medium to transmit without a central coordinator or pre-assigned slots—contending opportunistically (e.g., **ALOHA, CSMA, CSMA/CD, CSMA/CA**).\n\n**Limitations of ALOHA:**\n- **Very low max throughput:** **18.4%** (Pure ALOHA) and **36.8%** (Slotted ALOHA).\n- **High collision rate** under moderate/heavy traffic because stations **do not sense the channel** before transmitting.\n- No fairness guarantee and unstable collapse under overload without backoff tuning.",
+    "citation": {
+      "label": "Wikipedia · ALOHAnet",
+      "url": "https://en.wikipedia.org/wiki/ALOHAnet"
+    }
+  },
+  "sem2_cn_2019_41_q5_s1": {
+    "text": "In the context of Transmission Control Protocol (TCP), explain the statement, \"TCP help us to establish a reliable connection over an unreliable network\".",
+    "body": "The underlying IP network is **best-effort and unreliable**—packets can be **lost, duplicated, reordered, or corrupted**. **TCP** turns this unreliable datagram service into a **reliable, ordered byte-stream** using:\n1. **Sequence numbers & byte counting** (detects gaps & reorders out-of-order segments).\n2. **Cumulative ACKs & retransmission timers** (recovers dropped segments).\n3. **16-bit Checksum** (rejects corrupted segments).\n4. **Sliding-window flow control** (prevents receiver overflow) and **congestion control** (slow start, AIMD).",
+    "citation": {
+      "label": "Wikipedia · Transmission Control Protocol",
+      "url": "https://en.wikipedia.org/wiki/Transmission_Control_Protocol"
+    }
+  },
+  "sem2_cn_2019_41_q5_s2": {
+    "text": "Outline the difference between TCP and UDP.",
+    "body": "| Feature | TCP | UDP |\n|---|---|---|\n| **Connection** | Connection-oriented (3-way handshake) | Connectionless |\n| **Reliability & Order** | Reliable, ordered, retransmits | Unreliable, best-effort, unordered |\n| **Header Size** | 20–60 bytes | **8 bytes** |\n| **Flow / Congestion Control** | Yes | No |\n| **Speed / Overhead** | Higher overhead | **Faster, low latency** |\n| **Uses** | HTTP, FTP, SMTP, SSH | DNS, DHCP, VoIP, gaming, streaming |",
+    "citation": {
+      "label": "Wikipedia · User Datagram Protocol",
+      "url": "https://en.wikipedia.org/wiki/User_Datagram_Protocol"
+    }
+  },
+  "sem2_cn_2019_41_q6_s1": {
+    "text": "Why there is a need of doing error control at transport layer despite of the fact that we are doing the same thing at the data link layer? Why we are doing this error correction multiple times?",
+    "body": "Data Link error control protects **only individual point-to-point links (hop-by-hop)**. It **cannot** protect against:\n- **Corrupted packets inside router memory/buses** during forwarding,\n- **Software/hardware bugs** in intermediate switches or routers, or\n- **Dropped packets** caused by queue overflow (buffer drops) or TTL expiry.\n\nBy the **End-to-End Principle**, reliable delivery requires **Transport Layer (TCP)** error control between source and destination applications even when Data Link CRC already runs on every link.",
+    "citation": {
+      "label": "Wikipedia · Data link layer",
+      "url": "https://en.wikipedia.org/wiki/Data_link_layer"
+    }
+  },
+  "sem2_cn_2019_41_q7_s1": {
+    "text": "Explain type of delays in computer networks. Suppose a node A wants to send data of 200 mb to node B. The bandwidth of the channel is 1 Gbps. There are three routers in between node A to node B. Assume other delays equal to 0. Calculate the total delay involved.",
+    "body": "**Four Types of Network Delays:** (1) **Transmission delay** ($L/R$), (2) **Propagation delay** ($d/s$), (3) **Processing delay** (header checks/lookup), (4) **Queueing delay** (waiting in router buffers).\n\n**Calculation:**\n- Data size $L = 200\\text{ Mb} = 2\\times 10^8\\text{ bits}$, channel bandwidth $R = 1\\text{ Gbps} = 10^9\\text{ bps}$.\n- Transmission delay per link: $T_t = \\dfrac{2\\times 10^8}{10^9} = \\mathbf{0.2\\text{ s}}$ (200 ms).\n- **3 intermediate routers** create **4 store-and-forward links** (A → R1 → R2 → R3 → B).\n- **Total delay** (propagation/processing/queueing = 0):\n  $$T_{\\text{total}} = 4 \\times 0.2\\text{ s} = \\mathbf{0.8\\text{ s}} \\quad (800\\text{ ms})$$\n*(Note: If \"200 mb\" meant 200 MB = 1600 Mb bytes, total delay would be $4 \\times 1.6 = 6.4\\text{ s}$.)*",
+    "citation": {
+      "label": "Wikipedia · Transmission (telecommunications)",
+      "url": "https://en.wikipedia.org/wiki/Transmission_(telecommunications)"
+    }
+  },
+  "sem2_cn_2019_41_q8_s1": {
+    "text": "With the help of neat figures, explain sliding window mechanism.",
+    "body": "The **Sliding Window Mechanism** allows a sender to keep up to **$W$ unacknowledged frames in flight** simultaneously, dramatically improving utilization over Stop-and-Wait.\n- Sender maintains window boundaries (last ACKed → last sent → max allowed). As each **ACK** arrives, the window **slides forward** permitting new frames to enter.\n- **Two ARQ Variants:**\n  - **Go-Back-N:** Receiver window = `1`; on loss, sender retransmits the lost frame **and all subsequent** frames.\n  - **Selective Repeat:** Receiver window = $W$; buffers out-of-order frames and sender retransmits **only the specific missing frame**.",
+    "citation": {
+      "label": "Wikipedia · Sliding window protocol",
+      "url": "https://en.wikipedia.org/wiki/Sliding_window_protocol"
+    }
+  },
+  "sem2_cn_2019_41_q9_s1": {
+    "text": "(a) ARP vs RARP",
+    "body": "**ARP (Address Resolution Protocol)** resolves a known **IP address → MAC address**. **RARP (Reverse ARP)** does the inverse—resolves a known **MAC address → IP address** (historically used by diskless workstations; replaced by **DHCP**).",
+    "citation": {
+      "label": "Wikipedia · Address Resolution Protocol",
+      "url": "https://en.wikipedia.org/wiki/Address_Resolution_Protocol"
+    }
+  },
+  "sem2_cn_2019_41_q9_s2": {
+    "text": "(b) Unicast vs Multicast",
+    "body": "**Unicast** is **one-to-one** delivery from a single sender to a single receiver IP. **Multicast** is **one-to-many (group)** delivery sending one copy to a subscribed group address (`224.0.0.0–239.255.255.255`), saving bandwidth for live streams and routing updates.",
+    "citation": {
+      "label": "Wikipedia · Multicast",
+      "url": "https://en.wikipedia.org/wiki/Multicast"
+    }
+  },
+  "sem2_cn_2019_41_q9_s3": {
+    "text": "(c) Flooding vs Broadcasting",
+    "body": "**Flooding** forwards every incoming packet out **all outgoing links except the arrival link** (used in OSPF LSA distribution; can cause duplicates without sequence numbers/hop limits). **Broadcasting** delivers a packet to **every host** within a single LAN/subnet broadcast domain.",
+    "citation": {
+      "label": "Wikipedia · Routing",
+      "url": "https://en.wikipedia.org/wiki/Routing"
+    }
+  },
+  "sem2_cn_2019_41_q9_s4": {
+    "text": "(d) Amplifiers vs Repeaters",
+    "body": "**Amplifiers** boost analog signal amplitude **along with any accumulated noise**. **Repeaters** (digital regenerators) decode the incoming attenuated signal into clean binary `0`s and `1`s and **retransmit a fresh, noise-free signal**.",
+    "citation": {
+      "label": "Wikipedia · Repeater",
+      "url": "https://en.wikipedia.org/wiki/Repeater"
+    }
+  },
+  "sem2_cn_2018_42_q2_s1": {
+    "text": "The ISO reference model defines seven protocol layers, each of which is responsible for a specific range of functions. By considering this model, explain the main functions performed by a protocol operating at- (a) the physical layer; (b) the transport layer; (c) the network layer.",
+    "body": "- **(a) Physical Layer:** Bit transmission over physical media, voltage/optical encoding, synchronization, data rate, topology, cables/connectors.\n- **(b) Transport Layer:** Process-to-process delivery (ports), segmentation/reassembly, reliability (ACK/retransmission), flow control, congestion control.\n- **(c) Network Layer:** Logical addressing (IP), routing packets across heterogeneous networks, subnetting, and fragmentation.",
+    "citation": {
+      "label": "Wikipedia · OSI model",
+      "url": "https://en.wikipedia.org/wiki/OSI_model"
+    }
+  },
+  "sem2_cn_2018_42_q3_s1": {
+    "text": "Based on the single-bit parity error-detection code devise a new code to detect and correct a single 1-bit error in 4 bytes of data. How many parity bits do you require? You may assume that parity bits are error-free.",
+    "body": "To detect and **correct any single 1-bit error** in **4 bytes = 32 data bits** ($m = 32$), use a **Hamming code**. The number of parity bits $r$ must satisfy:\n$$2^r \\ge m + r + 1 = 32 + r + 1 = 33 + r$$\n- Try $r = 5$: $2^5 = 32 < 38$ (insufficient).\n- Try $r = 6$: $2^6 = 64 \\ge 39$ (sufficient!).\n\nTherefore, **$r = 6$ parity bits** are required (total codeword length = **$38$ bits**), placed at power-of-two positions **1, 2, 4, 8, 16, 32**. Each parity bit covers positions whose binary index has a `1` in that bit position; at the receiver, the 6-bit **syndrome** directly equals the binary index of any flipped bit (0 = no error), allowing exact inversion/correction.",
+    "citation": {
+      "label": "Wikipedia · Hamming code",
+      "url": "https://en.wikipedia.org/wiki/Hamming_code"
+    }
+  },
+  "sem2_cn_2018_42_q4_s1": {
+    "text": "In the context of Transmission Control Protocol (TCP), briefly describe the purpose of TCP as well as the layer of the TCP/IP protocol architecture where it is found.",
+    "body": "**TCP (Transmission Control Protocol)** resides at the **Transport Layer** of the TCP/IP suite. Its purpose is to provide **reliable, connection-oriented, ordered, full-duplex byte-stream delivery** between application processes using port numbers, checksums, ACKs, retransmissions, flow control, and congestion control.",
+    "citation": {
+      "label": "Wikipedia · Transmission Control Protocol",
+      "url": "https://en.wikipedia.org/wiki/Transmission_Control_Protocol"
+    }
+  },
+  "sem2_cn_2018_42_q4_s2": {
+    "text": "TCP implements a mechanism called the three-way handshake. Indicate the purpose of such mechanism and using a diagram, give an example on how it works emphasising the values of the TCP flags used as well as the sequence number.",
+    "body": "**Purpose:** Establish connection state and synchronize **initial sequence numbers (ISNs)** in both directions before sending data.\n**Example (Client ISN = 1000, Server ISN = 5000):**\n1. **Client → Server:** **SYN=1, ACK=0, Seq=1000**\n2. **Server → Client:** **SYN=1, ACK=1, Seq=5000, Ack=1001**\n3. **Client → Server:** **SYN=0, ACK=1, Seq=1001, Ack=5001**\nBoth sides now know the peer is alive and agree on exact next-byte sequence numbers.",
+    "citation": {
+      "label": "Wikipedia · Transmission Control Protocol",
+      "url": "https://en.wikipedia.org/wiki/Transmission_Control_Protocol"
+    }
+  },
+  "sem2_cn_2018_42_q5_s1": {
+    "text": "With the help of neat diagrams, explain the term 'exponential backoff' in reference to CSMA/CD.",
+    "body": "**Binary Exponential Backoff (CSMA/CD, IEEE 802.3):** When two Ethernet stations collide, both abort and send a 48-bit jam signal, then wait a **random backoff** before retrying. After the **$k$-th consecutive collision** (capped at $c = \\min(k, 10)$):\n- Pick random integer $r \\in \\{0, 1, 2, \\dots, 2^c - 1\\}$.\n- Wait **$r \\times \\text{Slot Time}$** (51.2 µs at 10 Mbps Ethernet).\n- After **16 failed attempts**, abort transmission and report error.\nDoubling the window dynamically spreads stations apart exponentially, rapidly clearing contention.",
+    "citation": {
+      "label": "Wikipedia · CSMA/CD",
+      "url": "https://en.wikipedia.org/wiki/Carrier-sense_multiple_access_with_collision_detection"
+    }
+  },
+  "sem2_cn_2018_42_q6_s1": {
+    "text": "List various congestion control mechanisms. Explain any one in detail.",
+    "body": "**Congestion Control Mechanisms:**\n- *Open-loop (prevention):* Admission control, **traffic shaping (leaky bucket / token bucket)**, retransmission & window policies.\n- *Closed-loop (feedback):* Backpressure, choke packets, **ECN**, and **TCP congestion control**.\n\n**TCP Congestion Control (AIMD + Slow Start):** Maintains congestion window (**cwnd**): (1) **Slow Start** doubles cwnd each RTT until hitting **ssthresh**; (2) **Congestion Avoidance** adds +1 MSS per RTT linearly; (3) On **triple duplicate ACK** (*fast recovery*), halves cwnd; on **timeout**, resets cwnd = 1 MSS and restarts slow start.",
+    "citation": {
+      "label": "Wikipedia · Network congestion",
+      "url": "https://en.wikipedia.org/wiki/Network_congestion"
+    }
+  },
+  "sem2_cn_2018_42_q7_s1": {
+    "text": "State the need for an IP address. Also, explain various classes of IP addressing scheme.",
+    "body": "**Need for IP Address:** Provides a unique, hierarchical **logical identifier** enabling routers to forward packets across interconnected networks globally.\n**Legacy Classful IPv4 Classes:**\n- **Class A (`0...`):** `1.0.0.0–126.255.255.255` (`/8`, huge networks, 16.7M hosts).\n- **Class B (`10...`):** `128.0.0.0–191.255.255.255` (`/16`, medium, 65K hosts).\n- **Class C (`110...`):** `192.0.0.0–223.255.255.255` (`/24`, small, 254 hosts).\n- **Class D (`1110...`):** `224.0.0.0–239.255.255.255` (**Multicast**).\n- **Class E (`1111...`):** `240.0.0.0–255.255.255.255` (**Experimental**).",
+    "citation": {
+      "label": "Wikipedia · IPv4",
+      "url": "https://en.wikipedia.org/wiki/IPv4"
+    }
+  },
+  "sem2_cn_2018_42_q8_s1": {
+    "text": "(a) Peer to peer networks",
+    "body": "**Peer-to-Peer (P2P) Networks:** Decentralized architecture where every participating host (**peer**) acts simultaneously as both **client and server**, sharing files/bandwidth directly without a single central server (e.g., BitTorrent). Scales easily and resists single-point failure.",
+    "citation": {
+      "label": "Wikipedia · Peer-to-peer",
+      "url": "https://en.wikipedia.org/wiki/Peer-to-peer"
+    }
+  },
+  "sem2_cn_2018_42_q8_s2": {
+    "text": "(b) Distance vector routing algorithm",
+    "body": "**Distance Vector Routing (e.g., RIP):** Based on the **Bellman–Ford** algorithm; each router periodically shares its entire routing table (distance vector) **only with direct neighbors** and updates shortest paths. Simple, low memory, but prone to slow convergence and **count-to-infinity**.",
+    "citation": {
+      "label": "Wikipedia · Distance-vector routing protocol",
+      "url": "https://en.wikipedia.org/wiki/Distance-vector_routing_protocol"
+    }
+  },
+  "sem2_cn_2018_42_q8_s3": {
+    "text": "(c) OSPF routing protocol",
+    "body": "**OSPF (Open Shortest Path First):** Interior **link-state** routing protocol (IP protocol 89) using **Dijkstra's SPF algorithm**. Supports hierarchical **areas**, VLSM/CIDR, authentication, equal-cost multipath (ECMP), and fast loop-free convergence.",
+    "citation": {
+      "label": "Wikipedia · Open Shortest Path First",
+      "url": "https://en.wikipedia.org/wiki/Open_Shortest_Path_First"
+    }
+  },
+  "sem2_cn_2018_42_q8_s4": {
+    "text": "(d) E-mail",
+    "body": "**E-mail:** Asynchronous electronic messaging using **SMTP** (push/sending, TCP 25/587) to relay mail between servers and **POP3** (port 110) or **IMAP** (port 143) to retrieve messages into the user's client; **MIME** enables attachments and rich media.",
+    "citation": {
+      "label": "Wikipedia · Simple Mail Transfer Protocol",
+      "url": "https://en.wikipedia.org/wiki/Simple_Mail_Transfer_Protocol"
+    }
+  },
+  "sem2_cn_2018_42_q8_s5": {
+    "text": "(e) ALOHA",
+    "body": "**ALOHA:** Early random-access MAC protocol (University of Hawaii). **Pure ALOHA** sends anytime (max throughput **18.4%**); **Slotted ALOHA** synchronizes transmissions to slot boundaries (halving vulnerable period, doubling max throughput to **36.8%**).",
+    "citation": {
+      "label": "Wikipedia · ALOHAnet",
+      "url": "https://en.wikipedia.org/wiki/ALOHAnet"
+    }
+  },
+  "sem2_cn_2018_42_q9_s1": {
+    "text": "(a) TCP vs. UDP",
+    "body": "**TCP vs. UDP:** TCP is connection-oriented, reliable, ordered, 20 B header with flow/congestion control (HTTP, FTP, SMTP). UDP is connectionless, unreliable, 8 B header, low latency (DNS, DHCP, VoIP, gaming).",
+    "citation": {
+      "label": "Wikipedia · Transmission Control Protocol",
+      "url": "https://en.wikipedia.org/wiki/Transmission_Control_Protocol"
+    }
+  },
+  "sem2_cn_2018_42_q9_s2": {
+    "text": "(b) Static routing vs. Dynamic routing",
+    "body": "**Static Routing:** Routes manually configured by administrators; zero routing-protocol overhead and predictable, but **cannot adapt** automatically to link failures. **Dynamic Routing:** Protocols (OSPF, RIP, BGP) exchange topology updates and **automatically reroute** around failures; higher CPU/bandwidth overhead.",
+    "citation": {
+      "label": "Wikipedia · Routing",
+      "url": "https://en.wikipedia.org/wiki/Routing"
+    }
+  },
+  "sem2_cn_2018_42_q9_s3": {
+    "text": "(c) IMAP vs. PoP",
+    "body": "**POP3 vs. IMAP:** **POP3** (port 110/995) downloads emails to one local device and typically deletes them from the server (simple, offline-friendly). **IMAP** (port 143/993) leaves mail on the server and **synchronizes folders, read status, and flags** across multiple devices.",
+    "citation": {
+      "label": "Wikipedia · Simple Mail Transfer Protocol",
+      "url": "https://en.wikipedia.org/wiki/Simple_Mail_Transfer_Protocol"
+    }
+  },
+  "sem2_cn_2017_43_q1_s1": {
+    "text": "(a) Write any two functions of the session layer in OSI model.",
+    "body": "Two functions of the **OSI Session Layer**: (1) **Dialog control** (half/full-duplex turn management), and (2) **Synchronization** (inserting checkpoints so long transfers can resume cleanly after failure).",
+    "citation": {
+      "label": "Wikipedia · OSI model",
+      "url": "https://en.wikipedia.org/wiki/OSI_model"
+    }
+  },
+  "sem2_cn_2017_43_q1_s2": {
+    "text": "(b) What is Hamming code?",
+    "body": "A **Hamming code** is a linear error-correcting block code that inserts parity bits at power-of-two positions (1, 2, 4, 8, ...) to **detect up to 2-bit errors and correct any 1-bit error**.",
+    "citation": {
+      "label": "Wikipedia · Hamming code",
+      "url": "https://en.wikipedia.org/wiki/Hamming_code"
+    }
+  },
+  "sem2_cn_2017_43_q1_s3": {
+    "text": "(c) What is the significance of the twisting in twisted-pair cable?",
+    "body": "**Twisting** pairs of copper wires cancels out external **electromagnetic interference (EMI)** and inter-pair **crosstalk** because both wires receive nearly identical noise voltages that cancel during differential reception.",
+    "citation": {
+      "label": "Wikipedia · Twisted pair",
+      "url": "https://en.wikipedia.org/wiki/Twisted_pair"
+    }
+  },
+  "sem2_cn_2017_43_q1_s4": {
+    "text": "(d) What do you mean by piggybacking?",
+    "body": "**Piggybacking** embeds the **acknowledgment (ACK)** of a received frame inside an outgoing **data frame** traveling in the opposite direction—saving bandwidth and reducing header overhead.",
+    "citation": {
+      "label": "Wikipedia · Sliding window protocol",
+      "url": "https://en.wikipedia.org/wiki/Sliding_window_protocol"
+    }
+  },
+  "sem2_cn_2017_43_q1_s5": {
+    "text": "(e) What is the purpose of the jam signal in CSMA/CD?",
+    "body": "The **jam signal** in CSMA/CD is a short (32–48 bit) noise pattern broadcast immediately after detecting a collision to ensure **every station on the LAN reliably detects the collision** and triggers backoff.",
+    "citation": {
+      "label": "Wikipedia · CSMA/CD",
+      "url": "https://en.wikipedia.org/wiki/Carrier-sense_multiple_access_with_collision_detection"
+    }
+  },
+  "sem2_cn_2017_43_q1_s6": {
+    "text": "(f) What are the advantages of dividing an Ethernet LAN with a bridge?",
+    "body": "Dividing an Ethernet LAN with a **bridge** splits it into **separate collision domains**, reducing collisions, boosting effective bandwidth per segment, and increasing network reliability and maximum span.",
+    "citation": {
+      "label": "Wikipedia · Network bridge",
+      "url": "https://en.wikipedia.org/wiki/Network_bridge"
+    }
+  },
+  "sem2_cn_2017_43_q1_s7": {
+    "text": "(g) What does the term 'best effort' mean in context with IP?",
+    "body": "**Best-effort** means IP makes a reasonable attempt to forward packets to their destination but gives **no guarantee** of delivery, ordering, delay bound, or duplicate prevention.",
+    "citation": {
+      "label": "Wikipedia · IPv4",
+      "url": "https://en.wikipedia.org/wiki/IPv4"
+    }
+  },
+  "sem2_cn_2017_43_q1_s8": {
+    "text": "(h) Why is there no need of CSMA/CD in a full-duplex switched Ethernet?",
+    "body": "In **full-duplex switched Ethernet**, every host has a **dedicated point-to-point link** to the switch with separate transmit and receive paths—making collisions **physically impossible**, so CSMA/CD is unnecessary.",
+    "citation": {
+      "label": "Wikipedia · Network switch",
+      "url": "https://en.wikipedia.org/wiki/Network_switch"
+    }
+  },
+  "sem2_cn_2017_43_q1_s9": {
+    "text": "(i) How does redundancy facilitate error detection?",
+    "body": "**Redundancy** appends extra calculated check bits (parity, checksum, CRC) derived from the data. Even a single flipped bit usually breaks the mathematical relationship between data and check bits, alerting the receiver immediately.",
+    "citation": {
+      "label": "Wikipedia · Hamming code",
+      "url": "https://en.wikipedia.org/wiki/Hamming_code"
+    }
+  },
+  "sem2_cn_2017_43_q2_s1": {
+    "text": "Describe the architecture and working of ring topology. What are its advantages and disadvantages?",
+    "body": "**Ring Topology:** Each device connects to **exactly two neighbors**, forming a closed loop where frames circulate unidirectionally (often using a **token** for collision-free access).\n- *Advantages:* Equal access (no collisions under token passing), predictable delay under heavy load.\n- *Disadvantages:* A **single cable/node failure breaks the whole ring** (unless dual-ring like FDDI), and adding/removing nodes disrupts traffic.",
+    "citation": {
+      "label": "Wikipedia · Network topology",
+      "url": "https://en.wikipedia.org/wiki/Network_topology"
+    }
+  },
+  "sem2_cn_2017_43_q2_s2": {
+    "text": "Compare and contrast between the OSI model and the TCP/IP model.",
+    "body": "| Criterion | OSI Model (7 layers) | TCP/IP Model (4 layers) |\n|---|---|---|\n| **Origin** | Theoretical reference standard (ISO) | Practical Internet implementation (DoD) |\n| **Session & Presentation** | Separate explicit layers (5 & 6) | Merged into **Application Layer** |\n| **Data Link & Physical** | Separate layers (2 & 1) | Combined into **Link / Network Access** |\n| **Protocol Dependency** | Protocol-independent model | Built around TCP/IP protocols |",
+    "citation": {
+      "label": "Wikipedia · OSI model",
+      "url": "https://en.wikipedia.org/wiki/OSI_model"
+    }
+  },
+  "sem2_cn_2017_43_q3_s1": {
+    "text": "Describe the working of fiber-optic cables. Briefly explain different propagation modes used in fiber-optic cables.",
+    "body": "**Fiber-Optic Cable:** Transmits light pulses through an ultra-pure glass **core** surrounded by lower-refractive-index **cladding** via **total internal reflection (TIR)**.\n**Propagation Modes:**\n- **Step-Index Multimode:** Large core, sharp index step → multiple light rays bounce at different angles (modal dispersion, shorter runs).\n- **Graded-Index Multimode:** Parabolic core index bends outer rays faster → reduces dispersion.\n- **Single-Mode (SMF):** Tiny core (~9 µm), laser source → **one axial mode**, negligible dispersion, used for long-haul backbones & undersea cables.",
+    "citation": {
+      "label": "Wikipedia · Optical fiber",
+      "url": "https://en.wikipedia.org/wiki/Optical_fiber"
+    }
+  },
+  "sem2_cn_2017_43_q3_s2": {
+    "text": "Explain Go-Back-N ARQ as a sliding window mechanism for error control.",
+    "body": "**Go-Back-N ARQ:** Sliding-window protocol with sender window **$W_S = 2^m - 1$** and **receiver window $W_R = 1$**. Receiver accepts frames strictly in order and sends cumulative ACKs. If frame $k$ is lost or corrupted, the timer expires and the sender **goes back and retransmits frame $k$ and every subsequent unacknowledged frame** ($k, k+1, k+2, \\dots$).",
+    "citation": {
+      "label": "Wikipedia · Go-Back-N ARQ",
+      "url": "https://en.wikipedia.org/wiki/Go-Back-N_ARQ"
+    }
+  },
+  "sem2_cn_2017_43_q4_s1": {
+    "text": "Describe how the two-dimensional parity check is able to detect errors. Consider '1100101100110000110100101101' as the data that is to be sent over the network.",
+    "body": "**2D Parity Check** arranges data bits into a matrix, adding an **even-parity bit for every row**, **every column**, and a **corner parity bit**. It detects all 1-bit, 2-bit, 3-bit errors and most burst errors (and can pinpoint single-bit errors at the failing row/column intersection!).\n\n**Data:** **1100101100110000110100101101** (28 bits → **4 rows × 7 columns**):\n\n| Row | 7 Data Bits | Row Even Parity |\n|---|---|---|\n| 1 | 1100101 | **0** (4 ones) |\n| 2 | 1001100 | **1** (3 ones) |\n| 3 | 0011010 | **1** (3 ones) |\n| 4 | 0101101 | **0** (4 ones) |\n| **Col Parity** | **0011110** | **0** (corner) |",
+    "citation": {
+      "label": "Wikipedia · Data link layer",
+      "url": "https://en.wikipedia.org/wiki/Data_link_layer"
+    }
+  },
+  "sem2_cn_2017_43_q4_s2": {
+    "text": "Draw a flowchart and explain the working procedure of the pure ALOHA protocol.",
+    "body": "**Pure ALOHA Working Procedure:**\n1. Station has a frame ready → **transmit immediately** (no carrier sensing).\n2. Start timeout timer; wait for **ACK** (or listen for collision).\n3. **If ACK received:** Done!\n4. **If collision / timeout:** Increment attempt counter $k$. If $k > K_{\\max}$, abort; else pick random backoff $R \\in [0, 2^k - 1]$, wait $R \\times T_p$, and **retransmit**.",
+    "citation": {
+      "label": "Wikipedia · ALOHAnet",
+      "url": "https://en.wikipedia.org/wiki/ALOHAnet"
+    }
+  },
+  "sem2_cn_2017_43_q5_s1": {
+    "text": "Explain in detail Fast Ethernet. Describe the structure of the physical layer and various implementation types at this layer.",
+    "body": "**Fast Ethernet (IEEE 802.3u, 100 Mbps):** Retains Ethernet frame format, MAC addressing, and CSMA/CD (10× faster, reducing max cable diameter accordingly).\n**Physical Layer Implementations:**\n- **100BASE-TX:** Two pairs of **Cat-5 UTP** copper (max 100 m), 4B/5B + MLT-3 encoding (most common).\n- **100BASE-FX:** Two strands of **multimode optical fiber** (up to 2 km full-duplex), 4B/5B + NRZI.\n- **100BASE-T4:** Four pairs of legacy **Cat-3 UTP** (half-duplex only).",
+    "citation": {
+      "label": "Wikipedia · Fast Ethernet",
+      "url": "https://en.wikipedia.org/wiki/Fast_Ethernet"
+    }
+  },
+  "sem2_cn_2017_43_q6_s1": {
+    "text": "With the help of a neat and labelled diagram, explain the message format of ICMP. Explain various types of ICMP error messages and query messages.",
+    "body": "**ICMP (Internet Control Message Protocol, IP protocol 1):** Carries network error reports and diagnostics. **Header (8 bytes):** **Type (8b)**, **Code (8b)**, **Checksum (16b)**, **Rest of Header (32b)** + payload (usually triggering IP header + first 8 bytes).\n- **Error-Reporting Messages:** Destination Unreachable (Type 3), Source Quench (4, deprecated), Redirect (5), **Time Exceeded (11 — TTL=0)**, Parameter Problem (12).\n- **Query Messages:** **Echo Request (8) / Echo Reply (0)** (ping), Timestamp Request/Reply (13/14).",
+    "citation": {
+      "label": "Wikipedia · Internet Control Message Protocol",
+      "url": "https://en.wikipedia.org/wiki/Internet_Control_Message_Protocol"
+    }
+  },
+  "sem2_cn_2017_43_q7_s1": {
+    "text": "What do you mean by layer 2 switching? Explain in detail the functioning of layer 2 switches.",
+    "body": "**Layer-2 Switching:** Hardware-accelerated packet forwarding based on **48-bit MAC addresses** using an internal **CAM / MAC address table**. Switch performs three functions: (1) **Learning** (records source MAC + ingress port), (2) **Forwarding/Filtering** (unicasts directly to known port; **floods** unknown/broadcast frames), and (3) **Loop Prevention** (**Spanning Tree Protocol, STP**).",
+    "citation": {
+      "label": "Wikipedia · Network switch",
+      "url": "https://en.wikipedia.org/wiki/Network_switch"
+    }
+  },
+  "sem2_cn_2017_43_q7_s2": {
+    "text": "Discuss the functions and the design issues of the network layer in the OSI model.",
+    "body": "**Network Layer Functions:** Logical addressing (IP), routing & forwarding, packet encapsulation/fragmentation, congestion control, and internetworking across heterogeneous subnets. **Key Design Issues:** Store-and-forward switching, **datagram vs. virtual-circuit** service, fair resource allocation/QoS, and scalable hierarchical routing.",
+    "citation": {
+      "label": "Wikipedia · OSI model",
+      "url": "https://en.wikipedia.org/wiki/OSI_model"
+    }
+  },
+  "sem2_cn_2017_43_q8_s1": {
+    "text": "Describe bridge in terms of networking device. What are different types of network bridge?",
+    "body": "A **network bridge** is a Data Link (Layer-2) device connecting two LAN segments using **MAC filtering** to split collision domains. **Types:**\n1. **Transparent Bridge:** Plug-and-play, self-learning MAC table + STP loop avoidance (Ethernet).\n2. **Source-Routing Bridge:** Sender embeds the explicit hop route inside frame header (legacy Token Ring).\n3. **Translation Bridge:** Connects dissimilar LAN technologies (e.g., Ethernet ↔ Token Ring).",
+    "citation": {
+      "label": "Wikipedia · Network bridge",
+      "url": "https://en.wikipedia.org/wiki/Network_bridge"
+    }
+  },
+  "sem2_cn_2017_43_q8_s2": {
+    "text": "Differentiate between Static Routing and Dynamic Routing.",
+    "body": "**Static Routing:** Manually configured, zero protocol traffic, predictable, no automatic failover. **Dynamic Routing:** Protocols (OSPF, RIP, BGP) continuously share updates and adapt automatically to topology changes at slight CPU/bandwidth cost.",
+    "citation": {
+      "label": "Wikipedia · Routing",
+      "url": "https://en.wikipedia.org/wiki/Routing"
+    }
+  },
+  "sem2_cn_2017_43_q9_s1": {
+    "text": "(a) Border Gateway Protocol",
+    "body": "**BGP (Border Gateway Protocol):** The Internet's **inter-domain path-vector routing protocol** (TCP port **179**) exchanging reachability prefixes (**AS-PATH**) between **Autonomous Systems (AS)** using policy-based routing decisions.",
+    "citation": {
+      "label": "Wikipedia · Border Gateway Protocol",
+      "url": "https://en.wikipedia.org/wiki/Border_Gateway_Protocol"
+    }
+  },
+  "sem2_cn_2017_43_q9_s2": {
+    "text": "(b) User Datagram Protocol",
+    "body": "**UDP (User Datagram Protocol):** Connectionless, unreliable Transport Layer protocol with a minimal **8-byte header** (Src Port, Dst Port, Length, Checksum). Best for low-latency, loss-tolerant traffic (**DNS, DHCP, VoIP, live video**).",
+    "citation": {
+      "label": "Wikipedia · User Datagram Protocol",
+      "url": "https://en.wikipedia.org/wiki/User_Datagram_Protocol"
+    }
+  },
+  "sem2_cn_2016_44_q2_s1": {
+    "text": "Suppose that the stop-and-wait protocol is used on a link with a bit rate of 64 kilobits per second and 20 milliseconds propagation delay. Assume that the transmission time for the acknowledgment and the processing time at nodes are negligible. What is the minimum frame size in bytes to achieve a link utilization of at least 50%.",
+    "body": "**Given:** Bit rate $R = 64\\text{ kbps} = 64{,}000\\text{ bps}$, propagation delay $T_p = 20\\text{ ms} = 0.02\\text{ s}$, required utilization $\\eta \\ge 0.50$.\n\nIn Stop-and-Wait:\n$$\\eta = \\frac{T_t}{T_t + 2T_p} \\ge 0.50 \\implies T_t \\ge 2T_p = 40\\text{ ms} = 0.04\\text{ s}$$\nMinimum frame size:\n$$L_{\\min} = R \\times T_t = 64{,}000 \\times 0.04 = 2{,}560\\text{ bits} = \\mathbf{320\\text{ bytes}}$$",
+    "citation": {
+      "label": "Wikipedia · Stop-and-wait ARQ",
+      "url": "https://en.wikipedia.org/wiki/Stop-and-wait_ARQ"
+    }
+  },
+  "sem2_cn_2016_44_q2_s2": {
+    "text": "Consider an instance of TCP's Additive Increase Multiplicative Decrease (AIMD) algorithm where the window size at the start of the slow start phase is 2 MSS and the threshold at the start of the first transmission is 8 MSS. Assume that a timeout occurs during the fifth transmission. Find the congestion window size at the end of the tenth transmission.",
+    "body": "**Trace of TCP AIMD (initial cwnd = 2 MSS, ssthresh = 8 MSS):**\n- Tx 1: **2** MSS (slow start)\n- Tx 2: **4** MSS (slow start)\n- Tx 3: **8** MSS (reaches ssthresh → switch to additive increase)\n- Tx 4: **9** MSS (congestion avoidance)\n- Tx 5: **10** MSS (**TIMEOUT occurs!**)\n\nAfter timeout during Tx 5: **new ssthresh** $= \\lfloor 10/2 \\rfloor = \\mathbf{5\\text{ MSS}}$, **cwnd** resets to **1 MSS**:\n- Tx 6: **1** MSS\n- Tx 7: **2** MSS (slow start)\n- Tx 8: **4** MSS (slow start)\n- Tx 9: **5** MSS (reaches ssthresh = 5 → additive increase)\n- Tx 10: **6** MSS\n\nTherefore, during the 10th transmission cwnd is **6 MSS**, and **at the end of the 10th transmission** (entering Tx 11, standard GATE key) cwnd increments to **7 MSS**.",
+    "citation": {
+      "label": "Wikipedia · Network congestion",
+      "url": "https://en.wikipedia.org/wiki/Network_congestion"
+    }
+  },
+  "sem2_cn_2016_44_q3_s1": {
+    "text": "The address of a class B host is to be split into subnets with a 6-bit subnet number: What is the maximum number of subnets and the maximum number of hosts in each subnet? What is the number of network allowed under Class B addresses?",
+    "body": "**Class B IPv4 Addressing** (leading bits **10**, 14 network bits, 16 host bits):\n- **Number of Class B networks:** $2^{14} = \\mathbf{16{,}384}$ networks.\n- **With a 6-bit subnet field:**\n  - **Maximum subnets:** $2^6 = \\mathbf{64}$ *(CIDR/modern; **62** under legacy RFC 950 excluding all-0/all-1 subnets)*.\n  - **Remaining host bits:** $16 - 6 = 10$ bits.\n  - **Maximum usable hosts per subnet:** $2^{10} - 2 = \\mathbf{1{,}022\\text{ hosts}}$.",
+    "citation": {
+      "label": "Wikipedia · IPv4",
+      "url": "https://en.wikipedia.org/wiki/IPv4"
+    }
+  },
+  "sem2_cn_2016_44_q3_s2": {
+    "text": "Assume that source S and destination D are connected through two intermediate routers labelled R. Determine how many times each packet has to visit the network layer and the data link layer during a transmission from S to D.",
+    "body": "Topology: **S — R1 — R2 — D** (two intermediate routers, **3 links**):\n- **Network Layer visits:** S (1) → R1 (2) → R2 (3) → D (4) = **4 times**.\n- **Data Link Layer visits:** S sends (1) → R1 receives (2), R1 sends (3) → R2 receives (4), R2 sends (5) → D receives (6) = **6 times** (2 visits per link).",
+    "citation": {
+      "label": "Wikipedia · OSI model",
+      "url": "https://en.wikipedia.org/wiki/OSI_model"
+    }
+  },
+  "sem2_cn_2016_44_q4_s1": {
+    "text": "In an IPv4 datagram, the M bit is 0, the value of HLEN is 10, the value of total length is 400 and the fragment offset value is 300. Find the position of the datagram, the sequence numbers of the first and the last bytes of the payload respectively.",
+    "body": "**Given:** MF = **0**, HLEN = **10**, Total Length = **400**, Fragment Offset = **300**.\n- **Header length:** $10 \\times 4 = \\mathbf{40\\text{ bytes}}$.\n- **Payload length:** $400 - 40 = \\mathbf{360\\text{ bytes}}$.\n- **Position of datagram:** Since MF = **0** and Offset = **300 > 0**, this is the **last fragment** of a fragmented datagram.\n- **First byte number:** $300 \\times 8 = \\mathbf{2{,}400}$.\n- **Last byte number:** $2400 + 360 - 1 = \\mathbf{2{,}759}$.",
+    "citation": {
+      "label": "Wikipedia · IPv4",
+      "url": "https://en.wikipedia.org/wiki/IPv4"
+    }
+  },
+  "sem2_cn_2016_44_q4_s2": {
+    "text": "An IP router with a Maximum Transmission Unit (MTU) of 1500 bytes has received an IP packet of size 4404 bytes with an IP header of length 20 bytes. The values of the relevant fields in the header of the third IP fragment generated by the router for this packet are?",
+    "body": "**Given:** Packet size = **4404 B** (header = **20 B**, payload = **4384 B**), MTU = **1500 B**.\nMax payload per fragment $= \\lfloor(1500 - 20)/8\\rfloor \\times 8 = \\mathbf{1480\\text{ B}}$.\n- Frag 1: bytes **0–1479** (1480 B), Offset = 0, MF = 1.\n- Frag 2: bytes **1480–2959** (1480 B), Offset = 185, MF = 1.\n- **Frag 3 (last fragment):**\n  - Payload = $4384 - 2960 = \\mathbf{1424\\text{ B}}$ (**2960–4383**).\n  - **Total Length** = $1424 + 20 = \\mathbf{1444\\text{ bytes}}$.\n  - **Fragment Offset** = $2960 / 8 = \\mathbf{370}$.\n  - **MF (More Fragments) Flag** = **0**.",
+    "citation": {
+      "label": "Wikipedia · IPv4",
+      "url": "https://en.wikipedia.org/wiki/IPv4"
+    }
+  },
+  "sem2_cn_2016_44_q5_s1": {
+    "text": "A serial transmission T1 uses 8 information bits, 2 start bits, 1 stop bit and 1 parity bit for each character. A synchronous transmission T2 uses 3 eight bit sync characters followed by 30 eight bit information characters. If the bit rate is 1200 bits/second in both cases, what are the transfer rates of T1 and T2?",
+    "body": "**Given:** Bit rate $R = 1200\\text{ bps}$ for both.\n- **T1 (Asynchronous):** 8 info bits out of $(8 + 2 + 1 + 1) = 12$ total bits/character:\n  $$\\text{Effective rate}_{T1} = 1200 \\times \\frac{8}{12} = \\mathbf{800\\text{ bps}} \\quad (100\\text{ chars/s})$$\n- **T2 (Synchronous):** $30\\times 8 = 240$ info bits out of $(3 + 30)\\times 8 = 264$ total bits/frame:\n  $$\\text{Effective rate}_{T2} = 1200 \\times \\frac{30}{33} \\approx \\mathbf{1090.91\\text{ bps}} \\quad (136.36\\text{ chars/s})$$",
+    "citation": {
+      "label": "Wikipedia · Transmission (telecommunications)",
+      "url": "https://en.wikipedia.org/wiki/Transmission_(telecommunications)"
+    }
+  },
+  "sem2_cn_2016_44_q5_s2": {
+    "text": "Compare and contrast the Go-Back-N ARQ Protocol with Selective-Repeat ARQ.",
+    "body": "| Criterion | Go-Back-N ARQ | Selective Repeat ARQ |\n|---|---|---|\n| **Receiver Window ($W_R$)** | **1** (accepts strictly in order) | **$W_S$** (buffers out-of-order frames) |\n| **Sender Window ($W_S$)** | Max $2^m - 1$ | Max $2^{m-1}$ |\n| **On Frame Loss** | Retransmits lost frame **and all subsequent** frames | Retransmits **only the lost frame** |\n| **Bandwidth Efficiency** | Lower on noisy/high-delay links | **Higher** |\n| **Complexity / Buffer** | Simple receiver, minimal memory | More complex sorting/buffering logic |",
+    "citation": {
+      "label": "Wikipedia · Go-Back-N ARQ",
+      "url": "https://en.wikipedia.org/wiki/Go-Back-N_ARQ"
+    }
+  },
+  "sem2_cn_2016_44_q6_s1": {
+    "text": "What are the advantages of fiber optics over copper as a transmission medium? Is there any downside of using fiber optics over copper?",
+    "body": "**Advantages of Optical Fiber over Copper:** Much higher **bandwidth** (Tbps), dramatically **lower attenuation** (longer repeater spacing), complete **immunity to EMI/crosstalk**, lighter weight/smaller diameter, and stronger security (hard to tap).\n**Downsides:** Higher initial installation/splicing cost, fragile glass requires careful bend-radius handling, **unidirectional** (needs 2 fibers or WDM), and specialized test/termination equipment.",
+    "citation": {
+      "label": "Wikipedia · Optical fiber",
+      "url": "https://en.wikipedia.org/wiki/Optical_fiber"
+    }
+  },
+  "sem2_cn_2016_44_q6_s2": {
+    "text": "A computer on a 6-Mbps network is regulated by a token bucket. The token bucket is filled at a rate of 1 Mbps. It is initially filled to capacity with 8 megabits. How long can the computer transmit at the full 6 Mbps?",
+    "body": "**Given:** Bucket capacity $C = 8\\text{ Mb}$ (initially full), token fill rate $r = 1\\text{ Mbps}$, max burst output rate $M = 6\\text{ Mbps}$.\n$$S = \\frac{C}{M - r} = \\frac{8}{6 - 1} = \\frac{8}{5} = \\mathbf{1.6\\text{ seconds}}$$",
+    "citation": {
+      "label": "Wikipedia · Leaky bucket",
+      "url": "https://en.wikipedia.org/wiki/Leaky_bucket"
+    }
+  },
+  "sem2_cn_2016_44_q7_s1": {
+    "text": "DNS uses UDP instead of TCP. If a DNS packet is lost, there is no automatic recovery. Does this cause a problem, and if so, how is it solved?",
+    "body": "DNS runs over **UDP** (port 53) to avoid the latency overhead of TCP's 3-way handshake for tiny single-packet queries. **If a DNS packet is lost**, UDP does not recover it—instead, the **DNS client (Application Layer)** solves this with a simple **retransmission timeout**: if no reply arrives within a short timer (e.g., 1–2 s), it retries the query (or queries a secondary DNS server). *(TCP is used only for zone transfers or responses > 512 bytes / DNSSEC.)*",
+    "citation": {
+      "label": "Wikipedia · Domain Name System",
+      "url": "https://en.wikipedia.org/wiki/Domain_Name_System"
+    }
+  },
+  "sem2_cn_2016_44_q7_s2": {
+    "text": "Explain the responsibility of network and transport layers of OSI model with example.",
+    "body": "- **Network Layer (Layer 3):** Logical addressing (**IPv4/IPv6**), routing packets across different subnets/ASes, fragmentation. *Example:* A router forwarding your HTTP packet from home Wi-Fi to a remote server using IP destination lookup.\n- **Transport Layer (Layer 4):** End-to-end **process-to-process delivery** via port numbers, segmentation, reliability, flow & congestion control. *Example:* **TCP** port **443** ensuring every byte of a bank webpage arrives intact and in order.",
+    "citation": {
+      "label": "Wikipedia · OSI model",
+      "url": "https://en.wikipedia.org/wiki/OSI_model"
+    }
+  },
+  "sem2_cn_2016_44_q8_s1": {
+    "text": "What are the functions of a RIP message? List the RIP shortcomings and their corresponding fixes.",
+    "body": "**RIP (Routing Information Protocol) Messages:** *Request* (asks neighbors for tables) and *Response* (shares distance vectors every 30 s or on change).\n**Shortcomings & Fixes:**\n1. **Max hop count = 15** (unsuitable for large networks) → Use hierarchical **OSPF / BGP**.\n2. **Count-to-infinity / slow convergence** → **Split Horizon**, **Poison Reverse**, and **Triggered Updates**.\n3. **Hop-count ignores bandwidth/delay** → OSPF cost metric based on link bandwidth.\n4. **Broadcast overhead (RIPv1)** → RIPv2 uses multicast **224.0.0.9** + CIDR/authentication.",
+    "citation": {
+      "label": "Wikipedia · Distance-vector routing protocol",
+      "url": "https://en.wikipedia.org/wiki/Distance-vector_routing_protocol"
+    }
+  },
+  "sem2_cn_2016_44_q8_s2": {
+    "text": "Describe the functions of the two FTP connections. What kinds of file types can FTP transfer?",
+    "body": "**Two FTP Connections:**\n1. **Control Connection (TCP port 21):** Remains open throughout the session carrying commands (**USER, PASS, LIST, RETR, STOR**) and status replies.\n2. **Data Connection (TCP port 20 / dynamic PASV):** Opens temporarily per file transfer or directory listing, then closes upon completion.\n\n**File Types Supported:** **ASCII** (text files), **EBCDIC** (legacy mainframe text), and **Image / Binary** (executables, images, archives, raw bytes).",
+    "citation": {
+      "label": "Wikipedia · File Transfer Protocol",
+      "url": "https://en.wikipedia.org/wiki/File_Transfer_Protocol"
+    }
+  },
+  "sem2_cn_2016_44_q9_s1": {
+    "text": "Compare the TCP header and the UDP header. List the fields in the TCP header that are missing from UDP header. Give the reason for their absence.",
+    "body": "**UDP Header (8 bytes):** Source Port, Destination Port, Length, Checksum.\n**Fields Present in TCP Header (20–60 bytes) but Missing from UDP:**\n- **Sequence Number & Acknowledgment Number** (UDP is unreliable/unordered).\n- **Header Length / Data Offset & Flags** (**SYN, ACK, FIN, RST, PSH, URG**) (UDP has no connection setup/teardown).\n- **Window Size** (UDP has no sliding-window flow control).\n- **Urgent Pointer & Options** (no out-of-band urgent signaling or MSS/SACK options).",
+    "citation": {
+      "label": "Wikipedia · User Datagram Protocol",
+      "url": "https://en.wikipedia.org/wiki/User_Datagram_Protocol"
+    }
+  },
+  "sem2_cn_2016_44_q9_s2": {
+    "text": "What is the difference between open-loop congestion control and closed-loop congestion control?",
+    "body": "- **Open-Loop Congestion Control (Prevention):** Policies designed to **prevent congestion before it happens** without runtime feedback—e.g., admission control, retransmission/window policies, **leaky bucket / token bucket** traffic shaping.\n- **Closed-Loop Congestion Control (Removal):** Mechanisms that **detect active congestion via feedback** and react to relieve it—e.g., backpressure, choke packets, **ECN**, and **TCP slow start / AIMD**.",
+    "citation": {
+      "label": "Wikipedia · Network congestion",
+      "url": "https://en.wikipedia.org/wiki/Network_congestion"
+    }
+  },
+  "sem2_cn_2015_45_q1_s1": {
+    "text": "(a) Network layer of OSI model does not establish any relationship among different packets of same message. (Write True or False)",
+    "body": "**True.** In connectionless (datagram) mode, the Network Layer treats and routes **each packet independently**, maintaining no relationship between packets belonging to the same message (TCP at Layer 4 handles reassembly/ordering).",
+    "citation": {
+      "label": "Wikipedia · OSI model",
+      "url": "https://en.wikipedia.org/wiki/OSI_model"
+    }
+  },
+  "sem2_cn_2015_45_q1_s2": {
+    "text": "(b) What is repeater?",
+    "body": "A **repeater** is a Physical-Layer (Layer-1) device that receives attenuated/noisy digital signals, **regenerates** clean bits, and retransmits them to extend cable distance without filtering.",
+    "citation": {
+      "label": "Wikipedia · Repeater",
+      "url": "https://en.wikipedia.org/wiki/Repeater"
+    }
+  },
+  "sem2_cn_2015_45_q1_s3": {
+    "text": "(c) What is baud rate?",
+    "body": "**Baud rate** (symbol rate) is the number of **signal changes (symbols)** transmitted per second across a medium (measured in baud). Bit rate = baud rate × bits per symbol.",
+    "citation": {
+      "label": "Wikipedia · Transmission (telecommunications)",
+      "url": "https://en.wikipedia.org/wiki/Transmission_(telecommunications)"
+    }
+  },
+  "sem2_cn_2015_45_q1_s4": {
+    "text": "(d) What is switch?",
+    "body": "A **switch** is a multi-port Layer-2 device that learns **MAC addresses** in a CAM table and forwards frames selectively to the exact destination port, creating **dedicated collision domains** per port.",
+    "citation": {
+      "label": "Wikipedia · Network switch",
+      "url": "https://en.wikipedia.org/wiki/Network_switch"
+    }
+  },
+  "sem2_cn_2015_45_q1_s5": {
+    "text": "(e) What is flooding in routing?",
+    "body": "**Flooding** is a non-adaptive routing technique where a router forwards every incoming packet out **all outgoing interfaces except the one it arrived on**, guaranteeing delivery at high duplicate-traffic cost (used in OSPF LSA updates).",
+    "citation": {
+      "label": "Wikipedia · Routing",
+      "url": "https://en.wikipedia.org/wiki/Routing"
+    }
+  },
+  "sem2_cn_2015_45_q1_s6": {
+    "text": "(f) What is TCP?",
+    "body": "**TCP (Transmission Control Protocol)** is the reliable, connection-oriented, ordered byte-stream Transport Layer protocol of the Internet suite providing flow and congestion control.",
+    "citation": {
+      "label": "Wikipedia · Transmission Control Protocol",
+      "url": "https://en.wikipedia.org/wiki/Transmission_Control_Protocol"
+    }
+  },
+  "sem2_cn_2015_45_q1_s7": {
+    "text": "(g) What is the role of a bridge?",
+    "body": "A **bridge** connects two LAN segments at Layer 2, filtering traffic by **MAC address** to separate collision domains and reduce unnecessary cross-segment congestion.",
+    "citation": {
+      "label": "Wikipedia · Network bridge",
+      "url": "https://en.wikipedia.org/wiki/Network_bridge"
+    }
+  },
+  "sem2_cn_2015_45_q1_s8": {
+    "text": "(h) What do you mean by connectionless service?",
+    "body": "A **connectionless service** sends each packet/datagram **independently without prior handshake or teardown** (e.g., IP, UDP); packets may take different paths, arrive out of order, or drop.",
+    "citation": {
+      "label": "Wikipedia · User Datagram Protocol",
+      "url": "https://en.wikipedia.org/wiki/User_Datagram_Protocol"
+    }
+  },
+  "sem2_cn_2015_45_q1_s9": {
+    "text": "(i) List two protocols in channelization category.",
+    "body": "Two **channelization** protocols: **FDMA** (Frequency-Division Multiple Access) and **TDMA** (Time-Division Multiple Access) *(also **CDMA**)*.",
+    "citation": {
+      "label": "Wikipedia · Channel access method",
+      "url": "https://en.wikipedia.org/wiki/Channel_access_method"
+    }
+  },
+  "sem2_cn_2015_45_q1_s10": {
+    "text": "(j) What is byte-oriented protocol?",
+    "body": "A **byte-oriented (character-oriented) protocol** frames data as a sequence of **8-bit characters/bytes** using special delimiter flags and **byte stuffing (ESC)** (e.g., PPP, BSC).",
+    "citation": {
+      "label": "Wikipedia · Data link layer",
+      "url": "https://en.wikipedia.org/wiki/Data_link_layer"
+    }
+  },
+  "sem2_cn_2015_45_q2_s1": {
+    "text": "Explain the responsibilities of first four layers of OSI model.",
+    "body": "**First Four Layers of the OSI Model:**\n1. **Physical (Bits):** Media, voltages, encoding, data rates, connectors.\n2. **Data Link (Frames):** Framing, MAC addressing, error control (CRC), flow control, channel access.\n3. **Network (Packets):** Logical addressing (IP), routing, subnetting, fragmentation.\n4. **Transport (Segments):** Process-to-process delivery (ports), reliability, flow & congestion control.",
+    "citation": {
+      "label": "Wikipedia · OSI model",
+      "url": "https://en.wikipedia.org/wiki/OSI_model"
+    }
+  },
+  "sem2_cn_2015_45_q2_s2": {
+    "text": "Compare between TCP/IP and OSI models.",
+    "body": "**OSI (7 layers)** is ISO's theoretical protocol-independent model with distinct Session and Presentation layers. **TCP/IP (4 layers)** is the practical Internet protocol stack merging Session/Presentation into Application and Physical/Data Link into Link/Network Access.",
+    "citation": {
+      "label": "Wikipedia · OSI model",
+      "url": "https://en.wikipedia.org/wiki/OSI_model"
+    }
+  },
+  "sem2_cn_2015_45_q3_s1": {
+    "text": "Explain the transmission characteristics of twisted pair.",
+    "body": "**Twisted-Pair Cable (UTP/STP):** Two insulated copper wires twisted helically to cancel EMI and crosstalk via differential signaling. Low cost, flexible, supports **10 Mbps to 10 Gbps** over **100 m** (Cat-5e/Cat-6/Cat-6a). Higher attenuation and shorter range than optical fiber; STP adds foil/braid shielding for noisy industrial environments.",
+    "citation": {
+      "label": "Wikipedia · Twisted pair",
+      "url": "https://en.wikipedia.org/wiki/Twisted_pair"
+    }
+  },
+  "sem2_cn_2015_45_q3_s2": {
+    "text": "Compare and contrast between byte-oriented and bit-oriented protocols. Also compare between byte-stuffing and bit-stuffing.",
+    "body": "- **Byte-oriented protocols** frame messages in 8-bit character multiples using **byte stuffing** (inserting an **ESC** byte before any flag/ESC byte inside payload; e.g., PPP).\n- **Bit-oriented protocols** frame messages as arbitrary bit streams delimited by a flag pattern (**01111110**) using **bit stuffing** (inserting a **0** after every five consecutive **1**s inside payload; e.g., HDLC). Bit-oriented protocols handle arbitrary binary payloads cleanly with lower overhead.",
+    "citation": {
+      "label": "Wikipedia · Data link layer",
+      "url": "https://en.wikipedia.org/wiki/Data_link_layer"
+    }
+  },
+  "sem2_cn_2015_45_q4_s1": {
+    "text": "Explain the reasons for moving from stop-and-wait ARQ protocol to Go-back-N ARQ protocol.",
+    "body": "In **Stop-and-Wait ARQ**, the sender transmits **only 1 frame** per round-trip time ($\\eta = \\frac{1}{1+2a}$), leaving high-bandwidth or long-delay links mostly **idle**. **Go-Back-N ARQ** pipelines up to **$W = 2^m - 1$ frames** continuously before waiting for ACKs, multiplying throughput and link utilization dramatically.",
+    "citation": {
+      "label": "Wikipedia · Go-Back-N ARQ",
+      "url": "https://en.wikipedia.org/wiki/Go-Back-N_ARQ"
+    }
+  },
+  "sem2_cn_2015_45_q4_s2": {
+    "text": "Define framing and discuss the reasons for its need. What are fixed-size and variable-size framings?",
+    "body": "**Framing** wraps raw bits into structured **frames** containing source/destination addresses, control info, payload, and CRC—enabling synchronization, error detection, and multi-station sharing.\n- **Fixed-size framing:** Every frame has constant length; no boundary delimiters needed (e.g., **ATM 53-byte cells**).\n- **Variable-size framing:** Frame length varies; requires explicit boundaries via **length field**, **character/byte stuffing**, or **bit stuffing** (Ethernet, HDLC, PPP).",
+    "citation": {
+      "label": "Wikipedia · Data link layer",
+      "url": "https://en.wikipedia.org/wiki/Data_link_layer"
+    }
+  },
+  "sem2_cn_2015_45_q5_s1": {
+    "text": "Draw the flow diagram for the CSMA/CD and explain. Also compare CSMA/CD with ALOHA.",
+    "body": "**CSMA/CD Flow:** Listen (carrier sense) → if idle, **transmit while monitoring** → if no collision through end, success! → if **collision detected**, send **48-bit jam signal**, increment attempt count $k$, run **binary exponential backoff** (random wait from $\\{0,\\dots,2^{\\min(k,10)}-1\\}\\times\\text{SlotTime}$), retry up to **16 times**, else abort.\n**vs. ALOHA:** ALOHA transmits blindly without listening (max **18.4% / 36.8%** throughput); CSMA/CD senses first and aborts collisions immediately, achieving **much higher efficiency (>90% at light–moderate loads)**. ",
+    "citation": {
+      "label": "Wikipedia · CSMA/CD",
+      "url": "https://en.wikipedia.org/wiki/Carrier-sense_multiple_access_with_collision_detection"
+    }
+  },
+  "sem2_cn_2015_45_q6_s1": {
+    "text": "What is bridge? Explain about spanning tree.",
+    "body": "A **bridge** connects LAN segments at Layer 2 using MAC filtering. When redundant bridges create **loops**, Ethernet broadcasts circulate forever (**broadcast storm**). The **Spanning Tree Protocol (STP, IEEE 802.1D)** elects a **Root Bridge**, selects lowest-cost paths, and logically **blocks redundant links** to maintain a **loop-free tree topology**—automatically unblocking backup paths on link failure.",
+    "citation": {
+      "label": "Wikipedia · Network bridge",
+      "url": "https://en.wikipedia.org/wiki/Network_bridge"
+    }
+  },
+  "sem2_cn_2015_45_q6_s2": {
+    "text": "What are the common Gigabit Ethernet implementations?",
+    "body": "**Common Gigabit Ethernet (1 Gbps, IEEE 802.3z / 802.3ab) Implementations:**\n- **1000BASE-SX:** Short-wavelength (850 nm) **multimode fiber** (~550 m).\n- **1000BASE-LX:** Long-wavelength (1310 nm) **single-mode / multimode fiber** (up to 5 km SMF).\n- **1000BASE-CX:** Shielded balanced copper (**twinax**, max 25 m).\n- **1000BASE-T:** **4 pairs of Cat-5e/6 UTP** copper (max 100 m, full-duplex PAM-5 — most widely deployed).",
+    "citation": {
+      "label": "Wikipedia · Fast Ethernet",
+      "url": "https://en.wikipedia.org/wiki/Fast_Ethernet"
+    }
+  },
+  "sem2_cn_2015_45_q7_s1": {
+    "text": "Explain the procedure for checksum and verification in the IPv4 protocol. What part of an IPv4 packet is covered in the checksum calculation and why? Are options, if present, included in the calculation?",
+    "body": "**IPv4 Header Checksum (16-bit one's complement):**\n- *Sender:* Set checksum field to **0**, divide header into 16-bit words, compute **one's-complement sum** (wrapping carry bits), take bitwise **one's complement**, and store in Header Checksum.\n- *Receiver/Router:* Sum all 16-bit header words including the checksum; if result = **0xFFFF** (all 1s → complement **0**), accept; else discard packet.\n- **What is covered?** **Only the IPv4 header (including any IP Options!)** — *never* the payload—because (1) TCP/UDP already checksum the payload end-to-end, and (2) **TTL changes at every router**, requiring fast per-hop recomputation.",
+    "citation": {
+      "label": "Wikipedia · IPv4",
+      "url": "https://en.wikipedia.org/wiki/IPv4"
+    }
+  },
+  "sem2_cn_2015_45_q7_s2": {
+    "text": "Discuss the types of ICMP messages.",
+    "body": "**ICMP Message Types:**\n- **Error-Reporting:** Destination Unreachable (Type 3), Source Quench (4, deprecated), Redirect (5), **Time Exceeded (11)**, Parameter Problem (12).\n- **Query / Diagnostic:** **Echo Request (8) / Echo Reply (0)** (used by **ping**), Timestamp Request/Reply (13/14).",
+    "citation": {
+      "label": "Wikipedia · Internet Control Message Protocol",
+      "url": "https://en.wikipedia.org/wiki/Internet_Control_Message_Protocol"
+    }
+  },
+  "sem2_cn_2015_45_q8_s1": {
+    "text": "Discuss four types of link defined by OSPF. What is the basis of classification for the four types of link defined by OSPF?",
+    "body": "**Four Link Types Defined by OSPF** (classified by the **nature of the adjacent network/topology** attached to a router interface):\n1. **Point-to-Point Link:** Connects directly to **one single neighbor router** (no DR/BDR election; e.g., serial/PPP/WAN link).\n2. **Transient Link (Broadcast / NBMA):** Multi-access network with **multiple routers** (elects DR & BDR; e.g., Ethernet LAN).\n3. **Stub Link:** Network connected to **only one router** (no transit traffic passes through; e.g., end-user LAN subnet).\n4. **Virtual Link:** Logical tunnel connecting a disconnected area back to **Area 0 (backbone)** when a direct physical link breaks or isn't feasible.",
+    "citation": {
+      "label": "Wikipedia · Open Shortest Path First",
+      "url": "https://en.wikipedia.org/wiki/Open_Shortest_Path_First"
+    }
+  },
+  "sem2_cn_2015_45_q8_s2": {
+    "text": "List RIP shortcomings and their corresponding fixes.",
+    "body": "**RIP Shortcomings & Fixes:**\n1. **15-hop limit** → Use **OSPF / BGP**.\n2. **Count-to-infinity / slow convergence** → **Split Horizon**, **Poison Reverse**, **Triggered Updates**.\n3. **Ignores bandwidth/delay** → Bandwidth-based cost metric in OSPF.\n4. **No subnet mask/VLSM or auth in RIPv1** → Upgrade to **RIPv2** (multicast, CIDR, MD5 auth).",
+    "citation": {
+      "label": "Wikipedia · Distance-vector routing protocol",
+      "url": "https://en.wikipedia.org/wiki/Distance-vector_routing_protocol"
+    }
+  },
+  "sem2_cn_2015_45_q9_s1": {
+    "text": "TCP is sending data at 2 Mbytes/sec. If the sequence number starts with 7000, how long does it take before the sequence number goes back to zero?",
+    "body": "**Given:** TCP uses a **32-bit sequence number** ($2^{32} = 4{,}294{,}967{,}296$ bytes), starting at **7,000**, sending at **2 MB/s** ($2\\times 10^6\\text{ B/s}$).\n\nRemaining bytes before wrapping back to **0**:\n$$N = 2^{32} - 7{,}000 = 4{,}294{,}960{,}296\\text{ bytes}$$\nTime required:\n$$t = \\frac{4{,}294{,}960{,}296}{2\\times 10^6} \\approx \\mathbf{2{,}147.48\\text{ seconds}} \\approx \\mathbf{35.79\\text{ minutes}}$$\n*(If 2 MiB/s $= 2\\times 1024^2$ B/s: $t \\approx \\mathbf{2{,}048.00\\text{ s}} \\approx \\mathbf{34.13\\text{ min}}$.)*",
+    "citation": {
+      "label": "Wikipedia · Transmission Control Protocol",
+      "url": "https://en.wikipedia.org/wiki/Transmission_Control_Protocol"
+    }
+  },
+  "sem2_cn_2015_45_q9_s2": {
+    "text": "Explain connection establishment in TCP using three-way handshaking.",
+    "body": "**TCP Three-Way Handshake:**\n1. **SYN (Client → Server):** **SYN=1, Seq=x** — proposes client's initial sequence number.\n2. **SYN-ACK (Server → Client):** **SYN=1, ACK=1, Seq=y, Ack=x+1** — acknowledges client and sends server's ISN.\n3. **ACK (Client → Server):** **ACK=1, Seq=x+1, Ack=y+1** — confirms server's ISN; connection enters **ESTABLISHED** state.",
+    "citation": {
+      "label": "Wikipedia · Transmission Control Protocol",
+      "url": "https://en.wikipedia.org/wiki/Transmission_Control_Protocol"
+    }
   }
 }

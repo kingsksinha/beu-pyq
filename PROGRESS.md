@@ -11,19 +11,25 @@ Run `npm test` (or `node scripts/audit_answers.mjs`) to reproduce:
 | Examination papers | 508 | 508 | 0 |
 | Subjects | 125 | 125 | 0 |
 | Total subquestions | 12,738 | 12,738 | 0 |
-| Total `src/data/solutions.json` entries | **5,880** | 5,694 | +186 |
+| Total `src/data/solutions.json` entries | **6,008** | 5,880 | +128 |
 | Referenced MCQ answers | **3,731** | 3,731 | 0 |
-| Referenced written answers | **1,942** | 1,756 | +186 |
+| Referenced written answers | **2,070** | 1,942 | +128 |
 | Referenced but ungraded MCQs | **207** | 207 | 0 |
 | Unverified study notes | **0** | 0 | 0 |
 | Missing question statements | 110 | 110 | 0 |
-| Missing solutions | **6,748** | 6,934 | -186 |
+| Missing solutions | **6,620** | 6,748 | -128 |
 
 Note: Solutions are academically referenced study solutions, not official BEU answer keys.
 
 ## Completed Batches
 
-### Written Batches 115–117 (current) — 186 Engineering Chemistry (2020–2026) Solutions (100% of `che` & **100% of ALL Year 1!**)
+### Written Batches 118–120 (current) — 128 Computer Networks (`sem2_cn`, 2015–2026) Solutions (Crossed 6,000!)
+- **Batch 118** (+37): **`sem2_cn_2026_105406`** (18/18) & **`sem2_cn_2023_40`** (19/19). OSI 7 layers, star/mesh, impairments, PCM/DM, coaxial cable, circuit vs packet, flow/error control, FDMA/TDMA/CDMA, IPv4 header, ARP, TCP 3-way handshake, QoS, DNS, SMTP/POP3, Slotted ALOHA (`5p(1-p)^4`), Selective Repeat (`W_S = 17`), Link-State & DV count-to-infinity, VLSM (`80.70.56.0/21` → 320 unallocated), IPv4 fragmentation (`1480/1480/1040`, offsets `0/185/370`), leaky vs token bucket, HTTP vs FTP, Hamming, DHCP, Telnet.
+- **Batch 119** (+50): **`sem2_cn_2019_41`** (12/12), **`sem2_cn_2018_42`** (15/15), **`sem2_cn_2017_43`** (23/23). IP vs MAC, end-to-end error control, 4-link delay (`0.8 s`), 32-bit Hamming (`r = 6`, 38-bit), exponential backoff, AIMD, classful IPv4, P2P, OSPF, IMAP vs POP3, fiber modes, Go-Back-N, 2D parity (`4×7` exact), Fast Ethernet, ICMP, L2 switching, bridges, BGP.
+- **Batch 120** (+41): **`sem2_cn_2016_44`** (16/16) & **`sem2_cn_2015_45`** (25/25). Stop-and-Wait (`320 B`), TCP AIMD (`6 / 7 MSS`), Class B subnetting (`64 / 62, 1022 hosts`), L3/L2 visits (`4 / 6`), IPv4 frag offset/bytes (`2400–2759`, frag 3 `1444 B, offset 370`), async vs sync rates (`800 / 1090.91 bps`), token bucket burst (`1.6 s`), RIP fixes, FTP 2-connections, STP, Gigabit Ethernet, IPv4 header checksum, OSPF link types, and TCP 32-bit wrap time (`2,147.48 s` / `35.79 min`).
+- **MAJOR MILESTONE:** Crossed **6,008 total verified solutions** (**2,070 written answers**) and **100% completion of `sem2_cn`** (first core Year-2 subject done!)!
+
+### Written Batches 115–117 (`6b98931`) — 186 Engineering Chemistry (2020–2026) Solutions (100% of `che` & **100% of ALL Year 1!**)
 - **Batch 115** (+48): **`sem1_che_2025_9`** (6/6), **`sem1_che_2025_16`** (15/15), **`sem1_che_2024_23`** (13/13), **`sem1_che_2024_34`** (14/14). VSEPR & Bent's rule, metal carbonyls (`Ni(CO)4`), Beer–Lambert & NMR, boiler troubles/internal treatment, silicones/Buna-S/epoxy/Bakelite, Diels–Alder & aspirin, MOT (`N2`/`O2`), CFT octahedral/tetrahedral, IR/fluorescence, van der Waals, HSAB, epoxide ring opening, `T > 254.34 K`, water hardness (`7 / 12 / 19 ppm`), lime–soda (`2.413 / 2.434 kg`).
 - **Batch 116** (+60): **`sem1_che_2026_100215`** (18/18), **`sem1_che_2024_59`** (20/20), **`sem1_che_2022_60`** (22/22). Photoelectric/uncertainty, corrosion, fuel cells, UV–Vis solvent shift, EDTA (`184.59 / 147.67 / 36.92 ppm`), HF vibration (flagged `-14` exponent typo), NaCl (`μ = 2.305e-26, I = 1.284e-45`), CO force constant (`1858 N/m`), NMR shifts (`90 / 600 Hz`), NH3 vdW (`945.95 kPa`), adiabatic compression (`520.82 K, +19.26 kJ`), and back-titration hardness (`150 ppm`).
 - **Batch 117** (+78): **`sem1_che_2021_61`** (23/23), **`sem1_che_2021_62`** (25/25), **`sem1_che_2020_63`** (30/30). `BF3`/`ClF3`/`NF3`, `Cr3+`/`Cu+`/`Mn2+`, `B2`/`NO`/`O2±`, O–H IR (`3723.6 cm^-1`), HCl bond length (`128.9 pm`), lime–soda (`346.21 / 212.00 kg`), EDTA (`312.5 / 208.33 / 104.17 ppm`), Clausius–Clapeyron (`90.0°C`), entropy of mixing (`3.13 J/K`), van't Hoff (`-71.07 kJ/mol, -22.44 kJ/mol, -52.58 J/K·mol`), uncertainty mass (`1.01e-6 kg`), electron KE (`652.8 eV`), and racemic resolution. Missing OCR sub-item lists explicitly flagged without fabricating prompts.
