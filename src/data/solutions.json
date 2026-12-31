@@ -65640,5 +65640,277 @@
       "label": "Wikipedia — Light-emitting diode",
       "url": "https://en.wikipedia.org/wiki/Light-emitting_diode"
     }
+  },
+  "sem1_bee_2024_27_q8_s1": {
+    "text": "Describe the different types of residential and commercial wiring systems with diagrams.",
+    "body": "**Types of Residential & Commercial Wiring Systems:**\n1. **Cleat Wiring:** PVC/VIR wires run in porcelain cleats on walls; temporary, cheap, poor aesthetics.\n2. **Wooden/PVC Casing & Capping:** Wires laid inside grooved channels with a snap-on cover; neat, easy inspection.\n3. **CTS / TRS (Batten) Wiring:** Tough-rubber-sheathed cables clipped onto wooden battens; obsolete in most modern codes.\n4. **Lead-Sheathed Wiring:** Mechanical/moisture protection via lead sheath; expensive, rarely used now.\n5. **Conduit Wiring (Surface & Concealed):** Wires pulled through rigid PVC or galvanized-iron (GI) pipes. **Concealed conduit** is the standard for modern homes and offices—safe, fire-resistant, aesthetically hidden, and durable.\n```text\n[Service Pole] -> [Energy Meter] -> [Main Switch / MCCB] -> [Distribution Board (MCB/RCCB)]\n                                                              |-> Lighting Circuits\n                                                              |-> Fan / Socket Circuits\n                                                              |-> Power Circuits (AC/Geyser)\n```",
+    "citation": {
+      "label": "Wikipedia — Electrical earthing",
+      "url": "https://en.wikipedia.org/wiki/Electrical_earthing"
+    }
+  },
+  "sem1_bee_2024_31_q2_s2": {
+    "text": "[Question text missing from original document, likely related to circuit analysis]",
+    "body": "**Missing Question Text Note:** The original printed text for `sem1_bee_2024_31_q2_s2` was not preserved in the digitized paper dataset. No numerical answer or circuit is fabricated.",
+    "citation": {
+      "label": "Wikipedia — Kirchhoff's circuit laws",
+      "url": "https://en.wikipedia.org/wiki/Kirchhoff%27s_circuit_laws"
+    }
+  },
+  "sem1_bee_2024_31_q8_s1": {
+    "text": "What are the general rules and guidelines for electrical installation in residential wiring? Include any relevant safety standards.",
+    "body": "**General Rules & Safety Guidelines for Residential Electrical Installations (IS 732 / Indian Electricity Rules):**\n1. **Separate sub-circuits:** Keep lighting/fan circuits separate from heavy power socket circuits (AC, geyser).\n2. **Maximum points & load:** Standard Indian practice limits lighting sub-circuits to **10 points / 800 W** and power sub-circuits to **2 outlets / 3000 W**.\n3. **Protective devices:** Always place switches, fuses, and MCBs in the **live (phase)** conductor, never in the neutral. Install an **RCCB/ELCB** (30 mA sensitivity for personal protection).\n4. **Earthing:** Connect all metal enclosures, sockets (3-pin earth terminal), and distribution boards solidly to a proper earthing system (pipe or plate earth).\n5. **Conductor sizing & insulation:** Use flame-retardant PVC-insulated copper cables rated for the breaker current with voltage drop kept under ~3% (lighting) / 5% (power).\n6. **Mounting heights & damp areas:** Use waterproof IP-rated fittings in bathrooms/outdoors and standard height clearances for switchboards (~1.3–1.5 m) and power outlets.",
+    "citation": {
+      "label": "Wikipedia — Electrical earthing",
+      "url": "https://en.wikipedia.org/wiki/Electrical_earthing"
+    }
+  },
+  "sem1_bee_2025_14_q2_s1": {
+    "text": "Describe the plate earthing and pipe earthing methods in detail. Compare their advantages and disadvantages.",
+    "body": "**1. Plate Earthing:** A galvanized iron (GI) or copper plate (typically `60 × 60 cm`) is buried vertically **at least 3 m deep** surrounded by alternating layers of **charcoal and common salt** to retain moisture and lower soil resistance. A watering pipe runs down to the pit for periodic moistening.\n\n**2. Pipe Earthing:** A perforated GI pipe (~38–40 mm diameter, ~2.5 m long) is driven vertically into a pit filled with alternating charcoal and salt layers, with a funnel/wire-mesh watering arrangement at ground level.\n\n**Comparison:**\n| Feature | Plate Earthing | Pipe Earthing |\n|---|---|---|\n| Cost & installation | Higher cost, larger excavation | Economical, simpler installation |\n| Earth resistance | Lower and very stable | Slightly higher, depends on soil moisture |\n| Inspection/maintenance | Harder to inspect buried plate | Easier to water and maintain |\n| Typical use | Substations, large buildings | Residential & small commercial buildings |",
+    "citation": {
+      "label": "Wikipedia — Electrical earthing",
+      "url": "https://en.wikipedia.org/wiki/Electrical_earthing"
+    }
+  },
+  "sem1_bee_2025_14_q2_s2": {
+    "text": "In the circuit given below, the maximum power delivered to the load (\\( R_L \\)) is.",
+    "body": "**Missing Circuit Diagram Note:** The digitized paper asks for the maximum power delivered to load $R_L$, but the circuit diagram (source voltages and resistor values) is missing from the dataset. Rather than fabricating values, apply **Thévenin's theorem** across the load terminals: $P_{\\max} = \\dfrac{V_{\\text{th}}^2}{4 R_{\\text{th}}}$ when $R_L = R_{\\text{th}}$.",
+    "citation": {
+      "label": "Wikipedia — Maximum power transfer theorem",
+      "url": "https://en.wikipedia.org/wiki/Maximum_power_transfer_theorem"
+    }
+  },
+  "sem1_bee_2025_14_q3_s2": {
+    "text": "Explain the criteria for selecting the size of wires and cables for electrical installations. Discuss the effects of overloading and voltage drop.",
+    "body": "**Criteria for Selecting Wire/Cable Size:**\n1. **Current-carrying capacity (ampacity):** Must safely carry maximum continuous load current without exceeding insulation temperature rating.\n2. **Permissible voltage drop:** Keep $\\Delta V = I R_{\\text{loop}}$ within ~3–5% of nominal supply voltage (especially on long runs).\n3. **Short-circuit withstand:** Sufficient cross-section to survive fault current until the MCB/fuse clears.\n4. **Installation & ambient conditions:** Derate for conduit bundling, high ambient temperature, and burial depth.\n5. **Mechanical strength & conductor material:** Copper vs. aluminium.\n\n**Effects of Overloading & Voltage Drop:**\n- **Overloading** causes excessive $I^2 R$ heating, insulation melting/degradation, premature tripping, and severe **fire hazards**.\n- **Excessive voltage drop** causes dim lights, overheating and stalling of motors (drawing higher current), erratic electronics behavior, and wasted line energy.",
+    "citation": {
+      "label": "Wikipedia — Circuit breaker",
+      "url": "https://en.wikipedia.org/wiki/Circuit_breaker"
+    }
+  },
+  "sem1_bee_2025_14_q4_s2": {
+    "text": "What is an Earth Leakage Circuit Breaker (ELCB)? Explain its working principle and importance in protecting human life and equipment.",
+    "body": "**ELCB / RCCB (Earth Leakage Circuit Breaker / Residual Current Circuit Breaker):** A safety switching device that continuously detects leakage current flowing to earth and disconnects the supply within milliseconds.\n- **Working Principle:** Current-operated RCCB/ELCB passes both **live ($I_L$)** and **neutral ($I_N$)** conductors through a **zero-sequence current transformer (toroidal core)**. Under normal conditions $I_L = I_N$, so net magnetic flux is zero. If an insulation fault or human contact diverts current to earth ($I_L - I_N \\ge 30\\text{ mA}$), the imbalance induces a current in the sensing coil that energizes the trip relay and opens the contacts immediately.\n- **Importance:** Prevents fatal **electric shock** (where standard MCBs cannot trip on small 30–100 mA leakage currents) and reduces earth-fault **electrical fires**.",
+    "citation": {
+      "label": "Wikipedia — Circuit breaker",
+      "url": "https://en.wikipedia.org/wiki/Circuit_breaker"
+    }
+  },
+  "sem1_bee_2025_14_q5_s1": {
+    "text": "The switch is closed at \\( t=0 \\) find the voltage across the capacitor \\( V_c \\) at \\( t=7ms \\)",
+    "body": "**Missing Circuit Diagram Note:** The digitized question asks for capacitor voltage $V_c$ at $t = 7\\text{ ms}$ after closing the switch, but the circuit diagram ($V_s$, $R$, $C$, and initial voltage $V_c(0)$) is missing. No values are fabricated. **General RC charging formula:** $V_c(t) = V_s + [V_c(0) - V_s]e^{-t/(RC)}$.",
+    "citation": {
+      "label": "Wikipedia — RLC circuit",
+      "url": "https://en.wikipedia.org/wiki/RLC_circuit"
+    }
+  },
+  "sem1_bee_2025_14_q7_s1": {
+    "text": "Find the equivalent resistance between terminals A and B.",
+    "body": "**Missing Circuit Diagram Note:** The digitized question asks for $R_{\\text{eq}}$ between terminals A and B, but the resistor network diagram is missing. No resistor values or topology are fabricated. **Method:** Reduce series ($R_1 + R_2$), parallel ($\\frac{R_1 R_2}{R_1+R_2}$), and $\\Delta$–Y networks step by step.",
+    "citation": {
+      "label": "Wikipedia — Kirchhoff's circuit laws",
+      "url": "https://en.wikipedia.org/wiki/Kirchhoff%27s_circuit_laws"
+    }
+  },
+  "sem1_bee_2025_8_q2_s1": {
+    "text": "Determine the value of current flowing through the 10 \\( \\Omega \\) resistor for given circuit:",
+    "body": "**Missing Circuit Diagram Note:** The digitized question asks for the current through the $10\\,\\Omega$ resistor, but the circuit diagram (sources and other resistors) is missing from the dataset. No values are fabricated. **Method:** Apply KVL/mesh analysis, nodal analysis, or Thévenin's theorem once the diagram is available.",
+    "citation": {
+      "label": "Wikipedia — Kirchhoff's circuit laws",
+      "url": "https://en.wikipedia.org/wiki/Kirchhoff%27s_circuit_laws"
+    }
+  },
+  "sem1_bee_2025_8_q3_s2": {
+    "text": "A voltage wave has the variation shown in figure.<br/> (i) Find the average and effective values of the voltage.<br/> (ii) If this voltage is applied to a 10 \\( \\Omega \\) resistance, find the dissipated power.",
+    "body": "**Missing Waveform Figure Note:** The digitized question refers to a voltage waveform *\"shown in figure\"*, which is missing from the dataset. No waveform shape or amplitude is fabricated. **General formulas (period $T$):** $V_{\\text{avg}} = \\frac{1}{T}\\int_0^T v(t)\\,dt$, $V_{\\text{rms}} = \\sqrt{\\frac{1}{T}\\int_0^T v^2(t)\\,dt}$, and dissipated power in $R = 10\\,\\Omega$ is $P = \\frac{V_{\\text{rms}}^2}{10}$.",
+    "citation": {
+      "label": "Wikipedia — RLC circuit",
+      "url": "https://en.wikipedia.org/wiki/RLC_circuit"
+    }
+  },
+  "sem1_bee_2025_8_q8_s1": {
+    "text": "Explain the steps involved in proper soldering and desoldering of electronic components.",
+    "body": "**Steps for Proper Soldering:**\n1. Clean PCB pads and component leads (remove oxide/grease); tin the soldering-iron tip.\n2. Mount the component securely and heat **both** the pad and the lead simultaneously (typically 300–350 °C for 2–3 seconds).\n3. Apply rosin-core solder wire to the heated joint (not directly to the iron tip) so it flows evenly into a shiny concave fillet.\n4. Remove solder first, then the iron; let the joint cool undisturbed and trim excess leads.\n\n**Steps for Desoldering:**\n1. Apply heat to the solder joint with the iron tip until molten.\n2. Use a **desoldering pump (solder sucker)** or **braided solder wick** to draw away molten solder.\n3. Gently lift the component lead once free and clean residual flux with isopropyl alcohol.",
+    "citation": {
+      "label": "Wikipedia — Kirchhoff's circuit laws",
+      "url": "https://en.wikipedia.org/wiki/Kirchhoff%27s_circuit_laws"
+    }
+  },
+  "sem1_bee_2025_8_q9_s1": {
+    "text": "Residential and Commercial wiring systems.",
+    "body": "**Types of Residential & Commercial Wiring Systems:**\n1. **Cleat Wiring:** PVC/VIR wires run in porcelain cleats on walls; temporary, cheap, poor aesthetics.\n2. **Wooden/PVC Casing & Capping:** Wires laid inside grooved channels with a snap-on cover; neat, easy inspection.\n3. **CTS / TRS (Batten) Wiring:** Tough-rubber-sheathed cables clipped onto wooden battens; obsolete in most modern codes.\n4. **Lead-Sheathed Wiring:** Mechanical/moisture protection via lead sheath; expensive, rarely used now.\n5. **Conduit Wiring (Surface & Concealed):** Wires pulled through rigid PVC or galvanized-iron (GI) pipes. **Concealed conduit** is the standard for modern homes and offices—safe, fire-resistant, aesthetically hidden, and durable.\n```text\n[Service Pole] -> [Energy Meter] -> [Main Switch / MCCB] -> [Distribution Board (MCB/RCCB)]\n                                                              |-> Lighting Circuits\n                                                              |-> Fan / Socket Circuits\n                                                              |-> Power Circuits (AC/Geyser)\n```",
+    "citation": {
+      "label": "Wikipedia — Electrical earthing",
+      "url": "https://en.wikipedia.org/wiki/Electrical_earthing"
+    }
+  },
+  "sem1_bee_2025_8_q9_s3": {
+    "text": "Hysteresis and Eddy Current losses",
+    "body": "**Core (Iron) Losses in Magnetic Devices:**\n1. **Hysteresis Loss ($P_h = k_h f B_{\\max}^{n} V$):** Energy dissipated per cycle as heat while reversing magnetic domains in the ferromagnetic core (Steinmetz exponent $n \\approx 1.6$). Reduced by choosing soft magnetic material with a **narrow B–H loop** (e.g., CRGO silicon steel).\n2. **Eddy Current Loss ($P_e = k_e f^2 B_{\\max}^2 t^2 V$):** $I^2 R$ heating caused by circulating currents induced inside the conducting core by changing magnetic flux. Reduced by building the core from thin **insulated laminations** (increases resistance to eddy-current paths).",
+    "citation": {
+      "label": "Wikipedia — Transformer",
+      "url": "https://en.wikipedia.org/wiki/Transformer"
+    }
+  },
+  "sem1_bee_2025_8_q9_s4": {
+    "text": "Power factor improvement",
+    "body": "**Power Factor Improvement:** Raising a lagging power factor ($\\cos\\phi_1 \\to \\cos\\phi_2$) reduces the reactive current drawn from the supply for the same active power $P$.\n- **Methods:** Shunt **capacitor banks** (most common), **synchronous condensers** (over-excited synchronous motors running unloaded), and **phase advancers**.\n- **Required reactive power:** $Q_C = P(\\tan\\phi_1 - \\tan\\phi_2)$ (in kVAR).\n- **Benefits:** Lower line current ($I = P/(V\\cos\\phi)$), reduced $I^2 R$ transmission losses, better voltage regulation, lower kVA demand charges, and higher equipment utilization.",
+    "citation": {
+      "label": "Wikipedia — Power factor",
+      "url": "https://en.wikipedia.org/wiki/Power_factor"
+    }
+  },
+  "sem1_bee_2025_8_q9_s5": {
+    "text": "Power Triangle",
+    "body": "**Power Triangle:** Right-angled triangle relating the three AC power quantities for phase angle $\\phi$:\n- **Base — Active (Real) Power ($P$):** $P = VI\\cos\\phi$ (watts, **W**); does useful work.\n- **Height — Reactive Power ($Q$):** $Q = VI\\sin\\phi$ (**VAR**); oscillates between source and reactive elements.\n- **Hypotenuse — Apparent Power ($S$):** $S = VI = \\sqrt{P^2 + Q^2}$ (**VA**).\n- **Power Factor:** $\\cos\\phi = \\dfrac{P}{S}$.",
+    "citation": {
+      "label": "Wikipedia — Power factor",
+      "url": "https://en.wikipedia.org/wiki/Power_factor"
+    }
+  },
+  "sem1_bee_2026_100212_q2_s1": {
+    "text": "An unknown impedance of Z Ω is connected in series with (5 + j8) Ω. If the current in the circuit is\nI = 2.5∠−15° A, find the value of Z.",
+    "body": "**Missing Supply Voltage Note:** The digitized paper omits the supply voltage phasor $\\vec{V}$ from the problem diagram. Without $\\vec{V}$, the numerical value of $Z$ cannot be determined uniquely and is **not fabricated**.\n\n**General Formula:** Once $\\vec{V}$ is known:\n$$Z_{\\text{total}} = \\frac{\\vec{V}}{2.5\\angle -15^\\circ} \\implies \\mathbf{Z = \\frac{\\vec{V}}{2.5\\angle -15^\\circ} - (5 + j8)\\,\\Omega}$$",
+    "citation": {
+      "label": "Wikipedia — RLC circuit",
+      "url": "https://en.wikipedia.org/wiki/RLC_circuit"
+    }
+  },
+  "sem1_bee_2026_100212_q2_s2": {
+    "text": "Draw a neat sketch of a D.C. generator. State the functions of each part and derive the e.m.f.\nequation.",
+    "body": "**Main Parts of a D.C. Generator:** (1) **Yoke (Frame)** — mechanical support and magnetic return path; (2) **Field Poles & Windings** — produce main magnetic flux $\\Phi$; (3) **Armature Core & Windings** — laminated slotted drum where emf is induced; (4) **Commutator** — split-ring mechanical rectifier converting AC induced in armature to unidirectional DC; (5) **Brushes** — carbon contacts collecting current from the commutator.\n\n**EMF Equation Derivation:**\n- Flux cut per conductor in one revolution = $P\\Phi$ (where $P$ = poles, $\\Phi$ = flux/pole).\n- Time for one revolution at $N$ rpm = $\\frac{60}{N}\\text{ s}$.\n- Average emf per conductor = $\\frac{P\\Phi N}{60}\\text{ V}$.\n- With $Z$ total conductors divided into $A$ parallel paths ($Z/A$ conductors in series per path):\n$$\\mathbf{E_g = \\frac{P \\Phi Z N}{60 A}\\text{ volts}}$$\n($A = P$ for **lap** winding; $A = 2$ for **wave** winding.)",
+    "citation": {
+      "label": "Wikipedia — DC motor",
+      "url": "https://en.wikipedia.org/wiki/DC_motor"
+    }
+  },
+  "sem1_bee_2026_100212_q3_s1": {
+    "text": "What are eddy currents? Explain the cause of eddy current loss and the methods used to reduce it\nin transformers.",
+    "body": "**Eddy Currents:** Circulating currents induced inside the bulk conducting iron core of a transformer by the alternating magnetic flux (Faraday's law), causing $I^2 R$ heat loss ($P_e \\propto f^2 B_{\\max}^2 t^2 V$).\n**Reduction Methods:** (1) Stack thin **laminated** sheets (0.35–0.5 mm) coated with insulating varnish perpendicular to the eddy-current path; (2) Add ~3–4% silicon to steel to raise electrical resistivity.",
+    "citation": {
+      "label": "Wikipedia — Transformer",
+      "url": "https://en.wikipedia.org/wiki/Transformer"
+    }
+  },
+  "sem1_bee_2026_100212_q3_s2": {
+    "text": "Explain the soldering process in detail.",
+    "body": "**Soldering Process:** (1) Clean and prepare PCB pads and component leads; (2) Tin the iron tip; (3) Heat both pad and lead simultaneously (~300–350 °C); (4) Feed rosin-core solder wire onto the heated joint so it wets both surfaces into a smooth, shiny concave fillet; (5) Remove solder, then iron; allow undisturbed cooling; (6) Trim excess leads and inspect for cold joints or solder bridges.",
+    "citation": {
+      "label": "Wikipedia — Kirchhoff's circuit laws",
+      "url": "https://en.wikipedia.org/wiki/Kirchhoff%27s_circuit_laws"
+    }
+  },
+  "sem1_bee_2026_100212_q4_s1": {
+    "text": "Apply Thevenin's theorem to calculate the current through the 5 Ω resistor.",
+    "body": "**Missing Circuit Diagram Note:** The circuit diagram for Q4(a) is missing from the digitized paper dataset. No component values or connections are fabricated.\n\n**Thévenin Method:** (1) Remove the $5\\,\\Omega$ load and find open-circuit voltage $V_{\\text{th}}$ across its terminals; (2) Deactivate independent sources (voltage→short, current→open) and find $R_{\\text{th}}$; (3) Load current is $\\mathbf{I_{5\\Omega} = \\dfrac{V_{\\text{th}}}{R_{\\text{th}} + 5}}$.",
+    "citation": {
+      "label": "Wikipedia — Thévenin's theorem",
+      "url": "https://en.wikipedia.org/wiki/Th%C3%A9venin%27s_theorem"
+    }
+  },
+  "sem1_bee_2026_100212_q4_s2": {
+    "text": "Derive the expression for energy stored in a magnetic field.",
+    "body": "**Energy Stored in a Magnetic Field:** Establishing current $I$ in an inductor $L$ against back-emf $e = L\\frac{di}{dt}$ requires power $p = Li\\frac{di}{dt}$. Integrating from $0$ to $I$:\n$$W = \\int_0^I L i\\,di = \\mathbf{\\frac{1}{2} L I^2}$$\nFor a solenoid ($L = \\mu n^2 A l$, $B = \\mu n I$), the magnetic energy density is $u_m = \\dfrac{B^2}{2\\mu} = \\dfrac{1}{2}BH\\text{ J/m}^3$.",
+    "citation": {
+      "label": "Wikipedia — Magnetic circuit",
+      "url": "https://en.wikipedia.org/wiki/Magnetic_circuit"
+    }
+  },
+  "sem1_bee_2026_100212_q5_s1": {
+    "text": "Explain the operating principle of a three-phase induction motor. How is a rotating magnetic\nfield produced?",
+    "body": "**Production of Rotating Magnetic Field (RMF):** Supplying a balanced 3-phase voltage to three stator windings displaced by **120° electrically** produces three alternating fluxes displaced by 120° in space and 120° in time. Their vector sum yields a **magnetic field of constant magnitude $1.5\\Phi_m$** rotating smoothly at **synchronous speed $N_s = \\dfrac{120f}{P}\\text{ rpm}$**.\n\n**Operating Principle of 3-Phase Induction Motor:** The rotating stator flux cuts stationary rotor conductors, inducing emf and current in the closed rotor circuit (Faraday's law). Interaction between rotor current and stator RMF creates electromagnetic torque that accelerates the rotor **in the same direction as the RMF** (Lenz's law). Rotor speed $N$ stays slightly below $N_s$ (slip $s = \\frac{N_s - N}{N_s} > 0$) so flux continues to cut the rotor.",
+    "citation": {
+      "label": "Wikipedia — Induction motor",
+      "url": "https://en.wikipedia.org/wiki/Induction_motor"
+    }
+  },
+  "sem1_bee_2026_100212_q5_s2": {
+    "text": "Find the equivalent resistance between terminals A-B in the resistance network",
+    "body": "**Missing Circuit Diagram Note:** The resistance network diagram between terminals A–B for Q5(b) is missing from the digitized paper. No resistor values or topology are fabricated. **Method:** Apply series, parallel, and $\\Delta$–Y reductions sequentially.",
+    "citation": {
+      "label": "Wikipedia — Kirchhoff's circuit laws",
+      "url": "https://en.wikipedia.org/wiki/Kirchhoff%27s_circuit_laws"
+    }
+  },
+  "sem1_bee_2026_100212_q6_s1": {
+    "text": "A three-phase load consists of three similar inductive coils, each of resistance 50 Ω and\ninductance 0.3 H. The supply is 415 V, 50 Hz. Calculate: (a) the line current; (b) the power\nfactor; and (c) the total power when the load is star-connected.",
+    "body": "**Given (Star-connected 3-phase load):** $R = 50\\,\\Omega$, $L = 0.3\\text{ H}$, $V_L = 415\\text{ V}$, $f = 50\\text{ Hz}$.\n- Inductive reactance: $X_L = 2\\pi f L = 2\\pi(50)(0.3) = 94.25\\,\\Omega$.\n- Phase impedance: $Z_{\\text{ph}} = \\sqrt{R^2 + X_L^2} = \\sqrt{50^2 + 94.25^2} = 106.69\\,\\Omega$.\n- Phase voltage (star): $V_{\\text{ph}} = \\dfrac{V_L}{\\sqrt{3}} = \\dfrac{415}{\\sqrt{3}} = 239.60\\text{ V}$.\n\n- **(a) Line current ($I_L = I_{\\text{ph}}$ in star):** $I_L = \\dfrac{V_{\\text{ph}}}{Z_{\\text{ph}}} = \\dfrac{239.60}{106.69} = \\mathbf{2.25\\text{ A}}$.\n- **(b) Power factor:** $\\cos\\phi = \\dfrac{R}{Z_{\\text{ph}}} = \\dfrac{50}{106.69} = \\mathbf{0.4686\\text{ (lagging)}}$.\n- **(c) Total power:** $P = \\sqrt{3} V_L I_L \\cos\\phi = \\sqrt{3}(415)(2.2458)(0.4686) = \\mathbf{756.52\\text{ W}}$.",
+    "citation": {
+      "label": "Wikipedia — Three-phase electric power",
+      "url": "https://en.wikipedia.org/wiki/Three-phase_electric_power"
+    }
+  },
+  "sem1_bee_2026_100212_q6_s2": {
+    "text": "Draw and explain the wiring layout of a small residential installation consisting of lamps, a fan,\na socket outlet, a switchboard, a main switch, an energy meter, and a distribution board.",
+    "body": "**Small Residential Wiring Layout:**\n```text\n[Supply 230V AC] -> [Energy Meter] -> [Main Switch] -> [Distribution Board (MCB/RCCB)]\n                                                           |\n                        +----------------------------------+------------------+\n                        v                                  v                  v\n                   [Switchboard]                      [Socket Outlet]    [Earth Bus]\n                   |   |     |\n                 [L1] [L2] [Fan + Regulator]\n```\nLive (phase) goes through every fuse/MCB and switch; neutral returns directly to the neutral link in the distribution board; earth connects all metal bodies and the 3-pin socket earth terminal.",
+    "citation": {
+      "label": "Wikipedia — Electrical earthing",
+      "url": "https://en.wikipedia.org/wiki/Electrical_earthing"
+    }
+  },
+  "sem1_bee_2026_100212_q7_s1": {
+    "text": "Derive the torque equation of a D.C. motor.",
+    "body": "**Derivation of D.C. Motor Torque Equation:**\nElectrical power converted to mechanical power in the armature is $P_m = E_b I_a$. Mechanical shaft power is also $P_m = \\omega T_a = \\frac{2\\pi N}{60} T_a$.\nEquating both and substituting $E_b = \\frac{P\\Phi Z N}{60 A}$:\n$$\\frac{2\\pi N}{60} T_a = \\frac{P \\Phi Z N}{60 A} I_a \\implies \\mathbf{T_a = \\frac{1}{2\\pi}\\frac{P Z}{A}\\,\\Phi I_a = 0.159\\frac{P Z}{A}\\,\\Phi I_a\\text{ N}\\cdot\\text{m}}$$\nThus armature torque is directly proportional to **flux per pole times armature current** ($T_a \\propto \\Phi I_a$).",
+    "citation": {
+      "label": "Wikipedia — DC motor",
+      "url": "https://en.wikipedia.org/wiki/DC_motor"
+    }
+  },
+  "sem1_bee_2026_100212_q7_s2": {
+    "text": "Obtain a single current source for the network shown below",
+    "body": "**Missing Circuit Diagram Note:** The network diagram for source transformation in Q7(b) is missing from the digitized paper. No values are fabricated.\n\n**Source Transformation Rule:** A voltage source $V$ in series with $R$ converts to a current source $I = V/R$ in parallel with $R$ (and vice versa). Combine parallel current sources algebraically and parallel resistors to reduce to a single equivalent current source.",
+    "citation": {
+      "label": "Wikipedia — Source transformation",
+      "url": "https://en.wikipedia.org/wiki/Source_transformation"
+    }
+  },
+  "sem1_bee_2026_100212_q8_s1": {
+    "text": "An 8-pole lap-connected armature has 40 slots with 12 conductors per slot and generates a\nvoltage of 500 V. Determine the speed at which it is running if the flux per pole is 50 mWb.",
+    "body": "**Given (Lap-connected DC generator):** $P = 8$, $A = P = 8$, slots $= 40$, conductors/slot $= 12$, $E_g = 500\\text{ V}$, $\\Phi = 50\\text{ mWb} = 0.05\\text{ Wb}$.\n- Total armature conductors: $Z = 40 \\times 12 = 480$.\n- From $E_g = \\dfrac{P\\Phi Z N}{60 A}$ (with $P = A = 8$):\n$$N = \\frac{60 E_g}{\\Phi Z} = \\frac{60 \\times 500}{0.05 \\times 480} = \\frac{30000}{24} = \\mathbf{1250\\text{ rpm}}$$",
+    "citation": {
+      "label": "Wikipedia — DC motor",
+      "url": "https://en.wikipedia.org/wiki/DC_motor"
+    }
+  },
+  "sem1_bee_2026_100212_q8_s2": {
+    "text": "Explain the principle of operation and construction of a single-phase transformer.",
+    "body": "**Single-Phase Transformer:** Static electrical machine that transfers AC power between circuits at the **same frequency** via **mutual electromagnetic induction**.\n- **Construction:** Laminated CRGO silicon-steel core (core-type or shell-type) carrying insulated **primary** ($N_1$ turns) and **secondary** ($N_2$ turns) copper windings.\n- **Principle:** Alternating voltage $V_1$ drives magnetizing current and alternating flux $\\Phi$ in the core, inducing $E_1 = 4.44 f N_1 \\Phi_m$ and $E_2 = 4.44 f N_2 \\Phi_m$, so $\\frac{V_2}{V_1} \\approx \\frac{E_2}{E_1} = \\frac{N_2}{N_1}$.",
+    "citation": {
+      "label": "Wikipedia — Transformer",
+      "url": "https://en.wikipedia.org/wiki/Transformer"
+    }
+  },
+  "sem1_bee_2026_100212_q9_s1": {
+    "text": "Maximum Power Transfer Theorem",
+    "body": "**Maximum Power Transfer Theorem:** A linear resistive network delivers maximum power to a variable load $R_L$ when $R_L = R_{\\text{th}}$ (for AC networks with complex $Z_{\\text{th}}$, when $Z_L = Z_{\\text{th}}^*$). Maximum power is $P_{\\max} = \\dfrac{V_{\\text{th}}^2}{4 R_{\\text{th}}}$ at 50% efficiency.",
+    "citation": {
+      "label": "Wikipedia — Maximum power transfer theorem",
+      "url": "https://en.wikipedia.org/wiki/Maximum_power_transfer_theorem"
+    }
+  },
+  "sem1_bee_2026_100212_q9_s2": {
+    "text": "Classify DC machines",
+    "body": "**Classification of DC Machines (by excitation):**\n1. **Separately Excited:** Field winding fed from an independent DC source.\n2. **Self-Excited:** (a) **Shunt** (field in parallel with armature), (b) **Series** (field in series with armature), (c) **Compound** (both shunt and series windings — cumulative or differential, short-shunt or long-shunt).",
+    "citation": {
+      "label": "Wikipedia — DC motor",
+      "url": "https://en.wikipedia.org/wiki/DC_motor"
+    }
+  },
+  "sem1_bee_2026_100212_q9_s3": {
+    "text": "State and prove Norton's theorem",
+    "body": "**Norton's Theorem:** Any two-terminal linear active network can be replaced by an equivalent **current source $I_N$** (the short-circuit current between terminals A–B) in parallel with an **equivalent resistance/impedance $R_N = R_{\\text{th}}$** (seen looking back with independent sources deactivated). Equivalence follows immediately from applying a source transformation to Thévenin's equivalent ($I_N = V_{\\text{th}} / R_{\\text{th}}$).",
+    "citation": {
+      "label": "Wikipedia — Norton's theorem",
+      "url": "https://en.wikipedia.org/wiki/Norton%27s_theorem"
+    }
+  },
+  "sem1_bee_2026_100212_q9_s4": {
+    "text": "Average and RMS value of a sinusoidal voltage",
+    "body": "For a sinusoidal voltage $v(t) = V_m\\sin(\\omega t)$:\n- **Average value (full cycle):** $0$.\n- **Average value (half cycle):** $V_{\\text{avg}} = \\dfrac{1}{\\pi}\\int_0^{\\pi} V_m\\sin\\theta\\,d\\theta = \\dfrac{2V_m}{\\pi} \\approx 0.637 V_m$.\n- **RMS value:** $V_{\\text{rms}} = \\sqrt{\\dfrac{1}{2\\pi}\\int_0^{2\\pi} V_m^2\\sin^2\\theta\\,d\\theta} = \\dfrac{V_m}{\\sqrt{2}} \\approx 0.707 V_m$.\n- **Form factor:** $V_{\\text{rms}} / V_{\\text{avg}} = 1.11$.",
+    "citation": {
+      "label": "Wikipedia — RLC circuit",
+      "url": "https://en.wikipedia.org/wiki/RLC_circuit"
+    }
   }
 }

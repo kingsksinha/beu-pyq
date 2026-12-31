@@ -11,13 +11,13 @@ Run `npm test` (or `node scripts/audit_answers.mjs`) to reproduce:
 | Examination papers | 508 | 508 | 0 |
 | Subjects | 125 | 125 | 0 |
 | Total subquestions | 12,738 | 12,738 | 0 |
-| Total `src/data/solutions.json` entries | **4,791** | 4,753 | +38 |
+| Total `src/data/solutions.json` entries | **4,825** | 4,791 | +34 |
 | Referenced MCQ answers | **3,731** | 3,731 | 0 |
-| Referenced written answers | **853** | 815 | +38 |
+| Referenced written answers | **887** | 853 | +34 |
 | Referenced but ungraded MCQs | **207** | 207 | 0 |
 | Unverified study notes | **0** | 0 | 0 |
 | Missing question statements | 110 | 110 | 0 |
-| Missing solutions | **7,837** | 7,875 | -38 |
+| Missing solutions | **7,803** | 7,837 | -34 |
 
 Note: Solutions are academically referenced study solutions, not official BEU answer keys.
 
@@ -26,7 +26,10 @@ Note: Solutions are academically referenced study solutions, not official BEU an
 ### Lint Cleanup (`32c8426`) — 0 Warnings, 0 Errors
 - Fixed all 14 pre-existing `oxlint` warnings across `scripts/audit_math_formatting.cjs`, `scripts/extract_data.cjs`, `scripts/verify_app.cjs`, `src/utils/formatters.ts`, `src/context/ThemeContext.tsx`, `src/pages/BookmarksPage.tsx`, `src/pages/HistoryPage.tsx`, `src/pages/PracticeModePage.tsx`, and `src/components/search/SearchModal.tsx`.
 
-### Written Batch 91 (current) — 38 Engineering Physics (2022) Solutions (100% of `phy`!)
+### Written Batch 92 (current) — 34 Basic Electrical Engineering (2024–2026) Solutions
+- **`sem1_bee_2024_27`** (1/1), **`sem1_bee_2024_31`** (2/2), **`sem1_bee_2025_14`** (6/6), **`sem1_bee_2025_8`** (7/7), **`sem1_bee_2026_100212`** (18/18): Plate/pipe earthing, residential/commercial wiring & safety rules, cable sizing, ELCB/RCCB, soldering/desoldering, hysteresis & eddy current losses, PF improvement, power triangle, DC generator EMF & motor torque derivations, 3-phase star load (`I_L = 2.25 A`, `pf = 0.4686 lag`, `P = 756.52 W`), 8-pole lap generator speed (`1250 rpm`), 3-phase induction motor RMF, single-phase transformer, MPT, Norton's theorem, and sinusoidal average/RMS. All missing-diagram circuit questions (including `2026_100212` Q2a, Q4a, Q5b, Q7b) explicitly explain the missing figure and give the exact method without fabricating values. All 19 Wikipedia citation URLs verified HTTP 200.
+
+### Written Batch 91 (`2093ec2`) — 38 Engineering Physics (2022) Solutions (100% of `phy`!)
 - **`sem1_phy_2022_46`** (23/23) & **`sem1_phy_2022_47`** (15/15): Electric polarization, Laplace's equation, displacement current, bound charges, diamagnetism, VSWR, skin effect, motional/transformer emf, conduction vs convection current, retarded potential, charged ring axial field, normal-incidence EM transmission coefficient, grounded sphere image charge, Faraday cage, continuity equation, Poynting theorem, dielectric/conductor boundary conditions, spherical cloud field/potential, finite solenoid $|H|$ ($69.64$ / $36.77\text{ A/m}$), Laplace tests, hollow cylinder $H(r)$, mobility units, direct bandgap examples, expectation value, uncertainty principle ($5.27 \times 10^{-31}\text{ kg}\cdot\text{m/s}$), carrier diffusion, Si equilibrium $n_0$ ($1.80 \times 10^{15}\text{ cm}^{-3}$), Kronig–Penney, PIN/APD, non-radiative recombination (SRH, Auger, surface), effective mass, and LEDs. All numericals verified in Node; all 8 new Wikipedia citation URLs verified HTTP 200.
 - **Milestone:** **100%** of all non-empty questions across **`iwd`, `pp`, `pps`, `math2`, and `phy`** are now solved!
 
