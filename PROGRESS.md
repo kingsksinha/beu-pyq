@@ -11,17 +11,22 @@ Run `npm test` (or `node scripts/audit_answers.mjs`) to reproduce:
 | Examination papers | 508 | 508 | 0 |
 | Subjects | 125 | 125 | 0 |
 | Total subquestions | 12,738 | 12,738 | 0 |
-| Total `src/data/solutions.json` entries | **5,316** | 5,262 | +54 |
+| Total `src/data/solutions.json` entries | **5,413** | 5,316 | +97 |
 | Referenced MCQ answers | **3,731** | 3,731 | 0 |
-| Referenced written answers | **1,378** | 1,324 | +54 |
+| Referenced written answers | **1,475** | 1,378 | +97 |
 | Referenced but ungraded MCQs | **207** | 207 | 0 |
 | Unverified study notes | **0** | 0 | 0 |
 | Missing question statements | 110 | 110 | 0 |
-| Missing solutions | **7,312** | 7,366 | -54 |
+| Missing solutions | **7,215** | 7,312 | -97 |
 
 Note: Solutions are academically referenced study solutions, not official BEU answer keys.
 
 ## Completed Batches
+
+### Written Batches 106–107 (current) — 97 Communicative English (2021–2026) Solutions (100% of `eng`!)
+- **Batch 106** (+46): **`sem1_eng_2025_10`** (9/9), **`sem1_eng_2025_19`** (11/11), **`sem1_eng_2024_24`** (14/14), **`sem1_eng_2024_35`** (12/12). Articles (AI in campus learning, sustainable engineering), MoM, LinkedIn post, analytical essays (engineering ethics, time management, renewable energy), Francis Bacon (*Of Studies*), O. Henry (*The Last Leaf*), John Donne (*The Sun Rising*), cover letters/resumes/complaint & apology letters, MTI/IPA, GD & interview prep, Hackathon & industrial visit reports, 7 Cs, coherence vs cohesion, Indianisms/redundancies, soft skills, and email etiquette. Flagged missing final instruction lines on `2024_24 q2_s1`, `q3_s1`, `q5_s1` honestly while providing exam-standard drafts.
+- **Batch 107** (+51): **`sem1_eng_2026_100216`** (14/14), **`sem1_eng_2023_66`** (8/8), **`sem1_eng_2022_67`** (7/7), **`sem1_eng_2022_68`** (8/8), **`sem1_eng_2021_69`** (7/7), **`sem1_eng_2021_70`** (7/7). Cover vs job application letter, ATS resume, Zero Plastic Campus report, National Innovation Scholarship letter, phonetics vs phonology & IPA, EQ leadership, TALL/CALL, paralinguistics, GD vs debate, blended learning, effective vs ineffective feedback, cheque stop-payment & purchase-order letters, letters to editor, and short notes. All new citation URLs verified HTTP 200.
+- **MILESTONE:** **100%** of all non-empty questions across **11 first-year subjects: `iwd`, `pp`, `pps`, `math1`, `math2`, `phy`, `bee`, `electronics`, `egd`, `eme`, and `eng`!** **5,413 total solutions (1,475 written answers)!**
 
 ### Lint Cleanup (`32c8426`) — 0 Warnings, 0 Errors
 - Fixed all 14 pre-existing `oxlint` warnings across `scripts/audit_math_formatting.cjs`, `scripts/extract_data.cjs`, `scripts/verify_app.cjs`, `src/utils/formatters.ts`, `src/context/ThemeContext.tsx`, `src/pages/BookmarksPage.tsx`, `src/pages/HistoryPage.tsx`, `src/pages/PracticeModePage.tsx`, and `src/components/search/SearchModal.tsx`.
