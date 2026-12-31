@@ -41020,5 +41020,1504 @@
       "url": "https://en.wikipedia.org/wiki/Resource_Conservation_and_Recovery_Act"
     },
     "index": 1
+  },
+  "sem3_flmach_2018_47_q1_s1": {
+    "text": "The force of impingement of a jet on a vane increases, if",
+    "options": [
+      "the vane angle is increased",
+      "the vane angle is decreased",
+      "the pressure is reduced",
+      "the vane is moved against the jet"
+    ],
+    "body": "Moving a vane toward/against the jet increases the relative velocity \\((V + u)\\), increasing the impingement force \\(\\rho a (V + u)^2\\).",
+    "citation": {
+      "label": "Wikipedia — Pelton wheel",
+      "url": "https://en.wikipedia.org/wiki/Pelton_wheel"
+    },
+    "index": 3
+  },
+  "sem3_flmach_2018_47_q1_s2": {
+    "text": "A jet of water issues from a nozzle with a velocity of 20 m/s and it impinges normally on a flat plate moving away from it at \\( 10~m/s \\). If the cross-sectional area of the jet is \\( 0.02~m^2 \\) and the density of water is taken as \\( 1000~kg/m^3 \\), then the force developed on the plate will be",
+    "options": [
+      "10 N",
+      "100 N",
+      "1000 N",
+      "2000 N"
+    ],
+    "body": "Force on a flat plate moving away at \\(u = 10\\text{ m/s}\\): \\(F = \\rho a (V - u)^2 = 1000(0.02)(20 - 10)^2 = 20 \\times 100 = 2000\\text{ N}\\).",
+    "citation": {
+      "label": "Wikipedia — Pelton wheel",
+      "url": "https://en.wikipedia.org/wiki/Pelton_wheel"
+    },
+    "index": 3
+  },
+  "sem3_flmach_2018_47_q1_s3": {
+    "text": "Kaplan turbine is",
+    "options": [
+      "a high head mixed flow turbine",
+      "a low axial flow turbine",
+      "an outward flow reaction turbine",
+      "an impulse inward flow turbine"
+    ],
+    "body": "A Kaplan turbine is a low-head, high-discharge, axial-flow reaction turbine with adjustable runner blades.",
+    "citation": {
+      "label": "Wikipedia — Kaplan turbine",
+      "url": "https://en.wikipedia.org/wiki/Kaplan_turbine"
+    },
+    "index": 1
+  },
+  "sem3_flmach_2018_47_q1_s4": {
+    "text": "Cavitation in a hydraulic turbine is most likely to occur at the turbine",
+    "options": [
+      "entry",
+      "exit",
+      "stator exit",
+      "rotor exit"
+    ],
+    "body": "Static pressure drops to its lowest value at the runner/rotor exit (draft-tube inlet), making cavitation most likely at the rotor exit.",
+    "citation": {
+      "label": "Wikipedia — Cavitation",
+      "url": "https://en.wikipedia.org/wiki/Cavitation"
+    },
+    "index": 3
+  },
+  "sem3_flmach_2018_47_q1_s5": {
+    "text": "Euler equation for water turbine is derived on the basis of",
+    "options": [
+      "conservation of mass",
+      "rate of change of linear momentum",
+      "rate of change of angular momentum",
+      "rate of change of velocity"
+    ],
+    "body": "Euler's turbomachinery equation is derived from the principle of conservation/rate of change of angular momentum (moment of momentum).",
+    "citation": {
+      "label": "Wikipedia — Euler's pump and turbine equation",
+      "url": "https://en.wikipedia.org/wiki/Euler%27s_pump_and_turbine_equation"
+    },
+    "index": 2
+  },
+  "sem3_flmach_2018_47_q1_s6": {
+    "text": "A Francis turbine is coupled to an alternator to generate electricity with a frequency of 50 Hz. If the alternator has 12 poles, then the turbine should be regulated to run at which one of the following constant speeds?",
+    "options": [
+      "250 r.p.m.",
+      "500 r.p.m.",
+      "600 r.p.m.",
+      "1000 r.p.m."
+    ],
+    "body": "Synchronous speed \\(N = \\frac{120 f}{P} = \\frac{120 \\times 50}{12} = 500\\text{ r.p.m.}\\)",
+    "citation": {
+      "label": "Wikipedia — Francis turbine",
+      "url": "https://en.wikipedia.org/wiki/Francis_turbine"
+    },
+    "index": 1
+  },
+  "sem3_flmach_2018_47_q1_s7": {
+    "text": "Consider the following types of water turbines: 1. Bulb, 2. Francis, 3. Kaplan, 4. Pelton. One correct sequence of order in which the operating head decreases while developing the same power is",
+    "options": [
+      "4-2-3-1",
+      "3-4-1-2",
+      "2-1-4-3",
+      "1-3-2-4"
+    ],
+    "body": "Decreasing operating head order: Pelton (4, highest) → Francis (2, medium) → Kaplan (3, low) → Bulb (1, ultra-low).",
+    "citation": {
+      "label": "Wikipedia — Water turbine",
+      "url": "https://en.wikipedia.org/wiki/Water_turbine"
+    },
+    "index": 0
+  },
+  "sem3_flmach_2018_47_q1_s8": {
+    "text": "When the speed of a centrifugal pump is doubled, the power required to drive the pump will",
+    "options": [
+      "increase 8 times",
+      "increase 4 times",
+      "double",
+      "remain the same"
+    ],
+    "body": "By pump affinity laws, shaft power \\(P \\propto N^3\\). Doubling speed multiplies power required by \\(2^3 = 8\\) times.",
+    "citation": {
+      "label": "Wikipedia — Affinity laws",
+      "url": "https://en.wikipedia.org/wiki/Affinity_laws"
+    },
+    "index": 0
+  },
+  "sem3_flmach_2018_47_q1_s9": {
+    "text": "A centrifugal pump driven by a directly coupled 3 kW motor of 1450 r.p.m. speed is proposed to be connected to another motor of 2900 r.p.m. speed. The power of the motor should be",
+    "options": [
+      "6 kW",
+      "12 kW",
+      "18 kW",
+      "24 kW"
+    ],
+    "body": "Speed doubles (\\(2900/1450 = 2\\)), so required motor power scales by \\(2^3 = 8\\): \\(P_2 = 3 \\times 8 = 24\\text{ kW}\\).",
+    "citation": {
+      "label": "Wikipedia — Affinity laws",
+      "url": "https://en.wikipedia.org/wiki/Affinity_laws"
+    },
+    "index": 3
+  },
+  "sem3_flmach_2018_47_q1_s10": {
+    "text": "Air vessel is used in a reciprocating pump to obtain",
+    "options": [
+      "reduction of suction heat",
+      "rise in delivery head",
+      "continuous supply of water at uniform rate",
+      "increase in supply of water"
+    ],
+    "body": "An air vessel fitted to a reciprocating pump dampens flow pulsations to produce a more continuous, uniform discharge rate (and saves power by reducing acceleration head).",
+    "citation": {
+      "label": "Wikipedia — Reciprocating pump",
+      "url": "https://en.wikipedia.org/wiki/Reciprocating_pump"
+    },
+    "index": 2
+  },
+  "sem3_flmach_2019_46_q1_s1": {
+    "text": "Where is a water hammer developed?",
+    "options": [
+      "Reservoir",
+      "Penstock",
+      "Turbine blades",
+      "Pipeline"
+    ],
+    "body": "Water hammer pressure surges develop in the penstock (closed conduit) when turbine wicket gates/valves close or open suddenly.",
+    "citation": {
+      "label": "Wikipedia — Water hammer",
+      "url": "https://en.wikipedia.org/wiki/Water_hammer"
+    },
+    "index": 1
+  },
+  "sem3_flmach_2019_46_q1_s2": {
+    "text": "Reciprocating pump has _____ efficiency compared to centrifugal pump.",
+    "options": [
+      "lower",
+      "higher",
+      "equal",
+      "exponential"
+    ],
+    "body": "For high-head, low-discharge applications, positive-displacement reciprocating pumps generally achieve higher efficiency than centrifugal pumps.",
+    "citation": {
+      "label": "Wikipedia — Reciprocating pump",
+      "url": "https://en.wikipedia.org/wiki/Reciprocating_pump"
+    },
+    "index": 1
+  },
+  "sem3_flmach_2019_46_q1_s3": {
+    "text": "The fluid coming into the centrifugal pump is accelerated by",
+    "options": [
+      "throttle",
+      "impeller",
+      "nozzle",
+      "governor"
+    ],
+    "body": "The rotating impeller imparts kinetic energy and accelerates the fluid entering a centrifugal pump.",
+    "citation": {
+      "label": "Wikipedia — Centrifugal pump",
+      "url": "https://en.wikipedia.org/wiki/Centrifugal_pump"
+    },
+    "index": 1
+  },
+  "sem3_flmach_2019_46_q1_s4": {
+    "text": "Which of the following turbines will have the lowest number of blades in it?",
+    "options": [
+      "Pelton turbine",
+      "Steam turbine",
+      "Francis turbine",
+      "Kaplan turbine"
+    ],
+    "body": "A Kaplan (propeller) turbine typically has only 3 to 6 (or up to 8) wide adjustable blades—the fewest among the listed turbines.",
+    "citation": {
+      "label": "Wikipedia — Kaplan turbine",
+      "url": "https://en.wikipedia.org/wiki/Kaplan_turbine"
+    },
+    "index": 3
+  },
+  "sem3_flmach_2019_46_q1_s5": {
+    "text": "What is the head of water available at turbine inlet in hydro-electric power plant called?",
+    "options": [
+      "Head race",
+      "Tail race",
+      "Gross head",
+      "Net head"
+    ],
+    "body": "The effective head available at the turbine inlet (gross head minus friction and minor penstock losses) is called the net head.",
+    "citation": {
+      "label": "Wikipedia — Hydraulic head",
+      "url": "https://en.wikipedia.org/wiki/Hydraulic_head"
+    },
+    "index": 3
+  },
+  "sem3_flmach_2019_46_q1_s6": {
+    "text": "Impulse turbine requires",
+    "options": [
+      "high head and low discharge",
+      "high head and high discharge",
+      "low head and low discharge",
+      "low head and high discharge"
+    ],
+    "body": "Impulse turbines (such as Pelton wheels) are designed for high heads and relatively low discharge.",
+    "citation": {
+      "label": "Wikipedia — Pelton wheel",
+      "url": "https://en.wikipedia.org/wiki/Pelton_wheel"
+    },
+    "index": 0
+  },
+  "sem3_flmach_2019_46_q1_s7": {
+    "text": "The ratio of actual whirl velocity to the ideal whirl velocity in the centrifugal compressor is called as",
+    "options": [
+      "velocity factor",
+      "slip factor",
+      "work factor",
+      "None of the above"
+    ],
+    "body": "In a centrifugal compressor, the slip factor is the ratio of actual whirl velocity at the impeller exit to the ideal whirl velocity.",
+    "citation": {
+      "label": "Wikipedia — Slip factor",
+      "url": "https://en.wikipedia.org/wiki/Slip_factor"
+    },
+    "index": 1
+  },
+  "sem3_flmach_2019_46_q1_s8": {
+    "text": "The mass flow rate of air compressed in axial flow compressor is _____ centrifugal compressor.",
+    "options": [
+      "lower than",
+      "higher than",
+      "same as",
+      "Unpredictable"
+    ],
+    "body": "Axial-flow compressors have a larger frontal flow area and handle much higher mass flow rates than centrifugal compressors.",
+    "citation": {
+      "label": "Wikipedia — Axial compressor",
+      "url": "https://en.wikipedia.org/wiki/Axial_compressor"
+    },
+    "index": 1
+  },
+  "sem3_flmach_2019_46_q1_s9": {
+    "text": "Compression efficiency is compared against",
+    "options": [
+      "isothermal compression",
+      "isentropic compression",
+      "adiabatic compression",
+      "both isothermal and adiabatic compression"
+    ],
+    "body": "For high-speed turbocompressors, actual compression work is benchmarked against reversible adiabatic (isentropic) compression.",
+    "citation": {
+      "label": "Wikipedia — Isentropic process",
+      "url": "https://en.wikipedia.org/wiki/Isentropic_process"
+    },
+    "index": 1
+  },
+  "sem3_flmach_2019_46_q1_s10": {
+    "text": "Jet propulsion works on the principle of",
+    "options": [
+      "Newton's first law",
+      "Newton's second law",
+      "Newton's third law",
+      "Thermodynamic properties"
+    ],
+    "body": "Jet propulsion produces forward thrust from the equal and opposite reaction to accelerating fluid backward (Newton's third law).",
+    "citation": {
+      "label": "Wikipedia — Jet propulsion",
+      "url": "https://en.wikipedia.org/wiki/Jet_propulsion"
+    },
+    "index": 2
+  },
+  "sem3_flmach_2020_44_q1_s1": {
+    "text": "Reciprocating pump is a/an",
+    "options": [
+      "negative displacement pump",
+      "positive displacement pump",
+      "diaphragm pump",
+      "emulsion pump"
+    ],
+    "body": "A reciprocating pump traps and displaces a fixed volume of liquid per stroke, making it a positive-displacement pump.",
+    "citation": {
+      "label": "Wikipedia — Positive displacement pump",
+      "url": "https://en.wikipedia.org/wiki/Positive_displacement_pump"
+    },
+    "index": 1
+  },
+  "sem3_flmach_2020_44_q1_s2": {
+    "text": "How many numbers of valves are required for the rotary pump?",
+    "options": [
+      "0",
+      "1",
+      "2",
+      "3"
+    ],
+    "body": "Rotary positive-displacement pumps (gear, vane, screw) require 0 suction or delivery valves because the rotating elements continuously seal and displace fluid.",
+    "citation": {
+      "label": "Wikipedia — Pump",
+      "url": "https://en.wikipedia.org/wiki/Pump"
+    },
+    "index": 0
+  },
+  "sem3_flmach_2020_44_q1_s3": {
+    "text": "When the casing in a centrifugal pump decelerates the flow, what increases?",
+    "options": [
+      "Flow rate",
+      "Temperature",
+      "Volume",
+      "Pressure"
+    ],
+    "body": "The volute casing / diffuser decelerates the high-velocity fluid exiting the impeller, converting kinetic energy into static pressure.",
+    "citation": {
+      "label": "Wikipedia — Centrifugal pump",
+      "url": "https://en.wikipedia.org/wiki/Centrifugal_pump"
+    },
+    "index": 3
+  },
+  "sem3_flmach_2020_44_q1_s4": {
+    "text": "The fundamental significance of all the turbo-machinery is",
+    "options": [
+      "conservation of momentum",
+      "conservation of mass",
+      "conservation of heat",
+      "conservation of speed"
+    ],
+    "body": "Energy transfer in all turbomachinery is fundamentally governed by conservation (rate of change) of angular momentum.",
+    "citation": {
+      "label": "Wikipedia — Turbomachinery",
+      "url": "https://en.wikipedia.org/wiki/Turbomachinery"
+    },
+    "index": 0
+  },
+  "sem3_flmach_2020_44_q1_s5": {
+    "text": "Kaplan turbine is a/an",
+    "options": [
+      "tangential-flow turbine",
+      "radial-flow turbine",
+      "axial-flow turbine",
+      "mixed-flow turbine"
+    ],
+    "body": "A Kaplan turbine is an axial-flow reaction turbine.",
+    "citation": {
+      "label": "Wikipedia — Kaplan turbine",
+      "url": "https://en.wikipedia.org/wiki/Kaplan_turbine"
+    },
+    "index": 2
+  },
+  "sem3_flmach_2020_44_q1_s6": {
+    "text": "The function of the draft tube is",
+    "options": [
+      "to increase the pressure of the exiting fluid",
+      "to increase the kinetic energy of exiting fluid",
+      "to allow the turbine to be set below tail water level",
+      "to keep pressure at runner outlet above the atmospheric pressure"
+    ],
+    "body": "A diverging draft tube decelerates water leaving the runner, recovering kinetic energy as pressure head (increasing pressure from runner exit up to tailrace).",
+    "citation": {
+      "label": "Wikipedia — Draft tube",
+      "url": "https://en.wikipedia.org/wiki/Draft_tube"
+    },
+    "index": 0
+  },
+  "sem3_flmach_2020_44_q1_s7": {
+    "text": "In which turbine, the pressure energy of water is first converted into kinetic energy by means of nozzle kept close to the runner?",
+    "options": [
+      "Impulse turbine",
+      "Reaction turbine",
+      "Both (i) and (ii)",
+      "None of the above"
+    ],
+    "body": "In an impulse turbine (Pelton wheel), the entire available pressure head is converted into kinetic energy inside a nozzle before striking the runner buckets.",
+    "citation": {
+      "label": "Wikipedia — Pelton wheel",
+      "url": "https://en.wikipedia.org/wiki/Pelton_wheel"
+    },
+    "index": 0
+  },
+  "sem3_flmach_2020_44_q1_s8": {
+    "text": "If the blades of the axial flow turbine are fixed, these are called",
+    "options": [
+      "Kaplan turbine",
+      "Propeller turbine",
+      "Francis turbine",
+      "Pelton turbine"
+    ],
+    "body": "An axial-flow reaction turbine with fixed (non-adjustable) runner blades is called a propeller turbine (with adjustable blades, it is a Kaplan turbine).",
+    "citation": {
+      "label": "Wikipedia — Kaplan turbine",
+      "url": "https://en.wikipedia.org/wiki/Kaplan_turbine"
+    },
+    "index": 1
+  },
+  "sem3_flmach_2020_44_q1_s9": {
+    "text": "Which compressors are suitable for large volume flow rates of above \\( 1200~m^3/min \\)?",
+    "options": [
+      "Centrifugal compressors",
+      "Axial flow compressors",
+      "Reciprocating compressors",
+      "Both (i) and (ii)"
+    ],
+    "body": "Axial-flow compressors are best suited for very large continuous volume flow rates (well above 1200 m³/min).",
+    "citation": {
+      "label": "Wikipedia — Axial compressor",
+      "url": "https://en.wikipedia.org/wiki/Axial_compressor"
+    },
+    "index": 1
+  },
+  "sem3_flmach_2020_44_q1_s10": {
+    "text": "Which among the following is the formula for force when it strikes the plate?",
+    "options": [
+      "\\( \\rho a V^2 \\)",
+      "\\( \\rho a V \\)",
+      "\\( \\rho a \\)",
+      "\\( m a E \\)"
+    ],
+    "body": "The force exerted by a jet of density \\(\\rho\\), area \\(a\\), and velocity \\(V\\) striking a stationary normal flat plate is \\(F = \\rho a V^2\\).",
+    "citation": {
+      "label": "Wikipedia — Pelton wheel",
+      "url": "https://en.wikipedia.org/wiki/Pelton_wheel"
+    },
+    "index": 0
+  },
+  "sem3_flmach_2020_45_q1_s1": {
+    "text": "In hydraulic turbines,",
+    "options": [
+      "inlet energy is greater than the outlet energy",
+      "outlet energy is greater than the inlet energy",
+      "inlet energy is equal to the outlet energy",
+      "None of the above"
+    ],
+    "body": "A hydraulic turbine extracts work from the flowing water, so the fluid's total energy at inlet is greater than at outlet.",
+    "citation": {
+      "label": "Wikipedia — Water turbine",
+      "url": "https://en.wikipedia.org/wiki/Water_turbine"
+    },
+    "index": 0
+  },
+  "sem3_flmach_2020_45_q1_s2": {
+    "text": "Which principle is used in hydraulic turbines?",
+    "options": [
+      "Faraday's law",
+      "Newton's second law",
+      "Charles' law",
+      "Bragg's law"
+    ],
+    "body": "Hydraulic turbines extract torque from the rate of change of fluid momentum (Newton's second law).",
+    "citation": {
+      "label": "Wikipedia — Euler's pump and turbine equation",
+      "url": "https://en.wikipedia.org/wiki/Euler%27s_pump_and_turbine_equation"
+    },
+    "index": 1
+  },
+  "sem3_flmach_2020_45_q1_s3": {
+    "text": "Which among the following is not a unit quantity of turbine?",
+    "options": [
+      "Unit speed",
+      "Unit discharge",
+      "Unit power",
+      "Unit temperature"
+    ],
+    "body": "Unit speed, unit discharge, and unit power are standard turbine unit quantities; unit temperature is not.",
+    "citation": {
+      "label": "Wikipedia — Water turbine",
+      "url": "https://en.wikipedia.org/wiki/Water_turbine"
+    },
+    "index": 3
+  },
+  "sem3_flmach_2020_45_q1_s4": {
+    "text": "The overall efficiency of a reaction turbine is the ratio of",
+    "options": [
+      "actual work available at the turbine to the energy imparted to the wheel",
+      "work done on the wheel to the energy (or head of water) actually supplied to the turbine",
+      "power produced by the turbine to the energy actually supplied by the turbine",
+      "None of the above"
+    ],
+    "body": "Overall efficiency is the ratio of shaft power output produced by the turbine to the hydraulic power actually supplied by the water.",
+    "citation": {
+      "label": "Wikipedia — Reaction turbine",
+      "url": "https://en.wikipedia.org/wiki/Reaction_turbine"
+    },
+    "index": 2
+  },
+  "sem3_flmach_2020_45_q1_s5": {
+    "text": "How many valves are there in rotary pump?",
+    "options": [
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "body": "Ungraded because the correct answer (0 valves) is missing from the printed options (`3, 4, 5, 6`). Rotary pumps require no suction or delivery valves.",
+    "citation": {
+      "label": "Wikipedia — Pump",
+      "url": "https://en.wikipedia.org/wiki/Pump"
+    }
+  },
+  "sem3_flmach_2020_45_q1_s6": {
+    "text": "The ratio of power at the shaft of turbine and power delivered by water to runner is known as",
+    "options": [
+      "overall efficiency",
+      "volumetric efficiency",
+      "hydraulic efficiency",
+      "mechanical efficiency"
+    ],
+    "body": "Mechanical efficiency is the ratio of shaft power output to the power delivered by the water to the runner (\\(\\eta_m = P_{\\text{shaft}} / P_{\\text{runner}}\\)).",
+    "citation": {
+      "label": "Wikipedia — Water turbine",
+      "url": "https://en.wikipedia.org/wiki/Water_turbine"
+    },
+    "index": 3
+  },
+  "sem3_flmach_2020_45_q1_s7": {
+    "text": "Which of the following turbines has least efficiency?",
+    "options": [
+      "Pelton turbine",
+      "Kaplan turbine",
+      "Francis turbine",
+      "Propeller turbine"
+    ],
+    "body": "Because its runner blades are fixed, a propeller turbine suffers a steep drop in efficiency away from its design point, giving lower overall/part-load efficiency than Kaplan, Francis, or Pelton turbines.",
+    "citation": {
+      "label": "Wikipedia — Kaplan turbine",
+      "url": "https://en.wikipedia.org/wiki/Kaplan_turbine"
+    },
+    "index": 3
+  },
+  "sem3_flmach_2020_45_q1_s8": {
+    "text": "The hydraulic efficiency of Pelton turbine will be maximum when the blade velocity is equal to",
+    "options": [
+      "\\( V/6 \\)",
+      "\\( V/3 \\)",
+      "\\( V/2 \\)",
+      "\\( V/4 \\)"
+    ],
+    "body": "For an ideal Pelton wheel, maximum hydraulic efficiency occurs when bucket (blade) tangential velocity \\(u = V/2\\) (half the jet velocity).",
+    "citation": {
+      "label": "Wikipedia — Pelton wheel",
+      "url": "https://en.wikipedia.org/wiki/Pelton_wheel"
+    },
+    "index": 2
+  },
+  "sem3_flmach_2020_45_q1_s9": {
+    "text": "When the casing in a centrifugal pump decelerates the flow, what does increase?",
+    "options": [
+      "Temperature",
+      "Pressure",
+      "Volume",
+      "Flow rate"
+    ],
+    "body": "As the diverging casing/volute decelerates flow exiting the impeller, static pressure increases.",
+    "citation": {
+      "label": "Wikipedia — Centrifugal pump",
+      "url": "https://en.wikipedia.org/wiki/Centrifugal_pump"
+    },
+    "index": 1
+  },
+  "sem3_flmach_2020_45_q1_s10": {
+    "text": "Centrifugal pump works by imparting",
+    "options": [
+      "potential energy",
+      "kinetic energy",
+      "heat energy",
+      "electrical energy"
+    ],
+    "body": "A centrifugal pump first imparts kinetic energy to the fluid via its rotating impeller, then converts much of it to pressure energy in the casing.",
+    "citation": {
+      "label": "Wikipedia — Centrifugal pump",
+      "url": "https://en.wikipedia.org/wiki/Centrifugal_pump"
+    },
+    "index": 1
+  },
+  "sem3_flmach_2022_43_q1_s1": {
+    "text": "Where is a water hammer developed?",
+    "options": [
+      "Reservoir",
+      "Penstock",
+      "Turbine blades",
+      "Pipeline"
+    ],
+    "body": "Water hammer occurs in the penstock when valve closure rapidly arrests the water column.",
+    "citation": {
+      "label": "Wikipedia — Water hammer",
+      "url": "https://en.wikipedia.org/wiki/Water_hammer"
+    },
+    "index": 1
+  },
+  "sem3_flmach_2022_43_q1_s2": {
+    "text": "The force of impingement of a jet on a vane increases, if",
+    "options": [
+      "the vane angle is increased",
+      "the vane angle is decreased",
+      "the pressure is reduced",
+      "the vane is moved against the jet"
+    ],
+    "body": "Moving the vane against the jet increases the relative impact velocity and hence the impingement force.",
+    "citation": {
+      "label": "Wikipedia — Pelton wheel",
+      "url": "https://en.wikipedia.org/wiki/Pelton_wheel"
+    },
+    "index": 3
+  },
+  "sem3_flmach_2022_43_q1_s3": {
+    "text": "The fluid coming into the centrifugal pump is accelerated by",
+    "options": [
+      "throttle",
+      "impeller",
+      "nozzle",
+      "governor"
+    ],
+    "body": "The impeller accelerates the fluid inside a centrifugal pump.",
+    "citation": {
+      "label": "Wikipedia — Centrifugal pump",
+      "url": "https://en.wikipedia.org/wiki/Centrifugal_pump"
+    },
+    "index": 1
+  },
+  "sem3_flmach_2022_43_q1_s4": {
+    "text": "The overall efficiency of a reaction turbine is the ratio of",
+    "options": [
+      "actual work available at the turbine to the energy imparted to the wheel",
+      "work done on the wheel to the energy (or head of water) actually supplied to the turbine.",
+      "power produced by the turbine to the energy actually supplied by the turbine",
+      "None of the above."
+    ],
+    "body": "Overall efficiency is the ratio of power output at the turbine shaft to the hydraulic energy supplied by the water.",
+    "citation": {
+      "label": "Wikipedia — Reaction turbine",
+      "url": "https://en.wikipedia.org/wiki/Reaction_turbine"
+    },
+    "index": 2
+  },
+  "sem3_flmach_2022_43_q1_s5": {
+    "text": "A jet of water issues from a nozzle with a velocity of \\( 20~m/s \\) and it impinges normally on a flat plate moving away from it at \\( 10~m/s \\). If the cross-sectional area of the jet is \\( 0.02~m^2 \\) and the density of water is taken as \\( 1000~kg/m^3 \\), then the force developed on the plate will be",
+    "options": [
+      "10 N",
+      "100 N",
+      "1000 N",
+      "2000 N"
+    ],
+    "body": "Force on a flat plate moving away at \\(u = 10\\text{ m/s}\\): \\(F = \\rho a (V - u)^2 = 1000(0.02)(20 - 10)^2 = 2000\\text{ N}\\).",
+    "citation": {
+      "label": "Wikipedia — Pelton wheel",
+      "url": "https://en.wikipedia.org/wiki/Pelton_wheel"
+    },
+    "index": 3
+  },
+  "sem3_flmach_2022_43_q1_s6": {
+    "text": "Which of the following turbine has least efficiency",
+    "options": [
+      "Pelton turbine",
+      "Kaplan turbine",
+      "Francis turbine",
+      "Propeller turbine"
+    ],
+    "body": "Fixed-blade propeller turbines exhibit the lowest part-load efficiency among the four listed turbines.",
+    "citation": {
+      "label": "Wikipedia — Kaplan turbine",
+      "url": "https://en.wikipedia.org/wiki/Kaplan_turbine"
+    },
+    "index": 3
+  },
+  "sem3_flmach_2022_43_q1_s7": {
+    "text": "The unit speed \\( N_u \\) of a turbine having a rotational speed of \\( N \\) and head \\( H \\) is equal to",
+    "options": [
+      "\\( NH \\)",
+      "\\( N/H^{0.5} \\)",
+      "\\( HN \\)",
+      "\\( (H/N)^{0.5} \\)"
+    ],
+    "body": "Unit speed is defined as \\(N_u = N / \\sqrt{H} = N / H^{0.5}\\).",
+    "citation": {
+      "label": "Wikipedia — Water turbine",
+      "url": "https://en.wikipedia.org/wiki/Water_turbine"
+    },
+    "index": 1
+  },
+  "sem3_flmach_2022_43_q1_s8": {
+    "text": "What does Euler's equation of turbo machines relate to?",
+    "options": [
+      "Discharge and head",
+      "Discharge and velocities",
+      "Head and power",
+      "Head and velocities"
+    ],
+    "body": "Euler's turbomachinery equation relates the theoretical head transferred to the tangential (whirl) and blade velocities at inlet and outlet.",
+    "citation": {
+      "label": "Wikipedia — Euler's pump and turbine equation",
+      "url": "https://en.wikipedia.org/wiki/Euler%27s_pump_and_turbine_equation"
+    },
+    "index": 3
+  },
+  "sem3_flmach_2022_43_q1_s9": {
+    "text": "Without residual whirl in the flow at the entrance to a draft tube, the best cone angle is",
+    "options": [
+      "\\( 10^{\\circ} \\)",
+      "\\( 12^{\\circ} \\)",
+      "\\( 8^{\\circ} \\)",
+      "\\( 24^{\\circ} \\)"
+    ],
+    "body": "To avoid flow separation inside a conical diverging draft tube without residual whirl, the optimum included cone angle is kept below about 8°.",
+    "citation": {
+      "label": "Wikipedia — Draft tube",
+      "url": "https://en.wikipedia.org/wiki/Draft_tube"
+    },
+    "index": 2
+  },
+  "sem3_flmach_2022_43_q1_s10": {
+    "text": "A centrifugal pump is started with its delivery valve kept",
+    "options": [
+      "fully open",
+      "fully shut",
+      "partially open",
+      "50% open"
+    ],
+    "body": "A centrifugal pump is started with its delivery valve fully shut (closed) to minimize starting power and prevent overloading the motor.",
+    "citation": {
+      "label": "Wikipedia — Centrifugal pump",
+      "url": "https://en.wikipedia.org/wiki/Centrifugal_pump"
+    },
+    "index": 1
+  },
+  "sem4_som_2016_69_q1_s1": {
+    "text": "A localised compressive stress at the area of contact between two members is known as:",
+    "options": [
+      "Shear",
+      "Crushing",
+      "Bending",
+      "Tensile"
+    ],
+    "body": "A localized compressive stress developed at the contact surface between two members (e.g., bolt/rivet and plate) is called crushing (bearing) stress.",
+    "citation": {
+      "label": "Wikipedia — Stress (mechanics)",
+      "url": "https://en.wikipedia.org/wiki/Stress_(mechanics)"
+    },
+    "index": 1
+  },
+  "sem4_som_2016_69_q1_s2": {
+    "text": "In case of a circular section the section modulus is given as:",
+    "options": [
+      "\\( \\pi d^2/16 \\)",
+      "\\( \\pi d^3/16 \\)",
+      "\\( \\pi d^3/32 \\)",
+      "\\( \\pi d^3/64 \\)"
+    ],
+    "body": "For a solid circular cross-section, \\(Z = I/y_{\\max} = \\frac{\\pi d^4/64}{d/2} = \\frac{\\pi d^3}{32}\\).",
+    "citation": {
+      "label": "Wikipedia — Section modulus",
+      "url": "https://en.wikipedia.org/wiki/Section_modulus"
+    },
+    "index": 2
+  },
+  "sem4_som_2016_69_q1_s3": {
+    "text": "For no tension in the section, the eccentricity must not exceed:",
+    "options": [
+      "\\( k^2/d \\)",
+      "\\( 2k^2/d \\)",
+      "\\( 4k^2/d \\)",
+      "\\( k/\\sqrt{d} \\)"
+    ],
+    "body": "For no tension anywhere in a symmetric section of depth \\(d\\), eccentricity must satisfy \\(e \\le \\frac{Z}{A} = \\frac{k^2}{d/2} = \\frac{2k^2}{d}\\).",
+    "citation": {
+      "label": "Wikipedia — Bending moment",
+      "url": "https://en.wikipedia.org/wiki/Bending_moment"
+    },
+    "index": 1
+  },
+  "sem4_som_2016_69_q1_s4": {
+    "text": "The slope and deflection at the section in a loaded beam can be found out by which of the following methods?",
+    "options": [
+      "Double integration method",
+      "Moment area method",
+      "Macaulay's method",
+      "Any of the above"
+    ],
+    "body": "Double integration, moment-area, and Macaulay's methods are all standard techniques for computing slope and deflection in loaded beams.",
+    "citation": {
+      "label": "Wikipedia — Euler–Bernoulli beam theory",
+      "url": "https://en.wikipedia.org/wiki/Euler%E2%80%93Bernoulli_beam_theory"
+    },
+    "index": 3
+  },
+  "sem4_som_2016_69_q1_s5": {
+    "text": "A cantilever of length \\( l \\) is carrying a uniformly distributed load of \\( w \\) per unit run over the whole span. The deflection at the free end is given as:",
+    "options": [
+      "\\( wl^3/4EI \\)",
+      "\\( wl^2/4EI \\)",
+      "\\( wl^4/8EI \\)",
+      "\\( wl^4/16EI \\)"
+    ],
+    "body": "Free-end deflection of a cantilever of length \\(l\\) under uniform load \\(w\\) is \\(\\delta = \\frac{wl^4}{8EI}\\).",
+    "citation": {
+      "label": "Wikipedia — Euler–Bernoulli beam theory",
+      "url": "https://en.wikipedia.org/wiki/Euler%E2%80%93Bernoulli_beam_theory"
+    },
+    "index": 2
+  },
+  "sem4_som_2016_69_q1_s6": {
+    "text": "A beam of length \\( 4 \\text{ m} \\), fixed at both ends carries a point load \\( 120 \\text{ kN} \\) at the centre. If \\( EI \\) for the beam is \\( 20000 \\text{ kNm}^2 \\), deflection at the centre of the beam is:",
+    "options": [
+      "\\( 1 \\text{ mm} \\)",
+      "\\( 2 \\text{ mm} \\)",
+      "\\( 5 \\text{ mm} \\)",
+      "\\( 10 \\text{ mm} \\)"
+    ],
+    "body": "Central deflection of a fixed-fixed beam under central point load \\(W\\): \\(\\delta = \\frac{WL^3}{192EI} = \\frac{120 \\times 4^3}{192 \\times 20000} = 0.002\\text{ m} = 2\\text{ mm}\\).",
+    "citation": {
+      "label": "Wikipedia — Euler–Bernoulli beam theory",
+      "url": "https://en.wikipedia.org/wiki/Euler%E2%80%93Bernoulli_beam_theory"
+    },
+    "index": 1
+  },
+  "sem4_som_2016_69_q1_s7": {
+    "text": "Pressure vessels are made of:",
+    "options": [
+      "Non-ferrous materials",
+      "Sheet steel",
+      "Cast iron",
+      "Any of the above"
+    ],
+    "body": "Pressure vessels are fabricated from sheet steel, cast iron, or non-ferrous alloys depending on operating pressure, temperature, and corrosion requirements.",
+    "citation": {
+      "label": "Wikipedia — Pressure vessel",
+      "url": "https://en.wikipedia.org/wiki/Pressure_vessel"
+    },
+    "index": 3
+  },
+  "sem4_som_2016_69_q1_s8": {
+    "text": "In thick cylinders the variation in the radial as well as circumferential stress across the thickness is obtained with the help of:",
+    "options": [
+      "Clapeyron's Theorem",
+      "Castigliano Theorem",
+      "Lame's Theorem",
+      "None of the above"
+    ],
+    "body": "Lamé's equations give the variation of radial and circumferential (hoop) stresses across the wall thickness of thick-walled cylinders.",
+    "citation": {
+      "label": "Wikipedia — Cylinder stress",
+      "url": "https://en.wikipedia.org/wiki/Cylinder_stress"
+    },
+    "index": 2
+  },
+  "sem4_som_2016_69_q1_s9": {
+    "text": "The strength of a hollow shaft for the same length, material and weight is ___ a solid shaft:",
+    "options": [
+      "Less than",
+      "More than",
+      "Equal than",
+      "None of the above"
+    ],
+    "body": "For the same length, material, and weight, a hollow shaft has a larger polar section modulus and therefore greater torsional strength than a solid shaft.",
+    "citation": {
+      "label": "Wikipedia — Torsion (mechanics)",
+      "url": "https://en.wikipedia.org/wiki/Torsion_(mechanics)"
+    },
+    "index": 1
+  },
+  "sem4_som_2016_69_q1_s10": {
+    "text": "In case of a solid shaft strain energy in torsion, per unit volume is equal to:",
+    "options": [
+      "\\( \\tau^2/2C \\)",
+      "\\( \\tau^2/4C \\)",
+      "\\( \\tau^2/6C \\)",
+      "\\( \\tau^2/8C \\)"
+    ],
+    "body": "For a solid circular shaft under torsion with maximum surface shear stress \\(\\tau\\), average torsional strain energy per unit volume is \\(\\frac{\\tau^2}{4C}\\).",
+    "citation": {
+      "label": "Wikipedia — Torsion (mechanics)",
+      "url": "https://en.wikipedia.org/wiki/Torsion_(mechanics)"
+    },
+    "index": 1
+  },
+  "sem4_som_2017_68_q1_s1": {
+    "text": "The ratio of lateral strain to linear strain is known as",
+    "options": [
+      "modulus of elasticity",
+      "modulus of rigidity",
+      "Poisson's ratio",
+      "elastic limit"
+    ],
+    "body": "Poisson's ratio is the ratio of lateral strain to longitudinal (linear) strain within the elastic limit.",
+    "citation": {
+      "label": "Wikipedia — Poisson's ratio",
+      "url": "https://en.wikipedia.org/wiki/Poisson%27s_ratio"
+    },
+    "index": 2
+  },
+  "sem4_som_2017_68_q1_s2": {
+    "text": "The temperature strain in a bar is ___ proportional to the change in temperature.",
+    "options": [
+      "directly",
+      "indirectly",
+      "Either (i) or (ii)",
+      "None of the above"
+    ],
+    "body": "Thermal strain \\(\\varepsilon_T = \\alpha\\Delta T\\) is directly proportional to temperature change.",
+    "citation": {
+      "label": "Wikipedia — Thermal stress",
+      "url": "https://en.wikipedia.org/wiki/Thermal_stress"
+    },
+    "index": 0
+  },
+  "sem4_som_2017_68_q1_s3": {
+    "text": "Moment of inertia of a semi-circle about its XX-axis is given by",
+    "options": [
+      "\\( 0.22r^3 \\)",
+      "\\( 0.11r^4 \\)",
+      "\\( 0.14r^4 \\)",
+      "\\( 0.2r^4 \\)"
+    ],
+    "body": "Moment of inertia of a semicircle about its centroidal axis parallel to the diameter is \\(\\left(\\frac{\\pi}{8} - \\frac{8}{9\\pi}\\right)r^4 \\approx 0.11 r^4\\).",
+    "citation": {
+      "label": "Wikipedia — Second moment of area",
+      "url": "https://en.wikipedia.org/wiki/Second_moment_of_area"
+    },
+    "index": 1
+  },
+  "sem4_som_2017_68_q1_s4": {
+    "text": "The strength of the beam mainly depends on",
+    "options": [
+      "bending moment",
+      "c.g. of the section",
+      "section modulus",
+      "its weight"
+    ],
+    "body": "Since maximum bending stress \\(\\sigma = M/Z\\), a beam's flexural strength depends primarily on its section modulus \\(Z\\).",
+    "citation": {
+      "label": "Wikipedia — Section modulus",
+      "url": "https://en.wikipedia.org/wiki/Section_modulus"
+    },
+    "index": 2
+  },
+  "sem4_som_2017_68_q1_s5": {
+    "text": "A cantilever beam AB of length \\( l \\) has moment \\( M \\) applied at free end. The deflection at the free end B is given as",
+    "options": [
+      "\\( M^2l/EI \\)",
+      "\\( Ml^2/2EI \\)",
+      "\\( Ml/2EI \\)",
+      "\\( Ml^3/2EI \\)"
+    ],
+    "body": "Free-end deflection of a cantilever with an end couple \\(M\\) is \\(\\frac{Ml^2}{2EI}\\).",
+    "citation": {
+      "label": "Wikipedia — Euler–Bernoulli beam theory",
+      "url": "https://en.wikipedia.org/wiki/Euler%E2%80%93Bernoulli_beam_theory"
+    },
+    "index": 1
+  },
+  "sem4_som_2017_68_q1_s6": {
+    "text": "A beam of length \\( 6 \\text{ m} \\) carries a point load \\( 120 \\text{ kN} \\) at its centre. The beam is fixed at both ends. The fixing moment at the ends is",
+    "options": [
+      "\\( 40 \\text{ kNm} \\)",
+      "\\( 90 \\text{ kNm} \\)",
+      "\\( 120 \\text{ kNm} \\)",
+      "\\( 150 \\text{ kNm} \\)"
+    ],
+    "body": "Fixed-end moment for a fixed beam with central load \\(W\\): \\(M_F = \\frac{WL}{8} = \\frac{120 \\times 6}{8} = 90\\text{ kNm}\\).",
+    "citation": {
+      "label": "Wikipedia — Bending moment",
+      "url": "https://en.wikipedia.org/wiki/Bending_moment"
+    },
+    "index": 1
+  },
+  "sem4_som_2017_68_q1_s7": {
+    "text": "Which of the following are usually considered as thin cylinders?",
+    "options": [
+      "Boilers",
+      "Tanks",
+      "Water pipes",
+      "All of the above"
+    ],
+    "body": "Boilers, tanks, and water pipes are commonly analyzed as thin-walled cylinders.",
+    "citation": {
+      "label": "Wikipedia — Cylinder stress",
+      "url": "https://en.wikipedia.org/wiki/Cylinder_stress"
+    },
+    "index": 3
+  },
+  "sem4_som_2017_68_q1_s8": {
+    "text": "Thin cylinders are frequently required to operate under pressure up to",
+    "options": [
+      "\\( 5 \\text{ MN/m}^2 \\)",
+      "\\( 15 \\text{ MN/m}^2 \\)",
+      "\\( 30 \\text{ MN/m}^2 \\)",
+      "\\( 250 \\text{ MN/m}^2 \\)"
+    ],
+    "body": "Standard Indian textbook convention states thin cylinders commonly operate at internal pressures up to about 30 MN/m² (30 MPa), above which thick-cylinder theory is used.",
+    "citation": {
+      "label": "Wikipedia — Cylinder stress",
+      "url": "https://en.wikipedia.org/wiki/Cylinder_stress"
+    },
+    "index": 2
+  },
+  "sem4_som_2017_68_q1_s9": {
+    "text": "In thick cylinders, the radial stress in the wall thickness",
+    "options": [
+      "is zero",
+      "is negligibly small",
+      "varies from the inner surface to the outer surface",
+      "Any of the above"
+    ],
+    "body": "In thick-walled cylinders, radial stress varies continuously across the wall thickness from \\(-p_i\\) at the inner surface to \\(-p_o\\) (often 0) at the outer surface.",
+    "citation": {
+      "label": "Wikipedia — Cylinder stress",
+      "url": "https://en.wikipedia.org/wiki/Cylinder_stress"
+    },
+    "index": 2
+  },
+  "sem4_som_2017_68_q1_s10": {
+    "text": "The stress due to suddenly applied load is ___ times that of gradually applied load.",
+    "options": [
+      "two",
+      "three",
+      "four",
+      "five"
+    ],
+    "body": "A suddenly applied (zero drop height) load induces a maximum dynamic stress equal to twice that of an equal gradually applied static load.",
+    "citation": {
+      "label": "Wikipedia — Impact (mechanics)",
+      "url": "https://en.wikipedia.org/wiki/Impact_(mechanics)"
+    },
+    "index": 0
+  },
+  "sem4_som_2018_67_q1_s1": {
+    "text": "The percentage elongation and the percentage reduction in area depend upon",
+    "options": [
+      "tensile strength of the material",
+      "ductility of the material",
+      "toughness of the material",
+      "None of the above"
+    ],
+    "body": "Percentage elongation and percentage reduction in area are standard quantitative measures of a material's ductility.",
+    "citation": {
+      "label": "Wikipedia — Ductility",
+      "url": "https://en.wikipedia.org/wiki/Ductility"
+    },
+    "index": 1
+  },
+  "sem4_som_2018_67_q1_s2": {
+    "text": "The property of a material by which it can be drawn to a smaller section by applying a tensile load is called",
+    "options": [
+      "elasticity",
+      "plasticity",
+      "ductility",
+      "malleability"
+    ],
+    "body": "Ductility is the ability of a material to be drawn into wires or smaller sections under tensile loading without fracture.",
+    "citation": {
+      "label": "Wikipedia — Ductility",
+      "url": "https://en.wikipedia.org/wiki/Ductility"
+    },
+    "index": 2
+  },
+  "sem4_som_2018_67_q1_s3": {
+    "text": "A shaft is said to be in pure torsion if",
+    "options": [
+      "turning moment is applied at one end and other end is free",
+      "turning force is applied at one end and other end is free",
+      "two opposite turning moments are applied to the shaft",
+      "combination of torsional load and bending load is applied to the shaft"
+    ],
+    "body": "A shaft is in pure torsion when subjected solely to two equal and opposite twisting moments (couples) with no bending or axial load.",
+    "citation": {
+      "label": "Wikipedia — Torsion (mechanics)",
+      "url": "https://en.wikipedia.org/wiki/Torsion_(mechanics)"
+    },
+    "index": 2
+  },
+  "sem4_som_2018_67_q1_s4": {
+    "text": "Two shafts in torsion will have equal strength if",
+    "options": [
+      "only diameter of the shafts is same",
+      "only angle of twist of the shafts is same",
+      "only material of the shafts is same",
+      "only torque transmitting capacity of the shafts is same"
+    ],
+    "body": "Two shafts in torsion have equal strength when they transmit the same maximum torque.",
+    "citation": {
+      "label": "Wikipedia — Torsion (mechanics)",
+      "url": "https://en.wikipedia.org/wiki/Torsion_(mechanics)"
+    },
+    "index": 3
+  },
+  "sem4_som_2018_67_q1_s5": {
+    "text": "Which of the following are statically determinate beams?",
+    "options": [
+      "Only simply supported beams",
+      "Cantilever, overhanging and simply supported beams",
+      "Fixed beams",
+      "Continuous beams"
+    ],
+    "body": "Cantilever, overhanging, and simply supported beams have reaction counts matching equilibrium equations, so all three are statically determinate.",
+    "citation": {
+      "label": "Wikipedia — Statically indeterminate",
+      "url": "https://en.wikipedia.org/wiki/Statically_indeterminate"
+    },
+    "index": 1
+  },
+  "sem4_som_2018_67_q1_s6": {
+    "text": "In a cantilever carrying a uniformly varying load starting from zero at the free end, the shear force diagram",
+    "options": [
+      "is a horizontal line parallel to x-axis",
+      "is a line inclined to x-axis",
+      "follows a parabolic law",
+      "follows a cubic law"
+    ],
+    "body": "Integrating a linearly varying (triangular) load intensity once gives a parabolic shear force diagram.",
+    "citation": {
+      "label": "Wikipedia — Shear and moment diagram",
+      "url": "https://en.wikipedia.org/wiki/Shear_and_moment_diagram"
+    },
+    "index": 2
+  },
+  "sem4_som_2018_67_q1_s7": {
+    "text": "Which one of the following methods is the best for finding slope and deflection?",
+    "options": [
+      "Double integration method",
+      "Macaulay's method",
+      "Strain energy method",
+      "None of the above"
+    ],
+    "body": "Macaulay's method handles discontinuous loading (point loads, partial UDLs) cleanly in a single continuous integration equation, making it preferred among the listed methods.",
+    "citation": {
+      "label": "Wikipedia — Euler–Bernoulli beam theory",
+      "url": "https://en.wikipedia.org/wiki/Euler%E2%80%93Bernoulli_beam_theory"
+    },
+    "index": 1
+  },
+  "sem4_som_2018_67_q1_s8": {
+    "text": "Which of the following stresses can be determined using Mohr's circle method?",
+    "options": [
+      "Torsional stress",
+      "Bending stress",
+      "Principal stress",
+      "All of the above"
+    ],
+    "body": "Mohr's circle represents any 2D stress state, enabling determination of principal stresses, normal stresses, and shear stresses from bending or torsion.",
+    "citation": {
+      "label": "Wikipedia — Mohr's circle",
+      "url": "https://en.wikipedia.org/wiki/Mohr%27s_circle"
+    },
+    "index": 3
+  },
+  "sem4_som_2018_67_q1_s9": {
+    "text": "Hoop strain in a thin shell is",
+    "options": [
+      "\\( \\sigma_h/E \\)",
+      "\\( \\sigma_l/E \\)",
+      "\\( 3\\sigma_h/E \\)",
+      "None of the above"
+    ],
+    "body": "Due to Poisson's effect, exact hoop strain in a thin closed cylinder is \\(\\varepsilon_h = \\frac{\\sigma_h}{E} - \\nu\\frac{\\sigma_l}{E}\\), not simply \\(\\sigma_h/E\\). Hence None of the above.",
+    "citation": {
+      "label": "Wikipedia — Cylinder stress",
+      "url": "https://en.wikipedia.org/wiki/Cylinder_stress"
+    },
+    "index": 3
+  },
+  "sem4_som_2018_67_q1_s10": {
+    "text": "Oil tanks, steam boilers, gas pipes are the examples of",
+    "options": [
+      "thick shells",
+      "thin cylinders",
+      "hoop cylinders",
+      "longitudinal cylinders"
+    ],
+    "body": "Oil tanks, steam boilers, and gas pipes are typical examples of thin cylinders.",
+    "citation": {
+      "label": "Wikipedia — Cylinder stress",
+      "url": "https://en.wikipedia.org/wiki/Cylinder_stress"
+    },
+    "index": 1
+  },
+  "sem4_som_2019_66_q1_s1": {
+    "text": "A material with identical properties in all directions is known as",
+    "options": [
+      "homogeneous",
+      "isotropic",
+      "elastic",
+      "divided"
+    ],
+    "body": "An isotropic material has identical physical and mechanical properties in all directions at a point.",
+    "citation": {
+      "label": "Wikipedia — Isotropy",
+      "url": "https://en.wikipedia.org/wiki/Isotropy"
+    },
+    "index": 1
+  },
+  "sem4_som_2019_66_q1_s2": {
+    "text": "Hooke's law is valid up to the",
+    "options": [
+      "elastic limit",
+      "yield point",
+      "limit of proportionality",
+      "ultimate point"
+    ],
+    "body": "Strictly, Hooke's law (linear stress–strain proportionality) holds up to the limit of proportionality.",
+    "citation": {
+      "label": "Wikipedia — Hooke's law",
+      "url": "https://en.wikipedia.org/wiki/Hooke%27s_law"
+    },
+    "index": 2
+  },
+  "sem4_som_2019_66_q1_s3": {
+    "text": "The ratio of lateral strain to linear strain is known as",
+    "options": [
+      "modulus of rigidity",
+      "elastic limit",
+      "Poisson's ratio",
+      "modulus of elasticity"
+    ],
+    "body": "Poisson's ratio is the ratio of lateral strain to linear (longitudinal) strain.",
+    "citation": {
+      "label": "Wikipedia — Poisson's ratio",
+      "url": "https://en.wikipedia.org/wiki/Poisson%27s_ratio"
+    },
+    "index": 2
+  },
+  "sem4_som_2019_66_q1_s4": {
+    "text": "The variation of shear stress in a circular shaft subjected to torsion is",
+    "options": [
+      "linear",
+      "parabolic",
+      "hyperbolic",
+      "uniform"
+    ],
+    "body": "Under torsion, shear stress \\(\\tau = Tr/J\\) varies linearly with radial distance from the shaft axis.",
+    "citation": {
+      "label": "Wikipedia — Torsion (mechanics)",
+      "url": "https://en.wikipedia.org/wiki/Torsion_(mechanics)"
+    },
+    "index": 0
+  },
+  "sem4_som_2019_66_q1_s5": {
+    "text": "The variation of shear force due to a uniformly distributed load is by",
+    "options": [
+      "cubic law",
+      "parabolic law",
+      "linear law",
+      "uniform law"
+    ],
+    "body": "Integrating a constant uniformly distributed load once gives a linear shear force variation.",
+    "citation": {
+      "label": "Wikipedia — Shear and moment diagram",
+      "url": "https://en.wikipedia.org/wiki/Shear_and_moment_diagram"
+    },
+    "index": 2
+  },
+  "sem4_som_2019_66_q1_s6": {
+    "text": "The maximum bending moment in a simply supported beam carrying a point load at mid span is",
+    "options": [
+      "\\( Wl/2 \\)",
+      "\\( Wl/4 \\)",
+      "\\( Wl/8 \\)",
+      "\\( Wl/6 \\)"
+    ],
+    "body": "Maximum bending moment in a simply supported beam with a central point load \\(W\\) is \\(Wl/4\\).",
+    "citation": {
+      "label": "Wikipedia — Bending moment",
+      "url": "https://en.wikipedia.org/wiki/Bending_moment"
+    },
+    "index": 1
+  },
+  "sem4_som_2019_66_q1_s7": {
+    "text": "In a Mohr's circle, the radius gives the value of the",
+    "options": [
+      "minimum shear stress",
+      "maximum normal stress",
+      "minimum normal stress",
+      "maximum shear stress"
+    ],
+    "body": "The radius of Mohr's circle equals the maximum in-plane shear stress.",
+    "citation": {
+      "label": "Wikipedia — Mohr's circle",
+      "url": "https://en.wikipedia.org/wiki/Mohr%27s_circle"
+    },
+    "index": 3
+  },
+  "sem4_som_2019_66_q1_s8": {
+    "text": "The shear stress on the principal plane is",
+    "options": [
+      "\\( (\\sigma_x + \\sigma_y)/2 \\)",
+      "\\( (\\sigma_x - \\sigma_y)/2 \\)",
+      "\\( \\sigma_x + \\sigma_y \\)",
+      "zero"
+    ],
+    "body": "By definition, shear stress on any principal plane is zero.",
+    "citation": {
+      "label": "Wikipedia — Principal stress",
+      "url": "https://en.wikipedia.org/wiki/Principal_stress"
+    },
+    "index": 3
+  },
+  "sem4_som_2019_66_q1_s9": {
+    "text": "In a thin cylinder, the ratio of hoop stress to longitudinal stress is",
+    "options": [
+      "\\( 1/4 \\)",
+      "\\( 1/2 \\)",
+      "\\( 2 \\)",
+      "\\( 4 \\)"
+    ],
+    "body": "In a thin closed cylinder, \\(\\sigma_h / \\sigma_l = \\frac{pd/(2t)}{pd/(4t)} = 2\\).",
+    "citation": {
+      "label": "Wikipedia — Cylinder stress",
+      "url": "https://en.wikipedia.org/wiki/Cylinder_stress"
+    },
+    "index": 2
+  },
+  "sem4_som_2019_66_q1_s10": {
+    "text": "In a thin cylinder, the hoop stress is given by",
+    "options": [
+      "\\( pd/4t \\)",
+      "\\( pd/t \\)",
+      "\\( pd/2t \\)",
+      "\\( 2pd/t \\)"
+    ],
+    "body": "Circumferential (hoop) stress in a thin cylinder under internal pressure \\(p\\) is \\(pd/(2t)\\).",
+    "citation": {
+      "label": "Wikipedia — Cylinder stress",
+      "url": "https://en.wikipedia.org/wiki/Cylinder_stress"
+    },
+    "index": 2
+  },
+  "sem4_som_2022_65_q1_s1": {
+    "text": "Two parallel, equal and opposite forces acting tangentially to the surface of the body is called",
+    "options": [
+      "complementary stress",
+      "compressive stress",
+      "shear stress",
+      "tensile stress"
+    ],
+    "body": "Equal and opposite parallel forces acting tangentially along a surface produce shear stress.",
+    "citation": {
+      "label": "Wikipedia — Shear stress",
+      "url": "https://en.wikipedia.org/wiki/Shear_stress"
+    },
+    "index": 2
+  },
+  "sem4_som_2022_65_q1_s2": {
+    "text": "Maximum shear stress is",
+    "options": [
+      "average sum of principal stresses",
+      "average difference of principal stresses",
+      "average sum as well as difference of principal stresses",
+      "None of the above"
+    ],
+    "body": "Maximum in-plane shear stress is half the difference between the principal stresses: \\(\\frac{\\sigma_1 - \\sigma_2}{2}\\).",
+    "citation": {
+      "label": "Wikipedia — Mohr's circle",
+      "url": "https://en.wikipedia.org/wiki/Mohr%27s_circle"
+    },
+    "index": 1
+  },
+  "sem4_som_2022_65_q1_s3": {
+    "text": "What will be the radius of gyration of a circular plate of diameter \\( 10 \\text{ cm} \\)?",
+    "options": [
+      "\\( 2.5 \\text{ cm} \\)",
+      "\\( 2.0 \\text{ cm} \\)",
+      "\\( 1.5 \\text{ cm} \\)",
+      "\\( 3 \\text{ cm} \\)"
+    ],
+    "body": "For a circular lamina of diameter \\(d = 10\\text{ cm}\\), \\(k = \\sqrt{I/A} = \\sqrt{\\frac{\\pi d^4/64}{\\pi d^2/4}} = \\frac{d}{4} = \\frac{10}{4} = 2.5\\text{ cm}\\).",
+    "citation": {
+      "label": "Wikipedia — Radius of gyration",
+      "url": "https://en.wikipedia.org/wiki/Radius_of_gyration"
+    },
+    "index": 0
+  },
+  "sem4_som_2022_65_q1_s4": {
+    "text": "Which of the following are statically determinate beams?",
+    "options": [
+      "Only simply supported beams",
+      "Continuous beams",
+      "Fixed beams",
+      "Cantilever, overhanging and simply supported beams"
+    ],
+    "body": "Cantilever, overhanging, and simply supported beams are statically determinate.",
+    "citation": {
+      "label": "Wikipedia — Statically indeterminate",
+      "url": "https://en.wikipedia.org/wiki/Statically_indeterminate"
+    },
+    "index": 3
+  },
+  "sem4_som_2022_65_q1_s5": {
+    "text": "In a cantilever carrying uniformly varying load starting from zero at the free end, the bending moment diagram",
+    "options": [
+      "is a horizontal line parallel to x-axis",
+      "is a line inclined to x-axis",
+      "follows a parabolic law",
+      "follows a cubic law"
+    ],
+    "body": "For a linearly varying (degree-1) load, shear force is quadratic (degree-2) and bending moment is cubic (degree-3).",
+    "citation": {
+      "label": "Wikipedia — Shear and moment diagram",
+      "url": "https://en.wikipedia.org/wiki/Shear_and_moment_diagram"
+    },
+    "index": 3
+  },
+  "sem4_som_2022_65_q1_s6": {
+    "text": "Calculate the deflection if the slope is \\( 0.0225 \\text{ radians} \\). Take the distance of centre of gravity of bending moment to free end as 2 metres.",
+    "options": [
+      "\\( 45 \\text{ mm} \\)",
+      "\\( 35 \\text{ mm} \\)",
+      "\\( 28 \\text{ mm} \\)",
+      "\\( 49 \\text{ mm} \\)"
+    ],
+    "body": "By the second moment-area theorem, \\(\\delta = \\theta \\cdot \\bar{x} = 0.0225 \\times 2\\text{ m} = 0.045\\text{ m} = 45\\text{ mm}\\).",
+    "citation": {
+      "label": "Wikipedia — Moment-area theorem",
+      "url": "https://en.wikipedia.org/wiki/Moment-area_theorem"
+    },
+    "index": 0
+  },
+  "sem4_som_2022_65_q1_s7": {
+    "text": "Hoop stress in a thin vessel is",
+    "options": [
+      "\\( pD/4t \\)",
+      "\\( pD/2t \\)",
+      "\\( pD/3t \\)",
+      "None of the above"
+    ],
+    "body": "Hoop stress in a thin cylinder is \\(pD/(2t)\\).",
+    "citation": {
+      "label": "Wikipedia — Cylinder stress",
+      "url": "https://en.wikipedia.org/wiki/Cylinder_stress"
+    },
+    "index": 1
+  },
+  "sem4_som_2022_65_q1_s8": {
+    "text": "Hoop shrinking in thick cylinders is done to achieve",
+    "options": [
+      "increased stresses",
+      "decreased stresses",
+      "uniform stresses",
+      "None of the above"
+    ],
+    "body": "Shrinking a hoop/outer cylinder (autofrettage/compound cylinder) induces compressive prestress near the bore, making the combined stress distribution more uniform under internal pressure.",
+    "citation": {
+      "label": "Wikipedia — Cylinder stress",
+      "url": "https://en.wikipedia.org/wiki/Cylinder_stress"
+    },
+    "index": 2
+  },
+  "sem4_som_2022_65_q1_s9": {
+    "text": "Two shafts in torsion will have equal strength if",
+    "options": [
+      "only diameter of the shafts is same",
+      "only angle of twist of the shaft is same",
+      "only material of the shaft is same",
+      "only torque transmitting capacity of the shaft is same"
+    ],
+    "body": "Equal torsional strength means equal torque-transmitting capacity.",
+    "citation": {
+      "label": "Wikipedia — Torsion (mechanics)",
+      "url": "https://en.wikipedia.org/wiki/Torsion_(mechanics)"
+    },
+    "index": 3
+  },
+  "sem4_som_2022_65_q1_s10": {
+    "text": "What is the maximum principal stress induced in a solid shaft of \\( 40 \\text{ mm} \\) diameter which is subjected to both bending moment and torque of \\( 300 \\text{ kN-mm} \\) and \\( 150 \\text{ kN-mm} \\) respectively?",
+    "options": [
+      "\\( 50.57 \\text{ N/mm}^2 \\)",
+      "\\( 28.1 \\text{ N/mm}^2 \\)",
+      "\\( 21.69 \\text{ N/mm}^2 \\)",
+      "\\( 52.32 \\text{ N/mm}^2 \\)"
+    ],
+    "body": "Equivalent bending moment \\(M_e = \\frac{1}{2}(M + \\sqrt{M^2 + T^2}) = \\frac{1}{2}(300 + \\sqrt{300^2 + 150^2}) = 317.71\\text{ kN}\\cdot\\text{mm}\\). Section modulus \\(Z = \\frac{\\pi(40)^3}{32} = 6283.2\\text{ mm}^3\\). Thus \\(\\sigma_1 = \\frac{317{,}710}{6283.2} = 50.56\\text{ N/mm}^2\\) (closest option: 50.57 N/mm²).",
+    "citation": {
+      "label": "Wikipedia — Principal stress",
+      "url": "https://en.wikipedia.org/wiki/Principal_stress"
+    },
+    "index": 0
   }
 }
