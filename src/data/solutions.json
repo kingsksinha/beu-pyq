@@ -68056,5 +68056,381 @@
       "label": "Wikipedia — Silicon controlled rectifier",
       "url": "https://en.wikipedia.org/wiki/Silicon_controlled_rectifier"
     }
+  },
+  "sem1_electronics_2020_57_q1_s1": {
+    "text": "In CB configuration, output characteristics may be shown by plot of _______.",
+    "body": "**Answer: Collector current ($I_C$) vs. collector–base voltage ($V_{CB}$) for constant emitter current ($I_E$).**",
+    "citation": {
+      "label": "Wikipedia — Bipolar junction transistor",
+      "url": "https://en.wikipedia.org/wiki/Bipolar_junction_transistor"
+    }
+  },
+  "sem1_electronics_2020_57_q1_s2": {
+    "text": "The _______ carriers enter the channel region through the _______ terminal and leave the channel through the _______ terminal in JFET.",
+    "body": "**Answer:** The **majority** carriers enter the channel region through the **source** terminal and leave the channel through the **drain** terminal in a JFET.",
+    "citation": {
+      "label": "Wikipedia — MOSFET",
+      "url": "https://en.wikipedia.org/wiki/MOSFET"
+    }
+  },
+  "sem1_electronics_2020_57_q1_s3": {
+    "text": "Mention the advantages of Wien bridge oscillator.",
+    "body": "**Advantages of Wien Bridge Oscillator:** (1) Produces very low-distortion, pure sine waves; (2) Wide frequency tuning range ($f_0 = \\frac{1}{2\\pi RC}$); (3) Good frequency stability and constant output amplitude; (4) Requires only two capacitors/resistors (no bulky inductors).",
+    "citation": {
+      "label": "Wikipedia — Electronic oscillator",
+      "url": "https://en.wikipedia.org/wiki/Electronic_oscillator"
+    }
+  },
+  "sem1_electronics_2020_57_q1_s4": {
+    "text": "What is reverse leakage current in CE configuration?",
+    "body": "**Reverse Leakage Current in CE ($I_{CEO}$):** The small collector current that flows when the base is **open** ($I_B = 0$), due to thermally generated minority carriers crossing the reverse-biased CB junction. Related to $I_{CBO}$ by $I_{CEO} = (1 + \\beta)I_{CBO}$.",
+    "citation": {
+      "label": "Wikipedia — Common emitter",
+      "url": "https://en.wikipedia.org/wiki/Common_emitter"
+    }
+  },
+  "sem1_electronics_2020_57_q1_s7": {
+    "text": "Draw the V-I characteristics of photodiode.",
+    "body": "**Photodiode V–I Characteristics:** Operates in the **3rd quadrant (reverse bias)**. As incident light intensity increases, reverse photocurrent shifts **downward** in equally spaced nearly horizontal curves ($I_R$ almost independent of $V_R$).",
+    "citation": {
+      "label": "Wikipedia — Diode",
+      "url": "https://en.wikipedia.org/wiki/Diode"
+    }
+  },
+  "sem1_electronics_2020_57_q1_s8": {
+    "text": "What is transconductance with reference to JFET?",
+    "body": "**JFET Transconductance ($g_m$):** Ratio of change in drain current to change in gate–source voltage at constant $V_{DS}$: $g_m = \\left.\\dfrac{\\Delta I_D}{\\Delta V_{GS}}\\right|_{V_{DS}}$ (SI unit: siemens, **S** or mho). For Shockley's curve: $g_m = g_{m0}(1 - V_{GS}/V_P)$.",
+    "citation": {
+      "label": "Wikipedia — MOSFET",
+      "url": "https://en.wikipedia.org/wiki/MOSFET"
+    }
+  },
+  "sem1_electronics_2020_57_q1_s9": {
+    "text": "What is the effect of removing bypass capacitor across the emitter resistor in case of CE amplifier?",
+    "body": "Removing the emitter bypass capacitor $C_E$ leaves $R_E$ unbypassed for AC signals, introducing **current-series negative feedback** (emitter degeneration):\n- **Voltage gain decreases sharply** ($A_v \\approx -R_C / R_E$).\n- Input impedance, bandwidth, linearity, and gain stability **increase**.",
+    "citation": {
+      "label": "Wikipedia — Common emitter",
+      "url": "https://en.wikipedia.org/wiki/Common_emitter"
+    }
+  },
+  "sem1_electronics_2020_57_q1_s10": {
+    "text": "What is meant by phase reversal?",
+    "body": "**Phase Reversal ($180^\\circ$ Phase Shift):** In a common-emitter (or inverting op-amp) amplifier, when the input signal swings **positive**, the output swings **negative** (and vice versa), producing an output inverted by **$180^\\circ$** relative to the input.",
+    "citation": {
+      "label": "Wikipedia — Common emitter",
+      "url": "https://en.wikipedia.org/wiki/Common_emitter"
+    }
+  },
+  "sem1_electronics_2020_57_q2_s1": {
+    "text": "Find the DC voltage, ripple factor and efficiency for the half-wave rectifier given in the circuit. What should be PIV of the diode used? If bridge rectifier is used for same power supply, what will be the value of DC voltage and PIV of diode?",
+    "body": "**Half-Wave Rectifier (standard formulas; input $V_m$ not printed in digitized text):**\n- DC voltage: $V_{dc} = \\dfrac{V_m}{\\pi} \\approx 0.318 V_m$, ripple factor $\\gamma = \\mathbf{1.21}$, max efficiency $\\eta_{\\max} = \\mathbf{40.6\\%}$, $\\text{PIV} = \\mathbf{V_m}$.\n**Bridge Rectifier (same supply):**\n- DC voltage: $V_{dc} = \\dfrac{2V_m}{\\pi} \\approx 0.637 V_m$ (double half-wave), $\\text{PIV} = \\mathbf{V_m}$ per diode.",
+    "citation": {
+      "label": "Wikipedia — Rectifier",
+      "url": "https://en.wikipedia.org/wiki/Rectifier"
+    }
+  },
+  "sem1_electronics_2020_57_q2_s2": {
+    "text": "Calculate the range of \\(I_{L}\\) and \\(R_{L}\\) so that \\(V_{RL}\\) being maintained at 10 V and also calculate the value of maximum voltage rating in the circuit with 50V source, 1K series resistor, 10V Zener with \\(I_{Zmax}\\) 32 mA, Variable \\(R_L\\).",
+    "body": "**Given:** $V_s = 50\\text{ V}$, $R_s = 1\\text{ k}\\Omega$, $V_Z = 10\\text{ V}$, $I_{Z,\\max} = 32\\text{ mA}$.\n- Series current: $I_s = \\dfrac{50 - 10}{1\\text{ k}\\Omega} = 40\\text{ mA}$.\n- **Load current range:** $I_{L,\\min} = I_s - I_{Z,\\max} = 40 - 32 = \\mathbf{8\\text{ mA}}$; $I_{L,\\max} = I_s = \\mathbf{40\\text{ mA}}$ (when $I_Z = 0$).\n- **Load resistance range:** $R_{L,\\min} = \\frac{10}{40\\text{ mA}} = \\mathbf{250\\,\\Omega}$; $R_{L,\\max} = \\frac{10}{8\\text{ mA}} = \\mathbf{1.25\\text{ k}\\Omega}$.\n- **Max Zener power rating:** $P_{Z,\\max} = V_Z I_{Z,\\max} = 10 \\times 32\\text{ mA} = \\mathbf{320\\text{ mW}}$.",
+    "citation": {
+      "label": "Wikipedia — Zener diode",
+      "url": "https://en.wikipedia.org/wiki/Zener_diode"
+    }
+  },
+  "sem1_electronics_2020_57_q3_s1": {
+    "text": "Draw the waveform of output \\(v_{0}\\) and explain the operation of circuit with AC source \\(v_i\\), Resistor R, Parallel clippers with diodes and batteries \\(V_{R1}\\) and \\(V_{R2}\\) where \\(V_{R1} &lt; V_{R2}\\).",
+    "body": "**Biased Dual (Double) Parallel Clipper:** Two anti-parallel diode branches biased at $V_{R1}$ and $V_{R2}$ clip both peaks of the input AC waveform:\n- While $-V_{R2} < v_i < +V_{R1}$, both diodes are OFF and $v_o \\approx v_i$.\n- Above $+V_{R1}$, the positive-clipping diode turns ON, clamping $v_o$ flat at **$+V_{R1}$** (or $+V_{R1} + 0.7\\text{ V}$ for Si).\n- Below $-V_{R2}$, the negative-clipping diode turns ON, clamping $v_o$ flat at **$-V_{R2}$** (or $-V_{R2} - 0.7\\text{ V}$ for Si).",
+    "citation": {
+      "label": "Wikipedia — Clipper (electronics)",
+      "url": "https://en.wikipedia.org/wiki/Clipper_(electronics)"
+    }
+  },
+  "sem1_electronics_2020_57_q3_s2": {
+    "text": "Discuss the application of SCR as a power control with the help of circuit diagram.",
+    "body": "**SCR Power Control (Phase-Angle Control):** Triggering the SCR gate at a controlled **firing angle $\\alpha$** during each positive half-cycle delays turn-ON so only the remainder $(\\alpha \\text{ to } \\pi)$ reaches the load. Varying $\\alpha$ with an RC triggering network smoothly adjusts average load voltage/power: $V_{dc} = \\dfrac{V_m}{2\\pi}(1 + \\cos\\alpha)$.",
+    "citation": {
+      "label": "Wikipedia — Silicon controlled rectifier",
+      "url": "https://en.wikipedia.org/wiki/Silicon_controlled_rectifier"
+    }
+  },
+  "sem1_electronics_2020_57_q4_s1": {
+    "text": "For the network given, determine the following parameters using the approximate equivalent model: Voltage gain \\(A_{v}\\), current gain \\(A_{i}\\), input impedance \\(Z_{i}'\\) and \\(Z_{i}\\).",
+    "body": "**Missing Network Diagram Note:** The transistor network diagram (values of $R_1, R_2, R_C, R_E, \\beta, h_{ie}$) is missing from the digitized dataset. No numerical gain/impedance values are fabricated.\n**Approximate $h$-parameter formulas (CE):** $A_i \\approx h_{fe} = \\beta$, $Z_i \\approx h_{ie} = \\beta r_e$, $Z_i' = R_B \\parallel Z_i$, $A_v \\approx -\\dfrac{R_C \\parallel R_L}{r_e}$.",
+    "citation": {
+      "label": "Wikipedia — Bipolar junction transistor",
+      "url": "https://en.wikipedia.org/wiki/Bipolar_junction_transistor"
+    }
+  },
+  "sem1_electronics_2020_57_q4_s2": {
+    "text": "Calculate the value of \\(R_{1}\\) in the biasing circuit so that the Q-point is fixed at \\(I_{C}=8~mA\\) and \\(V_{CE}=3V\\) with \\(V_{CC} = -9V\\), 250\\(\\Omega\\) collector resistor, 500\\(\\Omega\\) emitter resistor, \\(\\beta=80\\).",
+    "body": "**Missing Biasing Circuit Note:** The exact topology (location of $R_1$ in the voltage-divider network) is missing from the digitized dataset, so a single unique $R_1$ value cannot be computed without assuming $R_2$.\n**Standard Design Equations ($I_C = 8\\text{ mA}$, $V_{CE} = 3\\text{ V}$, $R_C = 250\\,\\Omega$, $R_E = 500\\,\\Omega$, $\\beta = 80$):**\n- $I_B = I_C / \\beta = 0.1\\text{ mA}$, $I_E = 8.1\\text{ mA}$.\n- Voltage drops: $V_C = I_C R_C = 2\\text{ V}$, $V_E = I_E R_E = 4.05\\text{ V}$ (note: $|V_{CC}| = 9\\text{ V}$ matches $2 + 3 + 4.05 = 9.05\\text{ V}$!).\n- Choose $R_2$ (rule of thumb $I_2 \\approx 10 I_B = 1\\text{ mA}$), then $R_1 = \\frac{|V_{CC}| - V_B}{I_1}$ where $V_B = V_E + 0.7$.",
+    "citation": {
+      "label": "Wikipedia — Bipolar junction transistor",
+      "url": "https://en.wikipedia.org/wiki/Bipolar_junction_transistor"
+    }
+  },
+  "sem1_electronics_2020_57_q5_s1": {
+    "text": "Given a depletion-type MOSFET. In the positive \\(v_{GS}\\) region, does the drain current increase at a significantly higher rate than for negative value? Does the \\(I_{D}\\) curve become more and more vertical with increasing positive values of \\(V_{GS}\\)?",
+    "body": "**Yes.** In a **depletion-type MOSFET**, the device operates in **both depletion mode ($V_{GS} < 0$) and enhancement mode ($V_{GS} > 0$)**. Because drain current obeys $I_D = I_{DSS}\\left(1 - \\dfrac{V_{GS}}{V_P}\\right)^2$, the slope ($g_m = \\frac{dI_D}{dV_{GS}}$) grows linearly with $(V_{GS} - V_P)$. Thus for **positive $V_{GS}$**, $I_D$ increases **much more rapidly** than for negative $V_{GS}$, and the transfer curve bends steeper (more vertical) as $V_{GS}$ becomes more positive.",
+    "citation": {
+      "label": "Wikipedia — MOSFET",
+      "url": "https://en.wikipedia.org/wiki/MOSFET"
+    }
+  },
+  "sem1_electronics_2020_57_q5_s2": {
+    "text": "Draw V-I characteristic curves of JFET and mark various regions. Explain how FET is voltage-controlled device.",
+    "body": "**JFET V–I Characteristics ($I_D$ vs. $V_{DS}$):**\n1. **Ohmic (Linear/Triode) Region ($V_{DS} < V_{GS} - V_P$):** $I_D$ rises almost linearly; behaves as a voltage-controlled resistor.\n2. **Saturation / Pinch-Off Region ($V_{DS} \\ge V_{GS} - V_P$):** $I_D$ stays nearly constant, controlled strictly by $V_{GS}$ (used for amplification).\n3. **Breakdown Region:** High $V_{DS}$ causes avalanche breakdown and sharp surge in $I_D$.\n4. **Cut-off ($V_{GS} \\le V_P$):** Channel fully pinched off; $I_D \\approx 0$.",
+    "citation": {
+      "label": "Wikipedia — MOSFET",
+      "url": "https://en.wikipedia.org/wiki/MOSFET"
+    }
+  },
+  "sem1_electronics_2020_57_q6_s1": {
+    "text": "Explain the working of single-stage common emitter amplifier with the help of circuit diagram. Draw and explain the DC load-line analysis of this amplifier.",
+    "body": "**Single-Stage CE Amplifier & DC Load Line:** Voltage-divider biasing fixes Q-point $(I_{CQ}, V_{CEQ})$ on the DC load line $V_{CE} = V_{CC} - I_C(R_C + R_E)$ (intercepts $(V_{CC}, 0)$ and $(0, V_{CC}/(R_C+R_E))$). Placing Q near the center allows maximum symmetrical undistorted AC voltage swing with $180^\\circ$ phase inversion.",
+    "citation": {
+      "label": "Wikipedia — Common emitter",
+      "url": "https://en.wikipedia.org/wiki/Common_emitter"
+    }
+  },
+  "sem1_electronics_2020_57_q6_s2": {
+    "text": "A single-stage amplifier has voltage gain of 10 and bandwidth of 1 MHz. Three such stages are cascaded and negative feedback of 10% is applied to the cascade stage. Find out the overall voltage gain and bandwidth of cascade stage with feedback.",
+    "body": "**Given:** 3 identical cascaded stages, $A_1 = 10$, $BW_1 = 1\\text{ MHz}$, $\\beta = 0.10$ (10% negative feedback).\n- Open-loop cascade gain: $A_{OL} = 10^3 = \\mathbf{1000}$.\n- Open-loop cascade bandwidth: $BW_{OL} = BW_1\\sqrt{2^{1/3} - 1} = 1 \\times 0.5098 = \\mathbf{0.5098\\text{ MHz}}$.\n- Desensitivity factor: $1 + \\beta A_{OL} = 1 + 0.1(1000) = 101$.\n- **Closed-loop gain:** $A_{fb} = \\dfrac{1000}{101} = \\mathbf{9.90}$.\n- **Closed-loop bandwidth:** $BW_{fb} = 0.5098 \\times 101 = \\mathbf{51.49\\text{ MHz}}$.",
+    "citation": {
+      "label": "Wikipedia — Negative feedback amplifier",
+      "url": "https://en.wikipedia.org/wiki/Negative_feedback_amplifier"
+    }
+  },
+  "sem1_electronics_2020_57_q7_s1": {
+    "text": "Explain the operation of Colpitts oscillator with the help of circuit diagram.",
+    "body": "**Colpitts Oscillator:** High-frequency LC sinusoidal oscillator using a **capacitive voltage divider ($C_1, C_2$)** in parallel with inductor $L$ as the resonant feedback tank.\n- **Frequency:** $f_0 = \\dfrac{1}{2\\pi\\sqrt{L C_{\\text{eq}}}}$, where $C_{\\text{eq}} = \\dfrac{C_1 C_2}{C_1 + C_2}$.\n- **Sustained oscillation condition:** Loop gain $|A_v| \\ge \\dfrac{C_1}{C_2}$ (for total $360^\\circ$ phase shift).",
+    "citation": {
+      "label": "Wikipedia — Electronic oscillator",
+      "url": "https://en.wikipedia.org/wiki/Electronic_oscillator"
+    }
+  },
+  "sem1_electronics_2020_57_q7_s2": {
+    "text": "Draw the block diagram and explain the operation of sweep frequency generator.",
+    "body": "**Sweep Frequency Generator:** Produces a sinusoidal output whose frequency varies linearly (sweeps) across a preset band.\n**Block Diagram:** `[Ramp / Sawtooth Generator] → [Voltage-Controlled Oscillator (VCO)] → [Leveling/Buffer Amp] → [Output]`, with the same ramp sent to the horizontal (`X`) deflection of an oscilloscope to plot frequency response directly.",
+    "citation": {
+      "label": "Wikipedia — Electronic oscillator",
+      "url": "https://en.wikipedia.org/wiki/Electronic_oscillator"
+    }
+  },
+  "sem1_electronics_2020_57_q8_s1": {
+    "text": "Discuss with the help of circuit diagram, the purpose of providing negative feedback and positive feedback.",
+    "body": "- **Negative Feedback ($180^\\circ$ out of phase):** Reduces gain ($A_f = A/(1+\\beta A)$) in exchange for **gain stability**, **wider bandwidth**, **lower distortion/noise**, and controlled impedances. Used in amplifiers.\n- **Positive Feedback (in phase):** Reinforces input ($A_f = A/(1-\\beta A)$), causing gain to blow up at $\\beta A = 1$ (Barkhausen criterion). Used in **oscillators**, **Schmitt triggers**, and **latches**.",
+    "citation": {
+      "label": "Wikipedia — Negative feedback amplifier",
+      "url": "https://en.wikipedia.org/wiki/Negative_feedback_amplifier"
+    }
+  },
+  "sem1_electronics_2020_57_q8_s2": {
+    "text": "Draw the circuit diagram of voltage-shunt feedback amplifier and derive the expression of closed-loop voltage gain using op-amp.",
+    "body": "**Voltage-Shunt Feedback Op-Amp (Inverting Amplifier):** Input $v_i$ enters inverting terminal (`-`) through $R_1$; feedback resistor $R_f$ connects output back to `-`; `+` is grounded ($v_+ = 0$).\n- By virtual ground ($v_- = 0$) and KCL: $\\dfrac{v_i}{R_1} + \\dfrac{v_o}{R_f} = 0 \\implies \\mathbf{A_{vf} = \\dfrac{v_o}{v_i} = -\\dfrac{R_f}{R_1}}$.",
+    "citation": {
+      "label": "Wikipedia — Operational amplifier",
+      "url": "https://en.wikipedia.org/wiki/Operational_amplifier"
+    }
+  },
+  "sem1_electronics_2020_57_q9_s1": {
+    "text": "Explain the operation performed by the circuit with AC \\(v_{in}\\), Resistor \\(R_1\\), Capacitor \\(C_F\\) in feedback, Load \\(R_L\\) and derive the expression of output voltage \\(v_{0}\\).",
+    "body": "**Op-Amp Integrator ($R_1$ at inverting input, $C_F$ in feedback):**\nBy virtual ground ($v_- = 0$), $i_{R1} = \\frac{v_{\\text{in}}}{R_1} = -C_F\\frac{dv_o}{dt}$. Integrating both sides:\n$$\\mathbf{v_o(t) = -\\frac{1}{R_1 C_F}\\int_0^t v_{\\text{in}}(\\tau)\\,d\\tau + v_o(0)}$$",
+    "citation": {
+      "label": "Wikipedia — Operational amplifier",
+      "url": "https://en.wikipedia.org/wiki/Operational_amplifier"
+    }
+  },
+  "sem1_electronics_2020_57_q9_s2": {
+    "text": "Op-amp can be used to add the DC voltage (addition operation). Draw the circuit and explain the operation of adder using op-amp in non-inverting mode.",
+    "body": "**Non-Inverting Op-Amp Adder (Averaging/Summing):** Inputs $V_1, V_2$ connect through equal resistors $R$ to the `+` terminal, giving $v_+ = \\dfrac{V_1 + V_2}{2}$. With non-inverting gain $1 + \\dfrac{R_f}{R_1}$:\n$$V_o = \\left(1 + \\frac{R_f}{R_1}\\right)\\frac{V_1 + V_2}{2}$$\nSetting $R_f = R_1$ gives exact direct sum **$V_o = V_1 + V_2$**.",
+    "citation": {
+      "label": "Wikipedia — Operational amplifier",
+      "url": "https://en.wikipedia.org/wiki/Operational_amplifier"
+    }
+  },
+  "sem1_electronics_2020_58_q1_s2": {
+    "text": "Draw the voltage transfer curve of op-amp.",
+    "body": "**Op-Amp Voltage Transfer Curve ($V_o$ vs. $V_d = V_+ - V_-$):** Steep linear region near $V_d = 0$ with slope $A_{OL}$ ($sim 10^5$), saturating flat at **$+V_{\\text{sat}}$** for $V_d > V_{\\text{sat}}/A_{OL}$ and **$-V_{\\text{sat}}$** for $V_d < -V_{\\text{sat}}/A_{OL}$.",
+    "citation": {
+      "label": "Wikipedia — Operational amplifier",
+      "url": "https://en.wikipedia.org/wiki/Operational_amplifier"
+    }
+  },
+  "sem1_electronics_2020_58_q1_s3": {
+    "text": "State the Barkhausen's criteria for electronic system to oscillate with feedback.",
+    "body": "**Barkhausen Criteria for Sustained Oscillation:**\n1. Loop gain magnitude equals unity: **$|A\\beta| = 1$**.\n2. Total phase shift around the closed feedback loop is **$0^\\circ$ or $360^\\circ$ (integer multiple of $2\\pi$)**.",
+    "citation": {
+      "label": "Wikipedia — Electronic oscillator",
+      "url": "https://en.wikipedia.org/wiki/Electronic_oscillator"
+    }
+  },
+  "sem1_electronics_2020_58_q1_s5": {
+    "text": "Why is the reception in the case of amplitude modulation usually noisy?",
+    "body": "Atmospheric lightning, electric motors, and switching transients inject **additive noise directly into the signal amplitude**. Because **Amplitude Modulation (AM)** encodes information in the carrier amplitude, AM envelope detectors respond directly to these noise spikes, making AM noisier than FM.",
+    "citation": {
+      "label": "Wikipedia — Digital electronics",
+      "url": "https://en.wikipedia.org/wiki/Digital_electronics"
+    }
+  },
+  "sem1_electronics_2020_58_q1_s6": {
+    "text": "What is cell splitting and how does it increase the capacity of cellular network?",
+    "body": "**Cell Splitting:** Subdividing a congested large cellular base-station cell into several smaller **microcells**, each with its own lower-power base station and reduced antenna height. Because the same frequency channels can be **reused more frequently** across the same geographic area, total network capacity increases dramatically.",
+    "citation": {
+      "label": "Wikipedia — Digital electronics",
+      "url": "https://en.wikipedia.org/wiki/Digital_electronics"
+    }
+  },
+  "sem1_electronics_2020_58_q1_s7": {
+    "text": "Justify that BJT is current controlled while FET is voltage-controlled device.",
+    "body": "- **BJT (current-controlled):** Output collector current is controlled by input **base current** ($I_C = \\beta I_B$).\n- **FET (voltage-controlled):** Gate draws negligible current (insulated/reverse-biased); output drain current is controlled purely by the **gate–source electric field/voltage $V_{GS}$**.",
+    "citation": {
+      "label": "Wikipedia — MOSFET",
+      "url": "https://en.wikipedia.org/wiki/MOSFET"
+    }
+  },
+  "sem1_electronics_2020_58_q1_s9": {
+    "text": "Why is Gray code also called as reflected code? Convert \\((396)_{10}\\) to Gray code.",
+    "body": "**Why Gray Code is Called Reflected Code:** Each $(n)$-bit Gray code is generated by writing the $(n-1)$-bit code forward (prefixed with `0`) followed by its **mirror-reflected** copy in reverse order (prefixed with `1`), ensuring adjacent codes differ by exactly **1 bit**.\n**Convert $(396)_{10}$ to Gray code:**\n- Binary: $(396)_{10} = (110001100)_2$.\n- Gray ($G = B \\oplus (B \\gg 1)$): `110001100 ⊕ 011000110` = **$\\mathbf{101001010}$**.",
+    "citation": {
+      "label": "Wikipedia — Digital electronics",
+      "url": "https://en.wikipedia.org/wiki/Digital_electronics"
+    }
+  },
+  "sem1_electronics_2020_58_q1_s10": {
+    "text": "For the logical circuit shown in the figure, derive the simplified Boolean expression for output Y.",
+    "body": "**Missing Logic Diagram Note:** The logic circuit diagram for `sem1_electronics_2020_58_q1_s10` is missing from the digitized paper. No Boolean expression is fabricated.",
+    "citation": {
+      "label": "Wikipedia — Karnaugh map",
+      "url": "https://en.wikipedia.org/wiki/Karnaugh_map"
+    }
+  },
+  "sem1_electronics_2020_58_q2_s1": {
+    "text": "Draw the waveform of output \\(V_{0}\\) and explain the operation of circuit with AC source \\(V_i\\), Resistor R, Parallel diode clippers with bias voltages \\(V_{R1}\\) and \\(V_{R2}\\).",
+    "body": "**Dual Parallel Biased Clipper:** Passes input $v_i$ undistorted while $-V_{R2} < v_i < +V_{R1}$. Clips positive peaks above $+V_{R1}$ and negative peaks below $-V_{R2}$ (plus diode forward drop $0.7\\text{ V}$ for practical silicon diodes).",
+    "citation": {
+      "label": "Wikipedia — Clipper (electronics)",
+      "url": "https://en.wikipedia.org/wiki/Clipper_(electronics)"
+    }
+  },
+  "sem1_electronics_2020_58_q2_s2": {
+    "text": "In the given circuit, calculate the load current \\(I_{L}\\) and Zener diode current \\(I_{Z}\\) with 20V source, 1k\\(\\Omega\\) resistor, 5V Zener diode, 1.2k\\(\\Omega\\) Load \\(R_L\\).",
+    "body": "**Given:** $V_s = 20\\text{ V}$, $R_s = 1\\text{ k}\\Omega$, $V_Z = 5\\text{ V}$, $R_L = 1.2\\text{ k}\\Omega$.\n- Series current: $I_s = \\dfrac{20 - 5}{1\\text{ k}\\Omega} = 15\\text{ mA}$.\n- **Load current:** $I_L = \\dfrac{5}{1.2\\text{ k}\\Omega} = \\mathbf{4.17\\text{ mA}}$.\n- **Zener current:** $I_Z = I_s - I_L = 15 - 4.167 = \\mathbf{10.83\\text{ mA}}$.",
+    "citation": {
+      "label": "Wikipedia — Zener diode",
+      "url": "https://en.wikipedia.org/wiki/Zener_diode"
+    }
+  },
+  "sem1_electronics_2020_58_q3_s1": {
+    "text": "Calculate the maximum DC voltage and DC current available from a half-wave rectifier. What is the PIV of the diode used in the rectifier?",
+    "body": "**Half-Wave Rectifier (peak AC input $V_m$, load $R_L$):**\n- Maximum DC output voltage: $V_{dc} = \\dfrac{V_m}{\\pi} \\approx 0.318 V_m$.\n- Maximum DC output current: $I_{dc} = \\dfrac{I_m}{\\pi} \\approx 0.318 I_m$ (where $I_m = V_m/R_L$).\n- **PIV of diode:** $\\mathbf{V_m}$.",
+    "citation": {
+      "label": "Wikipedia — Rectifier",
+      "url": "https://en.wikipedia.org/wiki/Rectifier"
+    }
+  },
+  "sem1_electronics_2020_58_q3_s2": {
+    "text": "Calculate the value of \\(R_{1}\\) in the biasing circuit, so that the Q-point is fixed at \\(I_{C}=8~mA\\) and \\(V_{CE}=3~V\\) with \\(-V_{CC} = -9V\\), 250\\(\\Omega\\) collector resistor, 500\\(\\Omega\\) emitter resistor, \\(\\beta=80\\).",
+    "body": "**Missing Biasing Circuit Note:** The exact topology (location of $R_1$ in the voltage-divider network) is missing from the digitized dataset, so a single unique $R_1$ value cannot be computed without assuming $R_2$.\n**Standard Design Equations ($I_C = 8\\text{ mA}$, $V_{CE} = 3\\text{ V}$, $R_C = 250\\,\\Omega$, $R_E = 500\\,\\Omega$, $\\beta = 80$):**\n- $I_B = I_C / \\beta = 0.1\\text{ mA}$, $I_E = 8.1\\text{ mA}$.\n- Voltage drops: $V_C = I_C R_C = 2\\text{ V}$, $V_E = I_E R_E = 4.05\\text{ V}$ (note: $|V_{CC}| = 9\\text{ V}$ matches $2 + 3 + 4.05 = 9.05\\text{ V}$!).\n- Choose $R_2$ (rule of thumb $I_2 \\approx 10 I_B = 1\\text{ mA}$), then $R_1 = \\frac{|V_{CC}| - V_B}{I_1}$ where $V_B = V_E + 0.7$.",
+    "citation": {
+      "label": "Wikipedia — Bipolar junction transistor",
+      "url": "https://en.wikipedia.org/wiki/Bipolar_junction_transistor"
+    }
+  },
+  "sem1_electronics_2020_58_q4_s1": {
+    "text": "Minimize the given Boolean function F using K map in SOP and implement using NAND gate: \\(F(A,B,C,D)=AB\\overline{C}D+\\overline{A}BCD+\\overline{A}\\overline{B}\\overline{C} \\) + \\( \\overline{A}\\overline{B}\\overline{D}+A\\overline{C}+A\\overline{B}C+\\overline{B}C\\)",
+    "body": "**Given:** $F(A,B,C,D) = AB\\overline{C}D + \\overline{A}BCD + \\overline{A}\\overline{B}\\overline{C} + \\overline{A}\\overline{B}\\overline{D} + A\\overline{C} + A\\overline{B}C + \\overline{B}C$.\n- **Minterms:** $\\sum m(0, 1, 2, 3, 7, 8, 9, 10, 11, 12, 13)$.\n- **K-map Prime Implicants (verified on all 16 rows):**\n  - Octet $(0,1,2,3,8,9,10,11) \\implies \\mathbf{\\overline{B}}$\n  - Quad $(8,9,12,13) \\implies \\mathbf{A\\overline{C}}$\n  - Pair $(3,7) \\implies \\mathbf{\\overline{A}CD}$\n- **Minimized SOP:** **$\\mathbf{F = \\overline{B} + A\\overline{C} + \\overline{A}CD}$**.\n- **NAND-only implementation:** Double-complement by De Morgan: $F = \\overline{B \\cdot \\overline{A\\overline{C}} \\cdot \\overline{\\overline{A}CD}}$ (using 3-input output NAND).",
+    "citation": {
+      "label": "Wikipedia — Karnaugh map",
+      "url": "https://en.wikipedia.org/wiki/Karnaugh_map"
+    }
+  },
+  "sem1_electronics_2020_58_q4_s2": {
+    "text": "The circuit given is the basic application of op-amp to perform the addition operation. Explain the operation of circuit and derive the expression of output voltage.",
+    "body": "**Op-Amp Inverting Summing Amplifier (Adder):** Input voltages $V_1, V_2, \\dots, V_n$ connect via resistors $R_1, R_2, \\dots, R_n$ to the inverting terminal (`-`); feedback resistor $R_f$ connects output to `-`; `+` is grounded.\nBy virtual ground ($v_- = 0$) and KCL:\n$$\\frac{V_1}{R_1} + \\frac{V_2}{R_2} + \\cdots + \\frac{V_n}{R_n} = -\\frac{V_o}{R_f} \\implies \\mathbf{V_o = -R_f\\left(\\frac{V_1}{R_1} + \\frac{V_2}{R_2} + \\cdots + \\frac{V_n}{R_n}\\right)}$$\nWhen all resistors are equal ($R_f = R_1 = \\dots = R_n$), $V_o = -(V_1 + V_2 + \\dots + V_n)$.",
+    "citation": {
+      "label": "Wikipedia — Operational amplifier",
+      "url": "https://en.wikipedia.org/wiki/Operational_amplifier"
+    }
+  },
+  "sem1_electronics_2020_58_q5_s1": {
+    "text": "Design the voltage follower using op-amp and explain the operation.",
+    "body": "**Voltage Follower (Unity-Gain Buffer):** Direct wire connects output directly to inverting input (`-`), and input signal $V_{\\text{in}}$ connects to non-inverting input (`+`).\n- Gain: $A_v = 1 + 0 = \\mathbf{1}$, so $V_{\\text{out}} = V_{\\text{in}}$.\n- **Purpose:** Provides very high input impedance and very low output impedance to **isolate/buffer** high-impedance sources from low-impedance loads without loading distortion.",
+    "citation": {
+      "label": "Wikipedia — Operational amplifier",
+      "url": "https://en.wikipedia.org/wiki/Operational_amplifier"
+    }
+  },
+  "sem1_electronics_2020_58_q5_s2": {
+    "text": "Draw the circuit diagram of voltage-shunt feedback amplifier and derive the expression of closed-loop voltage gain.",
+    "body": "**Voltage-Shunt Feedback Amplifier (Inverting Op-Amp):** Input $v_i$ enters `-` via $R_1$, feedback resistor $R_f$ bridges output to `-`, `+` is grounded. By virtual ground ($v_- = 0$), KCL gives $\\frac{v_i}{R_1} + \\frac{v_o}{R_f} = 0 \\implies \\mathbf{A_{vf} = -\\dfrac{R_f}{R_1}}$.",
+    "citation": {
+      "label": "Wikipedia — Operational amplifier",
+      "url": "https://en.wikipedia.org/wiki/Operational_amplifier"
+    }
+  },
+  "sem1_electronics_2020_58_q6_s1": {
+    "text": "Draw the block diagram of cellular network and briefly explain its operation.",
+    "body": "**Cellular Network Block Diagram:** `[Mobile Station (MS)] ↔ [Base Transceiver Station (BTS)] ↔ [Base Station Controller (BSC)] ↔ [Mobile Switching Center (MSC)] ↔ [PSTN / Core Data Network]`, backed by **HLR/VLR** databases for subscriber location and **handoff** between adjacent hexagonal cells.",
+    "citation": {
+      "label": "Wikipedia — Digital electronics",
+      "url": "https://en.wikipedia.org/wiki/Digital_electronics"
+    }
+  },
+  "sem1_electronics_2020_58_q6_s2": {
+    "text": "Draw the functional block diagram of AM transmitter and receiver.",
+    "body": "- **AM Transmitter:** `[Audio Mic] → [AF Amplifier] → [Modulator (mixes with RF Carrier Osc)] → [RF Power Amp] → [Antenna]`.\n- **Superheterodyne AM Receiver:** `[Antenna] → [RF Amp] → [Mixer + Local Osc] → [IF Amp (455 kHz)] → [Envelope Detector] → [AF Power Amp] → [Speaker]`.",
+    "citation": {
+      "label": "Wikipedia — Digital electronics",
+      "url": "https://en.wikipedia.org/wiki/Digital_electronics"
+    }
+  },
+  "sem1_electronics_2020_58_q7_s1": {
+    "text": "Design Schmitt trigger using IC 555 timer and explain its operation with the help of functional diagram.",
+    "body": "**IC 555 Schmitt Trigger:** Tie **Trigger (pin 2)** and **Threshold (pin 6)** together as the input $v_{\\text{in}}$, connect Control Voltage (pin 5) through $0.01\\,\\mu\\text{F}$ to ground, and take square-wave output at **pin 3**.\n- **Upper Threshold (UTP):** $\\frac{2}{3}V_{CC}$ (output flips **LOW** when $v_{\\text{in}}$ rises above $\\frac{2}{3}V_{CC}$).\n- **Lower Threshold (LTP):** $\\frac{1}{3}V_{CC}$ (output flips **HIGH** when $v_{\\text{in}}$ drops below $\\frac{1}{3}V_{CC}$).\n- **Hysteresis width:** $\\frac{1}{3}V_{CC}$ — provides strong noise immunity.",
+    "citation": {
+      "label": "Wikipedia — Schmitt trigger",
+      "url": "https://en.wikipedia.org/wiki/Schmitt_trigger"
+    }
+  },
+  "sem1_electronics_2020_58_q7_s2": {
+    "text": "If \\(R_{1}=R_{2}=R_{3}=450~k\\Omega\\) and \\(C_{1}=C_{2}=C_{3}=60pF\\), determine the frequency of oscillation in phase-shift oscillator. Draw the basic circuit of an R-C phase-shift oscillator and explain its operation.",
+    "body": "**Given:** $R_1 = R_2 = R_3 = 450\\text{ k}\\Omega$, $C_1 = C_2 = C_3 = 60\\text{ pF}$.\n$$f_0 = \\frac{1}{2\\pi R C \\sqrt{6}} = \\frac{1}{2\\pi (450\\times 10^3)(60\\times 10^{-12})\\sqrt{6}} = \\mathbf{2406.5\\text{ Hz} \\approx 2.41\\text{ kHz}}$$",
+    "citation": {
+      "label": "Wikipedia — Electronic oscillator",
+      "url": "https://en.wikipedia.org/wiki/Electronic_oscillator"
+    }
+  },
+  "sem1_electronics_2020_58_q8_s1": {
+    "text": "A new clocked X-Y flip-flop is defined with inputs X and Y in addition to the clock input. The flip-flop functions are as follows:<br/>If XY=00 the flip-flop changes state with each clock pulse.<br/>If XY=01 the flip-flop state Q becomes 1 with the next clock pulse.<br/>If XY=10, the flip-flop state Q becomes 0 with the next clock pulse.<br/>If XY=11, no change of state occurs with the clock pulse.<br/>Write the truth table and excitation table of X-Y flip-flop. Implement the X-Y flip-flop using a J-K flip-flop.",
+    "body": "**Clocked X–Y Flip-Flop Function Table:**\n| $X$ | $Y$ | Next State $Q^+$ | Required $J$ | Required $K$ |\n|---:|---:|---|---|---|\n| 0 | 0 | $\\overline{Q}$ (Toggle) | 1 | 1 |\n| 0 | 1 | $1$ (Set) | 1 | 0 |\n| 1 | 0 | $0$ (Reset) | 0 | 1 |\n| 1 | 1 | $Q$ (Hold) | 0 | 0 |\n\n**Implementation Using a J–K Flip-Flop:** Comparing directly with the J–K characteristic table gives **$\\mathbf{J = \\overline{X}}$** and **$\\mathbf{K = \\overline{Y}}$** (simply feed $X$ and $Y$ through NOT gates into $J$ and $K$!).",
+    "citation": {
+      "label": "Wikipedia — Flip-flop (electronics)",
+      "url": "https://en.wikipedia.org/wiki/Flip-flop_(electronics)"
+    }
+  },
+  "sem1_electronics_2020_58_q8_s2": {
+    "text": "What is the race around condition in J-K flip-flop? What are the methods to resolve the race around condition in J-K flip-flop? Explain each method with the help of example.",
+    "body": "**Race-Around Condition (J–K Flip-Flop):** Occurs in a level-triggered J–K FF when **$J = K = 1$** and the clock pulse width $t_p$ exceeds the propagation delay $t_{pd}$. The output toggles **repeatedly** within a single clock pulse, leaving the final state unpredictable.\n**Remedies:**\n1. **Edge-triggering** (respond only on rising or falling clock edge).\n2. **Master–Slave J–K Flip-Flop** (two cascaded FFs clocked on opposite phases).\n3. Keep clock pulse width $t_p < t_{pd}$ (impractical for fast circuits).",
+    "citation": {
+      "label": "Wikipedia — Flip-flop (electronics)",
+      "url": "https://en.wikipedia.org/wiki/Flip-flop_(electronics)"
+    }
+  },
+  "sem1_electronics_2020_58_q9_s1": {
+    "text": "What are the problems with normal encoder? How can these problems be solved by the priority decoder? Design 2 to 4 lines priority encoder.",
+    "body": "**Problems with Normal Encoder:** (1) Produces invalid output when **two or more inputs are HIGH simultaneously**; (2) Cannot distinguish between **all inputs LOW** and **input $D_0$ HIGH**.\n**Priority Encoder Solution:** Assigns priority order (highest index wins, e.g., $D_3 > D_2 > D_1 > D_0$) and adds a **Valid (`V`) output bit** (`V = 1` when any input is active). For a 4-to-2 priority encoder:\n- $A_1 = D_3 + D_2$\n- $A_0 = D_3 + \\overline{D_2}D_1$\n- $V = D_3 + D_2 + D_1 + D_0$",
+    "citation": {
+      "label": "Wikipedia — Digital electronics",
+      "url": "https://en.wikipedia.org/wiki/Digital_electronics"
+    }
+  },
+  "sem1_electronics_2020_58_q9_s2": {
+    "text": "Draw the block diagram of micro-controller and briefly explain each block.",
+    "body": "**Microcontroller Block Diagram:** Single-chip computer integrating:\n- **CPU (ALU + Control Unit + Registers):** Executes instructions and arithmetic/logic.\n- **ROM / Flash (Program Memory):** Non-volatile storage for firmware.\n- **RAM (Data Memory):** Volatile working memory for variables and stack.\n- **I/O Ports:** Interface with external sensors, LEDs, switches, motors.\n- **Timers / Counters & Serial Peripherals (UART/SPI/I²C):** Timing, PWM, and communication.\n- **Clock Oscillator & Interrupt Controller:** Synchronizes execution and handles urgent events.",
+    "citation": {
+      "label": "Wikipedia — Digital electronics",
+      "url": "https://en.wikipedia.org/wiki/Digital_electronics"
+    }
   }
 }
