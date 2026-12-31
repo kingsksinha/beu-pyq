@@ -11,13 +11,13 @@ Run `npm test` (or `node scripts/audit_answers.mjs`) to reproduce:
 | Examination papers | 508 | 508 | 0 |
 | Subjects | 125 | 125 | 0 |
 | Total subquestions | 12,738 | 12,738 | 0 |
-| Total `src/data/solutions.json` entries | **3,407** | 3,211 | +196 |
-| Referenced MCQ answers | **2,662** | 2,471 | +191 |
+| Total `src/data/solutions.json` entries | **3,511** | 3,407 | +104 |
+| Referenced MCQ answers | **2,758** | 2,662 | +96 |
 | Referenced written answers | **585** | 585 | 0 |
-| Referenced but ungraded MCQs | **160** | 155 | +5 |
+| Referenced but ungraded MCQs | **168** | 160 | +8 |
 | Unverified study notes | **0** | 0 | 0 |
 | Missing question statements | 110 | 110 | 0 |
-| Missing solutions | **9,221** | 9,417 | -196 |
+| Missing solutions | **9,117** | 9,221 | -104 |
 
 Note: Solutions are academically referenced study solutions, not official BEU answer keys.
 
@@ -180,7 +180,7 @@ Downloaded and visually read 7 original PDFs from `Beuconnect/beu-pyq-pdfs` (`10
 - Verified all numericals in Node (`+3000 kJ`, `0.45`, `650 K`, `0.505 kW`, `1.0 kJ/K`, `300 J/kg`, `-23°C`, `75%`, `100°C`).
 - All 57 Wikipedia citation URLs verified HTTP 200 before writing.
 
-### Batch 39–43 (current) — 196 MOM, PE, Power Systems-1, Electrical Machines-2 & Power Systems-2 MCQs (**Crossed 3,400+ Total Solutions!**)
+### Batch 39–43 (`2c9b763`) — 196 MOM, PE, Power Systems-1, Electrical Machines-2 & Power Systems-2 MCQs (**Crossed 3,400+ Total Solutions!**)
 - **Mechanics of Materials (`mom`)**: Completed all **40/40** remaining MCQs (**38 graded**, **2 ungraded**: `2022_20_q1_s5` thick-cylinder two true options, `2022_20_q1_s10` missing beam figure).
 - **Power Electronics (`pe`)**: Completed all **40/40** remaining MCQs (**all 40 graded**).
 - **Power Systems-1 (`power1`)**: Completed all **40/40** remaining MCQs (**39 graded**, **1 ungraded**: `2014_39_q1_s5` dimensionally incorrect `D^2` option vs `D^2/r'`).
@@ -188,6 +188,13 @@ Downloaded and visually read 7 original PDFs from `Beuconnect/beu-pyq-pdfs` (`10
 - **Power Systems-2 (`power2`)**: Completed all **38/38** remaining MCQs (**37 graded**, **1 ungraded**: `2024_103601_q1_s1` ambiguous isolated vs synchronized inertia frequency drop).
 - Verified all numericals in Node (`19.0%`, `30°`, `0.866`, `0.955`, `600 rpm`, `0.002 pu`, `0.000000`, `8 MJ/MVA`, `37.5 MW`, `1+j2 A`).
 - All Wikipedia citation URLs verified HTTP 200 before writing.
+
+### Batch 44–46 (current) — 104 MTE, Signals & Systems & ECA MCQs (**Crossed 3,500+ Total Solutions!**)
+- **Materials Testing & Engineering (`mte`)**: Completed all **38/38** remaining MCQs (**36 graded**, **2 ungraded**: `2022_79_q1_s6` compacting factor `0.88` boundary, `2024_77_q1_s5` aluminium soldering ambiguity).
+- **Signals & Systems (`signals`)**: Completed all **31/31** remaining MCQs (**27 graded**, **4 ungraded**: `2023_51_q1_s4` missing `π/2`, `2023_51_q1_s6` spurious `t` in denominator, `2024_50_q1_s3` missing `2.0 s`, `2024_50_q1_s4` causal and time-invariant both true).
+- **Electrical Circuit Analysis (`eca`)**: Completed all **35/35** remaining MCQs (**33 graded**, **2 ungraded**: `2020_15_q1_s1` & `s6` missing figures).
+- Verified all numericals in Node (`G = 48 kN/mm²`, `|Z| = 20 Ω`, `R = 14.14 Ω`, `C = 225.2 μF`, `k = 0.4`, `I = 80 A`).
+- All 66 Wikipedia citation URLs verified HTTP 200 before writing.
 
 ## Unresolved Diagram & Stem Issues
 - **Missing `100212` (BEE 2026) diagrams**: `Q2(a)` partial (supply voltage missing), `Q4(a)` missing, `Q5(b)` missing, `Q7(b)` missing. No alternate source found online; no values fabricated.
