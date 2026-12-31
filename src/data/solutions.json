@@ -43868,5 +43868,2942 @@
       "url": "https://en.wikipedia.org/wiki/Bitumen"
     },
     "index": 0
+  },
+  "sem4_mom_2020_22_q1_s1": {
+    "text": "The property of a body to return to its original shape after removal of the force is known as",
+    "options": [
+      "plasticity",
+      "elasticity",
+      "ductility",
+      "malleability"
+    ],
+    "body": "Elasticity is the property of a body by which it regains its original shape and size once the deforming load is removed.",
+    "citation": {
+      "label": "Wikipedia — Elasticity",
+      "url": "https://en.wikipedia.org/wiki/Elasticity_(physics)"
+    },
+    "index": 1
+  },
+  "sem4_mom_2020_22_q1_s2": {
+    "text": "The materials which have the same elastic properties in all directions are known as",
+    "options": [
+      "isotropic",
+      "brittle",
+      "homogeneous",
+      "hard"
+    ],
+    "body": "Isotropic materials possess identical elastic properties in all directions at a point.",
+    "citation": {
+      "label": "Wikipedia — Isotropy",
+      "url": "https://en.wikipedia.org/wiki/Isotropy"
+    },
+    "index": 0
+  },
+  "sem4_mom_2020_22_q1_s3": {
+    "text": "Which point on the stress-strain curve occurs after yield plateau?",
+    "options": [
+      "Lower yield point",
+      "Upper yield point",
+      "Ultimate point",
+      "Breaking point"
+    ],
+    "body": "After the yield plateau, strain hardening occurs and stress rises until it reaches the ultimate tensile strength (ultimate point).",
+    "citation": {
+      "label": "Wikipedia — Stress–strain curve",
+      "url": "https://en.wikipedia.org/wiki/Stress%E2%80%93strain_curve"
+    },
+    "index": 2
+  },
+  "sem4_mom_2020_22_q1_s4": {
+    "text": "Elastic limit is the point",
+    "options": [
+      "up to which stress is proportional to strain",
+      "at which elongation takes place without application of additional load",
+      "up to which if the load is removed, original volume and shapes are regained",
+      "None of the above"
+    ],
+    "body": "The elastic limit is the maximum stress up to which a material completely recovers its original shape and dimensions upon unloading.",
+    "citation": {
+      "label": "Wikipedia — Elasticity",
+      "url": "https://en.wikipedia.org/wiki/Elasticity_(physics)"
+    },
+    "index": 2
+  },
+  "sem4_mom_2020_22_q1_s5": {
+    "text": "What is the bending moment at end supports of a simply supported beam?",
+    "options": [
+      "Maximum",
+      "Minimum",
+      "Zero",
+      "Uniform"
+    ],
+    "body": "Pinned and roller end supports of a simply supported beam cannot resist moments, so the bending moment at both ends is zero.",
+    "citation": {
+      "label": "Wikipedia — Bending moment",
+      "url": "https://en.wikipedia.org/wiki/Bending_moment"
+    },
+    "index": 2
+  },
+  "sem4_mom_2020_22_q1_s6": {
+    "text": "Torsional sectional modulus is also known as",
+    "options": [
+      "polar modulus",
+      "sectional modulus",
+      "torsion modulus",
+      "torsional rigidity"
+    ],
+    "body": "Torsional section modulus (\\(J/R\\)) is also called the polar modulus.",
+    "citation": {
+      "label": "Wikipedia — Polar moment of inertia",
+      "url": "https://en.wikipedia.org/wiki/Polar_moment_of_inertia"
+    },
+    "index": 0
+  },
+  "sem4_mom_2020_22_q1_s7": {
+    "text": "Which property is undesirable for shaft materials?",
+    "options": [
+      "High shear and tensile strength",
+      "Good machinability",
+      "High fatigue strength",
+      "Good castability"
+    ],
+    "body": "Shafts require high shear/tensile strength, good fatigue strength, and good machinability; castability is undesirable/irrelevant because transmission shafts are typically forged or rolled rather than cast.",
+    "citation": {
+      "label": "Wikipedia — Drive shaft",
+      "url": "https://en.wikipedia.org/wiki/Drive_shaft"
+    },
+    "index": 3
+  },
+  "sem4_mom_2020_22_q1_s8": {
+    "text": "The bending stress is",
+    "options": [
+      "directly proportional to the distance of layer from the neutral layer",
+      "inversely proportional to the distance of layer from the neutral layer",
+      "directly proportional to the moment of area",
+      "not dependent on the distance of layer from the neutral layer"
+    ],
+    "body": "From the flexure formula \\(\\sigma = My/I\\), bending stress varies linearly (directly proportional) with distance \\(y\\) from the neutral axis.",
+    "citation": {
+      "label": "Wikipedia — Bending",
+      "url": "https://en.wikipedia.org/wiki/Bending"
+    },
+    "index": 0
+  },
+  "sem4_mom_2020_22_q1_s9": {
+    "text": "Which stress comes when there is an eccentric load applied?",
+    "options": [
+      "Shear stress",
+      "Bending stress",
+      "Tensile stress",
+      "Thermal stress"
+    ],
+    "body": "An eccentric axial load introduces a bending moment \\(M = P\\cdot e\\) in addition to direct axial stress, inducing bending stress.",
+    "citation": {
+      "label": "Wikipedia — Bending",
+      "url": "https://en.wikipedia.org/wiki/Bending"
+    },
+    "index": 1
+  },
+  "sem4_mom_2020_22_q1_s10": {
+    "text": "Maximum slope in a cantilever beam of length L with a moment M at the free end will be",
+    "options": [
+      "\\( 3ML/EI \\)",
+      "\\( 2ML/EI \\)",
+      "\\( ML/EI \\)",
+      "None of the above"
+    ],
+    "body": "For a cantilever of length \\(L\\) with an end couple \\(M\\), maximum slope at the free end is \\(\\theta = \\frac{ML}{EI}\\).",
+    "citation": {
+      "label": "Wikipedia — Euler–Bernoulli beam theory",
+      "url": "https://en.wikipedia.org/wiki/Euler%E2%80%93Bernoulli_beam_theory"
+    },
+    "index": 2
+  },
+  "sem4_mom_2021_21_q1_s1": {
+    "text": "The energy absorbed in a body, when it is strained within the elastic limits, is known as",
+    "options": [
+      "strain energy",
+      "resilience",
+      "proof resilience",
+      "modulus of resilience"
+    ],
+    "body": "Resilience is the energy absorbed (stored) by a body when strained within its elastic limit (also called elastic strain energy).",
+    "citation": {
+      "label": "Wikipedia — Resilience (materials science)",
+      "url": "https://en.wikipedia.org/wiki/Resilience_(materials_science)"
+    },
+    "index": 1
+  },
+  "sem4_mom_2021_21_q1_s2": {
+    "text": "The slenderness ratio is (L-length of column and k-least radius of gyration of cross-section about its axis)",
+    "options": [
+      "\\( L/k \\)",
+      "\\( k/L \\)",
+      "\\( kL \\)",
+      "\\( L-k \\)"
+    ],
+    "body": "Slenderness ratio is defined as \\(\\lambda = L/k\\), where \\(k\\) is the least radius of gyration of the cross-section.",
+    "citation": {
+      "label": "Wikipedia — Slenderness ratio",
+      "url": "https://en.wikipedia.org/wiki/Slenderness_ratio"
+    },
+    "index": 0
+  },
+  "sem4_mom_2021_21_q1_s3": {
+    "text": "Graphical representation of which one of the following theories is an ellipse?",
+    "options": [
+      "Maximum principal strain theory",
+      "Distortion energy theory",
+      "Maximum shear stress theory",
+      "None of the above"
+    ],
+    "body": "In 2D principal stress space (\\(\\sigma_1\\text{–}\\sigma_2\\)), the distortion energy (von Mises) yield locus is an ellipse.",
+    "citation": {
+      "label": "Wikipedia — Von Mises yield criterion",
+      "url": "https://en.wikipedia.org/wiki/Von_Mises_yield_criterion"
+    },
+    "index": 1
+  },
+  "sem4_mom_2021_21_q1_s4": {
+    "text": "A sudden increase or decrease in shear force diagram between any two points indicates that there is",
+    "options": [
+      "no loading between the two points",
+      "point loads between the two points",
+      "uniformly distributed load between the two points",
+      "None of the above"
+    ],
+    "body": "A sudden jump in the shear force diagram indicates the presence of a concentrated point load.",
+    "citation": {
+      "label": "Wikipedia — Shear and moment diagram",
+      "url": "https://en.wikipedia.org/wiki/Shear_and_moment_diagram"
+    },
+    "index": 1
+  },
+  "sem4_mom_2021_21_q1_s5": {
+    "text": "The angle of twist can be written as",
+    "options": [
+      "\\( TL/J \\)",
+      "\\( GJ/TL \\)",
+      "\\( TL/GJ \\)",
+      "\\( T/J \\)"
+    ],
+    "body": "Angle of twist of a circular shaft under torque \\(T\\) is \\(\\theta = \\frac{TL}{GJ}\\).",
+    "citation": {
+      "label": "Wikipedia — Torsion (mechanics)",
+      "url": "https://en.wikipedia.org/wiki/Torsion_(mechanics)"
+    },
+    "index": 2
+  },
+  "sem4_mom_2021_21_q1_s6": {
+    "text": "The shear stress varies from centre to the surface of the shaft with",
+    "options": [
+      "parabolically",
+      "linearly",
+      "quadratically",
+      "None of the above"
+    ],
+    "body": "Under torsion, shear stress varies linearly from zero at the centre to maximum at the outer surface.",
+    "citation": {
+      "label": "Wikipedia — Torsion (mechanics)",
+      "url": "https://en.wikipedia.org/wiki/Torsion_(mechanics)"
+    },
+    "index": 1
+  },
+  "sem4_mom_2021_21_q1_s7": {
+    "text": "The difference between number of unknown reaction components and the number of available equilibrium equations is",
+    "options": [
+      "degree of displacement",
+      "degree of determinacy",
+      "degree of indeterminacy",
+      "degree of freedom"
+    ],
+    "body": "The excess of unknown reaction components over available static equilibrium equations is the degree of static indeterminacy.",
+    "citation": {
+      "label": "Wikipedia — Statically indeterminate",
+      "url": "https://en.wikipedia.org/wiki/Statically_indeterminate"
+    },
+    "index": 2
+  },
+  "sem4_mom_2021_21_q1_s8": {
+    "text": "Flexural rigidity is defined as",
+    "options": [
+      "EI",
+      "GJ",
+      "KI",
+      "EA"
+    ],
+    "body": "Flexural rigidity of a beam is the product \\(EI\\) (Young's modulus times second moment of area).",
+    "citation": {
+      "label": "Wikipedia — Flexural rigidity",
+      "url": "https://en.wikipedia.org/wiki/Flexural_rigidity"
+    },
+    "index": 0
+  },
+  "sem4_mom_2021_21_q1_s9": {
+    "text": "Principal stresses at a point are 120, -40 and 20 MPa. What is the maximum shear stress at the point?",
+    "options": [
+      "50 MPa",
+      "70 MPa",
+      "80 MPa",
+      "None of the above"
+    ],
+    "body": "Absolute maximum shear stress in 3D is \\(\\tau_{\\max} = \\frac{\\sigma_{\\max} - \\sigma_{\\min}}{2} = \\frac{120 - (-40)}{2} = 80\\text{ MPa}\\).",
+    "citation": {
+      "label": "Wikipedia — Mohr's circle",
+      "url": "https://en.wikipedia.org/wiki/Mohr%27s_circle"
+    },
+    "index": 2
+  },
+  "sem4_mom_2021_21_q1_s10": {
+    "text": "In simply supported beam, deflection is maximum at",
+    "options": [
+      "mid-span",
+      "supports",
+      "point of loading",
+      "throughout"
+    ],
+    "body": "For standard symmetric loading on a simply supported beam, maximum deflection occurs at mid-span.",
+    "citation": {
+      "label": "Wikipedia — Euler–Bernoulli beam theory",
+      "url": "https://en.wikipedia.org/wiki/Euler%E2%80%93Bernoulli_beam_theory"
+    },
+    "index": 0
+  },
+  "sem4_mom_2022_20_q1_s1": {
+    "text": "The property of a body to return to its original shape after removal of force is known as",
+    "options": [
+      "Plasticity",
+      "Elasticity",
+      "Ductility",
+      "Malleability"
+    ],
+    "body": "Elasticity is the property of returning to original shape after removal of load.",
+    "citation": {
+      "label": "Wikipedia — Elasticity",
+      "url": "https://en.wikipedia.org/wiki/Elasticity_(physics)"
+    },
+    "index": 1
+  },
+  "sem4_mom_2022_20_q1_s2": {
+    "text": "Maximum stress theory is applicable to",
+    "options": [
+      "Brittle material",
+      "Ductile material",
+      "Brittle and ductile material",
+      "Structural material"
+    ],
+    "body": "Rankine's maximum principal stress theory is most suitable for brittle materials (which fail sharply in tension without significant yielding).",
+    "citation": {
+      "label": "Wikipedia — Von Mises yield criterion",
+      "url": "https://en.wikipedia.org/wiki/Von_Mises_yield_criterion"
+    },
+    "index": 0
+  },
+  "sem4_mom_2022_20_q1_s3": {
+    "text": "Strain is a example of",
+    "options": [
+      "0 order tensor",
+      "1st order tensor",
+      "2nd order tensor",
+      "Vector"
+    ],
+    "body": "Infinitesimal strain has 9 components transforming with two coordinate indices, making it a second-order tensor.",
+    "citation": {
+      "label": "Wikipedia — Strain (mechanics)",
+      "url": "https://en.wikipedia.org/wiki/Strain_(mechanics)"
+    },
+    "index": 2
+  },
+  "sem4_mom_2022_20_q1_s4": {
+    "text": "A hollow prismatic beam of circular section is subjected to a torsional moment, the maximum shear stress occurs at",
+    "options": [
+      "The inner wall of the cross section",
+      "Middle of the thickness",
+      "The outer surface of the shaft",
+      "Somewhere in hollow portion"
+    ],
+    "body": "Since \\(\\tau = Tr/J\\), maximum torsional shear stress in a hollow circular shaft occurs at the outer surface.",
+    "citation": {
+      "label": "Wikipedia — Torsion (mechanics)",
+      "url": "https://en.wikipedia.org/wiki/Torsion_(mechanics)"
+    },
+    "index": 2
+  },
+  "sem4_mom_2022_20_q1_s5": {
+    "text": "Consider the following statements for a thick walled cylinder, subjected to an internal pressure, which of the following is correct.",
+    "options": [
+      "Hoop stress is maximum at the inside radius",
+      "Hoop stress is zero at the outside radius.",
+      "Shear stress is maximum at the inside radius",
+      "Radial stress is uniform throughout the thickness of the wall"
+    ],
+    "body": "Ungraded because two statements are correct for a thick-walled cylinder under internal pressure: both hoop stress (option a) and in-plane shear stress (option c) reach their maximum values at the inner radius.",
+    "citation": {
+      "label": "Wikipedia — Cylinder stress",
+      "url": "https://en.wikipedia.org/wiki/Cylinder_stress"
+    }
+  },
+  "sem4_mom_2022_20_q1_s6": {
+    "text": "A composite member was formed at \\( 20^{\\circ}C \\) and was made of two materials A and B. If the coefficient of thermal expansion of A is more than that of B and composite member is heated to \\( 140^{\\circ}C \\) then",
+    "options": [
+      "A will be in tension and B in compression",
+      "Both A and B will be in compression",
+      "A will be in compression and B will be in tension",
+      "Both A and B will be in tension"
+    ],
+    "body": "Because \\(\\alpha_A > \\alpha_B\\), heating makes A try to expand more than B; B restrains A (putting A in compression) while A pulls B (putting B in tension).",
+    "citation": {
+      "label": "Wikipedia — Thermal stress",
+      "url": "https://en.wikipedia.org/wiki/Thermal_stress"
+    },
+    "index": 2
+  },
+  "sem4_mom_2022_20_q1_s7": {
+    "text": "The shear force and bending moment are zero at the free end of a cantilever, if it carries a",
+    "options": [
+      "Point load at the free end",
+      "Uniformly distributed load over the whole length",
+      "Point load in the middle of its length",
+      "None of the above"
+    ],
+    "body": "Under a UDL over the full span, both shear force and bending moment vanish at the free end of a cantilever.",
+    "citation": {
+      "label": "Wikipedia — Shear and moment diagram",
+      "url": "https://en.wikipedia.org/wiki/Shear_and_moment_diagram"
+    },
+    "index": 1
+  },
+  "sem4_mom_2022_20_q1_s8": {
+    "text": "Graphical representation of which one of the following theories is an ellipse?",
+    "options": [
+      "Maximum principal stress theory",
+      "Distortion energy theory",
+      "Maximum shear stress theory",
+      "Maximum principal strain theory"
+    ],
+    "body": "The distortion energy (von Mises) yield surface plots as an ellipse in the 2D principal stress plane.",
+    "citation": {
+      "label": "Wikipedia — Von Mises yield criterion",
+      "url": "https://en.wikipedia.org/wiki/Von_Mises_yield_criterion"
+    },
+    "index": 1
+  },
+  "sem4_mom_2022_20_q1_s9": {
+    "text": "If the Euler load of a steel column is 1000 KN and crushing load is 1500 KN, the Rankine load is equal to",
+    "options": [
+      "2500 KN",
+      "1500 KN",
+      "1000 KN",
+      "600 KN"
+    ],
+    "body": "By Rankine's formula, \\(\\frac{1}{P_R} = \\frac{1}{P_E} + \\frac{1}{P_C} = \\frac{1}{1000} + \\frac{1}{1500} = \\frac{5}{3000} \\implies P_R = 600\\text{ kN}\\).",
+    "citation": {
+      "label": "Wikipedia — Buckling",
+      "url": "https://en.wikipedia.org/wiki/Buckling"
+    },
+    "index": 3
+  },
+  "sem4_mom_2022_20_q1_s10": {
+    "text": "The degree of indeterminacy of the beam given below is",
+    "options": [
+      "0",
+      "1",
+      "2",
+      "3"
+    ],
+    "body": "Ungraded because the referenced beam figure showing the supports is missing.",
+    "citation": {
+      "label": "Wikipedia — Statically indeterminate",
+      "url": "https://en.wikipedia.org/wiki/Statically_indeterminate"
+    }
+  },
+  "sem4_mom_2023_19_q1_s1": {
+    "text": "When shear force at a point is zero, then bending moment at that point will be",
+    "options": [
+      "zero",
+      "Maximum",
+      "Minimum",
+      "infinity"
+    ],
+    "body": "Since \\(dM/dx = V\\), where shear force is zero and changes sign, the bending moment attains a local maximum (or minimum).",
+    "citation": {
+      "label": "Wikipedia — Bending moment",
+      "url": "https://en.wikipedia.org/wiki/Bending_moment"
+    },
+    "index": 1
+  },
+  "sem4_mom_2023_19_q1_s2": {
+    "text": "The maximum slope of a cantilever carrying a point load at its free end is at the",
+    "options": [
+      "Free end",
+      "Fixed end",
+      "Centre of span",
+      "Half-length distance from free end"
+    ],
+    "body": "For a cantilever with a point load at the free end, the slope increases monotonically from zero at the fixed end to its maximum \\(WL^2/(2EI)\\) at the free end.",
+    "citation": {
+      "label": "Wikipedia — Euler–Bernoulli beam theory",
+      "url": "https://en.wikipedia.org/wiki/Euler%E2%80%93Bernoulli_beam_theory"
+    },
+    "index": 0
+  },
+  "sem4_mom_2023_19_q1_s3": {
+    "text": "The total area under the stress-strain curve of a mild steel specimen tested to failure under tension is a measure of its:",
+    "options": [
+      "Breaking strength",
+      "Toughness",
+      "Hardness",
+      "Stiffness"
+    ],
+    "body": "The total area under the engineering stress–strain curve up to fracture measures the material's toughness (total energy absorbed per unit volume before failure).",
+    "citation": {
+      "label": "Wikipedia — Toughness",
+      "url": "https://en.wikipedia.org/wiki/Toughness"
+    },
+    "index": 1
+  },
+  "sem4_mom_2023_19_q1_s4": {
+    "text": "If the section modulus of beam is reduced the bending stress will",
+    "options": [
+      "decrease",
+      "increase",
+      "becomes zero",
+      "infinite"
+    ],
+    "body": "Since \\(\\sigma = M/Z\\), reducing the section modulus \\(Z\\) increases the bending stress.",
+    "citation": {
+      "label": "Wikipedia — Section modulus",
+      "url": "https://en.wikipedia.org/wiki/Section_modulus"
+    },
+    "index": 1
+  },
+  "sem4_mom_2023_19_q1_s5": {
+    "text": "Tensile test was performed on a round bar, after fracture it was found that the diameter remains approximately same at fracture. The material under test was",
+    "options": [
+      "Mild steel",
+      "Cast iron",
+      "Copper",
+      "Aluminium"
+    ],
+    "body": "Cast iron is brittle and fractures with negligible necking or reduction in cross-sectional diameter.",
+    "citation": {
+      "label": "Wikipedia — Cast iron",
+      "url": "https://en.wikipedia.org/wiki/Cast_iron"
+    },
+    "index": 1
+  },
+  "sem4_mom_2023_19_q1_s6": {
+    "text": "The tangential force per unit area is:",
+    "options": [
+      "Shear strain",
+      "Shear stress",
+      "Modulus of rigidity",
+      "Torsion"
+    ],
+    "body": "Tangential force per unit cross-sectional area is defined as shear stress.",
+    "citation": {
+      "label": "Wikipedia — Shear stress",
+      "url": "https://en.wikipedia.org/wiki/Shear_stress"
+    },
+    "index": 1
+  },
+  "sem4_mom_2023_19_q1_s7": {
+    "text": "A material in which rupture takes place with little or no plastic deformation is said to be",
+    "options": [
+      "Ductile material",
+      "Elastic material",
+      "Plastic material",
+      "Brittle material"
+    ],
+    "body": "A brittle material fractures suddenly with little or no plastic deformation.",
+    "citation": {
+      "label": "Wikipedia — Brittleness",
+      "url": "https://en.wikipedia.org/wiki/Brittleness"
+    },
+    "index": 3
+  },
+  "sem4_mom_2023_19_q1_s8": {
+    "text": "Tangential stress in a cylinder is given by [symbols have their usual meanings].",
+    "options": [
+      "\\( \\frac{PD}{2t} \\)",
+      "\\( \\frac{2PD}{t} \\)",
+      "\\( \\frac{PD}{4t} \\)",
+      "\\( \\frac{4PD}{t} \\)"
+    ],
+    "body": "Tangential (hoop) stress in a thin cylindrical shell is \\(\\frac{PD}{2t}\\).",
+    "citation": {
+      "label": "Wikipedia — Cylinder stress",
+      "url": "https://en.wikipedia.org/wiki/Cylinder_stress"
+    },
+    "index": 0
+  },
+  "sem4_mom_2023_19_q1_s9": {
+    "text": "Torsional sectional modulus is also known as",
+    "options": [
+      "Polar Modulus",
+      "Sectional Modulus",
+      "Torsion Modulus",
+      "Torsional Rigidity"
+    ],
+    "body": "Torsional section modulus is also known as the polar modulus.",
+    "citation": {
+      "label": "Wikipedia — Polar moment of inertia",
+      "url": "https://en.wikipedia.org/wiki/Polar_moment_of_inertia"
+    },
+    "index": 0
+  },
+  "sem4_mom_2023_19_q1_s10": {
+    "text": "Long axially loaded columns tends to deflect about",
+    "options": [
+      "Moment of Inertia",
+      "Effective Length",
+      "Core",
+      "Safe loading"
+    ],
+    "body": "Long axially loaded columns buckle about the axis having the least (minimum) moment of inertia.",
+    "citation": {
+      "label": "Wikipedia — Buckling",
+      "url": "https://en.wikipedia.org/wiki/Buckling"
+    },
+    "index": 0
+  },
+  "sem4_pe_2015_34_q1_s1": {
+    "text": "When an SCR is reverse biased",
+    "options": [
+      "two junctions are reverse biased and one junction is forward biased",
+      "all the three junctions are reverse biased",
+      "one junction is reverse biased and two junctions are forward biased",
+      "Any of the above depending on the magnitude of reverse bias"
+    ],
+    "body": "When an SCR (p-n-p-n) is reverse biased, outer junctions J1 and J3 are reverse biased while the middle junction J2 is forward biased.",
+    "citation": {
+      "label": "Wikipedia — SCR",
+      "url": "https://en.wikipedia.org/wiki/Silicon_controlled_rectifier"
+    },
+    "index": 0
+  },
+  "sem4_pe_2015_34_q1_s2": {
+    "text": "An R-C snubber circuit is used to protect a thyristor against",
+    "options": [
+      "false triggering",
+      "failure to turn on",
+      "switching transients",
+      "failure to commutate"
+    ],
+    "body": "An R–C snubber connected in parallel across a thyristor limits \\(dv/dt\\) and protects the device against voltage/switching transients (and prevents spurious \\(dv/dt\\) turn-on).",
+    "citation": {
+      "label": "Wikipedia — Snubber",
+      "url": "https://en.wikipedia.org/wiki/Snubber"
+    },
+    "index": 2
+  },
+  "sem4_pe_2015_34_q1_s3": {
+    "text": "A single-phase semiconverter is feeding a highly inductive load and has free-wheeling diode across the load. The waveshapes of output voltage and output current",
+    "options": [
+      "are similar",
+      "are not similar",
+      "may be similar or dissimilar",
+      "are similar only if firing angle is zero"
+    ],
+    "body": "For a highly inductive load with a freewheeling diode, output current is nearly constant (ripple-free DC) while output voltage is pulsed DC—so their waveshapes are not similar.",
+    "citation": {
+      "label": "Wikipedia — Rectifier",
+      "url": "https://en.wikipedia.org/wiki/Rectifier"
+    },
+    "index": 1
+  },
+  "sem4_pe_2015_34_q1_s4": {
+    "text": "A single-phase half-wave rectifier is feeding a resistive load. Input voltage \\( v = V_m \\sin \\omega t \\). The output d.c. voltage is \\( V_{dc} \\) and output r.m.s. voltage is \\( V_{r.m.s.} \\). If firing angle is \\( 180^{\\circ} \\), \\( V_{dc} \\) and \\( V_{r.m.s.} \\) respectively are",
+    "options": [
+      "0 and 0",
+      "\\( \\frac{V_m}{\\pi} \\) and \\( \\frac{V_m}{\\sqrt{2}} \\)",
+      "0 and \\( -V_m \\)",
+      "\\( -\\frac{V_m}{\\pi} \\) and \\( -\\frac{V_m}{2} \\)"
+    ],
+    "body": "At firing angle \\(\\alpha = 180^\\circ\\), the half-wave thyristor never conducts during the positive half-cycle, so both \\(V_{dc} = 0\\) and \\(V_{\\text{rms}} = 0\\).",
+    "citation": {
+      "label": "Wikipedia — Rectifier",
+      "url": "https://en.wikipedia.org/wiki/Rectifier"
+    },
+    "index": 0
+  },
+  "sem4_pe_2015_34_q1_s5": {
+    "text": "In a step-down chopper using pulse-width modulation \\( T_{on} = 3 \\times 10^{-3} \\text{ s} \\) and \\( T_{off} = 1 \\times 10^{-3} \\text{ s} \\). The chopping frequency is",
+    "options": [
+      "333.33",
+      "500",
+      "250",
+      "1000"
+    ],
+    "body": "Total chopping period \\(T = T_{\\text{on}} + T_{\\text{off}} = 3 + 1 = 4\\text{ ms} = 0.004\\text{ s}\\). Chopping frequency \\(f = 1/T = 250\\text{ Hz}\\).",
+    "citation": {
+      "label": "Wikipedia — Buck converter",
+      "url": "https://en.wikipedia.org/wiki/Buck_converter"
+    },
+    "index": 2
+  },
+  "sem4_pe_2015_34_q1_s6": {
+    "text": "In a three-phase full-wave regulator feeding a star-connected resistance load the input voltage is 400 V line to line. The firing angle is \\( 160^{\\circ} \\). The line to line output voltage would be",
+    "options": [
+      "400 V",
+      "about 20 V",
+      "about 100 V",
+      "zero"
+    ],
+    "body": "For a three-phase AC voltage controller feeding a star-connected resistive load, the firing-angle control range ends at \\(\\alpha = 150^\\circ\\); at \\(\\alpha = 160^\\circ\\), output voltage is zero.",
+    "citation": {
+      "label": "Wikipedia — AC-to-AC converter",
+      "url": "https://en.wikipedia.org/wiki/AC-to-AC_converter"
+    },
+    "index": 3
+  },
+  "sem4_pe_2015_34_q1_s7": {
+    "text": "Assertion (A): An inverter does not require forced commutation. Reason (R): A series inverter is a forced commutation inverter.",
+    "options": [
+      "Both A and R are correct and R is correct explanation of A",
+      "Both A and R are correct but R is not correct explanation of A",
+      "A is correct but R is wrong",
+      "A is wrong but R is correct"
+    ],
+    "body": "Assertion (A) is wrong: thyristor inverters do require forced/load commutation because the input is DC. Reason (R) is correct in standard textbook classification (series inverter uses load/resonant forced commutation).",
+    "citation": {
+      "label": "Wikipedia — Power inverter",
+      "url": "https://en.wikipedia.org/wiki/Power_inverter"
+    },
+    "index": 3
+  },
+  "sem4_pe_2015_34_q1_s8": {
+    "text": "A three-phase bridge inverter is fed by 400 V battery. The load is star-connected and has a resistance of \\( 10~\\Omega \\) per phase. The peak value of load current is",
+    "options": [
+      "8 A",
+      "20 A",
+      "10 A",
+      "5 A"
+    ],
+    "body": "In 120° conduction mode of a 3-phase bridge inverter feeding a star-connected load, peak phase voltage is \\(V_s/2 = 400/2 = 200\\text{ V}\\), giving peak load current \\(I_p = 200/10 = 20\\text{ A}\\).",
+    "citation": {
+      "label": "Wikipedia — Power inverter",
+      "url": "https://en.wikipedia.org/wiki/Power_inverter"
+    },
+    "index": 1
+  },
+  "sem4_pe_2015_34_q1_s9": {
+    "text": "The waveshape of output voltage of half-bridge inverter is",
+    "options": [
+      "sinusoidal",
+      "square",
+      "triangular",
+      "Either (i) or (ii)"
+    ],
+    "body": "A basic single-phase half-bridge voltage-source inverter produces a bipolar square-wave output voltage (\\(\\pm V_s/2\\)).",
+    "citation": {
+      "label": "Wikipedia — Power inverter",
+      "url": "https://en.wikipedia.org/wiki/Power_inverter"
+    },
+    "index": 1
+  },
+  "sem4_pe_2015_34_q1_s10": {
+    "text": "In dielectric heating, the thyristor circuits consist of",
+    "options": [
+      "rectifier-chopper combination",
+      "a.c. regulator",
+      "controlled rectifier",
+      "rectifier-inverter combination"
+    ],
+    "body": "Dielectric heating requires high-frequency AC power, typically generated from the mains using a rectifier–inverter combination.",
+    "citation": {
+      "label": "Wikipedia — Dielectric heating",
+      "url": "https://en.wikipedia.org/wiki/Dielectric_heating"
+    },
+    "index": 3
+  },
+  "sem4_pe_2016_33_q1_s1": {
+    "text": "A single-phase one pulse diode rectifier is feeding an RL load with freewheeling diode across the load. For conduction angle \\( \\beta \\), the main diode and freewheeling diode would, respectively, conduct for",
+    "options": [
+      "\\( \\pi, \\pi-\\beta \\)",
+      "\\( \\pi, \\beta-\\pi \\)",
+      "\\( \\beta, \\pi \\)",
+      "\\( \\beta-\\pi, \\pi \\)"
+    ],
+    "body": "With a freewheeling diode across an RL load, the main diode conducts during the positive half-cycle (duration \\(\\pi\\)) and the freewheeling diode conducts from \\(\\pi\\) to extinction angle \\(\\beta\\) (duration \\(\\beta - \\pi\\)).",
+    "citation": {
+      "label": "Wikipedia — Rectifier",
+      "url": "https://en.wikipedia.org/wiki/Rectifier"
+    },
+    "index": 1
+  },
+  "sem4_pe_2016_33_q1_s2": {
+    "text": "When a thyristor is forward biased, the number of blocked p-n junctions is",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "body": "When a thyristor is forward biased in the blocking state, junctions J1 and J3 are forward biased and only 1 junction (J2) is reverse biased (blocking).",
+    "citation": {
+      "label": "Wikipedia — SCR",
+      "url": "https://en.wikipedia.org/wiki/Silicon_controlled_rectifier"
+    },
+    "index": 0
+  },
+  "sem4_pe_2016_33_q1_s3": {
+    "text": "During forward blocking state, a thyristor is associated with",
+    "options": [
+      "large current, low voltage",
+      "low current, large voltage",
+      "medium current, large voltage",
+      "low current, medium voltage"
+    ],
+    "body": "In the forward blocking (off) state, a thyristor blocks a large forward anode-to-cathode voltage while carrying only a very small leakage current.",
+    "citation": {
+      "label": "Wikipedia — SCR",
+      "url": "https://en.wikipedia.org/wiki/Silicon_controlled_rectifier"
+    },
+    "index": 1
+  },
+  "sem4_pe_2016_33_q1_s4": {
+    "text": "When a UJT is used for triggering an SCR, the wave shape of the voltage obtained from UJT circuit is a",
+    "options": [
+      "sine wave",
+      "sawtooth wave",
+      "trapezoidal wave",
+      "square wave"
+    ],
+    "body": "A UJT relaxation oscillator generates a sawtooth (ramp) capacitor voltage waveform and sharp trigger pulses at the base.",
+    "citation": {
+      "label": "Wikipedia — Unijunction transistor",
+      "url": "https://en.wikipedia.org/wiki/Unijunction_transistor"
+    },
+    "index": 1
+  },
+  "sem4_pe_2016_33_q1_s5": {
+    "text": "In a commutation circuit employed to turn off an SCR, satisfactory turn-off is obtained when",
+    "options": [
+      "circuit turn-off time = device turn-off time",
+      "circuit turn-off time &gt; device turn-off time",
+      "circuit time constant &gt; device turn-off time",
+      "circuit time constant &lt; device turn-off time"
+    ],
+    "body": "For reliable SCR commutation, the circuit turn-off time \\(t_c\\) must strictly exceed the device turn-off time \\(t_q\\).",
+    "citation": {
+      "label": "Wikipedia — SCR",
+      "url": "https://en.wikipedia.org/wiki/Silicon_controlled_rectifier"
+    },
+    "index": 1
+  },
+  "sem4_pe_2016_33_q1_s6": {
+    "text": "A step-up chopper has \\( V_s \\) as the source voltage and \\( \\alpha \\) as the duty cycle. The output voltage for this chopper is given by",
+    "options": [
+      "\\( V_s(1+\\alpha) \\)",
+      "\\( V_s/(1-\\alpha) \\)",
+      "\\( V_s(1-\\alpha) \\)",
+      "\\( V_s/(1+\\alpha) \\)"
+    ],
+    "body": "For a step-up (boost) chopper with duty cycle \\(\\alpha\\), average output voltage is \\(V_o = \\frac{V_s}{1 - \\alpha}\\).",
+    "citation": {
+      "label": "Wikipedia — Boost converter",
+      "url": "https://en.wikipedia.org/wiki/Boost_converter"
+    },
+    "index": 1
+  },
+  "sem4_pe_2016_33_q1_s7": {
+    "text": "In an inverter with fundamental output frequency of 50 Hz, if third harmonic is eliminated, then the frequencies of other components in the output voltage wave, in Hz, would be",
+    "options": [
+      "250, 350, 450, high frequencies",
+      "50, 250, 350, 450",
+      "50, 250, 350, 550",
+      "50, 100, 200, 250"
+    ],
+    "body": "In a symmetric half-wave inverter, only odd harmonics exist. Eliminating the 3rd (and triplen multiples like 9th = 450 Hz) leaves 50, 250 (5th), 350 (7th), and 550 Hz (11th).",
+    "citation": {
+      "label": "Wikipedia — Power inverter",
+      "url": "https://en.wikipedia.org/wiki/Power_inverter"
+    },
+    "index": 2
+  },
+  "sem4_pe_2016_33_q1_s8": {
+    "text": "A cycloconverter is a frequency converter from<br/> 1. higher to lower frequency with one-stage conversion<br/> 2. higher to lower frequency with two-stage conversion<br/> 3. lower to higher frequency with one-stage conversion<br/> 4. AC at one frequency to DC and then DC to AC at different frequencies<br/> From these, the correct statement(s) is/are",
+    "options": [
+      "2, 4",
+      "1 only",
+      "2, 3",
+      "1, 3"
+    ],
+    "body": "A cycloconverter directly converts AC power from a higher frequency to a lower frequency in a single conversion stage without an intermediate DC link.",
+    "citation": {
+      "label": "Wikipedia — Cycloconverter",
+      "url": "https://en.wikipedia.org/wiki/Cycloconverter"
+    },
+    "index": 1
+  },
+  "sem4_pe_2016_33_q1_s9": {
+    "text": "If, for a single-phase half-bridge inverter, the amplitude of output voltage is \\( V_s \\) and the output power is P, then their corresponding values for a single-phase full-bridge inverter are",
+    "options": [
+      "\\( V_s \\), P",
+      "\\( 2V_s \\), P",
+      "\\( 2V_s \\), 2P",
+      "\\( 2V_s \\), 4P"
+    ],
+    "body": "A full-bridge inverter doubles the output voltage amplitude (\\(2V_s\\)) across the same load resistance, quadrupling output power (\\(P \\propto V^2 \\implies 4P\\)).",
+    "citation": {
+      "label": "Wikipedia — Power inverter",
+      "url": "https://en.wikipedia.org/wiki/Power_inverter"
+    },
+    "index": 3
+  },
+  "sem4_pe_2016_33_q1_s10": {
+    "text": "In DC choppers, the waveforms for input and output voltages are respectively",
+    "options": [
+      "discontinuous, continuous",
+      "both continuous",
+      "both discontinuous",
+      "continuous, discontinuous"
+    ],
+    "body": "A DC chopper draws from a continuous DC supply and produces a chopped (discontinuous/pulsed) output voltage.",
+    "citation": {
+      "label": "Wikipedia — Chopper (electronics)",
+      "url": "https://en.wikipedia.org/wiki/Chopper_(electronics)"
+    },
+    "index": 3
+  },
+  "sem4_pe_2018_32_q1_s1": {
+    "text": "The number of p-n junctions in a thyristor is",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "body": "A thyristor (SCR) is a four-layer (p-n-p-n) semiconductor device containing 3 p–n junctions.",
+    "citation": {
+      "label": "Wikipedia — SCR",
+      "url": "https://en.wikipedia.org/wiki/Silicon_controlled_rectifier"
+    },
+    "index": 2
+  },
+  "sem4_pe_2018_32_q1_s2": {
+    "text": "When a thyristor gets turned on, the gate drive",
+    "options": [
+      "should not be removed as it will turn-off the SCR",
+      "may or may not be removed",
+      "should be removed",
+      "should be removed to avoid increased losses and higher junction temperature"
+    ],
+    "body": "Once an SCR latches on, the gate loses control; removing the gate drive avoids unnecessary gate power losses and excessive junction heating.",
+    "citation": {
+      "label": "Wikipedia — SCR",
+      "url": "https://en.wikipedia.org/wiki/Silicon_controlled_rectifier"
+    },
+    "index": 3
+  },
+  "sem4_pe_2018_32_q1_s3": {
+    "text": "Once SCR starts conducting a forward current, its gate loses control over",
+    "options": [
+      "anode circuit voltage only",
+      "anode circuit current only",
+      "anode circuit voltage and current",
+      "anode circuit voltage, current and time"
+    ],
+    "body": "Once latched into forward conduction, the gate loses control over both anode voltage and anode current.",
+    "citation": {
+      "label": "Wikipedia — SCR",
+      "url": "https://en.wikipedia.org/wiki/Silicon_controlled_rectifier"
+    },
+    "index": 2
+  },
+  "sem4_pe_2018_32_q1_s4": {
+    "text": "In a single-phase full converter, for continuous conduction, each pair of SCRs conduct for",
+    "options": [
+      "\\( \\pi - \\alpha \\)",
+      "\\( \\alpha \\)",
+      "\\( \\pi \\)",
+      "\\( \\pi + \\alpha \\)"
+    ],
+    "body": "In continuous conduction mode of a single-phase full converter, each thyristor pair conducts for \\(\\pi\\) radians (180°) per cycle.",
+    "citation": {
+      "label": "Wikipedia — Rectifier",
+      "url": "https://en.wikipedia.org/wiki/Rectifier"
+    },
+    "index": 2
+  },
+  "sem4_pe_2018_32_q1_s5": {
+    "text": "Commutation overlap in the phase-controlled a.c. to d.c. converters is due to",
+    "options": [
+      "load inductance",
+      "harmonic content of the load",
+      "switching operation in the converter",
+      "source inductance"
+    ],
+    "body": "Commutation overlap in phase-controlled AC–DC converters is caused by source (line) inductance preventing instantaneous current transfer between SCRs.",
+    "citation": {
+      "label": "Wikipedia — Rectifier",
+      "url": "https://en.wikipedia.org/wiki/Rectifier"
+    },
+    "index": 3
+  },
+  "sem4_pe_2018_32_q1_s6": {
+    "text": "A converter which can operate in both 3-pulse and 6-pulse modes is a",
+    "options": [
+      "1-phase full converter",
+      "3-phase half-wave converter",
+      "3-phase semi-converter",
+      "3-phase full converter"
+    ],
+    "body": "A 3-phase semi-converter operates as a 6-pulse converter for \\(\\alpha < 60^\\circ\\) and effectively transitions to 3-pulse mode when \\(\\alpha > 60^\\circ\\).",
+    "citation": {
+      "label": "Wikipedia — Rectifier",
+      "url": "https://en.wikipedia.org/wiki/Rectifier"
+    },
+    "index": 2
+  },
+  "sem4_pe_2018_32_q1_s7": {
+    "text": "In a 3-phase semi-converter, the three SCRs are triggered at an interval of",
+    "options": [
+      "\\( 60^{\\circ} \\)",
+      "\\( 90^{\\circ} \\)",
+      "\\( 120^{\\circ} \\)",
+      "\\( 180^{\\circ} \\)"
+    ],
+    "body": "In a 3-phase semi-converter, the three SCRs are triggered sequentially at intervals of \\(360^\\circ / 3 = 120^\\circ\\).",
+    "citation": {
+      "label": "Wikipedia — Rectifier",
+      "url": "https://en.wikipedia.org/wiki/Rectifier"
+    },
+    "index": 2
+  },
+  "sem4_pe_2018_32_q1_s8": {
+    "text": "In single-pulse modulation of PWM inverters, third harmonic can be eliminated if pulse width is equal to",
+    "options": [
+      "\\( 30^{\\circ} \\)",
+      "\\( 60^{\\circ} \\)",
+      "\\( 120^{\\circ} \\)",
+      "\\( 150^{\\circ} \\)"
+    ],
+    "body": "In single-pulse PWM, the \\(n\\)-th harmonic vanishes when pulse width \\(2d = 2\\pi/n\\). For \\(n = 3\\), \\(2d = 360^\\circ/3 = 120^\\circ\\).",
+    "citation": {
+      "label": "Wikipedia — Pulse-width modulation",
+      "url": "https://en.wikipedia.org/wiki/Pulse-width_modulation"
+    },
+    "index": 2
+  },
+  "sem4_pe_2018_32_q1_s9": {
+    "text": "In d.c. choppers, the waveforms for input and output voltages are",
+    "options": [
+      "respectively discontinuous, continuous",
+      "both continuous",
+      "both discontinuous",
+      "respectively continuous, discontinuous"
+    ],
+    "body": "In DC choppers, the input voltage is continuous and the chopped output voltage is discontinuous.",
+    "citation": {
+      "label": "Wikipedia — Chopper (electronics)",
+      "url": "https://en.wikipedia.org/wiki/Chopper_(electronics)"
+    },
+    "index": 3
+  },
+  "sem4_pe_2018_32_q1_s10": {
+    "text": "In a 1-phase to 1-phase step-down cycloconverter",
+    "options": [
+      "all SCRs must carry currents for equal duration",
+      "the duration of currents in all SCRs cannot be equal",
+      "the duration of currents in all the SCRs may or may not be equal",
+      "all SCRs must carry currents for equal duration for dependable operation"
+    ],
+    "body": "In a step-down cycloconverter, unequal output voltage synthesis across half-cycles means the SCRs do not carry current for equal durations.",
+    "citation": {
+      "label": "Wikipedia — Cycloconverter",
+      "url": "https://en.wikipedia.org/wiki/Cycloconverter"
+    },
+    "index": 1
+  },
+  "sem4_pe_2020_30_q1_s1": {
+    "text": "It is preferable to use a train of pulse of high frequency for gate triggering of SCR in order to reduce",
+    "options": [
+      "\\( dv/dt \\) problem",
+      "\\( di/dt \\) problem",
+      "the size of the pulse transformer",
+      "the complexity of the firing circuit"
+    ],
+    "body": "Using a high-frequency train of narrow gate pulses keeps the required pulse transformer core much smaller and avoids saturation.",
+    "citation": {
+      "label": "Wikipedia — SCR",
+      "url": "https://en.wikipedia.org/wiki/Silicon_controlled_rectifier"
+    },
+    "index": 2
+  },
+  "sem4_pe_2020_30_q1_s2": {
+    "text": "Reverse recovery current in a diode depends upon",
+    "options": [
+      "forward field current",
+      "storage charge",
+      "temperature",
+      "PIV"
+    ],
+    "body": "Diode reverse recovery current arises from sweeping out the stored minority carrier charge accumulated during forward conduction.",
+    "citation": {
+      "label": "Wikipedia — Diode",
+      "url": "https://en.wikipedia.org/wiki/Diode"
+    },
+    "index": 1
+  },
+  "sem4_pe_2020_30_q1_s3": {
+    "text": "In a 3-phase full-wave a.c. to d.c. converter, the ratio of output-ripple frequency to the supply-voltage frequency is",
+    "options": [
+      "2",
+      "3",
+      "6",
+      "12"
+    ],
+    "body": "A 3-phase full-wave bridge converter is a 6-pulse rectifier, so its dominant output ripple frequency is 6 times the supply frequency.",
+    "citation": {
+      "label": "Wikipedia — Rectifier",
+      "url": "https://en.wikipedia.org/wiki/Rectifier"
+    },
+    "index": 2
+  },
+  "sem4_pe_2020_30_q1_s4": {
+    "text": "A fully controlled natural commutated 3-phase bridge rectifier is operating with a firing angle \\( \\alpha = 30^{\\circ} \\). The peak to peak voltage ripple expressed as a ratio of the peak output d.c. voltage to the output of the converter bridge is",
+    "options": [
+      "0.5",
+      "\\( 1 - (\\sqrt{3}/2) \\)",
+      "\\( \\sqrt{3} - 1 \\)",
+      "\\( \\sqrt{3}/2 \\)"
+    ],
+    "body": "At \\(\\alpha = 30^\\circ\\), output swings between \\(V_{ml}\\) and \\(V_{ml}\\cos 30^\\circ = V_{ml}\\frac{\\sqrt{3}}{2}\\), giving a peak-to-peak ripple ratio of \\(1 - \\frac{\\sqrt{3}}{2}\\).",
+    "citation": {
+      "label": "Wikipedia — Rectifier",
+      "url": "https://en.wikipedia.org/wiki/Rectifier"
+    },
+    "index": 1
+  },
+  "sem4_pe_2020_30_q1_s5": {
+    "text": "Natural commutation of a thyristor takes place when",
+    "options": [
+      "anode current becomes zero",
+      "gate current becomes zero",
+      "voltage across the device becomes zero",
+      "voltage across the device becomes negative"
+    ],
+    "body": "Natural (line) commutation turns off a thyristor when the AC supply drives the anode current to zero (and below holding current).",
+    "citation": {
+      "label": "Wikipedia — SCR",
+      "url": "https://en.wikipedia.org/wiki/Silicon_controlled_rectifier"
+    },
+    "index": 0
+  },
+  "sem4_pe_2020_30_q1_s6": {
+    "text": "A four-quadrant chopper cannot be operated as",
+    "options": [
+      "one-quadrant chopper",
+      "cycloconverter",
+      "inverter",
+      "bi-directional rectifier"
+    ],
+    "body": "A four-quadrant chopper is a DC–DC/DC–AC bidirectional converter and cannot operate as a direct AC–AC cycloconverter.",
+    "citation": {
+      "label": "Wikipedia — Chopper (electronics)",
+      "url": "https://en.wikipedia.org/wiki/Chopper_(electronics)"
+    },
+    "index": 1
+  },
+  "sem4_pe_2020_30_q1_s7": {
+    "text": "A boost regulator has an input voltage of 5 V and the average output voltage of 15 V. The duty cycle is",
+    "options": [
+      "\\( 3/2 \\)",
+      "\\( 2/3 \\)",
+      "\\( 5/2 \\)",
+      "\\( 15/2 \\)"
+    ],
+    "body": "For a boost regulator, \\(V_o = \\frac{V_s}{1 - D} \\implies 15 = \\frac{5}{1 - D} \\implies 1 - D = \\frac{1}{3} \\implies D = \\frac{2}{3}\\).",
+    "citation": {
+      "label": "Wikipedia — Boost converter",
+      "url": "https://en.wikipedia.org/wiki/Boost_converter"
+    },
+    "index": 1
+  },
+  "sem4_pe_2020_30_q1_s8": {
+    "text": "PWM switching is preferred in voltage source inverter for the purpose of",
+    "options": [
+      "controlling output voltage",
+      "output harmonics",
+      "reducing filter size",
+      "controlling output voltage, output harmonics and reducing filter size"
+    ],
+    "body": "PWM switching enables output voltage control, pushes harmonics to higher frequencies, and reduces the size/cost of output filters.",
+    "citation": {
+      "label": "Wikipedia — Pulse-width modulation",
+      "url": "https://en.wikipedia.org/wiki/Pulse-width_modulation"
+    },
+    "index": 3
+  },
+  "sem4_pe_2020_30_q1_s9": {
+    "text": "Compared to a single-phase half-bridge inverter, the output power of a single-phase full-bridge inverter is higher by a factor of",
+    "options": [
+      "12",
+      "8",
+      "4",
+      "2"
+    ],
+    "body": "A full-bridge inverter delivers double the output voltage and therefore \\(2^2 = 4\\) times the output power of a half-bridge inverter for the same load.",
+    "citation": {
+      "label": "Wikipedia — Power inverter",
+      "url": "https://en.wikipedia.org/wiki/Power_inverter"
+    },
+    "index": 2
+  },
+  "sem4_pe_2020_30_q1_s10": {
+    "text": "How many switches are used to construct a 3-phase to 3-phase cycloconverter?",
+    "options": [
+      "3",
+      "6",
+      "12",
+      "18"
+    ],
+    "body": "A 3-phase to 3-phase midpoint cycloconverter requires three 3-phase dual converters (6 SCRs per phase × 3 phases = 18 thyristors/switches).",
+    "citation": {
+      "label": "Wikipedia — Cycloconverter",
+      "url": "https://en.wikipedia.org/wiki/Cycloconverter"
+    },
+    "index": 3
+  },
+  "sem4_power1_2014_39_q1_s1": {
+    "text": "The electric power can be transmitted by",
+    "options": [
+      "overhead system",
+      "underground system",
+      "either (i) or (ii)",
+      "None of the above"
+    ],
+    "body": "Electric power can be transmitted using either an overhead transmission line system or an underground cable system, depending on terrain, cost, voltage level, and urban density.",
+    "citation": {
+      "label": "Wikipedia — Electric power transmission",
+      "url": "https://en.wikipedia.org/wiki/Electric_power_transmission"
+    },
+    "index": 2
+  },
+  "sem4_power1_2014_39_q1_s2": {
+    "text": "In a transmission system, the weight of copper used is proportional to",
+    "options": [
+      "\\( E^2 \\)",
+      "\\( E \\)",
+      "\\( \\frac{1}{E^2} \\)",
+      "\\( \\frac{1}{E} \\)"
+    ],
+    "body": "For a given transmitted power \\(P\\), power factor \\(\\cos\\phi\\), line length \\(l\\), and power loss \\(P_L\\), the conductor current is \\(I \\propto 1/E\\). Since \\(P_L = I^2 R \\propto I^2/A\\), the required cross-sectional area (and hence volume/weight of copper) is \\(A \\propto 1/E^2\\).",
+    "citation": {
+      "label": "Wikipedia — Electric power transmission",
+      "url": "https://en.wikipedia.org/wiki/Electric_power_transmission"
+    },
+    "index": 2
+  },
+  "sem4_power1_2014_39_q1_s3": {
+    "text": "ACSR conductors have",
+    "options": [
+      "all conductors made of aluminium",
+      "outer conductors made of aluminium",
+      "inner conductors made of aluminium",
+      "no conductors made of aluminium"
+    ],
+    "body": "An ACSR (Aluminium Conductor Steel Reinforced) conductor consists of a central core of galvanized steel strands for mechanical strength surrounded by outer layers of aluminium strands that carry most of the current.",
+    "citation": {
+      "label": "Wikipedia — Aluminium-conductor steel-reinforced cable",
+      "url": "https://en.wikipedia.org/wiki/Aluminium-conductor_steel-reinforced_cable"
+    },
+    "index": 1
+  },
+  "sem4_power1_2014_39_q1_s4": {
+    "text": "Stranded conductors usually have a central wire around which there are successive layers of 6, 12, 18, 24 wires. For n-layers, the total number of individual wires is",
+    "options": [
+      "\\( 3n(n+1) \\)",
+      "\\( 2n(n+1) \\)",
+      "\\( 3n(n+1)+1 \\)",
+      "\\( 2n(n+1)+1 \\)"
+    ],
+    "body": "With 1 central wire and \\(n\\) concentric layers containing \\(6, 12, 18, \\dots, 6n\\) wires, the total number of strands is \\(1 + 6(1+2+\\dots+n) = 1 + 6\\cdot\\frac{n(n+1)}{2} = 3n(n+1)+1\\).",
+    "citation": {
+      "label": "Wikipedia — Wire (stranded conductors)",
+      "url": "https://en.wikipedia.org/wiki/Wire"
+    },
+    "index": 2
+  },
+  "sem4_power1_2014_39_q1_s5": {
+    "text": "The inductance of two-wire power transmission line per km gets doubled when the",
+    "options": [
+      "distance between the wires is doubled",
+      "distance between the wires is increased four-fold",
+      "distance between the wires is increased as square of the original distance",
+      "radius of the wire is doubled"
+    ],
+    "body": "Ungraded: The inductance per unit length of a two-wire line is \\(L = \\frac{\\mu_0}{\\pi}\\ln\\left(\\frac{D}{r'}\\right)\\). To double \\(L\\), the ratio must satisfy \\(\\frac{D_{\\text{new}}}{r'} = \\left(\\frac{D}{r'}\\right)^2\\), i.e., \\(D_{\\text{new}} = \\frac{D^2}{r'}\\). Squaring the distance alone (\\(D^2\\)) is dimensionally incorrect unless \\(r' = 1\\) unit.",
+    "citation": {
+      "label": "Wikipedia — Inductance",
+      "url": "https://en.wikipedia.org/wiki/Inductance"
+    }
+  },
+  "sem4_power1_2014_39_q1_s6": {
+    "text": "120 km long transmission line is considered as a",
+    "options": [
+      "short line",
+      "median line",
+      "long line",
+      "either (i) or (ii)"
+    ],
+    "body": "Overhead power lines are commonly classified as short (< 80 km), medium (80–240 km, printed here as \"median line\"), and long (> 240 km). A 120 km line falls in the medium-length category.",
+    "citation": {
+      "label": "Wikipedia — Electric power transmission",
+      "url": "https://en.wikipedia.org/wiki/Electric_power_transmission"
+    },
+    "index": 1
+  },
+  "sem4_power1_2014_39_q1_s7": {
+    "text": "Percentage regulation of a transmission line is given by the expression",
+    "options": [
+      "\\( \\frac{V_R - V_S}{V_R} \\times 100 \\)",
+      "\\( \\frac{V_R - V_S}{V_S} \\times 100 \\)",
+      "\\( \\frac{V_S - V_R}{V_R} \\times 100 \\)",
+      "\\( \\frac{V_S - V_R}{V_S} \\times 100 \\)"
+    ],
+    "body": "Percentage voltage regulation of a transmission line (referred to the receiving end, taking \\(|A|\\approx 1\\) for a short line) is \\(\\%\\text{Reg} = \\frac{V_S - V_R}{V_R} \\times 100\\).",
+    "citation": {
+      "label": "Wikipedia — Voltage regulation",
+      "url": "https://en.wikipedia.org/wiki/Voltage_regulation"
+    },
+    "index": 2
+  },
+  "sem4_power1_2014_39_q1_s8": {
+    "text": "Sheaths are used in cables to",
+    "options": [
+      "provide proper insulation",
+      "provide mechanical strength",
+      "prevent ingress of moisture",
+      "None of the above"
+    ],
+    "body": "Metallic sheaths (such as lead or aluminium) in underground power cables primarily protect the insulation from the ingress of moisture, gases, and soil chemicals.",
+    "citation": {
+      "label": "Wikipedia — Underground power cable",
+      "url": "https://en.wikipedia.org/wiki/Underground_power_cable"
+    },
+    "index": 2
+  },
+  "sem4_power1_2014_39_q1_s9": {
+    "text": "The charging current drawn by the cable",
+    "options": [
+      "lags behind the voltage by \\( 90^{\\circ} \\)",
+      "leads the voltage by \\( 90^{\\circ} \\)",
+      "leads the voltage by \\( 180^{\\circ} \\)",
+      "None of the above"
+    ],
+    "body": "An underground cable has significant shunt capacitance, so its charging current \\(I_c = j\\omega C V\\) leads the applied voltage by \\(90^\\circ\\).",
+    "citation": {
+      "label": "Wikipedia — Capacitance",
+      "url": "https://en.wikipedia.org/wiki/Capacitance"
+    },
+    "index": 1
+  },
+  "sem4_power1_2014_39_q1_s10": {
+    "text": "Transmission line constants are",
+    "options": [
+      "resistance",
+      "inductance",
+      "capacitance",
+      "All of the above"
+    ],
+    "body": "The distributed electrical parameters (constants) of a transmission line are series resistance \\(R\\), series inductance \\(L\\), and shunt capacitance \\(C\\) (along with shunt conductance \\(G\\)).",
+    "citation": {
+      "label": "Wikipedia — Transmission line",
+      "url": "https://en.wikipedia.org/wiki/Transmission_line"
+    },
+    "index": 3
+  },
+  "sem4_power1_2015_38_q1_s1": {
+    "text": "For a medium length transmission line, A is",
+    "options": [
+      "equal to B",
+      "equal to C",
+      "equal to D",
+      "not equal to any of the above"
+    ],
+    "body": "For a symmetrical medium-length transmission line represented by either a nominal-\\(\\pi\\) or nominal-\\(T\\) network, the ABCD parameters satisfy \\(A = D = 1 + \\frac{YZ}{2}\\).",
+    "citation": {
+      "label": "Wikipedia — Two-port network (ABCD parameters)",
+      "url": "https://en.wikipedia.org/wiki/Two-port_network"
+    },
+    "index": 2
+  },
+  "sem4_power1_2015_38_q1_s2": {
+    "text": "To increase the transmission capability of a high-voltage longline",
+    "options": [
+      "the resistance can be increased",
+      "the resistance can be decreased",
+      "the series reactance can be reduced",
+      "the shunt admittance can be reduced"
+    ],
+    "body": "The maximum steady-state power transfer of a high-voltage line is \\(P_{\\max} \\approx \\frac{V_S V_R}{X}\\). Reducing the series reactance \\(X\\) (e.g., by bundle conductors or series compensation) increases transmission capability.",
+    "citation": {
+      "label": "Wikipedia — Electric power transmission",
+      "url": "https://en.wikipedia.org/wiki/Electric_power_transmission"
+    },
+    "index": 2
+  },
+  "sem4_power1_2015_38_q1_s3": {
+    "text": "The surge impedance of 50-mile long underground cable is 50 ohms. For a length of 25 miles the impedance will be",
+    "options": [
+      "26 ohms",
+      "50 ohms",
+      "100 ohms",
+      "12.5 ohms",
+      "None of the above"
+    ],
+    "body": "Surge (characteristic) impedance of a lossless line is \\(Z_c = \\sqrt{L/C}\\), where \\(L\\) and \\(C\\) are per-unit-length parameters. It is independent of line length, so for 25 miles it remains \\(50\\,\\Omega\\).",
+    "citation": {
+      "label": "Wikipedia — Characteristic impedance",
+      "url": "https://en.wikipedia.org/wiki/Characteristic_impedance"
+    },
+    "index": 1
+  },
+  "sem4_power1_2015_38_q1_s4": {
+    "text": "In a transmission system, the weight of copper used is proportional to",
+    "options": [
+      "\\( E^2 \\)",
+      "\\( E \\)",
+      "\\( 1/E^2 \\)",
+      "\\( 1/E \\)",
+      "None of the above"
+    ],
+    "body": "For fixed power, power factor, length, and loss, current scales as \\(1/E\\), so conductor cross-sectional area and copper weight scale as \\(1/E^2\\).",
+    "citation": {
+      "label": "Wikipedia — Electric power transmission",
+      "url": "https://en.wikipedia.org/wiki/Electric_power_transmission"
+    },
+    "index": 2
+  },
+  "sem4_power1_2015_38_q1_s5": {
+    "text": "Stringing chart is useful for",
+    "options": [
+      "finding the sag in the conductor",
+      "the design of tower",
+      "the design of insulator string",
+      "finding the distance between towers"
+    ],
+    "body": "A stringing chart plots sag and tension against ambient temperature for a given span length and is used to determine the proper sag when stringing overhead conductors.",
+    "citation": {
+      "label": "Wikipedia — Overhead power line",
+      "url": "https://en.wikipedia.org/wiki/Overhead_power_line"
+    },
+    "index": 0
+  },
+  "sem4_power1_2015_38_q1_s6": {
+    "text": "The regulation of a line at full-load 0.8 of lagging is 12%. The regulation at full-load 0.8 p.f. leading can be",
+    "options": [
+      "24%",
+      "18%",
+      "12%",
+      "4%"
+    ],
+    "body": "Approximate voltage regulation is \\(\\frac{I R \\cos\\phi \\pm I X \\sin\\phi}{V_R}\\) (+ for lagging, − for leading power factor). Switching from 0.8 lagging (12%) to 0.8 leading reduces the regulation below 12%, so among the choices only 4% is possible.",
+    "citation": {
+      "label": "Wikipedia — Voltage regulation",
+      "url": "https://en.wikipedia.org/wiki/Voltage_regulation"
+    },
+    "index": 3
+  },
+  "sem4_power1_2015_38_q1_s7": {
+    "text": "The inductance of a line is minimum when",
+    "options": [
+      "GMD is high",
+      "GMR is high",
+      "Both GMD and GMR are high",
+      "GMD is low and GMR is high"
+    ],
+    "body": "The inductance per phase of a three-phase line is \\(L = 2 \\times 10^{-7} \\ln\\left(\\frac{\\text{GMD}}{\\text{GMR}}\\right)\\text{ H/m}\\). It is minimized when GMD is low and GMR is high.",
+    "citation": {
+      "label": "Wikipedia — Inductance",
+      "url": "https://en.wikipedia.org/wiki/Inductance"
+    },
+    "index": 3
+  },
+  "sem4_power1_2015_38_q1_s8": {
+    "text": "Which distribution system is more reliable?",
+    "options": [
+      "Ring main system",
+      "Tree system",
+      "Radial system",
+      "All are equally reliable"
+    ],
+    "body": "In a ring main distribution system, each load can be fed from two directions, so a fault on one section can be isolated without interrupting supply to the rest of the network, making it more reliable than radial or tree systems.",
+    "citation": {
+      "label": "Wikipedia — Electric power distribution",
+      "url": "https://en.wikipedia.org/wiki/Electric_power_distribution"
+    },
+    "index": 0
+  },
+  "sem4_power1_2015_38_q1_s9": {
+    "text": "In a 3-core cable, the capacitance between 2 conductors (with sheath earthed) is 3 \\( \\mu F \\). The capacitance/phase is",
+    "options": [
+      "1.5 \\( \\mu F \\)",
+      "3 \\( \\mu F \\)",
+      "6 \\( \\mu F \\)",
+      "12 \\( \\mu F \\)"
+    ],
+    "body": "For a 3-core belted cable, the capacitance measured between any two conductors (with the third and sheath connected) is half the equivalent star capacitance per phase: \\(C_N = 2 C_{12} = 2 \\times 3 = 6\\,\\mu\\text{F}\\).",
+    "citation": {
+      "label": "Wikipedia — High-voltage cable",
+      "url": "https://en.wikipedia.org/wiki/High-voltage_cable"
+    },
+    "index": 2
+  },
+  "sem4_power1_2015_38_q1_s10": {
+    "text": "For a transmission line with resistance R2, reactance X2 and negligible capacitance, the parameter A is",
+    "options": [
+      "0",
+      "1",
+      "\\( R + jX \\)",
+      "\\( (R^2 + X^2)^{1/2} \\)"
+    ],
+    "body": "When shunt capacitance is negligible (short line model, \\(Y = 0\\)), the ABCD matrix is \\(\\begin{bmatrix} 1 & Z \\\\ 0 & 1 \\end{bmatrix}\\), so \\(A = 1\\).",
+    "citation": {
+      "label": "Wikipedia — Two-port network (ABCD parameters)",
+      "url": "https://en.wikipedia.org/wiki/Two-port_network"
+    },
+    "index": 1
+  },
+  "sem4_power1_2016_37_q1_s1": {
+    "text": "The angle of A, constant of the transmission line normally lies between",
+    "options": [
+      "\\( 90^{\\circ} - 70^{\\circ} \\)",
+      "\\( 70^{\\circ} - 40^{\\circ} \\)",
+      "\\( 40^{\\circ} - 10^{\\circ} \\)",
+      "\\( 10^{\\circ} - 0^{\\circ} \\)",
+      "None of the above"
+    ],
+    "body": "For typical overhead transmission lines, \\(A = 1 + \\frac{YZ}{2}\\) has a magnitude close to 1 and a very small positive phase angle, normally lying between \\(0^\\circ\\) and \\(10^\\circ\\).",
+    "citation": {
+      "label": "Wikipedia — Two-port network (ABCD parameters)",
+      "url": "https://en.wikipedia.org/wiki/Two-port_network"
+    },
+    "index": 3
+  },
+  "sem4_power1_2016_37_q1_s2": {
+    "text": "By increasing the transmission voltage to double of its original value, the same power can be despatched keeping the line loss",
+    "options": [
+      "equal to original value",
+      "half the original value",
+      "double the original value",
+      "one-fourth of original value"
+    ],
+    "body": "Doubling the transmission voltage halves the current (\\(I' = I/2\\)) for the same real power and power factor. For the same conductor resistance \\(R\\), the line loss \\(P_L = I^2 R\\) becomes one-fourth of the original value.",
+    "citation": {
+      "label": "Wikipedia — Electric power transmission",
+      "url": "https://en.wikipedia.org/wiki/Electric_power_transmission"
+    },
+    "index": 3
+  },
+  "sem4_power1_2016_37_q1_s3": {
+    "text": "Power transmission by cable is generally adopted for line lengths",
+    "options": [
+      "above 100 km",
+      "up to 200 km",
+      "less than 50 km",
+      "less than 10 km"
+    ],
+    "body": "Due to high capital cost and large charging currents, conventional AC underground power cables are generally adopted for shorter transmission lengths (less than about 10 km).",
+    "citation": {
+      "label": "Wikipedia — Underground power cable",
+      "url": "https://en.wikipedia.org/wiki/Underground_power_cable"
+    },
+    "index": 3
+  },
+  "sem4_power1_2016_37_q1_s4": {
+    "text": "Reactive power is",
+    "options": [
+      "rate of energy transfer",
+      "the product of r.m.s. volt and quadrature component of r.m.s. current",
+      "the product of r.m.s. volt and r.m.s. current",
+      "the product of r.m.s. volt and in phase component of r.m.s. current"
+    ],
+    "body": "Reactive power is given by \\(Q = V_{\\text{rms}} I_{\\text{rms}} \\sin\\phi\\), which is the product of the RMS voltage and the quadrature (reactive) component of the RMS current.",
+    "citation": {
+      "label": "Wikipedia — AC power (reactive power)",
+      "url": "https://en.wikipedia.org/wiki/AC_power"
+    },
+    "index": 1
+  },
+  "sem4_power1_2016_37_q1_s5": {
+    "text": "In a long transmission line under no-load condition",
+    "options": [
+      "the receiving end voltage is less than the sending end voltage",
+      "the sending end voltage is less than the receiving end voltage",
+      "the sending end voltage is equal to the receiving end voltage",
+      "None of the above"
+    ],
+    "body": "By the Ferranti effect, under no-load or light-load conditions the capacitive charging current causes a voltage rise along a long line, so the sending-end voltage is less than the receiving-end voltage (\\(V_S < V_R\\)).",
+    "citation": {
+      "label": "Wikipedia — Ferranti effect",
+      "url": "https://en.wikipedia.org/wiki/Ferranti_effect"
+    },
+    "index": 1
+  },
+  "sem4_power1_2016_37_q1_s6": {
+    "text": "The presence of earth in case of overhead lines",
+    "options": [
+      "increases the capacitance",
+      "increases the inductance",
+      "decreases the capacitance",
+      "decreases the inductance"
+    ],
+    "body": "Using the method of images, the conducting earth plane introduces an image conductor of opposite charge below ground, which increases the effective line capacitance.",
+    "citation": {
+      "label": "Wikipedia — Capacitance",
+      "url": "https://en.wikipedia.org/wiki/Capacitance"
+    },
+    "index": 0
+  },
+  "sem4_power1_2016_37_q1_s7": {
+    "text": "The effect of bonding the cable is",
+    "options": [
+      "to increase the effective resistance and resistance",
+      "to increase the effective resistance but reduce inductance",
+      "to reduce the effective resistance and inductance",
+      "to reduce the effective resistance but increase the inductance"
+    ],
+    "body": "Solid bonding of single-core cable sheaths allows circulating sheath currents to flow, which increases the effective AC resistance (due to sheath \\(I^2 R\\) losses) and reduces the net inductance (due to opposing sheath flux).",
+    "citation": {
+      "label": "Wikipedia — High-voltage cable",
+      "url": "https://en.wikipedia.org/wiki/High-voltage_cable"
+    },
+    "index": 1
+  },
+  "sem4_power1_2016_37_q1_s8": {
+    "text": "Effect of increase in temperature in overhead line is to",
+    "options": [
+      "increase the stress and the length",
+      "decrease the stress but increase in length",
+      "decrease the stress and length",
+      "Any of the above"
+    ],
+    "body": "When temperature rises, thermal expansion increases the length (and sag) of an overhead conductor, which reduces the mechanical tension/stress in the conductor.",
+    "citation": {
+      "label": "Wikipedia — Overhead power line",
+      "url": "https://en.wikipedia.org/wiki/Overhead_power_line"
+    },
+    "index": 1
+  },
+  "sem4_power1_2016_37_q1_s9": {
+    "text": "The capacitance between any two conductors of a 3-core cable with sheath earthed is \\( 3 \\mu F \\). The capacitance per phase will be",
+    "options": [
+      "1.5 \\( \\mu F \\)",
+      "6 \\( \\mu F \\)",
+      "1 \\( \\mu F \\)",
+      "None of the above"
+    ],
+    "body": "The equivalent phase-to-neutral capacitance of a 3-core cable is twice the capacitance measured between any two conductors with sheath earthed: \\(C_N = 2 \\times 3 = 6\\,\\mu\\text{F}\\).",
+    "citation": {
+      "label": "Wikipedia — High-voltage cable",
+      "url": "https://en.wikipedia.org/wiki/High-voltage_cable"
+    },
+    "index": 1
+  },
+  "sem4_power1_2016_37_q1_s10": {
+    "text": "To obtain the minimum value of stress in cable R/r ratio should be",
+    "options": [
+      "2.13",
+      "3.14",
+      "2.718",
+      "31.96"
+    ],
+    "body": "For a single-core cable with fixed sheath radius \\(R\\), the maximum dielectric stress \\(g_{\\max} = \\frac{V}{r \\ln(R/r)}\\) is minimized when \\(\\ln(R/r) = 1\\), i.e., \\(R/r = e \\approx 2.718\\).",
+    "citation": {
+      "label": "Wikipedia — High-voltage cable",
+      "url": "https://en.wikipedia.org/wiki/High-voltage_cable"
+    },
+    "index": 2
+  },
+  "sem4_power1_2018_36_q1_s1": {
+    "text": "Which of the following distribution systems is preferred for good efficiency and high economy?",
+    "options": [
+      "Single-phase, 2-wire system",
+      "2-phase, 3-wire system",
+      "3-phase, 3-wire system",
+      "3-phase, 4-wire system"
+    ],
+    "body": "A 3-phase, 4-wire AC system is preferred for secondary distribution because it provides both single-phase and three-phase supplies efficiently and economically with reduced conductor material.",
+    "citation": {
+      "label": "Wikipedia — Three-phase electric power",
+      "url": "https://en.wikipedia.org/wiki/Three-phase_electric_power"
+    },
+    "index": 3
+  },
+  "sem4_power1_2018_36_q1_s2": {
+    "text": "The main drawback(s) of overhead system over underground system is/are",
+    "options": [
+      "underground system is more flexible than overhead system",
+      "higher charging current",
+      "surge problem",
+      "high initial cost"
+    ],
+    "body": "Higher charging current and high initial cost are drawbacks of underground cables, not overhead lines. Overhead lines are exposed to the atmosphere and therefore suffer from lightning and switching surge problems.",
+    "citation": {
+      "label": "Wikipedia — Overhead power line",
+      "url": "https://en.wikipedia.org/wiki/Overhead_power_line"
+    },
+    "index": 2
+  },
+  "sem4_power1_2018_36_q1_s3": {
+    "text": "The highest transmission voltage used in India is",
+    "options": [
+      "400 kV",
+      "220 kV",
+      "132 kV",
+      "765 kV"
+    ],
+    "body": "Among the standard commercial transmission voltages listed, 765 kV is the highest operational AC transmission voltage used in India.",
+    "citation": {
+      "label": "Wikipedia — Electricity sector in India",
+      "url": "https://en.wikipedia.org/wiki/Electricity_sector_in_India"
+    },
+    "index": 3
+  },
+  "sem4_power1_2018_36_q1_s4": {
+    "text": "The function of steel wire in an ACSR conductor is to",
+    "options": [
+      "compensate for skin effect",
+      "take care of surges",
+      "provide additional mechanical strength",
+      "reduce inductance"
+    ],
+    "body": "In an ACSR conductor, the central galvanized steel core provides high tensile/mechanical strength so longer spans can be used.",
+    "citation": {
+      "label": "Wikipedia — Aluminium-conductor steel-reinforced cable",
+      "url": "https://en.wikipedia.org/wiki/Aluminium-conductor_steel-reinforced_cable"
+    },
+    "index": 2
+  },
+  "sem4_power1_2018_36_q1_s5": {
+    "text": "Corona is accompanied by",
+    "options": [
+      "violet visible discharge in darkness",
+      "hissing sound",
+      "power loss",
+      "All of the above"
+    ],
+    "body": "Corona discharge on high-voltage overhead lines is accompanied by a faint violet glow (visible in darkness), a hissing sound, ozone formation, and power loss.",
+    "citation": {
+      "label": "Wikipedia — Corona discharge",
+      "url": "https://en.wikipedia.org/wiki/Corona_discharge"
+    },
+    "index": 3
+  },
+  "sem4_power1_2018_36_q1_s6": {
+    "text": "The conductor carries more current on the surface in comparison to its core. This phenomenon is called the",
+    "options": [
+      "skin effect",
+      "corona",
+      "Ferranti effect",
+      "Lenz's effect"
+    ],
+    "body": "The tendency of alternating current to concentrate near the outer surface of a conductor at higher frequencies is called the skin effect.",
+    "citation": {
+      "label": "Wikipedia — Skin effect",
+      "url": "https://en.wikipedia.org/wiki/Skin_effect"
+    },
+    "index": 0
+  },
+  "sem4_power1_2018_36_q1_s7": {
+    "text": "Ferranti effect happens in transmission line when the line is",
+    "options": [
+      "short and loaded",
+      "long and loaded",
+      "long and unloaded",
+      "None of the above"
+    ],
+    "body": "The Ferranti effect (receiving-end voltage rising above sending-end voltage) occurs on long transmission lines operating under no-load or very light-load conditions.",
+    "citation": {
+      "label": "Wikipedia — Ferranti effect",
+      "url": "https://en.wikipedia.org/wiki/Ferranti_effect"
+    },
+    "index": 2
+  },
+  "sem4_power1_2018_36_q1_s8": {
+    "text": "A transmission line is distortionless if",
+    "options": [
+      "\\( RG = LC \\)",
+      "\\( RC = GL \\)",
+      "\\( R/C = G/L \\)",
+      "\\( R = G \\)"
+    ],
+    "body": "By the Heaviside condition, a transmission line is distortionless when \\(\\frac{R}{L} = \\frac{G}{C}\\), which rearranges to \\(RC = GL\\).",
+    "citation": {
+      "label": "Wikipedia — Heaviside condition",
+      "url": "https://en.wikipedia.org/wiki/Heaviside_condition"
+    },
+    "index": 1
+  },
+  "sem4_power1_2018_36_q1_s9": {
+    "text": "The receiving-end voltage of a transmission line will be greater than the sending-end voltage if the load is",
+    "options": [
+      "greater than SIL (surge impedance loading)",
+      "less than SIL",
+      "equal to SIL",
+      "None of the above"
+    ],
+    "body": "When a transmission line is loaded below its surge impedance loading (SIL), it generates excess reactive power (behaves capacitively), causing the receiving-end voltage to exceed the sending-end voltage.",
+    "citation": {
+      "label": "Wikipedia — Ferranti effect",
+      "url": "https://en.wikipedia.org/wiki/Ferranti_effect"
+    },
+    "index": 1
+  },
+  "sem4_power1_2018_36_q1_s10": {
+    "text": "Capacitor grading of cable means",
+    "options": [
+      "use of dielectrics in different concentrations",
+      "introduction of capacitances at various lengths of cable to counter the effect of inductance",
+      "use of dielectric of different permittivities",
+      "grading according to capacitance per km length of the cable"
+    ],
+    "body": "Capacitance grading of an underground cable uses concentric layers of insulating dielectrics with different relative permittivities (higher permittivity near the conductor) to make the electric stress distribution more uniform.",
+    "citation": {
+      "label": "Wikipedia — Permittivity",
+      "url": "https://en.wikipedia.org/wiki/Permittivity"
+    },
+    "index": 2
+  },
+  "sem2_emachines2_2026_103403_q1_s1": {
+    "text": "A coil having a coil span equal to one pole pitch is known as a",
+    "options": [
+      "Short-pitched coil",
+      "Full-pitch coil",
+      "Fractional-pitch coil",
+      "Concentrated coil"
+    ],
+    "body": "A coil whose span equals one full pole pitch (180° electrical) is called a full-pitch coil.",
+    "citation": {
+      "label": "Wikipedia — Winding factor",
+      "url": "https://en.wikipedia.org/wiki/Winding_factor"
+    },
+    "index": 1
+  },
+  "sem2_emachines2_2026_103403_q1_s2": {
+    "text": "Which of the following is an advantage of using distributed windings over concentrated windings in AC machines?",
+    "options": [
+      "Increases the total induced EMF",
+      "Requires less copper for end connections",
+      "Improves waveform of generated EMF and reduces harmonics",
+      "Decreases the cooling surface area"
+    ],
+    "body": "Distributing the stator winding across several slots per pole per phase produces a more sinusoidal EMF waveform, reduces harmonic content, and improves heat dissipation.",
+    "citation": {
+      "label": "Wikipedia — Winding factor",
+      "url": "https://en.wikipedia.org/wiki/Winding_factor"
+    },
+    "index": 2
+  },
+  "sem2_emachines2_2026_103403_q1_s3": {
+    "text": "A single-phase alternating current flowing through a stationary single-phase winding produces an air-gap magnetic field that:",
+    "options": [
+      "Rotates at synchronous speed",
+      "Pulsates along a fixed space axis",
+      "Remains constant in magnitude and direction",
+      "Rotates at slip speed"
+    ],
+    "body": "A stationary single-phase winding carrying alternating current produces a magnetic field that pulsates sinusoidally in time along a fixed axis in space.",
+    "citation": {
+      "label": "Wikipedia — Single-phase induction motor",
+      "url": "https://en.wikipedia.org/wiki/AC_motor"
+    },
+    "index": 1
+  },
+  "sem2_emachines2_2026_103403_q1_s4": {
+    "text": "If two of the three phase leads connected to a three-phase stator winding are interchanged, the direction of rotation of the stator magnetic field will",
+    "options": [
+      "Remain unchanged",
+      "Reduce to zero",
+      "Reverse",
+      "Alternate periodically"
+    ],
+    "body": "Interchanging any two of the three supply phase leads reverses the phase sequence (e.g., ABC to ACB), which reverses the direction of the rotating stator magnetic field.",
+    "citation": {
+      "label": "Wikipedia — Rotating magnetic field",
+      "url": "https://en.wikipedia.org/wiki/Rotating_magnetic_field"
+    },
+    "index": 2
+  },
+  "sem2_emachines2_2026_103403_q1_s5": {
+    "text": "The slip of an induction motor at standstill is",
+    "options": [
+      "0",
+      "−1",
+      "1",
+      "Infinity"
+    ],
+    "body": "Slip is defined as \\(s = \\frac{N_s - N_r}{N_s}\\). At standstill (\\(N_r = 0\\)), the slip is \\(s = 1\\).",
+    "citation": {
+      "label": "Wikipedia — Induction motor",
+      "url": "https://en.wikipedia.org/wiki/Induction_motor"
+    },
+    "index": 2
+  },
+  "sem2_emachines2_2026_103403_q1_s6": {
+    "text": "If the supply voltage to an induction motor is reduced by 10%, the maximum torque reduces by approximately",
+    "options": [
+      "10%",
+      "25%",
+      "19%",
+      "5%"
+    ],
+    "body": "Maximum (breakdown) torque is proportional to the square of the supply voltage (\\(T_{\\max} \\propto V^2\\)). If voltage drops to \\(0.9V\\), torque becomes \\(0.9^2 = 0.81\\) of original, a reduction of \\(19\\%\\).",
+    "citation": {
+      "label": "Wikipedia — Induction motor",
+      "url": "https://en.wikipedia.org/wiki/Induction_motor"
+    },
+    "index": 2
+  },
+  "sem2_emachines2_2026_103403_q1_s7": {
+    "text": "If the forward slip of a single-phase induction motor is \"s\", then its backward slip \"s_(b)\", is",
+    "options": [
+      "s",
+      "2-s",
+      "1-s",
+      "1+s"
+    ],
+    "body": "In double revolving field theory, if the rotor slip relative to the forward-rotating field is \\(s = \\frac{N_s - N_r}{N_s}\\), the slip relative to the backward-rotating field is \\(s_b = \\frac{N_s + N_r}{N_s} = 2 - s\\).",
+    "citation": {
+      "label": "Wikipedia — Single-phase induction motor",
+      "url": "https://en.wikipedia.org/wiki/AC_motor"
+    },
+    "index": 1
+  },
+  "sem2_emachines2_2026_103403_q1_s8": {
+    "text": "In a cylindrical rotor synchronous alternator, armature reaction at unity power factor is purely",
+    "options": [
+      "Demagnetizing",
+      "Cross-magnetizing",
+      "Magnetizing",
+      "Distorting and magnetizing"
+    ],
+    "body": "At unity power factor, the armature current is in phase with the induced EMF, so the armature MMF is displaced 90° from the main field axis and is purely cross-magnetizing (distorting).",
+    "citation": {
+      "label": "Wikipedia — Alternator",
+      "url": "https://en.wikipedia.org/wiki/Alternator"
+    },
+    "index": 1
+  },
+  "sem2_emachines2_2026_103403_q1_s9": {
+    "text": "V-curves of a synchronous motor illustrate the relationship between",
+    "options": [
+      "Armature current and field current at constant load",
+      "Torque and slip",
+      "Power factor and terminal voltage",
+      "Speed and excitation current"
+    ],
+    "body": "V-curves of a synchronous motor plot armature current (\\(I_a\\)) on the vertical axis against DC field excitation current (\\(I_f\\)) on the horizontal axis for constant shaft load.",
+    "citation": {
+      "label": "Wikipedia — Synchronous motor",
+      "url": "https://en.wikipedia.org/wiki/Synchronous_motor"
+    },
+    "index": 0
+  },
+  "sem2_emachines2_2026_103403_q1_s10": {
+    "text": "If a stepper motor has 4 rotor teeth and 3 stator phases (6 poles), its step angle is",
+    "options": [
+      "15 Degree",
+      "45 Degree",
+      "30 Degree",
+      "60 Degree"
+    ],
+    "body": "For a variable-reluctance stepper motor with \\(m = 3\\) stator phases (6 poles) and \\(N_r = 4\\) rotor teeth, the step angle is \\(\\theta_s = \\frac{360^\\circ}{m N_r} = \\frac{360^\\circ}{3 \\times 4} = 30^\\circ\\).",
+    "citation": {
+      "label": "Wikipedia — Stepper motor",
+      "url": "https://en.wikipedia.org/wiki/Stepper_motor"
+    },
+    "index": 2
+  },
+  "sem3_emachines2_2019_19_q1_s1": {
+    "text": "The pitch factor for a two-thirds short-pitch coil is",
+    "options": [
+      "0.5",
+      "0.66",
+      "0.866",
+      "0.707"
+    ],
+    "body": "A two-thirds pitch coil has chording angle \\(\\alpha = \\left(1 - \\frac{2}{3}\\right)\\times 180^\\circ = 60^\\circ\\). Its pitch factor is \\(k_p = \\cos(\\alpha/2) = \\cos 30^\\circ = \\frac{\\sqrt{3}}{2} \\approx 0.866\\).",
+    "citation": {
+      "label": "Wikipedia — Winding factor",
+      "url": "https://en.wikipedia.org/wiki/Winding_factor"
+    },
+    "index": 2
+  },
+  "sem3_emachines2_2019_19_q1_s2": {
+    "text": "The speed regulation of a synchronous motor is",
+    "options": [
+      "unity",
+      "zero",
+      "infinity",
+      "always less than one"
+    ],
+    "body": "A synchronous motor runs at exact constant synchronous speed from no-load to full-load (until pull-out), so its speed regulation is zero.",
+    "citation": {
+      "label": "Wikipedia — Synchronous motor",
+      "url": "https://en.wikipedia.org/wiki/Synchronous_motor"
+    },
+    "index": 1
+  },
+  "sem3_emachines2_2019_19_q1_s3": {
+    "text": "The armature flux helps the main field flux when the load power factor is",
+    "options": [
+      "unity",
+      "zero-lagging",
+      "0.8 lagging",
+      "zero-leading"
+    ],
+    "body": "In a synchronous alternator, a purely capacitive (zero-leading power factor) load produces an armature reaction flux that aids (magnetizes) the main field flux.",
+    "citation": {
+      "label": "Wikipedia — Alternator",
+      "url": "https://en.wikipedia.org/wiki/Alternator"
+    },
+    "index": 3
+  },
+  "sem3_emachines2_2019_19_q1_s4": {
+    "text": "In alternators, damper windings are used to",
+    "options": [
+      "reduce eddy-current loss",
+      "prevent hunting",
+      "make the rotor dynamically balanced",
+      "reduce armature reaction"
+    ],
+    "body": "Damper (amortisseur) windings embedded in the pole faces of synchronous machines carry induced currents during speed oscillations and develop damping torque to prevent hunting.",
+    "citation": {
+      "label": "Wikipedia — Alternator",
+      "url": "https://en.wikipedia.org/wiki/Alternator"
+    },
+    "index": 1
+  },
+  "sem3_emachines2_2019_19_q1_s5": {
+    "text": "In a split-phase motor, the running winding should have",
+    "options": [
+      "high resistance and low inductance",
+      "high resistance and high inductance",
+      "low resistance and high inductance",
+      "low resistance and low inductance"
+    ],
+    "body": "In a split-phase single-phase induction motor, the main (running) winding is designed with low resistance and high inductive reactance, while the auxiliary winding has high resistance and low reactance to create a phase difference at starting.",
+    "citation": {
+      "label": "Wikipedia — Single-phase induction motor",
+      "url": "https://en.wikipedia.org/wiki/AC_motor"
+    },
+    "index": 2
+  },
+  "sem3_emachines2_2019_19_q1_s6": {
+    "text": "In a capacitor start and run motors, the function of the running capacitor in series with the auxiliary winding is to",
+    "options": [
+      "improve power factor",
+      "reduce fluctuations in torque",
+      "increase overload capacity",
+      "improve torque"
+    ],
+    "body": "In a capacitor-start capacitor-run motor, the permanently connected running capacitor keeps the auxiliary winding energized during running, which improves the running power factor (and also reduces torque pulsation and raises efficiency).",
+    "citation": {
+      "label": "Wikipedia — Single-phase induction motor",
+      "url": "https://en.wikipedia.org/wiki/AC_motor"
+    },
+    "index": 0
+  },
+  "sem3_emachines2_2019_19_q1_s7": {
+    "text": "In case the field of a synchronous motor is under excited, the power factor will be",
+    "options": [
+      "leading",
+      "lagging",
+      "zero",
+      "unity"
+    ],
+    "body": "An under-excited synchronous motor draws magnetizing reactive power from the AC supply and therefore operates at a lagging power factor.",
+    "citation": {
+      "label": "Wikipedia — Synchronous motor",
+      "url": "https://en.wikipedia.org/wiki/Synchronous_motor"
+    },
+    "index": 1
+  },
+  "sem3_emachines2_2019_19_q1_s8": {
+    "text": "When the excitation of an unloaded salient pole synchronous motor gets disconnected",
+    "options": [
+      "the motor will burn",
+      "the motor will stop",
+      "the motor will run as a reluctance motor at the same speed",
+      "the motor will run as a reluctance motor at a lower speed"
+    ],
+    "body": "A salient-pole synchronous motor develops reluctance torque even without DC field excitation. If unloaded and excitation is lost, it continues to run at synchronous speed as a reluctance motor.",
+    "citation": {
+      "label": "Wikipedia — Reluctance motor",
+      "url": "https://en.wikipedia.org/wiki/Reluctance_motor"
+    },
+    "index": 2
+  },
+  "sem3_emachines2_2019_19_q1_s9": {
+    "text": "The back e.m.f. setup in the stator of a synchronous motor will depend on",
+    "options": [
+      "rotor speed only",
+      "rotor excitation only",
+      "rotor excitation and speed",
+      "coupling angle, rotor speed and excitation"
+    ],
+    "body": "The generated back EMF in a synchronous motor is \\(E_b = 4.44 f \\Phi T k_w\\), which depends on the rotor speed (through frequency \\(f\\)) and rotor DC excitation (through flux \\(\\Phi\\)).",
+    "citation": {
+      "label": "Wikipedia — Synchronous motor",
+      "url": "https://en.wikipedia.org/wiki/Synchronous_motor"
+    },
+    "index": 2
+  },
+  "sem3_emachines2_2019_19_q1_s10": {
+    "text": "If two mechanically coupled alternators deliver power at 50 Hz and 60 Hz respectively, then the highest speed of alternators will be",
+    "options": [
+      "1200 r.p.m.",
+      "1500 r.p.m.",
+      "600 r.p.m.",
+      "300 r.p.m."
+    ],
+    "body": "For mechanically coupled alternators running at the same speed \\(N\\), \\(\\frac{120\\times 50}{P_1} = \\frac{120\\times 60}{P_2} \\implies \\frac{P_2}{P_1} = \\frac{6}{5}\\). The smallest even pole counts are \\(P_1 = 10, P_2 = 12\\), giving the highest speed \\(N = \\frac{120 \\times 50}{10} = 600\\text{ r.p.m.}\\)",
+    "citation": {
+      "label": "Wikipedia — Alternator",
+      "url": "https://en.wikipedia.org/wiki/Alternator"
+    },
+    "index": 2
+  },
+  "sem3_emachines2_2022_18_q1_s1": {
+    "text": "The pitch factor, in rotating electrical machinery, is defined as the ratio of resultant emf of a",
+    "options": [
+      "full-pitched coil to that of a chorded coil",
+      "full-pitched coil to the phase emf",
+      "chorded coil to the phase emf",
+      "chorded coil to that of a full-pitched coil"
+    ],
+    "body": "Pitch factor (coil-span factor) is defined as the ratio of the vector sum of EMFs in a short-pitched (chorded) coil to the arithmetic sum (EMF of a full-pitched coil): \\(k_p = \\cos(\\alpha/2)\\).",
+    "citation": {
+      "label": "Wikipedia — Winding factor",
+      "url": "https://en.wikipedia.org/wiki/Winding_factor"
+    },
+    "index": 3
+  },
+  "sem3_emachines2_2022_18_q1_s2": {
+    "text": "For a 3 phase uniformly distributed narrow-spread winding, and the distribution factor is",
+    "options": [
+      "0.9",
+      "0.955",
+      "0.827",
+      "0.97"
+    ],
+    "body": "For a uniformly distributed 3-phase narrow-spread winding (phase spread \\(\\beta = 60^\\circ = \\pi/3\\text{ rad}\\)), the distribution factor is \\(k_d = \\frac{\\sin(\\beta/2)}{\\beta/2} = \\frac{\\sin 30^\\circ}{\\pi/6} = \\frac{3}{\\pi} \\approx 0.955\\).",
+    "citation": {
+      "label": "Wikipedia — Winding factor",
+      "url": "https://en.wikipedia.org/wiki/Winding_factor"
+    },
+    "index": 1
+  },
+  "sem3_emachines2_2022_18_q1_s3": {
+    "text": "MMF is related to",
+    "options": [
+      "ampere turns",
+      "voltage turns",
+      "ampere hours",
+      "voltage hours",
+      "None of the above"
+    ],
+    "body": "Magnetomotive force (MMF) is the product of current and number of turns (\\(\\mathcal{F} = NI\\)), measured in ampere-turns.",
+    "citation": {
+      "label": "Wikipedia — Magnetomotive force",
+      "url": "https://en.wikipedia.org/wiki/Magnetomotive_force"
+    },
+    "index": 0
+  },
+  "sem3_emachines2_2022_18_q1_s4": {
+    "text": "When a single-phase winding is excited by an alternating current, then which of the following statements is correct?",
+    "options": [
+      "It produces one stationary MMF wave",
+      "Produced MMF wave pulsates along its magnetic axis",
+      "It does not produce two counters rotating MMF wave",
+      "All of the above"
+    ],
+    "body": "Ungraded: Both (a) \"stationary MMF wave\" and (b) \"pulsates along its magnetic axis\" are true descriptions of a single-phase AC winding field, whereas (c) is false by double revolving field theory (a pulsating wave decomposes into two counter-rotating waves). Therefore \"All of the above\" is invalid and two single options are simultaneously true.",
+    "citation": {
+      "label": "Wikipedia — Single-phase induction motor",
+      "url": "https://en.wikipedia.org/wiki/AC_motor"
+    }
+  },
+  "sem3_emachines2_2022_18_q1_s5": {
+    "text": "Three-phase voltages are applied to the three windings of an electrical machine. If any two supply terminals are interchanged, then the rotating MMF wave",
+    "options": [
+      "direction reverses, amplitude alters",
+      "direction reverses, amplitude unaltered",
+      "direction remains same, amplitude alters",
+      "direction remains same, amplitude unaltered"
+    ],
+    "body": "Swapping any two of the three supply leads reverses the phase sequence, reversing the direction of rotation of the MMF wave while leaving its amplitude (\\(1.5\\,F_m\\)) unchanged.",
+    "citation": {
+      "label": "Wikipedia — Rotating magnetic field",
+      "url": "https://en.wikipedia.org/wiki/Rotating_magnetic_field"
+    },
+    "index": 1
+  },
+  "sem3_emachines2_2022_18_q1_s6": {
+    "text": "An induction motor can be said analogous to",
+    "options": [
+      "transformer",
+      "synchronous motor",
+      "universal motor",
+      "stepper motor"
+    ],
+    "body": "Because stator excitation induces rotor currents by electromagnetic induction with no conductive connection, an induction motor operates as a rotating transformer (with a secondary that is short-circuited or closed through slip rings).",
+    "citation": {
+      "label": "Wikipedia — Induction motor",
+      "url": "https://en.wikipedia.org/wiki/Induction_motor"
+    },
+    "index": 0
+  },
+  "sem3_emachines2_2022_18_q1_s7": {
+    "text": "No-load current in induction motor is 10%-20% of full-load current and the no-load current of transformer is 2%-6%.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "body": "False. Because of the air gap, the magnetizing (no-load) current of a three-phase induction motor is typically 25%–40% (sometimes up to 50% in small machines) of full-load current, substantially higher than 10%–20%, while a power transformer draws about 2%–6%.",
+    "citation": {
+      "label": "Wikipedia — Induction motor",
+      "url": "https://en.wikipedia.org/wiki/Induction_motor"
+    },
+    "index": 1
+  },
+  "sem3_emachines2_2022_18_q1_s9": {
+    "text": "A shaded pole motor is one of the types of",
+    "options": [
+      "DC shunt motor",
+      "differentially compounded DC motor",
+      "synchronous motor",
+      "single-phase induction motor"
+    ],
+    "body": "A shaded-pole motor is a small, inexpensive type of single-phase AC induction motor that uses a copper shading ring on part of each salient pole to create a weak rotating field for starting.",
+    "citation": {
+      "label": "Wikipedia — Shaded-pole motor",
+      "url": "https://en.wikipedia.org/wiki/Shaded-pole_motor"
+    },
+    "index": 3
+  },
+  "sem3_emachines2_2022_18_q1_s10": {
+    "text": "Which of the following special motors has rotor movement in discrete step?",
+    "options": [
+      "Stepper motor",
+      "Reluctance motor",
+      "Servomotor",
+      "Hysteresis motor"
+    ],
+    "body": "A stepper motor divides a full rotation into discrete angular steps, moving one fixed step per input control pulse.",
+    "citation": {
+      "label": "Wikipedia — Stepper motor",
+      "url": "https://en.wikipedia.org/wiki/Stepper_motor"
+    },
+    "index": 0
+  },
+  "sem3_emachines2_2024_17_q1_s2": {
+    "text": "In V/f control (voltage-to-frequency control), if both voltage and frequency are reduced while keeping the ratio constant, the maximum torque of the motor:",
+    "options": [
+      "Increases significantly",
+      "Decreases significantly",
+      "Remains approximately the same",
+      "Depends solely on rotor resistance"
+    ],
+    "body": "Maintaining a constant \\(V/f\\) ratio keeps the air-gap magnetic flux (\\(\\Phi \\propto V/f\\)) approximately constant, so the maximum (pull-out) torque of the induction motor remains nearly constant across the control range (neglecting stator resistance drop at very low frequencies).",
+    "citation": {
+      "label": "Wikipedia — Variable-frequency drive",
+      "url": "https://en.wikipedia.org/wiki/Variable-frequency_drive"
+    },
+    "index": 2
+  },
+  "sem3_emachines2_2024_17_q1_s3": {
+    "text": "Hysteresis motors are particularly suited for applications requiring:",
+    "options": [
+      "High starting torque under heavy loads",
+      "Precise speed control with low ripple",
+      "Rapid acceleration and deceleration",
+      "High torque density for industrial drives"
+    ],
+    "body": "Hysteresis motors run smoothly, quietly, and at exact synchronous speed with very low torque ripple, making them well suited for precision timing, audio, and constant-speed applications.",
+    "citation": {
+      "label": "Wikipedia — Hysteresis motor",
+      "url": "https://en.wikipedia.org/wiki/AC_motor"
+    },
+    "index": 1
+  },
+  "sem3_emachines2_2024_17_q1_s4": {
+    "text": "One disadvantage often encountered with reluctance motors is:",
+    "options": [
+      "High maintenance due to brush wear",
+      "Complex and noisy operation",
+      "Requirement for external excitation",
+      "Excessive starting current"
+    ],
+    "body": "Reluctance motors (especially switched reluctance types) are known for higher acoustic noise, vibration, and torque ripple compared with conventional induction or permanent-magnet motors.",
+    "citation": {
+      "label": "Wikipedia — Reluctance motor",
+      "url": "https://en.wikipedia.org/wiki/Reluctance_motor"
+    },
+    "index": 1
+  },
+  "sem3_emachines2_2024_17_q1_s5": {
+    "text": "The term \"step angle\" in a stepper motor refers to:",
+    "options": [
+      "The angle between the stator poles",
+      "The maximum rotation of the motor at full load",
+      "The angular displacement per input pulse",
+      "The phase shift between different windings"
+    ],
+    "body": "The step angle of a stepper motor is the angular rotation (displacement) produced by the rotor for each input electrical pulse.",
+    "citation": {
+      "label": "Wikipedia — Stepper motor",
+      "url": "https://en.wikipedia.org/wiki/Stepper_motor"
+    },
+    "index": 2
+  },
+  "sem3_emachines2_2024_17_q1_s6": {
+    "text": "In a brushless DC motor, electronic commutation is performed by:",
+    "options": [
+      "A built-in commutator and brushes",
+      "An external electronic controller",
+      "The natural inductance of the stator",
+      "Permanent magnets on the stator"
+    ],
+    "body": "A brushless DC (BLDC) motor replaces the mechanical commutator and brushes with an external electronic inverter/controller switched using rotor position feedback.",
+    "citation": {
+      "label": "Wikipedia — Brushless DC electric motor",
+      "url": "https://en.wikipedia.org/wiki/Brushless_DC_electric_motor"
+    },
+    "index": 1
+  },
+  "sem3_emachines2_2024_17_q1_s7": {
+    "text": "Short-pitch (or chorded) windings are used in AC machines primarily to:",
+    "options": [
+      "Increase the induced fundamental EMF",
+      "Reduce the harmonic content (with a slight reduction in fundamental EMF)",
+      "Simplify the winding process",
+      "Increase the number of coils per phase"
+    ],
+    "body": "Short-pitching (chording) a coil reduces or eliminates specific slot/space harmonics in the generated EMF waveform at the cost of a small reduction in the fundamental EMF.",
+    "citation": {
+      "label": "Wikipedia — Winding factor",
+      "url": "https://en.wikipedia.org/wiki/Winding_factor"
+    },
+    "index": 1
+  },
+  "sem3_emachines2_2024_17_q1_s8": {
+    "text": "Compared to a distributed winding, a concentrated winding:",
+    "options": [
+      "Has a higher winding factor",
+      "Produces an EMF with a more sinusoidal waveform",
+      "Exhibits a lower distribution factor, leading to higher harmonic content",
+      "Is always used for high-power applications"
+    ],
+    "body": "A concentrated winding has all conductors of a phase under a single pole placed in one slot, giving a distribution factor \\(k_d = 1\\) (higher than a distributed winding where \\(k_d < 1\\)), and therefore a higher winding factor for the same coil pitch (though with higher harmonic content).",
+    "citation": {
+      "label": "Wikipedia — Winding factor",
+      "url": "https://en.wikipedia.org/wiki/Winding_factor"
+    },
+    "index": 0
+  },
+  "sem3_emachines2_2024_17_q1_s9": {
+    "text": "At the minimum point on the V-curve of a synchronous machine, the armature current is minimum because:",
+    "options": [
+      "The machine is under-excited",
+      "The machine is over-excited",
+      "The armature reaction is minimized (approximately balanced), leading to nearly unity power factor",
+      "The field current is zero"
+    ],
+    "body": "At the minimum of a synchronous motor V-curve, excitation is adjusted to normal excitation where the motor operates at unity power factor (no reactive current component drawn), so the armature current reaches its minimum value.",
+    "citation": {
+      "label": "Wikipedia — Synchronous motor",
+      "url": "https://en.wikipedia.org/wiki/Synchronous_motor"
+    },
+    "index": 2
+  },
+  "sem3_emachines2_2024_17_q1_s10": {
+    "text": "When two alternators are paralleled. if one is over-excited and the other under-excited. then:",
+    "options": [
+      "Both will share active load equally regardless of excitation",
+      "The over-excited unit will supply reactive power while the under-excited unit will absorb reactive power",
+      "The alternators will not be able to share load at all",
+      "Only the over-excited alternator will supply both active and reactive power"
+    ],
+    "body": "For paralleled alternators connected to a common bus, excitation controls reactive power sharing: the over-excited machine supplies (exports) lagging reactive power while the under-excited machine absorbs reactive power.",
+    "citation": {
+      "label": "Wikipedia — Alternator",
+      "url": "https://en.wikipedia.org/wiki/Alternator"
+    },
+    "index": 1
+  },
+  "sem3_power2_2024_103601_q1_s1": {
+    "text": "The inertia constant of two machines are respectively 30 and 42 MJ per MVA. When the change in frequency due to change in load in first machine is 12 Hz, the change in the second machine frequency will be",
+    "options": [
+      "10 Hz",
+      "12 Hz",
+      "15 Hz",
+      "42 Hz"
+    ],
+    "body": "Ungraded: The question does not specify whether the two machines are synchronized on the same grid or independent with equal MVA bases. If independent with equal load disturbance and equal rating, \\(H_1 \\Delta f_1 = H_2 \\Delta f_2 \\implies \\Delta f_2 = \\frac{30 \\times 12}{42} = 8.57\\text{ Hz}\\), which is not listed among the options. If tightly synchronized, both experience the same 12 Hz change.",
+    "citation": {
+      "label": "Wikipedia — Swing equation",
+      "url": "https://en.wikipedia.org/wiki/Power_system_stability"
+    }
+  },
+  "sem3_power2_2024_103601_q1_s2": {
+    "text": "Maximum short circuit current occurs due to",
+    "options": [
+      "L-L-L-G fault",
+      "L-L fault",
+      "L-G fault",
+      "L-L-G fault"
+    ],
+    "body": "In general power system fault studies, a symmetrical three-phase-to-ground (L-L-L-G) fault is considered the most severe and usually produces the highest short-circuit current (unless a bus has very low zero-sequence impedance).",
+    "citation": {
+      "label": "Wikipedia — Fault (power engineering)",
+      "url": "https://en.wikipedia.org/wiki/Fault_(power_engineering)"
+    },
+    "index": 0
+  },
+  "sem3_power2_2024_103601_q1_s3": {
+    "text": "A 11 kV, 10 MVA alternator has impedance of 0.10 pu when referred to its ratings as bases. The new value for base as 110 kV, 20 MVA will be",
+    "options": [
+      "0.002 pu",
+      "0.20 pu",
+      "0.10 pu",
+      "0.02 pu"
+    ],
+    "body": "\\(Z_{\\text{new}} = Z_{\\text{old}} \\left(\\frac{S_{\\text{new}}}{S_{\\text{old}}}\\right) \\left(\\frac{V_{\\text{old}}}{V_{\\text{new}}}\\right)^2 = 0.10 \\times \\frac{20}{10} \\times \\left(\\frac{11}{110}\\right)^2 = 0.10 \\times 2 \\times 0.01 = 0.002\\text{ p.u.}\\)",
+    "citation": {
+      "label": "Wikipedia — Per-unit system",
+      "url": "https://en.wikipedia.org/wiki/Per-unit_system"
+    },
+    "index": 0
+  },
+  "sem3_power2_2024_103601_q1_s4": {
+    "text": "The negative sequence component of voltage is equal to",
+    "options": [
+      "Positive sequence component with reverse direction",
+      "Same as positive sequence component",
+      "Complex conjugate of positive sequence component",
+      "None of these"
+    ],
+    "body": "In symmetrical components, the negative-sequence system consists of three balanced phasors of equal magnitude displaced by \\(120^\\circ\\) rotating in the reverse phase sequence compared with the positive-sequence system.",
+    "citation": {
+      "label": "Wikipedia — Symmetrical components",
+      "url": "https://en.wikipedia.org/wiki/Symmetrical_components"
+    },
+    "index": 0
+  },
+  "sem3_power2_2024_103601_q1_s5": {
+    "text": "The per unit impedances of a transformer referred from the primary and secondary side are",
+    "options": [
+      "equal",
+      "Inversely proportional to square of transformation ratio of transformer",
+      "Proportional to square of transformation ratio of transformer",
+      "None of the above"
+    ],
+    "body": "When rated voltages and MVA are chosen as the base quantities on both sides of a transformer, the per-unit impedance referred to the primary side equals the per-unit impedance referred to the secondary side.",
+    "citation": {
+      "label": "Wikipedia — Per-unit system",
+      "url": "https://en.wikipedia.org/wiki/Per-unit_system"
+    },
+    "index": 0
+  },
+  "sem3_power2_2024_103601_q1_s6": {
+    "text": "Convergence of power flow is always assured in case of",
+    "options": [
+      "Newton-Raphson method",
+      "Gauss Method",
+      "Gauss-Seidal method",
+      "Both (i) and (iii)"
+    ],
+    "body": "In standard power-flow courses, the Newton–Raphson method is favored for its strong quadratic convergence properties and reliability across large networks compared with Gauss–Seidel (though mathematically convergence still depends on a reasonable initial guess).",
+    "citation": {
+      "label": "Wikipedia — Power-flow study",
+      "url": "https://en.wikipedia.org/wiki/Power-flow_study"
+    },
+    "index": 0
+  },
+  "sem3_power2_2024_103601_q1_s7": {
+    "text": "Load flow study is carried out for",
+    "options": [
+      "Fault calculation",
+      "Stability study",
+      "System planning",
+      "All of the above"
+    ],
+    "body": "Load-flow (power-flow) studies provide steady-state bus voltages and line flows used for system planning, transient stability initialization, and fault calculations.",
+    "citation": {
+      "label": "Wikipedia — Power-flow study",
+      "url": "https://en.wikipedia.org/wiki/Power-flow_study"
+    },
+    "index": 3
+  },
+  "sem3_power2_2024_103601_q1_s8": {
+    "text": "For the following method of load flow analysis number of iterations does not depend on the size of the system under study",
+    "options": [
+      "Gauss Seidal method",
+      "Both of these",
+      "Newton Raphson Method",
+      "None of these"
+    ],
+    "body": "The number of iterations required for convergence in the Newton–Raphson load-flow method is virtually independent of the size (number of buses) of the power system.",
+    "citation": {
+      "label": "Wikipedia — Power-flow study",
+      "url": "https://en.wikipedia.org/wiki/Power-flow_study"
+    },
+    "index": 2
+  },
+  "sem3_power2_2024_103601_q1_s9": {
+    "text": "The most accurate solution can be achieved by",
+    "options": [
+      "Gauss-Seidal method",
+      "Fast Decoupled method",
+      "Newton Raphson Method",
+      "Both (i) and (iii)"
+    ],
+    "body": "The Newton–Raphson method solves the full nonlinear power-flow equations without the decoupling approximations of Fast Decoupled Load Flow and converges rapidly to high accuracy.",
+    "citation": {
+      "label": "Wikipedia — Power-flow study",
+      "url": "https://en.wikipedia.org/wiki/Power-flow_study"
+    },
+    "index": 2
+  },
+  "sem3_power2_2024_103601_q1_s10": {
+    "text": "In an admittance matrix if a mutual admittance element is zero it means",
+    "options": [
+      "There is no connection between those two buses",
+      "The line connecting those buses is purely resistive",
+      "There is a transformer connected between those buses",
+      "None of the above"
+    ],
+    "body": "In the bus admittance matrix \\(Y_{\\text{bus}}\\), an off-diagonal (mutual) element \\(Y_{ij}\\) equals the negative of the admittance directly connecting buses \\(i\\) and \\(j\\); a zero value means no direct branch connects those two buses.",
+    "citation": {
+      "label": "Wikipedia — Nodal admittance matrix",
+      "url": "https://en.wikipedia.org/wiki/Nodal_admittance_matrix"
+    },
+    "index": 0
+  },
+  "sem4_power2_2017_43_q1_s1": {
+    "text": "Which of the following power stations is mainly used to cover peak load on the system?",
+    "options": [
+      "Coal-based thermal plant",
+      "Nuclear plant",
+      "Gas-based thermal plant",
+      "Pumped storage hydropower plant"
+    ],
+    "body": "Pumped-storage hydroelectric plants can start quickly and deliver large blocks of power on short notice, so they are widely used to meet peak load demand.",
+    "citation": {
+      "label": "Wikipedia — Pumped-storage hydroelectricity",
+      "url": "https://en.wikipedia.org/wiki/Pumped-storage_hydroelectricity"
+    },
+    "index": 3
+  },
+  "sem4_power2_2017_43_q1_s2": {
+    "text": "For the hydroelectric power plants",
+    "options": [
+      "operating cost is high and initial cost is high",
+      "operating cost is low and initial cost is high",
+      "operating cost is low and initial cost is low",
+      "operating cost is high and initial cost is low"
+    ],
+    "body": "Hydroelectric plants require a high initial capital cost for dams, tunnels, and civil works, but have very low operating and maintenance costs because water is a free fuel.",
+    "citation": {
+      "label": "Wikipedia — Hydroelectricity",
+      "url": "https://en.wikipedia.org/wiki/Hydroelectricity"
+    },
+    "index": 1
+  },
+  "sem4_power2_2017_43_q1_s3": {
+    "text": "On what factor, the fixed charge is dependent in a two-part tariff?",
+    "options": [
+      "Energy consumed",
+      "Peak load demand",
+      "Maximum demand",
+      "All of the above"
+    ],
+    "body": "In a two-part electricity tariff, the total charge equals a fixed charge proportional to the consumer's maximum demand (kW or kVA) plus a running charge proportional to the energy consumed (kWh).",
+    "citation": {
+      "label": "Wikipedia — Electricity pricing",
+      "url": "https://en.wikipedia.org/wiki/Electricity_pricing"
+    },
+    "index": 2
+  },
+  "sem4_power2_2017_43_q1_s4": {
+    "text": "Fault calculations using computer are usually done by",
+    "options": [
+      "\\( Y_{bus} \\) method",
+      "\\( Z_{bus} \\) method",
+      "All of the above",
+      "None of the above"
+    ],
+    "body": "Computer-based short-circuit (fault) studies commonly use the bus impedance matrix (\\(Z_{\\text{bus}}\\)) method because its diagonal and off-diagonal entries directly yield fault currents and bus voltages.",
+    "citation": {
+      "label": "Wikipedia — Zbus",
+      "url": "https://en.wikipedia.org/wiki/Zbus"
+    },
+    "index": 1
+  },
+  "sem4_power2_2017_43_q1_s5": {
+    "text": "What is the value of zero sequence current?",
+    "options": [
+      "Three times the current in neutral wire",
+      "\\( 1/3 \\) time the current in neutral wire",
+      "\\( \\sqrt{3} \\) times the current in neutral wire",
+      "Equal to the current in neutral wire"
+    ],
+    "body": "The zero-sequence current is \\(I_0 = \\frac{1}{3}(I_a + I_b + I_c) = \\frac{1}{3} I_n\\), i.e., one-third of the current flowing in the neutral wire.",
+    "citation": {
+      "label": "Wikipedia — Symmetrical components",
+      "url": "https://en.wikipedia.org/wiki/Symmetrical_components"
+    },
+    "index": 1
+  },
+  "sem4_power2_2017_43_q1_s6": {
+    "text": "The following sequence currents were recorded in a power system under a fault condition: \\( I_{\\text{positive}} = j1.753 \\text{ p.u.} \\), \\( I_{\\text{negative}} = -j0.6 \\text{ p.u.} \\), \\( I_{\\text{zero}} = -j1.153 \\text{ p.u.} \\) The fault is",
+    "options": [
+      "line to ground",
+      "three-phase",
+      "line to line to ground",
+      "line to line"
+    ],
+    "body": "Since \\(I_1 + I_2 + I_0 = j1.753 - j0.6 - j1.153 = 0\\) (so \\(I_a = 0\\)) while \\(I_0 \\neq 0\\) and \\(I_1 \\neq I_2\\), the fault is a double-line-to-ground (L-L-G) fault on phases b and c.",
+    "citation": {
+      "label": "Wikipedia — Fault (power engineering)",
+      "url": "https://en.wikipedia.org/wiki/Fault_(power_engineering)"
+    },
+    "index": 2
+  },
+  "sem4_power2_2017_43_q1_s7": {
+    "text": "If all the sequence voltages at the fault point in a power system are equal, then the fault is a",
+    "options": [
+      "line to line to ground fault",
+      "three-phase fault",
+      "double-line fault",
+      "single-line to ground fault"
+    ],
+    "body": "For a bolted double-line-to-ground (L-L-G) fault, the positive-, negative-, and zero-sequence networks are connected in parallel at the fault point, so \\(V_1 = V_2 = V_0\\).",
+    "citation": {
+      "label": "Wikipedia — Fault (power engineering)",
+      "url": "https://en.wikipedia.org/wiki/Fault_(power_engineering)"
+    },
+    "index": 0
+  },
+  "sem4_power2_2017_43_q1_s8": {
+    "text": "Which of the following networks gets affected by the method of neutral grounding?",
+    "options": [
+      "Zero sequence network",
+      "Positive sequence network",
+      "Negative sequence network",
+      "All of the above"
+    ],
+    "body": "Neutral grounding impedance (\\(Z_n\\)) appears as \\(3Z_n\\) exclusively in the zero-sequence network; positive- and negative-sequence networks are unaffected.",
+    "citation": {
+      "label": "Wikipedia — Symmetrical components",
+      "url": "https://en.wikipedia.org/wiki/Symmetrical_components"
+    },
+    "index": 0
+  },
+  "sem4_power2_2017_43_q1_s9": {
+    "text": "For 800 MJ stored energy in the rotor at synchronous speed, what is the inertia constant (H) for a 50-Hz, 4-pole turbo-generator rated 100 MVA, 11 kV?",
+    "options": [
+      "2 MJ/MVA",
+      "4 MJ/MVA",
+      "6 MJ/MVA",
+      "8 MJ/MVA"
+    ],
+    "body": "The inertia constant is \\(H = \\frac{\\text{Stored kinetic energy in MJ}}{\\text{Rated MVA}} = \\frac{800\\text{ MJ}}{100\\text{ MVA}} = 8\\text{ MJ/MVA}\\).",
+    "citation": {
+      "label": "Wikipedia — Power system stability",
+      "url": "https://en.wikipedia.org/wiki/Power_system_stability"
+    },
+    "index": 3
+  },
+  "sem4_power2_2017_43_q1_s10": {
+    "text": "Which of the following cannot be determined from equal area criterion?",
+    "options": [
+      "Critical clearing angle",
+      "Critical clearing time",
+      "Transient stability limit",
+      "Both (i) and (ii)"
+    ],
+    "body": "The equal area criterion directly yields the critical clearing angle and transient stability limit, but does not directly give the critical clearing time (which requires solving the swing equation over time).",
+    "citation": {
+      "label": "Wikipedia — Power system stability",
+      "url": "https://en.wikipedia.org/wiki/Power_system_stability"
+    },
+    "index": 1
+  },
+  "sem4_power2_2018_42_q1_s1": {
+    "text": "In thermal power plant, the dust of flue gas is trapped by",
+    "options": [
+      "precipitator",
+      "economiser",
+      "superheater",
+      "air preheater"
+    ],
+    "body": "An electrostatic precipitator (ESP) traps fly ash and dust particles from the flue gas of a coal-fired thermal power plant before the gas exits through the chimney.",
+    "citation": {
+      "label": "Wikipedia — Electrostatic precipitator",
+      "url": "https://en.wikipedia.org/wiki/Electrostatic_precipitator"
+    },
+    "index": 0
+  },
+  "sem4_power2_2018_42_q1_s2": {
+    "text": "The pulverized coal is",
+    "options": [
+      "coal free from ash",
+      "non-smoking coal",
+      "coal which burns for long time",
+      "coal broken into fine particle"
+    ],
+    "body": "Pulverized coal is coal crushed/ground into a very fine powder so that it burns rapidly and completely in suspension inside a boiler furnace.",
+    "citation": {
+      "label": "Wikipedia — Pulverized coal-fired boiler",
+      "url": "https://en.wikipedia.org/wiki/Pulverized_coal-fired_boiler"
+    },
+    "index": 3
+  },
+  "sem4_power2_2018_42_q1_s3": {
+    "text": "On which one of the following cycles, does a modern steam power plant work?",
+    "options": [
+      "Carnot cycle",
+      "Bell-Coleman cycle",
+      "Otto cycle",
+      "Rankine cycle"
+    ],
+    "body": "Modern steam (thermal) power plants operate on the Rankine thermodynamic cycle (typically modified with superheat, reheat, and regeneration).",
+    "citation": {
+      "label": "Wikipedia — Rankine cycle",
+      "url": "https://en.wikipedia.org/wiki/Rankine_cycle"
+    },
+    "index": 3
+  },
+  "sem4_power2_2018_42_q1_s4": {
+    "text": "In a system if the base load is the same as the maximum demand, the load factor will be",
+    "options": [
+      "one",
+      "zero",
+      "infinity",
+      "one percent"
+    ],
+    "body": "Load factor = average load / maximum demand. If the base load equals the maximum demand continuously, the average load equals the maximum demand and the load factor is 1 (one).",
+    "citation": {
+      "label": "Wikipedia — Load factor (electrical)",
+      "url": "https://en.wikipedia.org/wiki/Load_factor_(electrical)"
+    },
+    "index": 0
+  },
+  "sem4_power2_2018_42_q1_s5": {
+    "text": "The daily energy produced in a thermal power station is 720 MWh at a load factor of 0.8. What is the maximum demand of the station?",
+    "options": [
+      "576 MW",
+      "30 MW",
+      "37.5 MW",
+      "None of the above"
+    ],
+    "body": "Average load = \\(\\frac{720\\text{ MWh}}{24\\text{ h}} = 30\\text{ MW}\\). Maximum demand = \\(\\frac{\\text{Average load}}{\\text{Load factor}} = \\frac{30}{0.8} = 37.5\\text{ MW}\\).",
+    "citation": {
+      "label": "Wikipedia — Load factor (electrical)",
+      "url": "https://en.wikipedia.org/wiki/Load_factor_(electrical)"
+    },
+    "index": 2
+  },
+  "sem4_power2_2018_42_q1_s6": {
+    "text": "The positive sequence component of voltage at the point of fault becomes zero when it is a",
+    "options": [
+      "three-phase fault",
+      "double-line to ground fault",
+      "double-line fault",
+      "single-line to ground fault"
+    ],
+    "body": "During a bolted symmetrical three-phase fault, all three phase voltages at the fault point collapse to zero, so the positive-sequence voltage component at the fault point is zero.",
+    "citation": {
+      "label": "Wikipedia — Fault (power engineering)",
+      "url": "https://en.wikipedia.org/wiki/Fault_(power_engineering)"
+    },
+    "index": 0
+  },
+  "sem4_power2_2018_42_q1_s7": {
+    "text": "A balanced three-phase system consists of",
+    "options": [
+      "zero sequence current only",
+      "positive sequence current only",
+      "negative sequence current only",
+      "positive, negative and zero sequence current"
+    ],
+    "body": "A balanced three-phase system contains only positive-sequence components; its negative- and zero-sequence components are zero.",
+    "citation": {
+      "label": "Wikipedia — Symmetrical components",
+      "url": "https://en.wikipedia.org/wiki/Symmetrical_components"
+    },
+    "index": 1
+  },
+  "sem4_power2_2018_42_q1_s8": {
+    "text": "The line current of a three-phase power supply is \\( I_R = 3+j5 A \\), \\( I_Y = 2+j2 A \\), \\( I_B = -2-j1 A \\). The zero sequence current will be",
+    "options": [
+      "\\( 1+j2 A \\)",
+      "\\( 5+j7 A \\)",
+      "\\( 1+j4 A \\)",
+      "\\( -2-j1 A \\)"
+    ],
+    "body": "\\(I_0 = \\frac{I_R + I_Y + I_B}{3} = \\frac{(3+2-2) + j(5+2-1)}{3} = \\frac{3 + j6}{3} = 1 + j2\\text{ A}\\).",
+    "citation": {
+      "label": "Wikipedia — Symmetrical components",
+      "url": "https://en.wikipedia.org/wiki/Symmetrical_components"
+    },
+    "index": 0
+  },
+  "sem4_power2_2018_42_q1_s9": {
+    "text": "Which of the following faults is most severe?",
+    "options": [
+      "Single-line to ground fault",
+      "Double-line to ground fault",
+      "Three-phase fault",
+      "Line-to-line fault"
+    ],
+    "body": "A symmetrical three-phase fault is generally treated as the most severe fault in power system protection and switchgear rating.",
+    "citation": {
+      "label": "Wikipedia — Fault (power engineering)",
+      "url": "https://en.wikipedia.org/wiki/Fault_(power_engineering)"
+    },
+    "index": 2
+  },
+  "sem4_power2_2018_42_q1_s10": {
+    "text": "What is the value of transient stability limit?",
+    "options": [
+      "Higher than steady-state stability limit",
+      "Lower than steady-state stability limit",
+      "Depending on the severity of the load",
+      "Equal to the steady-state stability limit"
+    ],
+    "body": "Because sudden disturbances cause rotor swings beyond the equilibrium angle, the transient stability limit of a power system is always lower than its steady-state stability limit.",
+    "citation": {
+      "label": "Wikipedia — Power system stability",
+      "url": "https://en.wikipedia.org/wiki/Power_system_stability"
+    },
+    "index": 1
+  },
+  "sem4_power2_2020_40_q1_s1": {
+    "text": "The power output from a hydroelectric power plant depends on three parameters.",
+    "options": [
+      "Head, Type and Dam of discharge",
+      "Head, Discharge and Efficiency of the system",
+      "Efficiency of the system, type of draft tube and type of turbine used",
+      "Type of dam, discharge and type of catchment area"
+    ],
+    "body": "The electrical power output of a hydroelectric plant is \\(P = \\eta \\rho g Q H\\), which depends on the effective head (\\(H\\)), discharge (\\(Q\\)), and overall efficiency (\\(\\eta\\)).",
+    "citation": {
+      "label": "Wikipedia — Hydroelectricity",
+      "url": "https://en.wikipedia.org/wiki/Hydroelectricity"
+    },
+    "index": 1
+  },
+  "sem4_power2_2020_40_q1_s2": {
+    "text": "Low head hydro-plant is also known as",
+    "options": [
+      "canal power plant",
+      "medium head hydro-plant",
+      "run-off river hydro-plant",
+      "base load hydro-plant"
+    ],
+    "body": "Low-head hydroelectric plants (typically without large storage reservoirs) are commonly built as run-of-river plants.",
+    "citation": {
+      "label": "Wikipedia — Hydroelectricity",
+      "url": "https://en.wikipedia.org/wiki/Hydroelectricity"
+    },
+    "index": 2
+  },
+  "sem4_power2_2020_40_q1_s3": {
+    "text": "Demand factor is defined as",
+    "options": [
+      "average load/maximum load",
+      "maximum demand/connected load",
+      "connected load/maximum demand",
+      "average load/maximum load"
+    ],
+    "body": "Demand factor is defined as the ratio of the maximum demand on a system to its total connected load.",
+    "citation": {
+      "label": "Wikipedia — Demand factor",
+      "url": "https://en.wikipedia.org/wiki/Demand_factor"
+    },
+    "index": 1
+  },
+  "sem4_power2_2020_40_q1_s4": {
+    "text": "The area under a load curve gives",
+    "options": [
+      "average demand",
+      "energy consumed",
+      "maximum demand",
+      "None of the above"
+    ],
+    "body": "A load curve plots power (demand) versus time; the area under the curve (\\(\\int P\\,dt\\)) equals the total electrical energy consumed (or generated) during that period.",
+    "citation": {
+      "label": "Wikipedia — Load profile",
+      "url": "https://en.wikipedia.org/wiki/Load_profile"
+    },
+    "index": 1
+  },
+  "sem4_power2_2020_40_q1_s5": {
+    "text": "Which among the following is the most severe fault?",
+    "options": [
+      "Single line to ground fault",
+      "Double line to ground fault",
+      "Line-to-line fault",
+      "Symmetrical fault"
+    ],
+    "body": "A symmetrical (three-phase) fault is generally the most severe fault in a power system.",
+    "citation": {
+      "label": "Wikipedia — Fault (power engineering)",
+      "url": "https://en.wikipedia.org/wiki/Fault_(power_engineering)"
+    },
+    "index": 3
+  },
+  "sem4_power2_2020_40_q1_s6": {
+    "text": "What is the value of the zero sequence current?",
+    "options": [
+      "3 times the current in the neutral wire",
+      "\\( 1/3 \\) times the current in the neutral wire",
+      "\\( \\sqrt{3} \\) times the current in the neutral wire",
+      "Equal to the current in the neutral wire"
+    ],
+    "body": "Zero-sequence current equals one-third of the neutral current: \\(I_0 = \\frac{1}{3} I_n\\).",
+    "citation": {
+      "label": "Wikipedia — Symmetrical components",
+      "url": "https://en.wikipedia.org/wiki/Symmetrical_components"
+    },
+    "index": 1
+  },
+  "sem4_power2_2020_40_q1_s7": {
+    "text": "Which among the following methods is used for improving the system stability?",
+    "options": [
+      "Increasing the system voltage",
+      "Reducing the transfer reactance",
+      "Using high-speed circuit-breaker",
+      "All of the above"
+    ],
+    "body": "System stability can be improved by increasing operating voltage, reducing transfer reactance (e.g., series capacitors or parallel lines), and using high-speed circuit breakers to clear faults quickly.",
+    "citation": {
+      "label": "Wikipedia — Power system stability",
+      "url": "https://en.wikipedia.org/wiki/Power_system_stability"
+    },
+    "index": 3
+  },
+  "sem4_power2_2020_40_q1_s8": {
+    "text": "The transient stability limit of the power system can be increased by introducing",
+    "options": [
+      "series inductance",
+      "shunt inductance",
+      "series capacitance",
+      "shunt capacitance"
+    ],
+    "body": "Introducing series capacitance partially cancels line inductive reactance, lowering the net transfer reactance \\(X\\) and increasing \\(P_{\\max} = V_S V_R / X\\), which improves the transient stability limit.",
+    "citation": {
+      "label": "Wikipedia — Power system stability",
+      "url": "https://en.wikipedia.org/wiki/Power_system_stability"
+    },
+    "index": 2
   }
 }

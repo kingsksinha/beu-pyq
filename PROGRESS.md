@@ -11,13 +11,13 @@ Run `npm test` (or `node scripts/audit_answers.mjs`) to reproduce:
 | Examination papers | 508 | 508 | 0 |
 | Subjects | 125 | 125 | 0 |
 | Total subquestions | 12,738 | 12,738 | 0 |
-| Total `src/data/solutions.json` entries | **3,211** | 3,121 | +90 |
-| Referenced MCQ answers | **2,471** | 2,382 | +89 |
+| Total `src/data/solutions.json` entries | **3,407** | 3,211 | +196 |
+| Referenced MCQ answers | **2,662** | 2,471 | +191 |
 | Referenced written answers | **585** | 585 | 0 |
-| Referenced but ungraded MCQs | **155** | 154 | +1 |
+| Referenced but ungraded MCQs | **160** | 155 | +5 |
 | Unverified study notes | **0** | 0 | 0 |
 | Missing question statements | 110 | 110 | 0 |
-| Missing solutions | **9,417** | 9,507 | -90 |
+| Missing solutions | **9,221** | 9,417 | -196 |
 
 Note: Solutions are academically referenced study solutions, not official BEU answer keys.
 
@@ -174,11 +174,20 @@ Downloaded and visually read 7 original PDFs from `Beuconnect/beu-pyq-pdfs` (`10
 - Verified all numericals in Node (`2000 N`, `500 rpm`, `24 kW`, `2 mm`, `90 kNm`, `2.5 cm`, `45 mm`, `50.56 N/mm²`).
 - All 42 Wikipedia citation URLs verified HTTP 200 before writing.
 
-### Batch 37 & 38 (current) — 90 Thermodynamics & Impact of Civil Eng MCQs (**Crossed 3,200+ Total Solutions!**)
+### Batch 37 & 38 (`6c49461`) — 90 Thermodynamics & Impact of Civil Eng MCQs (**Crossed 3,200+ Total Solutions!**)
 - **Thermodynamics (`thermo`)**: Completed all **50/50** remaining MCQs (**49 graded**, **1 ungraded**: `2020_81_q1_s9` duplicate availability options).
 - **Impact of Civil Engineering (`impact`)**: Completed all **40/40** remaining MCQs (**all 40 graded**).
 - Verified all numericals in Node (`+3000 kJ`, `0.45`, `650 K`, `0.505 kW`, `1.0 kJ/K`, `300 J/kg`, `-23°C`, `75%`, `100°C`).
 - All 57 Wikipedia citation URLs verified HTTP 200 before writing.
+
+### Batch 39–43 (current) — 196 MOM, PE, Power Systems-1, Electrical Machines-2 & Power Systems-2 MCQs (**Crossed 3,400+ Total Solutions!**)
+- **Mechanics of Materials (`mom`)**: Completed all **40/40** remaining MCQs (**38 graded**, **2 ungraded**: `2022_20_q1_s5` thick-cylinder two true options, `2022_20_q1_s10` missing beam figure).
+- **Power Electronics (`pe`)**: Completed all **40/40** remaining MCQs (**all 40 graded**).
+- **Power Systems-1 (`power1`)**: Completed all **40/40** remaining MCQs (**39 graded**, **1 ungraded**: `2014_39_q1_s5` dimensionally incorrect `D^2` option vs `D^2/r'`).
+- **Electrical Machines-2 (`emachines2`)**: Completed all **38/38** remaining MCQs (**37 graded**, **1 ungraded**: `2022_18_q1_s4` two true pulsating-MMF options).
+- **Power Systems-2 (`power2`)**: Completed all **38/38** remaining MCQs (**37 graded**, **1 ungraded**: `2024_103601_q1_s1` ambiguous isolated vs synchronized inertia frequency drop).
+- Verified all numericals in Node (`19.0%`, `30°`, `0.866`, `0.955`, `600 rpm`, `0.002 pu`, `0.000000`, `8 MJ/MVA`, `37.5 MW`, `1+j2 A`).
+- All Wikipedia citation URLs verified HTTP 200 before writing.
 
 ## Unresolved Diagram & Stem Issues
 - **Missing `100212` (BEE 2026) diagrams**: `Q2(a)` partial (supply voltage missing), `Q4(a)` missing, `Q5(b)` missing, `Q7(b)` missing. No alternate source found online; no values fabricated.
