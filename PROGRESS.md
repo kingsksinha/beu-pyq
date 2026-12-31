@@ -11,13 +11,13 @@ Run `npm test` (or `node scripts/audit_answers.mjs`) to reproduce:
 | Examination papers | 508 | 508 | 0 |
 | Subjects | 125 | 125 | 0 |
 | Total subquestions | 12,738 | 12,738 | 0 |
-| Total `src/data/solutions.json` entries | **5,020** | 4,958 | +62 |
+| Total `src/data/solutions.json` entries | **5,051** | 5,020 | +31 |
 | Referenced MCQ answers | **3,731** | 3,731 | 0 |
-| Referenced written answers | **1,082** | 1,020 | +62 |
+| Referenced written answers | **1,113** | 1,082 | +31 |
 | Referenced but ungraded MCQs | **207** | 207 | 0 |
 | Unverified study notes | **0** | 0 | 0 |
 | Missing question statements | 110 | 110 | 0 |
-| Missing solutions | **7,608** | 7,670 | -62 |
+| Missing solutions | **7,577** | 7,608 | -31 |
 
 Note: Solutions are academically referenced study solutions, not official BEU answer keys.
 
@@ -26,7 +26,10 @@ Note: Solutions are academically referenced study solutions, not official BEU an
 ### Lint Cleanup (`32c8426`) — 0 Warnings, 0 Errors
 - Fixed all 14 pre-existing `oxlint` warnings across `scripts/audit_math_formatting.cjs`, `scripts/extract_data.cjs`, `scripts/verify_app.cjs`, `src/utils/formatters.ts`, `src/context/ThemeContext.tsx`, `src/pages/BookmarksPage.tsx`, `src/pages/HistoryPage.tsx`, `src/pages/PracticeModePage.tsx`, and `src/components/search/SearchModal.tsx`.
 
-### Written Batches 97–98 (current) — 62 Engineering Mathematics-1 (2020–2023) Solutions (100% of `math1` & Crossed 5,000 Total!)
+### Written Batch 99 (current) — 31 Basic Electronics (2024–2026) Solutions
+- **`sem1_electronics_2026_100209`** (18/18) & **`sem1_electronics_2024_54`** (13/13): Enhancement MOSFET, op-amp integrator & non-inverting amp & zero-crossing detector, base conversions (`(1230)_4 = 108`, `(12.0625)_10 = 1100.0001_2`, `(0.513)_10 = 0.406517_8`), JFET `V_GS = -2 V` & Shockley equation, 1's/2's complement subtraction (`4929`, `-980`), intrinsic vs extrinsic, Zener vs avalanche breakdown, clampers, Zener regulator, CB/CE/CC comparison, Q-point/load line, center-tapped full-wave rectifier, capacitor filter, LED/photodiode/solar cell, universal gates & 4-NAND XOR, drift & diffusion currents. Missing-diagram questions (`2024_54 q5_s2`, `q7_s2`) explicitly noted without fabricating values. All 18 Wikipedia citation URLs verified HTTP 200.
+
+### Written Batches 97–98 (`5e39d3d`) — 62 Engineering Mathematics-1 (2020–2023) Solutions (100% of `math1` & Crossed 5,000 Total!)
 - **`sem1_math1_2023_39`** (16/16), **`sem1_math1_2022_40`** (16/16), **`sem1_math1_2021_41`** (15/15), **`sem1_math1_2020_42`** (15/15): Beta/Gamma integrals (`1/15015`, `π ln 2`, `π/(2√ab)`, `π/(8√2)`), Rolle/MVT (`b=-5, c=8`), Taylor expansions & remainder bounds, Fourier series ($\pi^2/6$ deduction), linear systems, Cayley–Hamilton reductions (`598A - 188I`, `A + 5I`, and Node-verified 3×3 `A^3 - 5A^2 + 6A - 5I = 0` & `A^3 + (a^2+c^2-b^2)A - 2abc I = 0`), eigenvalues/eigenvectors (`5,-3,-3` and `8,2,2`), tangent planes, and Lagrange optimization (`2/(3√3)`). Flagged OCR/printed anomalies (`2022_40 q2_s2`, `q8_s2`, `q9_s2(ii)`).
 - **MAJOR MILESTONE:** **5,020 total solutions** (**1,082 written**, **3,731 graded MCQs**, **207 ungraded MCQs**) and **100% completion across 7 first-year subjects: `iwd`, `pp`, `pps`, `math1`, `math2`, `phy`, and `bee`!**
 

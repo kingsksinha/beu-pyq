@@ -67472,5 +67472,253 @@
       "label": "Wikipedia — Rank–nullity theorem",
       "url": "https://en.wikipedia.org/wiki/Rank%E2%80%93nullity_theorem"
     }
+  },
+  "sem1_electronics_2026_100209_q2_s1": {
+    "text": "Describe the enhancement-type MOSFET with a neat structure and explain why no channel exists at zero gate voltage.",
+    "body": "**Enhancement-Type n-Channel MOSFET:** Consists of a lightly doped **p-type substrate** with two heavily doped **$n^+$ source and drain** regions, separated by a thin **$\\text{SiO}_2$ gate insulator** under a metal/polysilicon **gate**.\n- **Why no channel exists at $V_{GS} = 0$:** There is **no physical $n$-channel diffused** between source and drain—only the p-type substrate lies between them (two back-to-back p–n junctions block current).\n- **Turn-on mechanism:** Applying positive $V_{GS} > V_T$ (threshold voltage) repels holes away from the oxide interface and attracts minority electrons to form an **inversion layer ($n$-channel)** allowing drain current $I_D$ to flow when $V_{DS} > 0$.\n- **Output regions:** Cut-off ($V_{GS} < V_T$), Triode/Linear ($V_{DS} < V_{GS} - V_T$), Saturation ($V_{DS} \\ge V_{GS} - V_T$, $I_D = k(V_{GS} - V_T)^2$).",
+    "citation": {
+      "label": "Wikipedia — MOSFET",
+      "url": "https://en.wikipedia.org/wiki/MOSFET"
+    }
+  },
+  "sem1_electronics_2026_100209_q2_s2": {
+    "text": "What is an integrator circuit using an op-amp? Derive the output voltage equation and explain how it performs mathematical integration of the input signal.",
+    "body": "**Op-Amp Integrator:** Inverting op-amp configuration with input resistor $R$ and feedback capacitor $C$.\n- **Derivation (ideal op-amp, virtual ground $v_- = v_+ = 0$):**\n  - Input current: $i_{\\text{in}} = \\dfrac{v_{\\text{in}}(t)}{R}$.\n  - Because op-amp input draws zero current, $i_C = i_{\\text{in}} = -C\\dfrac{dv_{\\text{out}}}{dt}$.\n  - Equating and integrating from $0$ to $t$:\n$$\\mathbf{v_{\\text{out}}(t) = -\\frac{1}{RC}\\int_0^t v_{\\text{in}}(\\tau)\\,d\\tau + v_{\\text{out}}(0)}$$\n- For a square-wave input, it produces a triangular wave; for a DC step, it produces a linear ramp.",
+    "citation": {
+      "label": "Wikipedia — Operational amplifier",
+      "url": "https://en.wikipedia.org/wiki/Operational_amplifier"
+    }
+  },
+  "sem1_electronics_2026_100209_q3_s1": {
+    "text": "Convert the following numbers into: (i) (1230)_(4) = (....)_(10) (ii) (12.0625)_(10) = (....)_(2)",
+    "body": "**(i) $(1230)_4$ to decimal:**\n$$1\\cdot 4^3 + 2\\cdot 4^2 + 3\\cdot 4^1 + 0\\cdot 4^0 = 64 + 32 + 12 + 0 = \\mathbf{(108)_{10}}$$\n**(ii) $(12.0625)_{10}$ to binary:**\n- Integer part: $12_{10} = 1100_2$.\n- Fractional part: $0.0625 \\times 2 = 0.125$ (`0`), $0.125 \\times 2 = 0.25$ (`0`), $0.25 \\times 2 = 0.5$ (`0`), $0.5 \\times 2 = 1.0$ (`1`).\n- Result: **$\\mathbf{(1100.0001)_2}$**.",
+    "citation": {
+      "label": "Wikipedia — Digital electronics",
+      "url": "https://en.wikipedia.org/wiki/Digital_electronics"
+    }
+  },
+  "sem1_electronics_2026_100209_q3_s2": {
+    "text": "For a JFET, I_(DSS) = 8 mA, V_(P) = −4 V. Determine the value of V_(GS) when the drain current is 2 mA.",
+    "body": "Given $I_{DSS} = 8\\text{ mA}$, $V_P = -4\\text{ V}$, $I_D = 2\\text{ mA}$.\nUsing Shockley's equation $I_D = I_{DSS}\\left(1 - \\dfrac{V_{GS}}{V_P}\\right)^2$:\n$$\\frac{2}{8} = \\left(1 - \\frac{V_{GS}}{-4}\\right)^2 \\implies \\frac{1}{4} = \\left(1 + \\frac{V_{GS}}{4}\\right)^2 \\implies 1 + \\frac{V_{GS}}{4} = 0.5 \\implies \\mathbf{V_{GS} = -2\\text{ V}}$$",
+    "citation": {
+      "label": "Wikipedia — MOSFET",
+      "url": "https://en.wikipedia.org/wiki/MOSFET"
+    }
+  },
+  "sem1_electronics_2026_100209_q4_s1": {
+    "text": "Calculate the subtraction of the following decimal numbers using the 1's and 2's complement method. (i) 5250 − 321 (ii) 20 − 1000",
+    "body": "**(i) $5250 - 321$ (binary 13-bit: `1010010000010` − `0000101000001`):**\n- **2's complement:** `1010010000010 + 1111010111111 = (1) 1001101000001` (discard carry) $= \\mathbf{4929}$.\n- **1's complement:** `1010010000010 + 1111010111110 = (1) 1001101000000 + 1` (end-around carry) $= \\mathbf{4929}$.\n\n**(ii) $20 - 1000$ (binary 11-bit: `00000010100` − `01111101000`):**\n- **2's complement:** Add 2's comp of `1000` (`10000011000`) → `10000101100` (no carry → negative!). Take 2's comp of result → **`-01111010100` = $\\mathbf{-980}$**.\n- **1's complement:** Same negative-result rule yields **`-980`**.",
+    "citation": {
+      "label": "Wikipedia — Digital electronics",
+      "url": "https://en.wikipedia.org/wiki/Digital_electronics"
+    }
+  },
+  "sem1_electronics_2026_100209_q4_s2": {
+    "text": "Explain the difference between intrinsic and extrinsic semiconductors. Also compare n-type and p-type semiconductors with suitable energy band diagrams.",
+    "body": "**Intrinsic vs. Extrinsic Semiconductors:**\n- **Intrinsic:** Pure undoped crystal (Si, Ge); $n = p = n_i$; Fermi level $E_F$ lies near the middle of the bandgap.\n- **Extrinsic:** Intentionally doped to increase conductivity:\n  - **n-type:** Doped with pentavalent donors (P, As, Sb); electrons are majority carriers; donor level $E_d$ sits just below $E_c$ and $E_F$ shifts closer to $E_c$.\n  - **p-type:** Doped with trivalent acceptors (B, Al, Ga); holes are majority carriers; acceptor level $E_a$ sits just above $E_v$ and $E_F$ shifts closer to $E_v$.",
+    "citation": {
+      "label": "Wikipedia — p–n junction",
+      "url": "https://en.wikipedia.org/wiki/P%E2%80%93n_junction"
+    }
+  },
+  "sem1_electronics_2026_100209_q5_s1": {
+    "text": "Explain the breakdown mechanisms in a diode.",
+    "body": "**Reverse Breakdown Mechanisms in a Diode:**\n| Feature | Zener Breakdown | Avalanche Breakdown |\n|---|---|---|\n| Mechanism | Strong electric field breaks covalent bonds directly (**quantum tunneling**) | Minority carriers gain KE and cause **impact ionization** chain reaction |\n| Doping level | Heavily doped (narrow depletion layer) | Lightly doped (wide depletion layer) |\n| Typical voltage | **$< 5\\text{–}6\\text{ V}$** | **$> 6\\text{ V}$** |\n| Temp. coefficient | Negative (voltage falls as $T$ rises) | Positive (voltage rises as $T$ rises) |",
+    "citation": {
+      "label": "Wikipedia — Zener diode",
+      "url": "https://en.wikipedia.org/wiki/Zener_diode"
+    }
+  },
+  "sem1_electronics_2026_100209_q5_s2": {
+    "text": "What is a clamper circuit? Explain the operation of a positive clamper and a negative clamper with waveforms.",
+    "body": "**Clamper Circuit (DC Restorer):** Shifts the entire AC input waveform vertically (adds a DC level) without distorting its peak-to-peak shape, using a capacitor, diode, and resistor ($\\tau = RC \\gg T/2$).\n- **Positive Clamper:** Diode cathode points **up/output**; shifts the waveform **upward** so its negative peaks sit near $0\\text{ V}$ (output swings from $0$ to $+2V_m$ for an ideal diode).\n- **Negative Clamper:** Diode anode points **up/output**; shifts the waveform **downward** so its positive peaks sit near $0\\text{ V}$ (output swings from $-2V_m$ to $0$).",
+    "citation": {
+      "label": "Wikipedia — Clamper (electronics)",
+      "url": "https://en.wikipedia.org/wiki/Clamper_(electronics)"
+    }
+  },
+  "sem1_electronics_2026_100209_q6_s1": {
+    "text": "Explain the working and characteristics of a Zener diode. Why is it suitable for voltage regulation?",
+    "body": "**Zener Diode as Voltage Regulator:** Operated in **reverse breakdown** in parallel with load $R_L$, fed through a series current-limiting resistor $R_s$.\n- Within $I_{Z,\\min} \\le I_Z \\le I_{Z,\\max}$, Zener voltage stays nearly constant at $V_Z$ despite variations in input voltage $V_{\\text{in}}$ or load current $I_L$.\n- Series resistor absorbs voltage changes: $V_{\\text{in}} = I_s R_s + V_Z$, where $I_s = I_Z + I_L$.",
+    "citation": {
+      "label": "Wikipedia — Zener diode",
+      "url": "https://en.wikipedia.org/wiki/Zener_diode"
+    }
+  },
+  "sem1_electronics_2026_100209_q6_s2": {
+    "text": "Explain the characteristics of a BJT in common collector configuration and compare it with CE and CB configurations.",
+    "body": "| Property | Common Base (CB) | Common Emitter (CE) | Common Collector (CC / Emitter Follower) |\n|---|---|---|---|\n| Input / Output | Emitter / Collector | Base / Collector | Base / Emitter |\n| Current gain | $< 1$ ($\\alpha \\approx 0.98$) | High ($\\beta \\approx 50\\text{–}200$) | Highest ($\\beta + 1$) |\n| Voltage gain | High | High | $\\approx 1$ (unity buffer) |\n| Input impedance | Low | Medium | **High** |\n| Output impedance | High | High | **Low** |\n| Phase shift | $0^\\circ$ | $180^\\circ$ | $0^\\circ$ |\n| Main application | RF/high-freq stage | General voltage/power amp | **Impedance matching / buffer** |",
+    "citation": {
+      "label": "Wikipedia — Bipolar junction transistor",
+      "url": "https://en.wikipedia.org/wiki/Bipolar_junction_transistor"
+    }
+  },
+  "sem1_electronics_2026_100209_q7_s1": {
+    "text": "Explain the construction and working of a JFET.",
+    "body": "**JFET (Junction Field-Effect Transistor):** Unipolar, voltage-controlled device with a lightly doped semiconductor **channel** (n-type or p-type) between **Source (S)** and **Drain (D)**, flanked by two heavily doped reverse-biased **Gate (G)** regions.\n- **Working:** Increasing reverse bias $|V_{GS}|$ widens the depletion regions and narrows the conducting channel, lowering drain current $I_D$ until **pinch-off** ($V_{GS} = V_P$, $I_D = 0$).\n- **Characteristics:** Very high input impedance ($\\sim 10^9\\,\\Omega$), low noise, square-law transfer curve $I_D = I_{DSS}(1 - V_{GS}/V_P)^2$.",
+    "citation": {
+      "label": "Wikipedia — MOSFET",
+      "url": "https://en.wikipedia.org/wiki/MOSFET"
+    }
+  },
+  "sem1_electronics_2026_100209_q7_s2": {
+    "text": "Derive the expression for the gain of a non-inverting amplifier using ideal op-amp assumptions.",
+    "body": "**Non-Inverting Op-Amp Gain Derivation (ideal op-amp):**\nInput $v_{\\text{in}}$ connects to the non-inverting terminal (`+`); feedback resistor $R_f$ connects output to inverting terminal (`-`), and $R_1$ connects `-` to ground.\n- By virtual short: $v_- = v_+ = v_{\\text{in}}$.\n- By zero input current (KCL at `-`): $\\dfrac{v_{\\text{in}}}{R_1} + \\dfrac{v_{\\text{in}} - v_{\\text{out}}}{R_f} = 0$.\n- Solve for $v_{\\text{out}}$: $v_{\\text{out}} = v_{\\text{in}}\\left(1 + \\dfrac{R_f}{R_1}\\right) \\implies \\mathbf{A_v = \\dfrac{v_{\\text{out}}}{v_{\\text{in}}} = 1 + \\dfrac{R_f}{R_1}}$.",
+    "citation": {
+      "label": "Wikipedia — Operational amplifier",
+      "url": "https://en.wikipedia.org/wiki/Operational_amplifier"
+    }
+  },
+  "sem1_electronics_2026_100209_q8_s1": {
+    "text": "Design a zero-crossing detector using an op-amp and draw its waveform.",
+    "body": "**Zero-Crossing Detector (Open-Loop Op-Amp Comparator):**\nConnect the reference (`+` or `-`) terminal to **ground ($0\\text{ V}$)** and feed the AC input signal $v_{\\text{in}}$ to the other terminal.\n- **Non-inverting ZCD:** Output switches to $+V_{\\text{sat}}$ whenever $v_{\\text{in}} > 0$ and to $-V_{\\text{sat}}$ whenever $v_{\\text{in}} < 0$, converting a sine wave directly into a **symmetric square wave** aligned with its zero crossings.",
+    "citation": {
+      "label": "Wikipedia — Operational amplifier",
+      "url": "https://en.wikipedia.org/wiki/Operational_amplifier"
+    }
+  },
+  "sem1_electronics_2026_100209_q8_s2": {
+    "text": "Describe the operation of a center-tapped full-wave rectifier. Derive the expressions for output current, ripple factor, efficiency, and PIV.",
+    "body": "**Center-Tapped Full-Wave Rectifier:** Uses a center-tapped transformer and two diodes ($D_1, D_2$) conducting on alternate half-cycles so load current always flows in the same direction.\n- **Average DC output current:** $I_{dc} = \\dfrac{2 I_m}{\\pi} \\approx 0.637 I_m$.\n- **RMS current:** $I_{\\text{rms}} = \\dfrac{I_m}{\\sqrt{2}} \\approx 0.707 I_m$.\n- **Ripple factor:** $\\gamma = \\sqrt{\\left(\\frac{I_{\\text{rms}}}{I_{dc}}\\right)^2 - 1} = \\sqrt{\\frac{\\pi^2}{8} - 1} \\approx \\mathbf{0.482}$ (48.2%).\n- **Maximum efficiency:** $\\eta_{\\max} = \\dfrac{8}{\\pi^2} \\approx \\mathbf{81.2\\%}$.\n- **Peak Inverse Voltage (PIV):** **$\\mathbf{2 V_m}$** (across the non-conducting diode).",
+    "citation": {
+      "label": "Wikipedia — Rectifier",
+      "url": "https://en.wikipedia.org/wiki/Rectifier"
+    }
+  },
+  "sem1_electronics_2026_100209_q9_s1": {
+    "text": "LED, photodiode and solar cell",
+    "body": "- **LED (Light-Emitting Diode):** Forward-biased direct-bandgap p–n junction emitting light via radiative recombination.\n- **Photodiode:** Reverse-biased p–n junction converting incident light into proportional reverse photocurrent (optical sensing, fiber links).\n- **Solar Cell (Photovoltaic):** Unbiased large-area p–n junction generating DC voltage and power directly from sunlight (4th quadrant of $I$–$V$ curve).",
+    "citation": {
+      "label": "Wikipedia — Diode",
+      "url": "https://en.wikipedia.org/wiki/Diode"
+    }
+  },
+  "sem1_electronics_2026_100209_q9_s2": {
+    "text": "Zener diode as a voltage regulator",
+    "body": "**Zener Diode as Voltage Regulator:** Operated in **reverse breakdown** in parallel with load $R_L$, fed through a series current-limiting resistor $R_s$.\n- Within $I_{Z,\\min} \\le I_Z \\le I_{Z,\\max}$, Zener voltage stays nearly constant at $V_Z$ despite variations in input voltage $V_{\\text{in}}$ or load current $I_L$.\n- Series resistor absorbs voltage changes: $V_{\\text{in}} = I_s R_s + V_Z$, where $I_s = I_Z + I_L$.",
+    "citation": {
+      "label": "Wikipedia — Voltage regulator",
+      "url": "https://en.wikipedia.org/wiki/Voltage_regulator"
+    }
+  },
+  "sem1_electronics_2026_100209_q9_s3": {
+    "text": "Universal logic gates",
+    "body": "**Universal Logic Gates:** **NAND** and **NOR** gates are called universal because **any Boolean function** (including NOT, AND, OR, XOR, XNOR) can be implemented using **only NAND gates** or **only NOR gates**. For example, using NAND: $\\overline{A} = \\text{NAND}(A, A)$, $A\\cdot B = \\overline{\\text{NAND}(A, B)}$, and $A + B = \\text{NAND}(\\overline{A}, \\overline{B})$.",
+    "citation": {
+      "label": "Wikipedia — Logic gate",
+      "url": "https://en.wikipedia.org/wiki/Logic_gate"
+    }
+  },
+  "sem1_electronics_2026_100209_q9_s4": {
+    "text": "What are drift current and diffusion current in a p-n junction",
+    "body": "- **Drift Current:** Movement of charge carriers driven by an **electric field** ($J_{n,\\text{drift}} = q n \\mu_n E$, $J_{p,\\text{drift}} = q p \\mu_p E$).\n- **Diffusion Current:** Movement of charge carriers from **high concentration to low concentration** driven by thermal motion ($J_{n,\\text{diff}} = q D_n \\frac{dn}{dx}$, $J_{p,\\text{diff}} = -q D_p \\frac{dp}{dx}$).\nAt equilibrium in an unbiased p–n junction, drift and diffusion currents are **equal and opposite** (net current $= 0$).",
+    "citation": {
+      "label": "Wikipedia — p–n junction",
+      "url": "https://en.wikipedia.org/wiki/P%E2%80%93n_junction"
+    }
+  },
+  "sem1_electronics_2024_54_q2_s1": {
+    "text": "Explain the construction and working of an Enhancement Type MOSFET and draw its characteristics.",
+    "body": "**Enhancement-Type n-Channel MOSFET:** Consists of a lightly doped **p-type substrate** with two heavily doped **$n^+$ source and drain** regions, separated by a thin **$\\text{SiO}_2$ gate insulator** under a metal/polysilicon **gate**.\n- **Why no channel exists at $V_{GS} = 0$:** There is **no physical $n$-channel diffused** between source and drain—only the p-type substrate lies between them (two back-to-back p–n junctions block current).\n- **Turn-on mechanism:** Applying positive $V_{GS} > V_T$ (threshold voltage) repels holes away from the oxide interface and attracts minority electrons to form an **inversion layer ($n$-channel)** allowing drain current $I_D$ to flow when $V_{DS} > 0$.\n- **Output regions:** Cut-off ($V_{GS} < V_T$), Triode/Linear ($V_{DS} < V_{GS} - V_T$), Saturation ($V_{DS} \\ge V_{GS} - V_T$, $I_D = k(V_{GS} - V_T)^2$).",
+    "citation": {
+      "label": "Wikipedia — MOSFET",
+      "url": "https://en.wikipedia.org/wiki/MOSFET"
+    }
+  },
+  "sem1_electronics_2024_54_q2_s2": {
+    "text": "Define operating point. Explain the concept of load line analysis with suitable diagrams.",
+    "body": "**Operating Point (Q-Point):** The quiescent DC values $(I_{CQ}, V_{CEQ})$ at which a transistor operates with zero input AC signal.\n**DC Load Line:** Straight line plotted on the BJT output characteristics ($I_C$ vs. $V_{CE}$) from KVL: $V_{CE} = V_{CC} - I_C R_C$ (intercepts at $(V_{CC}, 0)$ and $(0, V_{CC}/R_C)$). The Q-point lies at the intersection of the load line with the base-current curve $I_{BQ}$—ideally near the **center** for maximum undistorted signal swing.",
+    "citation": {
+      "label": "Wikipedia — Bipolar junction transistor",
+      "url": "https://en.wikipedia.org/wiki/Bipolar_junction_transistor"
+    }
+  },
+  "sem1_electronics_2024_54_q3_s1": {
+    "text": "With a neat diagram, explain the working of a Zener diode as a voltage regulator and draw its V-I characteristics.",
+    "body": "**Zener Diode as Voltage Regulator:** Operated in **reverse breakdown** in parallel with load $R_L$, fed through a series current-limiting resistor $R_s$.\n- Within $I_{Z,\\min} \\le I_Z \\le I_{Z,\\max}$, Zener voltage stays nearly constant at $V_Z$ despite variations in input voltage $V_{\\text{in}}$ or load current $I_L$.\n- Series resistor absorbs voltage changes: $V_{\\text{in}} = I_s R_s + V_Z$, where $I_s = I_Z + I_L$.",
+    "citation": {
+      "label": "Wikipedia — Zener diode",
+      "url": "https://en.wikipedia.org/wiki/Zener_diode"
+    }
+  },
+  "sem1_electronics_2024_54_q3_s2": {
+    "text": "Describe the three configurations of BJT (CE, CB, CC) and their applications.",
+    "body": "| Property | Common Base (CB) | Common Emitter (CE) | Common Collector (CC / Emitter Follower) |\n|---|---|---|---|\n| Input / Output | Emitter / Collector | Base / Collector | Base / Emitter |\n| Current gain | $< 1$ ($\\alpha \\approx 0.98$) | High ($\\beta \\approx 50\\text{–}200$) | Highest ($\\beta + 1$) |\n| Voltage gain | High | High | $\\approx 1$ (unity buffer) |\n| Input impedance | Low | Medium | **High** |\n| Output impedance | High | High | **Low** |\n| Phase shift | $0^\\circ$ | $180^\\circ$ | $0^\\circ$ |\n| Main application | RF/high-freq stage | General voltage/power amp | **Impedance matching / buffer** |",
+    "citation": {
+      "label": "Wikipedia — Bipolar junction transistor",
+      "url": "https://en.wikipedia.org/wiki/Bipolar_junction_transistor"
+    }
+  },
+  "sem1_electronics_2024_54_q4_s1": {
+    "text": "Derive the Shockley equation for JFET and explain the parameters involved.",
+    "body": "**Shockley Equation for JFET:**\n$$I_D = I_{DSS}\\left(1 - \\frac{V_{GS}}{V_P}\\right)^2$$\n- **$I_D$:** Drain current in saturation.\n- **$I_{DSS}$:** Maximum drain-to-source saturation current at $V_{GS} = 0$ (gate shorted to source).\n- **$V_{GS}$:** Gate-to-source control voltage.\n- **$V_P$:** Pinch-off voltage at which the channel closes and $I_D \\to 0$ (negative for n-channel, positive for p-channel).\nTransconductance is obtained by differentiating: $g_m = \\frac{\\partial I_D}{\\partial V_{GS}} = g_{m0}\\left(1 - \\frac{V_{GS}}{V_P}\\right)$, where $g_{m0} = -\\frac{2I_{DSS}}{V_P}$.",
+    "citation": {
+      "label": "Wikipedia — MOSFET",
+      "url": "https://en.wikipedia.org/wiki/MOSFET"
+    }
+  },
+  "sem1_electronics_2024_54_q4_s2": {
+    "text": "Explain the difference between intrinsic and extrinsic semiconductors with suitable energy band diagrams.",
+    "body": "**Intrinsic vs. Extrinsic Semiconductors:**\n- **Intrinsic:** Pure undoped crystal (Si, Ge); $n = p = n_i$; Fermi level $E_F$ lies near the middle of the bandgap.\n- **Extrinsic:** Intentionally doped to increase conductivity:\n  - **n-type:** Doped with pentavalent donors (P, As, Sb); electrons are majority carriers; donor level $E_d$ sits just below $E_c$ and $E_F$ shifts closer to $E_c$.\n  - **p-type:** Doped with trivalent acceptors (B, Al, Ga); holes are majority carriers; acceptor level $E_a$ sits just above $E_v$ and $E_F$ shifts closer to $E_v$.",
+    "citation": {
+      "label": "Wikipedia — p–n junction",
+      "url": "https://en.wikipedia.org/wiki/P%E2%80%93n_junction"
+    }
+  },
+  "sem1_electronics_2024_54_q5_s1": {
+    "text": "Discuss the role of filter circuits in rectifier applications. Explain the capacitor filter with waveforms.",
+    "body": "**Role of Filter Circuits:** Reduce the pulsating AC ripple in rectifier output to produce a smooth, nearly constant DC voltage.\n**Capacitor-Input Filter:** A large electrolytic capacitor $C$ is placed in **parallel** with load $R_L$. It charges rapidly to peak voltage $V_m$ during diode conduction and discharges slowly through $R_L$ while the diode is reverse-biased, creating a small sawtooth ripple. Full-wave ripple factor: $\\gamma \\approx \\dfrac{1}{4\\sqrt{3} f R_L C}$.",
+    "citation": {
+      "label": "Wikipedia — Rectifier",
+      "url": "https://en.wikipedia.org/wiki/Rectifier"
+    }
+  },
+  "sem1_electronics_2024_54_q5_s2": {
+    "text": "Determine the value of the current through the diode circuit given below. Assume \\( V_\\gamma = 0.7 \\, V \\).",
+    "body": "**Missing Circuit Diagram Note:** The diode circuit diagram (source voltage, resistor values, and diode orientation) for `sem1_electronics_2024_54_q5_s2` is missing from the digitized dataset. No current value is fabricated.\n**Method:** Replace each forward-biased silicon diode by a $V_\\gamma = 0.7\\text{ V}$ voltage drop (reverse-biased diodes as open circuits) and apply KVL/Ohm's law: $I = \\dfrac{V_s - 0.7}{R}$.",
+    "citation": {
+      "label": "Wikipedia — Diode",
+      "url": "https://en.wikipedia.org/wiki/Diode"
+    }
+  },
+  "sem1_electronics_2024_54_q6_s1": {
+    "text": "Convert \\((0.513)_{10}\\) to octal.",
+    "body": "Repeated multiplication by $8$:\n- $0.513 \\times 8 = \\mathbf{4}.104$\n- $0.104 \\times 8 = \\mathbf{0}.832$\n- $0.832 \\times 8 = \\mathbf{6}.656$\n- $0.656 \\times 8 = \\mathbf{5}.248$\n- $0.248 \\times 8 = \\mathbf{1}.984$\n- $0.984 \\times 8 = \\mathbf{7}.872$\n**Result:** $(0.513)_{10} \\approx \\mathbf{(0.406517\\dots)_8}$.",
+    "citation": {
+      "label": "Wikipedia — Digital electronics",
+      "url": "https://en.wikipedia.org/wiki/Digital_electronics"
+    }
+  },
+  "sem1_electronics_2024_54_q6_s2": {
+    "text": "Explain how an Op-Amp integrator works and derive the output expression.",
+    "body": "**Op-Amp Integrator:** Inverting op-amp configuration with input resistor $R$ and feedback capacitor $C$.\n- **Derivation (ideal op-amp, virtual ground $v_- = v_+ = 0$):**\n  - Input current: $i_{\\text{in}} = \\dfrac{v_{\\text{in}}(t)}{R}$.\n  - Because op-amp input draws zero current, $i_C = i_{\\text{in}} = -C\\dfrac{dv_{\\text{out}}}{dt}$.\n  - Equating and integrating from $0$ to $t$:\n$$\\mathbf{v_{\\text{out}}(t) = -\\frac{1}{RC}\\int_0^t v_{\\text{in}}(\\tau)\\,d\\tau + v_{\\text{out}}(0)}$$\n- For a square-wave input, it produces a triangular wave; for a DC step, it produces a linear ramp.",
+    "citation": {
+      "label": "Wikipedia — Operational amplifier",
+      "url": "https://en.wikipedia.org/wiki/Operational_amplifier"
+    }
+  },
+  "sem1_electronics_2024_54_q7_s1": {
+    "text": "Discuss the mechanism of breakdown in a diode. Differentiate between Zener and Avalanche breakdown.",
+    "body": "**Reverse Breakdown Mechanisms in a Diode:**\n| Feature | Zener Breakdown | Avalanche Breakdown |\n|---|---|---|\n| Mechanism | Strong electric field breaks covalent bonds directly (**quantum tunneling**) | Minority carriers gain KE and cause **impact ionization** chain reaction |\n| Doping level | Heavily doped (narrow depletion layer) | Lightly doped (wide depletion layer) |\n| Typical voltage | **$< 5\\text{–}6\\text{ V}$** | **$> 6\\text{ V}$** |\n| Temp. coefficient | Negative (voltage falls as $T$ rises) | Positive (voltage rises as $T$ rises) |",
+    "citation": {
+      "label": "Wikipedia — Zener diode",
+      "url": "https://en.wikipedia.org/wiki/Zener_diode"
+    }
+  },
+  "sem1_electronics_2024_54_q7_s2": {
+    "text": "Find the output of the Op-amp. Assume Op-amp is ideal.",
+    "body": "**Missing Circuit Diagram Note:** The op-amp circuit diagram (feedback topology and resistor/voltage values) is missing from the digitized dataset. No output voltage is fabricated.\n**Ideal Op-Amp Rules:** (1) Zero input current ($i_+ = i_- = 0$), and (2) virtual short ($v_+ = v_-$ under negative feedback).",
+    "citation": {
+      "label": "Wikipedia — Operational amplifier",
+      "url": "https://en.wikipedia.org/wiki/Operational_amplifier"
+    }
+  },
+  "sem1_electronics_2024_54_q8_s2": {
+    "text": "Implement an XOR gate using NAND gates.",
+    "body": "**Implementing XOR ($A \\oplus B$) Using Only 4 NAND Gates:**\n1. $N_1 = \\overline{A \\cdot B}$\n2. $N_2 = \\overline{A \\cdot N_1}$\n3. $N_3 = \\overline{B \\cdot N_1}$\n4. $Y = \\overline{N_2 \\cdot N_3} = A\\overline{B} + \\overline{A}B = \\mathbf{A \\oplus B}$\n*(Check by De Morgan: $\\overline{\\overline{A\\cdot\\overline{AB}}\\cdot\\overline{B\\cdot\\overline{AB}}} = A(\\overline{A}+\\overline{B}) + B(\\overline{A}+\\overline{B}) = A\\overline{B} + \\overline{A}B$.)*",
+    "citation": {
+      "label": "Wikipedia — Logic gate",
+      "url": "https://en.wikipedia.org/wiki/Logic_gate"
+    }
   }
 }
