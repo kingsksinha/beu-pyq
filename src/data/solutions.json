@@ -39520,5 +39520,1505 @@
       "url": "https://en.wikipedia.org/wiki/Series_and_parallel_springs"
     },
     "index": 2
+  },
+  "sem3_doss_2018_5_q1_s1": {
+    "text": "In plastic analysis, the shape factor for circular sections is",
+    "options": [
+      "1.5",
+      "1.6",
+      "1.697",
+      "None of the above"
+    ],
+    "body": "The plastic shape factor \\(S = Z_p/Z_e\\) for a solid circular cross-section is \\(\\frac{16}{3\\pi} \\approx 1.697\\).",
+    "citation": {
+      "label": "Wikipedia — Plastic moment",
+      "url": "https://en.wikipedia.org/wiki/Plastic_moment"
+    },
+    "index": 2
+  },
+  "sem3_doss_2018_5_q1_s2": {
+    "text": "A beam is defined as a structural member subjected to",
+    "options": [
+      "axial loading",
+      "transverse loading",
+      "axial and transverse loading",
+      "None of the above"
+    ],
+    "body": "A beam is a structural member designed primarily to carry transverse loads by bending and shear.",
+    "citation": {
+      "label": "Wikipedia — Beam (structure)",
+      "url": "https://en.wikipedia.org/wiki/Beam_(structure)"
+    },
+    "index": 1
+  },
+  "sem3_doss_2018_5_q1_s3": {
+    "text": "The failure of a web plate takes place by yielding if the ratio of the clear depth to thickness of the web is less than",
+    "options": [
+      "45",
+      "60",
+      "55",
+      "82"
+    ],
+    "body": "Under IS 800:1984 working stress design, mild steel web yielding governs before shear buckling when \\(d/t_w < 82\\) (approx. 85).",
+    "citation": {
+      "label": "Wikipedia — Plate girder",
+      "url": "https://en.wikipedia.org/wiki/Plate_girder"
+    },
+    "index": 3
+  },
+  "sem3_doss_2018_5_q1_s4": {
+    "text": "The most economical section for a column is",
+    "options": [
+      "rectangular",
+      "solid round",
+      "flat strip",
+      "tubular section"
+    ],
+    "body": "A hollow tubular (circular) section provides equal and maximum radius of gyration in all directions for a given area, making it the most economical column section.",
+    "citation": {
+      "label": "Wikipedia — Column",
+      "url": "https://en.wikipedia.org/wiki/Column"
+    },
+    "index": 3
+  },
+  "sem3_doss_2018_5_q1_s5": {
+    "text": "The distance between c.g. of compression and c.g. of tension flanges of a plate girder is known as",
+    "options": [
+      "overall depth",
+      "clear depth",
+      "effective depth",
+      "None of the above"
+    ],
+    "body": "The effective depth of a plate girder is the distance between the centroids (centres of gravity) of its compression and tension flanges.",
+    "citation": {
+      "label": "Wikipedia — Plate girder",
+      "url": "https://en.wikipedia.org/wiki/Plate_girder"
+    },
+    "index": 2
+  },
+  "sem3_doss_2018_5_q1_s6": {
+    "text": "The allowable stress, in axial tension for rolled I-sections and channels, is taken as",
+    "options": [
+      "\\( 1420 kg/cm^2 \\)",
+      "\\( 1500 kg/cm^2 \\)",
+      "\\( 2125 kg/cm^2 \\)",
+      "\\( 1810 kg/cm^2 \\)"
+    ],
+    "body": "Under IS 800:1984 working stress design for Fe 250 mild steel, permissible axial tensile stress is \\(0.6 f_y = 0.6 \\times 250 = 150\\text{ MPa} \\approx 1500\\text{ kg/cm}^2\\).",
+    "citation": {
+      "label": "Wikipedia — Structural steel",
+      "url": "https://en.wikipedia.org/wiki/Structural_steel"
+    },
+    "index": 1
+  },
+  "sem3_doss_2018_5_q1_s7": {
+    "text": "If d is the distance between the flange angles, the vertical stiffeners in plate girders are spaced not greater than",
+    "options": [
+      "d",
+      "1.25d",
+      "1.5d",
+      "1.75d"
+    ],
+    "body": "In plate girders (IS 800:1984), maximum spacing of intermediate vertical stiffeners is limited to \\(1.5 d\\).",
+    "citation": {
+      "label": "Wikipedia — Plate girder",
+      "url": "https://en.wikipedia.org/wiki/Plate_girder"
+    },
+    "index": 2
+  },
+  "sem3_doss_2018_5_q1_s8": {
+    "text": "The cross-section of a standard fillet is a triangle whose base angles are",
+    "options": [
+      "\\( 45^{\\circ} \\) and \\( 45^{\\circ} \\)",
+      "\\( 30^{\\circ} \\) and \\( 60^{\\circ} \\)",
+      "\\( 40^{\\circ} \\) and \\( 50^{\\circ} \\)",
+      "\\( 20^{\\circ} \\) and \\( 70^{\\circ} \\)"
+    ],
+    "body": "A standard equal-leg fillet weld cross-section is an isosceles right triangle with base angles of 45° and 45°.",
+    "citation": {
+      "label": "Wikipedia — Fillet weld",
+      "url": "https://en.wikipedia.org/wiki/Fillet_weld"
+    },
+    "index": 0
+  },
+  "sem3_doss_2018_5_q1_s9": {
+    "text": "A second horizontal stiffener is always placed at the neutral axis of the girder if the thickness of the web is less than",
+    "options": [
+      "\\( d/250 \\) for structural steel",
+      "\\( d/225 \\) for high tensile steel",
+      "Both (i) and (ii)",
+      "Neither (i) nor (ii)"
+    ],
+    "body": "Under IS 800:1984, a second horizontal stiffener is provided at the neutral axis when web thickness is less than \\(d/250\\) (mild steel) or \\(d/225\\) (high-tensile steel).",
+    "citation": {
+      "label": "Wikipedia — Plate girder",
+      "url": "https://en.wikipedia.org/wiki/Plate_girder"
+    },
+    "index": 2
+  },
+  "sem3_doss_2018_5_q1_s10": {
+    "text": "The thickness t of a single flat lacing should not be less than",
+    "options": [
+      "\\( 1/30^{th} \\) length between inner end rivets",
+      "\\( 1/40^{th} \\) length between inner end rivets",
+      "\\( 1/50^{th} \\) length between inner end rivets",
+      "\\( 1/60^{th} \\) length between inner end rivets"
+    ],
+    "body": "Per IS 800, the minimum thickness of a single flat lacing bar is \\(1/40\\) of the length between inner end rivets/bolts (\\(1/60\\) for double lacing).",
+    "citation": {
+      "label": "Wikipedia — Column",
+      "url": "https://en.wikipedia.org/wiki/Column"
+    },
+    "index": 1
+  },
+  "sem3_doss_2019_4_q1_s1": {
+    "text": "Generally, the purlins are placed at the panel points so as to avoid",
+    "options": [
+      "axial force in rafter",
+      "shear force in rafter",
+      "deflection of rafter",
+      "bending moment in rafter"
+    ],
+    "body": "Placing purlins directly at roof truss panel points (joints) prevents local transverse bending moment in the top chord (rafter) members.",
+    "citation": {
+      "label": "Wikipedia — Purlin",
+      "url": "https://en.wikipedia.org/wiki/Purlin"
+    },
+    "index": 3
+  },
+  "sem3_doss_2019_4_q1_s2": {
+    "text": "The effective length of a fillet weld should not be less than",
+    "options": [
+      "two times the weld size",
+      "four times the weld size",
+      "six times the weld size",
+      "weld size"
+    ],
+    "body": "The effective length of a load-carrying fillet weld shall not be less than 4 times the size of the weld.",
+    "citation": {
+      "label": "Wikipedia — Fillet weld",
+      "url": "https://en.wikipedia.org/wiki/Fillet_weld"
+    },
+    "index": 1
+  },
+  "sem3_doss_2019_4_q1_s3": {
+    "text": "In moment resistant connections, the moment resistance of riveted connection depends upon",
+    "options": [
+      "shear in rivets",
+      "compression in rivets",
+      "tension in rivets",
+      "strength of rivets in bearing"
+    ],
+    "body": "In standard moment-resistant riveted/bolted connections loaded in the plane of the rivets, eccentric moment resistance is governed by shear (and bearing) in the rivets.",
+    "citation": {
+      "label": "Wikipedia — Bolted joint",
+      "url": "https://en.wikipedia.org/wiki/Bolted_joint"
+    },
+    "index": 0
+  },
+  "sem3_doss_2019_4_q1_s4": {
+    "text": "The thickness of the web of a mild steel plate girder is less than \\( d/200 \\). If only one horizontal stiffener is used, it is placed at",
+    "options": [
+      "the neutral axis of the section",
+      "\\( 2/3^{rd} \\) of the depth of the neutral axis from the compression flange",
+      "\\( 2/5^{th} \\) of the depth of the neutral axis from the compression flange",
+      "\\( 2/5^{th} \\) of the height of the neutral axis from the tension flange"
+    ],
+    "body": "When only one horizontal stiffener is required in a plate girder web (\\(t_w < d/200\\)), it is placed at \\(2/5\\) of the depth from the compression flange to the neutral axis.",
+    "citation": {
+      "label": "Wikipedia — Plate girder",
+      "url": "https://en.wikipedia.org/wiki/Plate_girder"
+    },
+    "index": 2
+  },
+  "sem3_doss_2019_4_q1_s5": {
+    "text": "The risk coefficient k depends on",
+    "options": [
+      "mean probable design life of structures",
+      "basic wind speed",
+      "Both (i) and (ii)",
+      "None of the above"
+    ],
+    "body": "In IS 875 (Part 3) wind load design, the risk coefficient \\(k_1\\) depends on the mean probable design life of the structure (and basic wind speed zone).",
+    "citation": {
+      "label": "Wikipedia — Wind engineering",
+      "url": "https://en.wikipedia.org/wiki/Wind_engineering"
+    },
+    "index": 0
+  },
+  "sem3_doss_2019_4_q1_s6": {
+    "text": "Stiffeners are used in a plate girder",
+    "options": [
+      "to reduce the compressive stress",
+      "to reduce the shear stress",
+      "to take the bearing stress",
+      "to avoid bulking of web plate"
+    ],
+    "body": "Web stiffeners are provided in plate girders primarily to prevent local web buckling under shear and concentrated bearing loads.",
+    "citation": {
+      "label": "Wikipedia — Plate girder",
+      "url": "https://en.wikipedia.org/wiki/Plate_girder"
+    },
+    "index": 3
+  },
+  "sem3_doss_2019_4_q1_s7": {
+    "text": "When the bolts are subjected to reversal of stresses, the most suitable type of bolt is",
+    "options": [
+      "black bolt",
+      "ordinary unfinished bolt",
+      "turned and fitted bolt",
+      "high strength bolt"
+    ],
+    "body": "Turned and fitted bolts (and HSFG bolts) eliminate slip under load reversal; among classical options, turned and fitted bolts are specifically recommended for stress reversals.",
+    "citation": {
+      "label": "Wikipedia — Bolted joint",
+      "url": "https://en.wikipedia.org/wiki/Bolted_joint"
+    },
+    "index": 2
+  },
+  "sem3_doss_2019_4_q1_s8": {
+    "text": "The overlap of batten plates with the main members in welded connections should be more than",
+    "options": [
+      "3t",
+      "4t",
+      "6t",
+      "8t"
+    ],
+    "body": "In welded battened columns, the overlap of a batten plate with the main member must be at least \\(4t\\) (where \\(t\\) is the batten plate thickness).",
+    "citation": {
+      "label": "Wikipedia — Column",
+      "url": "https://en.wikipedia.org/wiki/Column"
+    },
+    "index": 1
+  },
+  "sem3_doss_2019_4_q1_s9": {
+    "text": "The effective length of a compression member of length L held in position at both ends but not restrained in direction, is",
+    "options": [
+      "L",
+      "0.67L",
+      "0.85L",
+      "1.5L"
+    ],
+    "body": "A compression member held in position at both ends but free to rotate (pinned–pinned) has an effective length equal to its actual unsupported length \\(L\\).",
+    "citation": {
+      "label": "Wikipedia — Buckling",
+      "url": "https://en.wikipedia.org/wiki/Buckling"
+    },
+    "index": 0
+  },
+  "sem3_doss_2019_4_q1_s10": {
+    "text": "Pick up the correct statement from the following.",
+    "options": [
+      "The minimum pitch should not be less than 2.5 times the gross diameter of the rivet.",
+      "The minimum pitch should not be less than 1.2 times the gross diameter of the rivet.",
+      "The maximum pitch should not exceed 10 times the thickness or 150 mm whichever is less in compression.",
+      "All of the above"
+    ],
+    "body": "Per IS 800, minimum pitch must be at least \\(2.5\\) times the nominal/gross diameter of the rivet or bolt (statement b and c are incorrect).",
+    "citation": {
+      "label": "Wikipedia — Bolted joint",
+      "url": "https://en.wikipedia.org/wiki/Bolted_joint"
+    },
+    "index": 0
+  },
+  "sem3_doss_2022_3_q1_s1": {
+    "text": "Splices for compression members are designed for",
+    "options": [
+      "short column",
+      "intermediate column",
+      "long column",
+      "depending upon its thickness"
+    ],
+    "body": "Column splices are typically designed as short-column axial/moment transfer connections (full contact or full load transfer over a short splice length).",
+    "citation": {
+      "label": "Wikipedia — Column",
+      "url": "https://en.wikipedia.org/wiki/Column"
+    },
+    "index": 0
+  },
+  "sem3_doss_2022_3_q1_s2": {
+    "text": "The slenderness ratio of compression members is limited to account for",
+    "options": [
+      "the effect of accidental construction loads",
+      "They may be used as a walkway in braced roof truss system",
+      "vibrations",
+      "All of the above"
+    ],
+    "body": "IS 800 limits slenderness ratios of compression members to guard against accidental construction loads, temporary walking/handling loads, and vibrations.",
+    "citation": {
+      "label": "Wikipedia — Slenderness ratio",
+      "url": "https://en.wikipedia.org/wiki/Slenderness_ratio"
+    },
+    "index": 3
+  },
+  "sem3_doss_2022_3_q1_s3": {
+    "text": "Pitch in bolted connection shall not be more than ____ in tension member and ____ in compression member.",
+    "options": [
+      "12t, 16t",
+      "20t, 16t",
+      "16t, 12t",
+      "16t, 20t"
+    ],
+    "body": "Maximum pitch in bolted connections (IS 800) shall not exceed \\(16t\\) (or 200 mm) in tension members and \\(12t\\) (or 200 mm) in compression members.",
+    "citation": {
+      "label": "Wikipedia — Bolted joint",
+      "url": "https://en.wikipedia.org/wiki/Bolted_joint"
+    },
+    "index": 2
+  },
+  "sem3_doss_2022_3_q1_s4": {
+    "text": "For same load, unsupported length and end conditions, a laced column as compared to battened column",
+    "options": [
+      "is stronger",
+      "is weaker",
+      "is equally strong",
+      "Cannot be compared"
+    ],
+    "body": "A laced column provides continuous diagonal shear bracing and carries no shear-lag sway penalty (unlike battened columns, whose effective length is increased by 10%), so it is stronger.",
+    "citation": {
+      "label": "Wikipedia — Column",
+      "url": "https://en.wikipedia.org/wiki/Column"
+    },
+    "index": 0
+  },
+  "sem3_doss_2022_3_q1_s5": {
+    "text": "The best double-angle compression member section is",
+    "options": [
+      "equal angles on same sides of gusset plate",
+      "equal angles on opposite sides of gusset plate",
+      "unequal angles with long legs back-to-back",
+      "unequal angles with short legs back-to-back"
+    ],
+    "body": "Placing equal angles on opposite sides of a gusset plate eliminates eccentricity about the gusset plane and balances moments of inertia, making it the best double-angle strut.",
+    "citation": {
+      "label": "Wikipedia — Column",
+      "url": "https://en.wikipedia.org/wiki/Column"
+    },
+    "index": 1
+  },
+  "sem3_doss_2022_3_q1_s6": {
+    "text": "The maximum gauge length in bolted connection is",
+    "options": [
+      "100+4t, where t is thickness of thinner plate",
+      "100-4t, where t is thickness of thinner plate",
+      "4t, where t is thickness of thinner plate",
+      "100 mm"
+    ],
+    "body": "Per IS 800, maximum edge/gauge spacing in bolted connections is governed by \\(100 + 4t\\) mm (or 200 mm, whichever is less), where \\(t\\) is the thinner plate thickness.",
+    "citation": {
+      "label": "Wikipedia — Bolted joint",
+      "url": "https://en.wikipedia.org/wiki/Bolted_joint"
+    },
+    "index": 0
+  },
+  "sem3_doss_2022_3_q1_s7": {
+    "text": "The most suitable compression member section for a roof truss is",
+    "options": [
+      "single angle",
+      "double angles placed as star",
+      "double angles placed back-to-back",
+      "tubes"
+    ],
+    "body": "Double angles placed back-to-back on opposite sides of a gusset plate are the most common and effective compression member section in roof trusses.",
+    "citation": {
+      "label": "Wikipedia — Column",
+      "url": "https://en.wikipedia.org/wiki/Column"
+    },
+    "index": 2
+  },
+  "sem3_doss_2022_3_q1_s8": {
+    "text": "An ideal section for compression member is",
+    "options": [
+      "one having different moment of inertia about any axis through its centre of gravity",
+      "one having same moment of inertia about any axis through its centre of gravity",
+      "one having larger length",
+      "one made up of costly material"
+    ],
+    "body": "An ideal compression member section has equal moments of inertia (equal radii of gyration) about every centroidal axis, maximizing buckling resistance for a given area.",
+    "citation": {
+      "label": "Wikipedia — Column",
+      "url": "https://en.wikipedia.org/wiki/Column"
+    },
+    "index": 1
+  },
+  "sem3_doss_2022_3_q1_s9": {
+    "text": "The deflection of steel beams in buildings other than industrial building is limited to span divided by",
+    "options": [
+      "180",
+      "250",
+      "300",
+      "325"
+    ],
+    "body": "Per IS 800, maximum vertical deflection of steel beams carrying brittle finishes/general building floors (other than industrial) is commonly limited to \\(\\text{span}/325\\).",
+    "citation": {
+      "label": "Wikipedia — Beam (structure)",
+      "url": "https://en.wikipedia.org/wiki/Beam_(structure)"
+    },
+    "index": 3
+  },
+  "sem3_doss_2022_3_q1_s10": {
+    "text": "In a bolted plate girder flange, the angle section used should be",
+    "options": [
+      "equal angle",
+      "unequal angle with short leg horizontal",
+      "unequal angle with long leg horizontal",
+      "bulb angle"
+    ],
+    "body": "Using an unequal angle with its longer leg horizontal places more area farther from the neutral axis, maximizing the girder's moment of inertia and flexural capacity.",
+    "citation": {
+      "label": "Wikipedia — Plate girder",
+      "url": "https://en.wikipedia.org/wiki/Plate_girder"
+    },
+    "index": 2
+  },
+  "sem3_doss_2023_2_q1_s1": {
+    "text": "The dead load includes",
+    "options": [
+      "Self wt of the structure",
+      "All superimposed loads",
+      "wt of stationary equipment",
+      "All of the above"
+    ],
+    "body": "Dead load encompasses the self-weight of the structure plus all permanently attached superimposed loads and stationary equipment.",
+    "citation": {
+      "label": "Wikipedia — Dead load",
+      "url": "https://en.wikipedia.org/wiki/Dead_load"
+    },
+    "index": 3
+  },
+  "sem3_doss_2023_2_q1_s2": {
+    "text": "The effective throat thickness in case of incomplete penetration butt held is taken as",
+    "options": [
+      "\\( 7/8^{th} \\) of the thickness of the thicker part joined",
+      "\\( 7/8^{th} \\) of the thickness of the thinner part joined",
+      "\\( 5/7^{th} \\) of the thickness of the thicker part joined",
+      "\\( 5/7^{th} \\) of the thickness of the thinner part joined"
+    ],
+    "body": "Under IS 800, the effective throat thickness of an incomplete-penetration butt weld is taken as \\(7/8\\) of the thickness of the thinner part joined (unless determined by test).",
+    "citation": {
+      "label": "Wikipedia — Butt weld",
+      "url": "https://en.wikipedia.org/wiki/Butt_weld"
+    },
+    "index": 1
+  },
+  "sem3_doss_2023_2_q1_s3": {
+    "text": "The effective length of fillet weld should be less than",
+    "options": [
+      "the size of weld",
+      "two times the size of weld",
+      "three times the size of weld",
+      "four times the size of weld"
+    ],
+    "body": "The effective length of a fillet weld should *not* be less than 4 times the size of the weld (the printed stem omits the word \"not\").",
+    "citation": {
+      "label": "Wikipedia — Fillet weld",
+      "url": "https://en.wikipedia.org/wiki/Fillet_weld"
+    },
+    "index": 3
+  },
+  "sem3_doss_2023_2_q1_s4": {
+    "text": "The practical safety factor for the material of bolts is",
+    "options": [
+      "1.00",
+      "1.10",
+      "1.15",
+      "1.25"
+    ],
+    "body": "Under IS 800:2007 Table 5, the partial safety factor for material strength of bolts (\\(\\gamma_{mb}\\)) is 1.25.",
+    "citation": {
+      "label": "Wikipedia — Factor of safety",
+      "url": "https://en.wikipedia.org/wiki/Factor_of_safety"
+    },
+    "index": 3
+  },
+  "sem3_doss_2023_2_q1_s5": {
+    "text": "Which of the following is not a compression member?",
+    "options": [
+      "tie",
+      "strut",
+      "rafter",
+      "boom"
+    ],
+    "body": "A tie is a tension member, whereas struts, rafters, and booms are compression members.",
+    "citation": {
+      "label": "Wikipedia — Tension member",
+      "url": "https://en.wikipedia.org/wiki/Tension_member"
+    },
+    "index": 0
+  },
+  "sem3_doss_2023_2_q1_s6": {
+    "text": "What is the maximum effective slenderness ratio for a tension member in which reversal occurs",
+    "options": [
+      "180",
+      "200",
+      "280",
+      "300"
+    ],
+    "body": "Per IS 800:2007 Table 3, a tension member subject to reversal of stress due to loads other than wind or seismic has a maximum slenderness ratio of 180.",
+    "citation": {
+      "label": "Wikipedia — Slenderness ratio",
+      "url": "https://en.wikipedia.org/wiki/Slenderness_ratio"
+    },
+    "index": 0
+  },
+  "sem3_doss_2023_2_q1_s7": {
+    "text": "Lacing shall be designed to resist a total transverse shear equal to of axial force",
+    "options": [
+      "5%",
+      "1%",
+      "4.3%",
+      "2.5%"
+    ],
+    "body": "Per IS 800, lacing systems must be designed to resist a transverse shear force equal to 2.5% of the axial force in the column.",
+    "citation": {
+      "label": "Wikipedia — Column",
+      "url": "https://en.wikipedia.org/wiki/Column"
+    },
+    "index": 3
+  },
+  "sem3_doss_2023_2_q1_s8": {
+    "text": "An ideal section for compression",
+    "options": [
+      "one having different moment of inertia about any axis through its centre of gravity",
+      "one having same moment of inertia about any axis through its centre of gravity",
+      "one having larger length",
+      "one made up of costly material"
+    ],
+    "body": "An ideal compression section has equal moments of inertia about all centroidal axes.",
+    "citation": {
+      "label": "Wikipedia — Column",
+      "url": "https://en.wikipedia.org/wiki/Column"
+    },
+    "index": 1
+  },
+  "sem3_doss_2023_2_q1_s9": {
+    "text": "Proof stess for minimum bolt tension is",
+    "options": [
+      "\\( 0.7f_{yb} \\)",
+      "\\( 0.5f_{yb} \\)",
+      "\\( 0.7f_{ub} \\)",
+      "\\( 0.5f_{ub} \\)"
+    ],
+    "body": "Per IS 800:2007 for HSFG bolts, the minimum bolt proof tension is \\(0.7 f_{ub}\\) (times net tensile stress area \\(A_{nb}\\)).",
+    "citation": {
+      "label": "Wikipedia — Proof stress",
+      "url": "https://en.wikipedia.org/wiki/Proof_stress"
+    },
+    "index": 2
+  },
+  "sem3_doss_2023_2_q1_s10": {
+    "text": "The flange is classified as plastic if outstand element of compression flange of rolled section is than",
+    "options": [
+      "\\( 8.4 \\varepsilon \\)",
+      "\\( 9.4 \\varepsilon \\)",
+      "\\( 10.5 \\varepsilon \\)",
+      "\\( 15.7 \\varepsilon \\)"
+    ],
+    "body": "Under IS 800:2007 Table 2, an outstand element of a rolled I-section compression flange is classified as Plastic when \\(b/t_f \\le 9.4\\varepsilon\\).",
+    "citation": {
+      "label": "Wikipedia — I-beam",
+      "url": "https://en.wikipedia.org/wiki/I-beam"
+    },
+    "index": 1
+  },
+  "sem3_doss_2024_1_q1_s1": {
+    "text": "High strength bolts are designed based on",
+    "options": [
+      "Friction",
+      "Tension",
+      "Compression",
+      "Shear"
+    ],
+    "body": "High-strength friction-grip (HSFG) bolts transfer shear force across the faying surfaces primarily through friction generated by clamping tension.",
+    "citation": {
+      "label": "Wikipedia — Bolted joint",
+      "url": "https://en.wikipedia.org/wiki/Bolted_joint"
+    },
+    "index": 0
+  },
+  "sem3_doss_2024_1_q1_s2": {
+    "text": "A steel plate is 30cm wide and 10mm thick. If the diameter of the hole is 20mm, the net section area of the plate is",
+    "options": [
+      "\\( 18cm^2 \\)",
+      "\\( 280cm^2 \\)",
+      "\\( 28cm^2 \\)",
+      "\\( 3242cm^2 \\)"
+    ],
+    "body": "Net section area \\(A_n = (b - d_h)\\,t = (30 - 2.0) \\times 1.0 = 28\\text{ cm}^2\\).",
+    "citation": {
+      "label": "Wikipedia — Tension member",
+      "url": "https://en.wikipedia.org/wiki/Tension_member"
+    },
+    "index": 2
+  },
+  "sem3_doss_2024_1_q1_s3": {
+    "text": "The slenderness ratio in a tension member as per IS code where reversal of stress is due to loads other than wind or seismic should not exceed",
+    "options": [
+      "350",
+      "180",
+      "100",
+      "60"
+    ],
+    "body": "Per IS 800:2007 Table 3, maximum slenderness ratio for a tension member with stress reversal (other than wind/seismic) is 180.",
+    "citation": {
+      "label": "Wikipedia — Slenderness ratio",
+      "url": "https://en.wikipedia.org/wiki/Slenderness_ratio"
+    },
+    "index": 1
+  },
+  "sem3_doss_2024_1_q1_s4": {
+    "text": "Which of the following is not a compression member?",
+    "options": [
+      "Strut",
+      "Tie",
+      "Rafter",
+      "Boom"
+    ],
+    "body": "A tie is a tension member, whereas struts, rafters, and booms are compression members.",
+    "citation": {
+      "label": "Wikipedia — Tension member",
+      "url": "https://en.wikipedia.org/wiki/Tension_member"
+    },
+    "index": 1
+  },
+  "sem3_doss_2024_1_q1_s5": {
+    "text": "The effective length of a battened column can be increased by",
+    "options": [
+      "2%",
+      "10%",
+      "5%",
+      "15%"
+    ],
+    "body": "Under IS 800:2007 Clause 7.7.1.4, the effective length of a battened column is increased by 10% to account for shear deformation.",
+    "citation": {
+      "label": "Wikipedia — Column",
+      "url": "https://en.wikipedia.org/wiki/Column"
+    },
+    "index": 1
+  },
+  "sem3_doss_2024_1_q1_s6": {
+    "text": "For the block shear failure of tension member, the failure occurs along a path through the connection involving",
+    "options": [
+      "Tension on the two perpendicular planes",
+      "Shear on the two perpendicular planes",
+      "Tension and shear on the same plane",
+      "Tension on one plane and shear on another plane"
+    ],
+    "body": "Block shear failure occurs when a block of material tears out along a path combining tension yielding/fracture on one plane and shear yielding/fracture on the perpendicular plane.",
+    "citation": {
+      "label": "Wikipedia — Tension member",
+      "url": "https://en.wikipedia.org/wiki/Tension_member"
+    },
+    "index": 3
+  },
+  "sem3_doss_2024_1_q1_s7": {
+    "text": "Critical bending moment capacity of a beam undergoing lateral torsional buckling",
+    "options": [
+      "Does not depend on anything",
+      "Pure torsional resistance only",
+      "Warping torsional resistance only",
+      "Both torsional and warping resistance"
+    ],
+    "body": "Elastic lateral-torsional buckling moment capacity depends on both pure (Saint-Venant) torsional resistance and warping torsional resistance.",
+    "citation": {
+      "label": "Wikipedia — Buckling",
+      "url": "https://en.wikipedia.org/wiki/Buckling"
+    },
+    "index": 3
+  },
+  "sem3_doss_2024_1_q1_s8": {
+    "text": "The load moment interaction diagrams are more or less similar to",
+    "options": [
+      "Reinforced concrete column",
+      "Aluminum Columns",
+      "Prestressed Columns",
+      "Steel columns"
+    ],
+    "body": "Axial load–bending moment (\\(P\\text{–}M\\)) interaction diagrams are classically studied for reinforced concrete columns (and also apply conceptually to steel beam-columns).",
+    "citation": {
+      "label": "Wikipedia — Column",
+      "url": "https://en.wikipedia.org/wiki/Column"
+    },
+    "index": 0
+  },
+  "sem3_doss_2024_1_q1_s9": {
+    "text": "The pitch of spirals is limited to a range of",
+    "options": [
+      "25-75 mm",
+      "40-45 mm",
+      "15-30 mm",
+      "10-30 mm"
+    ],
+    "body": "Per IS 456 / standard reinforced concrete spiral column detailing, pitch of helical/spiral reinforcement is limited to 25–75 mm.",
+    "citation": {
+      "label": "Wikipedia — Column",
+      "url": "https://en.wikipedia.org/wiki/Column"
+    },
+    "index": 0
+  },
+  "sem3_doss_2024_1_q1_s10": {
+    "text": "Which of the following is not correct?",
+    "options": [
+      "Angles and T section are strong in bending",
+      "Channels can be used only for light loads",
+      "I sections are most efficient and economical shapes",
+      "I section with cover plates are provided when large section modulus is required"
+    ],
+    "body": "Angles and T-sections have low flexural efficiency and are *not* particularly strong in bending compared to wide-flange I-sections.",
+    "citation": {
+      "label": "Wikipedia — I-beam",
+      "url": "https://en.wikipedia.org/wiki/I-beam"
+    },
+    "index": 0
+  },
+  "sem3_env2_2018_42_q1_s1": {
+    "text": "The hydraulic mean depth in a circular sewer of diameter D is",
+    "options": [
+      "\\( \\frac{D}{2} \\)",
+      "\\( \\frac{D}{4} \\)",
+      "\\( \\frac{D}{8} \\)",
+      "\\( \\frac{\\pi D}{4} \\)"
+    ],
+    "body": "For a circular sewer of diameter \\(D\\) running full (or half-full), hydraulic mean depth \\(R = A/P = \\frac{\\pi D^2/4}{\\pi D} = \\frac{D}{4}\\).",
+    "citation": {
+      "label": "Wikipedia — Hydraulic radius",
+      "url": "https://en.wikipedia.org/wiki/Hydraulic_radius"
+    },
+    "index": 1
+  },
+  "sem3_env2_2018_42_q1_s2": {
+    "text": "The dry weather flow is taken as",
+    "options": [
+      "25-30% of quantity of water supplied daily",
+      "45-50% of quantity of water supplied daily",
+      "75-80% of quantity of water supplied daily",
+      "None of the above"
+    ],
+    "body": "Dry weather flow (sanitary sewage) is typically assumed to be 75–80% of the daily potable water supplied to the community.",
+    "citation": {
+      "label": "Wikipedia — Sanitary sewer",
+      "url": "https://en.wikipedia.org/wiki/Sanitary_sewer"
+    },
+    "index": 2
+  },
+  "sem3_env2_2018_42_q1_s3": {
+    "text": "The ratio of maximum daily sewage flow to the average daily sewage flow for sewer mains of 0.5 to 1 m diameter, is generally taken as",
+    "options": [
+      "1.5",
+      "2.0",
+      "3.0",
+      "None of the above"
+    ],
+    "body": "For sewer mains of 0.5 to 1.0 m diameter, the ratio of maximum daily to average daily sewage flow is commonly taken as 2.0 (peak factor ~2.0–2.5).",
+    "citation": {
+      "label": "Wikipedia — Sanitary sewer",
+      "url": "https://en.wikipedia.org/wiki/Sanitary_sewer"
+    },
+    "index": 1
+  },
+  "sem3_env2_2018_42_q1_s4": {
+    "text": "The percentage of activated sludge mixed with the waste water in activated sludge process of wastewater treatment ranges between",
+    "options": [
+      "10 to 20",
+      "20 to 40",
+      "40 to 60",
+      "None of the above"
+    ],
+    "body": "In the conventional activated sludge process, return activated sludge (RAS) recycled and mixed with incoming wastewater is typically about 20–40% of the sewage flow.",
+    "citation": {
+      "label": "Wikipedia — Activated sludge",
+      "url": "https://en.wikipedia.org/wiki/Activated_sludge"
+    },
+    "index": 1
+  },
+  "sem3_env2_2018_42_q1_s5": {
+    "text": "Bacteria which brings about the digestion of cow dung slurry in gobar gas plant are",
+    "options": [
+      "anaerobic bacteria",
+      "aerobic bacteria",
+      "facultative bacteria",
+      "None of the above"
+    ],
+    "body": "Biogas (gobar gas) production from cow dung slurry is carried out by anaerobic bacteria (methanogens) in the absence of free oxygen.",
+    "citation": {
+      "label": "Wikipedia — Anaerobic digestion",
+      "url": "https://en.wikipedia.org/wiki/Anaerobic_digestion"
+    },
+    "index": 0
+  },
+  "sem3_env2_2018_42_q1_s6": {
+    "text": "A high value of COD/BOD ratio indicates",
+    "options": [
+      "poor biodegradability",
+      "good biodegradability",
+      "non-biodegradability",
+      "All of the above"
+    ],
+    "body": "A high COD/BOD ratio means a large fraction of the organic matter resists biological degradation, indicating poor biodegradability.",
+    "citation": {
+      "label": "Wikipedia — Chemical oxygen demand",
+      "url": "https://en.wikipedia.org/wiki/Chemical_oxygen_demand"
+    },
+    "index": 0
+  },
+  "sem3_env2_2018_42_q1_s7": {
+    "text": "A high rate biological wastewater treatment system should have the solid retention time (SRT) and hydraulic retention time (HRT) as",
+    "options": [
+      "low SRT and high HRT",
+      "high SRT and low HRT",
+      "high SRT and high HRT",
+      "low SRT and low HRT"
+    ],
+    "body": "Efficient high-rate biological treatment decouples biomass residence from liquid residence: high SRT (to retain active biomass) and low HRT (to minimize reactor volume).",
+    "citation": {
+      "label": "Wikipedia — Activated sludge",
+      "url": "https://en.wikipedia.org/wiki/Activated_sludge"
+    },
+    "index": 1
+  },
+  "sem3_env2_2018_42_q1_s8": {
+    "text": "For good settling of sludge in settling tanks, the sludge volume index should preferably be",
+    "options": [
+      "less than \\( 100~ml/gm \\)",
+      "between \\( 150~ml/gm - 200~ml/gm \\)",
+      "between \\( 200~ml/gm - 300~ml/gm \\)",
+      "more than \\( 300~ml/gm \\)"
+    ],
+    "body": "A Sludge Volume Index (SVI) below 100 mL/g indicates dense, well-settling activated sludge.",
+    "citation": {
+      "label": "Wikipedia — Sludge volume index",
+      "url": "https://en.wikipedia.org/wiki/Sludge_volume_index"
+    },
+    "index": 0
+  },
+  "sem3_env2_2018_42_q1_s9": {
+    "text": "Which one of the following solid waste disposal methods is ecologically most acceptable?",
+    "options": [
+      "Sanitary landfill",
+      "Incineration",
+      "Pyrolysis",
+      "Composting"
+    ],
+    "body": "Composting biologically recycles organic solid waste into useful humus/soil conditioner with minimal pollution, making it ecologically most acceptable among the listed methods.",
+    "citation": {
+      "label": "Wikipedia — Compost",
+      "url": "https://en.wikipedia.org/wiki/Compost"
+    },
+    "index": 3
+  },
+  "sem3_env2_2018_42_q1_s10": {
+    "text": "If D is the diameter of upper circular portion, the overall depth of standard egg-shaped sewer is kept as",
+    "options": [
+      "equal to D",
+      "1.25 times D",
+      "1.5 times D",
+      "2.0 times D"
+    ],
+    "body": "In a standard egg-shaped sewer, the overall internal depth is kept equal to \\(1.5 D\\), where \\(D\\) is the diameter of the upper circular arch.",
+    "citation": {
+      "label": "Wikipedia — Sanitary sewer",
+      "url": "https://en.wikipedia.org/wiki/Sanitary_sewer"
+    },
+    "index": 2
+  },
+  "sem3_env2_2019_41_q1_s1": {
+    "text": "Imhoff cone is used to determine",
+    "options": [
+      "settleable solids",
+      "suspended solids",
+      "dissolved solids",
+      "None of the above"
+    ],
+    "body": "An Imhoff cone is a calibrated 1-litre conical glass vessel used to measure settleable solids (in mL/L) in wastewater.",
+    "citation": {
+      "label": "Wikipedia — Imhoff cone",
+      "url": "https://en.wikipedia.org/wiki/Imhoff_cone"
+    },
+    "index": 0
+  },
+  "sem3_env2_2019_41_q1_s2": {
+    "text": "The main objective of secondary treatment of wastewater is",
+    "options": [
+      "COD removal",
+      "BOD removal",
+      "nutrient removal",
+      "All of the above"
+    ],
+    "body": "Secondary (biological) wastewater treatment is designed primarily to remove biodegradable organic matter measured as BOD.",
+    "citation": {
+      "label": "Wikipedia — Secondary treatment",
+      "url": "https://en.wikipedia.org/wiki/Secondary_treatment"
+    },
+    "index": 1
+  },
+  "sem3_env2_2019_41_q1_s3": {
+    "text": "The wastewater treatment process which does not require primary sedimentation is",
+    "options": [
+      "upflow anaerobic sludge blanket",
+      "activated sludge process",
+      "trickling filter",
+      "None of the above"
+    ],
+    "body": "An Upflow Anaerobic Sludge Blanket (UASB) reactor retains its own dense granular sludge blanket and does not require a separate primary sedimentation tank.",
+    "citation": {
+      "label": "Wikipedia — UASB digestion",
+      "url": "https://en.wikipedia.org/wiki/Upflow_anaerobic_sludge_blanket_digestion"
+    },
+    "index": 0
+  },
+  "sem3_env2_2019_41_q1_s4": {
+    "text": "Effective method for the removal of suspended solids is",
+    "options": [
+      "sedimentation",
+      "sand filtration",
+      "microfiltration",
+      "All of the above"
+    ],
+    "body": "Sedimentation, sand filtration, and microfiltration are all effective physical unit operations for removing suspended solids.",
+    "citation": {
+      "label": "Wikipedia — Sedimentation (water treatment)",
+      "url": "https://en.wikipedia.org/wiki/Sedimentation_(water_treatment)"
+    },
+    "index": 3
+  },
+  "sem3_env2_2019_41_q1_s5": {
+    "text": "The bacteria which require free oxygen for their survival, are called",
+    "options": [
+      "aerobic bacteria",
+      "anaerobic bacteria",
+      "facultative bacteria",
+      "None of the above"
+    ],
+    "body": "Aerobic bacteria require free dissolved oxygen to survive and metabolize organic matter.",
+    "citation": {
+      "label": "Wikipedia — Aerobic organism",
+      "url": "https://en.wikipedia.org/wiki/Aerobic_organism"
+    },
+    "index": 0
+  },
+  "sem3_env2_2019_41_q1_s6": {
+    "text": "An example of fixed film reactor is",
+    "options": [
+      "activated sludge process",
+      "UASB clarifier",
+      "rotating biological contactor",
+      "None of the above"
+    ],
+    "body": "A rotating biological contactor (RBC) grows biofilm on submerged rotating discs, making it a classic fixed-film (attached-growth) reactor.",
+    "citation": {
+      "label": "Wikipedia — Rotating biological contactor",
+      "url": "https://en.wikipedia.org/wiki/Rotating_biological_contactor"
+    },
+    "index": 2
+  },
+  "sem3_env2_2019_41_q1_s7": {
+    "text": "Grit removal tank is generally placed",
+    "options": [
+      "before screen",
+      "before primary sedimentation tank",
+      "after primary sedimentation tank",
+      "it depends on the characteristics of wastewater"
+    ],
+    "body": "A grit chamber is placed after bar screens and before the primary sedimentation tank to remove heavy inorganic grit and protect downstream pumps/clarifiers.",
+    "citation": {
+      "label": "Wikipedia — Sewage treatment",
+      "url": "https://en.wikipedia.org/wiki/Sewage_treatment"
+    },
+    "index": 1
+  },
+  "sem3_env2_2019_41_q1_s8": {
+    "text": "Recirculation of treated wastewater is generally required in case of",
+    "options": [
+      "high-rate trickling filter",
+      "sequential batch reactor",
+      "nitrification process",
+      "completely mixed activated sludge process"
+    ],
+    "body": "High-rate trickling filters routinely use recirculation of treated effluent to maintain uniform wetting, prevent ponding, and improve BOD removal.",
+    "citation": {
+      "label": "Wikipedia — Trickling filter",
+      "url": "https://en.wikipedia.org/wiki/Trickling_filter"
+    },
+    "index": 0
+  },
+  "sem3_env2_2019_41_q1_s9": {
+    "text": "The ultimate BOD of a given sample of wastewater depends on",
+    "options": [
+      "temperature",
+      "mixing speed",
+      "quantity of biodegradable organic matter",
+      "All of the above"
+    ],
+    "body": "Ultimate BOD (\\(BOD_u\\)) represents the total oxygen required to stabilize all biodegradable organic matter present (temperature affects reaction rate \\(k\\), not the ultimate stoichiometric demand).",
+    "citation": {
+      "label": "Wikipedia — Biochemical oxygen demand",
+      "url": "https://en.wikipedia.org/wiki/Biochemical_oxygen_demand"
+    },
+    "index": 2
+  },
+  "sem3_env2_2019_41_q1_s10": {
+    "text": "Septic tank is also known as",
+    "options": [
+      "primary sedimentation tank",
+      "secondary treatment process",
+      "double-storey tank",
+      "All of the above"
+    ],
+    "body": "A septic tank acts primarily as a single-storey combined primary sedimentation and anaerobic sludge digestion tank.",
+    "citation": {
+      "label": "Wikipedia — Septic tank",
+      "url": "https://en.wikipedia.org/wiki/Septic_tank"
+    },
+    "index": 0
+  },
+  "sem3_env2_2022_40_q1_s1": {
+    "text": "The ratio of maximum hourly flow to the average daily flow of wastewater for mains up to 1 m diameter is",
+    "options": [
+      "3",
+      "1/3",
+      "2",
+      "1/2"
+    ],
+    "body": "For sewer mains up to 1 m diameter, the peak ratio of maximum hourly flow to average daily flow is commonly taken as 3.",
+    "citation": {
+      "label": "Wikipedia — Sanitary sewer",
+      "url": "https://en.wikipedia.org/wiki/Sanitary_sewer"
+    },
+    "index": 0
+  },
+  "sem3_env2_2022_40_q1_s2": {
+    "text": "The value of the coefficient of runoff for perfectly impervious surface tends to",
+    "options": [
+      "zero",
+      "0.5",
+      "1.0",
+      "infinity"
+    ],
+    "body": "A perfectly impervious surface generates zero infiltration, so its runoff coefficient approaches 1.0.",
+    "citation": {
+      "label": "Wikipedia — Runoff curve number",
+      "url": "https://en.wikipedia.org/wiki/Runoff_curve_number"
+    },
+    "index": 2
+  },
+  "sem3_env2_2022_40_q1_s3": {
+    "text": "The gradient required to generate self-cleansing velocity in a circular sewer of 150 mm diameter, is of the order of",
+    "options": [
+      "1 in 50",
+      "1 in 100",
+      "1 in 200",
+      "1 in 500"
+    ],
+    "body": "For a 150 mm circular sanitary sewer, a gradient of approximately 1 in 100 (or 1 in 150) is typically used to maintain self-cleansing velocity.",
+    "citation": {
+      "label": "Wikipedia — Sanitary sewer",
+      "url": "https://en.wikipedia.org/wiki/Sanitary_sewer"
+    },
+    "index": 1
+  },
+  "sem3_env2_2022_40_q1_s4": {
+    "text": "The most suitable section of a sewer in a combined sewerage system is",
+    "options": [
+      "circular",
+      "rectangular",
+      "trapezoidal",
+      "new egg-shape"
+    ],
+    "body": "An egg-shaped (new egg-shaped) sewer maintains higher velocity during low dry-weather flows while carrying large storm flows, making it ideal for combined sewerage systems.",
+    "citation": {
+      "label": "Wikipedia — Combined sewer",
+      "url": "https://en.wikipedia.org/wiki/Combined_sewer"
+    },
+    "index": 3
+  },
+  "sem3_env2_2022_40_q1_s5": {
+    "text": "The primary objective of secondary treatment of wastewater is to remove",
+    "options": [
+      "inorganic matters",
+      "refractory organic matters",
+      "carbonaceous organic matters",
+      "sand, slit and floating substances"
+    ],
+    "body": "Secondary biological treatment primarily removes dissolved and colloidal carbonaceous organic matter (BOD).",
+    "citation": {
+      "label": "Wikipedia — Secondary treatment",
+      "url": "https://en.wikipedia.org/wiki/Secondary_treatment"
+    },
+    "index": 2
+  },
+  "sem3_env2_2022_40_q1_s6": {
+    "text": "Leachate is a dark-coloured liquid generated from",
+    "options": [
+      "activated sludge plants",
+      "septic tanks",
+      "compost plants",
+      "sanitary landfills"
+    ],
+    "body": "Leachate is the dark, polluted liquid that percolates through and drains from decomposing waste inside sanitary landfills.",
+    "citation": {
+      "label": "Wikipedia — Leachate",
+      "url": "https://en.wikipedia.org/wiki/Leachate"
+    },
+    "index": 3
+  },
+  "sem3_env2_2022_40_q1_s7": {
+    "text": "The method generally not adopted for safe disposal of biomedical wastes is",
+    "options": [
+      "hydroclaving",
+      "incineration",
+      "landfilling",
+      "shredding after disinfection"
+    ],
+    "body": "Untreated landfilling is generally not adopted for safe disposal of infectious biomedical waste; preferred methods include incineration, autoclaving/hydroclaving, and shredding after disinfection.",
+    "citation": {
+      "label": "Wikipedia — Medical waste",
+      "url": "https://en.wikipedia.org/wiki/Medical_waste"
+    },
+    "index": 2
+  },
+  "sem3_env2_2022_40_q1_s8": {
+    "text": "In treatment of sewage, trickling filters falls under the category of",
+    "options": [
+      "suspended growth process",
+      "attached growth process",
+      "anoxic process",
+      "Both (i) and (ii)"
+    ],
+    "body": "Trickling filters grow microbial biofilm attached to rock/plastic media, classifying them as an attached-growth biological process.",
+    "citation": {
+      "label": "Wikipedia — Trickling filter",
+      "url": "https://en.wikipedia.org/wiki/Trickling_filter"
+    },
+    "index": 1
+  },
+  "sem3_env2_2022_40_q1_s9": {
+    "text": "The gas generated from an anaerobic sludge digester is",
+    "options": [
+      "methane only",
+      "carbon dioxide only",
+      "70% methane and 30% carbon dioxide",
+      "30% methane and 70% carbon dioxide"
+    ],
+    "body": "Biogas produced in an anaerobic sludge digester typically consists of roughly 65–70% methane (CH₄) and 30–35% carbon dioxide (CO₂).",
+    "citation": {
+      "label": "Wikipedia — Anaerobic digestion",
+      "url": "https://en.wikipedia.org/wiki/Anaerobic_digestion"
+    },
+    "index": 2
+  },
+  "sem3_env2_2022_40_q1_s10": {
+    "text": "A manhole is called deep manhole, if its depth is more than",
+    "options": [
+      "0.9 m",
+      "1.2 m",
+      "1.5 m",
+      "2.0 m"
+    ],
+    "body": "A manhole with depth exceeding 1.5 m is classified as a deep manhole.",
+    "citation": {
+      "label": "Wikipedia — Manhole",
+      "url": "https://en.wikipedia.org/wiki/Manhole"
+    },
+    "index": 2
+  },
+  "sem3_env2_2023_39_q1_s1": {
+    "text": "Imhoff cone is used to determine",
+    "options": [
+      "settleable solids",
+      "suspended solids",
+      "dissolved solids",
+      "None of these"
+    ],
+    "body": "An Imhoff cone measures settleable solids in sewage.",
+    "citation": {
+      "label": "Wikipedia — Imhoff cone",
+      "url": "https://en.wikipedia.org/wiki/Imhoff_cone"
+    },
+    "index": 0
+  },
+  "sem3_env2_2023_39_q1_s2": {
+    "text": "The main objective of secondary treatment of wastewater is",
+    "options": [
+      "COD removal",
+      "BOD removal",
+      "nutrient removal",
+      "All of the above"
+    ],
+    "body": "The primary objective of secondary treatment is BOD (organic matter) removal.",
+    "citation": {
+      "label": "Wikipedia — Secondary treatment",
+      "url": "https://en.wikipedia.org/wiki/Secondary_treatment"
+    },
+    "index": 1
+  },
+  "sem3_env2_2023_39_q1_s3": {
+    "text": "The ratio of maximum daily sewage flow to the average daily sewage flow for sewer mains of 0.5 to 1 m diameter, is generally taken as",
+    "options": [
+      "1.5",
+      "2.0",
+      "3.0",
+      "None of these"
+    ],
+    "body": "The ratio of maximum daily to average daily sewage flow for 0.5–1 m mains is typically taken as 2.0.",
+    "citation": {
+      "label": "Wikipedia — Sanitary sewer",
+      "url": "https://en.wikipedia.org/wiki/Sanitary_sewer"
+    },
+    "index": 1
+  },
+  "sem3_env2_2023_39_q1_s4": {
+    "text": "The percentage of activated sludge mixed with the wastewater in activated sludge process of wastewater treatment ranges between",
+    "options": [
+      "10 to 20",
+      "20 to 40",
+      "40 to 60",
+      "None of these"
+    ],
+    "body": "Return activated sludge mixed with wastewater is commonly in the range of 20 to 40%.",
+    "citation": {
+      "label": "Wikipedia — Activated sludge",
+      "url": "https://en.wikipedia.org/wiki/Activated_sludge"
+    },
+    "index": 1
+  },
+  "sem3_env2_2023_39_q1_s5": {
+    "text": "The bacteria which require free oxygen for their survival are called",
+    "options": [
+      "aerobic bacteria",
+      "anaerobic bacteria",
+      "facultative bacteria",
+      "None of these"
+    ],
+    "body": "Aerobic bacteria require free oxygen for survival.",
+    "citation": {
+      "label": "Wikipedia — Aerobic organism",
+      "url": "https://en.wikipedia.org/wiki/Aerobic_organism"
+    },
+    "index": 0
+  },
+  "sem3_env2_2023_39_q1_s6": {
+    "text": "The most serious environmental effect posed by hazardous waste is",
+    "options": [
+      "air pollution",
+      "contamination of ground water",
+      "increased used of land for landfills",
+      "None of these"
+    ],
+    "body": "The most serious long-term environmental hazard posed by improperly disposed hazardous waste is contamination of groundwater by toxic leachate.",
+    "citation": {
+      "label": "Wikipedia — Hazardous waste",
+      "url": "https://en.wikipedia.org/wiki/Hazardous_waste"
+    },
+    "index": 1
+  },
+  "sem3_env2_2023_39_q1_s7": {
+    "text": "The most suitable section of a sewer in a separate sewerage system is:",
+    "options": [
+      "rectangular",
+      "circular",
+      "new egg shape",
+      "parabolic"
+    ],
+    "body": "A circular sewer section provides maximum hydraulic efficiency and structural strength for the relatively uniform flows of a separate sewerage system.",
+    "citation": {
+      "label": "Wikipedia — Sanitary sewer",
+      "url": "https://en.wikipedia.org/wiki/Sanitary_sewer"
+    },
+    "index": 1
+  },
+  "sem3_env2_2023_39_q1_s8": {
+    "text": "The gas which is generally found present in sewers is:",
+    "options": [
+      "\\( H_{2}S \\)",
+      "\\( CO_{2} \\)",
+      "\\( CH_{4} \\)",
+      "all of these"
+    ],
+    "body": "Decomposing sewage inside sewers commonly produces hydrogen sulfide (H₂S), carbon dioxide (CO₂), and methane (CH₄).",
+    "citation": {
+      "label": "Wikipedia — Sanitary sewer",
+      "url": "https://en.wikipedia.org/wiki/Sanitary_sewer"
+    },
+    "index": 3
+  },
+  "sem3_env2_2023_39_q1_s9": {
+    "text": "One of the most effective forms of hazardous waste disposal may be",
+    "options": [
+      "land fills",
+      "deep well injection",
+      "Incineration",
+      "Surface impoundments"
+    ],
+    "body": "High-temperature controlled incineration permanently destroys most hazardous organic wastes and minimizes toxic volume.",
+    "citation": {
+      "label": "Wikipedia — Hazardous waste",
+      "url": "https://en.wikipedia.org/wiki/Hazardous_waste"
+    },
+    "index": 2
+  },
+  "sem3_env2_2023_39_q1_s10": {
+    "text": "Which one of the following solid waste disposal methods is ecologically most acceptable?",
+    "options": [
+      "Sanitary landfill",
+      "Incineration",
+      "Pyrolysis",
+      "Composting"
+    ],
+    "body": "Composting is ecologically the most acceptable disposal method among the listed choices.",
+    "citation": {
+      "label": "Wikipedia — Compost",
+      "url": "https://en.wikipedia.org/wiki/Compost"
+    },
+    "index": 3
+  },
+  "sem3_env2_2024_38_q1_s1": {
+    "text": "Which of the following is a primary treatment process in sewage treatment?",
+    "options": [
+      "Biological filtration",
+      "Sedimentation",
+      "Chlorination",
+      "Activated sludge process"
+    ],
+    "body": "Sedimentation (primary clarification) is a physical primary treatment process that removes settleable solids.",
+    "citation": {
+      "label": "Wikipedia — Sedimentation (water treatment)",
+      "url": "https://en.wikipedia.org/wiki/Sedimentation_(water_treatment)"
+    },
+    "index": 1
+  },
+  "sem3_env2_2024_38_q1_s2": {
+    "text": "Which of the following is a potential source of sewage pollution?",
+    "options": [
+      "Industrial discharge",
+      "Household wastewater",
+      "Agricultural runoff",
+      "All of the above"
+    ],
+    "body": "Industrial discharge, household wastewater, and agricultural runoff are all potential sources of sewage and water pollution.",
+    "citation": {
+      "label": "Wikipedia — Sewage treatment",
+      "url": "https://en.wikipedia.org/wiki/Sewage_treatment"
+    },
+    "index": 3
+  },
+  "sem3_env2_2024_38_q1_s3": {
+    "text": "What is the role of anaerobic bacteria in sewage treatment?",
+    "options": [
+      "To break down organic matter without oxygen",
+      "To remove heavy metals",
+      "To increase the oxygen levels in water",
+      "To increase the volume of sewage"
+    ],
+    "body": "Anaerobic bacteria decompose organic matter in the absence of free oxygen (producing biogas in sludge digesters).",
+    "citation": {
+      "label": "Wikipedia — Anaerobic digestion",
+      "url": "https://en.wikipedia.org/wiki/Anaerobic_digestion"
+    },
+    "index": 0
+  },
+  "sem3_env2_2024_38_q1_s4": {
+    "text": "What is the purpose of a sewage treatment?",
+    "options": [
+      "To convert sewage into drinking water",
+      "To treat and dispose wastewater safely",
+      "To increase landfill usage",
+      "To incinerate waste"
+    ],
+    "body": "The purpose of sewage treatment is to remove contaminants so wastewater can be safely discharged or reused without harming public health or the environment.",
+    "citation": {
+      "label": "Wikipedia — Sewage treatment",
+      "url": "https://en.wikipedia.org/wiki/Sewage_treatment"
+    },
+    "index": 1
+  },
+  "sem3_env2_2024_38_q1_s5": {
+    "text": "What is the main purpose of secondary treatment in sewage treatment?",
+    "options": [
+      "To remove solids",
+      "To remove heavy metals",
+      "To reduce organic matter and nutrients",
+      "To disinfect the effluent"
+    ],
+    "body": "Secondary treatment biologically reduces dissolved organic matter (BOD/COD) and, in advanced configurations, nutrients.",
+    "citation": {
+      "label": "Wikipedia — Secondary treatment",
+      "url": "https://en.wikipedia.org/wiki/Secondary_treatment"
+    },
+    "index": 2
+  },
+  "sem3_env2_2024_38_q1_s6": {
+    "text": "Which of the following materials is most commonly recycled?",
+    "options": [
+      "Styrofoam",
+      "Diapers",
+      "Glass",
+      "Food waste"
+    ],
+    "body": "Glass is 100% recyclable endlessly without loss of quality and is one of the most commonly recycled municipal materials.",
+    "citation": {
+      "label": "Wikipedia — Recycling",
+      "url": "https://en.wikipedia.org/wiki/Recycling"
+    },
+    "index": 2
+  },
+  "sem3_env2_2024_38_q1_s7": {
+    "text": "What is the waste management hierarchy?",
+    "options": [
+      "Incineration",
+      "Landfilling",
+      "Reduction, Reuse, Recycling, Recovery, Disposal",
+      "Landfilling, Recycling, Recovery"
+    ],
+    "body": "The standard waste management hierarchy from most to least preferred is: Reduction → Reuse → Recycling → Recovery → Disposal.",
+    "citation": {
+      "label": "Wikipedia — Waste hierarchy",
+      "url": "https://en.wikipedia.org/wiki/Waste_hierarchy"
+    },
+    "index": 2
+  },
+  "sem3_env2_2024_38_q1_s8": {
+    "text": "Which of the following is a challenge in solid waste management?",
+    "options": [
+      "Increased recycling rates",
+      "Lack of public awareness",
+      "Development of new technologies",
+      "Reduction of waste generation"
+    ],
+    "body": "Lack of public awareness and poor source segregation are major challenges in municipal solid waste management.",
+    "citation": {
+      "label": "Wikipedia — Waste hierarchy",
+      "url": "https://en.wikipedia.org/wiki/Waste_hierarchy"
+    },
+    "index": 1
+  },
+  "sem3_env2_2024_38_q1_s9": {
+    "text": "What is the primary goal of solid waste management?",
+    "options": [
+      "To recycle materials",
+      "To reduce environmental impact",
+      "To increase landfill usage",
+      "To incinerate waste"
+    ],
+    "body": "The overarching goal of solid waste management is to protect public health and minimize environmental impact.",
+    "citation": {
+      "label": "Wikipedia — Waste hierarchy",
+      "url": "https://en.wikipedia.org/wiki/Waste_hierarchy"
+    },
+    "index": 1
+  },
+  "sem3_env2_2024_38_q1_s10": {
+    "text": "Which legislation in the United States focuses on waste management and resource recovery?",
+    "options": [
+      "Clean Air Act",
+      "Resource Conservation and Recovery Act (RCRA)",
+      "National Environmental Policy Act (NEPA)",
+      "Comprehensive Environmental Response, Compensation, and Liability Act (CERCLA)"
+    ],
+    "body": "The Resource Conservation and Recovery Act (RCRA, 1976) is the primary US federal statute governing solid and hazardous waste management and resource recovery.",
+    "citation": {
+      "label": "Wikipedia — RCRA",
+      "url": "https://en.wikipedia.org/wiki/Resource_Conservation_and_Recovery_Act"
+    },
+    "index": 1
   }
 }

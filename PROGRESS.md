@@ -11,13 +11,13 @@ Run `npm test` (or `node scripts/audit_answers.mjs`) to reproduce:
 | Examination papers | 508 | 508 | 0 |
 | Subjects | 125 | 125 | 0 |
 | Total subquestions | 12,738 | 12,738 | 0 |
-| Total `src/data/solutions.json` entries | **2,921** | 2,819 | +102 |
-| Referenced MCQ answers | **2,183** | 2,085 | +98 |
+| Total `src/data/solutions.json` entries | **3,021** | 2,921 | +100 |
+| Referenced MCQ answers | **2,283** | 2,183 | +100 |
 | Referenced written answers | **585** | 585 | 0 |
-| Referenced but ungraded MCQs | **153** | 149 | +4 |
+| Referenced but ungraded MCQs | **153** | 153 | 0 |
 | Unverified study notes | **0** | 0 | 0 |
 | Missing question statements | 110 | 110 | 0 |
-| Missing solutions | **9,707** | 9,809 | -102 |
+| Missing solutions | **9,607** | 9,707 | -100 |
 
 Note: Solutions are academically referenced study solutions, not official BEU answer keys.
 
@@ -158,10 +158,15 @@ Downloaded and visually read 7 original PDFs from `Beuconnect/beu-pyq-pdfs` (`10
 - **Environmental Engineering-1 (`env1`)**: Completed all **60/60** remaining MCQs (**56 graded**, **4 ungraded**: `2023_101502_q1_s2` missing units/rate, `q1_s5` duplicate alum formula options, `q1_s6` corrupted ranges, `2024_101502_q1_s8` exact `1.4 kg` CO not listed).
 - All 57 Wikipedia citation URLs verified HTTP 200 before writing.
 
-### Batch 31 & 32 (current) — 102 DoME & Solid Mechanics MCQs (**Crossed 2,900+ Total Solutions!**)
+### Batch 31 & 32 (`72432c3`) — 102 DoME & Solid Mechanics MCQs (**Crossed 2,900+ Total Solutions!**)
 - **Design of Machine Elements (`dome`)**: Completed all **52/52** remaining MCQs (**50 graded**, **2 ungraded**: `2019_90_q1_s9` two true brass properties, `2024_88_q1_s3` malformed gearbox stem).
 - **Solid Mechanics (`solid`)**: Completed all **50/50** remaining MCQs (**48 graded**, **2 ungraded**: `2017_64_q1_s10` duplicate strain-energy options, `2022_61_q1_s9` "Strain resetters" typo).
 - All 58 Wikipedia citation URLs verified HTTP 200 before writing.
+
+### Batch 33 & 34 (current) — 100 DOSS & Env-2 MCQs (**Crossed 3,000+ Total Solutions!**)
+- **Design of Steel Structures (`doss`)**: Completed all **50/50** remaining MCQs (**all 50 graded**).
+- **Environmental Engineering-2 (`env2`)**: Completed all **50/50** remaining MCQs (**all 50 graded**).
+- All 43 Wikipedia citation URLs verified HTTP 200 before writing.
 
 ## Unresolved Diagram & Stem Issues
 - **Missing `100212` (BEE 2026) diagrams**: `Q2(a)` partial (supply voltage missing), `Q4(a)` missing, `Q5(b)` missing, `Q7(b)` missing. No alternate source found online; no values fabricated.
@@ -169,7 +174,7 @@ Downloaded and visually read 7 original PDFs from `Beuconnect/beu-pyq-pdfs` (`10
 - **Missing question statements**: **110** empty-text rows, mostly `q9_s1` / `q8_s1` short-note extractor artifacts.
 
 ## Recommended Next Steps
-1. **Phase 3 (Core Engineering MCQs)**: `doss` (50), `env2` (50), `flmach` (50), `som` (50), `thermo` (50).
+1. **Phase 3 (Core Engineering MCQs)**: `flmach` (50), `som` (50), `thermo` (50), `impact` (40), `mom` (40), `pe` (40), `power1` (40).
 2. **Phase 2**: Audit remaining BEU Connect PDFs for truncated options & recover the **110 empty `q9_s1`/`q8_s1` short-note stems**.
 2. Audit/clean/restore the 110 empty `q9_s1`/`q8_s1` short-note stems.
 3. Continue recovering or annotating the 305 missing legacy diagram files under `public/img/beu/diagram/`.
