@@ -11,13 +11,13 @@ Run `npm test` (or `node scripts/audit_answers.mjs`) to reproduce:
 | Examination papers | 508 | 508 | 0 |
 | Subjects | 125 | 125 | 0 |
 | Total subquestions | 12,738 | 12,738 | 0 |
-| Total `src/data/solutions.json` entries | **3,668** | 3,511 | +157 |
-| Referenced MCQ answers | **2,902** | 2,758 | +144 |
+| Total `src/data/solutions.json` entries | **3,787** | 3,668 | +119 |
+| Referenced MCQ answers | **3,018** | 2,902 | +116 |
 | Referenced written answers | **585** | 585 | 0 |
-| Referenced but ungraded MCQs | **181** | 168 | +13 |
+| Referenced but ungraded MCQs | **184** | 181 | +3 |
 | Unverified study notes | **0** | 0 | 0 |
 | Missing question statements | 110 | 110 | 0 |
-| Missing solutions | **8,960** | 9,117 | -157 |
+| Missing solutions | **8,841** | 8,960 | -119 |
 
 Note: Solutions are academically referenced study solutions, not official BEU answer keys.
 
@@ -196,7 +196,7 @@ Downloaded and visually read 7 original PDFs from `Beuconnect/beu-pyq-pdfs` (`10
 - Verified all numericals in Node (`G = 48 kN/mm²`, `|Z| = 20 Ω`, `R = 14.14 Ω`, `C = 225.2 μF`, `k = 0.4`, `I = 80 A`).
 - All 66 Wikipedia citation URLs verified HTTP 200 before writing.
 
-### Batch 47–51 (current) — 157 Concrete Structures, DE, Analog, CS & Web Tech MCQs (**Missing < 9,000!**)
+### Batch 47–51 (`765555d`) — 157 Concrete Structures, DE, Analog, CS & Web Tech MCQs (**Missing < 9,000!**)
 - **Design of Concrete Structures (`cons`)**: Completed all **37/37** remaining MCQs (**34 graded**, **3 ungraded**: `2020_54_q1_s8` IS 456:2000 cover mismatch, `2020_54_q1_s9` missing pedestal figure, `2023_51_q1_s3` missing `12` threshold).
 - **Digital Electronics (`de`)**: Completed all **30/30** remaining MCQs (**29 graded**, **1 ungraded**: `2025_100403_q1_s8` missing `C'`).
 - **Analog Circuits (`analog`)**: Completed all **30/30** remaining MCQs (**25 graded**, **5 ungraded**: `2023_13_q1_s4/s6/s7`, `2024_100302_q1_s8` self-contradictory, `s10` CC = Emitter Follower).
@@ -204,6 +204,14 @@ Downloaded and visually read 7 original PDFs from `Beuconnect/beu-pyq-pdfs` (`10
 - **Web & Internet Technology (`web-and-internet-technology`)**: Completed all **30/30** remaining MCQs (**all 30 graded**).
 - Verified all numericals in Node (`144 mm`, `1125 mm`, `13.33`, `9.77 mV`, `19.53 mV`, `31.36 mA`, `193.4 mS`, `52.9 mA`, `1.125 mA`, `36.87°`, `k=5`, `-0.465`).
 - All 91 Wikipedia/MDN citation URLs verified HTTP 200 before writing.
+
+### Batch 52–55 (current) — 119 Humanities, Estimation, Materials Science & ML MCQs (**Crossed 3,000+ Referenced MCQs!**)
+- **Humanities / OB & HRM (`human`)**: Completed all **30/30** remaining MCQs (**29 graded**, **1 ungraded**: `2024_70_q1_s9` duplicate options).
+- **Estimation & Engineering Economics (`estimation`)**: Completed all **30/30** remaining MCQs (**all 30 graded**).
+- **Materials Science (`mats`)**: Completed all **30/30** remaining MCQs (**29 graded**, **1 ungraded**: `2017_13_q1_s10` fiber/matrix failure order depends on relative strains).
+- **Machine Learning (`ml`)**: Completed all **29/29** remaining MCQs (**28 graded**, **1 ungraded**: `2022_105602_q1_s10` missing dataset).
+- Verified numericals in Node (`6.51 m³` sand, `6.34` ≈ `6 bags` cement).
+- All 88 Wikipedia citation URLs verified HTTP 200 before writing.
 
 ## Unresolved Diagram & Stem Issues
 - **Missing `100212` (BEE 2026) diagrams**: `Q2(a)` partial (supply voltage missing), `Q4(a)` missing, `Q5(b)` missing, `Q7(b)` missing. No alternate source found online; no values fabricated.
