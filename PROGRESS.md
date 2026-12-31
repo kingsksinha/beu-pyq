@@ -11,13 +11,13 @@ Run `npm test` (or `node scripts/audit_answers.mjs`) to reproduce:
 | Examination papers | 508 | 508 | 0 |
 | Subjects | 125 | 125 | 0 |
 | Total subquestions | 12,738 | 12,738 | 0 |
-| Total `src/data/solutions.json` entries | **3,121** | 3,021 | +100 |
-| Referenced MCQ answers | **2,382** | 2,283 | +99 |
+| Total `src/data/solutions.json` entries | **3,211** | 3,121 | +90 |
+| Referenced MCQ answers | **2,471** | 2,382 | +89 |
 | Referenced written answers | **585** | 585 | 0 |
-| Referenced but ungraded MCQs | **154** | 153 | +1 |
+| Referenced but ungraded MCQs | **155** | 154 | +1 |
 | Unverified study notes | **0** | 0 | 0 |
 | Missing question statements | 110 | 110 | 0 |
-| Missing solutions | **9,507** | 9,607 | -100 |
+| Missing solutions | **9,417** | 9,507 | -90 |
 
 Note: Solutions are academically referenced study solutions, not official BEU answer keys.
 
@@ -168,11 +168,17 @@ Downloaded and visually read 7 original PDFs from `Beuconnect/beu-pyq-pdfs` (`10
 - **Environmental Engineering-2 (`env2`)**: Completed all **50/50** remaining MCQs (**all 50 graded**).
 - All 43 Wikipedia citation URLs verified HTTP 200 before writing.
 
-### Batch 35 & 36 (current) — 100 Fluid Machinery & SOM MCQs
+### Batch 35 & 36 (`c55775c`) — 100 Fluid Machinery & SOM MCQs
 - **Fluid Machinery (`flmach`)**: Completed all **50/50** remaining MCQs (**49 graded**, **1 ungraded**: `2020_45_q1_s5` rotary pump has 0 valves, missing from options).
 - **Strength of Materials (`som`)**: Completed all **50/50** remaining MCQs (**all 50 graded**).
 - Verified all numericals in Node (`2000 N`, `500 rpm`, `24 kW`, `2 mm`, `90 kNm`, `2.5 cm`, `45 mm`, `50.56 N/mm²`).
 - All 42 Wikipedia citation URLs verified HTTP 200 before writing.
+
+### Batch 37 & 38 (current) — 90 Thermodynamics & Impact of Civil Eng MCQs (**Crossed 3,200+ Total Solutions!**)
+- **Thermodynamics (`thermo`)**: Completed all **50/50** remaining MCQs (**49 graded**, **1 ungraded**: `2020_81_q1_s9` duplicate availability options).
+- **Impact of Civil Engineering (`impact`)**: Completed all **40/40** remaining MCQs (**all 40 graded**).
+- Verified all numericals in Node (`+3000 kJ`, `0.45`, `650 K`, `0.505 kW`, `1.0 kJ/K`, `300 J/kg`, `-23°C`, `75%`, `100°C`).
+- All 57 Wikipedia citation URLs verified HTTP 200 before writing.
 
 ## Unresolved Diagram & Stem Issues
 - **Missing `100212` (BEE 2026) diagrams**: `Q2(a)` partial (supply voltage missing), `Q4(a)` missing, `Q5(b)` missing, `Q7(b)` missing. No alternate source found online; no values fabricated.
@@ -180,7 +186,7 @@ Downloaded and visually read 7 original PDFs from `Beuconnect/beu-pyq-pdfs` (`10
 - **Missing question statements**: **110** empty-text rows, mostly `q9_s1` / `q8_s1` short-note extractor artifacts.
 
 ## Recommended Next Steps
-1. **Phase 3 (Core Engineering MCQs)**: `thermo` (50), `impact` (40), `mom` (40), `pe` (40), `power1` (40).
+1. **Phase 3 (Core Engineering MCQs)**: `mom` (40), `pe` (40), `power1` (40), `emachines2` (38), `mte` (38), `power2` (38).
 2. **Phase 2**: Audit remaining BEU Connect PDFs for truncated options & recover the **110 empty `q9_s1`/`q8_s1` short-note stems**.
 2. Audit/clean/restore the 110 empty `q9_s1`/`q8_s1` short-note stems.
 3. Continue recovering or annotating the 305 missing legacy diagram files under `public/img/beu/diagram/`.

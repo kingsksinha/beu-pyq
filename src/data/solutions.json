@@ -42519,5 +42519,1354 @@
       "url": "https://en.wikipedia.org/wiki/Principal_stress"
     },
     "index": 0
+  },
+  "sem4_thermo_2018_84_q1_s1": {
+    "text": "Which of the following are intensive properties?<br/> 1. Kinetic energy<br/> 2. Specific enthalpy<br/> 3. Pressure<br/> 4. Entropy<br/> Select the correct option using the code given below:",
+    "options": [
+      "1 and 3",
+      "2 and 3",
+      "1, 3 and 4",
+      "2 and 4"
+    ],
+    "body": "Specific enthalpy (2) and pressure (3) are independent of system mass, making them intensive properties. Kinetic energy and entropy are extensive.",
+    "citation": {
+      "label": "Wikipedia — Intensive and extensive properties",
+      "url": "https://en.wikipedia.org/wiki/Intensive_and_extensive_properties"
+    },
+    "index": 1
+  },
+  "sem4_thermo_2018_84_q1_s2": {
+    "text": "Ice kept in a well-insulated thermo-flask is an example of which system?",
+    "options": [
+      "Closed system",
+      "Isolated system",
+      "Open system",
+      "Non-flow adiabatic system"
+    ],
+    "body": "An insulated thermo-flask ideally prevents both mass transfer and heat/work exchange with the surroundings, making it an isolated system.",
+    "citation": {
+      "label": "Wikipedia — Thermodynamic system",
+      "url": "https://en.wikipedia.org/wiki/Thermodynamic_system"
+    },
+    "index": 1
+  },
+  "sem4_thermo_2018_84_q1_s3": {
+    "text": "A gas contained in a cylinder is compressed, the work required for compression being 5000 kJ. During the process, heat interaction of 2000 kJ causes the surroundings to be heated. The change in internal energy of the gas during the process is",
+    "options": [
+      "-7000 kJ",
+      "-3000 kJ",
+      "+3000 kJ",
+      "+7000 kJ"
+    ],
+    "body": "By the First Law (\\(\\Delta U = Q - W\\)), compression work done *on* the gas is \\(W = -5000\\text{ kJ}\\) and heat rejected *by* the gas is \\(Q = -2000\\text{ kJ}\\). Thus \\(\\Delta U = -2000 - (-5000) = +3000\\text{ kJ}\\).",
+    "citation": {
+      "label": "Wikipedia — First law of thermodynamics",
+      "url": "https://en.wikipedia.org/wiki/First_law_of_thermodynamics"
+    },
+    "index": 2
+  },
+  "sem4_thermo_2018_84_q1_s4": {
+    "text": "A reversible heat engine operating between hot and cold reservoirs delivers a work output of 54 kJ while it rejects a heat of 66 kJ. The efficiency of this engine is",
+    "options": [
+      "0.45",
+      "0.66",
+      "0.75",
+      "0.82"
+    ],
+    "body": "Heat supplied \\(Q_H = W + Q_L = 54 + 66 = 120\\text{ kJ}\\). Thermal efficiency \\(\\eta = W/Q_H = 54/120 = 0.45\\).",
+    "citation": {
+      "label": "Wikipedia — Heat engine",
+      "url": "https://en.wikipedia.org/wiki/Heat_engine"
+    },
+    "index": 0
+  },
+  "sem4_thermo_2018_84_q1_s5": {
+    "text": "A reversible engine operates between temperatures 900 K and \\( T_2 \\) (\\( T_2 &lt; 900 \\text{ K} \\)), and another reversible engine between \\( T_2 \\) and 400 K (\\( T_2&gt; 400 \\text{ K} \\)) in series. What is the value of \\( T_2 \\) if work outputs of both the engines are equal?",
+    "options": [
+      "600 K",
+      "625 K",
+      "650 K",
+      "675 K"
+    ],
+    "body": "For two reversible engines in series with equal work outputs, \\(900 - T_2 = T_2 - 400 \\implies T_2 = \\frac{900 + 400}{2} = 650\\text{ K}\\).",
+    "citation": {
+      "label": "Wikipedia — Carnot cycle",
+      "url": "https://en.wikipedia.org/wiki/Carnot_cycle"
+    },
+    "index": 2
+  },
+  "sem4_thermo_2018_84_q1_s6": {
+    "text": "In a cyclic heat engine operating between a source temperature of \\( 600^\\circ\\text{C} \\) and a sink temperature of \\( 20^\\circ\\text{C} \\), the least rate of heat rejection per kW net output of the engine is",
+    "options": [
+      "0.460 kW",
+      "0.505 kW",
+      "0.588 kW",
+      "0.650 kW"
+    ],
+    "body": "Max (Carnot) efficiency \\(\\eta = 1 - \\frac{293.15}{873.15} = 0.6643\\). Least heat rejection per kW work: \\(Q_L/W = \\frac{1 - \\eta}{\\eta} = \\frac{0.3357}{0.6643} = 0.505\\text{ kW}\\).",
+    "citation": {
+      "label": "Wikipedia — Carnot cycle",
+      "url": "https://en.wikipedia.org/wiki/Carnot_cycle"
+    },
+    "index": 1
+  },
+  "sem4_thermo_2018_84_q1_s7": {
+    "text": "If a closed system is undergoing an irreversible process, the entropy of the system",
+    "options": [
+      "must increase",
+      "always remains constant",
+      "must decrease",
+      "can increase, decrease or remain constant"
+    ],
+    "body": "A *closed* system can exchange heat with its surroundings, so its entropy can increase, decrease, or remain constant (only an *isolated* system's entropy must increase).",
+    "citation": {
+      "label": "Wikipedia — Entropy",
+      "url": "https://en.wikipedia.org/wiki/Entropy"
+    },
+    "index": 3
+  },
+  "sem4_thermo_2018_84_q1_s8": {
+    "text": "A Carnot engine operates between \\( 327^\\circ\\text{C} \\) and \\( 27^\\circ\\text{C} \\). If the engine produces 300 kJ of work, what is the entropy change during heat addition?",
+    "options": [
+      "0.5 kJ/K",
+      "1.0 kJ/K",
+      "1.5 kJ/K",
+      "2.0 kJ/K"
+    ],
+    "body": "With \\(T_H = 600\\text{ K}, T_L = 300\\text{ K}\\): \\(\\eta = 1 - 300/600 = 0.5\\), so \\(Q_H = 300/0.5 = 600\\text{ kJ}\\). Entropy change during isothermal heat addition is \\(\\Delta S = Q_H/T_H = 600/600 = 1.0\\text{ kJ/K}\\).",
+    "citation": {
+      "label": "Wikipedia — Carnot cycle",
+      "url": "https://en.wikipedia.org/wiki/Carnot_cycle"
+    },
+    "index": 1
+  },
+  "sem4_thermo_2018_84_q1_s9": {
+    "text": "A gas having a negative Joule-Thompson coefficient (\\( \\mu &lt; 0 \\)), when throttled, will",
+    "options": [
+      "become cooler",
+      "become warmer",
+      "remain at the same temperature",
+      "either be cooler or warmer depending on the type of gas"
+    ],
+    "body": "Since \\(\\mu_{JT} = (\\partial T/\\partial P)_h < 0\\) and throttling reduces pressure (\\(\\Delta P < 0\\)), temperature increases (\\(\\Delta T > 0\\))—the gas becomes warmer.",
+    "citation": {
+      "label": "Wikipedia — Joule–Thomson effect",
+      "url": "https://en.wikipedia.org/wiki/Joule%E2%80%93Thomson_effect"
+    },
+    "index": 1
+  },
+  "sem4_thermo_2018_84_q1_s10": {
+    "text": "Which one of the following represents the condensation of a mixture of saturated liquid and saturated vapour on the enthalpy-entropy diagram?",
+    "options": [
+      "A horizontal line",
+      "An inclined line of constant slope",
+      "A vertical line",
+      "A curved line"
+    ],
+    "body": "On an \\(h\\text{–}s\\) (Mollier) diagram, condensation is constant-pressure and constant-temperature; since \\((\\partial h/\\partial s)_p = T = \\text{const}\\), it appears as an inclined straight line of constant slope.",
+    "citation": {
+      "label": "Wikipedia — Enthalpy–entropy chart",
+      "url": "https://en.wikipedia.org/wiki/Enthalpy%E2%80%93entropy_chart"
+    },
+    "index": 1
+  },
+  "sem4_thermo_2019_83_q1_s1": {
+    "text": "Ice kept in a wall-insulated thermoflask is an example of which system?",
+    "options": [
+      "A closed system",
+      "An isolated system",
+      "An open system",
+      "Non-flow adiabatic system"
+    ],
+    "body": "A well-insulated thermo-flask exchanges neither mass nor energy with the surroundings, modeling an isolated system.",
+    "citation": {
+      "label": "Wikipedia — Thermodynamic system",
+      "url": "https://en.wikipedia.org/wiki/Thermodynamic_system"
+    },
+    "index": 1
+  },
+  "sem4_thermo_2019_83_q1_s2": {
+    "text": "Which one of the following is the extensive property of a thermodynamic system?",
+    "options": [
+      "Volume",
+      "Pressure",
+      "Temperature",
+      "Density"
+    ],
+    "body": "Volume depends on the mass/extent of the system, so it is an extensive property. Pressure, temperature, and density are intensive.",
+    "citation": {
+      "label": "Wikipedia — Intensive and extensive properties",
+      "url": "https://en.wikipedia.org/wiki/Intensive_and_extensive_properties"
+    },
+    "index": 0
+  },
+  "sem4_thermo_2019_83_q1_s3": {
+    "text": "In a general compression process, 1 kJ of mechanical work is supplied to 2 kg of fluid and 400 J of heat is rejected to the cooling jacket. The change in specific internal energy would be",
+    "options": [
+      "700 J",
+      "350 J",
+      "300 J",
+      "600 J"
+    ],
+    "body": "\\(\\Delta U = Q - W = (-400) - (-1000) = +600\\text{ J}\\). For 2 kg of fluid, specific internal energy change is \\(600/2 = 300\\text{ J/kg}\\).",
+    "citation": {
+      "label": "Wikipedia — First law of thermodynamics",
+      "url": "https://en.wikipedia.org/wiki/First_law_of_thermodynamics"
+    },
+    "index": 2
+  },
+  "sem4_thermo_2019_83_q1_s4": {
+    "text": "First law of thermodynamics defines",
+    "options": [
+      "temperature",
+      "enthalpy",
+      "internal energy",
+      "entropy"
+    ],
+    "body": "The first law of thermodynamics establishes the existence and definition of internal energy as a state property.",
+    "citation": {
+      "label": "Wikipedia — First law of thermodynamics",
+      "url": "https://en.wikipedia.org/wiki/First_law_of_thermodynamics"
+    },
+    "index": 2
+  },
+  "sem4_thermo_2019_83_q1_s5": {
+    "text": "Under what conditions, the change in the enthalpy of a system equals the heat supplied?",
+    "options": [
+      "Constant volume",
+      "Constant pressure",
+      "Constant temperature",
+      "Standard temperature-pressure conditions"
+    ],
+    "body": "For a closed system undergoing a reversible constant-pressure (isobaric) process, \\(\\delta Q = dH\\), so enthalpy change equals heat supplied.",
+    "citation": {
+      "label": "Wikipedia — Enthalpy",
+      "url": "https://en.wikipedia.org/wiki/Enthalpy"
+    },
+    "index": 1
+  },
+  "sem4_thermo_2019_83_q1_s6": {
+    "text": "In a Carnot cycle, the rejection of heat is",
+    "options": [
+      "at constant pressure",
+      "at constant volume",
+      "at constant temperature",
+      "partly at constant pressure and partly at constant volume"
+    ],
+    "body": "In a Carnot cycle, both heat addition and heat rejection occur isothermally (at constant temperature).",
+    "citation": {
+      "label": "Wikipedia — Carnot cycle",
+      "url": "https://en.wikipedia.org/wiki/Carnot_cycle"
+    },
+    "index": 2
+  },
+  "sem4_thermo_2019_83_q1_s7": {
+    "text": "A Carnot cycle is having an efficiency of 0.75. If the temperature of the high temperature reservoir is \\( 727^\\circ\\text{C} \\), what is the temperature of the low temperature reservoir?",
+    "options": [
+      "\\( 23^\\circ\\text{C} \\)",
+      "\\( -23^\\circ\\text{C} \\)",
+      "\\( 0^\\circ\\text{C} \\)",
+      "\\( 250^\\circ\\text{C} \\)"
+    ],
+    "body": "\\(T_H = 727 + 273 = 1000\\text{ K}\\). From \\(\\eta = 1 - T_L/T_H = 0.75\\), \\(T_L = 250\\text{ K} = 250 - 273 = -23^\\circ\\text{C}\\).",
+    "citation": {
+      "label": "Wikipedia — Carnot cycle",
+      "url": "https://en.wikipedia.org/wiki/Carnot_cycle"
+    },
+    "index": 1
+  },
+  "sem4_thermo_2019_83_q1_s8": {
+    "text": "Second law of thermodynamics defines",
+    "options": [
+      "entropy",
+      "enthalpy",
+      "efficiency",
+      "internal energy"
+    ],
+    "body": "The second law of thermodynamics defines entropy as a thermodynamic property governing the direction of spontaneous processes.",
+    "citation": {
+      "label": "Wikipedia — Second law of thermodynamics",
+      "url": "https://en.wikipedia.org/wiki/Second_law_of_thermodynamics"
+    },
+    "index": 0
+  },
+  "sem4_thermo_2019_83_q1_s9": {
+    "text": "For a thermodynamic cycle to be irreversible, it is necessary that",
+    "options": [
+      "\\( \\oint\\frac{\\partial Q}{T}=0 \\)",
+      "\\( \\oint\\frac{\\partial Q}{T}&gt;0 \\)",
+      "\\( \\oint\\frac{\\partial Q}{T}&lt; 0 \\)",
+      "\\( \\oint\\frac{\\partial Q}{T}\\ge0 \\)"
+    ],
+    "body": "By the Clausius inequality, any irreversible thermodynamic cycle satisfies \\(\\oint \\frac{\\delta Q}{T} < 0\\).",
+    "citation": {
+      "label": "Wikipedia — Clausius theorem",
+      "url": "https://en.wikipedia.org/wiki/Clausius_theorem"
+    },
+    "index": 2
+  },
+  "sem4_thermo_2019_83_q1_s10": {
+    "text": "Which of the following parameters remains constant during superheating of steam?",
+    "options": [
+      "Temperature",
+      "Enthalpy",
+      "Pressure",
+      "Internal energy"
+    ],
+    "body": "Superheating of steam is conventionally carried out at constant pressure (isobaric heating above the saturation temperature).",
+    "citation": {
+      "label": "Wikipedia — Superheated steam",
+      "url": "https://en.wikipedia.org/wiki/Superheated_steam"
+    },
+    "index": 2
+  },
+  "sem4_thermo_2020_81_q1_s1": {
+    "text": "In a cycle",
+    "options": [
+      "end states are different",
+      "end states are identical",
+      "there is no connection between starting and end state",
+      "cyclic integral of any property is non-zero"
+    ],
+    "body": "A thermodynamic cycle returns the system to its initial state, so the starting and end states are identical.",
+    "citation": {
+      "label": "Wikipedia — Thermodynamic cycle",
+      "url": "https://en.wikipedia.org/wiki/Thermodynamic_cycle"
+    },
+    "index": 1
+  },
+  "sem4_thermo_2020_81_q1_s2": {
+    "text": "Zeroth law of thermodynamics forms the basis of",
+    "options": [
+      "enthalpy measurement",
+      "temperature measurement",
+      "entropy measurement",
+      "energy measurement"
+    ],
+    "body": "The zeroth law of thermodynamics defines thermal equilibrium and provides the basis for temperature measurement.",
+    "citation": {
+      "label": "Wikipedia — Zeroth law of thermodynamics",
+      "url": "https://en.wikipedia.org/wiki/Zeroth_law_of_thermodynamics"
+    },
+    "index": 1
+  },
+  "sem4_thermo_2020_81_q1_s3": {
+    "text": "The cyclic integral of which of the following is zero?",
+    "options": [
+      "Temperature",
+      "Work transfer",
+      "Latent heat",
+      "Heat transfer"
+    ],
+    "body": "The cyclic integral of any thermodynamic state property (such as temperature) is zero; work and heat are path functions.",
+    "citation": {
+      "label": "Wikipedia — Thermodynamic cycle",
+      "url": "https://en.wikipedia.org/wiki/Thermodynamic_cycle"
+    },
+    "index": 0
+  },
+  "sem4_thermo_2020_81_q1_s4": {
+    "text": "Which one of the following parameters remains constant in a throttling process?",
+    "options": [
+      "Pressure",
+      "Temperature",
+      "Enthalpy",
+      "Entropy"
+    ],
+    "body": "An adiabatic steady-flow throttling process is isenthalpic—enthalpy remains constant across the valve/restriction.",
+    "citation": {
+      "label": "Wikipedia — Joule–Thomson effect",
+      "url": "https://en.wikipedia.org/wiki/Joule%E2%80%93Thomson_effect"
+    },
+    "index": 2
+  },
+  "sem4_thermo_2020_81_q1_s5": {
+    "text": "An isentropic process is always",
+    "options": [
+      "irreversible and adiabatic",
+      "reversible and adiabatic",
+      "frictionless and irreversible",
+      "reversible and isothermal"
+    ],
+    "body": "A reversible adiabatic process involves no heat transfer and no entropy generation, making it isentropic.",
+    "citation": {
+      "label": "Wikipedia — Isentropic process",
+      "url": "https://en.wikipedia.org/wiki/Isentropic_process"
+    },
+    "index": 1
+  },
+  "sem4_thermo_2020_81_q1_s6": {
+    "text": "A cyclic heat engine operates between a source temperature of \\( 927^\\circ\\text{C} \\) and a sink temperature of \\( 27^\\circ\\text{C} \\). What will be the maximum efficiency of the heat engine?",
+    "options": [
+      "97%",
+      "80%",
+      "75%",
+      "70%"
+    ],
+    "body": "\\(T_H = 1200\\text{ K}, T_L = 300\\text{ K} \\implies \\eta_{\\max} = 1 - \\frac{300}{1200} = 0.75 = 75\\%\\).",
+    "citation": {
+      "label": "Wikipedia — Carnot cycle",
+      "url": "https://en.wikipedia.org/wiki/Carnot_cycle"
+    },
+    "index": 2
+  },
+  "sem4_thermo_2020_81_q1_s7": {
+    "text": "Which of the following expressions is true for Tds?",
+    "options": [
+      "dh - vdp",
+      "dh + vdp",
+      "dh - pdv",
+      "dh + pdv"
+    ],
+    "body": "The second fundamental thermodynamic relation is \\(T\\,ds = dh - v\\,dp\\).",
+    "citation": {
+      "label": "Wikipedia — Fundamental thermodynamic relation",
+      "url": "https://en.wikipedia.org/wiki/Fundamental_thermodynamic_relation"
+    },
+    "index": 0
+  },
+  "sem4_thermo_2020_81_q1_s8": {
+    "text": "With increase in saturation pressure of water vapour",
+    "options": [
+      "the saturation temperature decreases",
+      "the enthalpy of evaporation decreases",
+      "the enthalpy of evaporation increases",
+      "the specific volume of phase change increases"
+    ],
+    "body": "As saturation pressure increases toward the critical point, the enthalpy (latent heat) of vaporization decreases and vanishes at the critical point.",
+    "citation": {
+      "label": "Wikipedia — Enthalpy of vaporization",
+      "url": "https://en.wikipedia.org/wiki/Enthalpy_of_vaporization"
+    },
+    "index": 1
+  },
+  "sem4_thermo_2020_81_q1_s9": {
+    "text": "Availability function of a closed system is expressed as",
+    "options": [
+      "\\( U + p_0V - T_0S \\)",
+      "\\( U + p_0dV - T_0dS \\)",
+      "\\( U + p_0V - T_0S \\)",
+      "\\( dU + p_0dV - T_0dS \\)"
+    ],
+    "body": "Ungraded because options (a) and (c) are identical duplicates (`U + p_0V - T_0S`). The closed-system non-flow availability function is \\(\\Phi = U + p_0 V - T_0 S\\).",
+    "citation": {
+      "label": "Wikipedia — Exergy",
+      "url": "https://en.wikipedia.org/wiki/Exergy"
+    }
+  },
+  "sem4_thermo_2020_81_q1_s10": {
+    "text": "At a pressure of 4 MPa, the temperature at which liquid water boils is",
+    "options": [
+      "\\( 29^\\circ\\text{C} \\)",
+      "\\( 143.6^\\circ\\text{C} \\)",
+      "\\( 100^\\circ\\text{C} \\)",
+      "\\( 250.4^\\circ\\text{C} \\)"
+    ],
+    "body": "From standard steam tables, the saturation (boiling) temperature of water at 4 MPa (40 bar) is approximately 250.4 °C.",
+    "citation": {
+      "label": "Wikipedia — Steam",
+      "url": "https://en.wikipedia.org/wiki/Steam"
+    },
+    "index": 3
+  },
+  "sem4_thermo_2020_82_q1_s1": {
+    "text": "For reversible adiabatic compression in a steady flow process, the work transfer per unit mass is",
+    "options": [
+      "\\( \\int pdv \\)",
+      "\\( -\\int vdp \\)",
+      "\\( \\int TdS \\)",
+      "\\( -\\int sdT \\)"
+    ],
+    "body": "For a reversible steady-flow process with negligible KE/PE changes, shaft work per unit mass is \\(w = -\\int v\\,dp\\).",
+    "citation": {
+      "label": "Wikipedia — Work (thermodynamics)",
+      "url": "https://en.wikipedia.org/wiki/Work_(thermodynamics)"
+    },
+    "index": 1
+  },
+  "sem4_thermo_2020_82_q1_s2": {
+    "text": "Ice kept in a well insulated thermoflask is an example of which system?",
+    "options": [
+      "Closed system",
+      "Open system",
+      "Isolated system",
+      "Non-flow adiabatic system"
+    ],
+    "body": "Ice inside a well-insulated thermo-flask approximates an isolated system.",
+    "citation": {
+      "label": "Wikipedia — Thermodynamic system",
+      "url": "https://en.wikipedia.org/wiki/Thermodynamic_system"
+    },
+    "index": 2
+  },
+  "sem4_thermo_2020_82_q1_s3": {
+    "text": "Pressure reaches a value of absolute zero",
+    "options": [
+      "at a temperature of -273K",
+      "under vacuum condition",
+      "at the earth's center",
+      "when molecular momentum of system becomes zero"
+    ],
+    "body": "From kinetic theory, gas pressure originates from molecular collisions/momentum transfer and reaches absolute zero when molecular momentum ceases (at 0 K, not −273 K).",
+    "citation": {
+      "label": "Wikipedia — Absolute zero",
+      "url": "https://en.wikipedia.org/wiki/Absolute_zero"
+    },
+    "index": 3
+  },
+  "sem4_thermo_2020_82_q1_s4": {
+    "text": "Work done in a free expansion process is",
+    "options": [
+      "zero",
+      "negative",
+      "positive",
+      "maximum"
+    ],
+    "body": "In free (Joule) expansion into a vacuum, there is zero resisting external pressure, so boundary work done is zero.",
+    "citation": {
+      "label": "Wikipedia — Joule expansion",
+      "url": "https://en.wikipedia.org/wiki/Joule_expansion"
+    },
+    "index": 0
+  },
+  "sem4_thermo_2020_82_q1_s5": {
+    "text": "Two blocks which are at different states are brought into contact with each other and allowed to reach a final state of thermal equilibrium. The final temperature attained is specified by the",
+    "options": [
+      "zeroth law of thermodynamics",
+      "first law of thermodynamics",
+      "second law of thermodynamics",
+      "third law of thermodynamics"
+    ],
+    "body": "Thermal equilibrium and equality of final temperature are specified by the zeroth law of thermodynamics.",
+    "citation": {
+      "label": "Wikipedia — Zeroth law of thermodynamics",
+      "url": "https://en.wikipedia.org/wiki/Zeroth_law_of_thermodynamics"
+    },
+    "index": 0
+  },
+  "sem4_thermo_2020_82_q1_s6": {
+    "text": "A gas is compressed in a cylinder by a movable piston to a volume one-half of its original volume. During the process, 300 kJ heat left the gas and the internal energy remained same. What is the work done on the gas?",
+    "options": [
+      "100 kN-m",
+      "150 kN-m",
+      "200 kN-m",
+      "300 kN-m"
+    ],
+    "body": "Since \\(\\Delta U = 0\\) (isothermal), \\(Q = W \\implies\\) work done on the gas equals the 300 kJ (300 kN·m) of heat rejected.",
+    "citation": {
+      "label": "Wikipedia — First law of thermodynamics",
+      "url": "https://en.wikipedia.org/wiki/First_law_of_thermodynamics"
+    },
+    "index": 3
+  },
+  "sem4_thermo_2020_82_q1_s7": {
+    "text": "A series combination of two Carnot's engines operates between the temperatures of \\( 180^\\circ\\text{C} \\) and \\( 20^\\circ\\text{C} \\). If the engines produce equal amount of work, then what is the intermediate temperature?",
+    "options": [
+      "\\( 80^\\circ\\text{C} \\)",
+      "\\( 90^\\circ\\text{C} \\)",
+      "\\( 100^\\circ\\text{C} \\)",
+      "\\( 110^\\circ\\text{C} \\)"
+    ],
+    "body": "For equal work outputs from two Carnot engines in series, \\(T_2 = \\frac{180 + 20}{2} = 100^\\circ\\text{C}\\).",
+    "citation": {
+      "label": "Wikipedia — Carnot cycle",
+      "url": "https://en.wikipedia.org/wiki/Carnot_cycle"
+    },
+    "index": 2
+  },
+  "sem4_thermo_2020_82_q1_s8": {
+    "text": "If a closed system is undergoing an irreversible process, the entropy of the system",
+    "options": [
+      "must increase",
+      "always remains constant",
+      "must decrease",
+      "can increase, decrease or remain constant"
+    ],
+    "body": "For a *closed* system undergoing an irreversible process, entropy can increase, decrease, or remain constant depending on heat transfer.",
+    "citation": {
+      "label": "Wikipedia — Entropy",
+      "url": "https://en.wikipedia.org/wiki/Entropy"
+    },
+    "index": 3
+  },
+  "sem4_thermo_2020_82_q1_s9": {
+    "text": "The entropy of a mixture of ideal gases is the sum of the entropies of constituents evaluated at",
+    "options": [
+      "temperature and volume of the mixture",
+      "temperature of the mixture and the partial pressure of the constituents",
+      "temperature and pressure of the mixture",
+      "pressure and volume of the mixture"
+    ],
+    "body": "By the Gibbs–Dalton rule, the entropy of an ideal gas mixture equals the sum of the entropies of each constituent evaluated at the mixture temperature and its own partial pressure.",
+    "citation": {
+      "label": "Wikipedia — Ideal gas",
+      "url": "https://en.wikipedia.org/wiki/Ideal_gas"
+    },
+    "index": 1
+  },
+  "sem4_thermo_2020_82_q1_s10": {
+    "text": "Increase in entropy of a system represents",
+    "options": [
+      "increase in availability of energy",
+      "increase in temperature",
+      "decrease in pressure",
+      "degradation of energy"
+    ],
+    "body": "An increase in entropy (especially of the universe/isolated system) corresponds to a loss of work potential—the degradation of energy.",
+    "citation": {
+      "label": "Wikipedia — Entropy",
+      "url": "https://en.wikipedia.org/wiki/Entropy"
+    },
+    "index": 3
+  },
+  "sem4_thermo_2021_80_q1_s1": {
+    "text": "Air is compressed adiabatically in a steady flow process with negligible change in potential and kinetic energy. The work done in the process is given by",
+    "options": [
+      "\\( -\\int pdv \\)",
+      "\\( +\\int pdv \\)",
+      "\\( -\\int vdp \\)",
+      "\\( +\\int vdp \\)"
+    ],
+    "body": "In a steady-flow process neglecting KE and PE changes, work transfer per unit mass is \\(-\\int v\\,dp\\).",
+    "citation": {
+      "label": "Wikipedia — Work (thermodynamics)",
+      "url": "https://en.wikipedia.org/wiki/Work_(thermodynamics)"
+    },
+    "index": 2
+  },
+  "sem4_thermo_2021_80_q1_s2": {
+    "text": "Which one of the following is the extensive property of a thermodynamic system?",
+    "options": [
+      "Volume",
+      "Pressure",
+      "Temperature",
+      "Density"
+    ],
+    "body": "Volume is an extensive property (proportional to system mass/size).",
+    "citation": {
+      "label": "Wikipedia — Intensive and extensive properties",
+      "url": "https://en.wikipedia.org/wiki/Intensive_and_extensive_properties"
+    },
+    "index": 0
+  },
+  "sem4_thermo_2021_80_q1_s3": {
+    "text": "The time constant of a thermocouple is the time taken to attain",
+    "options": [
+      "the final value to be measured",
+      "50% of the value of the initial temperature difference",
+      "63.2% of the value of the initial temperature difference",
+      "98.8% of the value of the initial temperature difference"
+    ],
+    "body": "For a first-order thermal sensor like a thermocouple, the time constant \\(\\tau\\) is the time to reach \\(1 - e^{-1} \\approx 63.2\\%\\) of a step temperature change.",
+    "citation": {
+      "label": "Wikipedia — Time constant",
+      "url": "https://en.wikipedia.org/wiki/Time_constant"
+    },
+    "index": 2
+  },
+  "sem4_thermo_2021_80_q1_s4": {
+    "text": "For the expression \\( \\int pdv \\) to represent the work, which of the following conditions should apply?",
+    "options": [
+      "The system is closed one and process takes place in non-flow system",
+      "The process is non-quasi static",
+      "The boundary of the system should not move in order that work may be transferred",
+      "If the system is open one, it should be non-reversible"
+    ],
+    "body": "\\(\\int p\\,dv\\) represents boundary work for a reversible (quasi-static) non-flow process in a closed system.",
+    "citation": {
+      "label": "Wikipedia — Work (thermodynamics)",
+      "url": "https://en.wikipedia.org/wiki/Work_(thermodynamics)"
+    },
+    "index": 0
+  },
+  "sem4_thermo_2021_80_q1_s5": {
+    "text": "For a closed system, the difference between the heat added to the system and the work done by the system is equal to the change in",
+    "options": [
+      "enthalpy",
+      "entropy",
+      "temperature",
+      "internal energy"
+    ],
+    "body": "By the first law for a closed system, \\(Q - W = \\Delta U\\) (change in internal energy).",
+    "citation": {
+      "label": "Wikipedia — First law of thermodynamics",
+      "url": "https://en.wikipedia.org/wiki/First_law_of_thermodynamics"
+    },
+    "index": 3
+  },
+  "sem4_thermo_2021_80_q1_s6": {
+    "text": "Change in internal energy in a reversible process occurring in a closed system is equal to the heat transferred, if the process occurs at constant",
+    "options": [
+      "pressure",
+      "volume",
+      "temperature",
+      "enthalpy"
+    ],
+    "body": "At constant volume (\\(dV = 0\\)), no boundary work occurs, so \\(\\Delta U = Q\\).",
+    "citation": {
+      "label": "Wikipedia — First law of thermodynamics",
+      "url": "https://en.wikipedia.org/wiki/First_law_of_thermodynamics"
+    },
+    "index": 1
+  },
+  "sem4_thermo_2021_80_q1_s7": {
+    "text": "A reversible engine operates between temperatures 900 K and \\( T_2 \\) (\\( T_2 &lt; 900 \\text{ K} \\)), and another reversible engine between \\( T_2 \\) and 400 K (\\( T_2&gt; 400 \\text{ K} \\)) in series. What is the value of \\( T_2 \\) if work outputs of both the engines are equal?",
+    "options": [
+      "600 K",
+      "625 K",
+      "650 K",
+      "675 K"
+    ],
+    "body": "Equal work outputs for two reversible engines in series: \\(T_2 = \\frac{900 + 400}{2} = 650\\text{ K}\\).",
+    "citation": {
+      "label": "Wikipedia — Carnot cycle",
+      "url": "https://en.wikipedia.org/wiki/Carnot_cycle"
+    },
+    "index": 2
+  },
+  "sem4_thermo_2021_80_q1_s8": {
+    "text": "A Carnot engine operates between \\( 327^\\circ\\text{C} \\) and \\( 27^\\circ\\text{C} \\). If the engine produces 300 kJ of work, what is the entropy change during heat addition?",
+    "options": [
+      "0.5 kJ/K",
+      "1.0 kJ/K",
+      "1.5 kJ/K",
+      "2.0 kJ/K"
+    ],
+    "body": "\\(\\eta = 1 - 300/600 = 0.5\\), \\(Q_H = 300/0.5 = 600\\text{ kJ}\\), \\(\\Delta S = Q_H/T_H = 600/600 = 1.0\\text{ kJ/K}\\).",
+    "citation": {
+      "label": "Wikipedia — Carnot cycle",
+      "url": "https://en.wikipedia.org/wiki/Carnot_cycle"
+    },
+    "index": 1
+  },
+  "sem4_thermo_2021_80_q1_s9": {
+    "text": "In which one of the following situations the entropy change will be negative?",
+    "options": [
+      "Air expands isothermally from 6 bars to 3 bars",
+      "Air is compressed to half the volume at constant pressure",
+      "Heat is supplied to air at constant volume till the pressure becomes three folds",
+      "Air expands isentropically from 6 bars to 3 bars"
+    ],
+    "body": "Compressing air to half its volume at constant pressure reduces its absolute temperature by half (heat leaves the gas), so its entropy decreases (\\(\\Delta s < 0\\)).",
+    "citation": {
+      "label": "Wikipedia — Entropy",
+      "url": "https://en.wikipedia.org/wiki/Entropy"
+    },
+    "index": 1
+  },
+  "sem4_thermo_2021_80_q1_s10": {
+    "text": "Neglecting changes in kinetic energy and potential energy, for unit mass the availability in a non-flow process becomes \\( a = \\phi - \\phi_0 \\), where \\( \\phi \\) is the availability function of the",
+    "options": [
+      "open system",
+      "closed system",
+      "isolated system",
+      "steady flow process"
+    ],
+    "body": "For unit mass neglecting KE and PE, \\(a = \\phi - \\phi_0\\) uses the non-flow availability function \\(\\phi = u + p_0 v - T_0 s\\) of a closed system.",
+    "citation": {
+      "label": "Wikipedia — Exergy",
+      "url": "https://en.wikipedia.org/wiki/Exergy"
+    },
+    "index": 1
+  },
+  "sem2_impact_2022_34_q1_s1": {
+    "text": "In hydroelectric power, what is necessary for the production of power throughout the year?",
+    "options": [
+      "Dams filled with water",
+      "High amount of air",
+      "High intense sunlight",
+      "Nuclear power"
+    ],
+    "body": "Year-round hydroelectric generation requires storage dams/reservoirs filled with water to sustain flow during dry seasons.",
+    "citation": {
+      "label": "Wikipedia — Hydroelectricity",
+      "url": "https://en.wikipedia.org/wiki/Hydroelectricity"
+    },
+    "index": 0
+  },
+  "sem2_impact_2022_34_q1_s2": {
+    "text": "Which of the following does not affect the site-selection of an airport site?",
+    "options": [
+      "Adequate access",
+      "Air traffic potential",
+      "Sufficient airspace",
+      "Number of ground staff"
+    ],
+    "body": "Airport site selection considers access, air traffic potential, airspace clearance, terrain, and wind; the number of ground staff is an operational staffing decision, not a site-selection factor.",
+    "citation": {
+      "label": "Wikipedia — Airport",
+      "url": "https://en.wikipedia.org/wiki/Airport"
+    },
+    "index": 3
+  },
+  "sem2_impact_2022_34_q1_s3": {
+    "text": "Under which rule of Government, guidelines for solid waste management are followed today?",
+    "options": [
+      "Municipal Solid Waste Rules, 2000",
+      "Municipal Solid Waste Rules, 2016",
+      "Solid Waste Rules, 2000",
+      "Solid Waste Rules, 2016"
+    ],
+    "body": "In India, municipal and other solid waste management guidelines are currently governed by the Solid Waste Management Rules, 2016 (superseding the 2000 rules).",
+    "citation": {
+      "label": "Wikipedia — Waste management",
+      "url": "https://en.wikipedia.org/wiki/Waste_management"
+    },
+    "index": 3
+  },
+  "sem2_impact_2022_34_q1_s4": {
+    "text": "Global warming also refers to as",
+    "options": [
+      "climate change",
+      "ecological change",
+      "atmosphere change",
+      "None of the above"
+    ],
+    "body": "Global warming is closely associated with and commonly referred to alongside climate change.",
+    "citation": {
+      "label": "Wikipedia — Climate change",
+      "url": "https://en.wikipedia.org/wiki/Climate_change"
+    },
+    "index": 0
+  },
+  "sem2_impact_2022_34_q1_s5": {
+    "text": "Which one of the following is not the cause of water scarcity?",
+    "options": [
+      "Rapid growth of population",
+      "Uneven distribution of water resources",
+      "Construction of dams and reserves",
+      "Increase in demand"
+    ],
+    "body": "Population growth, uneven distribution, and rising demand contribute to water scarcity, whereas constructing dams and reservoirs helps store and mitigate scarcity.",
+    "citation": {
+      "label": "Wikipedia — Water scarcity",
+      "url": "https://en.wikipedia.org/wiki/Water_scarcity"
+    },
+    "index": 2
+  },
+  "sem2_impact_2022_34_q1_s6": {
+    "text": "Sustainable development can be thought of in terms of three spheres i.e.,",
+    "options": [
+      "Environment, Economy and Society",
+      "Environment, Economy and Equity",
+      "Environment, Ecology and Society",
+      "Environment, Economy and Ecology"
+    ],
+    "body": "The three classical pillars (spheres) of sustainable development are Environment, Economy, and Society.",
+    "citation": {
+      "label": "Wikipedia — Sustainable development",
+      "url": "https://en.wikipedia.org/wiki/Sustainable_development"
+    },
+    "index": 0
+  },
+  "sem2_impact_2022_34_q1_s7": {
+    "text": "By how much has atmospheric carbon dioxide concentration increased ever since the Industrial Revolution?",
+    "options": [
+      "20%",
+      "10%",
+      "40%",
+      "60%"
+    ],
+    "body": "Since the Industrial Revolution (~280 ppm), atmospheric CO₂ has risen to over 400–420 ppm—roughly 40%–50% higher (closest classic option: 40%).",
+    "citation": {
+      "label": "Wikipedia — CO₂ in Earth's atmosphere",
+      "url": "https://en.wikipedia.org/wiki/Carbon_dioxide_in_Earth%27s_atmosphere"
+    },
+    "index": 2
+  },
+  "sem2_impact_2022_34_q1_s8": {
+    "text": "Do we need greenhouse gases on Earth?",
+    "options": [
+      "Yes-they keep the earth warm",
+      "Yes they keep all the gases on our planet",
+      "No-they only cause terrible climate change",
+      "No-they only block some of the Sun's ray"
+    ],
+    "body": "Earth needs natural greenhouse gases to trap infrared radiation and keep the planet habitable (without them, average surface temperature would be around −18 °C).",
+    "citation": {
+      "label": "Wikipedia — Greenhouse gas",
+      "url": "https://en.wikipedia.org/wiki/Greenhouse_gas"
+    },
+    "index": 0
+  },
+  "sem2_impact_2022_34_q1_s9": {
+    "text": "Floods can be prevented by",
+    "options": [
+      "afforestation",
+      "cutting the forest",
+      "tilling the land",
+      "removing the top soil"
+    ],
+    "body": "Afforestation increases soil infiltration, root binding, and canopy interception, slowing surface runoff and helping prevent floods.",
+    "citation": {
+      "label": "Wikipedia — Afforestation",
+      "url": "https://en.wikipedia.org/wiki/Afforestation"
+    },
+    "index": 0
+  },
+  "sem2_impact_2022_34_q1_s10": {
+    "text": "Which of the following is a man-made disaster?",
+    "options": [
+      "Terrorism",
+      "Major fire",
+      "Pollution",
+      "All of the above"
+    ],
+    "body": "Terrorism, major industrial/urban fires, and severe pollution are all man-made (anthropogenic) disasters.",
+    "citation": {
+      "label": "Wikipedia — Anthropogenic hazard",
+      "url": "https://en.wikipedia.org/wiki/Anthropogenic_hazard"
+    },
+    "index": 3
+  },
+  "sem2_impact_2023_33_q1_s1": {
+    "text": "The first Human Development report was published by the United Nations Development Programme (UNDP) in the year..",
+    "options": [
+      "1905",
+      "1945",
+      "1990",
+      "1975"
+    ],
+    "body": "The United Nations Development Programme (UNDP) published its first Human Development Report in 1990.",
+    "citation": {
+      "label": "Wikipedia — Human Development Report",
+      "url": "https://en.wikipedia.org/wiki/Human_Development_Report"
+    },
+    "index": 2
+  },
+  "sem2_impact_2023_33_q1_s2": {
+    "text": "The process of producing energy by utilizing heat trapped inside the earth surface is called",
+    "options": [
+      "Hydrothermal energy",
+      "Geo-thermal energy",
+      "Solar energy",
+      "Wave energy"
+    ],
+    "body": "Geothermal energy harnesses thermal energy stored beneath the Earth's surface.",
+    "citation": {
+      "label": "Wikipedia — Geothermal energy",
+      "url": "https://en.wikipedia.org/wiki/Geothermal_energy"
+    },
+    "index": 1
+  },
+  "sem2_impact_2023_33_q1_s3": {
+    "text": "LEED means",
+    "options": [
+      "Leadership in Energy and Efficiency Design",
+      "Leadership in Energy and Efficiency Document",
+      "Leadership in Energy and Environmental Design",
+      "Leadership in Energy and Environmental Document"
+    ],
+    "body": "LEED stands for Leadership in Energy and Environmental Design, a widely used green building rating system.",
+    "citation": {
+      "label": "Wikipedia — LEED",
+      "url": "https://en.wikipedia.org/wiki/Leadership_in_Energy_and_Environmental_Design"
+    },
+    "index": 2
+  },
+  "sem2_impact_2023_33_q1_s4": {
+    "text": "Which of the following is not a Green house gas?",
+    "options": [
+      "Methane",
+      "Hydrogen",
+      "Nitrous Oxide",
+      "Ozone"
+    ],
+    "body": "Methane, nitrous oxide, and ozone are greenhouse gases; molecular hydrogen (H₂) is not a direct infrared-absorbing greenhouse gas.",
+    "citation": {
+      "label": "Wikipedia — Greenhouse gas",
+      "url": "https://en.wikipedia.org/wiki/Greenhouse_gas"
+    },
+    "index": 1
+  },
+  "sem2_impact_2023_33_q1_s5": {
+    "text": "The type of coiling in DNA is",
+    "options": [
+      "Zig-Zag",
+      "Left-handed",
+      "Opposite",
+      "Right-handed"
+    ],
+    "body": "Canonical B-form DNA forms a right-handed double helix.",
+    "citation": {
+      "label": "Wikipedia — DNA",
+      "url": "https://en.wikipedia.org/wiki/DNA"
+    },
+    "index": 3
+  },
+  "sem2_impact_2023_33_q1_s6": {
+    "text": "Totipotency refers to",
+    "options": [
+      "Development of fruits from flowers in a culture",
+      "Development of an organ from a cell in a culture medium",
+      "Flowering in a culture medium",
+      "All of the above"
+    ],
+    "body": "Totipotency is the capacity of a single cell to divide and differentiate into a complete organism (or whole organ/plant in tissue culture).",
+    "citation": {
+      "label": "Wikipedia — Totipotency",
+      "url": "https://en.wikipedia.org/wiki/Totipotency"
+    },
+    "index": 1
+  },
+  "sem2_impact_2023_33_q1_s7": {
+    "text": "In biostatics, group of individuals taken for study is called as",
+    "options": [
+      "block",
+      "population",
+      "group",
+      "flock"
+    ],
+    "body": "In biostatistics, the entire group of individuals defined for a study is called the population.",
+    "citation": {
+      "label": "Wikipedia — Statistical population",
+      "url": "https://en.wikipedia.org/wiki/Statistical_population"
+    },
+    "index": 1
+  },
+  "sem2_impact_2023_33_q1_s8": {
+    "text": "With reference to 'Hyperloop', which of the following statement is/are correct? (I) Hyperloop is a futuristic transportation concept that intends to transport people to their destinations at super speeds. (II) Frictional losses and high maintenance costs are the main impediments in implementing hyperloop technology.",
+    "options": [
+      "Only I",
+      "Only II",
+      "Both I and II",
+      "None of the above"
+    ],
+    "body": "Both statements are correct: Hyperloop aims for ultra-high-speed pod transport in low-pressure tubes, and technical/cost challenges remain major impediments.",
+    "citation": {
+      "label": "Wikipedia — Hyperloop",
+      "url": "https://en.wikipedia.org/wiki/Hyperloop"
+    },
+    "index": 2
+  },
+  "sem2_impact_2023_33_q1_s9": {
+    "text": "Floods can be prevented by",
+    "options": [
+      "afforestation",
+      "cutting the forest",
+      "tilling the land",
+      "removing the top soil"
+    ],
+    "body": "Afforestation helps reduce surface runoff and mitigate flooding.",
+    "citation": {
+      "label": "Wikipedia — Afforestation",
+      "url": "https://en.wikipedia.org/wiki/Afforestation"
+    },
+    "index": 0
+  },
+  "sem2_impact_2023_33_q1_s10": {
+    "text": "Which ISO 14000 series standard refers to the guidelines on Environmental Performance Evaluation?",
+    "options": [
+      "ISO 14001",
+      "ISO 14004",
+      "ISO 14010",
+      "ISO 14031"
+    ],
+    "body": "ISO 14031 provides guidelines for Environmental Performance Evaluation (EPE) within the ISO 14000 family.",
+    "citation": {
+      "label": "Wikipedia — ISO 14000",
+      "url": "https://en.wikipedia.org/wiki/ISO_14000"
+    },
+    "index": 3
+  },
+  "sem2_impact_2024_32_q1_s1": {
+    "text": "Which of the following is a man-made disaster?",
+    "options": [
+      "Terrorism",
+      "Major fire",
+      "Pollution",
+      "All of the above"
+    ],
+    "body": "Terrorism, major fire, and pollution are all anthropogenic (man-made) disasters.",
+    "citation": {
+      "label": "Wikipedia — Anthropogenic hazard",
+      "url": "https://en.wikipedia.org/wiki/Anthropogenic_hazard"
+    },
+    "index": 3
+  },
+  "sem2_impact_2024_32_q1_s2": {
+    "text": "Floods can be prevented by",
+    "options": [
+      "Afforestation",
+      "Cutting the forest",
+      "Tilling the land",
+      "Removing the top soil"
+    ],
+    "body": "Afforestation helps prevent flooding by improving infiltration and stabilizing soil.",
+    "citation": {
+      "label": "Wikipedia — Afforestation",
+      "url": "https://en.wikipedia.org/wiki/Afforestation"
+    },
+    "index": 0
+  },
+  "sem2_impact_2024_32_q1_s3": {
+    "text": "By how much has atmospheric carbon dioxide concentration increased ever since the Industrial Revolution?",
+    "options": [
+      "20%",
+      "10%",
+      "40%",
+      "60%"
+    ],
+    "body": "Atmospheric CO₂ has risen by roughly 40%–50% since the Industrial Revolution (closest listed option: 40%).",
+    "citation": {
+      "label": "Wikipedia — CO₂ in Earth's atmosphere",
+      "url": "https://en.wikipedia.org/wiki/Carbon_dioxide_in_Earth%27s_atmosphere"
+    },
+    "index": 2
+  },
+  "sem2_impact_2024_32_q1_s4": {
+    "text": "What types of people were pyramids built for?",
+    "options": [
+      "wealthy people",
+      "Pharaohs",
+      "The God",
+      "All of the above"
+    ],
+    "body": "Ancient Egyptian pyramids were constructed primarily as monumental tombs for Pharaohs.",
+    "citation": {
+      "label": "Wikipedia — Egyptian pyramids",
+      "url": "https://en.wikipedia.org/wiki/Egyptian_pyramids"
+    },
+    "index": 1
+  },
+  "sem2_impact_2024_32_q1_s5": {
+    "text": "where is located the hanging gardens of Babylon?",
+    "options": [
+      "Rome",
+      "Iraq",
+      "Italy",
+      "Egypt"
+    ],
+    "body": "The legendary Hanging Gardens of Babylon were situated in ancient Mesopotamia, in present-day Iraq.",
+    "citation": {
+      "label": "Wikipedia — Hanging Gardens of Babylon",
+      "url": "https://en.wikipedia.org/wiki/Hanging_Gardens_of_Babylon"
+    },
+    "index": 1
+  },
+  "sem2_impact_2024_32_q1_s6": {
+    "text": "Which among the following is not polymeric?",
+    "options": [
+      "Carbohydrates",
+      "Nucleic acids",
+      "Proteins",
+      "Lipids"
+    ],
+    "body": "Carbohydrates, nucleic acids, and proteins are biopolymers made of repeating monomers; lipids are generally small non-polymeric hydrophobic molecules.",
+    "citation": {
+      "label": "Wikipedia — Lipid",
+      "url": "https://en.wikipedia.org/wiki/Lipid"
+    },
+    "index": 3
+  },
+  "sem2_impact_2024_32_q1_s7": {
+    "text": "Built environment means",
+    "options": [
+      "Man-made structures",
+      "Features",
+      "Facilities",
+      "All of the above"
+    ],
+    "body": "The built environment encompasses all human-made structures, features, and facilities supporting human activity.",
+    "citation": {
+      "label": "Wikipedia — Built environment",
+      "url": "https://en.wikipedia.org/wiki/Built_environment"
+    },
+    "index": 3
+  },
+  "sem2_impact_2024_32_q1_s8": {
+    "text": "IFMA means",
+    "options": [
+      "International field management association",
+      "International facilities management association",
+      "International field merged association",
+      "International facilities merged association"
+    ],
+    "body": "IFMA stands for the International Facility (Facilities) Management Association.",
+    "citation": {
+      "label": "Wikipedia — IFMA",
+      "url": "https://en.wikipedia.org/wiki/International_Facility_Management_Association"
+    },
+    "index": 1
+  },
+  "sem2_impact_2024_32_q1_s9": {
+    "text": "The structural concrete slab panels can be repaired by",
+    "options": [
+      "Internal bonding",
+      "External bonding",
+      "Stress bonding",
+      "layered bonding"
+    ],
+    "body": "Structural concrete slab panels are commonly strengthened/repaired by external bonding (e.g., externally bonded FRP sheets or steel plates).",
+    "citation": {
+      "label": "Wikipedia — Concrete",
+      "url": "https://en.wikipedia.org/wiki/Concrete"
+    },
+    "index": 1
+  },
+  "sem2_impact_2024_32_q1_s10": {
+    "text": "How many types of cracks can occur in a building?",
+    "options": [
+      "One",
+      "Two",
+      "Three",
+      "four"
+    ],
+    "body": "Building cracks are broadly classified into two main types: structural cracks and non-structural cracks.",
+    "citation": {
+      "label": "Wikipedia — Concrete",
+      "url": "https://en.wikipedia.org/wiki/Concrete"
+    },
+    "index": 1
+  },
+  "sem2_impact_2025_101401_q1_s1": {
+    "text": "Which of the following is a traditional method of solid waste management?",
+    "options": [
+      "Composting",
+      "Waste-to-energy",
+      "Recycling",
+      "Landfilling"
+    ],
+    "body": "Landfilling (open/sanitary burial) is the oldest and most traditional method of municipal solid waste disposal.",
+    "citation": {
+      "label": "Wikipedia — Landfill",
+      "url": "https://en.wikipedia.org/wiki/Landfill"
+    },
+    "index": 3
+  },
+  "sem2_impact_2025_101401_q1_s2": {
+    "text": "Which of the following methods is used for hazardous waste treatment?",
+    "options": [
+      "Incineration",
+      "All of the above",
+      "Landfilling",
+      "Chemical neutralization"
+    ],
+    "body": "Incineration, secure landfilling, and chemical neutralization are all established hazardous waste treatment/disposal methods (All of the above).",
+    "citation": {
+      "label": "Wikipedia — Hazardous waste",
+      "url": "https://en.wikipedia.org/wiki/Hazardous_waste"
+    },
+    "index": 1
+  },
+  "sem2_impact_2025_101401_q1_s3": {
+    "text": "What is the main function of dams in flood control?",
+    "options": [
+      "Generating electricity",
+      "Storing water to control downstream flooding",
+      "Providing water for irrigation",
+      "Diverting water to reservoirs"
+    ],
+    "body": "In flood control, dams impound peak storm runoff in reservoirs and release it gradually to prevent downstream flooding.",
+    "citation": {
+      "label": "Wikipedia — Dam",
+      "url": "https://en.wikipedia.org/wiki/Dam"
+    },
+    "index": 1
+  },
+  "sem2_impact_2025_101401_q1_s4": {
+    "text": "How does GIS help in disaster management?",
+    "options": [
+      "By predicting weather events",
+      "By monitoring air pollution",
+      "By mapping disaster-prone areas and planning evacuation routes",
+      "By providing real-time traffic data"
+    ],
+    "body": "GIS enables spatial mapping of hazard/disaster-prone zones, resource allocation, and optimal evacuation route planning.",
+    "citation": {
+      "label": "Wikipedia — GIS",
+      "url": "https://en.wikipedia.org/wiki/Geographic_information_system"
+    },
+    "index": 2
+  },
+  "sem2_impact_2025_101401_q1_s5": {
+    "text": "Which of the following was a negative environmental consequence of the Green Revolution?",
+    "options": [
+      "Increased soil fertility",
+      "Decrease in deforestation",
+      "Excessive use of chemical fertilizers and pesticides",
+      "Improved water conservation"
+    ],
+    "body": "A major negative environmental consequence of the Green Revolution was the excessive use of chemical fertilizers and pesticides causing soil/water degradation.",
+    "citation": {
+      "label": "Wikipedia — Green Revolution",
+      "url": "https://en.wikipedia.org/wiki/Green_Revolution"
+    },
+    "index": 2
+  },
+  "sem2_impact_2025_101401_q1_s6": {
+    "text": "By how much has atmospheric carbon dioxide concentration increased ever since the Industrial Revolution?",
+    "options": [
+      "20%",
+      "10%",
+      "40%",
+      "60%"
+    ],
+    "body": "Atmospheric CO₂ concentration has increased by roughly 40%–50% since the Industrial Revolution (closest listed option: 40%).",
+    "citation": {
+      "label": "Wikipedia — CO₂ in Earth's atmosphere",
+      "url": "https://en.wikipedia.org/wiki/Carbon_dioxide_in_Earth%27s_atmosphere"
+    },
+    "index": 2
+  },
+  "sem2_impact_2025_101401_q1_s7": {
+    "text": "What is the main purpose of a railway signaling system?",
+    "options": [
+      "To prevent train accidents",
+      "To monitor train speed",
+      "To provide communication between stations",
+      "To generate electricity"
+    ],
+    "body": "Railway signalling systems maintain safe separation between trains to prevent collisions and accidents.",
+    "citation": {
+      "label": "Wikipedia — Railway signalling",
+      "url": "https://en.wikipedia.org/wiki/Railway_signalling"
+    },
+    "index": 0
+  },
+  "sem2_impact_2025_101401_q1_s8": {
+    "text": "The structural concrete slab panels can be repaired by ____________",
+    "options": [
+      "Internal bonding",
+      "External bonding",
+      "Stress bonding",
+      "Layered bonding"
+    ],
+    "body": "Structural concrete slab panels can be repaired/strengthened via external bonding.",
+    "citation": {
+      "label": "Wikipedia — Concrete",
+      "url": "https://en.wikipedia.org/wiki/Concrete"
+    },
+    "index": 1
+  },
+  "sem2_impact_2025_101401_q1_s9": {
+    "text": "The preparation of the subgrade does not involve",
+    "options": [
+      "Grading",
+      "Site clearance",
+      "Compaction",
+      "Spreading"
+    ],
+    "body": "Subgrade preparation involves site clearance, grading, and compaction; spreading generally refers to laying upper pavement layers (sub-base/base/bituminous courses).",
+    "citation": {
+      "label": "Wikipedia — Subgrade",
+      "url": "https://en.wikipedia.org/wiki/Subgrade"
+    },
+    "index": 3
+  },
+  "sem2_impact_2025_101401_q1_s10": {
+    "text": "Bituminous material is used in highway construction primarily because of them",
+    "options": [
+      "Cementing and waterproof properties",
+      "High specific gravity",
+      "Load-bearing capacity",
+      "Black colour which facilitates"
+    ],
+    "body": "Bitumen is used in highway construction primarily for its binding (cementing) and waterproofing properties.",
+    "citation": {
+      "label": "Wikipedia — Bitumen",
+      "url": "https://en.wikipedia.org/wiki/Bitumen"
+    },
+    "index": 0
   }
 }
