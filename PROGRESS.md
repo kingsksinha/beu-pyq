@@ -11,19 +11,26 @@ Run `npm test` (or `node scripts/audit_answers.mjs`) to reproduce:
 | Examination papers | 508 | 508 | 0 |
 | Subjects | 125 | 125 | 0 |
 | Total subquestions | 12,738 | 12,738 | 0 |
-| Total `src/data/solutions.json` entries | **6,658** | 6,601 | +57 |
+| Total `src/data/solutions.json` entries | **6,993** | 6,658 | +335 |
 | Referenced MCQ answers | **3,731** | 3,731 | 0 |
-| Referenced written answers | **2,720** | 2,663 | +57 |
+| Referenced written answers | **3,055** | 2,720 | +335 |
 | Referenced but ungraded MCQs | **207** | 207 | 0 |
 | Unverified study notes | **0** | 0 | 0 |
 | Missing question statements | 110 | 110 | 0 |
-| Missing solutions | **5,970** | 6,027 | -57 |
+| Missing solutions | **5,635** | 5,970 | -335 |
 
 Note: Solutions are academically referenced study solutions, not official BEU answer keys.
 
 ## Completed Batches
 
-### Written Batch 137 (current) — 57 Analog Electronics (`sem2_analog`, 2020 & 2022) Solutions (100% of `sem2_analog`!)
+### Parallel Batches 138–141 (current) — +335 Verified Year-2 Solutions Across 4 Complete Subjects!
+- **Batch 138** (+114): **`sem2_be`** (5/5 papers: `2020_17`, `2020_18`, `2020_19`, `2020_20`, `2021_16`). 48 HTTP-200 citations; Node-verified Gray code, K-map (`F = B' + AC' + A'CD`), RC phase-shift oscillators, carrier densities, Zener `Rmax = 2.5 kΩ`, BJT biasing, cascaded amp, and 3-bit inc/dec XNOR logic. 22 missing-figure prompts (`img/beu/diagram/2nd3rd/*.jpg`) flagged honestly with general methods; 5 source typos noted.
+- **Batch 139** (+80): **`sem2_dbms`** (5/5 papers: `2017_67`, `2019_66`, `2020_65`, `2022_64`, `2026_105404`). 44 HTTP-200 citations; Node-verified FD closures, minimal covers, candidate keys, normal forms, conflict-serializability precedence graphs, and B+ tree insertions (`n = 4, 6, 8`). Source typos/schema notes documented cleanly.
+- **Batch 140** (+75): **`sem2_cd`** (5/5 papers: `2017_29`, `2018_28`, `2019_27`, `2022_26`, `2023_25`). 36 HTTP-200 citations; left recursion elimination, FIRST/FOLLOW, LL(1)/LR(1) parsing, syntax-directed translation, TAC, and code optimization. 2 missing-content prompts (`2017_29_q8_s1`, `2019_27_q9_s2`) flagged honestly.
+- **Batch 141** (+66): **`sem2_ai`** (4/4 papers: `2019_10`, `2020_8`, `2020_9`, `2022_7`). 44 HTTP-200 citations; Node-verified `SEND + MORE = MONEY` (`9567 + 1085 = 10652`), Water Jug `(2, 0)`, primes in `[1, 25]`, resolution/FOL, alpha-beta pruning, and Prolog. Flagged missing premise in `2020_8_q8_s2` and minor prompt typos.
+- **MILESTONE:** **11 core Year-2 subjects now 100% done** (`sem2_cn`, `sem2_de`, `sem2_discrete`, `sem2_coa`, `sem2_daa`, `sem2_cpp`, `sem2_analog`, `sem2_be`, `sem2_dbms`, `sem2_cd`, `sem2_ai`)! **6,993 total solutions (3,055 written answers)!**
+
+### Written Batch 137 (`998466b`) — 57 Analog Electronics (`sem2_analog`, 2020 & 2022) Solutions (100% of `sem2_analog`!)
 - **Batch 137** (+57): **`sem2_analog_2022_14`** (25/25) & **`sem2_analog_2020_15`** (32/32). Avalanche/Zener breakdown, series reverse-biased diode numerical (90 V & 110 V with/without 10 MΩ shunts), ripple/TUF/PIV/efficiency, HWR capacitor filter, Ebers–Moll model, hybrid-$\pi$ ($f_T = 100\text{ MHz}, r_{b'e} = 500\,\Omega, r_{bb'} = 100\,\Omega$), inverting/non-inverting amp design, fixed-bias stability factors, Miller's theorem, voltage-divider bias Q-point (flagged printed `R1=39k, R2=82k` saturates BJT: `I_C,sat ≈ 4.14 mA, V_CE ≈ 0.2 V, S = 22.51`!), op-amp GBP (`30 kHz, 75`), 3-op-amp instrumentation amp derivation, JFET Shockley (`V_GS = -1.90 V, g_m = 2.31 mS`), CC emitter follower, cascaded gain (`8000 / 78.06 dB`), high-freq emitter follower, $f_T$ numerical (`50 MHz, 250, 5, 0.5`), phase-shift oscillator (`64.97 Hz`), negative feedback (`A_f = 8, 13.98 dB, T = 4`), and bandwidth extension proof. 4 missing-figure prompts (`2022_14 q4_s2, q5_s2, q7_s1, q8_s1`) flagged honestly with exact general formulas.
 - **MILESTONE:** **100% completion of `sem2_analog`** (`0` remaining across all 6 papers) — **7th core Year-2 subject done (`sem2_cn`, `sem2_de`, `sem2_discrete`, `sem2_coa`, `sem2_daa`, `sem2_cpp`, `sem2_analog`)!** **6,658 total solutions — crossed `< 6,000` missing solutions (`5,970` left)!**
 
