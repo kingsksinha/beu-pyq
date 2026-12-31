@@ -70616,5 +70616,861 @@
       "label": "Wikipedia · Corruption in India",
       "url": "https://en.wikipedia.org/wiki/Corruption_in_India"
     }
+  },
+  "sem1_mechanics_2024_26_q2_s1": {
+    "text": "A machine component 1.5 m long and weight 1000 N is supported by two ropes AB and CD as shown in Fig. 1 given below. Calculate the tensions \\( T_1 and T_2 \\) in the ropes AB and CD.",
+    "body": "*Note: **Fig. 1 is missing** from the digitized question paper, so the rope angles ($\\alpha_1, \\alpha_2$) and attachment points/CG position cannot be read without guessing. Do not fabricate angles.*\n\n**General Solution Method (Once Fig. 1 Angles Are Known):**\nDraw the free-body diagram of the 1.5 m component of weight $W = 1000\\text{ N}$ supported by ropes $AB$ (tension $T_1$ at angle $\\alpha_1$ to horizontal) and $CD$ (tension $T_2$ at angle $\\alpha_2$ to horizontal):\n$$\\sum F_x = 0: \\quad T_2\\cos\\alpha_2 - T_1\\cos\\alpha_1 = 0$$\n$$\\sum F_y = 0: \\quad T_1\\sin\\alpha_1 + T_2\\sin\\alpha_2 = W = 1000\\text{ N}$$\nIf the ropes are not concurrent through the center of gravity, apply the third equilibrium equation $\\sum M_O = 0$ about one attachment point to determine the exact line of action and solve uniquely for $T_1$ and $T_2$:\n$$T_1 = \\frac{W\\cos\\alpha_2}{\\sin(\\alpha_1+\\alpha_2)}, \\qquad T_2 = \\frac{W\\cos\\alpha_1}{\\sin(\\alpha_1+\\alpha_2)}$$\n*(valid for concurrent coplanar equilibrium with $T_1, T_2$ directed upward and outward).*",
+    "citation": {
+      "label": "Wikipedia · Mechanical equilibrium",
+      "url": "https://en.wikipedia.org/wiki/Mechanical_equilibrium"
+    }
+  },
+  "sem1_mechanics_2024_26_q2_s2": {
+    "text": "Show that the algebraic sum of the resolved part of a number of forces in a given direction, is equal to the resolved part of their resultant in the same direction.",
+    "body": "**Proof (Principle of Resolved Parts):**\nLet coplanar forces $\\mathbf{F}_1, \\mathbf{F}_2, \\dots, \\mathbf{F}_n$ act on a particle, and let $\\mathbf{R}$ be their resultant:\n$$\\mathbf{R} = \\sum_{i=1}^{n} \\mathbf{F}_i$$\nChoose any direction defined by a unit vector $\\hat{\\mathbf{u}}$ (making angle $\\theta_i$ with $\\mathbf{F}_i$ and angle $\\theta_R$ with $\\mathbf{R}$). Taking the dot product of both sides with $\\hat{\\mathbf{u}}$ and using distributivity of the dot product:\n$$\\mathbf{R} \\cdot \\hat{\\mathbf{u}} = \\left(\\sum_{i=1}^{n} \\mathbf{F}_i\\right) \\cdot \\hat{\\mathbf{u}} = \\sum_{i=1}^{n} (\\mathbf{F}_i \\cdot \\hat{\\mathbf{u}})$$\nSince $\\mathbf{F}_i \\cdot \\hat{\\mathbf{u}} = F_i \\cos\\theta_i$ is the resolved part of $\\mathbf{F}_i$ along $\\hat{\\mathbf{u}}$, and $\\mathbf{R} \\cdot \\hat{\\mathbf{u}} = R\\cos\\theta_R$ is the resolved part of the resultant:\n$$R\\cos\\theta_R = \\sum_{i=1}^{n} F_i\\cos\\theta_i$$\nHence, the algebraic sum of the resolved parts of any number of forces in a given direction equals the resolved part of their resultant in that same direction. *(Q.E.D.)*",
+    "citation": {
+      "label": "Wikipedia · Mechanical equilibrium",
+      "url": "https://en.wikipedia.org/wiki/Mechanical_equilibrium"
+    }
+  },
+  "sem1_mechanics_2024_26_q3_s1": {
+    "text": "State the principle of virtual work, and explain how it can be used for solving problems in statics. Two beams AE and BD are supported on rollers at B and C as shown in Figure. Determine the reactions at the rollers B and C, using the method of virtual work.",
+    "body": "**Principle of Virtual Work:**\nIf a rigid body or connected system of rigid bodies is in static equilibrium, the total virtual work $\\delta W$ done by all **active external forces** (and moments) during any infinitesimal, kinematically admissible (virtual) displacement consistent with the constraints is zero:\n$$\\delta W = \\sum \\mathbf{F}_i \\cdot \\delta \\mathbf{r}_i + \\sum \\mathbf{M}_j \\cdot \\delta \\boldsymbol{\\theta}_j = 0$$\nWorkless constraint/internal forces (such as ideal pin reactions and smooth surface normals perpendicular to the motion) vanish automatically.\n\n**How It Solves Statics Problems:**\n1. Remove the constraint corresponding to the unknown reaction (e.g., roller $B$ or $C$) and replace it with the unknown force $R_B$ or $R_C$.\n2. Give the system a small compatible virtual displacement $\\delta y$ (or rotation $\\delta\\theta$).\n3. Express all other displacements in terms of the same virtual coordinate using geometry.\n4. Set $\\delta W = 0$ and solve directly for the unknown reaction.\n\n*Note on numerical part:* **The figure showing beams $AE$ and $BD$, roller locations $B$ and $C$, span dimensions, and applied loads is missing** from the digitized question paper. Therefore, numerical reactions $R_B$ and $R_C$ cannot be computed without inventing missing dimensions and loads.",
+    "citation": {
+      "label": "Wikipedia · Virtual work",
+      "url": "https://en.wikipedia.org/wiki/Virtual_work"
+    }
+  },
+  "sem1_mechanics_2024_26_q4_s1": {
+    "text": "State the laws of motion. Discuss the first law in the light of second law.",
+    "body": "**Newton's Laws of Motion:**\n1. **First Law (Law of Inertia):** Every body continues in its state of rest or uniform motion in a straight line unless compelled by a net external force to change that state.\n2. **Second Law:** The rate of change of linear momentum of a body is directly proportional to the net applied force and occurs in the direction of that force:\n   $$\\mathbf{F}_{\\text{net}} = \\frac{d\\mathbf{p}}{dt} = m\\mathbf{a} \\quad (\\text{for constant mass } m)$$\n3. **Third Law:** To every action there is an equal and opposite reaction ($\\mathbf{F}_{12} = -\\mathbf{F}_{21}$).\n\n**First Law in the Light of the Second Law:**\nFrom $\\mathbf{F}_{\\text{net}} = m\\mathbf{a}$, setting $\\mathbf{F}_{\\text{net}} = \\mathbf{0}$ gives $\\mathbf{a} = \\mathbf{0}$, meaning $\\mathbf{v} = \\text{constant}$ (either at rest or uniform rectilinear motion). Mathematically, the First Law appears as a special case of the Second Law; conceptually, however, it plays an essential independent role by **defining inertial reference frames** in which $\\mathbf{F} = m\\mathbf{a}$ is valid.",
+    "citation": {
+      "label": "Wikipedia · Newton's laws of motion",
+      "url": "https://en.wikipedia.org/wiki/Newton%27s_laws_of_motion"
+    }
+  },
+  "sem1_mechanics_2024_26_q4_s2": {
+    "text": "A race car travels around a circular track that has a radius of 300 m. If the car increases its speed at a constant rate of \\( 7 m/s^2 \\) starting from rest, determine the time needed for it to reach an acceleration of \\( 10 m/s^2 \\).",
+    "body": "**Given:**\n- Track radius, $r = 300\\text{ m}$\n- Tangential acceleration, $a_t = 7\\text{ m/s}^2$ (constant)\n- Initial speed, $v_0 = 0$\n- Magnitude of total acceleration, $a = 10\\text{ m/s}^2$\n\n**Step 1 — Find the required normal (centripetal) acceleration:**\n$$a = \\sqrt{a_t^2 + a_n^2} \\implies a_n = \\sqrt{a^2 - a_t^2} = \\sqrt{10^2 - 7^2} = \\sqrt{51} \\approx 7.1414\\text{ m/s}^2$$\n\n**Step 2 — Find the speed at that instant:**\n$$a_n = \\frac{v^2}{r} \\implies v = \\sqrt{a_n r} = \\sqrt{7.1414 \\times 300} = \\sqrt{2142.4285} \\approx 46.2864\\text{ m/s}$$\n\n**Step 3 — Find the elapsed time:**\nSince $a_t$ is constant and $v_0 = 0$:\n$$v = v_0 + a_t t \\implies t = \\frac{v}{a_t} = \\frac{46.2864}{7} \\approx \\mathbf{6.61\\text{ s}}$$",
+    "citation": {
+      "label": "Wikipedia · Centripetal force",
+      "url": "https://en.wikipedia.org/wiki/Centripetal_force"
+    }
+  },
+  "sem1_mechanics_2024_26_q5_s1": {
+    "text": "A body consisting of a cone and a hemisphere of radius r fixed on the same base, rests on a table. Find the greatest height h of the cone, so that the combined body may stand upright.",
+    "body": "Take the common circular base (radius $r$) as the reference plane $y = 0$, with the hemisphere below ($y < 0$) and the cone above ($y > 0$). For the combined body to remain in **stable upright equilibrium** (neutral limit), its composite center of gravity (CG) must lie **at or below the center of curvature** of the hemispherical base—i.e., at or below the base plane $y = 0$.\n\n- **Hemisphere** (radius $r$):\n  $$V_1 = \\frac{2}{3}\\pi r^3, \\qquad \\bar{y}_1 = -\\frac{3r}{8}$$\n- **Cone** (base radius $r$, height $h$):\n  $$V_2 = \\frac{1}{3}\\pi r^2 h, \\qquad \\bar{y}_2 = +\\frac{h}{4}$$\n\nFor the limiting upright condition $\\bar{y} = 0$:\n$$V_1 \\bar{y}_1 + V_2 \\bar{y}_2 = 0$$\n$$\\left(\\frac{2}{3}\\pi r^3\\right)\\left(-\\frac{3r}{8}\\right) + \\left(\\frac{1}{3}\\pi r^2 h\\right)\\left(\\frac{h}{4}\\right) = 0$$\n$$-\\frac{1}{4}\\pi r^4 + \\frac{1}{12}\\pi r^2 h^2 = 0 \\implies h^2 = 3r^2$$\n$$\\boxed{h_{\\max} = \\sqrt{3}\\,r \\approx 1.732\\,r}$$",
+    "citation": {
+      "label": "Wikipedia · Center of mass",
+      "url": "https://en.wikipedia.org/wiki/Center_of_mass"
+    }
+  },
+  "sem1_mechanics_2024_26_q6_s1": {
+    "text": "What is a frame? Discuss its classification. Distinguish between a perfect frame and an imperfect frame.",
+    "body": "A **frame (truss)** is a pin-jointed structural assembly of straight members arranged primarily in triangles to support external loads solely through axial tension or compression (neglecting member bending for ideal trusses).\n\n**Classification:**\n- **Perfect frame:** Has just enough members for rigidity: $m = 2j - 3$ (plane truss), where $m$ = number of members and $j$ = number of joints.\n- **Imperfect frame:** Does not satisfy $m = 2j - 3$:\n  - *Deficient frame* ($m < 2j - 3$): Unstable/collapses under load.\n  - *Redundant frame* ($m > 2j - 3$): Statically indeterminate; has extra members beyond minimum rigidity.\n\n**Distinction:**\n| Property | Perfect Frame | Imperfect Frame |\n|---|---|---|\n| Condition | $m = 2j - 3$ | $m \\neq 2j - 3$ |\n| Stability | Stable and statically determinate | Either unstable ($<$) or indeterminate ($>$) |\n| Solution | Statics equations alone suffice | Cannot be solved (unstable) or needs compatibility equations (redundant) |",
+    "citation": {
+      "label": "Wikipedia · Truss",
+      "url": "https://en.wikipedia.org/wiki/Truss"
+    }
+  },
+  "sem1_mechanics_2024_26_q6_s2": {
+    "text": "Find the moment of inertia of a hollow sphere with respect to a diameter if the unit weight of the material is \\( gamma \\) and if the outer and inner radii are \\( r_o \\) and \\( r_i \\), respectively.",
+    "body": "For a **solid sphere** of radius $R$ and density $\\rho = \\gamma / g$ (where $\\gamma$ is unit weight = specific weight), the mass is $M = \\frac{4}{3}\\pi R^3 \\rho$ and the mass moment of inertia about a diameter is:\n$$I_{\\text{solid}} = \\frac{2}{5} M R^2 = \\frac{2}{5}\\left(\\frac{4}{3}\\pi R^3 \\rho\\right) R^2 = \\frac{8}{15}\\pi \\rho R^5$$\n\nFor a **hollow sphere** with outer radius $r_o$ and inner radius $r_i$, subtract the inner cavity from the outer solid sphere:\n$$I = \\frac{8}{15}\\pi \\rho \\left(r_o^5 - r_i^5\\right) = \\frac{8\\pi \\gamma}{15g}\\left(r_o^5 - r_i^5\\right)$$\n\n*(Note: In terms of total mass $m = \\frac{4}{3}\\pi\\rho(r_o^3 - r_i^3)$ of the hollow sphere, this simplifies equivalently to $I = \\frac{2}{5} m \\frac{r_o^5 - r_i^5}{r_o^3 - r_i^3}$.)*",
+    "citation": {
+      "label": "Wikipedia · Moment of inertia",
+      "url": "https://en.wikipedia.org/wiki/Moment_of_inertia"
+    }
+  },
+  "sem1_mechanics_2024_26_q7_s1": {
+    "text": "The coefficient of static friction between the block A and the cart B is \\( mu \\). If the assembly is released from rest on the inclined plane, determine the smallest value of \\( mu \\) that will prevent the block from sliding on the cart. Find the answer as a function of \\( heta \\).",
+    "body": "*(Note: OCR printed `heta` for the incline angle $\\theta$.)*\n\nAssume block $A$ (mass $m_A$) rests on the horizontal/top face of cart $B$ (mass $m_B$), or on the inclined surface of cart $B$ aligned with the incline, and the assembly is released from rest on a **smooth (frictionless)** inclined plane of angle $\\theta$.\n\n**Case 1 — Cart top is parallel to the incline (standard problem on a smooth incline):**\nThe entire assembly accelerates down the plane with $a = g\\sin\\theta$. Writing equations for block $A$ parallel to the plane:\n$$m_A g \\sin\\theta - f = m_A a = m_A g\\sin\\theta \\implies f = 0$$\nThus, no friction is required between block $A$ and the cart: $\\mu_{\\min} = 0$.\n\n**Case 2 — Block $A$ rests on a *horizontal* platform attached to the cart accelerating down a smooth incline at $a = g\\sin\\theta$:**\nHorizontal and vertical components of acceleration are $a_x = g\\sin\\theta\\cos\\theta$ and $a_y = g\\sin^2\\theta$ (downward):\n- Normal force: $N = m_A(g - a_y) = m_A g(1 - \\sin^2\\theta) = m_A g\\cos^2\\theta$\n- Required friction: $f = m_A a_x = m_A g\\sin\\theta\\cos\\theta$\n- No-slip condition ($f \\le \\mu N$):\n  $$\\mu_{\\min} = \\frac{m_A g\\sin\\theta\\cos\\theta}{m_A g\\cos^2\\theta} = \\mathbf{\\tan\\theta}$$\n\n*State both cases briefly in the exam unless the accompanying textbook figure explicitly specifies a horizontal or inclined top surface on cart $B$.*",
+    "citation": {
+      "label": "Wikipedia · Friction",
+      "url": "https://en.wikipedia.org/wiki/Friction"
+    }
+  },
+  "sem1_mechanics_2024_26_q7_s2": {
+    "text": "State and explain D'Alembert's principle.",
+    "body": "**D'Alembert's Principle** converts a dynamics problem into an equivalent **static equilibrium** problem. Starting from Newton's second law $\\mathbf{F}_{\\text{net}} = m\\mathbf{a}$:\n$$\\mathbf{F}_{\\text{net}} + (-m\\mathbf{a}) = \\mathbf{0}$$\nThe vector $\\mathbf{F}_I = -m\\mathbf{a}$ is called the **inertia force** (acting opposite to the acceleration). D'Alembert's principle states that the resultant of all real external forces together with the inertia force (and inertia couple $-I\\boldsymbol{\\alpha}$ for rotation) keeps the body in **dynamic equilibrium**:\n$$\\sum \\mathbf{F} - m\\mathbf{a} = \\mathbf{0}, \\qquad \\sum \\mathbf{M}_G - I_G\\boldsymbol{\\alpha} = \\mathbf{0}$$\nThis allows engineers to apply familiar equilibrium equations ($\\sum F_x = 0, \\sum F_y = 0, \\sum M = 0$) directly to accelerating vehicles, lifts, pulleys, and rigid linkages.",
+    "citation": {
+      "label": "Wikipedia · D'Alembert's principle",
+      "url": "https://en.wikipedia.org/wiki/D%27Alembert%27s_principle"
+    }
+  },
+  "sem1_mechanics_2024_26_q8_s1": {
+    "text": "A uniform disc of radius r is allowed to roll down a rough inclined plane whose angle of inclination with the horizontal is \\( \\theta \\). Prove that the linear acceleration of the disc is given by: \\( a = \\frac{g \\sin \\theta}{\\frac{r^2 + k^2}{r^2}} \\) where k is the radius of gyration.",
+    "body": "Consider a uniform disc of mass $m$, radius $r$, and radius of gyration $k$ (so $I_G = mk^2$) rolling **without slipping** down a rough plane inclined at angle $\\theta$.\n\n**Equations of Motion:**\n1. Along the incline: $mg\\sin\\theta - f = ma$\n2. About the center of mass: $f \\cdot r = I_G \\alpha = (mk^2)\\alpha$\n3. No-slip kinematic condition: $\\alpha = \\dfrac{a}{r}$\n\nSubstitute (3) into (2):\n$$f = \\frac{mk^2 a}{r^2}$$\nSubstitute $f$ into (1):\n$$mg\\sin\\theta - \\frac{mk^2 a}{r^2} = ma \\implies g\\sin\\theta = a\\left(1 + \\frac{k^2}{r^2}\\right) = a\\left(\\frac{r^2 + k^2}{r^2}\\right)$$\n$$\\boxed{a = \\frac{g\\sin\\theta}{\\dfrac{r^2 + k^2}{r^2}}}$$\n*(For a uniform solid disc, $k^2 = r^2/2$, giving $a = \\frac{2}{3}g\\sin\\theta$.)*",
+    "citation": {
+      "label": "Wikipedia · Rolling",
+      "url": "https://en.wikipedia.org/wiki/Rolling"
+    }
+  },
+  "sem1_mechanics_2024_36_q1_s1": {
+    "text": "Define a conservative force. How is it related to the potential energy function?",
+    "body": "A force is **conservative** if the work it does moving a particle between two points is **independent of the path** taken (equivalently, $\\oint \\mathbf{F}\\cdot d\\mathbf{r} = 0$ and $\\nabla \\times \\mathbf{F} = \\mathbf{0}$). It is related to the scalar potential energy function $U(\\mathbf{r})$ by:\n$$\\mathbf{F} = -\\nabla U$$",
+    "citation": {
+      "label": "Wikipedia · Conservative force",
+      "url": "https://en.wikipedia.org/wiki/Conservative_force"
+    }
+  },
+  "sem1_mechanics_2024_36_q1_s2": {
+    "text": "Write the expression of Newton's second law in polar coordinates.",
+    "body": "In plane polar coordinates $(r, \\theta)$, Newton's second law separates into radial and transverse components:\n$$F_r = m\\left(\\ddot{r} - r\\dot{\\theta}^2\\right), \\qquad F_\\theta = m\\left(r\\ddot{\\theta} + 2\\dot{r}\\dot{\\theta}\\right) = \\frac{m}{r}\\frac{d}{dt}\\left(r^2\\dot{\\theta}\\right)$$",
+    "citation": {
+      "label": "Wikipedia · Polar coordinate system",
+      "url": "https://en.wikipedia.org/wiki/Polar_coordinate_system"
+    }
+  },
+  "sem1_mechanics_2024_36_q1_s3": {
+    "text": "What is the physical significance of the gradient of a potential energy function?",
+    "body": "The gradient $\\nabla U$ points in the direction of the **steepest increase** in potential energy and its magnitude gives the maximum spatial rate of change of $U$. Its negative, $\\mathbf{F} = -\\nabla U$, gives the **conservative force** pushing the particle toward lower potential energy; where $\\nabla U = \\mathbf{0}$, the system is in equilibrium.",
+    "citation": {
+      "label": "Wikipedia · Conservative force",
+      "url": "https://en.wikipedia.org/wiki/Conservative_force"
+    }
+  },
+  "sem1_mechanics_2024_36_q1_s4": {
+    "text": "State Euler's laws of motion for a rigid body.",
+    "body": "**Euler's Laws of Motion for a Rigid Body:**\n1. **First Law (Linear Momentum):** The rate of change of total linear momentum equals the net external force: $\\mathbf{F}_{\\text{ext}} = \\dfrac{d\\mathbf{P}}{dt} = m\\mathbf{a}_G$.\n2. **Second Law (Angular Momentum):** The rate of change of angular momentum about a fixed point or the center of mass $G$ equals the net external moment about that point: $\\mathbf{M}_G = \\dfrac{d\\mathbf{L}_G}{dt}$.",
+    "citation": {
+      "label": "Wikipedia · Euler's laws of motion",
+      "url": "https://en.wikipedia.org/wiki/Euler%27s_laws_of_motion"
+    }
+  },
+  "sem1_mechanics_2024_36_q1_s5": {
+    "text": "Define a planar rigid body. Give an example.",
+    "body": "A **planar rigid body** is an idealized body in which the distance between any two particles remains constant and all points move parallel to a single fixed plane (plane motion). *Example:* A bicycle wheel rolling straight along a flat road or a connecting rod in a slider-crank mechanism.",
+    "citation": {
+      "label": "Wikipedia · Rigid body",
+      "url": "https://en.wikipedia.org/wiki/Rigid_body"
+    }
+  },
+  "sem1_mechanics_2024_36_q1_s6": {
+    "text": "Explain the difference between limiting and non-limiting friction.",
+    "body": "**Non-limiting (static) friction** occurs before motion begins and self-adjusts to equal the applied tangential force ($f_s < \\mu_s N$). **Limiting friction** is the **maximum** static friction just at the verge of impending motion ($f_{\\max} = \\mu_s N$).",
+    "citation": {
+      "label": "Wikipedia · Friction",
+      "url": "https://en.wikipedia.org/wiki/Friction"
+    }
+  },
+  "sem1_mechanics_2024_36_q1_s7": {
+    "text": "Name the two main types of joints used in trusses.",
+    "body": "The two main types of joints used in trusses are **pin (hinged) joints** and **gusset-plate / riveted or bolted (welded) joints** (often classified by support/connection role as pin joints and roller joints).",
+    "citation": {
+      "label": "Wikipedia · Truss",
+      "url": "https://en.wikipedia.org/wiki/Truss"
+    }
+  },
+  "sem1_mechanics_2024_36_q1_s8": {
+    "text": "Define a free body diagram.",
+    "body": "A **free-body diagram (FBD)** is an isolated sketch of a body or subsystem with all physical supports and surroundings removed and replaced by the **exact external forces, reactions, and moments** acting on it.",
+    "citation": {
+      "label": "Wikipedia · Free body diagram",
+      "url": "https://en.wikipedia.org/wiki/Free_body_diagram"
+    }
+  },
+  "sem1_mechanics_2024_36_q1_s9": {
+    "text": "Define normal stress and shear stress.",
+    "body": "- **Normal stress ($\\sigma$):** Internal resisting force per unit area acting **perpendicular** to a cross-section ($\\sigma = F_n / A$).\n- **Shear stress ($\\tau$):** Internal resisting force per unit area acting **parallel (tangential)** to a cross-section ($\\tau = F_t / A$).",
+    "citation": {
+      "label": "Wikipedia · Stress (mechanics)",
+      "url": "https://en.wikipedia.org/wiki/Stress_(mechanics)"
+    }
+  },
+  "sem1_mechanics_2024_36_q1_s10": {
+    "text": "What is the use of Mohr's circle in stress analysis?",
+    "body": "**Mohr's circle** is a graphical representation of the plane-stress transformation equations used to determine **principal stresses**, **maximum shear stress**, principal plane orientations, and normal/shear stress components on any inclined plane quickly without memorizing lengthy trigonometric formulas.",
+    "citation": {
+      "label": "Wikipedia · Mohr's circle",
+      "url": "https://en.wikipedia.org/wiki/Mohr%27s_circle"
+    }
+  },
+  "sem1_mechanics_2024_36_q2_s1": {
+    "text": "State and explain the form invariance of Newton's second law.",
+    "body": "**Form Invariance (Galilean Invariance) of Newton's Second Law:**\nConsider two inertial frames: $S$ (fixed) and $S'$ moving at a **constant velocity** $\\mathbf{V}$ relative to $S$. The Galilean transformation gives:\n$$\\mathbf{r}' = \\mathbf{r} - \\mathbf{V}t, \\qquad t' = t$$\nDifferentiating with respect to time twice (since $\\mathbf{V}$ is constant, $d\\mathbf{V}/dt = \\mathbf{0}$):\n$$\\mathbf{v}' = \\mathbf{v} - \\mathbf{V}, \\qquad \\mathbf{a}' = \\frac{d\\mathbf{v}'}{dt} = \\mathbf{a}$$\nBecause interaction forces depend only on relative positions/velocities, $\\mathbf{F}' = \\mathbf{F}$ and mass is invariant ($m' = m$). Therefore:\n$$\\mathbf{F} = m\\mathbf{a} \\iff \\mathbf{F}' = m'\\mathbf{a}'$$\nNewton's second law retains the **exact same mathematical form** in all inertial reference frames (whereas in accelerating/rotating non-inertial frames, fictitious forces such as $-m\\mathbf{a}_0$ or Coriolis forces must be added).",
+    "citation": {
+      "label": "Wikipedia · Galilean invariance",
+      "url": "https://en.wikipedia.org/wiki/Galilean_invariance"
+    }
+  },
+  "sem1_mechanics_2024_36_q2_s2": {
+    "text": "Prove that the curl of a conservative force field is zero.",
+    "body": "**Proof:**\nA conservative force field $\\mathbf{F}$ can be written as the negative gradient of a twice continuously differentiable scalar potential energy function $U(x,y,z)$:\n$$\\mathbf{F} = -\\nabla U = -\\left(\\frac{\\partial U}{\\partial x}\\hat{\\mathbf{i}} + \\frac{\\partial U}{\\partial y}\\hat{\\mathbf{j}} + \\frac{\\partial U}{\\partial z}\\hat{\\mathbf{k}}\\right)$$\nTaking the curl:\n$$\\nabla \\times \\mathbf{F} = -\\begin{vmatrix} \\hat{\\mathbf{i}} & \\hat{\\mathbf{j}} & \\hat{\\mathbf{k}} \\\\ \\frac{\\partial}{\\partial x} & \\frac{\\partial}{\\partial y} & \\frac{\\partial}{\\partial z} \\\\ \\frac{\\partial U}{\\partial x} & \\frac{\\partial U}{\\partial y} & \\frac{\\partial U}{\\partial z} \\end{vmatrix} = -\\left[\\left(\\frac{\\partial^2 U}{\\partial y\\partial z} - \\frac{\\partial^2 U}{\\partial z\\partial y}\\right)\\hat{\\mathbf{i}} + \\dots\\right]$$\nBy **Clairaut's theorem** (equality of mixed partial derivatives for smooth $U$), every component vanishes identically:\n$$\\nabla \\times \\mathbf{F} = \\mathbf{0} \\qquad \\text{(Q.E.D.)}$$",
+    "citation": {
+      "label": "Wikipedia · Conservative force",
+      "url": "https://en.wikipedia.org/wiki/Conservative_force"
+    }
+  },
+  "sem1_mechanics_2024_36_q3_s1": {
+    "text": "A particle moves under a central force \\( F(r)=-k/r^{2} \\). Derive the expression for effective potential energy and sketch the energy diagram for different types of orbits.",
+    "body": "For an attractive inverse-square central force $F(r) = -\\dfrac{k}{r^2}$ ($k > 0$), the gravitational/Coulomb potential energy is:\n$$U(r) = -\\int_\\infty^r \\left(-\\frac{k}{r'^2}\\right)dr' = -\\frac{k}{r}$$\nAngular momentum $L = mr^2\\dot{\\theta}$ is conserved, so the total mechanical energy is:\n$$E = \\frac{1}{2}m\\left(\\dot{r}^2 + r^2\\dot{\\theta}^2\\right) - \\frac{k}{r} = \\frac{1}{2}m\\dot{r}^2 + \\underbrace{\\left(\\frac{L^2}{2mr^2} - \\frac{k}{r}\\right)}_{U_{\\text{eff}}(r)}$$\nThus the **effective potential energy** is:\n$$U_{\\text{eff}}(r) = \\frac{L^2}{2mr^2} - \\frac{k}{r}$$\nIt has a steep repulsive centrifugal barrier ($+L^2/(2mr^2)$) as $r \\to 0$, approaches $0^-$ as $r \\to \\infty$, and reaches a minimum $U_{\\min} = -\\dfrac{mk^2}{2L^2}$ at $r_0 = \\dfrac{L^2}{mk}$.\n\n**Orbit Classification (from Energy Diagram of $U_{\\text{eff}}(r)$ vs. $r$):**\n- $E = U_{\\min}$: **Circular orbit** (constant radius $r = r_0$, eccentricity $e = 0$).\n- $U_{\\min} < E < 0$: **Elliptical (bound) orbit** oscillating between $r_{\\min}$ and $r_{\\max}$ ($0 < e < 1$).\n- $E = 0$: **Parabolic (escape) orbit** ($e = 1$).\n- $E > 0$: **Hyperbolic (unbound) orbit** ($e > 1$).",
+    "citation": {
+      "label": "Wikipedia · Effective potential",
+      "url": "https://en.wikipedia.org/wiki/Effective_potential"
+    }
+  },
+  "sem1_mechanics_2024_36_q3_s2": {
+    "text": "A satellite is in circular orbit around Earth. If its radius is increased by 5%, calculate the change in its orbital speed. Use Kepler's third law to justify the result.",
+    "body": "For a circular orbit of radius $r$ around Earth (mass $M$), gravitational force provides centripetal force:\n$$\\frac{GMm}{r^2} = \\frac{mv^2}{r} \\implies v = \\sqrt{\\frac{GM}{r}} \\propto r^{-1/2}$$\n**Justification via Kepler's Third Law:** $T^2 \\propto r^3 \\implies T \\propto r^{3/2}$. Since orbital speed is $v = \\dfrac{2\\pi r}{T}$, we get:\n$$v \\propto \\frac{r}{r^{3/2}} = r^{-1/2}$$\nIf the orbital radius increases by 5%, then $r' = 1.05\\,r$:\n$$\\frac{v'}{v} = \\sqrt{\\frac{r}{1.05\\,r}} = \\frac{1}{\\sqrt{1.05}} \\approx 0.975900$$\nPercentage change in orbital speed:\n$$\\frac{v' - v}{v} \\times 100\\% = (0.975900 - 1) \\times 100\\% \\approx \\mathbf{-2.41\\%}$$\nThe orbital speed **decreases by approximately 2.41%** (matching the linear approximation $-\\frac{1}{2}(5\\%) = -2.5\\%$).",
+    "citation": {
+      "label": "Wikipedia · Kepler's laws of planetary motion",
+      "url": "https://en.wikipedia.org/wiki/Kepler%27s_laws_of_planetary_motion"
+    }
+  },
+  "sem1_mechanics_2024_36_q4_s1": {
+    "text": "Explain the motion of a rigid body in a plane with suitable examples.",
+    "body": "A rigid body undergoes **planar motion** when all its particles move parallel to a fixed reference plane. It has three degrees of freedom: two translations $(x_G, y_G)$ and one rotation $\\theta$. Three types exist:\n1. **Pure Translation:** Every line in the body stays parallel to its original orientation ($\\omega = 0, \\alpha = 0$). *Example:* A train car moving straight on flat tracks (rectilinear) or a Ferris-wheel cabin (curvilinear translation).\n2. **Pure Rotation about a Fixed Axis:** All points trace concentric circles centered on the axis ($v = r\\omega$). *Example:* A ceiling fan or flywheel spinning on fixed bearings.\n3. **General Plane Motion:** Simultaneous translation and rotation, describable as translation of the center of mass plus rotation about it (Chasles' theorem). *Example:* A wheel rolling along a road or a ladder sliding down a wall.",
+    "citation": {
+      "label": "Wikipedia · Rigid body",
+      "url": "https://en.wikipedia.org/wiki/Rigid_body"
+    }
+  },
+  "sem1_mechanics_2024_36_q4_s2": {
+    "text": "A uniform disc of mass 2 kg and radius 0.5 m is rotating about its center with an angular velocity of \\( 10~rad/s \\). Find its angular momentum.",
+    "body": "**Given:** Uniform disc with $m = 2\\text{ kg}$, $r = 0.5\\text{ m}$, $\\omega = 10\\text{ rad/s}$.\n\n**Moment of inertia about the central axis:**\n$$I = \\frac{1}{2}mr^2 = \\frac{1}{2}(2)(0.5)^2 = 0.25\\text{ kg}\\cdot\\text{m}^2$$\n\n**Angular momentum:**\n$$L = I\\omega = 0.25 \\times 10 = \\mathbf{2.5\\text{ kg}\\cdot\\text{m}^2/\\text{s}}$$",
+    "citation": {
+      "label": "Wikipedia · Angular momentum",
+      "url": "https://en.wikipedia.org/wiki/Angular_momentum"
+    }
+  },
+  "sem1_mechanics_2024_36_q5_s1": {
+    "text": "What is the angular momentum of a rigid body in planar motion about a fixed point? Derive the expression and explain its physical significance.",
+    "body": "For a rigid body in planar motion, let a fixed reference point $O$ have position vector $\\mathbf{r}_G$ to the center of mass $G$ (velocity $\\mathbf{v}_G$), and let each particle $i$ lie at $\\boldsymbol{\\rho}_i$ relative to $G$. The angular momentum about $O$ is:\n$$\\mathbf{L}_O = \\sum_i \\mathbf{r}_i \\times m_i\\mathbf{v}_i = \\sum_i (\\mathbf{r}_G + \\boldsymbol{\\rho}_i) \\times m_i(\\mathbf{v}_G + \\boldsymbol{\\omega}\\times\\boldsymbol{\\rho}_i)$$\nSince $\\sum_i m_i\\boldsymbol{\\rho}_i = \\mathbf{0}$ by definition of the center of mass, the cross terms vanish:\n$$\\mathbf{L}_O = \\mathbf{r}_G \\times (m\\mathbf{v}_G) + I_G\\boldsymbol{\\omega}$$\n**Physical significance:** Total angular momentum splits cleanly into **orbital angular momentum** of the whole mass concentrated at $G$ about $O$, plus **spin angular momentum** $I_G\\boldsymbol{\\omega}$ about the center of mass. It is conserved whenever zero net external torque acts about $O$.",
+    "citation": {
+      "label": "Wikipedia · Angular momentum",
+      "url": "https://en.wikipedia.org/wiki/Angular_momentum"
+    }
+  },
+  "sem1_mechanics_2024_36_q5_s2": {
+    "text": "A rigid body is rotating with an angular velocity of \\( 5~rad/s \\). If the moment of inertia about the axis is \\( 2~kg\\cdot m^{2} \\), calculate the torque required to stop it in 4 seconds.",
+    "body": "**Given:** $\\omega_0 = 5\\text{ rad/s}$, $\\omega = 0$, $I = 2\\text{ kg}\\cdot\\text{m}^2$, $t = 4\\text{ s}$.\n\n**Angular deceleration:**\n$$\\alpha = \\frac{\\omega - \\omega_0}{t} = \\frac{0 - 5}{4} = -1.25\\text{ rad/s}^2$$\n\n**Required torque:**\n$$\\tau = I\\alpha = 2 \\times (-1.25) = \\mathbf{-2.5\\text{ N}\\cdot\\text{m}}$$\n*(Magnitude **2.5 N·m**, applied opposite to the direction of rotation.)*",
+    "citation": {
+      "label": "Wikipedia · Torque",
+      "url": "https://en.wikipedia.org/wiki/Torque"
+    }
+  },
+  "sem1_mechanics_2024_36_q6_s1": {
+    "text": "What is a truss? Describe how a perfect truss differs from a redundant and a deficient truss with examples.",
+    "body": "A **truss** is a pin-jointed framework of straight two-force members (typically triangulated) carrying loads primarily in tension or compression. For a plane truss with $m$ members and $j$ joints:\n- **Perfect truss ($m = 2j - 3$):** Just rigid and statically determinate. *Example:* A simple triangular truss ($m = 3, j = 3$).\n- **Deficient truss ($m < 2j - 3$):** Lacks sufficient members to maintain shape; collapses under general loads. *Example:* A pin-jointed four-bar rectangle ($m = 4, j = 4 < 5$).\n- **Redundant truss ($m > 2j - 3$):** Has extra members beyond the minimum needed for rigidity; statically indeterminate (requires compatibility/deflection equations). *Example:* A pin-jointed rectangle with **both** diagonals ($m = 6, j = 4 > 5$).",
+    "citation": {
+      "label": "Wikipedia · Truss",
+      "url": "https://en.wikipedia.org/wiki/Truss"
+    }
+  },
+  "sem1_mechanics_2024_36_q6_s2": {
+    "text": "A light rod AB is supported by a hinge at A and a roller at B. A force of 500 N is applied at 2 m from A inclined at \\( 30^{\\circ} \\) to the horizontal. Determine the reactions at the supports using a free body diagram.",
+    "body": "*Note: The **total length $L$ of rod $AB$** is not printed in the question text (only the load position $a = 2\\text{ m}$ from $A$). Below is the exact symbolic equilibrium solution assuming a horizontal rod of length $L$, hinge at $A$, and roller on a horizontal surface at $B$.*\n\nResolve the $500\\text{ N}$ force inclined at $30^\\circ$ to the horizontal (assumed acting **downward** at $a = 2\\text{ m}$ from $A$):\n- $F_x = 500\\cos 30^\\circ = 433.01\\text{ N}$\n- $F_y = 500\\sin 30^\\circ = 250\\text{ N}$\n\nFrom the FBD equilibrium equations:\n1. $\\sum F_x = 0 \\implies A_x = -433.01\\text{ N}$ *(or $+433.01\\text{ N}$ opposite to $F_x$)*\n2. $\\sum M_A = 0 \\implies B_y \\cdot L - F_y \\cdot 2 = 0 \\implies B_y = \\dfrac{500}{L}\\text{ N}$\n3. $\\sum F_y = 0 \\implies A_y = 250 - B_y = 250 - \\dfrac{500}{L}\\text{ N}$\n\nSubstitute the rod length $L$ (in metres) to obtain numerical values for $A_y$ and $B_y$. *(If the force acts upward, reverse the signs of $A_y, B_y$.)*",
+    "citation": {
+      "label": "Wikipedia · Free body diagram",
+      "url": "https://en.wikipedia.org/wiki/Free_body_diagram"
+    }
+  },
+  "sem1_mechanics_2024_36_q7_s1": {
+    "text": "What is strain energy? Derive an expression for the strain energy stored in a prismatic bar under axial load.",
+    "body": "**Strain energy ($U$)** is the internal elastic energy stored in a deformable body when external work causes deformation within the elastic limit.\n\n**Derivation for a Prismatic Bar Under Axial Load:**\nConsider a bar of length $L$, uniform cross-sectional area $A$, and Young's modulus $E$ subjected to a gradually applied axial load $P$ causing elongation $\\delta = \\dfrac{PL}{AE}$. Since load increases linearly with extension ($F = \\dfrac{AE}{L}x$):\n$$U = \\int_0^{\\delta} F\\,dx = \\frac{1}{2}P\\delta = \\frac{1}{2}P\\left(\\frac{PL}{AE}\\right) = \\mathbf{\\frac{P^2 L}{2AE}}$$\nEquivalently, in terms of uniform axial stress $\\sigma = P/A$ and volume $V = AL$:\n$$U = \\frac{\\sigma^2}{2E}\\,V$$",
+    "citation": {
+      "label": "Wikipedia · Strain energy",
+      "url": "https://en.wikipedia.org/wiki/Strain_energy"
+    }
+  },
+  "sem1_mechanics_2024_36_q7_s2": {
+    "text": "Draw shear force and bending moment diagrams for a simply supported beam of 6m span carrying a point load of 10 kN at 2m from the left end.",
+    "body": "**Given:** Simply supported beam $AB$, span $L = 6\\text{ m}$, point load $P = 10\\text{ kN}$ at $C$ ($a = 2\\text{ m}$ from $A$, $b = 4\\text{ m}$ from $B$).\n\n**1. Support Reactions:**\n$$\\sum M_A = 0: \\quad R_B(6) = 10(2) \\implies R_B = \\frac{20}{6} \\approx \\mathbf{3.33\\text{ kN}}$$\n$$\\sum F_y = 0: \\quad R_A = 10 - 3.3333 \\approx \\mathbf{6.67\\text{ kN}}$$\n\n**2. Shear Force Diagram (SFD):**\n- $0 \\le x < 2\\text{ m}$ (segment $AC$): $V = +6.67\\text{ kN}$ (constant horizontal rectangle)\n- Jump at $C$ ($x = 2\\text{ m}$): drops by $10\\text{ kN}$ from $+6.67$ to $-3.33\\text{ kN}$\n- $2 < x \\le 6\\text{ m}$ (segment $CB$): $V = -3.33\\text{ kN}$ (constant horizontal rectangle)\n\n**3. Bending Moment Diagram (BMD):**\n- At $A$ ($x = 0$): $M_A = 0$\n- At $C$ ($x = 2\\text{ m}$): $M_{\\max} = R_A \\times 2 = 6.6667 \\times 2 \\approx \\mathbf{13.33\\text{ kN}\\cdot\\text{m}}$ (triangular peak)\n- At $B$ ($x = 6\\text{ m}$): $M_B = 0$\n*(Sketch as a triangle with base $6\\text{ m}$ and apex $+13.33\\text{ kN}\\cdot\\text{m}$ directly under the $10\\text{ kN}$ load at $x = 2\\text{ m}$.)*",
+    "citation": {
+      "label": "Wikipedia · Shear and moment diagram",
+      "url": "https://en.wikipedia.org/wiki/Shear_and_moment_diagram"
+    }
+  },
+  "sem1_mechanics_2024_36_q8_s1": {
+    "text": "A circular shaft of diameter 60 mm is subjected to a torque of 1500 Nm. Determine the shear stress at the outer surface of the shaft and the angle of twist over a length of 2 m. Take G = 80 GPa.",
+    "body": "**Given:** $d = 60\\text{ mm} = 0.06\\text{ m}$ ($r = 0.03\\text{ m}$), $T = 1500\\text{ N}\\cdot\\text{m}$, $L = 2\\text{ m}$, $G = 80\\text{ GPa} = 80 \\times 10^9\\text{ Pa}$.\n\n**Step 1 — Polar moment of inertia:**\n$$J = \\frac{\\pi d^4}{32} = \\frac{\\pi (0.06)^4}{32} \\approx 1.2723 \\times 10^{-6}\\text{ m}^4$$\n\n**Step 2 — Maximum shear stress (at outer surface):**\n$$\\tau_{\\max} = \\frac{T r}{J} = \\frac{1500 \\times 0.03}{1.2723 \\times 10^{-6}} \\approx 35.3678 \\times 10^6\\text{ Pa} = \\mathbf{35.37\\text{ MPa}}$$\n\n**Step 3 — Angle of twist over $L = 2\\text{ m}$:**\n$$\\theta = \\frac{TL}{GJ} = \\frac{1500 \\times 2}{(80 \\times 10^9)(1.2723 \\times 10^{-6})} \\approx \\mathbf{0.02947\\text{ rad}} \\approx \\mathbf{1.69^\\circ}$$",
+    "citation": {
+      "label": "Wikipedia · Torsion (mechanics)",
+      "url": "https://en.wikipedia.org/wiki/Torsion_(mechanics)"
+    }
+  },
+  "sem1_mechanics_2024_36_q8_s2": {
+    "text": "State and derive the generalized Hooke's Law for an isotropic material under three-dimensional stress. Include the effect of thermal strain in your explanation.",
+    "body": "For a homogeneous, isotropic, linearly elastic material with Young's modulus $E$, Poisson's ratio $\\nu$, shear modulus $G = \\dfrac{E}{2(1+\\nu)}$, and coefficient of linear thermal expansion $\\alpha$, superpose the uniaxial elastic strains along all three axes (using Poisson contraction $-\\nu\\sigma/E$ in perpendicular directions) plus isotropic thermal expansion $\\alpha\\Delta T$:\n\n$$\\varepsilon_{xx} = \\frac{1}{E}\\left[\\sigma_{xx} - \\nu(\\sigma_{yy} + \\sigma_{zz})\\right] + \\alpha\\Delta T$$\n$$\\varepsilon_{yy} = \\frac{1}{E}\\left[\\sigma_{yy} - \\nu(\\sigma_{xx} + \\sigma_{zz})\\right] + \\alpha\\Delta T$$\n$$\\varepsilon_{zz} = \\frac{1}{E}\\left[\\sigma_{zz} - \\nu(\\sigma_{xx} + \\sigma_{yy})\\right] + \\alpha\\Delta T$$\n\nShear strains are unaffected by temperature in an isotropic material:\n$$\\gamma_{xy} = \\frac{\\tau_{xy}}{G}, \\qquad \\gamma_{yz} = \\frac{\\tau_{yz}}{G}, \\qquad \\gamma_{zx} = \\frac{\\tau_{zx}}{G}$$\nIf thermal expansion is free, $\\alpha\\Delta T$ creates strain with zero stress; if restrained, it induces compressive thermal stresses.",
+    "citation": {
+      "label": "Wikipedia · Hooke's law",
+      "url": "https://en.wikipedia.org/wiki/Hooke%27s_law"
+    }
+  },
+  "sem1_mechanics_2024_36_q9_s1": {
+    "text": "Coriolis acceleration",
+    "body": "**Coriolis acceleration** is an apparent acceleration observed in a frame rotating with angular velocity $\\boldsymbol{\\omega}$ when a particle moves with velocity $\\mathbf{v}_{\\text{rel}}$ relative to that frame:\n$$\\mathbf{a}_{\\text{Cor}} = 2\\,\\boldsymbol{\\omega} \\times \\mathbf{v}_{\\text{rel}}$$\nIt deflects moving objects to the **right** in the Northern Hemisphere and to the **left** in the Southern Hemisphere, shaping cyclones, trade winds, and long-range projectile trajectories.",
+    "citation": {
+      "label": "Wikipedia · Coriolis force",
+      "url": "https://en.wikipedia.org/wiki/Coriolis_force"
+    }
+  },
+  "sem1_mechanics_2024_36_q9_s2": {
+    "text": "Foucault's Pendulum",
+    "body": "**Foucault's pendulum** is a long, heavy, freely swinging pendulum introduced by Léon Foucault (1851) to provide direct experimental proof of **Earth's rotation**. As Earth turns beneath the pendulum's fixed swing plane, the apparent plane of oscillation rotates slowly at rate $\\Omega_\\text{app} = \\Omega_E \\sin\\phi$ (where $\\phi$ is latitude)—taking 24 hours at the poles and not rotating at the equator.",
+    "citation": {
+      "label": "Wikipedia · Foucault pendulum",
+      "url": "https://en.wikipedia.org/wiki/Foucault_pendulum"
+    }
+  },
+  "sem1_mechanics_2024_36_q9_s3": {
+    "text": "Strain hardening",
+    "body": "**Strain hardening (work hardening)** is the increase in a ductile metal's yield strength and hardness after plastic deformation below its recrystallization temperature. Dislocations multiply and tangle within the crystal lattice, making further slip harder—increasing strength while reducing ductility.",
+    "citation": {
+      "label": "Wikipedia · Work hardening",
+      "url": "https://en.wikipedia.org/wiki/Work_hardening"
+    }
+  },
+  "sem1_mechanics_2024_36_q9_s4": {
+    "text": "Castigliano's Theorem",
+    "body": "**Castigliano's Second Theorem** states that for a linearly elastic structure, the deflection (or rotation) at the point of application of a force $P_i$ (or moment $M_i$) in the direction of that load equals the partial derivative of the total strain energy $U$ with respect to that load:\n$$\\delta_i = \\frac{\\partial U}{\\partial P_i}, \\qquad \\theta_i = \\frac{\\partial U}{\\partial M_i}$$\nIt is widely used to find deflections in beams, trusses, and curved frames.",
+    "citation": {
+      "label": "Wikipedia · Castigliano's method",
+      "url": "https://en.wikipedia.org/wiki/Castigliano%27s_method"
+    }
+  },
+  "sem1_mechanics_2023_76_q2_s1": {
+    "text": "State the definition of scalar and vector quantities. Explain how they transform under rotation.",
+    "body": "- **Scalar quantity:** Completely specified by a single magnitude (and unit) with no directional attribute—e.g., mass, temperature, energy, time.\n- **Vector quantity:** Requires both magnitude and direction and obeys the parallelogram law of vector addition—e.g., displacement, velocity, force, momentum.\n\n**Transformation under Coordinate Rotation:**\n- **Scalar:** Strictly **invariant**: $\\phi' = \\phi$.\n- **Vector:** Components transform linearly via the orthogonal rotation matrix $R$ ($R^T R = I, \\det R = +1$):\n  $$A'_i = \\sum_{j} R_{ij} A_j$$\n  while its magnitude $|\\vec{A}'| = |\\vec{A}|$ remains unchanged.",
+    "citation": {
+      "label": "Wikipedia · Scalar (physics)",
+      "url": "https://en.wikipedia.org/wiki/Scalar_(physics)"
+    }
+  },
+  "sem1_mechanics_2023_76_q2_s2": {
+    "text": "Under an anti-clockwise rotation by an angle \\( \\theta \\) of a 2d Cartesian coordinate system find out the transformation rules for the components of an arbitrary vector \\( \\vec{A} \\). Show that the scalar product \\( \\vec{A} \\cdot \\vec{B} \\) is invariant under rotation of the coordinate system.",
+    "body": "Rotate a 2D Cartesian frame $(x, y)$ **anti-clockwise** by angle $\\theta$ to get $(x', y')$, with unit vectors $\\hat{i}' = \\cos\\theta\\,\\hat{i} + \\sin\\theta\\,\\hat{j}$ and $\\hat{j}' = -\\sin\\theta\\,\\hat{i} + \\cos\\theta\\,\\hat{j}$.\n\n**Transformation Rules for $\\vec{A}$:**\n$$A'_x = \\vec{A}\\cdot\\hat{i}' = A_x\\cos\\theta + A_y\\sin\\theta$$\n$$A'_y = \\vec{A}\\cdot\\hat{j}' = -A_x\\sin\\theta + A_y\\cos\\theta$$\n\n**Invariance of the Scalar Product $\\vec{A}\\cdot\\vec{B}$:**\n$$A'_x B'_x + A'_y B'_y = (A_x\\cos\\theta + A_y\\sin\\theta)(B_x\\cos\\theta + B_y\\sin\\theta) + (-A_x\\sin\\theta + A_y\\cos\\theta)(-B_x\\sin\\theta + B_y\\cos\\theta)$$\nExpanding and collecting terms:\n- Coefficient of $A_x B_x$: $\\cos^2\\theta + \\sin^2\\theta = 1$\n- Coefficient of $A_y B_y$: $\\sin^2\\theta + \\cos^2\\theta = 1$\n- Cross terms $A_x B_y$ and $A_y B_x$: $\\cos\\theta\\sin\\theta - \\sin\\theta\\cos\\theta = 0$\n\nTherefore:\n$$\\vec{A}'\\cdot\\vec{B}' = A_x B_x + A_y B_y = \\vec{A}\\cdot\\vec{B} \\qquad \\text{(Q.E.D.)}$$",
+    "citation": {
+      "label": "Wikipedia · Rotation matrix",
+      "url": "https://en.wikipedia.org/wiki/Rotation_matrix"
+    }
+  },
+  "sem1_mechanics_2023_76_q3_s1": {
+    "text": "Define inertial and non-inertial frames. Explain the meaning of fictitious force",
+    "body": "- **Inertial frame:** A non-accelerating, non-rotating reference frame (moving at constant velocity) in which Newton's first and second laws hold directly without extra terms.\n- **Non-inertial frame:** Any frame that is **accelerating** linearly or **rotating** relative to an inertial frame.\n- **Fictitious (pseudo) force:** An apparent force introduced into a non-inertial frame so that $m\\mathbf{a}_{\\text{rel}} = \\mathbf{F}_{\\text{real}} + \\mathbf{F}_{\\text{fict}}$ retains the form of Newton's second law. Examples include $-m\\mathbf{a}_0$ (in a braking bus), centrifugal force, and Coriolis force. They do **not** arise from physical interactions between bodies and have no reaction pair.",
+    "citation": {
+      "label": "Wikipedia · Inertial frame of reference",
+      "url": "https://en.wikipedia.org/wiki/Inertial_frame_of_reference"
+    }
+  },
+  "sem1_mechanics_2023_76_q3_s2": {
+    "text": "Derive an expression for acceleration in a rotating frame and obtain the centripetal and Coriolis terms in the acceleration. Explain briefly how the Coriolis forces are useful in explaining the weather system",
+    "body": "For a frame rotating with angular velocity $\\boldsymbol{\\omega}$ relative to an inertial frame, the time-derivative operator satisfies:\n$$\\left(\\frac{d\\mathbf{A}}{dt}\\right)_{\\text{in}} = \\left(\\frac{d\\mathbf{A}}{dt}\\right)_{\\text{rot}} + \\boldsymbol{\\omega}\\times\\mathbf{A}$$\nApplying once to position $\\mathbf{r}$ gives velocity:\n$$\\mathbf{v}_{\\text{in}} = \\mathbf{v}_{\\text{rot}} + \\boldsymbol{\\omega}\\times\\mathbf{r}$$\nApplying again to $\\mathbf{v}_{\\text{in}}$ gives acceleration:\n$$\\mathbf{a}_{\\text{in}} = \\mathbf{a}_{\\text{rot}} + \\underbrace{2\\boldsymbol{\\omega}\\times\\mathbf{v}_{\\text{rot}}}_{\\text{Coriolis}} + \\underbrace{\\boldsymbol{\\omega}\\times(\\boldsymbol{\\omega}\\times\\mathbf{r})}_{\\text{centripetal}} + \\underbrace{\\dot{\\boldsymbol{\\omega}}\\times\\mathbf{r}}_{\\text{Euler}}$$\nFor steady rotation ($\\dot{\\boldsymbol{\\omega}} = \\mathbf{0}$), solving for the apparent acceleration in the rotating frame yields:\n$$\\mathbf{a}_{\\text{rot}} = \\mathbf{a}_{\\text{in}} \\underbrace{- 2\\boldsymbol{\\omega}\\times\\mathbf{v}_{\\text{rot}}}_{\\mathbf{a}_{\\text{Coriolis}}} \\underbrace{- \\boldsymbol{\\omega}\\times(\\boldsymbol{\\omega}\\times\\mathbf{r})}_{\\mathbf{a}_{\\text{centrifugal}}}$$\n\n**Role in Weather Systems:** Air moving toward a low-pressure center on rotating Earth experiences the Coriolis force $\\mathbf{F}_{\\text{Cor}} = -2m\\boldsymbol{\\omega}\\times\\mathbf{v}_{\\text{rot}}$, deflecting winds to the **right** in the Northern Hemisphere (creating **counter-clockwise cyclones**) and to the **left** in the Southern Hemisphere (**clockwise cyclones**), as well as shaping global trade winds.",
+    "citation": {
+      "label": "Wikipedia · Rotating reference frame",
+      "url": "https://en.wikipedia.org/wiki/Rotating_reference_frame"
+    }
+  },
+  "sem1_mechanics_2023_76_q5_s1": {
+    "text": "Show that the conservative force acting on a particle is always perpendicular to the equipotential surface.",
+    "body": "An **equipotential surface** is defined by $U(x,y,z) = \\text{constant}$. For any infinitesimal displacement $d\\mathbf{r}$ tangent to that surface:\n$$dU = \\nabla U \\cdot d\\mathbf{r} = 0$$\nSince a conservative force satisfies $\\mathbf{F} = -\\nabla U$:\n$$\\mathbf{F} \\cdot d\\mathbf{r} = -\\nabla U \\cdot d\\mathbf{r} = -dU = 0$$\nBecause $d\\mathbf{r}$ is an arbitrary tangent vector to the equipotential surface and the dot product vanishes, $\\mathbf{F}$ is **always perpendicular (normal)** to the equipotential surface (pointing toward decreasing $U$). *(Q.E.D.)*",
+    "citation": {
+      "label": "Wikipedia · Equipotential",
+      "url": "https://en.wikipedia.org/wiki/Equipotential"
+    }
+  },
+  "sem1_mechanics_2023_76_q5_s2": {
+    "text": "Prove that the work done by a force which is the gradient of a potential (\\( \\vec{F} = -\\nabla U \\)) is path independent.",
+    "body": "Let $\\mathbf{F} = -\\nabla U$ move a particle from point $A$ to point $B$ along any smooth curve $C$. The work done is:\n$$W_{AB} = \\int_A^B \\mathbf{F}\\cdot d\\mathbf{r} = -\\int_A^B \\nabla U \\cdot d\\mathbf{r} = -\\int_A^B \\left(\\frac{\\partial U}{\\partial x}dx + \\frac{\\partial U}{\\partial y}dy + \\frac{\\partial U}{\\partial z}dz\\right)$$\nRecognizing the exact total differential $dU$:\n$$W_{AB} = -\\int_A^B dU = -\\left[U(B) - U(A)\\right] = U(A) - U(B)$$\nSince the result depends **only on the endpoint values $U(A)$ and $U(B)$** and not on the curve $C$, the work done is strictly **path independent**. *(Q.E.D.)*",
+    "citation": {
+      "label": "Wikipedia · Conservative force",
+      "url": "https://en.wikipedia.org/wiki/Conservative_force"
+    }
+  },
+  "sem1_mechanics_2023_76_q5_s3": {
+    "text": "The potential function is given as \\( U = -2x - z^2 \\). Find the work done by the resulting force in moving a particle from the origin to a point (2,2,2) along a straight line.",
+    "body": "**Given:** $U(x,y,z) = -2x - z^2$, moving from $A(0,0,0)$ to $B(2,2,2)$.\n\nSince $\\mathbf{F} = -\\nabla U = 2\\hat{i} + 2z\\hat{k}$ is conservative, work is path independent:\n$$W = U(A) - U(B)$$\n- At $A(0,0,0)$: $U(A) = -2(0) - 0^2 = 0$\n- At $B(2,2,2)$: $U(B) = -2(2) - 2^2 = -4 - 4 = -8$\n\n$$W = 0 - (-8) = \\mathbf{+8\\text{ units (J)}}$$",
+    "citation": {
+      "label": "Wikipedia · Conservative force",
+      "url": "https://en.wikipedia.org/wiki/Conservative_force"
+    }
+  },
+  "sem1_mechanics_2023_76_q6_s1": {
+    "text": "Explain overdamped, underdamped and critically damped harmonic motion.",
+    "body": "For a damped harmonic oscillator $m\\ddot{x} + c\\dot{x} + kx = 0$, define $\\gamma = \\dfrac{c}{2m}$ and $\\omega_0 = \\sqrt{\\dfrac{k}{m}}$. The characteristic equation $r^2 + 2\\gamma r + \\omega_0^2 = 0$ has roots $r = -\\gamma \\pm \\sqrt{\\gamma^2 - \\omega_0^2}$:\n\n1. **Underdamped ($\\gamma < \\omega_0$):** Complex roots produce oscillations with exponentially decaying amplitude:\n   $$x(t) = A e^{-\\gamma t}\\cos(\\omega_d t + \\phi), \\qquad \\omega_d = \\sqrt{\\omega_0^2 - \\gamma^2}$$\n2. **Critically damped ($\\gamma = \\omega_0$):** Repeated real root gives the **fastest return to equilibrium without oscillation**:\n   $$x(t) = (A + Bt)e^{-\\gamma t}$$\n3. **Overdamped ($\\gamma > \\omega_0$):** Two distinct negative real roots yield slow, non-oscillatory exponential decay:\n   $$x(t) = A e^{-(\\gamma - \\beta)t} + B e^{-(\\gamma + \\beta)t}, \\qquad \\beta = \\sqrt{\\gamma^2 - \\omega_0^2}$$",
+    "citation": {
+      "label": "Wikipedia · Harmonic oscillator",
+      "url": "https://en.wikipedia.org/wiki/Harmonic_oscillator"
+    }
+  },
+  "sem1_mechanics_2023_76_q6_s2": {
+    "text": "Write an equation for a forced harmonic oscillator and obtain the conditions of resonance.",
+    "body": "The equation of motion for a **forced damped harmonic oscillator** driven by $F(t) = F_0\\cos(\\omega t)$ is:\n$$m\\ddot{x} + c\\dot{x} + kx = F_0\\cos(\\omega t) \\iff \\ddot{x} + 2\\gamma\\dot{x} + \\omega_0^2 x = \\frac{F_0}{m}\\cos(\\omega t)$$\nIts steady-state solution is $x_p(t) = A(\\omega)\\cos(\\omega t - \\delta)$, where:\n$$A(\\omega) = \\frac{F_0 / m}{\\sqrt{(\\omega_0^2 - \\omega^2)^2 + (2\\gamma\\omega)^2}}, \\qquad \\tan\\delta = \\frac{2\\gamma\\omega}{\\omega_0^2 - \\omega^2}$$\n\n**Resonance Conditions:**\n- **Amplitude resonance:** Maximize $A(\\omega)$ by differentiating the denominator with respect to $\\omega^2$:\n  $$\\omega_{\\text{res}} = \\sqrt{\\omega_0^2 - 2\\gamma^2} \\qquad (\\text{requires } \\omega_0 > \\sqrt{2}\\gamma)$$\n- **Velocity / power resonance:** Occurs exactly at $\\omega = \\omega_0$ (phase lag $\\delta = \\pi/2$). For very light damping ($\\gamma \\ll \\omega_0$), both coincide at $\\omega \\approx \\omega_0$.",
+    "citation": {
+      "label": "Wikipedia · Resonance",
+      "url": "https://en.wikipedia.org/wiki/Resonance"
+    }
+  },
+  "sem1_mechanics_2023_76_q7_s1": {
+    "text": "Derive the moment of inertia tensor of a rigid body and explain the concept of principal axes.",
+    "body": "The angular momentum of a rigid body rotating about a fixed point $O$ with angular velocity $\\boldsymbol{\\omega}$ is:\n$$\\mathbf{L}_O = \\sum_i m_i \\mathbf{r}_i \\times (\\boldsymbol{\\omega}\\times\\mathbf{r}_i) = \\sum_i m_i \\left[r_i^2\\boldsymbol{\\omega} - (\\mathbf{r}_i\\cdot\\boldsymbol{\\omega})\\mathbf{r}_i\\right]$$\nIn component form, $L_\\alpha = \\sum_{\\beta} I_{\\alpha\\beta}\\omega_\\beta$, where the symmetric **moment of inertia tensor** is:\n$$I_{\\alpha\\beta} = \\sum_i m_i\\left(r_i^2 \\delta_{\\alpha\\beta} - x_{i\\alpha}x_{i\\beta}\\right) = \\begin{pmatrix} I_{xx} & -I_{xy} & -I_{xz} \\\\ -I_{xy} & I_{yy} & -I_{yz} \\\\ -I_{xz} & -I_{yz} & I_{zz} \\end{pmatrix}$$\nDiagonal elements are **moments of inertia** (e.g., $I_{xx} = \\sum m_i(y_i^2+z_i^2)$) and off-diagonal elements are **products of inertia** (e.g., $I_{xy} = \\sum m_i x_i y_i$).\n\n**Principal Axes:** Because $I$ is real and symmetric, it can always be diagonalized by an orthogonal rotation of axes. In that body-fixed basis, all products of inertia vanish ($I = \\operatorname{diag}(I_1, I_2, I_3)$), so $\\mathbf{L}$ aligns simply along each axis ($L_k = I_k\\omega_k$). These three mutually orthogonal axes are the **principal axes**, and $I_1, I_2, I_3$ are the **principal moments of inertia**.",
+    "citation": {
+      "label": "Wikipedia · Moment of inertia",
+      "url": "https://en.wikipedia.org/wiki/Moment_of_inertia"
+    }
+  },
+  "sem1_mechanics_2023_76_q7_s2": {
+    "text": "A uniform solid disc of mass \\( M \\) and radius \\( R \\) having moment of inertia \\( MR^2/2 \\) about an axis passing through its centre has initial uniform angular velocity. A constant friction force of magnitude \\( f \\) is then applied on the rim in tangential direction so that the disc finally comes to a stop in time \\( T \\). Find the magnitude of the friction force.",
+    "body": "*Note: The printed question omits the symbol/value for the initial angular velocity (call it $\\omega_0$).*\n\n**Given:** Solid disc of mass $M$, radius $R$, $I = \\dfrac{1}{2}MR^2$, tangential rim friction force $f$, stopping time $T$, initial angular velocity $\\omega_0$, final $\\omega = 0$.\n\n1. Constant angular deceleration magnitude:\n   $$\\alpha = \\frac{\\omega_0}{T}$$\n2. Retarding torque produced by tangential friction at rim radius $R$:\n   $$\\tau = fR = I\\alpha = \\left(\\frac{1}{2}MR^2\\right)\\left(\\frac{\\omega_0}{T}\\right)$$\n3. Solving for $f$:\n   $$\\boxed{f = \\frac{MR\\omega_0}{2T}}$$\n*(Substitute the given $\\omega_0$ in $\\text{rad/s}$ if provided in the original printed sheet.)*",
+    "citation": {
+      "label": "Wikipedia · Torque",
+      "url": "https://en.wikipedia.org/wiki/Torque"
+    }
+  },
+  "sem1_mechanics_2023_76_q8_s1": {
+    "text": "Derive the conditions for elliptic, hyperbolic and parabolic orbits in central force motion.",
+    "body": "Under an attractive central force $F(r) = -k/r^2$ ($k > 0$) with conserved angular momentum $L$, substituting $u = 1/r$ into the radial equation yields the Binet orbit equation:\n$$\\frac{d^2u}{d\\theta^2} + u = \\frac{mk}{L^2} \\implies u(\\theta) = \\frac{1 + e\\cos(\\theta - \\theta_0)}{p}, \\qquad p = \\frac{L^2}{mk}$$\nThe **eccentricity $e$** depends on total energy $E$ as:\n$$e = \\sqrt{1 + \\frac{2EL^2}{mk^2}}$$\nTherefore, the orbit shapes are classified by energy (equivalently eccentricity):\n- **Circular:** $E = -\\dfrac{mk^2}{2L^2} \\iff e = 0$\n- **Elliptic (bound):** $-\\dfrac{mk^2}{2L^2} < E < 0 \\iff 0 < e < 1$\n- **Parabolic (escape threshold):** $E = 0 \\iff e = 1$\n- **Hyperbolic (unbound):** $E > 0 \\iff e > 1$",
+    "citation": {
+      "label": "Wikipedia · Orbital mechanics",
+      "url": "https://en.wikipedia.org/wiki/Orbital_mechanics"
+    }
+  },
+  "sem1_mechanics_2023_76_q8_s2": {
+    "text": "Show that the total angular momentum of a solid body can be written as the sum of the angular momentum of the centre of mass and the angular momentum about the centre of mass",
+    "body": "Let particle $i$ have position $\\mathbf{r}_i = \\mathbf{R} + \\mathbf{r}'_i$ and velocity $\\mathbf{v}_i = \\mathbf{V} + \\mathbf{v}'_i$, where $\\mathbf{R}, \\mathbf{V}$ are the position and velocity of the center of mass (CM), and primes denote coordinates relative to the CM. By definition of CM:\n$$\\sum_i m_i\\mathbf{r}'_i = \\mathbf{0}, \\qquad \\sum_i m_i\\mathbf{v}'_i = \\mathbf{0}$$\nTotal angular momentum about origin $O$:\n$$\\mathbf{L} = \\sum_i (\\mathbf{R} + \\mathbf{r}'_i) \\times m_i(\\mathbf{V} + \\mathbf{v}'_i)$$\n$$= \\mathbf{R}\\times M\\mathbf{V} + \\mathbf{R}\\times\\underbrace{\\sum_i m_i\\mathbf{v}'_i}_{\\mathbf{0}} + \\underbrace{\\left(\\sum_i m_i\\mathbf{r}'_i\\right)}_{\\mathbf{0}}\\times\\mathbf{V} + \\sum_i \\mathbf{r}'_i \\times m_i\\mathbf{v}'_i$$\n$$\\boxed{\\mathbf{L} = \\mathbf{R}\\times M\\mathbf{V} + \\mathbf{L}_{\\text{CM}}}$$\nHence, total angular momentum = (angular momentum of the CM) + (angular momentum about the CM). *(Q.E.D.)*",
+    "citation": {
+      "label": "Wikipedia · Angular momentum",
+      "url": "https://en.wikipedia.org/wiki/Angular_momentum"
+    }
+  },
+  "sem1_mechanics_2023_76_q9_s1": {
+    "text": "Derive Euler's equations for the rotational motion of a rigid body and explain its importance.",
+    "body": "In a **body-fixed principal-axis frame** rotating with angular velocity $\\boldsymbol{\\omega} = (\\omega_1, \\omega_2, \\omega_3)$, the angular momentum is $\\mathbf{L} = (I_1\\omega_1, I_2\\omega_2, I_3\\omega_3)$. Applying the rotational derivative formula to Euler's torque law:\n$$\\boldsymbol{\\tau} = \\left(\\frac{d\\mathbf{L}}{dt}\\right)_{\\text{in}} = \\left(\\frac{d\\mathbf{L}}{dt}\\right)_{\\text{body}} + \\boldsymbol{\\omega}\\times\\mathbf{L}$$\nExpanding component by component yields **Euler's Equations for Rigid Body Rotation**:\n$$I_1\\dot{\\omega}_1 - (I_2 - I_3)\\omega_2\\omega_3 = \\tau_1$$\n$$I_2\\dot{\\omega}_2 - (I_3 - I_1)\\omega_3\\omega_1 = \\tau_2$$\n$$I_3\\dot{\\omega}_3 - (I_1 - I_2)\\omega_1\\omega_2 = \\tau_3$$\n**Importance:** They describe arbitrary 3D rotational dynamics (gyroscopes, spinning tops, spacecraft attitude control, and stability of rotation about principal axes—e.g., the intermediate-axis theorem).",
+    "citation": {
+      "label": "Wikipedia · Euler's equations (rigid body dynamics)",
+      "url": "https://en.wikipedia.org/wiki/Euler%27s_equations_(rigid_body_dynamics)"
+    }
+  },
+  "sem1_mechanics_2023_76_q9_s2": {
+    "text": "Prove that the angular momentum is conserved in a central force motion and that the orbit of the particle is always planar.",
+    "body": "For any **central force**, $\\mathbf{F}(\\mathbf{r}) = f(r)\\hat{\\mathbf{r}}$ is always parallel to the position vector $\\mathbf{r}$.\n\n**1. Conservation of Angular Momentum:**\n$$\\frac{d\\mathbf{L}}{dt} = \\boldsymbol{\\tau} = \\mathbf{r}\\times\\mathbf{F} = f(r)(\\mathbf{r}\\times\\hat{\\mathbf{r}}) = \\mathbf{0} \\implies \\mathbf{L} = \\text{constant vector}$$\n\n**2. Planarity of the Orbit:**\nSince $\\mathbf{L} = \\mathbf{r}\\times m\\mathbf{v}$ is a constant non-zero vector, taking the dot product with $\\mathbf{r}$ gives:\n$$\\mathbf{r}\\cdot\\mathbf{L} = \\mathbf{r}\\cdot(\\mathbf{r}\\times m\\mathbf{v}) = 0$$\nThus, the position vector $\\mathbf{r}(t)$ remains **perpendicular to the fixed vector $\\mathbf{L}$** at all times, confining the entire trajectory to a single fixed plane passing through the origin. *(Q.E.D.)*",
+    "citation": {
+      "label": "Wikipedia · Angular momentum",
+      "url": "https://en.wikipedia.org/wiki/Angular_momentum"
+    }
+  },
+  "sem1_mechanics_2022_77_q2_s1": {
+    "text": "A particle moves in a circle of radius \\( b \\) with angular velocity \\( \\theta = \\alpha t \\), where \\( \\alpha \\) (rad / sec²) is a constant. Describe the particle's velocity in polar coordinates.",
+    "body": "*Note: The printed text says \"angular velocity $\\theta = \\alpha t$, where $\\alpha$ ($\\text{rad/s}^2$)\" — a minor notation/unit mismatch.*\n\nIn polar coordinates $(r, \\theta)$ on a circle of constant radius $r = b$ ($\\dot{r} = 0$):\n$$\\mathbf{v} = \\dot{r}\\,\\hat{\\mathbf{e}}_r + r\\dot{\\theta}\\,\\hat{\\mathbf{e}}_\\theta = b\\dot{\\theta}\\,\\hat{\\mathbf{e}}_\\theta$$\n- If interpreted literally as angular position $\\theta = \\alpha t$ (with $\\alpha$ in $\\text{rad/s}$): $\\dot{\\theta} = \\alpha$, so $\\mathbf{v} = \\mathbf{b\\alpha\\,\\hat{e}_\\theta}$ (constant speed).\n- If interpreted as angular velocity $\\dot{\\theta} = \\alpha t$ (matching the printed unit $\\alpha$ in $\\text{rad/s}^2$): $\\mathbf{v} = \\mathbf{b\\alpha t\\,\\hat{e}_\\theta}$ (uniformly accelerating circular motion).",
+    "citation": {
+      "label": "Wikipedia · Polar coordinate system",
+      "url": "https://en.wikipedia.org/wiki/Polar_coordinate_system"
+    }
+  },
+  "sem1_mechanics_2022_77_q2_s2": {
+    "text": "Three freight cars of mass \\( M \\) are pulled with force \\( F \\) by a locomotive. Friction is negligible. Find the forces on each car.",
+    "body": "Three identical freight cars (labeled 1, 2, 3 from rear to locomotive), each of mass $M$, are pulled horizontally by force $F$ with negligible friction.\n\n**1. Common Acceleration of the System:**\n$$a = \\frac{F}{3M}$$\n\n**2. Net Force on Each Car:**\n$$F_{\\text{net},1} = F_{\\text{net},2} = F_{\\text{net},3} = Ma = \\mathbf{\\frac{F}{3}}$$\n\n**3. Coupling Tensions Between Cars (from rear to front):**\n- Tension between car 1 and car 2 (pulls car 1 only): $T_{12} = Ma = \\mathbf{\\dfrac{F}{3}}$\n- Tension between car 2 and car 3 (pulls cars 1 + 2): $T_{23} = 2Ma = \\mathbf{\\dfrac{2F}{3}}$\n- Pull from locomotive on car 3: $\\mathbf{F}$",
+    "citation": {
+      "label": "Wikipedia · Newton's laws of motion",
+      "url": "https://en.wikipedia.org/wiki/Newton%27s_laws_of_motion"
+    }
+  },
+  "sem1_mechanics_2022_77_q4_s1": {
+    "text": "Discuss three-dimensional rigid body motion describing angular velocity and moment of inertia tensor.",
+    "body": "In general **3D rigid-body motion**, any instantaneous displacement splits into translation of a reference point (usually center of mass $G$) plus pure rotation with instantaneous angular velocity vector $\\boldsymbol{\\omega}$ (**Chasles' theorem**). Velocity of any point $P$ is:\n$$\\mathbf{v}_P = \\mathbf{v}_G + \\boldsymbol{\\omega}\\times\\mathbf{r}_{P/G}$$\nBecause a 3D rigid body's rotation depends on mass distribution relative to all axes, scalar moment of inertia generalizes to the symmetric $3\\times 3$ **moment of inertia tensor** $I_{\\alpha\\beta} = \\sum m_i(r_i^2\\delta_{\\alpha\\beta} - x_{i\\alpha}x_{i\\beta})$, linking angular momentum and angular velocity via $\\mathbf{L} = \\mathbf{I}\\boldsymbol{\\omega}$ and rotational kinetic energy via $T_{\\text{rot}} = \\frac{1}{2}\\boldsymbol{\\omega}^T \\mathbf{I}\\boldsymbol{\\omega}$.",
+    "citation": {
+      "label": "Wikipedia · Moment of inertia",
+      "url": "https://en.wikipedia.org/wiki/Moment_of_inertia"
+    }
+  },
+  "sem1_mechanics_2022_77_q4_s2": {
+    "text": "The position of a particle of mass \\( m \\) under the influence of a free particle is given by \\( \\vec{r} = A \\sin( \\omega t) \\hat i + B \\cos( \\omega t) \\hat j \\). Find the expression for its force.",
+    "body": "**Given:** $\\vec{r}(t) = A\\sin(\\omega t)\\hat{i} + B\\cos(\\omega t)\\hat{j}$.\n\nDifferentiate twice with respect to time:\n$$\\vec{v}(t) = A\\omega\\cos(\\omega t)\\hat{i} - B\\omega\\sin(\\omega t)\\hat{j}$$\n$$\\vec{a}(t) = -A\\omega^2\\sin(\\omega t)\\hat{i} - B\\omega^2\\cos(\\omega t)\\hat{j} = -\\omega^2\\vec{r}(t)$$\n\nBy Newton's second law:\n$$\\boxed{\\vec{F} = m\\vec{a} = -m\\omega^2\\left[A\\sin(\\omega t)\\hat{i} + B\\cos(\\omega t)\\hat{j}\\right] = -m\\omega^2\\vec{r}}$$\n*(An attractive central linear restoring force, characteristic of 2D elliptic harmonic motion.)*",
+    "citation": {
+      "label": "Wikipedia · Newton's laws of motion",
+      "url": "https://en.wikipedia.org/wiki/Newton%27s_laws_of_motion"
+    }
+  },
+  "sem1_mechanics_2022_77_q4_s3": {
+    "text": "Express \\( \\vec{s} \\) of cylindrical coordinate system into unit vectors of Cartesian coordinate system.",
+    "body": "In cylindrical coordinates $(s, \\phi, z)$, a general position vector $\\vec{s}$ (or radial projection $\\vec{\\rho}$) is expressed in Cartesian unit vectors $(\\hat{i}, \\hat{j}, \\hat{k})$ as:\n$$\\vec{s} = s\\cos\\phi\\,\\hat{i} + s\\sin\\phi\\,\\hat{j} + z\\,\\hat{k}$$\nAnd the cylindrical unit vectors themselves are:\n$$\\hat{s} = \\cos\\phi\\,\\hat{i} + \\sin\\phi\\,\\hat{j}, \\qquad \\hat{\\phi} = -\\sin\\phi\\,\\hat{i} + \\cos\\phi\\,\\hat{j}, \\qquad \\hat{z} = \\hat{k}$$",
+    "citation": {
+      "label": "Wikipedia · Cylindrical coordinate system",
+      "url": "https://en.wikipedia.org/wiki/Cylindrical_coordinate_system"
+    }
+  },
+  "sem1_mechanics_2022_77_q5_s1": {
+    "text": "Explain Euler's law of motion and derive an expression for the Euler's equation of motion for rigid body.",
+    "body": "**Euler's Laws of Motion** generalize Newton's laws to extended rigid bodies:\n1. $\\mathbf{F}_{\\text{ext}} = \\dfrac{d\\mathbf{P}}{dt} = m\\mathbf{a}_G$ (center-of-mass translation).\n2. $\\boldsymbol{\\tau}_{\\text{ext}} = \\left(\\dfrac{d\\mathbf{L}}{dt}\\right)_{\\text{in}}$ (rotation about $G$ or a fixed point).\n\nTransforming the time derivative of $\\mathbf{L} = (I_1\\omega_1, I_2\\omega_2, I_3\\omega_3)$ into the body-fixed principal-axis frame rotating with $\\boldsymbol{\\omega}$ gives $\\boldsymbol{\\tau} = \\dot{\\mathbf{L}}_{\\text{body}} + \\boldsymbol{\\omega}\\times\\mathbf{L}$, yielding **Euler's Equations**:\n$$I_1\\dot{\\omega}_1 - (I_2 - I_3)\\omega_2\\omega_3 = \\tau_1$$\n$$I_2\\dot{\\omega}_2 - (I_3 - I_1)\\omega_3\\omega_1 = \\tau_2$$\n$$I_3\\dot{\\omega}_3 - (I_1 - I_2)\\omega_1\\omega_2 = \\tau_3$$",
+    "citation": {
+      "label": "Wikipedia · Euler's equations (rigid body dynamics)",
+      "url": "https://en.wikipedia.org/wiki/Euler%27s_equations_(rigid_body_dynamics)"
+    }
+  },
+  "sem1_mechanics_2022_77_q5_s2": {
+    "text": "Prove that curl of a conservative force is equal to zero.",
+    "body": "A conservative force can be expressed as $\\mathbf{F} = -\\nabla U$ for a twice continuously differentiable scalar potential $U(x,y,z)$. Taking the curl:\n$$\\nabla \\times \\mathbf{F} = -\\begin{vmatrix} \\hat{i} & \\hat{j} & \\hat{k} \\\\ \\partial_x & \\partial_y & \\partial_z \\\\ \\partial_x U & \\partial_y U & \\partial_z U \\end{vmatrix}$$\nEach component is a difference of mixed second partial derivatives, e.g.:\n$$(\\nabla\\times\\mathbf{F})_x = -\\left(\\frac{\\partial^2 U}{\\partial y\\partial z} - \\frac{\\partial^2 U}{\\partial z\\partial y}\\right) = 0$$\nBy Clairaut's theorem (symmetry of mixed partial derivatives), all three components vanish, proving $\\nabla\\times\\mathbf{F} = \\mathbf{0}$. *(Q.E.D.)*",
+    "citation": {
+      "label": "Wikipedia · Conservative force",
+      "url": "https://en.wikipedia.org/wiki/Conservative_force"
+    }
+  },
+  "sem1_mechanics_2022_77_q6_s1": {
+    "text": "Write and solve equation of motion of a mass executing simple harmonic oscillation in the presence of a damping force. Also discuss the cases of over damping, critical damping and undamping oscillations.",
+    "body": "For a mass $m$ on a spring $k$ with viscous damping force $-c\\dot{x}$:\n$$m\\ddot{x} + c\\dot{x} + kx = 0 \\implies \\ddot{x} + 2\\gamma\\dot{x} + \\omega_0^2 x = 0$$\nwhere $\\gamma = c/(2m)$ and $\\omega_0 = \\sqrt{k/m}$. Trying $x(t) = e^{rt}$ gives $r = -\\gamma \\pm \\sqrt{\\gamma^2 - \\omega_0^2}$.\n\n- **Overdamped ($\\gamma > \\omega_0$):** Two distinct real negative roots; slow non-oscillatory decay: $x(t) = Ae^{-(\\gamma-\\beta)t} + Be^{-(\\gamma+\\beta)t}$, $\\beta = \\sqrt{\\gamma^2 - \\omega_0^2}$.\n- **Critically damped ($\\gamma = \\omega_0$):** Repeated root $r = -\\gamma$; fastest non-oscillatory return: $x(t) = (A + Bt)e^{-\\gamma t}$.\n- **Undamped / Underdamped:** When $\\gamma = 0$ (undamped), $x(t) = A\\cos(\\omega_0 t + \\phi)$ oscillates indefinitely; when $0 < \\gamma < \\omega_0$ (underdamped), $x(t) = Ae^{-\\gamma t}\\cos(\\omega_d t + \\phi)$ decays exponentially with frequency $\\omega_d = \\sqrt{\\omega_0^2 - \\gamma^2}$.",
+    "citation": {
+      "label": "Wikipedia · Harmonic oscillator",
+      "url": "https://en.wikipedia.org/wiki/Harmonic_oscillator"
+    }
+  },
+  "sem1_mechanics_2022_77_q7_s1": {
+    "text": "Show that if the total linear momentum of a system of particles is zero, the angular momentum of the system is the same around all origins.",
+    "body": "Let $O$ and $O'$ be any two origins with $\\mathbf{r}_i = \\mathbf{a} + \\mathbf{r}'_i$, where $\\mathbf{a}$ is the constant vector from $O$ to $O'$. The angular momentum about $O$ is:\n$$\\mathbf{L}_O = \\sum_i \\mathbf{r}_i \\times \\mathbf{p}_i = \\sum_i (\\mathbf{a} + \\mathbf{r}'_i) \\times \\mathbf{p}_i = \\mathbf{a}\\times\\underbrace{\\left(\\sum_i \\mathbf{p}_i\\right)}_{\\mathbf{P}} + \\sum_i \\mathbf{r}'_i \\times \\mathbf{p}_i$$\n$$\\mathbf{L}_O = \\mathbf{a}\\times\\mathbf{P} + \\mathbf{L}_{O'}$$\nIf the total linear momentum is zero ($\\mathbf{P} = \\mathbf{0}$), then $\\mathbf{a}\\times\\mathbf{P} = \\mathbf{0}$, so:\n$$\\mathbf{L}_O = \\mathbf{L}_{O'}$$\nThus, the angular momentum is **identical about all origins**. *(Q.E.D.)*",
+    "citation": {
+      "label": "Wikipedia · Angular momentum",
+      "url": "https://en.wikipedia.org/wiki/Angular_momentum"
+    }
+  },
+  "sem1_mechanics_2022_77_q7_s2": {
+    "text": "A particle with a mass of \\( 4kg \\) has a position vector in metre given by \\( r = 3t^2 \\hat i - 2t \\hat j - 3t \\hat k \\), where \\( t \\) is the time in seconds. For \\( t = 3 \\) seconds, determine the magnitude of the angular momentum of the particle and the magnitude of the moment of all forces on the particle, both about the origin of coordinates.",
+    "body": "**Given:** $m = 4\\text{ kg}$, $\\vec{r}(t) = 3t^2\\hat{i} - 2t\\hat{j} - 3t\\hat{k}\\text{ m}$.\n\n**Step 1 — Velocity, acceleration, and force:**\n$$\\vec{v}(t) = 6t\\hat{i} - 2\\hat{j} - 3\\hat{k}\\text{ m/s}, \\qquad \\vec{a}(t) = 6\\hat{i}\\text{ m/s}^2$$\n$$\\vec{F} = m\\vec{a} = 24\\hat{i}\\text{ N}$$\n\n**Step 2 — Evaluate at $t = 3\\text{ s}$:**\n$$\\vec{r} = (27, -6, -9)\\text{ m}, \\qquad \\vec{v} = (18, -2, -3)\\text{ m/s}$$\n\n**Step 3 — Angular momentum about origin:**\n$$\\vec{r}\\times\\vec{v} = \\begin{vmatrix} \\hat{i} & \\hat{j} & \\hat{k} \\\\ 27 & -6 & -9 \\\\ 18 & -2 & -3 \\end{vmatrix} = (0, -81, 54)\\text{ m}^2/\\text{s}$$\n$$\\vec{L} = m(\\vec{r}\\times\\vec{v}) = 4(0, -81, 54) = (0, -324, 216)\\text{ kg}\\cdot\\text{m}^2/\\text{s}$$\n$$|\\vec{L}| = \\sqrt{(-324)^2 + 216^2} = 108\\sqrt{13} \\approx \\mathbf{389.40\\text{ kg}\\cdot\\text{m}^2/\\text{s}}$$\n\n**Step 4 — Moment of all forces (torque) about origin:**\n$$\\vec{\\tau} = \\vec{r}\\times\\vec{F} = \\begin{vmatrix} \\hat{i} & \\hat{j} & \\hat{k} \\\\ 27 & -6 & -9 \\\\ 24 & 0 & 0 \\end{vmatrix} = (0, -216, 144)\\text{ N}\\cdot\\text{m}$$\n$$|\\vec{\\tau}| = \\sqrt{(-216)^2 + 144^2} = 72\\sqrt{13} \\approx \\mathbf{259.60\\text{ N}\\cdot\\text{m}}$$",
+    "citation": {
+      "label": "Wikipedia · Angular momentum",
+      "url": "https://en.wikipedia.org/wiki/Angular_momentum"
+    }
+  },
+  "sem1_mechanics_2021_78_q1_s1": {
+    "text": "The position of a particle of mass \\( m \\) under the influence of a free particle is given by \\( \\vec{r} = A \\sin \\omega t \\hat{i} + B \\cos \\omega t \\hat{j} \\). Find the expression for its force.",
+    "body": "Differentiating $\\vec{r} = A\\sin\\omega t\\,\\hat{i} + B\\cos\\omega t\\,\\hat{j}$ twice gives $\\vec{a} = -\\omega^2(A\\sin\\omega t\\,\\hat{i} + B\\cos\\omega t\\,\\hat{j}) = -\\omega^2\\vec{r}$. Therefore:\n$$\\vec{F} = m\\vec{a} = \\mathbf{-m\\omega^2\\left(A\\sin\\omega t\\,\\hat{i} + B\\cos\\omega t\\,\\hat{j}\\right) = -m\\omega^2\\vec{r}}$$",
+    "citation": {
+      "label": "Wikipedia · Newton's laws of motion",
+      "url": "https://en.wikipedia.org/wiki/Newton%27s_laws_of_motion"
+    }
+  },
+  "sem1_mechanics_2021_78_q1_s2": {
+    "text": "Express \\( \\vec{s} \\) of cylindrical coordinate system into unit vectors of Cartesian coordinate system.",
+    "body": "In cylindrical coordinates $(s, \\phi, z)$, $\\vec{s} = s\\cos\\phi\\,\\hat{i} + s\\sin\\phi\\,\\hat{j} + z\\,\\hat{k}$ (and the radial unit vector is $\\hat{s} = \\cos\\phi\\,\\hat{i} + \\sin\\phi\\,\\hat{j}$).",
+    "citation": {
+      "label": "Wikipedia · Cylindrical coordinate system",
+      "url": "https://en.wikipedia.org/wiki/Cylindrical_coordinate_system"
+    }
+  },
+  "sem1_mechanics_2021_78_q1_s3": {
+    "text": "Give two examples of conservative forces.",
+    "body": "Two examples of conservative forces:\n1. **Gravitational force** ($\\vec{F} = -\\dfrac{GMm}{r^2}\\hat{r}$)\n2. **Electrostatic (Coulomb) force** (or ideal elastic **spring force** $F = -kx$).",
+    "citation": {
+      "label": "Wikipedia · Conservative force",
+      "url": "https://en.wikipedia.org/wiki/Conservative_force"
+    }
+  },
+  "sem1_mechanics_2021_78_q1_s4": {
+    "text": "Define Euler angles.",
+    "body": "**Euler angles** $(\\phi, \\theta, \\psi)$ are three independent angles (precession, nutation, and spin) that uniquely specify the **3D orientation** of a rigid body's fixed coordinate frame relative to a stationary space-fixed frame via three successive rotations.",
+    "citation": {
+      "label": "Wikipedia · Euler angles",
+      "url": "https://en.wikipedia.org/wiki/Euler_angles"
+    }
+  },
+  "sem1_mechanics_2021_78_q1_s5": {
+    "text": "Consider a cloud of point particles interacting through gravitational forces and having a distribution of kinetic energy. What is the condition of potential energy under which this cloud will expand?",
+    "body": "By the **virial theorem** for an inverse-square gravitational system, equilibrium satisfies $2\\langle T \\rangle + \\langle U \\rangle = 0$ (i.e., $\\langle U \\rangle = -2\\langle T \\rangle$). The cloud will **expand** if total energy is positive or if kinetic energy dominates:\n$$\\mathbf{\\langle U \\rangle > -2\\langle T \\rangle} \\quad (\\text{equivalently } 2\\langle T \\rangle + \\langle U \\rangle > 0)$$\n*(Note: it escapes permanently if total energy $E = T + U > 0$.)*",
+    "citation": {
+      "label": "Wikipedia · Virial theorem",
+      "url": "https://en.wikipedia.org/wiki/Virial_theorem"
+    }
+  },
+  "sem1_mechanics_2021_78_q1_s6": {
+    "text": "Why is a Foucault pendulum situated at the equator will not detect the rotation of the earth about its axis?",
+    "body": "The apparent precession angular speed of a Foucault pendulum's swing plane at latitude $\\phi$ is $\\Omega_{\\text{app}} = \\Omega_E\\sin\\phi$. At the **equator** ($\\phi = 0^\\circ$), $\\sin 0^\\circ = 0$, so the vertical component of Earth's angular velocity is zero and the plane of oscillation does **not** rotate relative to the ground.",
+    "citation": {
+      "label": "Wikipedia · Foucault pendulum",
+      "url": "https://en.wikipedia.org/wiki/Foucault_pendulum"
+    }
+  },
+  "sem1_mechanics_2021_78_q1_s7": {
+    "text": "A condenser of capacity \\( 1 \\, \\mu F \\), an inductance \\( 0 \\cdot 2 \\, H \\) and a resistance of \\( 100 \\, \\Omega \\) are in series. Is the circuit oscillator? Why?",
+    "body": "**Given:** $C = 1\\,\\mu\\text{F} = 10^{-6}\\text{ F}$, $L = 0.2\\text{ H}$, $R = 100\\,\\Omega$.\n\nA series RLC circuit is oscillatory (underdamped) if:\n$$R < 2\\sqrt{\\frac{L}{C}} = 2\\sqrt{\\frac{0.2}{10^{-6}}} = 2\\sqrt{2\\times 10^5} \\approx \\mathbf{894.43\\,\\Omega}$$\nSince $R = 100\\,\\Omega < 894.43\\,\\Omega$ (equivalently $\\frac{R^2}{4L^2} < \\frac{1}{LC}$), **yes, the circuit is oscillatory (underdamped)**. ",
+    "citation": {
+      "label": "Wikipedia · RLC circuit",
+      "url": "https://en.wikipedia.org/wiki/RLC_circuit"
+    }
+  },
+  "sem1_mechanics_2021_78_q1_s8": {
+    "text": "A pendulum is of length 50 cm. Find its period when it is suspended in (i) a stationary lift and (ii) a lift falling at a constant velocity of 5 m/s.",
+    "body": "**Given:** $l = 50\\text{ cm} = 0.5\\text{ m}$, $g = 9.81\\text{ m/s}^2$.\n- **(i) Stationary lift** ($a = 0$):\n  $$T = 2\\pi\\sqrt{\\frac{l}{g}} = 2\\pi\\sqrt{\\frac{0.5}{9.81}} \\approx \\mathbf{1.42\\text{ s}}$$\n- **(ii) Lift falling at *constant velocity* of $5\\text{ m/s}$** ($a = 0$, since velocity is constant):\n  $$g_{\\text{eff}} = g - a = g \\implies T \\approx \\mathbf{1.42\\text{ s}}$$ *(unchanged).*",
+    "citation": {
+      "label": "Wikipedia · Pendulum",
+      "url": "https://en.wikipedia.org/wiki/Pendulum"
+    }
+  },
+  "sem1_mechanics_2021_78_q1_s9": {
+    "text": "Write down the expression for moment of inertia of a solid circular disk, axis perpendicular to its plane and passing through the centre.",
+    "body": "For a uniform solid circular disc of mass $M$ and radius $R$ about an axis perpendicular to its plane through the center:\n$$I = \\mathbf{\\frac{1}{2}MR^2}$$",
+    "citation": {
+      "label": "Wikipedia · Moment of inertia",
+      "url": "https://en.wikipedia.org/wiki/Moment_of_inertia"
+    }
+  },
+  "sem1_mechanics_2021_78_q1_s10": {
+    "text": "Fill in the blank : Gradient of scalar field is ______ to the equipotential surfaces.",
+    "body": "Gradient of a scalar field is **perpendicular (normal)** to the equipotential surfaces.",
+    "citation": {
+      "label": "Wikipedia · Equipotential",
+      "url": "https://en.wikipedia.org/wiki/Equipotential"
+    }
+  },
+  "sem1_mechanics_2021_78_q2_s1": {
+    "text": "A particle moves with \\( \\dot{\\theta} = \\omega = \\) constant and \\( r = r_0 e^{\\beta t} \\), where \\( r_0 \\) and \\( \\beta \\) are constants. For what values of \\( \\beta \\), the radial part of acceleration vanishes?",
+    "body": "**Given:** $r = r_0 e^{\\beta t}$, $\\dot{\\theta} = \\omega$ (constant).\n\nDifferentiating $r$ twice:\n$$\\dot{r} = \\beta r_0 e^{\\beta t} = \\beta r, \\qquad \\ddot{r} = \\beta^2 r_0 e^{\\beta t} = \\beta^2 r$$\nThe **radial component of acceleration** in polar coordinates is:\n$$a_r = \\ddot{r} - r\\dot{\\theta}^2 = \\beta^2 r - r\\omega^2 = r(\\beta^2 - \\omega^2)$$\nSetting $a_r = 0$ (for $r > 0$):\n$$\\beta^2 - \\omega^2 = 0 \\implies \\boxed{\\beta = \\pm\\omega}$$",
+    "citation": {
+      "label": "Wikipedia · Polar coordinate system",
+      "url": "https://en.wikipedia.org/wiki/Polar_coordinate_system"
+    }
+  },
+  "sem1_mechanics_2021_78_q2_s2": {
+    "text": "A point is observed to have velocity \\( V_A \\) relative to coordinate system \\( A \\). What is its velocity relative to coordinate system \\( B \\), which is displaced from system \\( A \\) by a distance \\( R \\)? (\\( R \\) can change in time.)",
+    "body": "Let $\\vec{r}_A$ be the position of the point relative to frame $A$, $\\vec{r}_B$ relative to frame $B$, and $\\vec{R}$ the displacement of frame $B$ from frame $A$ (assuming frames $A$ and $B$ do not rotate relative to each other):\n$$\\vec{r}_A = \\vec{R} + \\vec{r}_B \\implies \\vec{r}_B = \\vec{r}_A - \\vec{R}$$\nDifferentiating with respect to time:\n$$\\boxed{\\vec{V}_B = \\vec{V}_A - \\dot{\\vec{R}}}$$\n*(If frame $B$ also rotates with angular velocity $\\vec{\\Omega}$ relative to $A$, subtract $\\vec{\\Omega}\\times\\vec{r}_B$ as well.)*",
+    "citation": {
+      "label": "Wikipedia · Inertial frame of reference",
+      "url": "https://en.wikipedia.org/wiki/Inertial_frame_of_reference"
+    }
+  },
+  "sem1_mechanics_2021_78_q3_s1": {
+    "text": "A truck at rest has one door fully open, as shown below. The truck accelerates forward at constant rate \\( A \\), and the door begins to swing shut. The door is uniform and solid, has total mass \\( M \\), height \\( h \\), and width \\( w \\). Neglect air resistance. Find the instantaneous angular velocity of the door about its hinges when it has swung through \\( 90^{\\circ} \\).",
+    "body": "*Note: Assuming the door opens **forward** (toward the direction of truck acceleration $A$, hinged at the rear edge so acceleration tends to swing it shut—if hinged at the front, the inertia force $MA$ opens it instead).*\n\nWork in the non-inertial frame of the truck accelerating forward at constant rate $A$. The uniform fictitious inertia force $F_I = MA$ acts **backward** at the door's center of mass (distance $w/2$ from the hinge line).\n\n- **Moment of inertia of a uniform rectangular door** (mass $M$, width $w$) about its vertical hinge edge:\n  $$I = \\frac{1}{3}Mw^2$$\n- **Work done by the inertia force** as the door swings through $\\theta = 90^\\circ$ (center of mass moves backward by $w/2$):\n  $$W = F_I \\cdot \\frac{w}{2} = \\frac{MAw}{2}$$\n- **Work–Energy Theorem** (starting from rest, $\\omega_0 = 0$):\n  $$\\frac{1}{2}I\\omega^2 = \\frac{MAw}{2} \\implies \\frac{1}{2}\\left(\\frac{1}{3}Mw^2\\right)\\omega^2 = \\frac{MAw}{2}$$\n  $$\\frac{1}{6}w\\omega^2 = \\frac{A}{2} \\implies \\boxed{\\omega = \\sqrt{\\frac{3A}{w}}}$$",
+    "citation": {
+      "label": "Wikipedia · Moment of inertia",
+      "url": "https://en.wikipedia.org/wiki/Moment_of_inertia"
+    }
+  },
+  "sem1_mechanics_2021_78_q3_s2": {
+    "text": "Using cylindrical coordinate system, find out the volume of a cylinder of radius \\( R \\) and height \\( H \\).",
+    "body": "In cylindrical coordinates $(s, \\phi, z)$, the infinitesimal volume element is $dV = s\\,ds\\,d\\phi\\,dz$. Integrating over a cylinder of radius $R$ and height $H$ ($0 \\le s \\le R$, $0 \\le \\phi \\le 2\\pi$, $0 \\le z \\le H$):\n$$V = \\int_0^H \\int_0^{2\\pi} \\int_0^R s\\,ds\\,d\\phi\\,dz = \\left[z\\right]_0^H \\left[\\phi\\right]_0^{2\\pi} \\left[\\frac{s^2}{2}\\right]_0^R = H(2\\pi)\\left(\\frac{R^2}{2}\\right) = \\mathbf{\\pi R^2 H}$$",
+    "citation": {
+      "label": "Wikipedia · Cylindrical coordinate system",
+      "url": "https://en.wikipedia.org/wiki/Cylindrical_coordinate_system"
+    }
+  },
+  "sem1_mechanics_2021_78_q4_s1": {
+    "text": "What are conservative and non-conservative forces? Show that the electrostatic force between two charges \\( q_1 \\) and \\( q_2 \\) placed at a distance of \\( r \\) are conservative. Also, obtain an expression for the potential energy of two charges.",
+    "body": "- **Conservative force:** Work done between two points is **path independent** ($\\oint \\mathbf{F}\\cdot d\\mathbf{r} = 0$, $\\nabla\\times\\mathbf{F} = \\mathbf{0}$), and $\\mathbf{F} = -\\nabla U$. *Examples:* Gravity, electrostatic force, spring force.\n- **Non-conservative force:** Work depends on the path taken and mechanical energy is dissipated/added. *Examples:* Friction, air drag.\n\n**Proof that Electrostatic Force is Conservative:**\nCoulomb's force on $q_2$ due to $q_1$ at the origin is central and radially symmetric:\n$$\\mathbf{F}(\\mathbf{r}) = \\frac{1}{4\\pi\\varepsilon_0}\\frac{q_1 q_2}{r^2}\\hat{\\mathbf{r}}$$\nIts line integral from $\\mathbf{r}_A$ to $\\mathbf{r}_B$ uses $d\\mathbf{r}\\cdot\\hat{\\mathbf{r}} = dr$:\n$$W_{AB} = \\int_{r_A}^{r_B} \\frac{q_1 q_2}{4\\pi\\varepsilon_0 r^2}\\,dr = \\frac{q_1 q_2}{4\\pi\\varepsilon_0}\\left(\\frac{1}{r_A} - \\frac{1}{r_B}\\right)$$\nwhich depends **only on the radii $r_A, r_B$** (path independent; $\\oint \\mathbf{F}\\cdot d\\mathbf{r} = 0$). Taking reference $U(\\infty) = 0$, the **electrostatic potential energy** is:\n$$U(r) = -\\int_\\infty^r F(r')\\,dr' = \\mathbf{\\frac{1}{4\\pi\\varepsilon_0}\\frac{q_1 q_2}{r}}$$",
+    "citation": {
+      "label": "Wikipedia · Conservative force",
+      "url": "https://en.wikipedia.org/wiki/Conservative_force"
+    }
+  },
+  "sem1_mechanics_2021_78_q5_s1": {
+    "text": "State and discuss Kepler's law. Show that the Newton's law can be deduced from Kepler's law.",
+    "body": "**Kepler's Three Laws:**\n1. **Law of Orbits:** Each planet moves in an **ellipse** with the Sun at one focus: $r = \\dfrac{p}{1 + e\\cos\\theta}$.\n2. **Law of Areas:** The radius vector sweeps equal areas in equal times: $\\dfrac{dA}{dt} = \\dfrac{r^2\\dot{\\theta}}{2} = \\dfrac{L}{2m} = \\text{const}$.\n3. **Law of Periods:** The square of orbital period is proportional to the cube of the semi-major axis: $T^2 = k_K a^3$.\n\n**Deducing Newton's Law of Gravitation:**\nFrom Law 2, $\\frac{d}{dt}(r^2\\dot{\\theta}) = 0 \\implies F_\\theta = 0$ (the force is **central**). Substituting $u = 1/r = \\frac{1 + e\\cos\\theta}{p}$ into Binet's radial force formula $F_r = -\\frac{L^2 u^2}{m}\\left(\\frac{d^2u}{d\\theta^2} + u\\right)$ gives:\n$$F_r = -\\frac{L^2 u^2}{m}\\left(\\frac{1}{p}\\right) = -\\frac{L^2}{mp}\\cdot\\frac{1}{r^2}$$\nUsing Law 2 ($L = 2mA/T = 2m\\pi ab/T$) and $p = b^2/a$, we get $\\frac{L^2}{mp} = \\frac{4\\pi^2 m a^3}{T^2}$. By Law 3 ($T^2 \\propto a^3$), $\\frac{4\\pi^2 a^3}{T^2} = GM$ is a universal constant for the Sun, yielding:\n$$F(r) = -\\frac{GMm}{r^2} \\qquad \\text{(inverse-square gravitational attraction)}$$",
+    "citation": {
+      "label": "Wikipedia · Kepler's laws of planetary motion",
+      "url": "https://en.wikipedia.org/wiki/Kepler%27s_laws_of_planetary_motion"
+    }
+  },
+  "sem1_mechanics_2021_78_q5_s2": {
+    "text": "Discuss the energy equation in the centre of mass system.",
+    "body": "For a two-body system (masses $m_1, m_2$, total mass $M = m_1+m_2$, reduced mass $\\mu = \\dfrac{m_1 m_2}{m_1 + m_2}$) interacting via a central potential $U(r)$ where $\\mathbf{r} = \\mathbf{r}_1 - \\mathbf{r}_2$, the total kinetic energy separates cleanly in the center-of-mass (CM) frame ($\\mathbf{V}_{\\text{CM}} = \\mathbf{0}$):\n$$E = \\frac{1}{2}M V_{\\text{CM}}^2 + \\frac{1}{2}\\mu\\dot{\\mathbf{r}}^2 + U(r) \\xrightarrow{\\text{CM frame}} \\frac{1}{2}\\mu\\left(\\dot{r}^2 + r^2\\dot{\\theta}^2\\right) + U(r)$$\nUsing conserved relative angular momentum $L = \\mu r^2\\dot{\\theta}$:\n$$E = \\frac{1}{2}\\mu\\dot{r}^2 + \\frac{L^2}{2\\mu r^2} + U(r) = \\frac{1}{2}\\mu\\dot{r}^2 + U_{\\text{eff}}(r)$$\nThis reduces the two-body problem to an equivalent **1D radial motion** of a single particle of reduced mass $\\mu$ moving in the effective potential $U_{\\text{eff}}(r)$.",
+    "citation": {
+      "label": "Wikipedia · Orbital mechanics",
+      "url": "https://en.wikipedia.org/wiki/Orbital_mechanics"
+    }
+  },
+  "sem1_mechanics_2021_78_q6_s1": {
+    "text": "Derive Euler's equations of rigid body motion and discuss their necessity in describing rigid body.",
+    "body": "In a body-fixed principal-axis frame rotating with $\\boldsymbol{\\omega} = (\\omega_1,\\omega_2,\\omega_3)$, angular momentum is $\\mathbf{L} = (I_1\\omega_1, I_2\\omega_2, I_3\\omega_3)$. Applying $\\boldsymbol{\\tau} = \\left(\\frac{d\\mathbf{L}}{dt}\\right)_{\\text{body}} + \\boldsymbol{\\omega}\\times\\mathbf{L}$ gives **Euler's Equations**:\n$$I_1\\dot{\\omega}_1 - (I_2 - I_3)\\omega_2\\omega_3 = \\tau_1$$\n$$I_2\\dot{\\omega}_2 - (I_3 - I_1)\\omega_3\\omega_1 = \\tau_2$$\n$$I_3\\dot{\\omega}_3 - (I_1 - I_2)\\omega_1\\omega_2 = \\tau_3$$\n**Necessity:** Unlike fixed-axis rotation ($\\tau = I\\alpha$), in general 3D motion the inertia tensor changes continuously in a space-fixed frame. Body-fixed principal axes keep $I_1, I_2, I_3$ **constant**, making complex gyroscopic, satellite, and stability analysis mathematically tractable.",
+    "citation": {
+      "label": "Wikipedia · Euler's equations (rigid body dynamics)",
+      "url": "https://en.wikipedia.org/wiki/Euler%27s_equations_(rigid_body_dynamics)"
+    }
+  },
+  "sem1_mechanics_2021_78_q6_s2": {
+    "text": "Explain, why flying saucers make better spacecraft than do flying cigars.",
+    "body": "For torque-free spin stabilization of a rigid body with principal moments $I_1 < I_2 < I_3$, Euler's equations show that rotation is **stable** about the axis of **maximum** ($I_3$) or **minimum** ($I_1$) moment of inertia, but **unstable** about the intermediate axis.\n\nEven with slight internal energy dissipation (fuel slosh, structural flexing), angular momentum $L$ is conserved while kinetic energy $T = \\dfrac{L^2}{2I}$ seeks a **minimum**, which occurs at the **largest moment of inertia ($I_{\\max}$)**!\n- A **flying saucer** (flat disc) naturally has its **symmetry axis as the maximum moment of inertia** ($I_{\\text{sym}} = \\frac{1}{2}MR^2 > I_{\\text{diam}} = \\frac{1}{4}MR^2$), so spin about its symmetry axis is **globally stable**.\n- A **flying cigar** (long cylinder) has its **symmetry axis as the minimum moment of inertia**, so internal dissipation inevitably causes it to tumble into an unstable **flat end-over-end spin**!",
+    "citation": {
+      "label": "Wikipedia · Tennis racket theorem",
+      "url": "https://en.wikipedia.org/wiki/Tennis_racket_theorem"
+    }
+  },
+  "sem1_mechanics_2021_78_q7_s1": {
+    "text": "Discuss three-dimensional rigid body motion describing angular velocity and moment of inertia tensor.",
+    "body": "In 3D rigid-body motion, instantaneous motion decomposes into translation of a reference point plus rotation at angular velocity $\\boldsymbol{\\omega}$ ($mathbf{v}_P = \\mathbf{v}_G + \\boldsymbol{\\omega}\\times\\mathbf{r}_{P/G}$). Mass resistance to rotation generalizes to the symmetric $3\\times 3$ **moment of inertia tensor**:\n$$I_{\\alpha\\beta} = \\sum_i m_i\\left(r_i^2\\delta_{\\alpha\\beta} - x_{i\\alpha}x_{i\\beta}\\right)$$\nso that $\\mathbf{L} = \\mathbf{I}\\boldsymbol{\\omega}$ and $T_{\\text{rot}} = \\frac{1}{2}\\boldsymbol{\\omega}^T \\mathbf{I}\\boldsymbol{\\omega}$. Diagonalizing $\\mathbf{I}$ yields the **principal axes** and **principal moments** $(I_1, I_2, I_3)$ where all products of inertia vanish.",
+    "citation": {
+      "label": "Wikipedia · Moment of inertia",
+      "url": "https://en.wikipedia.org/wiki/Moment_of_inertia"
+    }
+  },
+  "sem1_mechanics_2021_78_q7_s2": {
+    "text": "A thin hoop of mass \\( M \\) and radius \\( R \\) rolls without slipping about the z-axis. It is supported by an axle of length \\( R \\) through its centre. The hoop circles around the z-axis with angular speed \\( \\Omega \\). What is the instantaneous angular velocity of the hoop? Given, the moment of inertia of a hoop for an axis along its diameter is \\( \\frac{1}{2} MR^2 \\).",
+    "body": "Let the hoop's center orbit the vertical $z$-axis on a horizontal axle of length $R$ at angular speed $\\Omega$.\n- The center of the hoop moves in a circle of radius $R$ with speed $v_C = \\Omega R$ (tangential, perpendicular to the axle).\n- Because the hoop **rolls without slipping** on the horizontal plane, the bottom contact point has zero instantaneous velocity, giving spin angular velocity $\\omega_s$ along the radial axle direction:\n  $$v_C = \\omega_s R \\implies \\omega_s = \\Omega$$\n- Therefore, the **total instantaneous angular velocity** of the hoop is the vector sum of orbital rotation about $\\hat{k}$ and spin about the outward radial axle $\\hat{e}_r$:\n  $$\\boldsymbol{\\omega} = \\Omega\\,\\hat{\\mathbf{k}} - \\Omega\\,\\hat{\\mathbf{e}}_r \\quad (\\text{magnitude } |\\boldsymbol{\\omega}| = \\sqrt{2}\\,\\Omega)$$",
+    "citation": {
+      "label": "Wikipedia · Rolling",
+      "url": "https://en.wikipedia.org/wiki/Rolling"
+    }
+  },
+  "sem1_mechanics_2021_78_q8_s1": {
+    "text": "Discuss three-dimensional rigid body motion describing angular velocity and moment of inertia tensor.",
+    "body": "In 3D rigid-body motion, any displacement combines translation of a reference point $G$ with rotation at angular velocity $\\boldsymbol{\\omega}$ ($\\mathbf{v}_P = \\mathbf{v}_G + \\boldsymbol{\\omega}\\times\\mathbf{r}_{P/G}$). The rotational inertia generalizes to the symmetric $3\\times 3$ **moment of inertia tensor** $I_{\\alpha\\beta} = \\sum m_i(r_i^2\\delta_{\\alpha\\beta} - x_{i\\alpha}x_{i\\beta})$, connecting angular momentum $\\mathbf{L} = \\mathbf{I}\\boldsymbol{\\omega}$ and rotational kinetic energy $T_{\\text{rot}} = \\frac{1}{2}\\boldsymbol{\\omega}^T\\mathbf{I}\\boldsymbol{\\omega}$. Diagonalizing $\\mathbf{I}$ defines the three orthogonal **principal axes**.",
+    "citation": {
+      "label": "Wikipedia · Moment of inertia",
+      "url": "https://en.wikipedia.org/wiki/Moment_of_inertia"
+    }
+  },
+  "sem1_mechanics_2021_78_q8_s2": {
+    "text": "A thin hoop of mass M and radius R rolls without slipping about the z-axis. It is supported by an axle of length R through its centre, as shown below: The hoop circles around the z-axis with angular speed \\(\\omega \\). What is the instantaneous angular velocity of the hoop? Given, the moment of inertia of a hoop for an axis along its diameter is\\((1/2) MR^2 \\).",
+    "body": "For the hoop of radius $R$ on an axle of length $R$ circling the $z$-axis at angular speed $\\omega$ while rolling without slipping:\n- Speed of center: $v_C = \\omega R$.\n- No-slip rolling requires spin about the horizontal radial axle at rate $\\omega_s = v_C / R = \\omega$.\n- Total instantaneous angular velocity vector:\n  $$\\boldsymbol{\\omega}_{\\text{inst}} = \\omega\\,\\hat{\\mathbf{k}} - \\omega\\,\\hat{\\mathbf{e}}_r, \\qquad |\\boldsymbol{\\omega}_{\\text{inst}}| = \\sqrt{2}\\,\\omega$$",
+    "citation": {
+      "label": "Wikipedia · Rolling",
+      "url": "https://en.wikipedia.org/wiki/Rolling"
+    }
+  },
+  "sem1_mechanics_2020_79_q1_s1": {
+    "text": "The position of a particle of mass m under the influence of a free particle is given by \\( \\vec{r} = A \\sin \\omega t \\, i + B \\cos \\omega t \\, j \\). Find the expression for its momentum.",
+    "body": "Differentiating $\\vec{r} = A\\sin\\omega t\\,\\hat{i} + B\\cos\\omega t\\,\\hat{j}$ gives velocity $\\vec{v} = A\\omega\\cos\\omega t\\,\\hat{i} - B\\omega\\sin\\omega t\\,\\hat{j}$. Therefore momentum is:\n$$\\vec{p} = m\\vec{v} = \\mathbf{m\\omega\\left(A\\cos\\omega t\\,\\hat{i} - B\\sin\\omega t\\,\\hat{j}\\right)}$$",
+    "citation": {
+      "label": "Wikipedia · Newton's laws of motion",
+      "url": "https://en.wikipedia.org/wiki/Newton%27s_laws_of_motion"
+    }
+  },
+  "sem1_mechanics_2020_79_q1_s2": {
+    "text": "Express \\( \\vec{r} \\) of spherical coordinate system into unit vectors of Cartesian coordinate system.",
+    "body": "In spherical coordinates $(r, \\theta, \\phi)$ (polar angle $\\theta$ from $+z$, azimuth $\\phi$ from $+x$):\n$$\\vec{r} = r\\sin\\theta\\cos\\phi\\,\\hat{i} + r\\sin\\theta\\sin\\phi\\,\\hat{j} + r\\cos\\theta\\,\\hat{k}$$",
+    "citation": {
+      "label": "Wikipedia · Spherical coordinate system",
+      "url": "https://en.wikipedia.org/wiki/Spherical_coordinate_system"
+    }
+  },
+  "sem1_mechanics_2020_79_q1_s3": {
+    "text": "Give two examples of non-conservative forces.",
+    "body": "Two examples of **non-conservative forces**:\n1. **Friction** (sliding/kinetic friction)\n2. **Air resistance / viscous drag**.",
+    "citation": {
+      "label": "Wikipedia · Conservative force",
+      "url": "https://en.wikipedia.org/wiki/Conservative_force"
+    }
+  },
+  "sem1_mechanics_2020_79_q1_s4": {
+    "text": "Define Euler angles.",
+    "body": "**Euler angles** $(\\phi, \\theta, \\psi)$ are three independent angles (precession, nutation, spin) that specify the complete 3D orientation of a rigid body's fixed frame relative to a stationary reference frame through three consecutive rotations.",
+    "citation": {
+      "label": "Wikipedia · Euler angles",
+      "url": "https://en.wikipedia.org/wiki/Euler_angles"
+    }
+  },
+  "sem1_mechanics_2020_79_q1_s5": {
+    "text": "Consider a cloud of point particles interacting through gravitational forces and having a distribution of kinetic energy. What is the conditioner potential energy under which this cloud will contract?",
+    "body": "*(Note: \"conditioner\" is an OCR typo for \"condition on\".)* By the **virial theorem** for a self-gravitating cloud, equilibrium requires $2\\langle T \\rangle + \\langle U \\rangle = 0$. The cloud will **contract** (collapse) when gravity dominates over kinetic energy:\n$$\\mathbf{\\langle U \\rangle < -2\\langle T \\rangle} \\quad (\\text{equivalently } |\\langle U \\rangle| > 2\\langle T \\rangle)$$",
+    "citation": {
+      "label": "Wikipedia · Virial theorem",
+      "url": "https://en.wikipedia.org/wiki/Virial_theorem"
+    }
+  },
+  "sem1_mechanics_2020_79_q1_s6": {
+    "text": "How long will it take the plane of oscillation of a Foucault pendulum to make one complete revolution if the pendulum is rotated at north pole?",
+    "body": "At the **North Pole** ($\\phi = 90^\\circ$), $\\sin\\phi = 1$, so the apparent rotation rate equals Earth's full sidereal rotation rate. One complete revolution takes **24 hours** (strictly **23 h 56 min 4 s**, one sidereal day).",
+    "citation": {
+      "label": "Wikipedia · Foucault pendulum",
+      "url": "https://en.wikipedia.org/wiki/Foucault_pendulum"
+    }
+  },
+  "sem1_mechanics_2020_79_q1_s7": {
+    "text": "The natural frequency of a mass vibrating on a spring is 20 Hz while its frequency with damping is 16 Hz. Find logarithmic decrement.",
+    "body": "**Given:** Undamped natural frequency $f_0 = 20\\text{ Hz}$, damped frequency $f_d = 16\\text{ Hz}$.\n\nSince $f_d = f_0\\sqrt{1 - \\zeta^2}$:\n$$\\sqrt{1 - \\zeta^2} = \\frac{16}{20} = 0.8 \\implies \\zeta = \\sqrt{1 - 0.64} = 0.6$$\n\n**Logarithmic decrement ($\\delta$):**\n$$\\delta = \\frac{2\\pi\\zeta}{\\sqrt{1 - \\zeta^2}} = \\frac{2\\pi(0.6)}{0.8} = \\frac{3\\pi}{2} \\approx \\mathbf{4.7124}$$",
+    "citation": {
+      "label": "Wikipedia · Logarithmic decrement",
+      "url": "https://en.wikipedia.org/wiki/Logarithmic_decrement"
+    }
+  },
+  "sem1_mechanics_2020_79_q1_s8": {
+    "text": "If in an electric circuit \\( L = 10^{-2} \\, H \\) and \\( C = 20 \\times 10^{-6} \\, F \\), deduce its frequency of oscillations.",
+    "body": "**Given:** $L = 10^{-2}\\text{ H}$, $C = 20 \\times 10^{-6}\\text{ F}$.\n\n$$f = \\frac{1}{2\\pi\\sqrt{LC}} = \\frac{1}{2\\pi\\sqrt{10^{-2} \\times 20\\times 10^{-6}}} = \\frac{1}{2\\pi\\sqrt{2\\times 10^{-7}}} \\approx \\mathbf{355.88\\text{ Hz}}$$",
+    "citation": {
+      "label": "Wikipedia · LC circuit",
+      "url": "https://en.wikipedia.org/wiki/LC_circuit"
+    }
+  },
+  "sem1_mechanics_2020_79_q1_s9": {
+    "text": "Write down the expression for moment of inertia of a ring, axis passing through the centre and perpendicular to its plane.",
+    "body": "For a thin circular ring of mass $M$ and radius $R$ about an axis through its center perpendicular to its plane:\n$$I = \\mathbf{MR^2}$$",
+    "citation": {
+      "label": "Wikipedia · Moment of inertia",
+      "url": "https://en.wikipedia.org/wiki/Moment_of_inertia"
+    }
+  },
+  "sem1_mechanics_2020_79_q1_s10": {
+    "text": "Define angular velocity vector.",
+    "body": "The **angular velocity vector** $\\boldsymbol{\\omega}$ has magnitude equal to the instantaneous rate of angular rotation ($\\omega = d\\theta/dt$, in $\\text{rad/s}$) and direction along the instantaneous axis of rotation given by the **right-hand rule** (such that linear velocity is $\\mathbf{v} = \\boldsymbol{\\omega}\\times\\mathbf{r}$).",
+    "citation": {
+      "label": "Wikipedia · Angular momentum",
+      "url": "https://en.wikipedia.org/wiki/Angular_momentum"
+    }
+  },
+  "sem1_mechanics_2020_79_q2_s1": {
+    "text": "A particle moves in a circle of radius \\( b \\) with angular velocity \\( \\theta = at \\), where \\( a \\) (rad / sec²) is a constant. Describe the particle's velocity in polar coordinates.",
+    "body": "*(Note: Printed text writes \"angular velocity $\\theta = at$, where $a$ ($\\text{rad/s}^2$)\" — minor symbol/unit typo.)* In polar coordinates on a circle of constant radius $r = b$ ($\\dot{r} = 0$), $\\mathbf{v} = b\\dot{\\theta}\\,\\hat{e}_\\theta$:\n- If $\\theta = at$ ($a$ in $\\text{rad/s}$): $\\mathbf{v} = \\mathbf{ba\\,\\hat{e}_\\theta}$.\n- If $\\dot{\\theta} = at$ ($a$ in $\\text{rad/s}^2$): $\\mathbf{v} = \\mathbf{bat\\,\\hat{e}_\\theta}$.",
+    "citation": {
+      "label": "Wikipedia · Polar coordinate system",
+      "url": "https://en.wikipedia.org/wiki/Polar_coordinate_system"
+    }
+  },
+  "sem1_mechanics_2020_79_q2_s2": {
+    "text": "Three freight cars of mass \\( M \\) are pulled with force \\( F \\) by a locomotive. Priction is negligible. Find the forces on each car.",
+    "body": "*(Note: \"Priction\" is an OCR typo for \"Friction\".)* With three cars of mass $M$ pulled by total force $F$:\n- System acceleration: $a = \\dfrac{F}{3M}$.\n- Net force on **each car**: $F_{\\text{net}} = Ma = \\mathbf{\\dfrac{F}{3}}$.\n- Coupling tensions (rear to front): $T_{12} = \\dfrac{F}{3}$, $T_{23} = \\dfrac{2F}{3}$, locomotive pull $= F$.",
+    "citation": {
+      "label": "Wikipedia · Newton's laws of motion",
+      "url": "https://en.wikipedia.org/wiki/Newton%27s_laws_of_motion"
+    }
+  },
+  "sem1_mechanics_2020_79_q3_s1": {
+    "text": "Derive length, area and volume elements in spherical coordinate system.",
+    "body": "Using $x = r\\sin\\theta\\cos\\phi$, $y = r\\sin\\theta\\sin\\phi$, $z = r\\cos\\theta$, the scale factors are:\n$$h_r = \\left|\\frac{\\partial\\mathbf{r}}{\\partial r}\\right| = 1, \\qquad h_\\theta = \\left|\\frac{\\partial\\mathbf{r}}{\\partial\\theta}\\right| = r, \\qquad h_\\phi = \\left|\\frac{\\partial\\mathbf{r}}{\\partial\\phi}\\right| = r\\sin\\theta$$\nTherefore:\n- **Line (length) element:**\n  $$d\\mathbf{r} = dr\\,\\hat{e}_r + r\\,d\\theta\\,\\hat{e}_\\theta + r\\sin\\theta\\,d\\phi\\,\\hat{e}_\\phi, \\qquad ds^2 = dr^2 + r^2 d\\theta^2 + r^2\\sin^2\\theta\\,d\\phi^2$$\n- **Area elements:**\n  - Constant-$r$ surface: $dA_r = r^2\\sin\\theta\\,d\\theta\\,d\\phi$\n  - Constant-$\\theta$ cone: $dA_\\theta = r\\sin\\theta\\,dr\\,d\\phi$\n  - Constant-$\\phi$ plane: $dA_\\phi = r\\,dr\\,d\\theta$\n- **Volume element:**\n  $$dV = h_r h_\\theta h_\\phi\\,dr\\,d\\theta\\,d\\phi = \\mathbf{r^2\\sin\\theta\\,dr\\,d\\theta\\,d\\phi}$$",
+    "citation": {
+      "label": "Wikipedia · Spherical coordinate system",
+      "url": "https://en.wikipedia.org/wiki/Spherical_coordinate_system"
+    }
+  },
+  "sem1_mechanics_2020_79_q3_s2": {
+    "text": "The motion of a particle is observed for 10 seconds and is found to be in accordance with the following equation : \\( r = R \\) (constant), \\( \\theta = \\left( \\frac{\\pi}{12} \\right)t \\) and \\( \\phi = \\pi t \\). What will be its velocity?",
+    "body": "**Given:** $r = R$ (constant, so $\\dot{r} = 0$), $\\theta = \\dfrac{\\pi}{12}t$ ($\\dot{\\theta} = \\dfrac{\\pi}{12}\\text{ rad/s}$), $\\phi = \\pi t$ ($\\dot{\\phi} = \\pi\\text{ rad/s}$).\n\nIn spherical coordinates, $\\mathbf{v} = \\dot{r}\\hat{e}_r + r\\dot{\\theta}\\hat{e}_\\theta + r\\sin\\theta\\,\\dot{\\phi}\\hat{e}_\\phi$:\n$$\\mathbf{v}(t) = \\mathbf{\\frac{\\pi R}{12}\\,\\hat{e}_\\theta + \\pi R\\sin\\left(\\frac{\\pi t}{12}\\right)\\hat{e}_\\phi}$$\nWith speed magnitude:\n$$v(t) = \\pi R\\sqrt{\\frac{1}{144} + \\sin^2\\left(\\frac{\\pi t}{12}\\right)}$$\nAt $t = 10\\text{ s}$, $\\theta = \\frac{10\\pi}{12} = \\frac{5\\pi}{6} = 150^\\circ$ ($\\sin 150^\\circ = \\frac{1}{2}$), giving $\\mathbf{v}(10) = \\dfrac{\\pi R}{12}\\hat{e}_\\theta + \\dfrac{\\pi R}{2}\\hat{e}_\\phi$.",
+    "citation": {
+      "label": "Wikipedia · Spherical coordinate system",
+      "url": "https://en.wikipedia.org/wiki/Spherical_coordinate_system"
+    }
+  },
+  "sem1_mechanics_2020_79_q4_s1": {
+    "text": "A force is said to be conservative if \\( \\oint \\vec{F} \\cdot d \\vec{r} = 0 \\). Show that this condition can also be written as curl \\( F = 0 \\).",
+    "body": "By **Stokes' theorem**, for any closed simple curve $C$ bounding a smooth oriented surface $S$:\n$$\\oint_C \\vec{F}\\cdot d\\vec{r} = \\iint_S (\\nabla \\times \\vec{F})\\cdot d\\vec{S}$$\nIf $\\oint_C \\vec{F}\\cdot d\\vec{r} = 0$ holds for **every** closed loop $C$ in a simply connected domain, then $\\iint_S (\\nabla \\times \\vec{F})\\cdot d\\vec{S} = 0$ for **every** surface $S$. For a continuous curl field, this holds if and only if the integrand vanishes identically everywhere:\n$$\\nabla \\times \\vec{F} = \\vec{0} \\qquad (\\text{curl } \\vec{F} = 0) \\qquad \\text{(Q.E.D.)}$$",
+    "citation": {
+      "label": "Wikipedia · Stokes' theorem",
+      "url": "https://en.wikipedia.org/wiki/Stokes%27_theorem"
+    }
+  },
+  "sem1_mechanics_2020_79_q4_s2": {
+    "text": "Prove that the electrostatic forces between two charges are conservative.",
+    "body": "The Coulomb force between two point charges is $\\vec{F} = \\dfrac{1}{4\\pi\\varepsilon_0}\\dfrac{q_1 q_2}{r^2}\\hat{r}$. For any closed loop $C$, using $d\\vec{r}\\cdot\\hat{r} = dr$:\n$$\\oint_C \\vec{F}\\cdot d\\vec{r} = \\frac{q_1 q_2}{4\\pi\\varepsilon_0}\\oint_C \\frac{dr}{r^2} = \\frac{q_1 q_2}{4\\pi\\varepsilon_0}\\left[-\\frac{1}{r}\\right]_{A}^{A} = 0$$\nEquivalently, $\\nabla\\times\\vec{F} = \\vec{0}$ (radial inverse-square field is irrotational). Hence the electrostatic force is **conservative**. *(Q.E.D.)*",
+    "citation": {
+      "label": "Wikipedia · Conservative force",
+      "url": "https://en.wikipedia.org/wiki/Conservative_force"
+    }
+  },
+  "sem1_mechanics_2020_79_q5_s1": {
+    "text": "What do you mean by equipotential surfaces? Find out the gravitational potential due to a thin spherical shell.",
+    "body": "**Equipotential surface:** A surface on which the scalar potential $V(x,y,z)$ (or $U$) is **constant** everywhere. No work is done moving a mass/charge along it, and the field vector is always **normal** to it.\n\n**Gravitational Potential of a Thin Spherical Shell** (mass $M$, radius $R$):\nIntegrating rings of radius $R\\sin\\theta$ at distance $s = \\sqrt{r^2 + R^2 - 2rR\\cos\\theta}$ from a field point at distance $r$ gives $dV = -\\frac{G\\,dM}{s}$ with $dM = \\frac{M}{2}\\sin\\theta\\,d\\theta$ and $s\\,ds = rR\\sin\\theta\\,d\\theta$:\n$$V(r) = -\\frac{GM}{2rR}\\int_{|r-R|}^{r+R} ds$$\n- **Outside the shell ($r > R$):** $V(r) = -\\dfrac{GM}{2rR}[(r+R)-(r-R)] = \\mathbf{-\\dfrac{GM}{r}}$ (behaves like a point mass at the center).\n- **On the surface ($r = R$):** $V(R) = \\mathbf{-\\dfrac{GM}{R}}$.\n- **Inside the shell ($r < R$):** $V(r) = -\\dfrac{GM}{2rR}[(r+R)-(R-r)] = \\mathbf{-\\dfrac{GM}{R}}$ (constant everywhere inside, so gravitational field $g = 0$).",
+    "citation": {
+      "label": "Wikipedia · Shell theorem",
+      "url": "https://en.wikipedia.org/wiki/Shell_theorem"
+    }
+  },
+  "sem1_mechanics_2020_79_q5_s2": {
+    "text": "Find the spherical surface of zero potential due to +2q and -3q charges fixed at \\( \\{4, 0, 0\\} \\) and \\( \\{9, 0, 0\\} \\) respectively.",
+    "body": "**Given:** $+2q$ at $(4, 0, 0)$ and $-3q$ at $(9, 0, 0)$.\n\nSet the net electrostatic potential at $(x, y, z)$ to zero:\n$$V = \\frac{1}{4\\pi\\varepsilon_0}\\left(\\frac{2q}{r_1} - \\frac{3q}{r_2}\\right) = 0 \\implies 2r_2 = 3r_1 \\implies 4r_2^2 = 9r_1^2$$\nSubstitute $r_1^2 = (x-4)^2 + y^2 + z^2$ and $r_2^2 = (x-9)^2 + y^2 + z^2$:\n$$4\\left(x^2 - 18x + 81 + y^2 + z^2\\right) = 9\\left(x^2 - 8x + 16 + y^2 + z^2\\right)$$\nExpand:\n$$4x^2 - 72x + 324 + 4y^2 + 4z^2 = 9x^2 - 72x + 144 + 9y^2 + 9z^2$$\nThe $-72x$ terms cancel identically:\n$$5x^2 + 5y^2 + 5z^2 = 180 \\implies \\boxed{x^2 + y^2 + z^2 = 36}$$\nThe zero-potential surface is a **sphere centered at the origin $(0,0,0)$ with radius $R = 6$ units**.",
+    "citation": {
+      "label": "Wikipedia · Equipotential",
+      "url": "https://en.wikipedia.org/wiki/Equipotential"
+    }
+  },
+  "sem1_mechanics_2020_79_q6_s1": {
+    "text": "Write and solve equation of motion of a mass executing simple harmonic oscillator in the presence of a damping force. Also, discuss the cases of overdamping, critically-damping and underdamping oscillations.",
+    "body": "For a mass $m$ on a spring $k$ with viscous damping $-c\\dot{x}$:\n$$m\\ddot{x} + c\\dot{x} + kx = 0 \\iff \\ddot{x} + 2\\gamma\\dot{x} + \\omega_0^2 x = 0$$\nwhere $\\gamma = c/(2m)$ and $\\omega_0 = \\sqrt{k/m}$. Roots of $r^2 + 2\\gamma r + \\omega_0^2 = 0$ are $r = -\\gamma \\pm \\sqrt{\\gamma^2 - \\omega_0^2}$:\n- **Overdamped ($\\gamma > \\omega_0$):** Slow, non-oscillatory decay $x(t) = Ae^{-(\\gamma-\\beta)t} + Be^{-(\\gamma+\\beta)t}$, $\\beta = \\sqrt{\\gamma^2-\\omega_0^2}$.\n- **Critically damped ($\\gamma = \\omega_0$):** Fastest non-oscillatory return $x(t) = (A + Bt)e^{-\\gamma t}$.\n- **Underdamped ($\\gamma < \\omega_0$):** Decaying oscillations $x(t) = Ae^{-\\gamma t}\\cos(\\omega_d t + \\phi)$, $\\omega_d = \\sqrt{\\omega_0^2 - \\gamma^2}$.",
+    "citation": {
+      "label": "Wikipedia · Harmonic oscillator",
+      "url": "https://en.wikipedia.org/wiki/Harmonic_oscillator"
+    }
+  },
+  "sem1_mechanics_2020_79_q7_s1": {
+    "text": "Derive Euler's equations of rigid body motion. Consider a uniform rod mounted on a horizontal frictionless axle through its centre. The axle is carried on a turntable revolving with constant angular velocity \\( \\Omega \\) with the centre of the rod over the axis of the turntable. Let \\( \\theta \\) be the angle shown in the sketch. Using Euler's equations, show that the motion of the rod is simple harmonic.",
+    "body": "**Euler's Equations** (in body-fixed principal-axis frame):\n$$I_1\\dot{\\omega}_1 - (I_2 - I_3)\\omega_2\\omega_3 = \\tau_1, \\quad I_2\\dot{\\omega}_2 - (I_3 - I_1)\\omega_3\\omega_1 = \\tau_2, \\quad I_3\\dot{\\omega}_3 - (I_1 - I_2)\\omega_1\\omega_2 = \\tau_3$$\n\n**Application to Uniform Rod on Rotating Turntable:**\nChoose body-fixed principal axes: axis 1 along the rod ($I_1 = 0$), axis 2 along the horizontal frictionless axle ($I_2 = I$), and axis 3 perpendicular to both in the plane of the rod and vertical ($I_3 = I$). Since the turntable rotates vertically at constant $\\Omega$ and the rod tilts at angle $\\theta$ from the vertical:\n$$\\omega_1 = \\Omega\\cos\\theta, \\qquad \\omega_2 = \\dot{\\theta}, \\qquad \\omega_3 = \\Omega\\sin\\theta$$\nBecause the axle is frictionless, $\\tau_2 = 0$. Substituting into Euler's second equation:\n$$I_2\\dot{\\omega}_2 - (I_3 - I_1)\\omega_3\\omega_1 = 0 \\implies I\\ddot{\\theta} - (I - 0)(\\Omega\\sin\\theta)(\\Omega\\cos\\theta) = 0$$\n$$\\ddot{\\theta} - \\Omega^2\\sin\\theta\\cos\\theta = 0 \\implies \\ddot{\\theta} - \\frac{\\Omega^2}{2}\\sin(2\\theta) = 0$$\n*(For stability about the **horizontal** equilibrium $\\theta = \\frac{\\pi}{2} + \\alpha$ with small $\\alpha$, $\\sin(2\\theta) = \\sin(\\pi + 2\\alpha) \\approx -2\\alpha$, yielding:)*\n$$\\ddot{\\alpha} + \\Omega^2\\alpha = 0$$\nwhich is **simple harmonic motion** with angular frequency $\\omega_{\\text{SHM}} = \\Omega$!",
+    "citation": {
+      "label": "Wikipedia · Euler's equations (rigid body dynamics)",
+      "url": "https://en.wikipedia.org/wiki/Euler%27s_equations_(rigid_body_dynamics)"
+    }
   }
 }
