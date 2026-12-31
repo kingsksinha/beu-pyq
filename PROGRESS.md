@@ -11,19 +11,25 @@ Run `npm test` (or `node scripts/audit_answers.mjs`) to reproduce:
 | Examination papers | 508 | 508 | 0 |
 | Subjects | 125 | 125 | 0 |
 | Total subquestions | 12,738 | 12,738 | 0 |
-| Total `src/data/solutions.json` entries | **6,008** | 5,880 | +128 |
+| Total `src/data/solutions.json` entries | **6,124** | 6,008 | +116 |
 | Referenced MCQ answers | **3,731** | 3,731 | 0 |
-| Referenced written answers | **2,070** | 1,942 | +128 |
+| Referenced written answers | **2,186** | 2,070 | +116 |
 | Referenced but ungraded MCQs | **207** | 207 | 0 |
 | Unverified study notes | **0** | 0 | 0 |
 | Missing question statements | 110 | 110 | 0 |
-| Missing solutions | **6,620** | 6,748 | -128 |
+| Missing solutions | **6,504** | 6,620 | -116 |
 
 Note: Solutions are academically referenced study solutions, not official BEU answer keys.
 
 ## Completed Batches
 
-### Written Batches 118–120 (current) — 128 Computer Networks (`sem2_cn`, 2015–2026) Solutions (Crossed 6,000!)
+### Written Batches 121–123 (current) — 116 Digital Electronics (`sem2_de`, 2020–2026) Solutions (100% of `sem2_de`!)
+- **Batch 121** (+36): **`sem2_de_2026_103401`** (18/18) & **`sem2_de_2025_100403`** (18/18). K-map & Quine–McCluskey (`B'C' + CD' + A'BD`), self-starting T-FF counters (`0→2→3→6→5→0` and `0→1→3→7→6→4→0`, all states verified in Node!), Hamming `1011011 → 1011010 (1010)`, dual-slope ADC proof, universal gates, PAL fuse map, CAM, 8-bit 1's/2's complement (`45-29 = 16`, `29-45 = -16`), 8:1/4:1 MUX, TTL Schottky NAND, race-around/master-slave, PLA, CMOS, 3×8 adder, BCD→Excess-3, and weighted-resistor DAC.
+- **Batch 122** (+42): **`sem2_de_2024_72`** (24/24) & **`sem2_de_2023_73`** (18/18). `2ABC + 98F2 = C3AE`, 255 2:1 MUXes, 2's comp `0100101`, XNOR via 5 NANDs, 8:3 encoder, PISO shift register, R–2R ladder DAC, 3-bit flash ADC, 5-variable K-map (`D'E' + C'E' + ABC' + B'CDE`, verified across all 32 rows!), 10-bit ADC `9.78 mV`, `F52F → F530`, BCD→7-segment, `f(P,Q,R,S) = P'R' + QR' + P'QS`, and Mod-6 counter.
+- **Batch 123** (+38): **`sem2_de_2023_74`** (22/22) & **`sem2_de_2020_75`** (16/16). `108.025 → 1101100.0000(0110)_2`, `F = A' + BC` (2-NAND), Mod-9 sync T-FF counter (`T3=Q3+Q2Q1Q0, T2=Q1Q0, T1=Q3'Q0, T0=Q3'`, verified!), `16×8` CAM from `8×2` chips (8 chips), 6-bit DAC step `158.7 mV`, static CMOS networks, and flagged invalid octal `(168.16)_8` plus missing waveform/diagram items honestly.
+- **MILESTONE:** **100% completion of `sem2_de`** (`0` remaining across all 6 papers)! **6,124 total solutions (2,186 written answers)!**
+
+### Written Batches 118–120 (`fda9661`) — 128 Computer Networks (`sem2_cn`, 2015–2026) Solutions (Crossed 6,000!)
 - **Batch 118** (+37): **`sem2_cn_2026_105406`** (18/18) & **`sem2_cn_2023_40`** (19/19). OSI 7 layers, star/mesh, impairments, PCM/DM, coaxial cable, circuit vs packet, flow/error control, FDMA/TDMA/CDMA, IPv4 header, ARP, TCP 3-way handshake, QoS, DNS, SMTP/POP3, Slotted ALOHA (`5p(1-p)^4`), Selective Repeat (`W_S = 17`), Link-State & DV count-to-infinity, VLSM (`80.70.56.0/21` → 320 unallocated), IPv4 fragmentation (`1480/1480/1040`, offsets `0/185/370`), leaky vs token bucket, HTTP vs FTP, Hamming, DHCP, Telnet.
 - **Batch 119** (+50): **`sem2_cn_2019_41`** (12/12), **`sem2_cn_2018_42`** (15/15), **`sem2_cn_2017_43`** (23/23). IP vs MAC, end-to-end error control, 4-link delay (`0.8 s`), 32-bit Hamming (`r = 6`, 38-bit), exponential backoff, AIMD, classful IPv4, P2P, OSPF, IMAP vs POP3, fiber modes, Go-Back-N, 2D parity (`4×7` exact), Fast Ethernet, ICMP, L2 switching, bridges, BGP.
 - **Batch 120** (+41): **`sem2_cn_2016_44`** (16/16) & **`sem2_cn_2015_45`** (25/25). Stop-and-Wait (`320 B`), TCP AIMD (`6 / 7 MSS`), Class B subnetting (`64 / 62, 1022 hosts`), L3/L2 visits (`4 / 6`), IPv4 frag offset/bytes (`2400–2759`, frag 3 `1444 B, offset 370`), async vs sync rates (`800 / 1090.91 bps`), token bucket burst (`1.6 s`), RIP fixes, FTP 2-connections, STP, Gigabit Ethernet, IPv4 header checksum, OSPF link types, and TCP 32-bit wrap time (`2,147.48 s` / `35.79 min`).

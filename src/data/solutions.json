@@ -75376,5 +75376,933 @@
       "label": "Wikipedia · Transmission Control Protocol",
       "url": "https://en.wikipedia.org/wiki/Transmission_Control_Protocol"
     }
+  },
+  "sem2_de_2026_103401_q2_s1": {
+    "text": "Minimise F(A, B, C, D) = Σm(0,1,2,5,6,7,8,9,10,14) using a K-map. Give the minimal SOP and draw the NAND-only implementation.",
+    "body": "**Given:** $F(A,B,C,D) = \\Sigma m(0,1,2,5,6,7,8,9,10,14)$.\n\n**K-Map Prime-Implicant Grouping:**\n- Quad **(0, 1, 8, 9)** $\\implies B'C'$\n- Quad **(2, 6, 10, 14)** $\\implies CD'$\n- Pair **(5, 7)** $\\implies A'BD$\n\n*(Verified across all 16 truth-table rows.)*\n**Minimal SOP:**\n$$F(A,B,C,D) = \\mathbf{B'C' + CD' + A'BD}$$\n\n**NAND-Only Implementation** (apply double complement + De Morgan):\n$$F = \\overline{\\overline{B'C'} \\cdot \\overline{CD'} \\cdot \\overline{A'BD}}$$\n1. Invert $A, B, C, D$ using tied-input 2-input NAND gates.\n2. First level: three NAND gates generating $\\overline{B'C'}$, $\\overline{CD'}$, and $\\overline{A'BD}$.\n3. Second level: one 3-input NAND gate combining those three outputs to yield $F$.",
+    "citation": {
+      "label": "Wikipedia · Karnaugh map",
+      "url": "https://en.wikipedia.org/wiki/Karnaugh_map"
+    }
+  },
+  "sem2_de_2026_103401_q2_s2": {
+    "text": "Design a synchronous 3-bit counter with sequence 0 → 2 → 3 → 6 → 5 → 0 using T flip-flops. Handle the unused states so that the counter is self-starting.",
+    "body": "**Target Sequence:** $0 \\to 2 \\to 3 \\to 6 \\to 5 \\to 0$ (unused states **1, 4, 7** mapped **→ 0** so the counter is strictly **self-starting**).\n\n**T Flip-Flop Excitation Table ($T = Q \\oplus Q^+$):**\n| Present $Q_2 Q_1 Q_0$ | Next $Q_2^+ Q_1^+ Q_0^+$ | $T_2 T_1 T_0$ |\n|---|---|---|\n| 000 | 010 | 010 |\n| 001 (unused) | 000 | 001 |\n| 010 | 011 | 001 |\n| 011 | 110 | 101 |\n| 100 (unused) | 000 | 100 |\n| 101 | 000 | 101 |\n| 110 | 101 | 011 |\n| 111 (unused) | 000 | 111 |\n\n**Minimized T-Input Equations** *(verified for all 8 states)*:\n$$T_2 = Q_2 Q_1' + Q_1 Q_0, \\qquad T_1 = Q_2' Q_1' Q_0' + Q_2 Q_1, \\qquad T_0 = Q_1 + Q_0$$\nConnect a common clock pulse to all three T flip-flops and feed $T_2, T_1, T_0$ from the combinational gates above.",
+    "citation": {
+      "label": "Wikipedia · Counter (digital)",
+      "url": "https://en.wikipedia.org/wiki/Counter_(digital)"
+    }
+  },
+  "sem2_de_2026_103401_q3_s1": {
+    "text": "Use the Quine-Mc Cluskey method to minimise F(A, B, C, D) = Σm(0,1,2,5,6,7,8,9,10,14).",
+    "body": "**Quine–McCluskey Tabulation for $F(A,B,C,D) = \\Sigma m(0,1,2,5,6,7,8,9,10,14)$:**\n\n- **Group 0 (0 ones):** m0 (0000)\n- **Group 1 (1 one):** m1 (0001), m2 (0010), m8 (1000)\n- **Group 2 (2 ones):** m5 (0101), m6 (0110), m9 (1001), m10 (1010)\n- **Group 3 (3 ones):** m7 (0111), m14 (1110)\n\n**Combining pairs → quads yields essential prime implicants:**\n- **-00-** (0,1,8,9) = **$B'C'$** *(essential for m0, m8, m9)*\n- **--10** (2,6,10,14) = **$CD'$** *(essential for m2, m10, m14)*\n- **01-1** (5,7) = **$A'BD$** *(essential for m5, m7)*\n*(Remaining prime implicants **00-1** ($A'B'D$), **0-01** ($A'C'D$), **011-** ($A'BC$) are all already covered.)*\n\n**Minimal SOP:**\n$$F = \\mathbf{B'C' + CD' + A'BD}$$",
+    "citation": {
+      "label": "Wikipedia · Boolean algebra",
+      "url": "https://en.wikipedia.org/wiki/Boolean_algebra"
+    }
+  },
+  "sem2_de_2026_103401_q3_s2": {
+    "text": "Classify semiconductor memories. Define volatile, non-volatile, random access, sequential access, access time and cycle time.",
+    "body": "**Classification of Semiconductor Memories:**\n- **Volatile (RAM):** **SRAM** (flip-flop cells, fast cache), **DRAM** (capacitor cells, needs refresh, main memory).\n- **Non-Volatile (ROM / Flash):** **Mask ROM**, **PROM**, **EPROM**, **EEPROM**, **Flash (NAND/NOR)**.\n\n**Key Definitions:**\n- **Volatile:** Loses stored data when power is removed.\n- **Non-volatile:** Retains stored data indefinitely without power.\n- **Random access:** Any address can be accessed in roughly **equal constant time**.\n- **Sequential access:** Data must be read in **linear order** from the start (e.g., shift-register/tape).\n- **Access time ($t_A$):** Delay from applying a valid address until stable data appears at the output.\n- **Cycle time ($t_C$):** Minimum interval between two consecutive independent read/write operations ($t_C \\ge t_A$).",
+    "citation": {
+      "label": "Wikipedia · Read-only memory",
+      "url": "https://en.wikipedia.org/wiki/Read-only_memory"
+    }
+  },
+  "sem2_de_2026_103401_q4_s1": {
+    "text": "A 7-bit Hamming code is received as 1011011 (even parity, positions numbered from the left). Locate and correct the error and write the original 4-bit data word.",
+    "body": "**Received 7-bit Hamming Code (even parity, left → right):** $p_1\\,p_2\\,d_3\\,p_4\\,d_5\\,d_6\\,d_7 = \\mathbf{1\\,0\\,1\\,1\\,0\\,1\\,1}$.\n\n**Compute Syndrome Bits (even parity check):**\n- $s_1 = p_1 \\oplus d_3 \\oplus d_5 \\oplus d_7 = 1 \\oplus 1 \\oplus 0 \\oplus 1 = \\mathbf{1}$\n- $s_2 = p_2 \\oplus d_3 \\oplus d_6 \\oplus d_7 = 0 \\oplus 1 \\oplus 1 \\oplus 1 = \\mathbf{1}$\n- $s_4 = p_4 \\oplus d_5 \\oplus d_6 \\oplus d_7 = 1 \\oplus 0 \\oplus 1 \\oplus 1 = \\mathbf{1}$\n\n**Error Position:** $(s_4 s_2 s_1)_2 = (111)_2 = \\mathbf{7}$ (the 7th bit from the left is corrupted).\n- **Flip bit 7** ($1 \\to 0$): **Corrected codeword** = **1011010**.\n- **Original 4-bit data word** ($d_3 d_5 d_6 d_7$) = **1010**.",
+    "citation": {
+      "label": "Wikipedia · Hamming code",
+      "url": "https://en.wikipedia.org/wiki/Hamming_code"
+    }
+  },
+  "sem2_de_2026_103401_q4_s2": {
+    "text": "Explain the dual slope ADC and show that its output is independent of the clock frequency and the integrator components.",
+    "body": "**Dual-Slope ADC:** Uses an op-amp **integrator**, comparator, reference voltage $-V_{\\text{ref}}$, and binary counter in two phases:\n1. **Run-Up (Integration) Phase ($T_1 = N_1 T_{\\text{clk}}$ fixed):** Input $V_{\\text{in}}$ integrates for a fixed count $N_1$:\n   $$V_1 = -\\frac{V_{\\text{in}}}{RC}\\,T_1 = -\\frac{V_{\\text{in}}}{RC}(N_1 T_{\\text{clk}})$$\n2. **Run-Down (De-integration) Phase ($T_2 = N_2 T_{\\text{clk}}$ measured):** Switch connects $-V_{\\text{ref}}$ to integrate back to zero ($V_1 + \\frac{V_{\\text{ref}}}{RC}T_2 = 0$):\n   $$\\frac{V_{\\text{in}}}{RC}(N_1 T_{\\text{clk}}) = \\frac{V_{\\text{ref}}}{RC}(N_2 T_{\\text{clk}}) \\implies \\boxed{N_2 = N_1\\left(\\frac{V_{\\text{in}}}{V_{\\text{ref}}}\\right)}$$\n\nBoth **$RC$** (integrator components) and **$T_{\\text{clk}}$** (clock period/frequency) **cancel identically**, giving exceptional accuracy, linearity, and 50/60 Hz power-line noise rejection.",
+    "citation": {
+      "label": "Wikipedia · Analog-to-digital converter",
+      "url": "https://en.wikipedia.org/wiki/Analog-to-digital_converter"
+    }
+  },
+  "sem2_de_2026_103401_q5_s1": {
+    "text": "Explain why NAND and NOR are called universal gates. Show how each can realise AND, OR and NOT operations",
+    "body": "**NAND** and **NOR** are called **universal gates** because any Boolean function (AND, OR, NOT, XOR, etc.) can be built using **only NAND gates** or **only NOR gates**.\n\n**Using NAND Only:**\n- **NOT:** $\\overline{A} = \\text{NAND}(A, A)$\n- **AND:** $A\\cdot B = \\text{NAND}(\\text{NAND}(A,B), \\text{NAND}(A,B))$\n- **OR:** $A + B = \\text{NAND}(\\text{NAND}(A,A), \\text{NAND}(B,B))$ *(De Morgan)*\n\n**Using NOR Only:**\n- **NOT:** $\\overline{A} = \\text{NOR}(A, A)$\n- **OR:** $A + B = \\text{NOR}(\\text{NOR}(A,B), \\text{NOR}(A,B))$\n- **AND:** $A\\cdot B = \\text{NOR}(\\text{NOR}(A,A), \\text{NOR}(B,B))$ *(De Morgan)*",
+    "citation": {
+      "label": "Wikipedia · Logic gate",
+      "url": "https://en.wikipedia.org/wiki/Logic_gate"
+    }
+  },
+  "sem2_de_2026_103401_q5_s2": {
+    "text": "Implement the following using a PAL: F1 = AB + A'C, F2 = A'B' + BC. Show the fuse map and diagram.",
+    "body": "A **PAL (Programmable Array Logic)** has a **programmable AND plane** feeding a **fixed OR plane**.\n\n**Product Terms Needed:**\n- $P_1 = AB$ (for $F_1$)\n- $P_2 = A'C$ (for $F_1$)\n- $P_3 = A'B'$ (for $F_2$)\n- $P_4 = BC$ (for $F_2$)\n\n**Fuse Map** (**X** = intact connection across true/complement input lines $A, A', B, B', C, C'$):\n| Product Term | $A$ | $A'$ | $B$ | $B'$ | $C$ | $C'$ | Fixed OR Output |\n|---|---|---|---|---|---|---|---|\n| $P_1 = AB$ | **X** | — | **X** | — | — | — | $F_1$ |\n| $P_2 = A'C$ | — | **X** | — | — | **X** | — | $F_1$ |\n| $P_3 = A'B'$ | — | **X** | — | **X** | — | — | $F_2$ |\n| $P_4 = BC$ | — | — | **X** | — | **X** | — | $F_2$ |\n\nOR gate 1 sums $P_1 + P_2 = F_1$; OR gate 2 sums $P_3 + P_4 = F_2$.",
+    "citation": {
+      "label": "Wikipedia · Programmable logic device",
+      "url": "https://en.wikipedia.org/wiki/Programmable_logic_device"
+    }
+  },
+  "sem2_de_2026_103401_q6_s1": {
+    "text": "Explain the content addressable memory. Analyse how it differs from RAM in search operations and where it is used.",
+    "body": "**Content Addressable Memory (CAM / Associative Memory)** retrieves data **by its stored content** rather than by a numeric memory address.\n- **vs. RAM:** RAM takes an **address** and returns the stored word (searching requires scanning sequentially in $O(n)$). CAM takes a **search word** (with optional mask) and compares it against **every stored word simultaneously in parallel** in a **single clock cycle ($O(1)$)**, returning the matching location/hit signal.\n- **Applications:** CPU **TLBs (Translation Lookaside Buffers)**, network **router forwarding/MAC tables (TCAM)**, cache tag lookup, and intrusion detection.",
+    "citation": {
+      "label": "Wikipedia · Static random-access memory",
+      "url": "https://en.wikipedia.org/wiki/Static_random-access_memory"
+    }
+  },
+  "sem2_de_2026_103401_q6_s2": {
+    "text": "Perform 45 − 29 and 29 − 45 in 8-bit binary using (i) 1's complement and (ii) 2's complement arithmetic. Comment on how overflow is detected.",
+    "body": "In 8-bit binary: $+45 = \\mathbf{00101101}$, $+29 = \\mathbf{00011101}$.\n\n**1. $45 - 29$ (= $+16$):**\n- **1's complement** ($-29 = 11100010$): $00101101 + 11100010 = 1\\,00001111$; add end-around carry **+1** → **00010000** ($+16$).\n- **2's complement** ($-29 = 11100011$): $00101101 + 11100011 = 1\\,00010000$; discard carry → **00010000** ($+16$).\n\n**2. $29 - 45$ (= $-16$):**\n- **1's complement** ($-45 = 11010010$): $00011101 + 11010010 = \\mathbf{11101111}$ (no end-around carry → negative, magnitude = 1's comp = $00010000 = -16$).\n- **2's complement** ($-45 = 11010011$): $00011101 + 11010011 = \\mathbf{11110000}$ (negative, magnitude = 2's comp = $00010000 = -16$).\n\n**Overflow Detection (2's complement):** Occurs **only when adding two operands of the *same* sign yields the *opposite* sign** (equivalently $C_{\\text{in}} \\oplus C_{\\text{out}} = 1$ at the MSB). Neither operation above overflows because operands have opposite signs.",
+    "citation": {
+      "label": "Wikipedia · Two's complement",
+      "url": "https://en.wikipedia.org/wiki/Two%27s_complement"
+    }
+  },
+  "sem2_de_2026_103401_q7_s1": {
+    "text": "Implement F(A, B, C) = Σm(1,2,4,7) using (i) an 8:1 MUX and (ii) a 4:1 MUX. Draw both circuits.",
+    "body": "**Given:** $F(A,B,C) = \\Sigma m(1, 2, 4, 7)$.\n\n**(i) 8:1 MUX:** Connect select lines **$S_2 S_1 S_0 = A B C$**. Tie inputs $I_1, I_2, I_4, I_7 = \\mathbf{1}$ (logic HIGH) and $I_0, I_3, I_5, I_6 = \\mathbf{0}$ (logic LOW).\n\n**(ii) 4:1 MUX** (using select lines **$S_1 S_0 = A B$**, data variable **$C$**):\n- $AB = 00$: $m_0=0, m_1=1 \\implies I_0 = \\mathbf{C}$\n- $AB = 01$: $m_2=1, m_3=0 \\implies I_1 = \\mathbf{C'}$\n- $AB = 10$: $m_4=1, m_5=0 \\implies I_2 = \\mathbf{C'}$\n- $AB = 11$: $m_6=0, m_7=1 \\implies I_3 = \\mathbf{C}$",
+    "citation": {
+      "label": "Wikipedia · Multiplexer",
+      "url": "https://en.wikipedia.org/wiki/Multiplexer"
+    }
+  },
+  "sem2_de_2026_103401_q7_s2": {
+    "text": "Define resolution, accuracy, linearity, settling time, offset error and monotonicity of a D/A converter.",
+    "body": "**Key DAC Specifications:**\n- **Resolution:** Smallest analog output step for 1 LSB change ($\\frac{V_{\\text{FS}}}{2^n - 1}$, or bit count $n$).\n- **Accuracy:** Maximum deviation between actual and ideal analog output over the full range (typ. $\\pm \\frac{1}{2}$ LSB).\n- **Linearity (INL / DNL):** Closeness of the transfer curve to a straight line (no step deviates drastically from 1 LSB).\n- **Settling Time:** Time for the output to enter and remain within $\\pm \\frac{1}{2}$ LSB of its final value after an input change.\n- **Offset Error:** Non-zero analog output voltage when the digital input is all zeros.\n- **Monotonicity:** Output **always increases (or stays equal)** whenever the digital input code increases by 1.",
+    "citation": {
+      "label": "Wikipedia · Digital-to-analog converter",
+      "url": "https://en.wikipedia.org/wiki/Digital-to-analog_converter"
+    }
+  },
+  "sem2_de_2026_103401_q8_s1": {
+    "text": "Describe the working of a standard TTL NAND gate with a totem-pole output. Explain how the Schottky diode and transistor improve its speed.",
+    "body": "**Standard TTL NAND Gate (Totem-Pole Output):**\n- **Input stage ($Q_1$):** Multi-emitter NPN transistor performs the logical AND of inputs; if **any input is LOW**, $Q_1$ conducts, pulling $Q_2$'s base LOW.\n- **Phase-splitter stage ($Q_2$):** Turns **ON** only when all inputs are HIGH, simultaneously turning upper pull-up $Q_3$ **OFF** and lower pull-down $Q_4$ **ON**.\n- **Totem-pole output ($Q_3, Q_4$ + diode $D$):** Active pull-up/pull-down gives **low output impedance** for fast switching (no high-resistance pull-up delay).\n\n**Schottky TTL Improvement:** Clamping a **Schottky barrier diode** between base and collector prevents transistors from entering **deep saturation**, eliminating minority-carrier **storage time delay** and roughly doubling switching speed.",
+    "citation": {
+      "label": "Wikipedia · Transistor–transistor logic",
+      "url": "https://en.wikipedia.org/wiki/Transistor%E2%80%93transistor_logic"
+    }
+  },
+  "sem2_de_2026_103401_q8_s2": {
+    "text": "Analyse the race-around condition in a level-triggered J-K flip-flop and explain how master-slave and edge-triggering solve it.",
+    "body": "**Race-Around Condition:** In a **level-triggered J–K flip-flop** with **$J = K = 1$**, if the clock HIGH pulse width **$t_p$** exceeds the flip-flop propagation delay **$t_{pd}$**, the output **toggles repeatedly and unpredictably** during a single clock pulse.\n\n**Solutions:**\n1. **Master–Slave Flip-Flop:** Two cascaded latches clocked by **CLK** and **$\\overline{\\text{CLK}}$**—the master samples inputs when CLK = 1, while the slave updates outputs only on the falling edge when the master is isolated.\n2. **Edge-Triggering:** Internal RC/gate pulse-shaping makes the flip-flop respond **only during the ultra-narrow rising or falling clock edge** ($t_p \\ll t_{pd}$), guaranteeing exactly one toggle per clock edge.",
+    "citation": {
+      "label": "Wikipedia · Flip-flop (electronics)",
+      "url": "https://en.wikipedia.org/wiki/Flip-flop_(electronics)"
+    }
+  },
+  "sem2_de_2026_103401_q9_s1": {
+    "text": "Implement a full adder using two half adders and an OR gate",
+    "body": "**Full Adder Using Two Half Adders + OR Gate:**\n- **HA1** takes $A, B$: produces $S_1 = A \\oplus B$ and $C_1 = AB$.\n- **HA2** takes $S_1, C_{\\text{in}}$: produces **Sum** $= S_1 \\oplus C_{\\text{in}} = \\mathbf{A \\oplus B \\oplus C_{\\text{in}}}$ and $C_2 = (A \\oplus B)C_{\\text{in}}$.\n- **OR Gate** combines $C_1, C_2$: produces **Carry** $= \\mathbf{AB + (A \\oplus B)C_{\\text{in}}}$.",
+    "citation": {
+      "label": "Wikipedia · Adder (electronics)",
+      "url": "https://en.wikipedia.org/wiki/Adder_(electronics)"
+    }
+  },
+  "sem2_de_2026_103401_q9_s2": {
+    "text": "shift registers",
+    "body": "**Shift Registers:** Chains of D flip-flops sharing a common clock to store and shift binary bits left or right. **Four types:** **SISO** (Serial-In Serial-Out), **SIPO** (Serial-In Parallel-Out), **PISO** (Parallel-In Serial-Out), and **PIPO** (Parallel-In Parallel-Out). Used for serial-to-parallel conversion, time delays, and ring/Johnson counters.",
+    "citation": {
+      "label": "Wikipedia · Shift register",
+      "url": "https://en.wikipedia.org/wiki/Shift_register"
+    }
+  },
+  "sem2_de_2026_103401_q9_s3": {
+    "text": "Convert JK flip-flop into D flip-flop using the excitation table",
+    "body": "**Convert JK Flip-Flop → D Flip-Flop:**\nDesired behavior: $Q^+ = D$. From JK excitation table:\n- When $D = 0$: if $Q = 0 \\to J=0, K=X$; if $Q = 1 \\to J=X, K=1$.\n- When $D = 1$: if $Q = 0 \\to J=1, K=X$; if $Q = 1 \\to J=X, K=0$.\n\nThus: **$\\mathbf{J = D}$** and **$\\mathbf{K = \\overline{D}}$** (connect $D$ directly to $J$ and through an **inverter** to $K$).",
+    "citation": {
+      "label": "Wikipedia · Flip-flop (electronics)",
+      "url": "https://en.wikipedia.org/wiki/Flip-flop_(electronics)"
+    }
+  },
+  "sem2_de_2026_103401_q9_s4": {
+    "text": "Justify the need for a sample-and-hold circuit before an ADC",
+    "body": "A **Sample-and-Hold (S/H) circuit** freezes the rapidly varying analog input voltage onto a capacitor as a **constant DC level** throughout the ADC's conversion period. Without it, the input changes mid-conversion, causing severe **aperture error / distortion**—especially in multi-step **SAR** and **flash** ADCs.",
+    "citation": {
+      "label": "Wikipedia · Analog-to-digital converter",
+      "url": "https://en.wikipedia.org/wiki/Analog-to-digital_converter"
+    }
+  },
+  "sem2_de_2025_100403_q2_s1": {
+    "text": "Design a counter with the following counting sequence: 0, 1, 3, 7, 6, 4, and repeat. Use T flip-flops.",
+    "body": "**Sequence:** $0 \\to 1 \\to 3 \\to 7 \\to 6 \\to 4 \\to 0$ (unused states **2 (010), 5 (101)** treated as don't-cares).\n\n| Present $Q_2 Q_1 Q_0$ | Next $Q_2^+ Q_1^+ Q_0^+$ | $T_2 T_1 T_0$ |\n|---|---|---|\n| 000 | 001 | 001 |\n| 001 | 011 | 010 |\n| 011 | 111 | 100 |\n| 111 | 110 | 001 |\n| 110 | 100 | 010 |\n| 100 | 000 | 100 |\n\n**Minimized T-Input Equations** *(verified for all 6 valid states; unused states self-start: 010→110, 101→001!)*:\n$$T_2 = Q_2 \\oplus Q_1, \\qquad T_1 = Q_2' Q_1' Q_0 + Q_2 Q_1 Q_0', \\qquad T_0 = Q_2' Q_1' Q_0' + Q_2 Q_1 Q_0$$",
+    "citation": {
+      "label": "Wikipedia · Counter (digital)",
+      "url": "https://en.wikipedia.org/wiki/Counter_(digital)"
+    }
+  },
+  "sem2_de_2025_100403_q2_s2": {
+    "text": "Describe the weighted-resistor DAC. Derive its output voltage equation",
+    "body": "**Binary-Weighted Resistor DAC:** An inverting op-amp summing amplifier whose input resistors are weighted inversely by powers of two ($R, 2R, 4R, \\dots, 2^{n-1}R$) connected through digitally controlled switches to $V_{\\text{ref}}$ or ground.\n**Output Voltage Derivation** (virtual ground at inverting input):\n$$I_{\\text{total}} = V_{\\text{ref}}\\left(\\frac{b_{n-1}}{R} + \\frac{b_{n-2}}{2R} + \\dots + \\frac{b_0}{2^{n-1}R}\\right)$$\n$$\\boxed{V_{\\text{out}} = -R_f I_{\\text{total}} = -V_{\\text{ref}}\\frac{R_f}{R}\\sum_{k=0}^{n-1} \\frac{b_{n-1-k}}{2^k}}$$",
+    "citation": {
+      "label": "Wikipedia · Digital-to-analog converter",
+      "url": "https://en.wikipedia.org/wiki/Digital-to-analog_converter"
+    }
+  },
+  "sem2_de_2025_100403_q3_s1": {
+    "text": "Design a full-subtractor with two half-subtractors and an OR gate.",
+    "body": "**Full Subtractor Using Two Half Subtractors + OR Gate:**\n- **HS1** takes $A, B$: produces $D_1 = A \\oplus B$ and $B_1 = A'B$.\n- **HS2** takes $D_1, B_{\\text{in}}$: produces **Difference** $= \\mathbf{A \\oplus B \\oplus B_{\\text{in}}}$ and $B_2 = D_1' B_{\\text{in}} = (A \\oplus B)'B_{\\text{in}}$.\n- **OR Gate** combines $B_1, B_2$: produces **Borrow Out** $= \\mathbf{A'B + (A \\oplus B)'B_{\\text{in}}}$.",
+    "citation": {
+      "label": "Wikipedia · Subtractor",
+      "url": "https://en.wikipedia.org/wiki/Subtractor"
+    }
+  },
+  "sem2_de_2025_100403_q3_s2": {
+    "text": "Simplify the Boolean function:\nF = A′B′C′ + B′CD′ + A′BCD′ + AB′C′",
+    "body": "**Given:** $F = A'B'C' + B'CD' + A'BCD' + AB'C'$.\nExpand to minterms: **$m(0, 1, 2, 6, 8, 9, 10)$** *(verified across all 16 truth-table rows)*.\n- Quad **(0, 1, 8, 9)** $\\implies B'C'$\n- Quad **(0, 2, 8, 10)** $\\implies B'D'$\n- Pair **(2, 6)** $\\implies A'CD'$\n\n**Simplified Expression:**\n$$F = \\mathbf{B'C' + B'D' + A'CD'}$$",
+    "citation": {
+      "label": "Wikipedia · Karnaugh map",
+      "url": "https://en.wikipedia.org/wiki/Karnaugh_map"
+    }
+  },
+  "sem2_de_2025_100403_q4_s1": {
+    "text": "Explain the structure and operation of Programmable Logic Arrays (PLA).",
+    "body": "A **Programmable Logic Array (PLA)** is a PLD consisting of **both a programmable AND plane and a programmable OR plane** (unlike PAL, which has a fixed OR plane). Any set of SOP functions can share product terms cleanly across multiple outputs, giving higher flexibility than PAL at slightly higher propagation delay and cost.",
+    "citation": {
+      "label": "Wikipedia · Programmable logic device",
+      "url": "https://en.wikipedia.org/wiki/Programmable_logic_device"
+    }
+  },
+  "sem2_de_2025_100403_q4_s2": {
+    "text": "Discuss the fabrication characteristics of CMOS devices. Explain why CMOS is preferred in modern VLSI systems.",
+    "body": "**CMOS (Complementary MOS)** pairs a pull-up **PMOS** network with a pull-down **NMOS** network on a single silicon substrate (using twin-well/CMOS isolation).\n**Why Preferred in Modern VLSI:**\n1. **Near-zero static power dissipation** (one network is always OFF in steady state).\n2. **Full rail-to-rail output swing** and **high noise margins**.\n3. **High packing density / scalability** (billions of transistors per die).\n4. Wide operating supply range and high input impedance (large fan-out).",
+    "citation": {
+      "label": "Wikipedia · CMOS",
+      "url": "https://en.wikipedia.org/wiki/CMOS"
+    }
+  },
+  "sem2_de_2025_100403_q5_s1": {
+    "text": "Implement a full-adder circuit with a 3 × 8 decoder and two OR gates.",
+    "body": "A **3×8 decoder** generates all 8 minterms $m_0\\text{–}m_7$ of inputs $(A, B, C_{\\text{in}})$:\n- **Sum ($S$):** OR gate combining **$m_1, m_2, m_4, m_7$** ($S = \\Sigma m(1,2,4,7)$).\n- **Carry ($C_{\\text{out}}$):** OR gate combining **$m_3, m_5, m_6, m_7$** ($C_{\\text{out}} = \\Sigma m(3,5,6,7)$).",
+    "citation": {
+      "label": "Wikipedia · Binary decoder",
+      "url": "https://en.wikipedia.org/wiki/Binary_decoder"
+    }
+  },
+  "sem2_de_2025_100403_q5_s2": {
+    "text": "Implement JK flip-flop using SR flip-flop.",
+    "body": "**JK Flip-Flop Using SR Flip-Flop:**\nFrom characteristic/excitation tables ($S = 1$ when $Q^+ = 1$ from $0$; $R = 1$ when $Q^+ = 0$ from $1$):\n$$\\mathbf{S = J\\cdot\\overline{Q}}, \\qquad \\mathbf{R = K\\cdot Q}$$\nFeed two 2-input AND gates with $(J, \\overline{Q})$ → $S$ and $(K, Q)$ → $R$. This eliminates the forbidden $S=R=1$ state and produces toggling when $J = K = 1$.",
+    "citation": {
+      "label": "Wikipedia · Flip-flop (electronics)",
+      "url": "https://en.wikipedia.org/wiki/Flip-flop_(electronics)"
+    }
+  },
+  "sem2_de_2025_100403_q6_s1": {
+    "text": "Implement the Boolean function:\nF = AB′CD′ + A′BCD + AB′C′D + A′BC′D\nWith exclusive-OR and AND gates.",
+    "body": "**Given:** $F = AB'CD' + A'BCD + AB'C'D + A'BC'D$.\nFactor by $(A, B)$:\n$$F = A'B(CD + C'D) + AB'(CD' + C'D)$$\nSince $CD + C'D = D$ and $CD' + C'D = C \\oplus D$:\n$$\\boxed{F = A'BD + AB'(C \\oplus D)}$$\n*(Verified across all 16 truth-table rows.)* Implement directly with one **XOR gate** ($C \\oplus D$) and two **AND gates** feeding an OR gate.",
+    "citation": {
+      "label": "Wikipedia · Boolean algebra",
+      "url": "https://en.wikipedia.org/wiki/Boolean_algebra"
+    }
+  },
+  "sem2_de_2025_100403_q6_s2": {
+    "text": "Describe the weighted-resistor DAC. Derive its output voltage equation.",
+    "body": "**Binary-Weighted Resistor DAC:** Summing op-amp with resistor values $R, 2R, 4R, \\dots, 2^{n-1}R$ switched between $V_{\\text{ref}}$ and ground:\n$$V_{\\text{out}} = -V_{\\text{ref}}\\frac{R_f}{R}\\sum_{k=0}^{n-1} \\frac{b_{n-1-k}}{2^k}$$",
+    "citation": {
+      "label": "Wikipedia · Digital-to-analog converter",
+      "url": "https://en.wikipedia.org/wiki/Digital-to-analog_converter"
+    }
+  },
+  "sem2_de_2025_100403_q7_s1": {
+    "text": "Explain the internal working of the TTL NAND gate using a transistor-level diagram.",
+    "body": "**TTL NAND Gate (Transistor-Level):** Multi-emitter input transistor $Q_1$ → phase-splitter transistor $Q_2$ → **totem-pole output** ($Q_3$ pull-up, diode $D$, $Q_4$ pull-down). When any input is **LOW**, $Q_1$ conducts, keeping $Q_2$ & $Q_4$ **OFF** and $Q_3$ **ON** (**output HIGH**). Only when **all inputs are HIGH** does $Q_1$'s B–C junction forward-bias, turning $Q_2$ & $Q_4$ **ON** and $Q_3$ **OFF** (**output LOW**).",
+    "citation": {
+      "label": "Wikipedia · Transistor–transistor logic",
+      "url": "https://en.wikipedia.org/wiki/Transistor%E2%80%93transistor_logic"
+    }
+  },
+  "sem2_de_2025_100403_q7_s2": {
+    "text": "Explain CCD (Charge Coupled Device) memory. Describe its operation and practical uses.",
+    "body": "**CCD (Charge-Coupled Device) Memory / Sensor:** Array of MOS capacitors shifting **packets of electric charge** sequentially across adjacent wells using multi-phase clock pulses (bucket-brigade analog/digital shift register). *Uses:* Digital camera image sensors, astronomy telescopes, medical imaging, barcode scanners, and legacy serial delay lines.",
+    "citation": {
+      "label": "Wikipedia · Shift register",
+      "url": "https://en.wikipedia.org/wiki/Shift_register"
+    }
+  },
+  "sem2_de_2025_100403_q8_s1": {
+    "text": "Implement the logic expression using a 4:1 mux variable. Assume variable AC as the select line\nf(A,B,C) = Σm(1,2,3,5,6,7)",
+    "body": "**Given:** $f(A,B,C) = \\Sigma m(1,2,3,5,6,7)$, select lines **$S_1 S_0 = A C$**, input variable **$B$**.\n- $AC = 00$: $B=0\\,(m_0)=0,\\; B=1\\,(m_2)=1 \\implies I_0 = \\mathbf{B}$\n- $AC = 01$: $B=0\\,(m_1)=1,\\; B=1\\,(m_3)=1 \\implies I_1 = \\mathbf{1}$\n- $AC = 10$: $B=0\\,(m_4)=0,\\; B=1\\,(m_6)=1 \\implies I_2 = \\mathbf{B}$\n- $AC = 11$: $B=0\\,(m_5)=1,\\; B=1\\,(m_7)=1 \\implies I_3 = \\mathbf{1}$",
+    "citation": {
+      "label": "Wikipedia · Multiplexer",
+      "url": "https://en.wikipedia.org/wiki/Multiplexer"
+    }
+  },
+  "sem2_de_2025_100403_q8_s2": {
+    "text": "Design a BCD- to-excess-3 code converter logic circuit.",
+    "body": "**BCD ($B_3 B_2 B_1 B_0$) → Excess-3 ($E_3 E_2 E_1 E_0 = \\text{BCD} + 3$)** *(inputs 10–15 are don't-cares)*:\n- $E_3 = B_3 + B_2(B_1 + B_0)$\n- $E_2 = B_2 \\oplus (B_1 + B_0)$\n- $E_1 = \\overline{B_1 \\oplus B_0}$ ($B_1 \\odot B_0$)\n- $E_0 = \\overline{B_0}$\n*(Implement directly using a 4-bit binary adder adding **0011**, or minimal gates from the equations above.)*",
+    "citation": {
+      "label": "Wikipedia · Gray code",
+      "url": "https://en.wikipedia.org/wiki/Gray_code"
+    }
+  },
+  "sem2_de_2025_100403_q9_s1": {
+    "text": "Explain the master-slave flip-flop operation.",
+    "body": "**Master–Slave Flip-Flop:** Two cascaded flip-flops driven by complementary clocks (**CLK** to master, **$\\overline{\\text{CLK}}$** to slave). When CLK = 1, master responds to inputs while slave is **latched/frozen**; when CLK falls to 0, master freezes and slave copies master's state to the final output—completely preventing **race-around**.",
+    "citation": {
+      "label": "Wikipedia · Flip-flop (electronics)",
+      "url": "https://en.wikipedia.org/wiki/Flip-flop_(electronics)"
+    }
+  },
+  "sem2_de_2025_100403_q9_s2": {
+    "text": "Compare JK, T, and D flip-flops.",
+    "body": "| Flip-Flop | Inputs | Characteristic Equation | Primary Use |\n|---|---|---|---|\n| **JK** | $J, K$ | $Q^+ = J\\overline{Q} + \\overline{K}Q$ | Universal (set, reset, hold, toggle) |\n| **T** | $T$ | $Q^+ = T \\oplus Q$ | Counters & frequency dividers |\n| **D** | $D$ | $Q^+ = D$ | Data registers, buffers, shift registers |",
+    "citation": {
+      "label": "Wikipedia · Flip-flop (electronics)",
+      "url": "https://en.wikipedia.org/wiki/Flip-flop_(electronics)"
+    }
+  },
+  "sem2_de_2025_100403_q9_s3": {
+    "text": "What is tri-state logic? Explain how it enables bus-oriented communication.",
+    "body": "**Tri-State Logic** outputs **three states**: **LOW (0)**, **HIGH (1)**, and **High-Impedance (Hi-Z / open-circuit)** controlled by an Enable line. Hi-Z electrically **disconnects** unused devices from a **shared bus**, allowing multiple drivers to take turns safely without short-circuit bus contention.",
+    "citation": {
+      "label": "Wikipedia · Logic gate",
+      "url": "https://en.wikipedia.org/wiki/Logic_gate"
+    }
+  },
+  "sem2_de_2025_100403_q9_s4": {
+    "text": "Describe single-slope and dual-slope ADCs.",
+    "body": "- **Single-Slope ADC:** Compares $V_{\\text{in}}$ against a fixed linear ramp; **sensitive to $RC$ & clock drift**.\n- **Dual-Slope ADC:** Integrates $V_{\\text{in}}$ for fixed time $T_1$, then de-integrates with $-V_{\\text{ref}}$ for measured time $T_2$; **$RC$ and clock frequency cancel identically**, giving superior accuracy and noise rejection (DMMs).",
+    "citation": {
+      "label": "Wikipedia · Analog-to-digital converter",
+      "url": "https://en.wikipedia.org/wiki/Analog-to-digital_converter"
+    }
+  },
+  "sem2_de_2024_72_q1_s1": {
+    "text": "What is the use of K-map?",
+    "body": "A **Karnaugh map (K-map)** is a graphical truth-table layout (ordered in **Gray code**) used to **simplify Boolean expressions** systematically without algebraic trial-and-error, yielding minimal SOP/POS gate circuits.",
+    "citation": {
+      "label": "Wikipedia · Karnaugh map",
+      "url": "https://en.wikipedia.org/wiki/Karnaugh_map"
+    }
+  },
+  "sem2_de_2024_72_q1_s2": {
+    "text": "Discuss Universal gates.",
+    "body": "**NAND** and **NOR** are **universal gates** because any Boolean function (AND, OR, NOT, XOR, flip-flops) can be implemented using exclusively NAND gates or exclusively NOR gates.",
+    "citation": {
+      "label": "Wikipedia · Logic gate",
+      "url": "https://en.wikipedia.org/wiki/Logic_gate"
+    }
+  },
+  "sem2_de_2024_72_q1_s3": {
+    "text": "Add hexadecimal number 2ABC &amp; 98F2.",
+    "body": "**Hexadecimal Addition:**\n- $C + 2 = 12 + 2 = 14 = \\mathbf{E}$ (carry 0)\n- $B + F = 11 + 15 = 26 = 16 + 10 = \\mathbf{A}$ (carry 1)\n- $A + 8 + 1 = 10 + 8 + 1 = 19 = 16 + 3 = \\mathbf{3}$ (carry 1)\n- $2 + 9 + 1 = 12 = \\mathbf{C}$\n\n$$\\text{2ABC}_{16} + \\text{98F2}_{16} = \\mathbf{\\text{C3AE}_{16}}$$",
+    "citation": {
+      "label": "Wikipedia · Two's complement",
+      "url": "https://en.wikipedia.org/wiki/Two%27s_complement"
+    }
+  },
+  "sem2_de_2024_72_q1_s4": {
+    "text": "Number of 2:1 mux requires designing 256:1 mux is .........",
+    "body": "Number of 2:1 MUXes required to build an $N$:1 MUX is **$N - 1$**:\n$$256 - 1 = \\mathbf{255}$$\n*(Levels: $128 + 64 + 32 + 16 + 8 + 4 + 2 + 1 = 255$.)*",
+    "citation": {
+      "label": "Wikipedia · Multiplexer",
+      "url": "https://en.wikipedia.org/wiki/Multiplexer"
+    }
+  },
+  "sem2_de_2024_72_q1_s5": {
+    "text": "Find 2's complement of 1011011.",
+    "body": "Given binary **1011011**:\n- 1's complement (flip all bits): **0100100**\n- Add 1: **0100101**\n\nSo the 2's complement of **1011011** is **0100101**.",
+    "citation": {
+      "label": "Wikipedia · Two's complement",
+      "url": "https://en.wikipedia.org/wiki/Two%27s_complement"
+    }
+  },
+  "sem2_de_2024_72_q1_s6": {
+    "text": "What is the function of a sample-and-hold circuit?",
+    "body": "A **sample-and-hold (S/H) circuit** samples a time-varying analog input signal and holds its voltage **constant** on a capacitor during the entire ADC conversion cycle, preventing aperture error.",
+    "citation": {
+      "label": "Wikipedia · Analog-to-digital converter",
+      "url": "https://en.wikipedia.org/wiki/Analog-to-digital_converter"
+    }
+  },
+  "sem2_de_2024_72_q1_s7": {
+    "text": "Define term propagation delay.",
+    "body": "**Propagation delay ($t_{pd}$)** is the time elapsed from when an input changes (crossing 50% level) until the corresponding output transitions (crossing 50% level): $t_{pd} = \\dfrac{t_{pLH} + t_{pHL}}{2}$.",
+    "citation": {
+      "label": "Wikipedia · Transistor–transistor logic",
+      "url": "https://en.wikipedia.org/wiki/Transistor%E2%80%93transistor_logic"
+    }
+  },
+  "sem2_de_2024_72_q1_s8": {
+    "text": "Define race around condition in JK flip flop.",
+    "body": "In a **level-triggered JK flip-flop** with **$J = K = 1$**, if the clock HIGH pulse width exceeds propagation delay ($t_p > t_{pd}$), the output **toggles repeatedly and unpredictably** within one clock pulse (**race-around condition**).",
+    "citation": {
+      "label": "Wikipedia · Flip-flop (electronics)",
+      "url": "https://en.wikipedia.org/wiki/Flip-flop_(electronics)"
+    }
+  },
+  "sem2_de_2024_72_q1_s9": {
+    "text": "What is the purpose of expanding memory size?",
+    "body": "**Memory expansion** combines multiple smaller IC chips to achieve **larger total word capacity** (depth expansion using chip-select decoding) or **wider word length** (width expansion sharing address/control lines).",
+    "citation": {
+      "label": "Wikipedia · Read-only memory",
+      "url": "https://en.wikipedia.org/wiki/Read-only_memory"
+    }
+  },
+  "sem2_de_2024_72_q1_s10": {
+    "text": "Differentiate between ROM and RAM.",
+    "body": "**RAM** (Random Access Memory) is **volatile**, fast **read/write** working memory (SRAM/DRAM). **ROM** (Read-Only Memory) is **non-volatile**, retains firmware/boot code permanently without power.",
+    "citation": {
+      "label": "Wikipedia · Read-only memory",
+      "url": "https://en.wikipedia.org/wiki/Read-only_memory"
+    }
+  },
+  "sem2_de_2024_72_q2_s1": {
+    "text": "Realize XNOR logic function using NAND gate only.",
+    "body": "**XNOR Using NAND Gates Only (5 × 2-input NAND gates):**\nFirst build **XOR** using 4 NAND gates:\n- $G_1 = \\overline{AB}$\n- $G_2 = \\overline{A \\cdot G_1}$\n- $G_3 = \\overline{B \\cdot G_1}$\n- $G_4 = \\overline{G_2 \\cdot G_3} = A \\oplus B$\n\nThen add a **5th NAND gate** wired as an inverter:\n- $G_5 = \\overline{G_4 \\cdot G_4} = \\mathbf{A \\odot B}$ (XNOR).",
+    "citation": {
+      "label": "Wikipedia · Logic gate",
+      "url": "https://en.wikipedia.org/wiki/Logic_gate"
+    }
+  },
+  "sem2_de_2024_72_q2_s2": {
+    "text": "Simplify \\( Y = ABC + AB\\overline{C} + A\\overline{B}C \\)",
+    "body": "$$Y = ABC + AB\\overline{C} + A\\overline{B}C = AB(C + \\overline{C}) + A\\overline{B}C = AB + A\\overline{B}C$$\nBy absorption ($B + \\overline{B}C = B + C$):\n$$\\boxed{Y = A(B + C) = AB + AC}$$",
+    "citation": {
+      "label": "Wikipedia · Boolean algebra",
+      "url": "https://en.wikipedia.org/wiki/Boolean_algebra"
+    }
+  },
+  "sem2_de_2024_72_q3_s1": {
+    "text": "A logic circuit has four inputs A, B, C, D and output Y. Y = 1 when A &amp; B are both 1 subjected to the condition that C and D are both low or both high. Design the logic circuit.",
+    "body": "Condition: $Y = 1$ when **($A = 1$ AND $B = 1$)** AND **($C, D$ are both 0 or both 1)**.\nNote that \"$C, D$ both LOW or both HIGH\" is exactly the **XNOR function** ($C \\odot D = C'D' + CD$)!\n$$\\boxed{Y = AB(C'D' + CD) = AB(C \\odot D)}$$\n**Implementation:** One 2-input **XNOR** gate on $(C, D)$ feeding a **3-input AND** gate along with $A$ and $B$.",
+    "citation": {
+      "label": "Wikipedia · Logic gate",
+      "url": "https://en.wikipedia.org/wiki/Logic_gate"
+    }
+  },
+  "sem2_de_2024_72_q4_s1": {
+    "text": "Design 8 to 3 line Encoder circuit.",
+    "body": "**8-to-3 Line (Octal-to-Binary) Encoder:** Inputs $D_0\\text{–}D_7$ (one active HIGH at a time), outputs $Y_2 Y_1 Y_0$:\n- $Y_2 = D_4 + D_5 + D_6 + D_7$\n- $Y_1 = D_2 + D_3 + D_6 + D_7$\n- $Y_0 = D_1 + D_3 + D_5 + D_7$\nBuilt using **three 4-input OR gates** (*$D_0$ produces output 000 with no gate connection*).",
+    "citation": {
+      "label": "Wikipedia · Priority encoder",
+      "url": "https://en.wikipedia.org/wiki/Priority_encoder"
+    }
+  },
+  "sem2_de_2024_72_q4_s2": {
+    "text": "Implement NAND gate using TTL logic family.",
+    "body": "**TTL NAND Gate:** Multi-emitter NPN transistor $Q_1$ performs input AND; phase-splitter $Q_2$ drives the **totem-pole output** ($Q_3$ pull-up, diode $D$, $Q_4$ pull-down). Any LOW input pulls $Q_1$ ON → $Q_2, Q_4$ OFF, $Q_3$ ON → **HIGH output**. All inputs HIGH forward-bias $Q_1$'s B–C junction → $Q_2, Q_4$ ON, $Q_3$ OFF → **LOW output**.",
+    "citation": {
+      "label": "Wikipedia · Transistor–transistor logic",
+      "url": "https://en.wikipedia.org/wiki/Transistor%E2%80%93transistor_logic"
+    }
+  },
+  "sem2_de_2024_72_q5_s1": {
+    "text": "Design a parallel-to-serial converter using shift registers and explain its operation.",
+    "body": "**Parallel-to-Serial Converter (PISO Shift Register):** Uses $n$ D flip-flops connected in cascade with a **2:1 input MUX** (or AND–OR steering gate) controlled by **$\\text{SHIFT}/\\overline{\\text{LOAD}}$**:\n1. **LOAD mode** ($\\overline{\\text{LOAD}} = 0$): All $n$ parallel data bits load simultaneously into $Q_0\\text{–}Q_{n-1}$ on one clock edge.\n2. **SHIFT mode** ($\\text{SHIFT} = 1$): Each clock pulse shifts stored bits one stage right, outputting one serial bit per clock cycle from $Q_{n-1}$ (e.g., **74HC165**).",
+    "citation": {
+      "label": "Wikipedia · Shift register",
+      "url": "https://en.wikipedia.org/wiki/Shift_register"
+    }
+  },
+  "sem2_de_2024_72_q5_s2": {
+    "text": "Compare the characteristics and applications of JK and T flip-flops.",
+    "body": "| Property | JK Flip-Flop | T Flip-Flop |\n|---|---|---|\n| **Inputs** | $J, K$ | Single input $T$ |\n| **Characteristic Eq.** | $Q^+ = J\\overline{Q} + \\overline{K}Q$ | $Q^+ = T \\oplus Q$ |\n| **Modes** | Hold, Reset, Set, Toggle | Hold ($T=0$), Toggle ($T=1$) |\n| **Applications** | Universal sequential logic, FSMs | Ripple/synchronous counters, frequency dividers |",
+    "citation": {
+      "label": "Wikipedia · Flip-flop (electronics)",
+      "url": "https://en.wikipedia.org/wiki/Flip-flop_(electronics)"
+    }
+  },
+  "sem2_de_2024_72_q6_s1": {
+    "text": "Explain the working principle of an R-2R ladder DAC with a detailed diagram.",
+    "body": "**R–2R Ladder DAC:** Uses only **two resistor values ($R$ and $2R$)** regardless of bit count $n$ (much easier to fabricate and match on ICs than binary-weighted DACs). Every ladder node presents an identical Thévenin impedance of **$R$** looking left, halving current contribution at each successive bit toward LSB:\n$$V_{\\text{out}} = -V_{\\text{ref}}\\frac{R_f}{R}\\left(\\frac{b_{n-1}}{2} + \\frac{b_{n-2}}{4} + \\dots + \\frac{b_0}{2^n}\\right)$$",
+    "citation": {
+      "label": "Wikipedia · Digital-to-analog converter",
+      "url": "https://en.wikipedia.org/wiki/Digital-to-analog_converter"
+    }
+  },
+  "sem2_de_2024_72_q6_s2": {
+    "text": "Design a 3-bit flash ADC and explain its working with an example.",
+    "body": "**3-Bit Flash (Parallel Comparator) ADC:** Uses **$2^3 - 1 = 7$ comparators**, an equal-resistor divider ladder ($8\\times R$ from $V_{\\text{ref}}$ to GND), and an **8:3 priority encoder**.\n- **Working:** All 7 comparators simultaneously compare $V_{\\text{in}}$ against reference taps $\\frac{1}{8}V_{\\text{ref}}, \\frac{2}{8}V_{\\text{ref}}, \\dots, \\frac{7}{8}V_{\\text{ref}}$, generating a **thermometer code** converted instantly by the priority encoder to 3-bit binary.\n- **Example:** If $V_{\\text{in}} = 5.2\\text{ V}$ with $V_{\\text{ref}} = 8\\text{ V}$, comparators 1–5 output **1** and 6–7 output **0** → encoder outputs **101** ($5_{10}$). Fastest ADC type (single cycle!).",
+    "citation": {
+      "label": "Wikipedia · Analog-to-digital converter",
+      "url": "https://en.wikipedia.org/wiki/Analog-to-digital_converter"
+    }
+  },
+  "sem2_de_2024_72_q7_s1": {
+    "text": "Find the Simplified logical expression for Y.<br/> \\( Y (A, B, C, D, E) = \\Sigma m \\)(0, 2, 4, 7, 8, 10, 12, 16, 18, 20, 23, 24, 25, 26, 27, 28)",
+    "body": "**Given (5-variable K-map):** $Y(A,B,C,D,E) = \\Sigma m(0,2,4,7,8,10,12,16,18,20,23,24,25,26,27,28)$.\n\n*(Verified across all 32 truth-table rows.)*\n**Prime-Implicant Grouping (two 4-variable layers $A=0$ and $A=1$):**\n- Octet **(0, 4, 8, 12, 16, 20, 24, 28)** $\\implies D'E'$\n- Octet **(0, 2, 8, 10, 16, 18, 24, 26)** $\\implies C'E'$\n- Quad **(24, 25, 26, 27)** $\\implies ABC'$\n- Pair **(7, 23)** $\\implies B'CDE$\n\n**Simplified Expression:**\n$$\\boxed{Y = D'E' + C'E' + ABC' + B'CDE}$$",
+    "citation": {
+      "label": "Wikipedia · Karnaugh map",
+      "url": "https://en.wikipedia.org/wiki/Karnaugh_map"
+    }
+  },
+  "sem2_de_2024_72_q7_s2": {
+    "text": "Summarize the design procedure for a synchronous sequential circuit.",
+    "body": "**Synchronous Sequential Circuit Design Procedure:**\n1. Understand specification and derive the **state diagram** (Mealy or Moore).\n2. Construct the **state table** and perform **state reduction/minimization**.\n3. Assign binary codes to states (**state assignment**).\n4. Choose flip-flop type (**D, JK, T, SR**) and derive the **excitation table**.\n5. Use K-maps to find minimal **flip-flop input & output equations**.\n6. Draw the final logic circuit diagram and verify unused states (self-starting check).",
+    "citation": {
+      "label": "Wikipedia · Finite-state machine",
+      "url": "https://en.wikipedia.org/wiki/Finite-state_machine"
+    }
+  },
+  "sem2_de_2024_72_q8_s1": {
+    "text": "Implement S-R, T, D flip-flops using J-K flip-flop. Also show the implementation with help of State Tables.",
+    "body": "**Flip-Flop Conversions from JK Flip-Flop:**\n1. **JK → SR:** $J = S$, $K = R$ *(never apply $S=R=1$)*.\n2. **JK → T:** Tie inputs together: **$J = K = T$**.\n3. **JK → D:** Connect $D$ directly to $J$ and complemented to $K$: **$J = D$, $K = \\overline{D}$**.",
+    "citation": {
+      "label": "Wikipedia · Flip-flop (electronics)",
+      "url": "https://en.wikipedia.org/wiki/Flip-flop_(electronics)"
+    }
+  },
+  "sem2_de_2024_72_q8_s2": {
+    "text": "Discuss the organization and operation of content-addressable memory (CAM).",
+    "body": "**Content-Addressable Memory (CAM):** Organizes words alongside parallel bit-compare logic so an input search key (plus optional mask register) matches **every stored word simultaneously in $O(1)$ time**, driving a match-line encoder. Used in **CPU TLBs, cache tags, and Ethernet/IP router lookup tables (TCAM)**.",
+    "citation": {
+      "label": "Wikipedia · Static random-access memory",
+      "url": "https://en.wikipedia.org/wiki/Static_random-access_memory"
+    }
+  },
+  "sem2_de_2024_72_q9_s1": {
+    "text": "(a) Binary Parallel Adder<br/> (b) Digital IC logic families",
+    "body": "- **(a) Binary Parallel Adder:** Cascades $n$ full adders with carry-out connected to next carry-in (ripple-carry adder) to add two $n$-bit numbers simultaneously (e.g., 4-bit **IC 7483**). Fast **carry-lookahead** variants cut ripple delay.\n- **(b) Digital IC Logic Families:** Standardized transistor circuits implementing gates—**TTL** (BJT, fast, 5 V), **CMOS** (MOS, ultra-low static power, high density — dominant today), **ECL** (non-saturated BJT, ultra-fast, high power), and **BiCMOS**.",
+    "citation": {
+      "label": "Wikipedia · Adder (electronics)",
+      "url": "https://en.wikipedia.org/wiki/Adder_(electronics)"
+    }
+  },
+  "sem2_de_2023_73_q1_s1": {
+    "text": "Define Dynamic RAM.",
+    "body": "**Dynamic RAM (DRAM):** Volatile semiconductor memory storing each bit as electric charge on a **tiny capacitor** accessed through **1 transistor (1T-1C cell)**. Because charge leaks, it requires **periodic refresh** every few milliseconds, enabling very high density and low cost per bit for main system memory.",
+    "citation": {
+      "label": "Wikipedia · Static random-access memory",
+      "url": "https://en.wikipedia.org/wiki/Static_random-access_memory"
+    }
+  },
+  "sem2_de_2023_73_q1_s2": {
+    "text": "The resolution of a 10-bit AD converter for an input range of 10 V is approximately _________",
+    "body": "For a **10-bit ADC** with **10 V** full-scale range:\n$$\\text{Resolution} = \\frac{10\\text{ V}}{2^{10} - 1} = \\frac{10}{1023} \\approx \\mathbf{9.78\\text{ mV}} \\quad (\\text{or } \\frac{10}{1024} \\approx \\mathbf{9.77\\text{ mV}})$$",
+    "citation": {
+      "label": "Wikipedia · Analog-to-digital converter",
+      "url": "https://en.wikipedia.org/wiki/Analog-to-digital_converter"
+    }
+  },
+  "sem2_de_2023_73_q1_s3": {
+    "text": "The parameter through which 16 distinct values can be represented is known as _________",
+    "body": "**4 bits** (a **nibble**) can represent $2^4 = 16$ distinct values (**hexadecimal** radix/base **16**).",
+    "citation": {
+      "label": "Wikipedia · Boolean algebra",
+      "url": "https://en.wikipedia.org/wiki/Boolean_algebra"
+    }
+  },
+  "sem2_de_2023_73_q1_s4": {
+    "text": "Define Multiplexing.",
+    "body": "**Multiplexing** combines multiple input data lines onto a **single shared output line** controlled by select lines (a **MUX** acts as a digital selector switch).",
+    "citation": {
+      "label": "Wikipedia · Multiplexer",
+      "url": "https://en.wikipedia.org/wiki/Multiplexer"
+    }
+  },
+  "sem2_de_2023_73_q1_s5": {
+    "text": "Write the significance of Truth table.",
+    "body": "A **truth table** exhaustively lists **every possible input combination** and its corresponding output, unambiguously specifying, verifying, and helping derive canonical Boolean logic functions.",
+    "citation": {
+      "label": "Wikipedia · Boolean algebra",
+      "url": "https://en.wikipedia.org/wiki/Boolean_algebra"
+    }
+  },
+  "sem2_de_2023_73_q1_s6": {
+    "text": "Write the differences between Combinational and Sequential circuit.",
+    "body": "**Combinational circuits** produce outputs depending **only on present inputs** (no memory/feedback; adders, MUXes). **Sequential circuits** depend on **both present inputs and past state/memory** (flip-flops, clock; counters, registers).",
+    "citation": {
+      "label": "Wikipedia · Finite-state machine",
+      "url": "https://en.wikipedia.org/wiki/Finite-state_machine"
+    }
+  },
+  "sem2_de_2023_73_q1_s7": {
+    "text": "A hexadecimal odometer displays F52F. The next reading will be _________",
+    "body": "Adding 1 to **F52F** (hex): $F + 1 = 10_{16}$ (write **0**, carry 1 into $2 \\to 3$) → **F530**.",
+    "citation": {
+      "label": "Wikipedia · Two's complement",
+      "url": "https://en.wikipedia.org/wiki/Two%27s_complement"
+    }
+  },
+  "sem2_de_2023_73_q1_s8": {
+    "text": "The basic property of Sequential circuit is _________",
+    "body": "The basic property of a sequential circuit is **memory (state storage via feedback)**—outputs depend on both present inputs and previous state.",
+    "citation": {
+      "label": "Wikipedia · Finite-state machine",
+      "url": "https://en.wikipedia.org/wiki/Finite-state_machine"
+    }
+  },
+  "sem2_de_2023_73_q1_s9": {
+    "text": "How many entries will be in the truth table of a 4-input NAND gate?",
+    "body": "For $n = 4$ inputs: $2^4 = \\mathbf{16\\text{ entries}}$.",
+    "citation": {
+      "label": "Wikipedia · Logic gate",
+      "url": "https://en.wikipedia.org/wiki/Logic_gate"
+    }
+  },
+  "sem2_de_2023_73_q1_s10": {
+    "text": "What is Dual Slope ADC?",
+    "body": "A **Dual-Slope ADC** integrates $V_{\\text{in}}$ for a fixed time $T_1$, then de-integrates with $-V_{\\text{ref}}$ for measured time $T_2$; output $N_2 = N_1(V_{\\text{in}}/V_{\\text{ref}})$ is **independent of $RC$ and clock drift**, ideal for digital multimeters.",
+    "citation": {
+      "label": "Wikipedia · Analog-to-digital converter",
+      "url": "https://en.wikipedia.org/wiki/Analog-to-digital_converter"
+    }
+  },
+  "sem2_de_2023_73_q2_s1": {
+    "text": "What are weighted, non-weighted, cyclic and self-complementary codes? Explain each with examples.",
+    "body": "- **Weighted codes:** Each bit position has a fixed numerical weight (*e.g., **8421 BCD**, **2421**, **84-2-1***).\n- **Non-weighted codes:** No fixed positional weight (*e.g., **Excess-3**, **Gray code***).\n- **Cyclic (unit-distance) codes:** Successive codewords differ in **exactly 1 bit** (*e.g., **Gray code*** — eliminates transition glitches in rotary encoders).\n- **Self-complementary codes:** 9's complement of a decimal digit equals its **bitwise 1's complement** (*e.g., **Excess-3**, **2421*** — simplifies decimal subtraction).",
+    "citation": {
+      "label": "Wikipedia · Gray code",
+      "url": "https://en.wikipedia.org/wiki/Gray_code"
+    }
+  },
+  "sem2_de_2023_73_q3_s1": {
+    "text": "Design a BCD to 7-segment display decoder circuit using logic gates.",
+    "body": "**BCD (A, B, C, D) → 7-Segment Display Decoder** (active-HIGH common-cathode, digits 0–9, 10–15 don't-cares):\n- $a = A + C + BD + B'D'$\n- $b = B' + C'D' + CD$\n- $c = B + C' + D$\n- $d = B'D' + CD' + BC'D + B'C + A$\n- $e = B'D' + CD'$\n- $f = A + C'D' + BC' + BD'$\n- $g = A + BC' + B'C + CD'$\nImplement each equation with AND–OR gates (integrated commercially in **IC 7447 / 7448**).",
+    "citation": {
+      "label": "Wikipedia · Binary decoder",
+      "url": "https://en.wikipedia.org/wiki/Binary_decoder"
+    }
+  },
+  "sem2_de_2023_73_q4_s1": {
+    "text": "Design a 3-bit parallel comparator A/D convertor that provides output in 2's complement format.",
+    "body": "A **3-bit Flash (Parallel Comparator) ADC** with **2's complement output** uses 7 comparators comparing $V_{\\text{in}}$ against evenly spaced taps across $[-V_{\\text{ref}}, +V_{\\text{ref}}]$, feeding a custom **thermometer-to-2's-complement priority encoder** mapping levels **-4..+3** directly to binary **100, 101, 110, 111, 000, 001, 010, 011**.",
+    "citation": {
+      "label": "Wikipedia · Analog-to-digital converter",
+      "url": "https://en.wikipedia.org/wiki/Analog-to-digital_converter"
+    }
+  },
+  "sem2_de_2023_73_q5_s1": {
+    "text": "Design full adder using 8:1 mux.",
+    "body": "**Full Adder Using Two 8:1 MUXes** (select lines $S_2 S_1 S_0 = A B C_{\\text{in}}$):\n- **Sum MUX:** $I_1, I_2, I_4, I_7 = \\mathbf{1}$; $I_0, I_3, I_5, I_6 = \\mathbf{0}$.\n- **Carry MUX:** $I_3, I_5, I_6, I_7 = \\mathbf{1}$; $I_0, I_1, I_2, I_4 = \\mathbf{0}$.",
+    "citation": {
+      "label": "Wikipedia · Multiplexer",
+      "url": "https://en.wikipedia.org/wiki/Multiplexer"
+    }
+  },
+  "sem2_de_2023_73_q5_s2": {
+    "text": "Design full adder using 4:1 mux.",
+    "body": "**Full Adder Using Two 4:1 MUXes** (select lines $S_1 S_0 = A B$, input variable **$C_{\\text{in}}$**):\n- **Sum MUX:** $I_0 = \\mathbf{C_{\\text{in}}}$, $I_1 = \\mathbf{\\overline{C_{\\text{in}}}}$, $I_2 = \\mathbf{\\overline{C_{\\text{in}}}}$, $I_3 = \\mathbf{C_{\\text{in}}}$.\n- **Carry MUX:** $I_0 = \\mathbf{0}$, $I_1 = \\mathbf{C_{\\text{in}}}$, $I_2 = \\mathbf{C_{\\text{in}}}$, $I_3 = \\mathbf{1}$.",
+    "citation": {
+      "label": "Wikipedia · Multiplexer",
+      "url": "https://en.wikipedia.org/wiki/Multiplexer"
+    }
+  },
+  "sem2_de_2023_73_q6_s1": {
+    "text": "What is binary shift register? Write down their application.",
+    "body": "A **binary shift register** is a chain of cascaded D flip-flops sharing a common clock that stores and shifts bits serially/parallelly (**SISO, SIPO, PISO, PIPO**). **Applications:** Serial↔parallel conversion (UART/SPI), time-delay lines, binary multiplication/division (shift-add), and ring/Johnson counters.",
+    "citation": {
+      "label": "Wikipedia · Shift register",
+      "url": "https://en.wikipedia.org/wiki/Shift_register"
+    }
+  },
+  "sem2_de_2023_73_q7_s1": {
+    "text": "Minimize the following expression using k-map<br/> \\( f(P,Q,R,S) = \\Sigma m(0,1,4,5,7,12,13) \\)",
+    "body": "**Given:** $f(P,Q,R,S) = \\Sigma m(0, 1, 4, 5, 7, 12, 13)$.\n**K-Map Groupings** *(verified across all 16 truth-table rows)*:\n- Quad **(0, 1, 4, 5)** $\\implies P'R'$\n- Quad **(4, 5, 12, 13)** $\\implies QR'$\n- Pair **(5, 7)** $\\implies P'QS$\n\n$$\\boxed{f(P,Q,R,S) = P'R' + QR' + P'QS}$$",
+    "citation": {
+      "label": "Wikipedia · Karnaugh map",
+      "url": "https://en.wikipedia.org/wiki/Karnaugh_map"
+    }
+  },
+  "sem2_de_2023_73_q8_s1": {
+    "text": "Describe the procedure to design Mod-6 counter.",
+    "body": "**Mod-6 Counter Design Procedure** (counts $0 \\to 1 \\to 2 \\to 3 \\to 4 \\to 5 \\to 0$):\n- Needs $\\lceil \\log_2 6 \\rceil = \\mathbf{3}$ flip-flops ($Q_2 Q_1 Q_0$).\n- **Asynchronous (Ripple) Method:** Build a 3-bit ripple counter and decode state **6 (110)** via a 2-input NAND gate ($\\overline{Q_2 Q_1}$) wired to the active-LOW asynchronous **$\\overline{\\text{CLR}}$** pins of all three flip-flops.\n- **Synchronous Method:** Build the 6-state transition table (unused 6, 7 → 0), compute JK/D/T excitation inputs, minimize with K-maps, and drive all flip-flops from a common clock.",
+    "citation": {
+      "label": "Wikipedia · Counter (digital)",
+      "url": "https://en.wikipedia.org/wiki/Counter_(digital)"
+    }
+  },
+  "sem2_de_2023_74_q1_s1": {
+    "text": "Draw Truth table of JK flip flop.",
+    "body": "**JK Flip-Flop Truth Table (active clock edge):**\n| $J$ | $K$ | $Q^+$ | Action |\n|---|---|---|---|\n| 0 | 0 | $Q$ | Hold |\n| 0 | 1 | 0 | Reset |\n| 1 | 0 | 1 | Set |\n| 1 | 1 | $\\overline{Q}$ | Toggle |",
+    "citation": {
+      "label": "Wikipedia · Flip-flop (electronics)",
+      "url": "https://en.wikipedia.org/wiki/Flip-flop_(electronics)"
+    }
+  },
+  "sem2_de_2023_74_q1_s2": {
+    "text": "Convert the Decimal number (108.025) to their binary equivalent.",
+    "body": "**Convert $(108.025)_{10} \\to$ Binary:**\n- **Integer part:** $108 = 64 + 32 + 8 + 4 = \\mathbf{1101100_2}$.\n- **Fractional part** (multiply repeatedly by 2):\n  $0.025\\times 2 = 0.05$ (**0**), $0.10$ (**0**), $0.20$ (**0**), $0.40$ (**0**), $0.80$ (**0**), $1.60$ (**1**), $1.20$ (**1**), $0.40$ (**0**)... (repeats **0011**).\n$$(108.025)_{10} = \\mathbf{(1101100.0000\\overline{0110})_2} \\approx \\mathbf{1101100.00000110_2}$$",
+    "citation": {
+      "label": "Wikipedia · Two's complement",
+      "url": "https://en.wikipedia.org/wiki/Two%27s_complement"
+    }
+  },
+  "sem2_de_2023_74_q1_s3": {
+    "text": "Draw the truth table and logic circuit of Half-adder.",
+    "body": "**Half Adder** adds two 1-bit inputs $(A, B)$:\n- **Sum:** $S = A \\oplus B$ (XOR gate)\n- **Carry:** $C = A \\cdot B$ (AND gate)\n\n| $A$ | $B$ | $S$ | $C$ |\n|---|---|---|---|\n| 0 | 0 | 0 | 0 |\n| 0 | 1 | 1 | 0 |\n| 1 | 0 | 1 | 0 |\n| 1 | 1 | 0 | 1 |",
+    "citation": {
+      "label": "Wikipedia · Adder (electronics)",
+      "url": "https://en.wikipedia.org/wiki/Adder_(electronics)"
+    }
+  },
+  "sem2_de_2023_74_q1_s4": {
+    "text": "Write the difference between combinational &amp; Sequential circuit.",
+    "body": "**Combinational circuits** produce outputs solely from **present inputs** (no memory/clock; adders, MUXes). **Sequential circuits** depend on **both present inputs and past state** stored in flip-flops (counters, shift registers).",
+    "citation": {
+      "label": "Wikipedia · Finite-state machine",
+      "url": "https://en.wikipedia.org/wiki/Finite-state_machine"
+    }
+  },
+  "sem2_de_2023_74_q1_s5": {
+    "text": "Draw timing diagram of SR flip-flop.",
+    "body": "**SR Flip-Flop Timing Diagram Behavior (rising-edge triggered):** Sample $S$ and $R$ strictly at each **rising clock edge**:\n- $S=1, R=0 \\implies Q$ goes/stays **HIGH (1)**.\n- $S=0, R=1 \\implies Q$ goes/stays **LOW (0)**.\n- $S=0, R=0 \\implies Q$ **holds** previous level.\n- $S=1, R=1 \\implies$ **forbidden/invalid** state.\nBetween clock edges, $Q$ remains flat regardless of input glitches.",
+    "citation": {
+      "label": "Wikipedia · Flip-flop (electronics)",
+      "url": "https://en.wikipedia.org/wiki/Flip-flop_(electronics)"
+    }
+  },
+  "sem2_de_2023_74_q1_s6": {
+    "text": "Find 2's complement of 1011011.",
+    "body": "Given **1011011**: 1's complement = **0100100**; add 1 $\\implies$ **2's complement = 0100101**.",
+    "citation": {
+      "label": "Wikipedia · Two's complement",
+      "url": "https://en.wikipedia.org/wiki/Two%27s_complement"
+    }
+  },
+  "sem2_de_2023_74_q1_s7": {
+    "text": "Number of 2:1 mux requires designing 256:1 mux is",
+    "body": "Number of 2:1 MUXes for a **256:1 MUX** $= 256 - 1 = \\mathbf{255}$.",
+    "citation": {
+      "label": "Wikipedia · Multiplexer",
+      "url": "https://en.wikipedia.org/wiki/Multiplexer"
+    }
+  },
+  "sem2_de_2023_74_q1_s8": {
+    "text": "Add hexadecimal number 2ABC &amp; 98F2.",
+    "body": "$$\\text{2ABC}_{16} + \\text{98F2}_{16} = \\mathbf{\\text{C3AE}_{16}}$$",
+    "citation": {
+      "label": "Wikipedia · Two's complement",
+      "url": "https://en.wikipedia.org/wiki/Two%27s_complement"
+    }
+  },
+  "sem2_de_2023_74_q1_s9": {
+    "text": "Discuss Universal gates.",
+    "body": "**NAND** and **NOR** are **universal gates** because any Boolean function (AND, OR, NOT, XOR, sequential circuits) can be realized using exclusively NAND gates or exclusively NOR gates.",
+    "citation": {
+      "label": "Wikipedia · Logic gate",
+      "url": "https://en.wikipedia.org/wiki/Logic_gate"
+    }
+  },
+  "sem2_de_2023_74_q1_s10": {
+    "text": "What is the use of K-map?",
+    "body": "A **Karnaugh map (K-map)** is a Gray-code-ordered graphical tool for **simplifying Boolean expressions** into minimal SOP/POS forms with minimal gate count.",
+    "citation": {
+      "label": "Wikipedia · Karnaugh map",
+      "url": "https://en.wikipedia.org/wiki/Karnaugh_map"
+    }
+  },
+  "sem2_de_2023_74_q2_s1": {
+    "text": "Implement the following function using only NAND gate \\( F(A,B,C)=\\Sigma m(0,1,2,3,7) \\).",
+    "body": "**Given:** $F(A,B,C) = \\Sigma m(0,1,2,3,7)$.\n- Quad **(0,1,2,3)** $\\implies A'$\n- Pair **(3,7)** $\\implies BC$\n\n**Minimal SOP** *(verified across all 8 rows)*: $F = \\mathbf{A' + BC}$.\n**NAND-Only Form** (De Morgan):\n$$F = \\overline{\\overline{A'} \\cdot \\overline{BC}} = \\overline{A \\cdot \\overline{BC}}$$\nImplement with just **two 2-input NAND gates**: $G_1 = \\overline{BC}$, then $F = \\overline{A \\cdot G_1}$.",
+    "citation": {
+      "label": "Wikipedia · Karnaugh map",
+      "url": "https://en.wikipedia.org/wiki/Karnaugh_map"
+    }
+  },
+  "sem2_de_2023_74_q3_s1": {
+    "text": "Realize XNOR logic function using NAND gate only.",
+    "body": "**XNOR Using NAND Gates Only (5 × 2-input NAND gates):** Build XOR with 4 NAND gates ($G_1 = \\overline{AB}$, $G_2 = \\overline{A\\cdot G_1}$, $G_3 = \\overline{B\\cdot G_1}$, $G_4 = \\overline{G_2\\cdot G_3} = A\\oplus B$), then invert with a 5th NAND gate ($G_5 = \\overline{G_4\\cdot G_4} = A\\odot B$).",
+    "citation": {
+      "label": "Wikipedia · Logic gate",
+      "url": "https://en.wikipedia.org/wiki/Logic_gate"
+    }
+  },
+  "sem2_de_2023_74_q3_s2": {
+    "text": "Simplify \\( Y=ABC+AB\\overline{C}+A\\overline{B}C \\)",
+    "body": "$$Y = ABC + AB\\overline{C} + A\\overline{B}C = AB + A\\overline{B}C = \\mathbf{A(B + C) = AB + AC}$$",
+    "citation": {
+      "label": "Wikipedia · Boolean algebra",
+      "url": "https://en.wikipedia.org/wiki/Boolean_algebra"
+    }
+  },
+  "sem2_de_2023_74_q4_s1": {
+    "text": "A logic circuit has four inputs A,B,C,D and output Y. Y=1 when A &amp; B are both 1, subjected to the condition that C and D are both low or both high. Design the logic circuit.",
+    "body": "$Y = 1$ when $A=1, B=1$ AND ($C, D$ both 0 or both 1):\n$$Y = \\mathbf{AB(C'D' + CD) = AB(C \\odot D)}$$\nImplement with one 2-input **XNOR gate** $(C, D)$ feeding a **3-input AND gate** with $A$ and $B$.",
+    "citation": {
+      "label": "Wikipedia · Logic gate",
+      "url": "https://en.wikipedia.org/wiki/Logic_gate"
+    }
+  },
+  "sem2_de_2023_74_q5_s1": {
+    "text": "Explain Master-slave flip flop. What are race around condition?. How it can be circumvented with the help of Master-slave flip flop.",
+    "body": "**Race-Around Condition:** In a level-triggered JK flip-flop with $J=K=1$, if clock HIGH width $t_p > t_{pd}$, the output toggles repeatedly and unpredictably during a single clock pulse.\n**Master–Slave Fix:** Cascades a **Master** (clocked by CLK) and a **Slave** (clocked by $\\overline{\\text{CLK}}$). While CLK = 1, the master tracks inputs while the slave holds steady; when CLK falls to 0, the master freezes and the slave copies its output—allowing **at most one toggle per clock cycle**.",
+    "citation": {
+      "label": "Wikipedia · Flip-flop (electronics)",
+      "url": "https://en.wikipedia.org/wiki/Flip-flop_(electronics)"
+    }
+  },
+  "sem2_de_2023_74_q6_s1": {
+    "text": "Design 8 to 3 line Encoder circuit.",
+    "body": "**8-to-3 Line Encoder** (inputs $D_0\\text{–}D_7$, outputs $Y_2 Y_1 Y_0$):\n$$Y_2 = D_4+D_5+D_6+D_7, \\qquad Y_1 = D_2+D_3+D_6+D_7, \\qquad Y_0 = D_1+D_3+D_5+D_7$$\nBuilt with **three 4-input OR gates**.",
+    "citation": {
+      "label": "Wikipedia · Priority encoder",
+      "url": "https://en.wikipedia.org/wiki/Priority_encoder"
+    }
+  },
+  "sem2_de_2023_74_q6_s2": {
+    "text": "Implement NAND gate using TTL logic family.",
+    "body": "**TTL NAND Gate:** Multi-emitter input transistor $Q_1$ → phase splitter $Q_2$ → **totem-pole output** ($Q_3, D, Q_4$). Any LOW input holds $Q_2, Q_4$ OFF and $Q_3$ ON (**HIGH output**); all inputs HIGH drive $Q_2, Q_4$ ON and $Q_3$ OFF (**LOW output**).",
+    "citation": {
+      "label": "Wikipedia · Transistor–transistor logic",
+      "url": "https://en.wikipedia.org/wiki/Transistor%E2%80%93transistor_logic"
+    }
+  },
+  "sem2_de_2023_74_q7_s1": {
+    "text": "Summarize the design procedure for a synchronous sequential circuit.",
+    "body": "**Synchronous Sequential Design Procedure:** (1) State diagram from spec; (2) State table & state minimization; (3) Binary state assignment; (4) Flip-flop selection & excitation table; (5) K-map minimization of FF input & output equations; (6) Logic circuit schematic & unused-state verification.",
+    "citation": {
+      "label": "Wikipedia · Finite-state machine",
+      "url": "https://en.wikipedia.org/wiki/Finite-state_machine"
+    }
+  },
+  "sem2_de_2023_74_q8_s1": {
+    "text": "Explain the working of R-2R Ladder DAC.",
+    "body": "**R–2R Ladder DAC:** Uses only two resistor values (**$R$ and $2R$**), presenting uniform impedance **$R$** at every ladder node and scaling each bit's weight by $\\frac{1}{2}$ toward LSB:\n$$V_{\\text{out}} = -V_{\\text{ref}}\\frac{R_f}{R}\\sum_{k=0}^{n-1}\\frac{b_{n-1-k}}{2^{k+1}}$$",
+    "citation": {
+      "label": "Wikipedia · Digital-to-analog converter",
+      "url": "https://en.wikipedia.org/wiki/Digital-to-analog_converter"
+    }
+  },
+  "sem2_de_2023_74_q8_s2": {
+    "text": "Design 3-bit binary counter using T flip-flop.",
+    "body": "**3-Bit Synchronous Binary Up-Counter Using T Flip-Flops** ($0 \\to 1 \\to \\dots \\to 7 \\to 0$):\n- **$T_0 = \\mathbf{1}$** (toggles every clock pulse)\n- **$T_1 = \\mathbf{Q_0}$** (toggles when $Q_0 = 1$)\n- **$T_2 = \\mathbf{Q_1 Q_0}$** (toggles when $Q_1 = Q_0 = 1$)\nDrive all three T flip-flops from a **common clock**; connect one 2-input AND gate for $T_2$.",
+    "citation": {
+      "label": "Wikipedia · Counter (digital)",
+      "url": "https://en.wikipedia.org/wiki/Counter_(digital)"
+    }
+  },
+  "sem2_de_2023_74_q9_s1": {
+    "text": "(a) Binary Parallel Adder",
+    "body": "**Binary Parallel Adder:** Cascades $n$ full adders with $C_{\\text{out}}$ chained to next $C_{\\text{in}}$ (e.g., 4-bit **IC 7483**) to add two $n$-bit numbers simultaneously; carry-lookahead variants eliminate ripple delay.",
+    "citation": {
+      "label": "Wikipedia · Adder (electronics)",
+      "url": "https://en.wikipedia.org/wiki/Adder_(electronics)"
+    }
+  },
+  "sem2_de_2023_74_q9_s2": {
+    "text": "(b) Digital IC logic families",
+    "body": "**Digital IC Logic Families:** **TTL** (BJT, fast, 5 V), **CMOS** (MOS, near-zero static power, dominant in modern VLSI), **ECL** (ultra-fast non-saturated BJT, high power), and **BiCMOS** (combines CMOS low power with BJT drive strength).",
+    "citation": {
+      "label": "Wikipedia · Transistor–transistor logic",
+      "url": "https://en.wikipedia.org/wiki/Transistor%E2%80%93transistor_logic"
+    }
+  },
+  "sem2_de_2020_75_q2_s1": {
+    "text": "(a) Design an excess-3 to BCD code converter using minimum number of NAND gates.",
+    "body": "**Excess-3 ($E_3 E_2 E_1 E_0$) → BCD ($B_3 B_2 B_1 B_0 = E - 3$)** *(valid Excess-3 inputs: **3 to 12**, others don't-cares)*:\n- $B_3 = E_3 E_2 + E_3 E_1 E_0$\n- $B_2 = E_2' E_1' + E_2' E_0' + E_2 E_1 E_0 = \\overline{E_2 \\oplus (E_1 + E_0)}$\n- $B_1 = E_1 \\oplus E_0$\n- $B_0 = \\overline{E_0}$\nConvert each SOP expression to two-level **NAND–NAND** using De Morgan's theorem (double complementation).",
+    "citation": {
+      "label": "Wikipedia · Gray code",
+      "url": "https://en.wikipedia.org/wiki/Gray_code"
+    }
+  },
+  "sem2_de_2020_75_q2_s2": {
+    "text": "(b) Prove the following:<br/> \\( A \\oplus B = \\overline{A} \\oplus \\overline{B} \\)<br/> \\( A \\oplus \\overline{B} = \\overline{A \\oplus B} = \\overline{A} \\oplus B \\)",
+    "body": "**(1) Prove $A \\oplus B = \\overline{A} \\oplus \\overline{B}$:**\n$$\\overline{A} \\oplus \\overline{B} = (\\overline{A})\\cdot(\\overline{\\overline{B}}) + (\\overline{\\overline{A}})\\cdot(\\overline{B}) = \\overline{A}B + A\\overline{B} = A \\oplus B \\qquad \\text{(Q.E.D.)}$$\n\n**(2) Prove $A \\oplus \\overline{B} = \\overline{A \\oplus B} = \\overline{A} \\oplus B$:**\n- $A \\oplus \\overline{B} = A B + \\overline{A}\\,\\overline{B} = A \\odot B$\n- $\\overline{A \\oplus B} = \\overline{A\\overline{B} + \\overline{A}B} = (\\overline{A} + B)(A + \\overline{B}) = AB + \\overline{A}\\,\\overline{B}$\n- $\\overline{A} \\oplus B = \\overline{A}\\,\\overline{B} + AB$\nAll three equal $AB + \\overline{A}\\,\\overline{B}$ (**XNOR**). *(Q.E.D.)*",
+    "citation": {
+      "label": "Wikipedia · Boolean algebra",
+      "url": "https://en.wikipedia.org/wiki/Boolean_algebra"
+    }
+  },
+  "sem2_de_2020_75_q3_s1": {
+    "text": "(a) How can we implement preset and clear inputs in a flip-flop? Explain with the help of a diagram and list their uses.",
+    "body": "**Asynchronous Preset ($\\overline{\\text{PRE}}$) & Clear ($\\overline{\\text{CLR}}$) Inputs** are wired directly as extra inputs into the **cross-coupled NAND/NOR output latch gates** of a flip-flop, **bypassing the clock** completely:\n- $\\overline{\\text{PRE}} = 0, \\overline{\\text{CLR}} = 1 \\implies$ immediately forces **$Q = 1$**.\n- $\\overline{\\text{PRE}} = 1, \\overline{\\text{CLR}} = 0 \\implies$ immediately forces **$Q = 0$**.\n- Both $= 1$: normal clocked operation.\n**Uses:** Power-on reset initialization, building asynchronous Mod-$N$ counters, and loading parallel data into registers.",
+    "citation": {
+      "label": "Wikipedia · Flip-flop (electronics)",
+      "url": "https://en.wikipedia.org/wiki/Flip-flop_(electronics)"
+    }
+  },
+  "sem2_de_2020_75_q3_s2": {
+    "text": "(b) Design a Mod 9 counter using T flip-flops.",
+    "body": "**Synchronous Mod-9 Counter Using 4 T Flip-Flops** ($0 \\to 1 \\to \\dots \\to 8 \\to 0$; unused states 9–15 as don't-cares):\n\n| $Q_3 Q_2 Q_1 Q_0$ | Next | $T_3 T_2 T_1 T_0$ |\n|---|---|---|\n| 0000 | 0001 | 0001 |\n| 0001 | 0010 | 0011 |\n| 0010 | 0011 | 0001 |\n| 0011 | 0100 | 0111 |\n| 0100 | 0101 | 0001 |\n| 0101 | 0110 | 0011 |\n| 0110 | 0111 | 0001 |\n| 0111 | 1000 | 1111 |\n| 1000 | 0000 | 1000 |\n\n**Minimized T-Input Equations** *(verified for all 9 states)*:\n$$T_3 = Q_3 + Q_2 Q_1 Q_0, \\qquad T_2 = Q_1 Q_0, \\qquad T_1 = Q_3' Q_0, \\qquad T_0 = Q_3'$$",
+    "citation": {
+      "label": "Wikipedia · Counter (digital)",
+      "url": "https://en.wikipedia.org/wiki/Counter_(digital)"
+    }
+  },
+  "sem2_de_2020_75_q4_s1": {
+    "text": "(a) Explain internal organization of \\( 16 \\times 2 \\) memory chips using suitable diagrams. Calculate the maximum rate at which data can be stored and read for a memory having following timing parameters:",
+    "body": "A **$16 \\times 2$ memory chip** holds **16 words of 2 bits each** (total 32 bits): requires **4 address lines** ($2^4 = 16$) feeding a **4×16 row decoder**, **2 bidirectional data lines** ($D_0, D_1$), **Chip Select ($\\overline{\\text{CS}}$)**, and **$R/\\overline{W}$** control.\n\n*Note: The specific timing parameters (write/read cycle times $t_{WC}, t_{RC}$) were **omitted** in the digitized paper text.* Once provided, compute maximum rates as $f_{W,\\max} = 1/t_{WC}$ and $f_{R,\\max} = 1/t_{RC}$.",
+    "citation": {
+      "label": "Wikipedia · Static random-access memory",
+      "url": "https://en.wikipedia.org/wiki/Static_random-access_memory"
+    }
+  },
+  "sem2_de_2020_75_q4_s2": {
+    "text": "(b) Differentiate between Word Capacity and Word Size. Design a \\( 16 \\times 8 \\) CAM, using \\( 8 \\times 2 \\) CAM chips.",
+    "body": "- **Word Capacity:** Total **number of words** stored in memory (e.g., 16 words).\n- **Word Size:** Number of **bits per word** (e.g., 8 bits).\n\n**Designing a $16 \\times 8$ CAM Using $8 \\times 2$ CAM Chips:**\n- **Depth expansion (words):** $16 / 8 = \\mathbf{2}$ rows.\n- **Width expansion (bits):** $8 / 2 = \\mathbf{4}$ columns.\n- **Total chips required:** $2 \\times 4 = \\mathbf{8}$ chips.\nEach row of 4 chips shares the same 2-bit search/data slices concatenated to 8 bits (combining their 4 match outputs with an **AND gate** per word line).",
+    "citation": {
+      "label": "Wikipedia · Static random-access memory",
+      "url": "https://en.wikipedia.org/wiki/Static_random-access_memory"
+    }
+  },
+  "sem2_de_2020_75_q5_s1": {
+    "text": "(a) Define resolution, linearity, accuracy and settling time of D/A converters. A typical D/A converter has a full-scale analog output of 10 V and accepts 6 binary bits as input. What will be the voltage corresponding to each analog step?",
+    "body": "- **Resolution:** Smallest analog step per 1-LSB change.\n- **Linearity:** Deviation of transfer curve from an ideal straight line (INL/DNL).\n- **Accuracy:** Worst-case error relative to ideal expected output.\n- **Settling Time:** Time for output to settle within $\\pm \\frac{1}{2}$ LSB after code change.\n\n**6-Bit DAC Step Size ($V_{\\text{FS}} = 10\\text{ V}$):**\n$$\\Delta V = \\frac{10\\text{ V}}{2^6 - 1} = \\frac{10}{63} \\approx \\mathbf{0.1587\\text{ V}} \\quad (158.7\\text{ mV})$$\n*(Using $2^6 = 64$ convention gives $10/64 = \\mathbf{0.1563\\text{ V}}$.)*",
+    "citation": {
+      "label": "Wikipedia · Digital-to-analog converter",
+      "url": "https://en.wikipedia.org/wiki/Digital-to-analog_converter"
+    }
+  },
+  "sem2_de_2020_75_q5_s2": {
+    "text": "(b) Design a 3-bit parallel comparator A/D converter that provides output in 2's complement format.",
+    "body": "A **3-bit flash (parallel comparator) ADC** with **2's complement output** uses 7 comparators against equally spaced reference taps across $[-V_{\\text{ref}}, +V_{\\text{ref}}]$ feeding a custom **thermometer-to-2's-complement encoder** mapping levels $-4\\text{ to }+3$ to binary **100..111, 000..011**.",
+    "citation": {
+      "label": "Wikipedia · Analog-to-digital converter",
+      "url": "https://en.wikipedia.org/wiki/Analog-to-digital_converter"
+    }
+  },
+  "sem2_de_2020_75_q6_s1": {
+    "text": "(a) Design a BCD to 7-segment display decoder circuit using logic gates.",
+    "body": "**BCD (A,B,C,D) → 7-Segment Decoder** (active-HIGH common-cathode):\n- $a = A+C+BD+B'D'$, $b = B'+C'D'+CD$, $c = B+C'+D$,\n- $d = B'D'+CD'+BC'D+B'C+A$, $e = B'D'+CD'$,\n- $f = A+C'D'+BC'+BD'$, $g = A+BC'+B'C+CD'$.",
+    "citation": {
+      "label": "Wikipedia · Binary decoder",
+      "url": "https://en.wikipedia.org/wiki/Binary_decoder"
+    }
+  },
+  "sem2_de_2020_75_q6_s2": {
+    "text": "(b) Design full adder using the following: (i) 8:1 mux (ii) 4:1 mux",
+    "body": "- **(i) Full Adder Using Two 8:1 MUXes** (select $A, B, C_{\\text{in}}$): Sum ties $I_{1,2,4,7} = 1$, rest $0$; Carry ties $I_{3,5,6,7} = 1$, rest $0$.\n- **(ii) Full Adder Using Two 4:1 MUXes** (select $A, B$, input $C_{\\text{in}}$): Sum uses $(C_{\\text{in}}, \\overline{C_{\\text{in}}}, \\overline{C_{\\text{in}}}, C_{\\text{in}})$; Carry uses $(0, C_{\\text{in}}, C_{\\text{in}}, 1)$.",
+    "citation": {
+      "label": "Wikipedia · Multiplexer",
+      "url": "https://en.wikipedia.org/wiki/Multiplexer"
+    }
+  },
+  "sem2_de_2020_75_q7_s1": {
+    "text": "(a) On the following graph, inputs CLK and D are shown: . They are inputs to a D latch and a positive edge triggered D flip-flop. Assuming initial output 0, draw the output waveform for flip-flop and latch. Do the two outputs differ? If so, why?",
+    "body": "*Note: The **CLK and D timing waveform graph is missing** from the digitized paper text.*\n\n**How the Two Outputs Differ:**\n- **D Latch (level-triggered):** Transparent while **CLK = HIGH** — any change in $D$ passes immediately through to $Q$, freezing only when CLK goes LOW.\n- **Positive Edge-Triggered D Flip-Flop:** Samples $D$ **strictly at the rising edge** ($0 \\to 1$) of CLK and ignores all changes to $D$ during the rest of the HIGH or LOW period.\nTherefore, **yes, they differ** whenever $D$ changes while CLK is HIGH.",
+    "citation": {
+      "label": "Wikipedia · Flip-flop (electronics)",
+      "url": "https://en.wikipedia.org/wiki/Flip-flop_(electronics)"
+    }
+  },
+  "sem2_de_2020_75_q7_s2": {
+    "text": "(b) Explain SIPO and SISO operations of shift register with relevant logic diagrams and truth tables.",
+    "body": "- **SISO (Serial-In Serial-Out):** Bits enter $D_0$ one per clock and exit $Q_{n-1}$ after $n$ clocks (delay line).\n- **SIPO (Serial-In Parallel-Out):** Bits shift in serially over $n$ clocks and are read **simultaneously** from $Q_0\\text{–}Q_{n-1}$ (serial-to-parallel receiver, e.g., **74HC595**).",
+    "citation": {
+      "label": "Wikipedia · Shift register",
+      "url": "https://en.wikipedia.org/wiki/Shift_register"
+    }
+  },
+  "sem2_de_2020_75_q8_s1": {
+    "text": "(a) Identify the following logic functions implemented at F:",
+    "body": "*Note: The circuit/diagram defining logic output **F** is **missing** from the digitized paper text.* No logic expression is fabricated without the original figure.",
+    "citation": {
+      "label": "Wikipedia · Logic gate",
+      "url": "https://en.wikipedia.org/wiki/Logic_gate"
+    }
+  },
+  "sem2_de_2020_75_q8_s2": {
+    "text": "(b) Implement the following CMOS logics: <br/> (i) \\( \\overline{AB(A+B)} \\) <br/> (ii) \\( \\overline{((CD) + B)A} \\)",
+    "body": "In static **CMOS** ($F = \\overline{g}$), build the **PDN (NMOS)** directly from $g$ (AND = series, OR = parallel) and the **PUN (PMOS)** as its **dual** (AND = parallel, OR = series):\n- **(i) $F = \\overline{AB(A+B)}$** (simplifies to $\\overline{AB}$, standard NAND; drawn literally: **PDN** = series $A, B$ in series with parallel $(A, B)$; **PUN** = parallel $(A, B)$ in parallel with series $(A, B)$).\n- **(ii) $F = \\overline{((CD) + B)A}$:**\n  - **PDN (NMOS):** **$A$** in **series** with **[parallel branch: $B$ $\\parallel$ (series $C, D$)]**.\n  - **PUN (PMOS):** **$A$** in **parallel** with **[series branch: $B$ in series with parallel $(C, D)$]**.",
+    "citation": {
+      "label": "Wikipedia · CMOS",
+      "url": "https://en.wikipedia.org/wiki/CMOS"
+    }
+  },
+  "sem2_de_2020_75_q9_s1": {
+    "text": "(a) What are weighted, non-weighted, cyclic and self-complementary codes? Explain each with examples.",
+    "body": "- **Weighted codes:** Fixed positional weights (**8421 BCD, 2421**).\n- **Non-weighted codes:** No positional weights (**Excess-3, Gray code**).\n- **Cyclic codes:** Adjacent values differ by **1 bit** (**Gray code**).\n- **Self-complementary codes:** 9's complement = bitwise 1's complement (**Excess-3, 2421**).",
+    "citation": {
+      "label": "Wikipedia · Gray code",
+      "url": "https://en.wikipedia.org/wiki/Gray_code"
+    }
+  },
+  "sem2_de_2020_75_q9_s2": {
+    "text": "(b) Find the values of X in the following conversions:<br/> (i) \\( (95.10)_{10} \\) to \\( (X)_2 \\)<br/> (ii) \\( (70)_8 \\) to \\( (X)_2 \\)<br/> (iii) \\( (168.16)_8 \\) to \\( (X)_{16} \\)",
+    "body": "- **(i) $(95.10)_{10} \\to$ Binary:** $95 = 64+16+8+4+2+1 = 1011111_2$; $0.10 = 0.0001100110\\dots_2$ $\\implies$ **$(1011111.0001100110\\dots)_2$**.\n- **(ii) $(70)_8 \\to$ Binary:** $7 = 111$, $0 = 000$ $\\implies$ **$(111000)_2$**.\n- **(iii) $(168.16)_8 \\to$ Hex:** **Invalid octal number** — digit **8** does not exist in base 8 (valid octal digits are only **0–7**).",
+    "citation": {
+      "label": "Wikipedia · Two's complement",
+      "url": "https://en.wikipedia.org/wiki/Two%27s_complement"
+    }
   }
 }
