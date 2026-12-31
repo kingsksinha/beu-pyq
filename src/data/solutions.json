@@ -59227,5 +59227,4274 @@
       "url": "https://en.wikipedia.org/wiki/Braking_distance"
     },
     "index": 1
+  },
+  "sem2_analog-electronics_2025_103302_q1_s1": {
+    "text": "For a phase shift oscillator with equal RC sections, frequency is",
+    "options": [
+      "1/2πRC",
+      "1/πRC",
+      "1/(2πRC√6)",
+      "1/RC"
+    ],
+    "body": "For a standard three-section equal-RC phase-shift oscillator, the oscillation frequency is \\(f = \\frac{1}{2\\pi R C \\sqrt{6}}\\).",
+    "citation": {
+      "label": "Wikipedia — Phase-shift oscillator",
+      "url": "https://en.wikipedia.org/wiki/Phase-shift_oscillator"
+    },
+    "index": 2
+  },
+  "sem2_analog-electronics_2025_103302_q1_s2": {
+    "text": "In a Zener regulator, maximum power dissipation occurs when",
+    "options": [
+      "The Load current is maximum",
+      "Input voltage is minimum",
+      "The Load current is minimum",
+      "Zener is off"
+    ],
+    "body": "In a shunt Zener voltage regulator, \\(I_Z = I_S - I_L\\). At maximum input voltage and minimum load current, Zener current — and thus Zener power dissipation \\(V_Z I_Z\\) — is maximum.",
+    "citation": {
+      "label": "Wikipedia — Zener diode",
+      "url": "https://en.wikipedia.org/wiki/Zener_diode"
+    },
+    "index": 2
+  },
+  "sem2_analog-electronics_2025_103302_q1_s3": {
+    "text": "An 8-bit ADC with a 5V reference has a resolution",
+    "options": [
+      "19.53 mV",
+      "10 mV",
+      "5 mV",
+      "2.5 mV"
+    ],
+    "body": "Resolution (LSB step) = \\(\\frac{5\\text{ V}}{2^8} = \\frac{5}{256}\\text{ V} \\approx 19.53\\text{ mV}\\).",
+    "citation": {
+      "label": "Wikipedia — Analog-to-digital converter",
+      "url": "https://en.wikipedia.org/wiki/Analog-to-digital_converter"
+    },
+    "index": 0
+  },
+  "sem2_analog-electronics_2025_103302_q1_s4": {
+    "text": "In BJT, high-frequency response is limited by",
+    "options": [
+      "Resistances",
+      "Inductance",
+      "Capacitances",
+      "Power"
+    ],
+    "body": "Internal junction capacitances (base–emitter \\(C_\\pi\\) and base–collector Miller capacitance \\(C_\\mu\\)) limit the high-frequency gain and bandwidth of a BJT.",
+    "citation": {
+      "label": "Wikipedia — Bipolar junction transistor",
+      "url": "https://en.wikipedia.org/wiki/Bipolar_junction_transistor"
+    },
+    "index": 2
+  },
+  "sem2_analog-electronics_2025_103302_q1_s5": {
+    "text": "A silicon diode at 300K carries 1 mA at 0.7V. The current at 0.8V is approximately",
+    "options": [
+      "2 mA",
+      "5 mA",
+      "10 mA",
+      "20 mA"
+    ],
+    "body": "Ungraded: By the Shockley diode equation, \\(I_2/I_1 \\approx e^{\\Delta V / (\\eta V_T)}\\) with \\(\\Delta V = 0.1\\text{ V}\\) and \\(V_T \\approx 25.85\\text{ mV}\\). The ideality factor \\(\\eta\\) is not given (\\(\\eta = 1 \\implies 47.9\\text{ mA}\\); \\(\\eta = 2 \\implies 6.9\\text{ mA}\\)), and neither exact value is listed.",
+    "citation": {
+      "label": "Wikipedia — Shockley diode equation",
+      "url": "https://en.wikipedia.org/wiki/Shockley_diode_equation"
+    }
+  },
+  "sem2_analog-electronics_2025_103302_q1_s6": {
+    "text": "In a PN junction under forward bias, the depletion region",
+    "options": [
+      "Widens",
+      "Narrows",
+      "Remains same",
+      "Breaks"
+    ],
+    "body": "Applying forward bias opposes the built-in barrier potential of a p–n junction, causing the depletion region to narrow.",
+    "citation": {
+      "label": "Wikipedia — p–n junction",
+      "url": "https://en.wikipedia.org/wiki/P%E2%80%93n_junction"
+    },
+    "index": 1
+  },
+  "sem2_analog-electronics_2025_103302_q1_s7": {
+    "text": "MOSFET, in saturation region",
+    "options": [
+      "V_(DS) < V_(GS) − V_(T)",
+      "V_(DS) > V_(GS) − V_(T)",
+      "V_(GS) < V_(T)",
+      "None"
+    ],
+    "body": "An n-channel enhancement MOSFET operates in saturation (active/pinch-off) when \\(V_{GS} > V_T\\) and \\(V_{DS} > V_{GS} - V_T\\).",
+    "citation": {
+      "label": "Wikipedia — MOSFET",
+      "url": "https://en.wikipedia.org/wiki/MOSFET"
+    },
+    "index": 1
+  },
+  "sem2_analog-electronics_2025_103302_q1_s8": {
+    "text": "In reverse bias, diode behaves like",
+    "options": [
+      "Short circuit",
+      "Open circuit",
+      "Capacitor",
+      "Inductor"
+    ],
+    "body": "An ideal p–n junction diode under reverse bias blocks current flow and behaves like an open circuit.",
+    "citation": {
+      "label": "Wikipedia — p–n junction",
+      "url": "https://en.wikipedia.org/wiki/P%E2%80%93n_junction"
+    },
+    "index": 1
+  },
+  "sem2_analog-electronics_2025_103302_q1_s9": {
+    "text": "MOSFET acts as current source in",
+    "options": [
+      "Cutoff",
+      "Triode",
+      "Saturation",
+      "Breakdown"
+    ],
+    "body": "In its saturation region, a MOSFET's drain current is controlled mainly by \\(V_{GS}\\) and is nearly independent of \\(V_{DS}\\), so it acts as a voltage-controlled current source.",
+    "citation": {
+      "label": "Wikipedia — MOSFET",
+      "url": "https://en.wikipedia.org/wiki/MOSFET"
+    },
+    "index": 2
+  },
+  "sem2_analog-electronics_2025_103302_q1_s10": {
+    "text": "In an op-amp circuit, slew rate limits",
+    "options": [
+      "Gain",
+      "Frequency response",
+      "Rate of output change",
+      "Offset"
+    ],
+    "body": "Slew rate is defined as the maximum rate of change of an operational amplifier's output voltage (\\(dV_{\\text{out}}/dt\\)), usually expressed in \\(\\text{V/}\\mu\\text{s}\\).",
+    "citation": {
+      "label": "Wikipedia — Slew rate",
+      "url": "https://en.wikipedia.org/wiki/Slew_rate"
+    },
+    "index": 2
+  },
+  "sem2_be_2020_18_q1_s1": {
+    "text": "Which of the following expressions represents the correct formula for the density of electrons occupying the donor level?",
+    "options": [
+      "\\( n_d = N_d - N_d^+ \\)",
+      "\\( n_d = N_d - N_d \\)",
+      "\\( n_d = N_d + N_d^+ \\)",
+      "\\( n_d = N_d + N_d^- \\)"
+    ],
+    "body": "If \\(N_d\\) is the total donor concentration and \\(N_d^+\\) is the ionized donor concentration, the density of unionized donors (electrons still occupying the donor level) is \\(n_d = N_d - N_d^+\\).",
+    "citation": {
+      "label": "Wikipedia — Extrinsic semiconductor",
+      "url": "https://en.wikipedia.org/wiki/Extrinsic_semiconductor"
+    },
+    "index": 0
+  },
+  "sem2_be_2020_18_q1_s2": {
+    "text": "What is the ripple factor of a half-wave rectifier?",
+    "options": [
+      "0.31",
+      "0.48",
+      "0.707",
+      "1.21"
+    ],
+    "body": "The ripple factor of an unfiltered half-wave rectifier is \\(\\gamma = \\sqrt{(I_{\\text{rms}}/I_{\\text{dc}})^2 - 1} = \\sqrt{(\\pi/2)^2 - 1} \\approx 1.21\\).",
+    "citation": {
+      "label": "Wikipedia — Rectifier",
+      "url": "https://en.wikipedia.org/wiki/Rectifier"
+    },
+    "index": 3
+  },
+  "sem2_be_2020_18_q1_s3": {
+    "text": "Which of the following is true about the resistance of a Zener diode?",
+    "options": [
+      "It has an incremental resistance",
+      "It has dynamic resistance",
+      "The value of the resistance is the inverse of the slope of the i-v characteristics of the Zener diode",
+      "All of the above"
+    ],
+    "body": "In its breakdown region, a Zener diode exhibits a small dynamic/incremental resistance equal to the reciprocal slope (\\(\\Delta V_Z / \\Delta I_Z\\)) of its \\(I\\text{–}V\\) characteristic.",
+    "citation": {
+      "label": "Wikipedia — Zener diode",
+      "url": "https://en.wikipedia.org/wiki/Zener_diode"
+    },
+    "index": 3
+  },
+  "sem2_be_2020_18_q1_s4": {
+    "text": "Which of the following is true in construction of a transistor?",
+    "options": [
+      "The collector dissipates lesser power",
+      "The emitter supplies minority carriers",
+      "The collector is made physically larger than the emitter region",
+      "The collector collects minority charge carriers"
+    ],
+    "body": "In a BJT, the collector region is made physically larger than the emitter region so it can safely dissipate the greater heat generated at the reverse-biased collector–base junction.",
+    "citation": {
+      "label": "Wikipedia — Bipolar junction transistor",
+      "url": "https://en.wikipedia.org/wiki/Bipolar_junction_transistor"
+    },
+    "index": 2
+  },
+  "sem2_be_2020_18_q1_s5": {
+    "text": "Consider the following statements: A clamper circuit<br/> 1. adds or subtracts a d.c. voltage to a waveform<br/> 2. does not change the waveform<br/> 3. amplifies the waveform<br/> Which are correct?",
+    "options": [
+      "1, 2",
+      "1, 3",
+      "1, 2, 3",
+      "2, 3",
+      "None of the above"
+    ],
+    "body": "A clamper (DC restorer) shifts a waveform up or down by adding/subtracting a DC level (1) without changing the peak-to-peak shape of the waveform (2). It does not amplify the signal.",
+    "citation": {
+      "label": "Wikipedia — Clamper (electronics)",
+      "url": "https://en.wikipedia.org/wiki/Clamper_(electronics)"
+    },
+    "index": 0
+  },
+  "sem2_be_2020_18_q1_s6": {
+    "text": "For what kind of amplifications can the active region of the common-emitter configuration be used?",
+    "options": [
+      "Voltage",
+      "Current",
+      "Power",
+      "All of the above"
+    ],
+    "body": "Biased in its active region, a common-emitter (CE) BJT amplifier provides voltage gain, current gain, and therefore substantial power gain.",
+    "citation": {
+      "label": "Wikipedia — Bipolar junction transistor",
+      "url": "https://en.wikipedia.org/wiki/Bipolar_junction_transistor"
+    },
+    "index": 3
+  },
+  "sem2_be_2020_18_q1_s7": {
+    "text": "How does the FET operate before the pinch-off region with small value of drain-to-source voltage in accordance to the control of drain-to-source resistance by the bias voltage?",
+    "options": [
+      "As a voltage controlled resistor",
+      "As a voltage dependent resistor",
+      "As a voltage variable resistor",
+      "All of the above"
+    ],
+    "body": "In the ohmic (triode) region below pinch-off with small \\(V_{DS}\\), a JFET acts as a voltage-controlled / voltage-dependent / voltage-variable resistor.",
+    "citation": {
+      "label": "Wikipedia — JFET",
+      "url": "https://en.wikipedia.org/wiki/JFET"
+    },
+    "index": 3
+  },
+  "sem2_be_2020_18_q1_s8": {
+    "text": "A Junction FET can operate in",
+    "options": [
+      "depletion mode only",
+      "enhancement mode only",
+      "depletion and enhancement modes",
+      "neither depletion nor enhancement mode"
+    ],
+    "body": "A Junction Field-Effect Transistor (JFET) is inherently a normally-ON device that operates in depletion mode only.",
+    "citation": {
+      "label": "Wikipedia — JFET",
+      "url": "https://en.wikipedia.org/wiki/JFET"
+    },
+    "index": 0
+  },
+  "sem2_be_2020_18_q1_s9": {
+    "text": "Which of the following is not a property of an ideal operational amplifier?",
+    "options": [
+      "Zero input impedance",
+      "Infinite bandwidth",
+      "Infinite open-loop gain",
+      "Zero common-mode gain or conversely infinite common mode-rejection"
+    ],
+    "body": "An ideal op-amp has *infinite* input impedance (not zero), infinite open-loop gain, infinite bandwidth, and zero common-mode gain.",
+    "citation": {
+      "label": "Wikipedia — Operational amplifier",
+      "url": "https://en.wikipedia.org/wiki/Operational_amplifier"
+    },
+    "index": 0
+  },
+  "sem2_be_2020_18_q1_s10": {
+    "text": "Which among the following is the major responsible reason for the cause of 'slew rate'?",
+    "options": [
+      "Current limiting",
+      "Saturation of internal stages due to application of high frequency and amplitude signal",
+      "Both (i) and (ii)",
+      "None of the above"
+    ],
+    "body": "Slew-rate limiting in an op-amp is caused by finite internal bias current available to charge/discharge the compensation capacitor and saturation of internal gain stages at high frequency/amplitude.",
+    "citation": {
+      "label": "Wikipedia — Slew rate",
+      "url": "https://en.wikipedia.org/wiki/Slew_rate"
+    },
+    "index": 2
+  },
+  "sem2_building-planning-and-computer-aided-civil-engineering-drawing_2026_101402_q1_s1": {
+    "text": "In an inclusive building design, the user-centric approach primarily emphasizes",
+    "options": [
+      "Minimizing construction cost regardless of user needs",
+      "Providing identical circulation arrangements in every building",
+      "Prioritizing appearance over accessibility",
+      "Designing spaces according to the needs of diverse users"
+    ],
+    "body": "Inclusive, user-centric building design prioritizes usability, accessibility, and comfort for diverse occupants regardless of age or ability.",
+    "citation": {
+      "label": "Wikipedia — Universal design",
+      "url": "https://en.wikipedia.org/wiki/Universal_design"
+    },
+    "index": 3
+  },
+  "sem2_building-planning-and-computer-aided-civil-engineering-drawing_2026_101402_q1_s2": {
+    "text": "Which drawing provides a vertical view of a building as if it were cut by an imaginary vertical plane?",
+    "options": [
+      "Floor plan",
+      "Site plan",
+      "Section",
+      "Terrace plan"
+    ],
+    "body": "A section (cross-section) drawing shows the vertical interior view of a building as if sliced by an imaginary vertical cutting plane.",
+    "citation": {
+      "label": "Wikipedia — Architectural drawing",
+      "url": "https://en.wikipedia.org/wiki/Architectural_drawing"
+    },
+    "index": 2
+  },
+  "sem2_building-planning-and-computer-aided-civil-engineering-drawing_2026_101402_q1_s3": {
+    "text": "A building project requires a drawing showing the arrangement of the building within its plot, including access and surrounding features. Which drawing is most appropriate?",
+    "options": [
+      "Foundation plan",
+      "Structural section only",
+      "Door schedule",
+      "Site plan"
+    ],
+    "body": "A site plan depicts the layout of the building within its plot boundaries, including roads, access, setbacks, landscaping, and surrounding features.",
+    "citation": {
+      "label": "Wikipedia — Architectural drawing",
+      "url": "https://en.wikipedia.org/wiki/Architectural_drawing"
+    },
+    "index": 3
+  },
+  "sem2_building-planning-and-computer-aided-civil-engineering-drawing_2026_101402_q1_s4": {
+    "text": "Which fire-protection arrangement is specifically intended to distribute water automatically over a fire-affected area when activated?",
+    "options": [
+      "EPBX system",
+      "Sprinkler system",
+      "Lightning conductor",
+      "Automatic water-level controller"
+    ],
+    "body": "An automatic fire sprinkler system detects heat from a fire and discharges water automatically over the affected area.",
+    "citation": {
+      "label": "Wikipedia — Fire sprinkler system",
+      "url": "https://en.wikipedia.org/wiki/Fire_sprinkler_system"
+    },
+    "index": 1
+  },
+  "sem2_building-planning-and-computer-aided-civil-engineering-drawing_2026_101402_q1_s5": {
+    "text": "In a high-rise building, which system is intended to provide a vertical water-supply arrangement for firefighting?",
+    "options": [
+      "Ventilation duct",
+      "Domestic drainage stack",
+      "Rainwater downpipe",
+      "Wet or dry riser system"
+    ],
+    "body": "Wet and dry riser systems provide vertical firefighting water-supply standpipes running through the floors of a high-rise building.",
+    "citation": {
+      "label": "Wikipedia — Fire sprinkler system",
+      "url": "https://en.wikipedia.org/wiki/Fire_sprinkler_system"
+    },
+    "index": 3
+  },
+  "sem2_building-planning-and-computer-aided-civil-engineering-drawing_2026_101402_q1_s6": {
+    "text": "Which AutoCAD command is used to draw a straight-line segment between two specified points?",
+    "options": [
+      "Circle",
+      "Offset",
+      "Line",
+      "Trim"
+    ],
+    "body": "In AutoCAD, the `LINE` command creates straight-line segments between specified points.",
+    "citation": {
+      "label": "Wikipedia — AutoCAD",
+      "url": "https://en.wikipedia.org/wiki/AutoCAD"
+    },
+    "index": 2
+  },
+  "sem2_building-planning-and-computer-aided-civil-engineering-drawing_2026_101402_q1_s7": {
+    "text": "While preparing a floor plan, you want to create a rounded corner between two intersecting wall lines with a specified radius. Which command should you use?",
+    "options": [
+      "Fillet",
+      "Explode",
+      "Chamfer",
+      "Stretch"
+    ],
+    "body": "The AutoCAD `FILLET` command rounds the corner between two intersecting lines using a specified arc radius. (`CHAMFER` creates an angled bevel.)",
+    "citation": {
+      "label": "Wikipedia — AutoCAD",
+      "url": "https://en.wikipedia.org/wiki/AutoCAD"
+    },
+    "index": 0
+  },
+  "sem2_building-planning-and-computer-aided-civil-engineering-drawing_2026_101402_q1_s8": {
+    "text": "You have drawn a rectangular room and want to create an identical room at another location without altering the original. Which command is appropriate?",
+    "options": [
+      "Break",
+      "Erase",
+      "Copy",
+      "Scale"
+    ],
+    "body": "The AutoCAD `COPY` command duplicates selected objects at another location while leaving the original unchanged.",
+    "citation": {
+      "label": "Wikipedia — AutoCAD",
+      "url": "https://en.wikipedia.org/wiki/AutoCAD"
+    },
+    "index": 2
+  },
+  "sem2_building-planning-and-computer-aided-civil-engineering-drawing_2026_101402_q1_s9": {
+    "text": "You need to create a parallel line exactly 230 mm away from an existing wall line in a building plan. Which command is most suitable?",
+    "options": [
+      "Rotate",
+      "Move",
+      "Extend",
+      "Offset"
+    ],
+    "body": "The AutoCAD `OFFSET` command creates a parallel copy of an existing line or curve at an exact specified distance (such as 230 mm wall thickness).",
+    "citation": {
+      "label": "Wikipedia — AutoCAD",
+      "url": "https://en.wikipedia.org/wiki/AutoCAD"
+    },
+    "index": 3
+  },
+  "sem2_building-planning-and-computer-aided-civil-engineering-drawing_2026_101402_q1_s10": {
+    "text": "Which practice is most appropriate for sustainable water management in a residential building?",
+    "options": [
+      "Using water-efficient fixtures and collecting rainwater where feasible",
+      "Mixing stormwater with sewage without treatment",
+      "Increasing potable water consumption to improve sanitation",
+      "Discharging all wastewater directly onto the site"
+    ],
+    "body": "Sustainable water management in residential buildings combines water-efficient fixtures with rainwater harvesting and responsible wastewater treatment.",
+    "citation": {
+      "label": "Wikipedia — Rainwater harvesting",
+      "url": "https://en.wikipedia.org/wiki/Rainwater_harvesting"
+    },
+    "index": 0
+  },
+  "sem2_universal-human-value_2025_101303_q1_s1": {
+    "text": "The concept of holistic development includes",
+    "options": [
+      "Only intellectual development",
+      "Development of body, mind, and values",
+      "Only physical growth",
+      "Only economic growth"
+    ],
+    "body": "Holistic development addresses the balanced growth of body (physical), mind (intellectual), and human values (ethical/social).",
+    "citation": {
+      "label": "Wikipedia — Value (ethics)",
+      "url": "https://en.wikipedia.org/wiki/Value_(ethics)"
+    },
+    "index": 1
+  },
+  "sem2_universal-human-value_2025_101303_q1_s2": {
+    "text": "According to value education, the basic human aspiration is",
+    "options": [
+      "Wealth and power",
+      "Continuous happiness and prosperity",
+      "Fame and recognition",
+      "Technological advancement"
+    ],
+    "body": "In Universal Human Values (UHV) education, the two basic human aspirations are continuous happiness and prosperity.",
+    "citation": {
+      "label": "Wikipedia — Value (ethics)",
+      "url": "https://en.wikipedia.org/wiki/Value_(ethics)"
+    },
+    "index": 1
+  },
+  "sem2_universal-human-value_2025_101303_q1_s3": {
+    "text": "The body is considered an instrument of the Self because",
+    "options": [
+      "It works independently",
+      "It follows the instructions of the Self",
+      "It controls the Self",
+      "It controls the Self"
+    ],
+    "body": "In UHV framework, the body acts as an instrument of the conscious Self, carrying out the instructions/decisions of the Self.",
+    "citation": {
+      "label": "Wikipedia — Value (ethics)",
+      "url": "https://en.wikipedia.org/wiki/Value_(ethics)"
+    },
+    "index": 1
+  },
+  "sem2_universal-human-value_2025_101303_q1_s4": {
+    "text": "Which practice best ensures harmony between the Self and the body?",
+    "options": [
+      "Overworking the body",
+      "Balanced lifestyle with right understanding and physical care",
+      "Ignoring emotional needs",
+      "Focusing only on material success"
+    ],
+    "body": "Harmony between Self and body is sustained through right understanding, proper nutrition, rest, exercise, and a balanced lifestyle.",
+    "citation": {
+      "label": "Wikipedia — Value (ethics)",
+      "url": "https://en.wikipedia.org/wiki/Value_(ethics)"
+    },
+    "index": 1
+  },
+  "sem2_universal-human-value_2025_101303_q1_s5": {
+    "text": "Which action best supports harmony in existence?",
+    "options": [
+      "Excessive consumption",
+      "Sustainable use of resources",
+      "Ignoring environmental balance",
+      "Industrial overexpansion"
+    ],
+    "body": "Sustainable, mindful use of natural resources supports ecological balance and harmony in existence.",
+    "citation": {
+      "label": "Wikipedia — Sustainability",
+      "url": "https://en.wikipedia.org/wiki/Sustainability"
+    },
+    "index": 1
+  },
+  "sem2_universal-human-value_2025_101303_q1_s6": {
+    "text": "Which of the following best represents a universal human order?",
+    "options": [
+      "Competition and conflict",
+      "Harmony at all levels of existence",
+      "Isolation of individuals",
+      "Focus only on economic growth"
+    ],
+    "body": "A universal human order seeks harmony at all four levels of living: individual, family, society, and nature/existence.",
+    "citation": {
+      "label": "Wikipedia — Value (ethics)",
+      "url": "https://en.wikipedia.org/wiki/Value_(ethics)"
+    },
+    "index": 1
+  },
+  "sem2_universal-human-value_2025_101303_q1_s7": {
+    "text": "Which of the following best represents a value-based production system?",
+    "options": [
+      "Maximizing output regardless of impact",
+      "Ensuring quality, sustainability, and worker well-being",
+      "Reducing costs by exploiting labour",
+      "Ignoring environmental consequences"
+    ],
+    "body": "Value-based production prioritizes product quality, environmental sustainability, and worker safety/well-being rather than exploitation.",
+    "citation": {
+      "label": "Wikipedia — Sustainability",
+      "url": "https://en.wikipedia.org/wiki/Sustainability"
+    },
+    "index": 1
+  },
+  "sem2_universal-human-value_2025_101303_q1_s8": {
+    "text": "Which strategy is most effective for transitioning towards a value-based professional life?",
+    "options": [
+      "Ignoring ethical concerns for success",
+      "Following trends blindly",
+      "Continuous self-reflection and alignment with human values",
+      "Prioritizing short-term gains"
+    ],
+    "body": "Transitioning to a value-based professional life requires continuous self-reflection and aligning daily decisions with universal human values.",
+    "citation": {
+      "label": "Wikipedia — Value (ethics)",
+      "url": "https://en.wikipedia.org/wiki/Value_(ethics)"
+    },
+    "index": 2
+  },
+  "sem2_universal-human-value_2025_101303_q1_s9": {
+    "text": "A humanistic constitution primarily aims to",
+    "options": [
+      "Promote economic growth only",
+      "Ensure justice, equality, and human values in society",
+      "Encourage political dominance",
+      "Focus solely on legal punishment"
+    ],
+    "body": "A humanistic constitution aims to uphold justice, equality, dignity, and fundamental human values across society.",
+    "citation": {
+      "label": "Wikipedia — Value (ethics)",
+      "url": "https://en.wikipedia.org/wiki/Value_(ethics)"
+    },
+    "index": 1
+  },
+  "sem2_universal-human-value_2025_101303_q1_s10": {
+    "text": "Which example best illustrates self-regulation in nature?",
+    "options": [
+      "Industrial pollution increasing",
+      "Forest ecosystem maintaining balance of oxygen and carbon dioxide",
+      "Overuse of natural resources",
+      "Urban expansion"
+    ],
+    "body": "A forest ecosystem naturally balancing oxygen and carbon dioxide through photosynthesis and respiration exemplifies self-regulation in nature.",
+    "citation": {
+      "label": "Wikipedia — Sustainability",
+      "url": "https://en.wikipedia.org/wiki/Sustainability"
+    },
+    "index": 1
+  },
+  "sem3_ad-hoc-sensor-networks_2026_155603_q1_s1": {
+    "text": "A WSN application requires each sensor to remain asleep most of the time and wake quickly when traffic is detected. Which MAC design objective is most directly being addressed?",
+    "options": [
+      "Maximum route length",
+      "Energy conservation through reduced idle listening",
+      "Elimination of synchronization",
+      "Maximum transmit power"
+    ],
+    "body": "Duty-cycled MAC protocols in wireless sensor networks keep radios asleep most of the time to minimize idle listening and conserve battery energy.",
+    "citation": {
+      "label": "Wikipedia — Wireless sensor network",
+      "url": "https://en.wikipedia.org/wiki/Wireless_sensor_network"
+    },
+    "index": 1
+  },
+  "sem3_ad-hoc-sensor-networks_2026_155603_q1_s2": {
+    "text": "In pure ALOHA, if the normalized offered load is G=0.5, the throughput S=Ge^((-2G)) is approximately",
+    "options": [
+      "092",
+      "184",
+      "303",
+      "500"
+    ],
+    "body": "Ungraded: For pure ALOHA with \\(G = 0.5\\), \\(S = G e^{-2G} = 0.5 e^{-1} \\approx 0.184\\). All four printed options are missing their leading decimal point (`0.092, 0.184, 0.303, 0.500`).",
+    "citation": {
+      "label": "Wikipedia — ALOHAnet",
+      "url": "https://en.wikipedia.org/wiki/ALOHAnet"
+    }
+  },
+  "sem3_ad-hoc-sensor-networks_2026_155603_q1_s3": {
+    "text": "Which statement best distinguishes X-MAC from traditional S-MAC operation?",
+    "options": [
+      "X-MAC uses short strobed preambles to reduce overhearing and waiting",
+      "X-MAC requires GPS for every transmission",
+      "X-MAC is a proactive routing protocol",
+      "X-MAC eliminates contention completely"
+    ],
+    "body": "X-MAC improves on traditional S-MAC by transmitting short, strobed preambles containing the target address so non-target nodes return to sleep immediately, reducing overhearing and latency.",
+    "citation": {
+      "label": "Wikipedia — Wireless sensor network",
+      "url": "https://en.wikipedia.org/wiki/Wireless_sensor_network"
+    },
+    "index": 0
+  },
+  "sem3_ad-hoc-sensor-networks_2026_155603_q1_s4": {
+    "text": "AODV maintains loop freedom primarily through the use of",
+    "options": [
+      "Cluster-head rotation",
+      "Destination sequence numbers",
+      "Geographic coordinates only",
+      "Fixed TDMA slots"
+    ],
+    "body": "AODV (Ad hoc On-Demand Distance Vector) routing uses monotonically increasing destination sequence numbers to ensure route freshness and prevent routing loops.",
+    "citation": {
+      "label": "Wikipedia — Ad hoc On-Demand Distance Vector Routing",
+      "url": "https://en.wikipedia.org/wiki/Ad_hoc_On-Demand_Distance_Vector_Routing"
+    },
+    "index": 1
+  },
+  "sem3_ad-hoc-sensor-networks_2026_155603_q1_s5": {
+    "text": "In SPIN, unnecessary transmission of complete sensor data is reduced mainly by",
+    "options": [
+      "Negotiating data using metadata before transmission",
+      "Maintaining complete routes to every node",
+      "Using GPS coordinates for every packet",
+      "Disabling data aggregation"
+    ],
+    "body": "SPIN (Sensor Protocols for Information via Negotiation) exchanges compact metadata descriptors (ADV/REQ) before sending full data payloads, eliminating redundant transmissions.",
+    "citation": {
+      "label": "Wikipedia — Wireless sensor network",
+      "url": "https://en.wikipedia.org/wiki/Wireless_sensor_network"
+    },
+    "index": 0
+  },
+  "sem3_ad-hoc-sensor-networks_2026_155603_q1_s6": {
+    "text": "A node has a 12 kJ battery and consumes an average of 20 mW. Ignoring all losses, its approximate operating time is",
+    "options": [
+      "60 s",
+      "600 s",
+      "94 days",
+      "69.4 days"
+    ],
+    "body": "Ungraded: Operating time = \\(\\frac{12{,}000\\text{ J}}{0.02\\text{ W}} = 600{,}000\\text{ s} = \\frac{600{,}000}{86{,}400} \\approx 6.94\\text{ days}\\). The printed option \"69.4 days\" is off by a factor of 10 (and \"94 days\" is incorrect).",
+    "citation": {
+      "label": "Wikipedia — Wireless sensor network",
+      "url": "https://en.wikipedia.org/wiki/Wireless_sensor_network"
+    }
+  },
+  "sem3_ad-hoc-sensor-networks_2026_155603_q1_s7": {
+    "text": "If three anchors used by a centroid localization algorithm are at (0,0), (9,0) and (0,12), the estimated position is",
+    "options": [
+      "(0,0)",
+      "(4,3)",
+      "(9,12)",
+      "(3,4)"
+    ],
+    "body": "The centroid of \\((0,0)\\), \\((9,0)\\), and \\((0,12)\\) is \\(\\left(\\frac{0+9+0}{3}, \\frac{0+0+12}{3}\\right) = (3, 4)\\).",
+    "citation": {
+      "label": "Wikipedia — Wireless sensor network",
+      "url": "https://en.wikipedia.org/wiki/Wireless_sensor_network"
+    },
+    "index": 3
+  },
+  "sem3_ad-hoc-sensor-networks_2026_155603_q1_s8": {
+    "text": "Which statement about TDOA localization is most appropriate?",
+    "options": [
+      "It estimates position from differences in signal arrival times",
+      "It requires no timing-related measurements",
+      "It is identical to RSSI localization",
+      "It determines position only from packet sequence numbers"
+    ],
+    "body": "Time Difference of Arrival (TDOA) localization determines a node's position from the differences in arrival times of a signal received at multiple synchronized anchors.",
+    "citation": {
+      "label": "Wikipedia — Multilateration",
+      "url": "https://en.wikipedia.org/wiki/Multilateration"
+    },
+    "index": 0
+  },
+  "sem3_ad-hoc-sensor-networks_2026_155603_q1_s9": {
+    "text": "A wormhole attack is especially dangerous to routing because colluding attackers can",
+    "options": [
+      "Create an apparently short tunnel between distant network locations",
+      "Only listen passively without affecting routes",
+      "Change the physical battery capacity of nodes",
+      "Prevent all nodes from generating sensor data"
+    ],
+    "body": "In a wormhole attack, colluding nodes tunnel packets between two distant regions of the network, creating a fake shortcut that attracts and disrupts routing.",
+    "citation": {
+      "label": "Wikipedia — Wireless sensor network",
+      "url": "https://en.wikipedia.org/wiki/Wireless_sensor_network"
+    },
+    "index": 0
+  },
+  "sem3_ad-hoc-sensor-networks_2026_155603_q1_s10": {
+    "text": "In a VANET, very rapid topology changes most directly increase the difficulty of",
+    "options": [
+      "Performing arithmetic at a sensor",
+      "Measuring battery voltage",
+      "Storing a fixed node identifier",
+      "Maintaining valid multi-hop routes"
+    ],
+    "body": "In Vehicular Ad Hoc Networks (VANETs), high vehicle speeds cause rapid topology changes, making it challenging to maintain valid multi-hop routes.",
+    "citation": {
+      "label": "Wikipedia — Vehicular ad hoc network",
+      "url": "https://en.wikipedia.org/wiki/Vehicular_ad_hoc_network"
+    },
+    "index": 3
+  },
+  "sem3_ai-ethics_2026_155604_q1_s1": {
+    "text": "Which of the following best describes ethics in AI?",
+    "options": [
+      "Rules for increasing computational speed",
+      "Principles guiding responsible design and use of AI",
+      "Methods for storing large datasets",
+      "Techniques for reducing hardware cost"
+    ],
+    "body": "AI ethics consists of moral principles and governance guidelines for the responsible, fair, safe, and transparent design and deployment of AI systems.",
+    "citation": {
+      "label": "Wikipedia — Ethics of artificial intelligence",
+      "url": "https://en.wikipedia.org/wiki/Ethics_of_artificial_intelligence"
+    },
+    "index": 1
+  },
+  "sem3_ai-ethics_2026_155604_q1_s2": {
+    "text": "Which is a possible psychological impact of AI on humans?",
+    "options": [
+      "Increased dependence on automated systems",
+      "Guaranteed improvement in memory",
+      "Complete removal of workplace stress",
+      "Elimination of human decision-making"
+    ],
+    "body": "Over-reliance and increased dependence on automated AI systems (potentially eroding human judgment and deskilling) is a widely discussed psychological impact of AI.",
+    "citation": {
+      "label": "Wikipedia — Ethics of artificial intelligence",
+      "url": "https://en.wikipedia.org/wiki/Ethics_of_artificial_intelligence"
+    },
+    "index": 0
+  },
+  "sem3_ai-ethics_2026_155604_q1_s3": {
+    "text": "Which area is directly associated with the environmental impact of AI?",
+    "options": [
+      "Energy consumption of computing systems",
+      "Font selection in software",
+      "Keyboard layout",
+      "Screen resolution"
+    ],
+    "body": "The environmental impact of AI is directly tied to the substantial electricity/energy consumption and cooling requirements of large-scale training and inference data centers.",
+    "citation": {
+      "label": "Wikipedia — Ethics of artificial intelligence",
+      "url": "https://en.wikipedia.org/wiki/Ethics_of_artificial_intelligence"
+    },
+    "index": 0
+  },
+  "sem3_ai-ethics_2026_155604_q1_s4": {
+    "text": "Which of the following is an ethical concern in autonomous vehicles?",
+    "options": [
+      "Choice of paint colour",
+      "Decision-making in safety-critical situations",
+      "Size of the infotainment screen",
+      "Brand of navigation display"
+    ],
+    "body": "A central ethical concern in autonomous vehicles is how the system makes safety-critical decisions (collision avoidance, risk allocation, accountability) in emergency scenarios.",
+    "citation": {
+      "label": "Wikipedia — Ethics of artificial intelligence",
+      "url": "https://en.wikipedia.org/wiki/Ethics_of_artificial_intelligence"
+    },
+    "index": 1
+  },
+  "sem3_ai-ethics_2026_155604_q1_s5": {
+    "text": "Transparency of autonomous systems primarily refers to",
+    "options": [
+      "Keeping all AI decisions secret",
+      "Making system behaviour and decisions understandable",
+      "Removing all data from the system",
+      "Allowing AI to operate without oversight"
+    ],
+    "body": "Transparency in autonomous/AI systems means making their behaviour, logic, limitations, and decision rationale understandable and auditable by humans.",
+    "citation": {
+      "label": "Wikipedia — Explainable artificial intelligence",
+      "url": "https://en.wikipedia.org/wiki/Explainable_artificial_intelligence"
+    },
+    "index": 1
+  },
+  "sem3_ai-ethics_2026_155604_q1_s6": {
+    "text": "Algorithmic bias may result in",
+    "options": [
+      "Unfair or discriminatory outcomes",
+      "Faster network connectivity",
+      "Reduced data storage",
+      "Improved battery capacity"
+    ],
+    "body": "Algorithmic bias occurs when skewed training data or flawed model assumptions produce systematic, unfair, or discriminatory outcomes.",
+    "citation": {
+      "label": "Wikipedia — Algorithmic bias",
+      "url": "https://en.wikipedia.org/wiki/Algorithmic_bias"
+    },
+    "index": 0
+  },
+  "sem3_ai-ethics_2026_155604_q1_s7": {
+    "text": "Data privacy processes are primarily concerned with",
+    "options": [
+      "Protection and responsible handling of personal data",
+      "Increasing processor speed",
+      "Designing robot hardware",
+      "Reducing software size"
+    ],
+    "body": "Data privacy processes safeguard personal information through consent, minimization, encryption, access control, and responsible governance.",
+    "citation": {
+      "label": "Wikipedia — Information privacy",
+      "url": "https://en.wikipedia.org/wiki/Information_privacy"
+    },
+    "index": 0
+  },
+  "sem3_ai-ethics_2026_155604_q1_s8": {
+    "text": "Robotics taxonomy is used to",
+    "options": [
+      "Classify different types and characteristics of robots",
+      "Measure internet bandwidth",
+      "Encrypt medical records",
+      "Calculate AI training time"
+    ],
+    "body": "A robotics taxonomy systematically classifies robots by architecture, autonomy level, mobility, application domain, and capabilities.",
+    "citation": {
+      "label": "Wikipedia — Robotics",
+      "url": "https://en.wikipedia.org/wiki/Robotics"
+    },
+    "index": 0
+  },
+  "sem3_ai-ethics_2026_155604_q1_s9": {
+    "text": "Professional responsibility in robotics requires professionals to",
+    "options": [
+      "Ignore societal consequences",
+      "Consider ethical and social implications of their work",
+      "Avoid all automation",
+      "Use only open-source software"
+    ],
+    "body": "Professional responsibility in robotics obligates engineers to anticipate and address the ethical, safety, labour, and social implications of deployed robotic systems.",
+    "citation": {
+      "label": "Wikipedia — Robotics",
+      "url": "https://en.wikipedia.org/wiki/Robotics"
+    },
+    "index": 1
+  },
+  "sem3_ai-ethics_2026_155604_q1_s10": {
+    "text": "Which is an application area specifically identified as raising societal AI issues?",
+    "options": [
+      "Medicine",
+      "Handwriting with pen and paper",
+      "Manual filing only",
+      "Traditional painting"
+    ],
+    "body": "Medicine and healthcare are high-stakes AI application areas raising critical societal and ethical concerns around patient safety, bias, consent, privacy, and accountability.",
+    "citation": {
+      "label": "Wikipedia — Ethics of artificial intelligence",
+      "url": "https://en.wikipedia.org/wiki/Ethics_of_artificial_intelligence"
+    },
+    "index": 0
+  },
+  "sem3_automan_2025_102605_q1_s1": {
+    "text": "What is the main objective of modeling and simulation in manufacturing?",
+    "options": [
+      "To optimize production processes",
+      "To increase labour cost",
+      "To eliminate product design",
+      "To optimize the design"
+    ],
+    "body": "Modeling and simulation in manufacturing allow engineers to analyze bottlenecks, test schedules, and optimize production processes before costly physical changes.",
+    "citation": {
+      "label": "Wikipedia — Flexible manufacturing system",
+      "url": "https://en.wikipedia.org/wiki/Flexible_manufacturing_system"
+    },
+    "index": 0
+  },
+  "sem3_automan_2025_102605_q1_s2": {
+    "text": "Which aspect of CNC technology must directly enables adaptive control in manufacturing processes?",
+    "options": [
+      "Mechanical structure",
+      "Manual programming",
+      "Integrated feedback systems",
+      "Batch processing"
+    ],
+    "body": "Integrated sensor feedback systems allow CNC machines to monitor cutting conditions (force, torque, vibration) and dynamically adjust feed/speed for adaptive control.",
+    "citation": {
+      "label": "Wikipedia — Numerical control",
+      "url": "https://en.wikipedia.org/wiki/Numerical_control"
+    },
+    "index": 2
+  },
+  "sem3_automan_2025_102605_q1_s3": {
+    "text": "In flexible automation, which component is crucial for managing changes in product designs efficiently?",
+    "options": [
+      "Rigid fixtures",
+      "CAD software",
+      "Assembly lines",
+      "Hydraulic Systems"
+    ],
+    "body": "CAD software enables rapid digital modification, versioning, and reuse of part designs, making product changeovers efficient in flexible automation.",
+    "citation": {
+      "label": "Wikipedia — Computer-aided design",
+      "url": "https://en.wikipedia.org/wiki/Computer-aided_design"
+    },
+    "index": 1
+  },
+  "sem3_automan_2025_102605_q1_s4": {
+    "text": "What is a distinct advantage of implementing computer graphics software in CAD over traditional design methods?",
+    "options": [
+      "Reduced tool wear",
+      "Lower energy consumption",
+      "Fast Data transfer",
+      "Rapid prototyping"
+    ],
+    "body": "Interactive computer graphics in CAD streamlines digital visualization, iteration, and direct export to rapid prototyping and CAM workflows.",
+    "citation": {
+      "label": "Wikipedia — Computer-aided design",
+      "url": "https://en.wikipedia.org/wiki/Computer-aided_design"
+    },
+    "index": 3
+  },
+  "sem3_automan_2025_102605_q1_s5": {
+    "text": "Which optimization technique is frequently applied in simulation modeling for manufacturing process improvement?",
+    "options": [
+      "Adaptive control logic",
+      "Process scheduling",
+      "Linear regression",
+      "Computer-integrated manufacturing (CIM)"
+    ],
+    "body": "Process scheduling optimization is frequently paired with discrete-event simulation modeling to reduce cycle time, WIP inventory, and machine idle time.",
+    "citation": {
+      "label": "Wikipedia — Flexible manufacturing system",
+      "url": "https://en.wikipedia.org/wiki/Flexible_manufacturing_system"
+    },
+    "index": 1
+  },
+  "sem3_automan_2025_102605_q1_s6": {
+    "text": "Which of the following is an example of low-cost automation?",
+    "options": [
+      "CNC machining center",
+      "Pneumatic system",
+      "Computer-aided design",
+      "Flexible manufacturing system"
+    ],
+    "body": "Pneumatic circuits (using compressed air, valves, and cylinders) are classic examples of simple, reliable, low-cost automation.",
+    "citation": {
+      "label": "Wikipedia — Flexible manufacturing system",
+      "url": "https://en.wikipedia.org/wiki/Flexible_manufacturing_system"
+    },
+    "index": 1
+  },
+  "sem3_automan_2025_102605_q1_s7": {
+    "text": "What is the primary function of PLC in manufacturing automation?",
+    "options": [
+      "To design products",
+      "To control and monitor industrial processes",
+      "To simulate product routes",
+      "To handle material manually"
+    ],
+    "body": "A Programmable Logic Controller (PLC) is a ruggedized industrial computer used to control, sequence, and monitor manufacturing machines and processes in real time.",
+    "citation": {
+      "label": "Wikipedia — Programmable logic controller",
+      "url": "https://en.wikipedia.org/wiki/Programmable_logic_controller"
+    },
+    "index": 1
+  },
+  "sem3_automan_2025_102605_q1_s8": {
+    "text": "What is the main advantage of flexible automation over rigid automation?",
+    "options": [
+      "Higher initial cost",
+      "Requires more human intervention",
+      "Slower production rate",
+      "Ability to handle product variety"
+    ],
+    "body": "The key advantage of flexible automation over rigid (fixed) automation is its ability to economically handle product variety and frequent design changeovers.",
+    "citation": {
+      "label": "Wikipedia — Flexible manufacturing system",
+      "url": "https://en.wikipedia.org/wiki/Flexible_manufacturing_system"
+    },
+    "index": 3
+  },
+  "sem3_automan_2025_102605_q1_s9": {
+    "text": "Which technology is used for automated material handling in flexible automation systems?",
+    "options": [
+      "Conveyor belts",
+      "Robots",
+      "Pneumatic systems",
+      "All of these"
+    ],
+    "body": "Conveyor belts, industrial robots, and pneumatic actuators are all used for automated material handling in flexible automation systems.",
+    "citation": {
+      "label": "Wikipedia — Flexible manufacturing system",
+      "url": "https://en.wikipedia.org/wiki/Flexible_manufacturing_system"
+    },
+    "index": 3
+  },
+  "sem3_automan_2025_102605_q1_s10": {
+    "text": "What does process route modelling help determine in product manufacturing?",
+    "options": [
+      "The tool selection for operations",
+      "The optimal sequence of manufacturing tasks",
+      "The deployment of worker",
+      "The machine sequencing"
+    ],
+    "body": "Process route modeling determines the optimal sequence of manufacturing operations and workstations required to convert raw material into a finished part.",
+    "citation": {
+      "label": "Wikipedia — Flexible manufacturing system",
+      "url": "https://en.wikipedia.org/wiki/Flexible_manufacturing_system"
+    },
+    "index": 1
+  },
+  "sem3_cryptography-and-network-security_2025_105616_q1_s1": {
+    "text": "A polyalphabetic cipher can be classified as",
+    "options": [
+      "Simple substitution",
+      "Transposition cipher",
+      "Multi-key substitution",
+      "Stream cipher"
+    ],
+    "body": "A polyalphabetic cipher (such as the Vigenère cipher) uses multiple substitution alphabets/keys across plaintext positions, making it a multi-key substitution cipher.",
+    "citation": {
+      "label": "Wikipedia — Polyalphabetic cipher",
+      "url": "https://en.wikipedia.org/wiki/Polyalphabetic_cipher"
+    },
+    "index": 2
+  },
+  "sem3_cryptography-and-network-security_2025_105616_q1_s2": {
+    "text": "In transposition cipher, encryption is achieved by",
+    "options": [
+      "Replacing characters with other characters",
+      "Rearranging the order of characters",
+      "Substituting binary digits",
+      "Hiding message within images"
+    ],
+    "body": "A transposition cipher encrypts plaintext by permuting (rearranging) the positions of its characters without changing the characters themselves.",
+    "citation": {
+      "label": "Wikipedia — Transposition cipher",
+      "url": "https://en.wikipedia.org/wiki/Transposition_cipher"
+    },
+    "index": 1
+  },
+  "sem3_cryptography-and-network-security_2025_105616_q1_s3": {
+    "text": "The key length of DES",
+    "options": [
+      "56 bits",
+      "128 bits",
+      "64 bits",
+      "256 bits"
+    ],
+    "body": "Although DES keys are formatted as 64 bits with 8 parity bits, the effective cryptographic key length of DES is 56 bits.",
+    "citation": {
+      "label": "Wikipedia — Data Encryption Standard",
+      "url": "https://en.wikipedia.org/wiki/Data_Encryption_Standard"
+    },
+    "index": 0
+  },
+  "sem3_cryptography-and-network-security_2025_105616_q1_s4": {
+    "text": "The avalanche effect in DES ensures",
+    "options": [
+      "Minimal change in ciphertext for key variation",
+      "Key independence",
+      "Constant ciphertext length",
+      "Large change in ciphertext for small plaintext/key change"
+    ],
+    "body": "The avalanche effect ensures that changing a single bit of the plaintext or key flips roughly half of the output ciphertext bits.",
+    "citation": {
+      "label": "Wikipedia — Avalanche effect",
+      "url": "https://en.wikipedia.org/wiki/Avalanche_effect"
+    },
+    "index": 3
+  },
+  "sem3_cryptography-and-network-security_2025_105616_q1_s5": {
+    "text": "Which of the following statements about finite fields is true?",
+    "options": [
+      "Every finite field has a prime number of elements",
+      "Finite fields exist only for even p^(n)",
+      "Every finite field has p^(n) elements, where p is prime",
+      "All finite fields are of infinite order"
+    ],
+    "body": "A fundamental theorem of algebra states that a finite (Galois) field exists of order \\(q\\) if and only if \\(q = p^n\\) is a prime power (where \\(p\\) is prime and \\(n \\ge 1\\)).",
+    "citation": {
+      "label": "Wikipedia — Finite field",
+      "url": "https://en.wikipedia.org/wiki/Finite_field"
+    },
+    "index": 2
+  },
+  "sem3_cryptography-and-network-security_2025_105616_q1_s6": {
+    "text": "If gcd(a, n) = 1, the modular inverse of a (mod n) exists and can be found using",
+    "options": [
+      "Fermat's theorem",
+      "Chinese remainder theorem",
+      "Discrete logarithm",
+      "Extended Euclidean algorithm"
+    ],
+    "body": "When \\(\\gcd(a, n) = 1\\), the multiplicative inverse \\(a^{-1} \\bmod n\\) exists and is computed directly using the Extended Euclidean algorithm.",
+    "citation": {
+      "label": "Wikipedia — Extended Euclidean algorithm",
+      "url": "https://en.wikipedia.org/wiki/Extended_Euclidean_algorithm"
+    },
+    "index": 3
+  },
+  "sem3_cryptography-and-network-security_2025_105616_q1_s7": {
+    "text": "Which of the following is a stream cipher?",
+    "options": [
+      "RC4",
+      "DES",
+      "AES",
+      "Triple DES"
+    ],
+    "body": "RC4 is a symmetric stream cipher (generating a pseudorandom keystream XORed with plaintext), whereas DES, AES, and Triple DES are block ciphers.",
+    "citation": {
+      "label": "Wikipedia — RC4",
+      "url": "https://en.wikipedia.org/wiki/RC4"
+    },
+    "index": 0
+  },
+  "sem3_cryptography-and-network-security_2025_105616_q1_s8": {
+    "text": "The security of Triple DES relies on",
+    "options": [
+      "Using three distinct keys with DES encryption-decryption-encryption",
+      "XOR operations",
+      "Key scheduling randomness",
+      "Increasing block size"
+    ],
+    "body": "Triple DES (3DES) strengthens DES by applying three DES stages in Encrypt–Decrypt–Encrypt (EDE) mode using three (or two) distinct keys.",
+    "citation": {
+      "label": "Wikipedia — Triple DES",
+      "url": "https://en.wikipedia.org/wiki/Triple_DES"
+    },
+    "index": 0
+  },
+  "sem3_cryptography-and-network-security_2025_105616_q1_s9": {
+    "text": "The Chinese Remainder Theorem helps in",
+    "options": [
+      "Finding public key",
+      "Generating random numbers",
+      "Solving modular equations efficiently",
+      "Detecting prime numbers"
+    ],
+    "body": "The Chinese Remainder Theorem (CRT) solves systems of simultaneous modular congruences efficiently and speeds up RSA decryption.",
+    "citation": {
+      "label": "Wikipedia — Chinese remainder theorem",
+      "url": "https://en.wikipedia.org/wiki/Chinese_remainder_theorem"
+    },
+    "index": 2
+  },
+  "sem3_cryptography-and-network-security_2025_105616_q1_s10": {
+    "text": "Given p = 3, q = 11, public key e = 7, and plaintext M = 5, find ciphertext C.",
+    "options": [
+      "12",
+      "14",
+      "24",
+      "10"
+    ],
+    "body": "For RSA with \\(n = p \\times q = 3 \\times 11 = 33\\), \\(e = 7\\), \\(M = 5\\): \\(C = M^e \\bmod n = 5^7 \\bmod 33 = 78125 \\bmod 33 = 14\\).",
+    "citation": {
+      "label": "Wikipedia — RSA (cryptosystem)",
+      "url": "https://en.wikipedia.org/wiki/RSA_(cryptosystem)"
+    },
+    "index": 1
+  },
+  "sem3_eim_2024_12_q1_s1": {
+    "text": "The high torque to weight ratio in an analog indicating instrument indicates",
+    "options": [
+      "High Friction loss",
+      "Low friction loss",
+      "Nothing as regards friction",
+      "None of the above"
+    ],
+    "body": "In an analog indicating instrument, a high torque-to-weight ratio keeps bearing friction torque negligible relative to deflecting torque, ensuring low friction loss and better accuracy.",
+    "citation": {
+      "label": "Wikipedia — Wattmeter",
+      "url": "https://en.wikipedia.org/wiki/Wattmeter"
+    },
+    "index": 1
+  },
+  "sem3_eim_2024_12_q1_s2": {
+    "text": "Which of the following is the most popular method for measuring low resistance?",
+    "options": [
+      "ducter ohmmeter method",
+      "kelvin double bridge method",
+      "ammeter-voltmeter method",
+      "potentiometer method"
+    ],
+    "body": "The Kelvin double bridge is the most accurate and widely used bridge method for measuring very low resistances (typically below \\(1\\,\\Omega\\)) because it eliminates lead and contact resistance errors.",
+    "citation": {
+      "label": "Wikipedia — Kelvin bridge",
+      "url": "https://en.wikipedia.org/wiki/Kelvin_bridge"
+    },
+    "index": 1
+  },
+  "sem3_eim_2024_12_q1_s3": {
+    "text": "Which of the following method is used for the measurement of Medium Resistance?",
+    "options": [
+      "Direct-Deflection method",
+      "Anderson Bridge",
+      "Carey-Foster bridge method",
+      "Kelvin's double bridge method"
+    ],
+    "body": "Among the listed options, the Carey–Foster bridge (a modified Wheatstone bridge) is used for precise resistance comparison/measurement in the medium/low range.",
+    "citation": {
+      "label": "Wikipedia — Wheatstone bridge",
+      "url": "https://en.wikipedia.org/wiki/Wheatstone_bridge"
+    },
+    "index": 2
+  },
+  "sem3_eim_2024_12_q1_s4": {
+    "text": "Which of the following is a balance equation for computing the resistance?",
+    "options": [
+      "\\( R_{1} = R_{2}/R_{4} \\)",
+      "\\( R_{1} = R_{3}/R_{4} \\)",
+      "\\( R_{1} = R_{2}R_{3} \\)",
+      "\\( R_{1} = R_{2}R_{3}/R_{4} \\)"
+    ],
+    "body": "In a balanced four-arm Wheatstone bridge with opposite arm products equal (\\(R_1 R_4 = R_2 R_3\\)), solving for \\(R_1\\) gives \\(R_1 = \\frac{R_2 R_3}{R_4}\\).",
+    "citation": {
+      "label": "Wikipedia — Wheatstone bridge",
+      "url": "https://en.wikipedia.org/wiki/Wheatstone_bridge"
+    },
+    "index": 3
+  },
+  "sem3_eim_2024_12_q1_s5": {
+    "text": "A Schering bridge can be used for",
+    "options": [
+      "measuring voltages",
+      "testing capacitors",
+      "protecting the circuit from temperature rises",
+      "measuring currents"
+    ],
+    "body": "The Schering bridge is an AC bridge widely used to measure unknown capacitance and dielectric dissipation factor (\\(\\tan\\delta\\)), i.e., testing capacitors and high-voltage insulators.",
+    "citation": {
+      "label": "Wikipedia — Schering bridge",
+      "url": "https://en.wikipedia.org/wiki/Schering_bridge"
+    },
+    "index": 1
+  },
+  "sem3_eim_2024_12_q1_s6": {
+    "text": "What is the dependence of frequency on the balance equation?",
+    "options": [
+      "varies by a factor of 2",
+      "depends on the detector used",
+      "independent",
+      "depends on the supply magnitude"
+    ],
+    "body": "For standard DC bridges (such as Wheatstone) and frequency-independent AC bridges (such as Maxwell–Wien and Schering capacitance), the balance equation is independent of supply frequency.",
+    "citation": {
+      "label": "Wikipedia — Wheatstone bridge",
+      "url": "https://en.wikipedia.org/wiki/Wheatstone_bridge"
+    },
+    "index": 2
+  },
+  "sem3_eim_2024_12_q1_s7": {
+    "text": "Which of the following can be measured using Maxwell's Inductance Bridge?",
+    "options": [
+      "capacitance",
+      "frequency",
+      "mutual Induction",
+      "Induction"
+    ],
+    "body": "Maxwell's inductance bridge measures an unknown self-inductance in terms of a known standard inductance.",
+    "citation": {
+      "label": "Wikipedia — Maxwell bridge",
+      "url": "https://en.wikipedia.org/wiki/Maxwell_bridge"
+    },
+    "index": 3
+  },
+  "sem3_eim_2024_12_q1_s8": {
+    "text": "The windings of a C.T. are",
+    "options": [
+      "tied together",
+      "Shorted",
+      "wound over one another",
+      "Grounded"
+    ],
+    "body": "In a current transformer (C.T.), the primary and secondary windings are concentrically wound over a common laminated magnetic core (one over the other) for tight magnetic coupling.",
+    "citation": {
+      "label": "Wikipedia — Current transformer",
+      "url": "https://en.wikipedia.org/wiki/Current_transformer"
+    },
+    "index": 2
+  },
+  "sem3_eim_2024_12_q1_s9": {
+    "text": "Which of the following device is used to measure power in A.C. circuits?",
+    "options": [
+      "ammeter",
+      "Wattmeter",
+      "voltmeter",
+      "ohmmeter"
+    ],
+    "body": "A wattmeter (commonly electrodynamometer type) directly measures active (real) power in AC circuits.",
+    "citation": {
+      "label": "Wikipedia — Wattmeter",
+      "url": "https://en.wikipedia.org/wiki/Wattmeter"
+    },
+    "index": 1
+  },
+  "sem3_eim_2024_12_q1_s10": {
+    "text": "When the moving coil in a Dynamometer type wattmeter deflects",
+    "options": [
+      "pointer doesn't move",
+      "current flows",
+      "voltage is generated",
+      "pointer moves"
+    ],
+    "body": "In a dynamometer-type wattmeter, the pointer is attached directly to the moving (pressure) coil, so when the moving coil deflects under torque, the pointer moves across the scale.",
+    "citation": {
+      "label": "Wikipedia — Wattmeter",
+      "url": "https://en.wikipedia.org/wiki/Wattmeter"
+    },
+    "index": 3
+  },
+  "sem3_emachines1_2020_27_q1_s1": {
+    "text": "The property of a material which opposes the creation of magnetic flux in it is known as",
+    "options": [
+      "conductance",
+      "magnetomotive force",
+      "permeance",
+      "reluctance"
+    ],
+    "body": "Magnetic reluctance (\\(\\mathcal{R} = \\frac{l}{\\mu A}\\)) is the opposition offered by a magnetic circuit to the establishment of magnetic flux.",
+    "citation": {
+      "label": "Wikipedia — Magnetic reluctance",
+      "url": "https://en.wikipedia.org/wiki/Magnetic_reluctance"
+    },
+    "index": 3
+  },
+  "sem3_emachines1_2020_27_q1_s2": {
+    "text": "Those magnetic materials are best suited for making armature transform cores which have ______ permeability and ______ hysteresis loss.",
+    "options": [
+      "high, high",
+      "low, high",
+      "high, low",
+      "low, low"
+    ],
+    "body": "Transformer and armature cores require soft magnetic materials (like silicon steel) with *high* magnetic permeability (to minimize magnetizing current) and *low* hysteresis loss.",
+    "citation": {
+      "label": "Wikipedia — Transformer",
+      "url": "https://en.wikipedia.org/wiki/Transformer"
+    },
+    "index": 2
+  },
+  "sem3_emachines1_2020_27_q1_s3": {
+    "text": "The current drawn by a 220 V d.c. motor of armature resistance 0.5 \\( \\Omega \\) and back e.m.f. of 200 V is",
+    "options": [
+      "40 A",
+      "44 A",
+      "400 A",
+      "440 A"
+    ],
+    "body": "Armature current drawn by the DC motor is \\(I_a = \\frac{V - E_b}{R_a} = \\frac{220 - 200}{0.5} = \\frac{20}{0.5} = 40\\text{ A}\\).",
+    "citation": {
+      "label": "Wikipedia — DC motor",
+      "url": "https://en.wikipedia.org/wiki/DC_motor"
+    },
+    "index": 0
+  },
+  "sem3_emachines1_2020_27_q1_s4": {
+    "text": "A d.c. series motor is accidentally connected to single-phase a.c. supply. The torque produced will be",
+    "options": [
+      "of zero average value",
+      "oscillating",
+      "steady and unidirectional",
+      "pulsating and unidirectional"
+    ],
+    "body": "In a DC series motor, the same current passes through both field and armature windings. On AC, both reverse simultaneously each half-cycle, so torque (\\(\\propto \\Phi I_a \\propto I^2\\)) remains pulsating and unidirectional.",
+    "citation": {
+      "label": "Wikipedia — DC motor",
+      "url": "https://en.wikipedia.org/wiki/DC_motor"
+    },
+    "index": 3
+  },
+  "sem3_emachines1_2020_27_q1_s5": {
+    "text": "The dummy coils in d.e. machines are useful to",
+    "options": [
+      "increase the efficiency",
+      "improve the commutation",
+      "reduce the cost of the machine",
+      "maintain the mechanical balance of armature"
+    ],
+    "body": "Dummy coils in wave-wound DC machine armatures are electrically disconnected coils placed in unused slots solely to maintain mechanical balance of the rotating armature.",
+    "citation": {
+      "label": "Wikipedia — DC motor",
+      "url": "https://en.wikipedia.org/wiki/DC_motor"
+    },
+    "index": 3
+  },
+  "sem3_emachines1_2020_27_q1_s6": {
+    "text": "A d.c. shunt generator is supplying a load of 1.8 kW at 200 V. Its armature and field resistances are 0.4 ohm and 200 ohm respectively. What is the generated e.m.f.?",
+    "options": [
+      "190 V",
+      "196 V",
+      "204 V",
+      "210 V"
+    ],
+    "body": "Load current \\(I_L = \\frac{1800}{200} = 9\\text{ A}\\). Field current \\(I_f = \\frac{200}{200} = 1\\text{ A}\\). Armature current \\(I_a = I_L + I_f = 10\\text{ A}\\). Generated EMF \\(E_g = V + I_a R_a = 200 + 10(0.4) = 204\\text{ V}\\).",
+    "citation": {
+      "label": "Wikipedia — DC motor",
+      "url": "https://en.wikipedia.org/wiki/DC_motor"
+    },
+    "index": 2
+  },
+  "sem3_emachines1_2020_27_q1_s7": {
+    "text": "Two transformers when operating in parallel will share the load depending upon which of the following?",
+    "options": [
+      "Magnetizing current",
+      "Leakage reactance",
+      "Per unit impedance",
+      "Efficiency"
+    ],
+    "body": "Two transformers operating in parallel share total load inversely in proportion to their per-unit impedances (on a common MVA base).",
+    "citation": {
+      "label": "Wikipedia — Transformer",
+      "url": "https://en.wikipedia.org/wiki/Transformer"
+    },
+    "index": 2
+  },
+  "sem3_emachines1_2020_27_q1_s8": {
+    "text": "When are eddy-current losses in a transformer reduced?",
+    "options": [
+      "If laminations are thick",
+      "If the number of turns in primary winding is reduced",
+      "If the number of turns in secondary winding is reduced",
+      "If laminations are thin"
+    ],
+    "body": "Eddy-current loss is proportional to the square of lamination thickness (\\(P_e \\propto t^2\\)), so using thin insulated silicon-steel laminations reduces eddy-current losses.",
+    "citation": {
+      "label": "Wikipedia — Transformer",
+      "url": "https://en.wikipedia.org/wiki/Transformer"
+    },
+    "index": 3
+  },
+  "sem3_emachines1_2020_27_q1_s9": {
+    "text": "In an auto-transformer, power is transferred through",
+    "options": [
+      "conduction process only",
+      "induction process only",
+      "both conduction and induction processes",
+      "mutual coupling"
+    ],
+    "body": "Unlike a two-winding transformer, an autotransformer transfers power from primary to secondary both inductively (via magnetic flux) and conductively (through the common electrical winding).",
+    "citation": {
+      "label": "Wikipedia — Autotransformer",
+      "url": "https://en.wikipedia.org/wiki/Autotransformer"
+    },
+    "index": 2
+  },
+  "sem3_emachines1_2020_27_q1_s10": {
+    "text": "Open delta transformer can be obtained from",
+    "options": [
+      "delta-delta",
+      "star-delta",
+      "delta-star",
+      "All of the above"
+    ],
+    "body": "An open-delta (V–V) connection is formed by removing one single-phase transformer from a three-phase delta–delta (\\(\\Delta\\text{–}\\Delta\\)) bank while still supplying 3-phase power (up to 57.7% of full bank capacity).",
+    "citation": {
+      "label": "Wikipedia — Transformer",
+      "url": "https://en.wikipedia.org/wiki/Transformer"
+    },
+    "index": 0
+  },
+  "sem3_emth_2024_33_q1_s1": {
+    "text": "The divergence of the vector field is",
+    "options": [
+      "Vector",
+      "Scalar",
+      "Can't be both",
+      "None"
+    ],
+    "body": "The divergence of a vector field (\\(\\nabla \\cdot \\mathbf{A}\\)) yields a scalar quantity.",
+    "citation": {
+      "label": "Wikipedia — Divergence",
+      "url": "https://en.wikipedia.org/wiki/Divergence"
+    },
+    "index": 1
+  },
+  "sem3_emth_2024_33_q1_s2": {
+    "text": "The unit of electric field intensity",
+    "options": [
+      "Volt",
+      "Volt per metre",
+      "Tesla",
+      "Metre"
+    ],
+    "body": "The SI unit of electric field intensity is volt per metre (V/m), equivalent to newton per coulomb (N/C).",
+    "citation": {
+      "label": "Wikipedia — Electric field",
+      "url": "https://en.wikipedia.org/wiki/Electric_field"
+    },
+    "index": 1
+  },
+  "sem3_emth_2024_33_q1_s3": {
+    "text": "In Gauss's Law the electric field is related to",
+    "options": [
+      "The charge density",
+      "The potential difference",
+      "The charge enclosed",
+      "The capacitance"
+    ],
+    "body": "Gauss's law states that the total outward electric flux through any closed surface is proportional to the total electric charge enclosed within that surface.",
+    "citation": {
+      "label": "Wikipedia — Gauss's law",
+      "url": "https://en.wikipedia.org/wiki/Gauss%27s_law"
+    },
+    "index": 2
+  },
+  "sem3_emth_2024_33_q1_s4": {
+    "text": "The electric field at a point due to an infinite sheet of charge is:",
+    "options": [
+      "\\( \\frac{\\sigma}{\\epsilon_{0}} \\)",
+      "\\( \\frac{\\sigma}{2\\epsilon_{0}} \\)",
+      "\\( \\frac{2\\epsilon_{0}}{\\sigma} \\)",
+      "0"
+    ],
+    "body": "By Gauss's law, the electric field magnitude near an infinite uniformly charged flat sheet with surface charge density \\(\\sigma\\) is \\(E = \\frac{\\sigma}{2\\varepsilon_0}\\).",
+    "citation": {
+      "label": "Wikipedia — Gauss's law",
+      "url": "https://en.wikipedia.org/wiki/Gauss%27s_law"
+    },
+    "index": 1
+  },
+  "sem3_emth_2024_33_q1_s5": {
+    "text": "The force on a charged particle moving in a magnetic field is maximum when the angle between the velocity and magnetic field is:",
+    "options": [
+      "\\( 0^{\\circ} \\)",
+      "\\( 45^{\\circ} \\)",
+      "\\( 90^{\\circ} \\)",
+      "\\( 180^{\\circ} \\)"
+    ],
+    "body": "The magnetic Lorentz force magnitude is \\(F = q v B \\sin\\theta\\), which is maximum when \\(\\theta = 90^\\circ\\) (\\(\\sin 90^\\circ = 1\\)).",
+    "citation": {
+      "label": "Wikipedia — Lorentz force",
+      "url": "https://en.wikipedia.org/wiki/Lorentz_force"
+    },
+    "index": 2
+  },
+  "sem3_emth_2024_33_q1_s6": {
+    "text": "The energy density in magnetic field is given by",
+    "options": [
+      "\\( \\frac{\\mu H^{2}}{2} \\)",
+      "\\( \\frac{H^{2}}{2\\mu} \\)",
+      "2",
+      "None"
+    ],
+    "body": "The electromagnetic energy density stored in a linear isotropic magnetic medium is \\(u_m = \\frac{1}{2}\\mathbf{B}\\cdot\\mathbf{H} = \\frac{\\mu H^2}{2}\\).",
+    "citation": {
+      "label": "Wikipedia — Magnetic energy",
+      "url": "https://en.wikipedia.org/wiki/Magnetic_energy"
+    },
+    "index": 0
+  },
+  "sem3_emth_2024_33_q1_s7": {
+    "text": "The dot product of the vectors \\( 3i-2j+5k \\) and \\( -i+3j+2k \\) is,",
+    "options": [
+      "-1",
+      "1",
+      "0",
+      "-3i"
+    ],
+    "body": "\\((3\\mathbf{i} - 2\\mathbf{j} + 5\\mathbf{k}) \\cdot (-\\mathbf{i} + 3\\mathbf{j} + 2\\mathbf{k}) = 3(-1) + (-2)(3) + 5(2) = -3 - 6 + 10 = 1\\).",
+    "citation": {
+      "label": "Wikipedia — Dot product",
+      "url": "https://en.wikipedia.org/wiki/Dot_product"
+    },
+    "index": 1
+  },
+  "sem3_emth_2024_33_q1_s8": {
+    "text": "The Pointing vector P is",
+    "options": [
+      "\\( E \\times H \\)",
+      "\\( E \\cdot H \\)",
+      "\\( \\frac{1}{2} E \\times H \\)",
+      "\\( (E \\times H)^{2} \\)"
+    ],
+    "body": "The instantaneous Poynting vector is given by the cross product of the electric and magnetic field intensities: \\(\\mathbf{S} = \\mathbf{E} \\times \\mathbf{H}\\).",
+    "citation": {
+      "label": "Wikipedia — Poynting vector",
+      "url": "https://en.wikipedia.org/wiki/Poynting_vector"
+    },
+    "index": 0
+  },
+  "sem3_emth_2024_33_q1_s9": {
+    "text": "The Maxwell's equation \\( \\nabla \\cdot B = 0 \\) is due to",
+    "options": [
+      "Monopole does not exit",
+      "Coulomb's Law",
+      "Existence of monopoles",
+      "Ampere Circuital Law"
+    ],
+    "body": "Maxwell's divergence equation for the magnetic field (\\(\\nabla \\cdot \\mathbf{B} = 0\\)) expresses the experimental fact that isolated magnetic monopoles do not exist.",
+    "citation": {
+      "label": "Wikipedia — Gauss's law",
+      "url": "https://en.wikipedia.org/wiki/Gauss%27s_law"
+    },
+    "index": 0
+  },
+  "sem3_emth_2024_33_q1_s10": {
+    "text": "Curl of gradient of a vector is",
+    "options": [
+      "0",
+      "Null Vector",
+      "Unity",
+      "Depends on the constants of the vector"
+    ],
+    "body": "Ungraded: The gradient operator applies to a *scalar* field (not a vector field), and \\(\\nabla \\times (\\nabla f) = \\mathbf{0}\\) (the zero/null vector). Both options (a) `0` and (b) `Null Vector` represent the same result.",
+    "citation": {
+      "label": "Wikipedia — Vector calculus identities",
+      "url": "https://en.wikipedia.org/wiki/Vector_calculus_identities"
+    }
+  },
+  "sem3_image-and-video-processing_2025_153603_q1_s1": {
+    "text": "A gradient image's smallest possible value is:",
+    "options": [
+      "0",
+      "e",
+      "-e",
+      "1"
+    ],
+    "body": "The magnitude of an image gradient is non-negative, so its smallest possible value (in a constant-intensity flat region) is 0.",
+    "citation": {
+      "label": "Wikipedia — Image gradient",
+      "url": "https://en.wikipedia.org/wiki/Image_gradient"
+    },
+    "index": 0
+  },
+  "sem3_image-and-video-processing_2025_153603_q1_s2": {
+    "text": "What equation do we use for the calculation of the B value according to the HSI components?",
+    "options": [
+      "B=S(1-I)",
+      "B=I(1-S)",
+      "B=I(1+S)",
+      "B=S(1+I)"
+    ],
+    "body": "In the standard RGB-to-HSI inverse conversion (for the RG sector, \\(0^\\circ \\le H < 120^\\circ\\)), the blue component is given by \\(B = I(1 - S)\\).",
+    "citation": {
+      "label": "Wikipedia — HSL and HSV",
+      "url": "https://en.wikipedia.org/wiki/HSL_and_HSV"
+    },
+    "index": 1
+  },
+  "sem3_image-and-video-processing_2025_153603_q1_s3": {
+    "text": "An alternate approach used in place of the median filtering is:",
+    "options": [
+      "Sharpening",
+      "Laplacian filter",
+      "Gaussian filter",
+      "Using a mask"
+    ],
+    "body": "As a smoothing/denoising alternative to median filtering, a Gaussian filter suppresses noise while minimizing edge ringing.",
+    "citation": {
+      "label": "Wikipedia — Gaussian blur",
+      "url": "https://en.wikipedia.org/wiki/Gaussian_blur"
+    },
+    "index": 2
+  },
+  "sem3_image-and-video-processing_2025_153603_q1_s4": {
+    "text": "Image linear interpolation is given by the formula",
+    "options": [
+      "v(x,y) = ax+by+cxy+d",
+      "v(x,y) = ax+by+cxy",
+      "v(x,y) = ax+by+d",
+      "v(x,y) = by+cxy+d"
+    ],
+    "body": "2D bilinear interpolation fits a surface of the form \\(v(x, y) = ax + by + cxy + d\\) using the four nearest neighboring pixel values.",
+    "citation": {
+      "label": "Wikipedia — Bilinear interpolation",
+      "url": "https://en.wikipedia.org/wiki/Bilinear_interpolation"
+    },
+    "index": 0
+  },
+  "sem3_image-and-video-processing_2025_153603_q1_s5": {
+    "text": "Value of plank's constant h is",
+    "options": [
+      "9.55x10^(-34)",
+      "8.55x10^(-34)",
+      "7.55x10^(-34)",
+      "6.55x10^(-34)"
+    ],
+    "body": "Ungraded: The exact SI value of Planck's constant is \\(h = 6.62607015 \\times 10^{-34}\\text{ J}\\cdot\\text{s}\\). The closest printed option `6.55x10^(-34)` is numerically incorrect.",
+    "citation": {
+      "label": "Wikipedia — Planck constant",
+      "url": "https://en.wikipedia.org/wiki/Planck_constant"
+    }
+  },
+  "sem3_image-and-video-processing_2025_153603_q1_s6": {
+    "text": "DFT is applied to –",
+    "options": [
+      "Infinite sequences",
+      "Finite discrete sequences",
+      "Continuous infinite signals",
+      "Continuous finite sequences"
+    ],
+    "body": "The Discrete Fourier Transform (DFT) operates on finite-length discrete sequences of \\(N\\) samples.",
+    "citation": {
+      "label": "Wikipedia — Discrete Fourier transform",
+      "url": "https://en.wikipedia.org/wiki/Discrete_Fourier_transform"
+    },
+    "index": 1
+  },
+  "sem3_image-and-video-processing_2025_153603_q1_s7": {
+    "text": "Which of the following fails to work on dark intensity distributions?",
+    "options": [
+      "Laplacian Transform",
+      "Gaussian Transform",
+      "Histogram Equalization",
+      "Power-law Transformation"
+    ],
+    "body": "Ungraded: The question wording is ambiguous/disputed — histogram equalization can actually brighten dark images by redistributing intensities, though it can also amplify background noise or wash out very narrow dark distributions.",
+    "citation": {
+      "label": "Wikipedia — Histogram equalization",
+      "url": "https://en.wikipedia.org/wiki/Histogram_equalization"
+    }
+  },
+  "sem3_image-and-video-processing_2025_153603_q1_s8": {
+    "text": "Decoder is used for –",
+    "options": [
+      "Image Enhancement",
+      "Image Compression",
+      "Image Decompression",
+      "Image Equalization"
+    ],
+    "body": "In an image compression pipeline, the decoder reverses the encoding/compression process to reconstruct (decompress) the image.",
+    "citation": {
+      "label": "Wikipedia — Data compression ratio",
+      "url": "https://en.wikipedia.org/wiki/Data_compression_ratio"
+    },
+    "index": 2
+  },
+  "sem3_image-and-video-processing_2025_153603_q1_s9": {
+    "text": "In the formula 1-(1/C), C is the",
+    "options": [
+      "Frame Rate",
+      "Compression Ratio",
+      "Constant",
+      "Conditional Ration"
+    ],
+    "body": "In image compression, relative data redundancy is defined as \\(R_D = 1 - \\frac{1}{C}\\), where \\(C\\) is the compression ratio.",
+    "citation": {
+      "label": "Wikipedia — Data compression ratio",
+      "url": "https://en.wikipedia.org/wiki/Data_compression_ratio"
+    },
+    "index": 1
+  },
+  "sem3_image-and-video-processing_2025_153603_q1_s10": {
+    "text": "Which transformation represents shearing in the y-direction?",
+    "options": [
+      "(x,y)→(x,y)",
+      "(x,y)→(x,y+a)",
+      "(x,y)→(x+ay,y)",
+      "(x,y)→(x,y+bx)"
+    ],
+    "body": "Vertical (y-direction) shearing displaces each point's \\(y\\)-coordinate proportionally to its \\(x\\)-coordinate: \\((x, y) \\to (x, y + bx)\\).",
+    "citation": {
+      "label": "Wikipedia — Shear mapping",
+      "url": "https://en.wikipedia.org/wiki/Shear_mapping"
+    },
+    "index": 3
+  },
+  "sem3_instrumentation_2022_83_q1_s1": {
+    "text": "Which of the following causes a controlled variable to change?",
+    "options": [
+      "Disturbance",
+      "Change in set point",
+      "Variation in load demand",
+      "All of the above"
+    ],
+    "body": "A controlled variable in a process control loop changes in response to external disturbances, changes in the setpoint, or variations in load demand.",
+    "citation": {
+      "label": "Wikipedia — Control theory",
+      "url": "https://en.wikipedia.org/wiki/Control_theory"
+    },
+    "index": 3
+  },
+  "sem3_instrumentation_2022_83_q1_s2": {
+    "text": "What is the resolution of a DAC with a maximum voltage of 15 volts and five input lines?",
+    "options": [
+      "0.4687",
+      "0.4838",
+      "0.2343",
+      "0.2419"
+    ],
+    "body": "Using the full-scale step-size formula for a 5-bit DAC with \\(V_{\\max} = 15\\text{ V}\\): \\(\\text{Resolution} = \\frac{15}{2^5 - 1} = \\frac{15}{31} \\approx 0.4838\\text{ V}\\).",
+    "citation": {
+      "label": "Wikipedia — Digital-to-analog converter",
+      "url": "https://en.wikipedia.org/wiki/Digital-to-analog_converter"
+    },
+    "index": 1
+  },
+  "sem3_instrumentation_2022_83_q1_s3": {
+    "text": "The derivative function gives the actuator ___________.",
+    "options": [
+      "boost action",
+      "braking action",
+      "Both (i) and (ii)",
+      "None of the above"
+    ],
+    "body": "Derivative (D) control responds to the rate of change of error, providing a boost action when error rises rapidly and a braking action to oppose overshoot as error approaches zero.",
+    "citation": {
+      "label": "Wikipedia — PID controller",
+      "url": "https://en.wikipedia.org/wiki/Proportional%E2%80%93integral%E2%80%93derivative_controller"
+    },
+    "index": 2
+  },
+  "sem3_instrumentation_2022_83_q1_s4": {
+    "text": "A square wave that is 20 volts at its On state and 0 volt at its Off state will produce an average DC voltage of ___________ when duty cycle is 75%.",
+    "options": [
+      "15 V",
+      "10 V",
+      "7.5 V",
+      "5 V"
+    ],
+    "body": "For a 0–20 V rectangular wave at 75% duty cycle, the average DC voltage is \\(V_{\\text{avg}} = 20 \\times 0.75 = 15\\text{ V}\\).",
+    "citation": {
+      "label": "Wikipedia — Duty cycle",
+      "url": "https://en.wikipedia.org/wiki/Duty_cycle"
+    },
+    "index": 0
+  },
+  "sem3_instrumentation_2022_83_q1_s5": {
+    "text": "The resistance of an RTD is:",
+    "options": [
+      "directly proportional to the temperature",
+      "inversely proportional to the temperature",
+      "directly proportional to the square of temperature",
+      "inversely proportional to the square of temperature"
+    ],
+    "body": "The electrical resistance of a metallic Resistance Temperature Detector (RTD, such as Pt100) increases approximately linearly (directly proportional) with temperature.",
+    "citation": {
+      "label": "Wikipedia — Resistance thermometer",
+      "url": "https://en.wikipedia.org/wiki/Resistance_thermometer"
+    },
+    "index": 0
+  },
+  "sem3_instrumentation_2022_83_q1_s6": {
+    "text": "Which of the following valves has the greatest flow capacity of all control valves?",
+    "options": [
+      "Single-seated",
+      "Three-way",
+      "Butterfly",
+      "Ball"
+    ],
+    "body": "Butterfly valves offer a very large open flow area with minimal obstruction, giving them the highest flow capacity (\\(C_v\\)) among the listed control valves for a given pipe size.",
+    "citation": {
+      "label": "Wikipedia — Butterfly valve",
+      "url": "https://en.wikipedia.org/wiki/Butterfly_valve"
+    },
+    "index": 2
+  },
+  "sem3_instrumentation_2022_83_q1_s7": {
+    "text": "A unity feedback system has open-loop transfer function as \\( G(s) = \\frac{16}{s(s+16)} \\). The natural frequency of the system is:",
+    "options": [
+      "16",
+      "8",
+      "2",
+      "4"
+    ],
+    "body": "The closed-loop characteristic equation is \\(s^2 + 16s + 16 = 0\\). Comparing with \\(s^2 + 2\\zeta\\omega_n s + \\omega_n^2 = 0\\) gives \\(\\omega_n = \\sqrt{16} = 4\\text{ rad/s}\\).",
+    "citation": {
+      "label": "Wikipedia — Control theory",
+      "url": "https://en.wikipedia.org/wiki/Control_theory"
+    },
+    "index": 3
+  },
+  "sem3_instrumentation_2022_83_q1_s8": {
+    "text": "Which of the following represents the application of inductive transducers?",
+    "options": [
+      "Displacement measurement",
+      "Thickness measurement",
+      "Both displacement and thickness measurements",
+      "None of the above"
+    ],
+    "body": "Inductive transducers (such as LVDTs and eddy-current/variable-reluctance probes) are widely used for both linear displacement and thickness measurements.",
+    "citation": {
+      "label": "Wikipedia — Linear variable differential transformer",
+      "url": "https://en.wikipedia.org/wiki/Linear_variable_differential_transformer"
+    },
+    "index": 2
+  },
+  "sem3_instrumentation_2022_83_q1_s9": {
+    "text": "Which of the following can act as a comparator?",
+    "options": [
+      "Op-amp with negative feedback",
+      "Op-amp with positive feedback",
+      "Op-amp without feedback",
+      "None of the above"
+    ],
+    "body": "An operational amplifier operated open-loop (without feedback) saturates to the positive or negative rail based on the sign of \\((V_+ - V_-)\\), acting directly as a voltage comparator.",
+    "citation": {
+      "label": "Wikipedia — Comparator",
+      "url": "https://en.wikipedia.org/wiki/Comparator"
+    },
+    "index": 2
+  },
+  "sem3_instrumentation_2022_83_q1_s10": {
+    "text": "Transfer function represents the input-output relationship of a system, with initial conditions as:",
+    "options": [
+      "zero",
+      "positive",
+      "negative",
+      "All of the above"
+    ],
+    "body": "By definition, a transfer function relates the Laplace transform of the output to that of the input assuming all initial conditions are zero.",
+    "citation": {
+      "label": "Wikipedia — Transfer function",
+      "url": "https://en.wikipedia.org/wiki/Transfer_function"
+    },
+    "index": 0
+  },
+  "sem3_introduction-to-industry-40_2026_155609_q1_s1": {
+    "text": "Which of the following is considered a key characteristic of Industry 4.0?",
+    "options": [
+      "Isolated business processes",
+      "Manual production systems",
+      "Smart and connected manufacturing",
+      "Paper-based communication"
+    ],
+    "body": "Industry 4.0 centers on smart, interconnected, cyber-physical manufacturing systems using IoT, AI, cloud computing, and real-time analytics.",
+    "citation": {
+      "label": "Wikipedia — Fourth Industrial Revolution",
+      "url": "https://en.wikipedia.org/wiki/Fourth_Industrial_Revolution"
+    },
+    "index": 2
+  },
+  "sem3_introduction-to-industry-40_2026_155609_q1_s2": {
+    "text": "The main objective of LEAN Production Systems is to",
+    "options": [
+      "Increase inventory levels",
+      "Increase machine downtime",
+      "Reduce waste and improve efficiency",
+      "Maximize paperwork"
+    ],
+    "body": "Lean production aims to systematically eliminate non-value-adding waste (muda) and continuously improve operational efficiency and quality.",
+    "citation": {
+      "label": "Wikipedia — Lean manufacturing",
+      "url": "https://en.wikipedia.org/wiki/Lean_manufacturing"
+    },
+    "index": 2
+  },
+  "sem3_introduction-to-industry-40_2026_155609_q1_s3": {
+    "text": "A Cyber Physical System combines",
+    "options": [
+      "Hardware only",
+      "Physical processes with computational systems",
+      "Human resources and finance",
+      "Marketing and sales"
+    ],
+    "body": "A Cyber-Physical System (CPS) tightly integrates physical processes and machinery with embedded computation, sensing, and networking.",
+    "citation": {
+      "label": "Wikipedia — Cyber-physical system",
+      "url": "https://en.wikipedia.org/wiki/Cyber-physical_system"
+    },
+    "index": 1
+  },
+  "sem3_introduction-to-industry-40_2026_155609_q1_s4": {
+    "text": "Which technology is primarily used to create secure and tamper-resistant transaction records?",
+    "options": [
+      "Blockchain",
+      "Big Data",
+      "Artificial Intelligence",
+      "Cloud Computing"
+    ],
+    "body": "Blockchain maintains a distributed, cryptographically linked ledger designed to create secure, tamper-resistant transaction records.",
+    "citation": {
+      "label": "Wikipedia — Blockchain",
+      "url": "https://en.wikipedia.org/wiki/Blockchain"
+    },
+    "index": 0
+  },
+  "sem3_introduction-to-industry-40_2026_155609_q1_s5": {
+    "text": "Cloud computing enables organizations to",
+    "options": [
+      "Eliminate all hardware requirements",
+      "Work without data storage",
+      "Access computing resources over the internet",
+      "Avoid cybersecurity measures"
+    ],
+    "body": "Cloud computing lets organizations access scalable compute, storage, and software resources on demand over the internet.",
+    "citation": {
+      "label": "Wikipedia — Cloud computing",
+      "url": "https://en.wikipedia.org/wiki/Cloud_computing"
+    },
+    "index": 2
+  },
+  "sem3_introduction-to-industry-40_2026_155609_q1_s6": {
+    "text": "Microsoft Azure is widely used for",
+    "options": [
+      "Automobile production",
+      "Industrial cloud solutions and data analytics",
+      "Circuit fabrication only",
+      "Manufacturing physical sensors"
+    ],
+    "body": "Microsoft Azure is a public cloud platform widely used for industrial IoT, cloud hosting, storage, AI, and data analytics solutions.",
+    "citation": {
+      "label": "Wikipedia — Cloud computing",
+      "url": "https://en.wikipedia.org/wiki/Cloud_computing"
+    },
+    "index": 1
+  },
+  "sem3_introduction-to-industry-40_2026_155609_q1_s7": {
+    "text": "An industrial application of AR is",
+    "options": [
+      "Payroll management",
+      "Data encryption",
+      "Virtual maintenance guidance",
+      "Inventory billing"
+    ],
+    "body": "Augmented Reality (AR) overlays digital instructions onto real equipment, making virtual/guided maintenance and assembly a major industrial application.",
+    "citation": {
+      "label": "Wikipedia — Augmented reality",
+      "url": "https://en.wikipedia.org/wiki/Augmented_reality"
+    },
+    "index": 2
+  },
+  "sem3_introduction-to-industry-40_2026_155609_q1_s8": {
+    "text": "The Industrial Internet of Things mainly connects",
+    "options": [
+      "Industrial machines and devices",
+      "Mobile games",
+      "Television networks",
+      "Social media accounts"
+    ],
+    "body": "The Industrial Internet of Things (IIoT) connects industrial machines, sensors, actuators, and control systems for monitoring and optimization.",
+    "citation": {
+      "label": "Wikipedia — Industrial internet of things",
+      "url": "https://en.wikipedia.org/wiki/Industrial_internet_of_things"
+    },
+    "index": 0
+  },
+  "sem3_introduction-to-industry-40_2026_155609_q1_s9": {
+    "text": "A major cybersecurity challenge in Industry 4.0 is",
+    "options": [
+      "Improved automation",
+      "Reduced data generation",
+      "Increased connectivity leading to cyber threats",
+      "Lower productivity"
+    ],
+    "body": "Connecting formerly isolated operational technology (OT) machines to enterprise networks dramatically expands the attack surface, raising cybersecurity risks.",
+    "citation": {
+      "label": "Wikipedia — Fourth Industrial Revolution",
+      "url": "https://en.wikipedia.org/wiki/Fourth_Industrial_Revolution"
+    },
+    "index": 2
+  },
+  "sem3_introduction-to-industry-40_2026_155609_q1_s10": {
+    "text": "UAV stands for",
+    "options": [
+      "Unified Automated Venture",
+      "Unmanned Aerial Vehicle",
+      "Universal Access Vehicle",
+      "Unmanned Automated Verification"
+    ],
+    "body": "UAV stands for Unmanned Aerial Vehicle (commonly called a drone).",
+    "citation": {
+      "label": "Wikipedia — Unmanned aerial vehicle",
+      "url": "https://en.wikipedia.org/wiki/Unmanned_aerial_vehicle"
+    },
+    "index": 1
+  },
+  "sem3_lint_2025_104504_q1_s1": {
+    "text": "In a monolithic IC fabrication process, boron diffusion is carried out for 2 hours at 1100°C. If the diffusion coefficient increases exponentially with temperature, which fabrication parameter primarily controls junction depth?",
+    "options": [
+      "Oxide capacitance",
+      "Diffusion time and temperature",
+      "Metal interconnect thickness",
+      "Crystal orientation only"
+    ],
+    "body": "In semiconductor thermal diffusion, dopant penetration (junction depth \\(x_j \\propto \\sqrt{Dt}\\)) is controlled primarily by diffusion time \\(t\\) and temperature \\(T\\) (via \\(D(T)\\)).",
+    "citation": {
+      "label": "Wikipedia — Diffusion (semiconductor)",
+      "url": "https://en.wikipedia.org/wiki/Semiconductor_device_fabrication"
+    },
+    "index": 1
+  },
+  "sem3_lint_2025_104504_q1_s2": {
+    "text": "An ideal operational amplifier with open loop gain 10^(6) is connected in a non-inverting configuration having R_(f) = 90kΩ and R_(1) = 10kΩ. The closed loop gain is closest to",
+    "options": [
+      "1",
+      "9",
+      "10",
+      "100"
+    ],
+    "body": "For a non-inverting op-amp amplifier, closed-loop gain is \\(A_v = 1 + \\frac{R_f}{R_1} = 1 + \\frac{90\\text{ k}\\Omega}{10\\text{ k}\\Omega} = 10\\).",
+    "citation": {
+      "label": "Wikipedia — Operational amplifier",
+      "url": "https://en.wikipedia.org/wiki/Operational_amplifier"
+    },
+    "index": 2
+  },
+  "sem3_lint_2025_104504_q1_s3": {
+    "text": "A practical differentiator using OP-AMP becomes unstable at high frequencies mainly because of",
+    "options": [
+      "Excessive gain for high frequency noise",
+      "Infinite slew rate",
+      "Very low input impedance",
+      "Infinite bandwidth"
+    ],
+    "body": "An ideal op-amp differentiator has gain \\(2\\pi f R_f C_1\\), which rises linearly with frequency and strongly amplifies high-frequency noise, leading to instability.",
+    "citation": {
+      "label": "Wikipedia — Operational amplifier",
+      "url": "https://en.wikipedia.org/wiki/Operational_amplifier"
+    },
+    "index": 0
+  },
+  "sem3_lint_2025_104504_q1_s4": {
+    "text": "In an instrumentation amplifier, the major purpose of using three OP-AMPs is to obtain",
+    "options": [
+      "Low bandwidth",
+      "High output resistance",
+      "Low slew rate",
+      "High CMRR with high input impedance"
+    ],
+    "body": "The classic three-op-amp instrumentation amplifier combines two input buffer amplifiers with a differential stage to achieve very high input impedance and very high Common-Mode Rejection Ratio (CMRR).",
+    "citation": {
+      "label": "Wikipedia — Instrumentation amplifier",
+      "url": "https://en.wikipedia.org/wiki/Instrumentation_amplifier"
+    },
+    "index": 3
+  },
+  "sem3_lint_2025_104504_q1_s5": {
+    "text": "A 4-bit R-2R ladder DAC uses reference voltage of 8V. The analog output corresponding to digital input 1010 is",
+    "options": [
+      "2.5V",
+      "5V",
+      "6V",
+      "7.5V"
+    ],
+    "body": "Binary input `1010` equals decimal \\(10\\). For a 4-bit R-2R ladder DAC with \\(V_{\\text{ref}} = 8\\text{ V}\\): \\(V_{\\text{out}} = \\frac{10}{16} \\times 8\\text{ V} = 5\\text{ V}\\).",
+    "citation": {
+      "label": "Wikipedia — Digital-to-analog converter",
+      "url": "https://en.wikipedia.org/wiki/Digital-to-analog_converter"
+    },
+    "index": 1
+  },
+  "sem3_lint_2025_104504_q1_s6": {
+    "text": "The free running frequency of a 555 timer in astable mode primarily depends upon",
+    "options": [
+      "External R-C network",
+      "Comparator offset voltage",
+      "Output transistor gain",
+      "Supply ripple factor"
+    ],
+    "body": "The free-running oscillation frequency of a 555 timer in astable mode is \\(f = \\frac{1.44}{(R_1 + 2R_2)C}\\), determined primarily by the external RC network.",
+    "citation": {
+      "label": "Wikipedia — 555 timer IC",
+      "url": "https://en.wikipedia.org/wiki/555_timer_IC"
+    },
+    "index": 0
+  },
+  "sem3_lint_2025_104504_q1_s7": {
+    "text": "The main function of a Phase Locked Loop IC 565 in communication systems is",
+    "options": [
+      "Voltage amplification",
+      "Frequency synthesis and synchronization",
+      "Current limiting",
+      "Rectification"
+    ],
+    "body": "A Phase-Locked Loop (such as the IC 565) synchronizes an internal oscillator with an input signal and is widely used for frequency synthesis, FM demodulation, and clock/carrier synchronization.",
+    "citation": {
+      "label": "Wikipedia — Phase-locked loop",
+      "url": "https://en.wikipedia.org/wiki/Phase-locked_loop"
+    },
+    "index": 1
+  },
+  "sem3_lint_2025_104504_q1_s8": {
+    "text": "An LM317 regulator is adjusted using external resistors. If the adjustment terminal becomes open, the output voltage generally",
+    "options": [
+      "Becomes zero",
+      "Becomes fixed at 5V",
+      "Rises toward maximum regulated value",
+      "Oscillates at high frequency"
+    ],
+    "body": "In an LM317 adjustable voltage regulator, \\(V_{\\text{out}} = 1.25(1 + R_2/R_1)\\). If the adjustment resistor path opens (\\(R_2 \\to \\infty\\)), the output voltage rises toward the unregulated maximum.",
+    "citation": {
+      "label": "Wikipedia — LM317",
+      "url": "https://en.wikipedia.org/wiki/LM317"
+    },
+    "index": 2
+  },
+  "sem3_lint_2025_104504_q1_s9": {
+    "text": "A second order active low pass filter has cut-off frequency 1kHz. If the input frequency is increased to 10kHz, the output magnitude will",
+    "options": [
+      "Attenuate significantly",
+      "Remain unchanged",
+      "Increase exponentially",
+      "Become unstable immediately"
+    ],
+    "body": "A second-order low-pass filter rolls off at \\(-40\\text{ dB/decade}\\) above cutoff. At 10 kHz (one decade above 1 kHz), the output magnitude is attenuated by roughly 40 dB (factor of 100).",
+    "citation": {
+      "label": "Wikipedia — Low-pass filter",
+      "url": "https://en.wikipedia.org/wiki/Low-pass_filter"
+    },
+    "index": 0
+  },
+  "sem3_lint_2025_104504_q1_s10": {
+    "text": "The ICL8038 IC is widely used for generating",
+    "options": [
+      "PWM pulses only",
+      "RF carrier modulation only",
+      "Square, triangular and sine waves",
+      "Digital clock synchronization only"
+    ],
+    "body": "The ICL8038 is a monolithic precision waveform generator IC capable of simultaneously producing sine, square, and triangular waves.",
+    "citation": {
+      "label": "Wikipedia — 555 timer IC",
+      "url": "https://en.wikipedia.org/wiki/555_timer_IC"
+    },
+    "index": 2
+  },
+  "sem3_mam_2025_104505_q1_s1": {
+    "text": "Which interrupt has the highest priority in 8085?",
+    "options": [
+      "RST 5.5",
+      "INTR",
+      "RST 6.5",
+      "TRAP"
+    ],
+    "body": "In the Intel 8085 microprocessor, `TRAP` is the non-maskable interrupt and holds the highest priority.",
+    "citation": {
+      "label": "Wikipedia — Intel 8085",
+      "url": "https://en.wikipedia.org/wiki/Intel_8085"
+    },
+    "index": 3
+  },
+  "sem3_mam_2025_104505_q1_s2": {
+    "text": "Which signal indicates completion of data transfer?",
+    "options": [
+      "READY",
+      "IO/M",
+      "ALE",
+      "SOD"
+    ],
+    "body": "In the 8085, the `READY` input signal indicates whether a peripheral/memory device is ready to complete a data transfer (otherwise wait states are inserted).",
+    "citation": {
+      "label": "Wikipedia — Intel 8085",
+      "url": "https://en.wikipedia.org/wiki/Intel_8085"
+    },
+    "index": 0
+  },
+  "sem3_mam_2025_104505_q1_s3": {
+    "text": "The 8255 has how many ports?",
+    "options": [
+      "2",
+      "4",
+      "3",
+      "5"
+    ],
+    "body": "The Intel 8255 Programmable Peripheral Interface (PPI) provides three 8-bit I/O ports: Port A, Port B, and Port C.",
+    "citation": {
+      "label": "Wikipedia — Intel 8255",
+      "url": "https://en.wikipedia.org/wiki/Intel_8255"
+    },
+    "index": 2
+  },
+  "sem3_mam_2025_104505_q1_s4": {
+    "text": "Which mode of 8255 is used for simple I/O operations?",
+    "options": [
+      "Mode 0",
+      "Mode 2",
+      "Mode 1",
+      "BSR mode"
+    ],
+    "body": "In the Intel 8255 PPI, Mode 0 configures ports for basic (simple) unhandshaked I/O operations.",
+    "citation": {
+      "label": "Wikipedia — Intel 8255",
+      "url": "https://en.wikipedia.org/wiki/Intel_8255"
+    },
+    "index": 0
+  },
+  "sem3_mam_2025_104505_q1_s5": {
+    "text": "Sample-and-Hold circuit is mainly used with",
+    "options": [
+      "DAC",
+      "LCD",
+      "ADC",
+      "Stepper Motor"
+    ],
+    "body": "A sample-and-hold (S/H) circuit holds an analog input voltage constant during the conversion time of an analog-to-digital converter (ADC).",
+    "citation": {
+      "label": "Wikipedia — Sample and hold",
+      "url": "https://en.wikipedia.org/wiki/Sample_and_hold"
+    },
+    "index": 2
+  },
+  "sem3_mam_2025_104505_q1_s6": {
+    "text": "Which controller is used for keyboard interfacing?",
+    "options": [
+      "8255",
+      "8253",
+      "8279",
+      "8251"
+    ],
+    "body": "The Intel 8279 is a dedicated Programmable Keyboard/Display Interface controller IC.",
+    "citation": {
+      "label": "Wikipedia — Intel 8085",
+      "url": "https://en.wikipedia.org/wiki/Intel_8085"
+    },
+    "index": 2
+  },
+  "sem3_mam_2025_104505_q1_s7": {
+    "text": "The 8086 has how many general-purpose registers?",
+    "options": [
+      "2",
+      "8",
+      "4",
+      "16"
+    ],
+    "body": "The Intel 8086 features four 16-bit general-purpose data registers: AX, BX, CX, and DX (plus four pointer/index registers).",
+    "citation": {
+      "label": "Wikipedia — Intel 8086",
+      "url": "https://en.wikipedia.org/wiki/Intel_8086"
+    },
+    "index": 2
+  },
+  "sem3_mam_2025_104505_q1_s8": {
+    "text": "Which register stores the address of next instruction?",
+    "options": [
+      "AX",
+      "IP",
+      "BX",
+      "DX"
+    ],
+    "body": "In the Intel 8086, the Instruction Pointer (IP) register stores the offset address of the next instruction to be fetched from the code segment.",
+    "citation": {
+      "label": "Wikipedia — Intel 8086",
+      "url": "https://en.wikipedia.org/wiki/Intel_8086"
+    },
+    "index": 1
+  },
+  "sem3_mam_2025_104505_q1_s9": {
+    "text": "Which processor has on-chip cache memory?",
+    "options": [
+      "8086",
+      "80386",
+      "80286",
+      "80486"
+    ],
+    "body": "The Intel 80486 (i486) was the first x86 microprocessor listed here to integrate an on-chip L1 cache memory (8 KB).",
+    "citation": {
+      "label": "Wikipedia — I486",
+      "url": "https://en.wikipedia.org/wiki/I486"
+    },
+    "index": 3
+  },
+  "sem3_mam_2025_104505_q1_s10": {
+    "text": "Which instruction changes program sequence?",
+    "options": [
+      "MOV",
+      "JMP",
+      "ADD",
+      "ANL"
+    ],
+    "body": "The `JMP` (jump) instruction alters the normal sequential flow of program execution by loading a target address into the instruction pointer/program counter.",
+    "citation": {
+      "label": "Wikipedia — Intel 8086",
+      "url": "https://en.wikipedia.org/wiki/Intel_8086"
+    },
+    "index": 1
+  },
+  "sem3_psd_2025_100508_q1_s1": {
+    "text": "Group discussion mainly evaluates",
+    "options": [
+      "Writing ability",
+      "Technical coding",
+      "Communication and teamwork",
+      "Memory power"
+    ],
+    "body": "A group discussion primarily assesses communication skills, clarity of thought, listening ability, leadership, and teamwork.",
+    "citation": {
+      "label": "Wikipedia — Soft skills",
+      "url": "https://en.wikipedia.org/wiki/Soft_skills"
+    },
+    "index": 2
+  },
+  "sem3_psd_2025_100508_q1_s2": {
+    "text": "Body language is a form of",
+    "options": [
+      "Verbal communication",
+      "Non-verbal communication",
+      "Written communication",
+      "Formal communication"
+    ],
+    "body": "Body language (posture, gestures, facial expressions, eye contact) is a major form of non-verbal communication.",
+    "citation": {
+      "label": "Wikipedia — Nonverbal communication",
+      "url": "https://en.wikipedia.org/wiki/Nonverbal_communication"
+    },
+    "index": 1
+  },
+  "sem3_psd_2025_100508_q1_s3": {
+    "text": "Negotiation skills are important for",
+    "options": [
+      "Programming",
+      "Conflict resolution",
+      "Accounting",
+      "Networking only"
+    ],
+    "body": "Negotiation skills help parties reach mutually acceptable agreements and are essential for effective conflict resolution.",
+    "citation": {
+      "label": "Wikipedia — Negotiation",
+      "url": "https://en.wikipedia.org/wiki/Negotiation"
+    },
+    "index": 1
+  },
+  "sem3_psd_2025_100508_q1_s4": {
+    "text": "Eye contact during presentation shows",
+    "options": [
+      "Confidence and interest",
+      "Anger",
+      "Carelessness",
+      "Fear"
+    ],
+    "body": "Maintaining natural eye contact during a presentation conveys confidence, sincerity, and genuine engagement with the audience.",
+    "citation": {
+      "label": "Wikipedia — Nonverbal communication",
+      "url": "https://en.wikipedia.org/wiki/Nonverbal_communication"
+    },
+    "index": 0
+  },
+  "sem3_psd_2025_100508_q1_s5": {
+    "text": "Effective teamwork requires",
+    "options": [
+      "Miscommunication",
+      "Cooperation",
+      "Competition only",
+      "Isolation"
+    ],
+    "body": "Effective teamwork depends on mutual cooperation, clear communication, trust, and shared accountability.",
+    "citation": {
+      "label": "Wikipedia — Soft skills",
+      "url": "https://en.wikipedia.org/wiki/Soft_skills"
+    },
+    "index": 1
+  },
+  "sem3_psd_2025_100508_q1_s6": {
+    "text": "Self-awareness is a component of",
+    "options": [
+      "Emotional intelligence",
+      "Accounting",
+      "Marketing",
+      "Production"
+    ],
+    "body": "Self-awareness (recognizing one's own emotions, triggers, and strengths) is a foundational component of emotional intelligence (EQ).",
+    "citation": {
+      "label": "Wikipedia — Emotional intelligence",
+      "url": "https://en.wikipedia.org/wiki/Emotional_intelligence"
+    },
+    "index": 0
+  },
+  "sem3_psd_2025_100508_q1_s7": {
+    "text": "A democratic leadership style focuses on",
+    "options": [
+      "Full control by leader",
+      "Avoids communication",
+      "Encourages participation",
+      "Complete freedom to team members"
+    ],
+    "body": "A democratic (participative) leadership style actively encourages team input, discussion, and participation in decision-making.",
+    "citation": {
+      "label": "Wikipedia — Leadership style",
+      "url": "https://en.wikipedia.org/wiki/Leadership_style"
+    },
+    "index": 2
+  },
+  "sem3_psd_2025_100508_q1_s8": {
+    "text": "People skills are also known as",
+    "options": [
+      "Hard Skills",
+      "Technical Skills",
+      "Soft Skills",
+      "Conceptual Skills"
+    ],
+    "body": "Interpersonal (\"people\") skills are widely referred to as soft skills.",
+    "citation": {
+      "label": "Wikipedia — Soft skills",
+      "url": "https://en.wikipedia.org/wiki/Soft_skills"
+    },
+    "index": 2
+  },
+  "sem3_psd_2025_100508_q1_s9": {
+    "text": "Which quality is essential for leadership?",
+    "options": [
+      "Communication",
+      "Carelessness",
+      "Laziness",
+      "Anger"
+    ],
+    "body": "Clear, empathetic, and inspiring communication is an essential quality of effective leadership.",
+    "citation": {
+      "label": "Wikipedia — Leadership style",
+      "url": "https://en.wikipedia.org/wiki/Leadership_style"
+    },
+    "index": 0
+  },
+  "sem3_psd_2025_100508_q1_s10": {
+    "text": "Negotiation skills are useful in",
+    "options": [
+      "Business agreements",
+      "Technical errors only",
+      "Isolation",
+      "None"
+    ],
+    "body": "Negotiation skills are directly useful in finalizing business agreements, contracts, project scopes, and partnerships.",
+    "citation": {
+      "label": "Wikipedia — Negotiation",
+      "url": "https://en.wikipedia.org/wiki/Negotiation"
+    },
+    "index": 0
+  },
+  "sem4_application-of-iot-in-robotics_2025_155703_q1_s1": {
+    "text": "LoRa technology is mainly used for",
+    "options": [
+      "High data rate communication",
+      "Long-range low-power communication",
+      "Short-range indoor networking",
+      "Wired sensor networks"
+    ],
+    "body": "LoRa (Long Range) is a low-power wide-area network (LPWAN) radio modulation technology designed for long-range, low-data-rate IoT communication.",
+    "citation": {
+      "label": "Wikipedia — LoRa",
+      "url": "https://en.wikipedia.org/wiki/LoRa"
+    },
+    "index": 1
+  },
+  "sem4_application-of-iot-in-robotics_2025_155703_q1_s2": {
+    "text": "Actuators convert",
+    "options": [
+      "Electrical energy into motion",
+      "Software into hardware",
+      "Data into signals",
+      "Heat into electricity"
+    ],
+    "body": "Actuators (such as motors, servos, and solenoids) convert electrical (or hydraulic/pneumatic) control energy into physical mechanical motion.",
+    "citation": {
+      "label": "Wikipedia — Actuator",
+      "url": "https://en.wikipedia.org/wiki/Actuator"
+    },
+    "index": 0
+  },
+  "sem4_application-of-iot-in-robotics_2025_155703_q1_s3": {
+    "text": "Which protocol is lightweight and suitable for IoT robotics?",
+    "options": [
+      "HTTP",
+      "MQTT",
+      "FTP",
+      "SMTP"
+    ],
+    "body": "MQTT (Message Queuing Telemetry Transport) is a lightweight messaging protocol ideal for constrained IoT devices and robotic telemetry.",
+    "citation": {
+      "label": "Wikipedia — MQTT",
+      "url": "https://en.wikipedia.org/wiki/MQTT"
+    },
+    "index": 1
+  },
+  "sem4_application-of-iot-in-robotics_2025_155703_q1_s4": {
+    "text": "Digital Twin refers to",
+    "options": [
+      "Backup robot",
+      "Robot clone",
+      "Virtual replica of physical system",
+      "Simulation software only"
+    ],
+    "body": "A Digital Twin is a real-time synchronized virtual replica of a physical asset, robot, or system used for monitoring, simulation, and optimization.",
+    "citation": {
+      "label": "Wikipedia — Digital twin",
+      "url": "https://en.wikipedia.org/wiki/Digital_twin"
+    },
+    "index": 2
+  },
+  "sem4_application-of-iot-in-robotics_2025_155703_q1_s5": {
+    "text": "Which communication technology is used for short range communication?",
+    "options": [
+      "Wi-Fi",
+      "LTE",
+      "ZigBee",
+      "Ethernet"
+    ],
+    "body": "ZigBee is a standard IEEE 802.15.4 low-power, short-range wireless communication protocol designed specifically for IoT sensor and control networks.",
+    "citation": {
+      "label": "Wikipedia — Zigbee",
+      "url": "https://en.wikipedia.org/wiki/Zigbee"
+    },
+    "index": 2
+  },
+  "sem4_application-of-iot-in-robotics_2025_155703_q1_s6": {
+    "text": "The process which combines data from multiple devices into a unified format at the IoT gateway is called",
+    "options": [
+      "Data enrichment",
+      "Device authentication",
+      "Data consolidation",
+      "Packet routing"
+    ],
+    "body": "Data consolidation at an IoT gateway gathers heterogeneous data streams from multiple devices and normalizes/combines them into a unified format.",
+    "citation": {
+      "label": "Wikipedia — Internet of things",
+      "url": "https://en.wikipedia.org/wiki/Internet_of_things"
+    },
+    "index": 2
+  },
+  "sem4_application-of-iot-in-robotics_2025_155703_q1_s7": {
+    "text": "CSV data format is best described as",
+    "options": [
+      "Binary structured data",
+      "Comma-separated plain text data",
+      "Hierarchical data format",
+      "Encrypted data format"
+    ],
+    "body": "CSV (Comma-Separated Values) stores tabular data as plain text with fields separated by commas.",
+    "citation": {
+      "label": "Wikipedia — Comma-separated values",
+      "url": "https://en.wikipedia.org/wiki/Comma-separated_values"
+    },
+    "index": 1
+  },
+  "sem4_application-of-iot-in-robotics_2025_155703_q1_s8": {
+    "text": "Edge computing refers to",
+    "options": [
+      "Processing data only in the cloud",
+      "Storing data in remote servers",
+      "Processing data near the data source",
+      "Using only centralized systems"
+    ],
+    "body": "Edge computing processes and analyzes data close to the source device/sensor to cut latency and reduce cloud backhaul bandwidth.",
+    "citation": {
+      "label": "Wikipedia — Edge computing",
+      "url": "https://en.wikipedia.org/wiki/Edge_computing"
+    },
+    "index": 2
+  },
+  "sem4_application-of-iot-in-robotics_2025_155703_q1_s9": {
+    "text": "Select the IoT platform for device telemetry and cloud integration provided by Microsoft.",
+    "options": [
+      "Azure Functions",
+      "Azure IoT Hub",
+      "Azure DevOps",
+      "Azure Storage"
+    ],
+    "body": "Azure IoT Hub is Microsoft's managed cloud service for bi-directional device telemetry, management, and cloud integration.",
+    "citation": {
+      "label": "Wikipedia — Microsoft Azure",
+      "url": "https://en.wikipedia.org/wiki/Microsoft_Azure"
+    },
+    "index": 1
+  },
+  "sem4_application-of-iot-in-robotics_2025_155703_q1_s10": {
+    "text": "MQTT follows which communication model?",
+    "options": [
+      "Client–Server",
+      "Publish–Subscribe",
+      "Peer-to-Peer",
+      "Master–Slave"
+    ],
+    "body": "MQTT uses a decoupled Publish–Subscribe messaging pattern mediated by a central broker.",
+    "citation": {
+      "label": "Wikipedia — MQTT",
+      "url": "https://en.wikipedia.org/wiki/MQTT"
+    },
+    "index": 1
+  },
+  "sem4_automobile-engineering_2021_102705_q1_s1": {
+    "text": "Ford EcoSport 2021 model has",
+    "options": [
+      "manual transmission",
+      "semi-automatic transmission",
+      "fully-automatic transmission",
+      "Both (i) and (iii)"
+    ],
+    "body": "The 2021 Ford EcoSport was offered with both manual and fully automatic (torque-converter) transmission options.",
+    "citation": {
+      "label": "Wikipedia — Ford EcoSport",
+      "url": "https://en.wikipedia.org/wiki/Ford_EcoSport"
+    },
+    "index": 3
+  },
+  "sem4_automobile-engineering_2021_102705_q1_s2": {
+    "text": "In a square type engine",
+    "options": [
+      "geometrical shape is square",
+      "diameter and length of piston are same",
+      "two cylinders are placed horizontal and two vertical",
+      "stroke length and cylinder bore are same"
+    ],
+    "body": "A square engine has a stroke-to-bore ratio of 1:1, meaning its stroke length equals its cylinder bore diameter.",
+    "citation": {
+      "label": "Wikipedia — Stroke ratio",
+      "url": "https://en.wikipedia.org/wiki/Stroke_ratio"
+    },
+    "index": 3
+  },
+  "sem4_automobile-engineering_2021_102705_q1_s3": {
+    "text": "The connecting rods are generally made of ____ shaped cross-section.",
+    "options": [
+      "I",
+      "C",
+      "L",
+      "H"
+    ],
+    "body": "Automobile connecting rods are typically forged with an I-beam cross-section to achieve high bending and buckling strength with minimum weight.",
+    "citation": {
+      "label": "Wikipedia — Connecting rod",
+      "url": "https://en.wikipedia.org/wiki/Connecting_rod"
+    },
+    "index": 0
+  },
+  "sem4_automobile-engineering_2021_102705_q1_s4": {
+    "text": "The vehicle ride will be comfortable if",
+    "options": [
+      "unsprung mass is kept minimum",
+      "sprung mass is kept minimum",
+      "vehicle mass is kept minimum",
+      "All of the above"
+    ],
+    "body": "Keeping unsprung mass (wheels, tires, hubs, suspension arms) as low as possible improves ride comfort and tire-to-road contact over bumps.",
+    "citation": {
+      "label": "Wikipedia — Unsprung mass",
+      "url": "https://en.wikipedia.org/wiki/Unsprung_mass"
+    },
+    "index": 0
+  },
+  "sem4_automobile-engineering_2021_102705_q1_s5": {
+    "text": "The tilting of the front wheels away from the vertical, when viewed from the front of car is called",
+    "options": [
+      "toe in",
+      "caster",
+      "camber",
+      "toe out"
+    ],
+    "body": "Camber is the inward or outward tilt of a wheel from the vertical axis when viewed from the front of the vehicle.",
+    "citation": {
+      "label": "Wikipedia — Camber angle",
+      "url": "https://en.wikipedia.org/wiki/Camber_angle"
+    },
+    "index": 2
+  },
+  "sem4_automobile-engineering_2021_102705_q1_s6": {
+    "text": "The torque converter uses ____ to transfer torque.",
+    "options": [
+      "air",
+      "automatic transmission fluid (ATF)",
+      "gears",
+      "steel belt"
+    ],
+    "body": "A hydraulic torque converter transmits and multiplies torque between the engine and automatic transmission using automatic transmission fluid (ATF).",
+    "citation": {
+      "label": "Wikipedia — Torque converter",
+      "url": "https://en.wikipedia.org/wiki/Torque_converter"
+    },
+    "index": 1
+  },
+  "sem4_automobile-engineering_2021_102705_q1_s7": {
+    "text": "The starter motor is driven by",
+    "options": [
+      "chain drive",
+      "gear drive",
+      "flat belt drive",
+      "V-belt drive"
+    ],
+    "body": "An electric starter motor cranks the engine via a gear drive (a small pinion gear engaging the flywheel ring gear).",
+    "citation": {
+      "label": "Wikipedia — Starter (engine)",
+      "url": "https://en.wikipedia.org/wiki/Starter_(engine)"
+    },
+    "index": 1
+  },
+  "sem4_automobile-engineering_2021_102705_q1_s8": {
+    "text": "The aspect ratio (expressed in percentage) of the tyre is defined as the ratio of",
+    "options": [
+      "section height to section width",
+      "wheel diameter to section height",
+      "wheel diameter to section width",
+      "section width to section height"
+    ],
+    "body": "Tyre aspect ratio (expressed as a percentage) is the ratio of the tyre's sidewall section height to its section width.",
+    "citation": {
+      "label": "Wikipedia — Tire",
+      "url": "https://en.wikipedia.org/wiki/Tire"
+    },
+    "index": 0
+  },
+  "sem4_automobile-engineering_2021_102705_q1_s9": {
+    "text": "In radial tyres",
+    "options": [
+      "one-play layer runs diagonally one way and another layer runs diagonally the other way",
+      "all plies run parallel to one another and vertical to tyre bead",
+      "inner tubes are always used",
+      "None of the above"
+    ],
+    "body": "In radial-ply tyres, the casing cords run radially (parallel to one another and perpendicular/90° to the tyre bead and direction of travel).",
+    "citation": {
+      "label": "Wikipedia — Radial tire",
+      "url": "https://en.wikipedia.org/wiki/Radial_tire"
+    },
+    "index": 1
+  },
+  "sem4_automobile-engineering_2021_102705_q1_s10": {
+    "text": "The caster is called positive when the top of the pin is inclined to the",
+    "options": [
+      "rear of the vehicle",
+      "front of the vehicle",
+      "left of the vehicle",
+      "right of the vehicle"
+    ],
+    "body": "Caster angle is defined as positive when the steering axis (top of kingpin) tilts backward toward the rear of the vehicle.",
+    "citation": {
+      "label": "Wikipedia — Caster angle",
+      "url": "https://en.wikipedia.org/wiki/Caster_angle"
+    },
+    "index": 0
+  },
+  "sem4_bitcoin-and-crypto-currencies_2026_100816_q1_s1": {
+    "text": "The output size of SHA-256 is",
+    "options": [
+      "64 bits",
+      "128 bits",
+      "256 bits",
+      "512 bits"
+    ],
+    "body": "SHA-256 produces a fixed-length cryptographic hash digest of exactly 256 bits (32 bytes).",
+    "citation": {
+      "label": "Wikipedia — SHA-2",
+      "url": "https://en.wikipedia.org/wiki/SHA-2"
+    },
+    "index": 2
+  },
+  "sem4_bitcoin-and-crypto-currencies_2026_100816_q1_s2": {
+    "text": "Which technique is used to convert plain text into unreadable text?",
+    "options": [
+      "Decryption",
+      "Encryption",
+      "Hashing",
+      "Compression"
+    ],
+    "body": "Encryption transforms readable plaintext into unreadable ciphertext using an algorithm and key (reversible via decryption).",
+    "citation": {
+      "label": "Wikipedia — Encryption",
+      "url": "https://en.wikipedia.org/wiki/Encryption"
+    },
+    "index": 1
+  },
+  "sem4_bitcoin-and-crypto-currencies_2026_100816_q1_s3": {
+    "text": "Which data structure is used for efficient verification in blockchain?",
+    "options": [
+      "Binary Tree",
+      "AVL Tree",
+      "B Tree",
+      "Merkle Tree"
+    ],
+    "body": "Blockchains organize transactions inside a block using a Merkle tree (hash tree), enabling efficient logarithmic-size inclusion proofs.",
+    "citation": {
+      "label": "Wikipedia — Merkle tree",
+      "url": "https://en.wikipedia.org/wiki/Merkle_tree"
+    },
+    "index": 3
+  },
+  "sem4_bitcoin-and-crypto-currencies_2026_100816_q1_s4": {
+    "text": "ECDSA stands for",
+    "options": [
+      "Elliptic Curve Digital Signature Algorithm",
+      "Electronic Curve Data Signature Algorithm",
+      "Elliptic Curve Data Security Application",
+      "Electronic Cryptographic Signature Algorithm"
+    ],
+    "body": "ECDSA stands for Elliptic Curve Digital Signature Algorithm.",
+    "citation": {
+      "label": "Wikipedia — Elliptic Curve Digital Signature Algorithm",
+      "url": "https://en.wikipedia.org/wiki/Elliptic_Curve_Digital_Signature_Algorithm"
+    },
+    "index": 0
+  },
+  "sem4_bitcoin-and-crypto-currencies_2026_100816_q1_s5": {
+    "text": "Which key is used to create a digital signature?",
+    "options": [
+      "Public key",
+      "Private key",
+      "Session key",
+      "Shared key"
+    ],
+    "body": "A digital signature is generated using the signer's secret private key and verified by anyone using the corresponding public key.",
+    "citation": {
+      "label": "Wikipedia — Digital signature",
+      "url": "https://en.wikipedia.org/wiki/Digital_signature"
+    },
+    "index": 1
+  },
+  "sem4_bitcoin-and-crypto-currencies_2026_100816_q1_s6": {
+    "text": "Which digital signature algorithm uses in Bitcoin?",
+    "options": [
+      "RSA",
+      "DES",
+      "ECDSA",
+      "AES"
+    ],
+    "body": "Bitcoin authorizes transactions using the Elliptic Curve Digital Signature Algorithm (ECDSA) over the `secp256k1` curve.",
+    "citation": {
+      "label": "Wikipedia — Elliptic Curve Digital Signature Algorithm",
+      "url": "https://en.wikipedia.org/wiki/Elliptic_Curve_Digital_Signature_Algorithm"
+    },
+    "index": 2
+  },
+  "sem4_bitcoin-and-crypto-currencies_2026_100816_q1_s7": {
+    "text": "Blockchain technology supports",
+    "options": [
+      "Decentralization",
+      "Centralization",
+      "Isolation",
+      "Duplication"
+    ],
+    "body": "Blockchain distributes ledger validation and storage across a peer-to-peer network without a central authority, supporting decentralization.",
+    "citation": {
+      "label": "Wikipedia — Blockchain",
+      "url": "https://en.wikipedia.org/wiki/Blockchain"
+    },
+    "index": 0
+  },
+  "sem4_bitcoin-and-crypto-currencies_2026_100816_q1_s8": {
+    "text": "Which mechanism is used in Bitcoin consensus?",
+    "options": [
+      "Captcha",
+      "Password checking",
+      "Compression",
+      "Proof of Work"
+    ],
+    "body": "Bitcoin achieves decentralized consensus using the Proof of Work (PoW) mechanism.",
+    "citation": {
+      "label": "Wikipedia — Proof of work",
+      "url": "https://en.wikipedia.org/wiki/Proof_of_work"
+    },
+    "index": 3
+  },
+  "sem4_bitcoin-and-crypto-currencies_2026_100816_q1_s9": {
+    "text": "The first block in blockchain is called",
+    "options": [
+      "Child block",
+      "Root block",
+      "Genesis block",
+      "Parent block"
+    ],
+    "body": "The very first block in a blockchain (block height 0) is called the Genesis block.",
+    "citation": {
+      "label": "Wikipedia — Blockchain",
+      "url": "https://en.wikipedia.org/wiki/Blockchain"
+    },
+    "index": 2
+  },
+  "sem4_bitcoin-and-crypto-currencies_2026_100816_q1_s10": {
+    "text": "Which wallet type is safer for long-term storage?",
+    "options": [
+      "Hot wallet",
+      "Cold wallet",
+      "Online wallet",
+      "Mobile wallet"
+    ],
+    "body": "Cold wallets (hardware or air-gapped wallets kept offline) minimize exposure to online attacks and are safest for long-term cryptocurrency storage.",
+    "citation": {
+      "label": "Wikipedia — Cryptocurrency wallet",
+      "url": "https://en.wikipedia.org/wiki/Cryptocurrency_wallet"
+    },
+    "index": 1
+  },
+  "sem4_cyber-law-and-ethics_2021_100715_q1_s1": {
+    "text": "Which of the following is a cybercrime?",
+    "options": [
+      "Hacking",
+      "Worm attack",
+      "Virus attack",
+      "All of the above"
+    ],
+    "body": "Hacking, worm attacks, and virus attacks are all forms of unauthorized computer interference and cybercrime.",
+    "citation": {
+      "label": "Wikipedia — Cybercrime",
+      "url": "https://en.wikipedia.org/wiki/Cybercrime"
+    },
+    "index": 3
+  },
+  "sem4_cyber-law-and-ethics_2021_100715_q1_s2": {
+    "text": "The use of the Internet or other electronic means to follow or harass an individual, a group of individuals, or an organization is termed as",
+    "options": [
+      "cyberspace",
+      "cyber stalking",
+      "pornography",
+      "None of the above"
+    ],
+    "body": "Cyberstalking is the use of the Internet or electronic communication to repeatedly harass, intimidate, or monitor an individual, group, or organization.",
+    "citation": {
+      "label": "Wikipedia — Cyberstalking",
+      "url": "https://en.wikipedia.org/wiki/Cyberstalking"
+    },
+    "index": 1
+  },
+  "sem4_cyber-law-and-ethics_2021_100715_q1_s3": {
+    "text": "____ refers to email that appears to have been originated from one source when it was actually sent from another source.",
+    "options": [
+      "Email bombing",
+      "Email spoofing",
+      "Email spamming",
+      "Email hacking"
+    ],
+    "body": "Email spoofing forges sender headers so a message appears to come from a trusted source when it actually originated elsewhere.",
+    "citation": {
+      "label": "Wikipedia — Email spoofing",
+      "url": "https://en.wikipedia.org/wiki/Email_spoofing"
+    },
+    "index": 1
+  },
+  "sem4_cyber-law-and-ethics_2021_100715_q1_s4": {
+    "text": "The Information Technology Act, 2000 is an Act of the Indian Parliament notified on",
+    "options": [
+      "27th October, 2000",
+      "15th December, 2000",
+      "17th November, 2000",
+      "17th October, 2000"
+    ],
+    "body": "India's Information Technology Act, 2000 came into force on 17th October, 2000.",
+    "citation": {
+      "label": "Wikipedia — Information Technology Act, 2000",
+      "url": "https://en.wikipedia.org/wiki/Information_Technology_Act,_2000"
+    },
+    "index": 3
+  },
+  "sem4_cyber-law-and-ethics_2021_100715_q1_s5": {
+    "text": "Digital Signature Certificate is ____ requirement under various applications.",
+    "options": [
+      "statutory",
+      "legislative",
+      "governmental",
+      "voluntary"
+    ],
+    "body": "A Digital Signature Certificate (DSC) is a statutory requirement under India's IT Act, 2000 for authenticating legal electronic filings and contracts.",
+    "citation": {
+      "label": "Wikipedia — Information Technology Act, 2000",
+      "url": "https://en.wikipedia.org/wiki/Information_Technology_Act,_2000"
+    },
+    "index": 0
+  },
+  "sem4_cyber-law-and-ethics_2021_100715_q1_s6": {
+    "text": "Cyber squatting is associated with",
+    "options": [
+      "domain name dispute",
+      "IP addressing dispute",
+      "email dispute",
+      "password dispute"
+    ],
+    "body": "Cybersquatting is registering, trafficking in, or using an Internet domain name in bad faith to profit from someone else's trademark.",
+    "citation": {
+      "label": "Wikipedia — Cybersquatting",
+      "url": "https://en.wikipedia.org/wiki/Cybersquatting"
+    },
+    "index": 0
+  },
+  "sem4_cyber-law-and-ethics_2021_100715_q1_s7": {
+    "text": "A digital signature is a mathematical technique which validates",
+    "options": [
+      "authenticity",
+      "integrity",
+      "non-repudiation",
+      "All of the above"
+    ],
+    "body": "A digital signature mathematically validates message authenticity (origin), integrity (unaltered content), and non-repudiation.",
+    "citation": {
+      "label": "Wikipedia — Digital signature",
+      "url": "https://en.wikipedia.org/wiki/Digital_signature"
+    },
+    "index": 3
+  },
+  "sem4_cyber-law-and-ethics_2021_100715_q1_s8": {
+    "text": "____ ensures that the message is real, accurate and safeguards from unauthorized user modification during the transmission.",
+    "options": [
+      "Authentication",
+      "Non-repudiation",
+      "Integrity",
+      "None of the above"
+    ],
+    "body": "Data integrity ensures that information remains accurate, complete, and safeguarded from unauthorized modification during storage or transmission.",
+    "citation": {
+      "label": "Wikipedia — Information security",
+      "url": "https://en.wikipedia.org/wiki/Information_security"
+    },
+    "index": 2
+  },
+  "sem4_cyber-law-and-ethics_2021_100715_q1_s9": {
+    "text": "Prosecution has to give copies of",
+    "options": [
+      "all electronic records relied upon by the prosecution to the accused",
+      "only those copies of the electronic records which are contained external hard disk, pen drives, CD, etc.",
+      "non-electronic records involved in the case to the accused",
+      "only certain electronic documents to the accused"
+    ],
+    "body": "Under fair-trial disclosure rules, the prosecution must supply the accused with copies of all electronic records on which the prosecution relies.",
+    "citation": {
+      "label": "Wikipedia — Information Technology Act, 2000",
+      "url": "https://en.wikipedia.org/wiki/Information_Technology_Act,_2000"
+    },
+    "index": 0
+  },
+  "sem4_cyber-law-and-ethics_2021_100715_q1_s10": {
+    "text": "Which of the following Sections draws a presumption that a secure electronic record has not been altered since the point of time to which the secure status relates?",
+    "options": [
+      "Section 85 B of the Indian Evidence Act, 1872",
+      "Section 3 of the IT Act, 2000",
+      "Section 192 of the Indian Penal Code, 1860",
+      "Section 200 of the CrPC"
+    ],
+    "body": "Section 85B of the Indian Evidence Act, 1872 establishes the presumption that a secure electronic record has not been altered since the time its secure status was applied.",
+    "citation": {
+      "label": "Wikipedia — Information Technology Act, 2000",
+      "url": "https://en.wikipedia.org/wiki/Information_Technology_Act,_2000"
+    },
+    "index": 0
+  },
+  "sem4_data-mining_2022_105801_q1_s1": {
+    "text": "The artifacts are",
+    "options": [
+      "deterministic distortions",
+      "non-deterministic distortions",
+      "deterministic and non-deterministic distortions",
+      "None of the above"
+    ],
+    "body": "In data mining (Tan, Steinbach & Kumar), artifacts are deterministic distortions present in data (such as a recurring streak on a photograph).",
+    "citation": {
+      "label": "Wikipedia — Data mining",
+      "url": "https://en.wikipedia.org/wiki/Data_mining"
+    },
+    "index": 0
+  },
+  "sem4_data-mining_2022_105801_q1_s2": {
+    "text": "Outlier are",
+    "options": [
+      "legitimate data objects",
+      "illegitimate data objects",
+      "legitimate and illegitimate data objects",
+      "None of the above"
+    ],
+    "body": "Ungraded: Outliers can be either legitimate extreme observations (e.g., fraud, rare events) or illegitimate measurement/entry errors, depending on the domain and context.",
+    "citation": {
+      "label": "Wikipedia — Data mining",
+      "url": "https://en.wikipedia.org/wiki/Data_mining"
+    }
+  },
+  "sem4_data-mining_2022_105801_q1_s3": {
+    "text": "Jaccard coefficient is frequently used to handle objects consisting of",
+    "options": [
+      "symmetric binary attribute",
+      "asymmetric binary attribute",
+      "Both (i) and (ii)",
+      "None of the above"
+    ],
+    "body": "The Jaccard similarity coefficient ignores 0–0 matches, making it well suited for asymmetric binary attributes where presence (1) is much more informative than absence (0).",
+    "citation": {
+      "label": "Wikipedia — Jaccard index",
+      "url": "https://en.wikipedia.org/wiki/Jaccard_index"
+    },
+    "index": 1
+  },
+  "sem4_data-mining_2022_105801_q1_s4": {
+    "text": "The 0 (zero) correlation value between two data object indicates",
+    "options": [
+      "no linear relationship between two objects",
+      "non-linear relationship between two objects",
+      "linear relationship between two objects",
+      "Both (i) and (ii)"
+    ],
+    "body": "A Pearson correlation coefficient of 0 indicates the absence of a *linear* relationship between two variables (a nonlinear relationship may still exist).",
+    "citation": {
+      "label": "Wikipedia — Correlation",
+      "url": "https://en.wikipedia.org/wiki/Correlation"
+    },
+    "index": 0
+  },
+  "sem4_data-mining_2022_105801_q1_s5": {
+    "text": "The decision boundaries produced in nearest-neighbor classifiers are",
+    "options": [
+      "rectilinear",
+      "oblique",
+      "arbitrary",
+      "None of the above"
+    ],
+    "body": "Nearest-neighbor (k-NN) classifiers partition space using local Voronoi cells, producing flexible, arbitrary (piecewise-linear) decision boundaries.",
+    "citation": {
+      "label": "Wikipedia — k-nearest neighbors algorithm",
+      "url": "https://en.wikipedia.org/wiki/K-nearest_neighbors_algorithm"
+    },
+    "index": 2
+  },
+  "sem4_data-mining_2022_105801_q1_s6": {
+    "text": "The margin of the decision boundary in SVM is given by",
+    "options": [
+      "d = 1/‖w‖",
+      "d = 1/(2 * ‖w‖)",
+      "d = 2/‖w‖",
+      "d = 1/‖w‖^(2)"
+    ],
+    "body": "For a hard-margin linear SVM separating \\(\\mathbf{w}\\cdot\\mathbf{x} + b = \\pm 1\\), the total geometric margin width between the two parallel hyperplanes is \\(d = \\frac{2}{\\|\\mathbf{w}\\|}\\).",
+    "citation": {
+      "label": "Wikipedia — Support vector machine",
+      "url": "https://en.wikipedia.org/wiki/Support_vector_machine"
+    },
+    "index": 2
+  },
+  "sem4_data-mining_2022_105801_q1_s7": {
+    "text": "The classification and prediction methods are affected by",
+    "options": [
+      "accuracy",
+      "speed",
+      "robustness",
+      "All of the above"
+    ],
+    "body": "Classification and prediction methods are evaluated on accuracy, computational speed, robustness to noise/missing values, scalability, and interpretability.",
+    "citation": {
+      "label": "Wikipedia — Data mining",
+      "url": "https://en.wikipedia.org/wiki/Data_mining"
+    },
+    "index": 3
+  },
+  "sem4_data-mining_2022_105801_q1_s8": {
+    "text": "The total number of possible rule extracted from a data set that contains d item is",
+    "options": [
+      "R = 3^(d+1) − 2^(d) + 1",
+      "R = 3^(d+1) − 2^(d+1) + 1",
+      "R = 3^(d) − 2^(d+1) + 1",
+      "R = 3^(d) − 2^(d) + 1"
+    ],
+    "body": "The total number of possible non-trivial association rules extracted from a dataset containing \\(d\\) items is \\(R = 3^d - 2^{d+1} + 1\\).",
+    "citation": {
+      "label": "Wikipedia — Apriori algorithm",
+      "url": "https://en.wikipedia.org/wiki/Apriori_algorithm"
+    },
+    "index": 2
+  },
+  "sem4_data-mining_2022_105801_q1_s9": {
+    "text": "The computational complexity of Apriori algorithm increases with the ____ in the bound of support threshold.",
+    "options": [
+      "increase",
+      "decrease",
+      "Does not depend",
+      "None of the above"
+    ],
+    "body": "Decreasing the minimum support threshold allows exponentially more candidate and frequent itemsets to survive, increasing Apriori's computational complexity.",
+    "citation": {
+      "label": "Wikipedia — Apriori algorithm",
+      "url": "https://en.wikipedia.org/wiki/Apriori_algorithm"
+    },
+    "index": 1
+  },
+  "sem4_data-mining_2022_105801_q1_s10": {
+    "text": "The training time is ____ and testing time is ____ of ANN.",
+    "options": [
+      "low, high",
+      "high, low",
+      "low, low",
+      "high, high"
+    ],
+    "body": "Artificial Neural Networks (ANNs) typically require *high* training time (iterative backpropagation over many epochs) and *low* testing/inference time (a single forward pass).",
+    "citation": {
+      "label": "Wikipedia — Artificial neural network",
+      "url": "https://en.wikipedia.org/wiki/Artificial_neural_network"
+    },
+    "index": 1
+  },
+  "sem4_data-science_2025_105701_q1_s1": {
+    "text": "A vector is",
+    "options": [
+      "A single value",
+      "A graph",
+      "A list of numbers",
+      "A file type"
+    ],
+    "body": "In data science and linear algebra, a vector is represented as an ordered list (1D array) of numbers.",
+    "citation": {
+      "label": "Wikipedia — Vector (mathematics and physics)",
+      "url": "https://en.wikipedia.org/wiki/Vector_(mathematics_and_physics)"
+    },
+    "index": 2
+  },
+  "sem4_data-science_2025_105701_q1_s2": {
+    "text": "Big Data is characterized by",
+    "options": [
+      "Only small datasets",
+      "Very low speed",
+      "Manual processing",
+      "Large volume, velocity, variety"
+    ],
+    "body": "Big Data is classically characterized by the \"3 Vs\": large Volume, high Velocity, and wide Variety.",
+    "citation": {
+      "label": "Wikipedia — Big data",
+      "url": "https://en.wikipedia.org/wiki/Big_data"
+    },
+    "index": 3
+  },
+  "sem4_data-science_2025_105701_q1_s3": {
+    "text": "NumPy is mainly used for",
+    "options": [
+      "Web development",
+      "Audio editing",
+      "Numerical computing",
+      "Drawing pictures"
+    ],
+    "body": "NumPy is Python's fundamental library for numerical computing with fast n-dimensional arrays and vectorized mathematical operations.",
+    "citation": {
+      "label": "Wikipedia — NumPy",
+      "url": "https://en.wikipedia.org/wiki/NumPy"
+    },
+    "index": 2
+  },
+  "sem4_data-science_2025_105701_q1_s4": {
+    "text": "Bayes Theorem is related to",
+    "options": [
+      "Probability",
+      "Algebra",
+      "Cooking",
+      "All of the above"
+    ],
+    "body": "Bayes' theorem is a foundational result in probability theory for updating conditional probabilities given new evidence.",
+    "citation": {
+      "label": "Wikipedia — Bayes' theorem",
+      "url": "https://en.wikipedia.org/wiki/Bayes%27_theorem"
+    },
+    "index": 0
+  },
+  "sem4_data-science_2025_105701_q1_s5": {
+    "text": "KNN stands for",
+    "options": [
+      "k- Nearest Neighbors",
+      "None of the above",
+      "Known New Numbers",
+      "Key Neural Network"
+    ],
+    "body": "KNN stands for k-Nearest Neighbors.",
+    "citation": {
+      "label": "Wikipedia — k-nearest neighbors algorithm",
+      "url": "https://en.wikipedia.org/wiki/K-nearest_neighbors_algorithm"
+    },
+    "index": 0
+  },
+  "sem4_data-science_2025_105701_q1_s6": {
+    "text": "Correlation measures",
+    "options": [
+      "Difference between two files",
+      "The mass of an object",
+      "Relationship between variables",
+      "The number of rows"
+    ],
+    "body": "Correlation measures the strength and direction of a statistical relationship between two variables.",
+    "citation": {
+      "label": "Wikipedia — Correlation",
+      "url": "https://en.wikipedia.org/wiki/Correlation"
+    },
+    "index": 2
+  },
+  "sem4_data-science_2025_105701_q1_s7": {
+    "text": "Object recognition is commonly used in",
+    "options": [
+      "Self-driving cars",
+      "Food delivery",
+      "Gardening",
+      "Sewing machines"
+    ],
+    "body": "Object recognition/detection is widely used in self-driving cars to detect pedestrians, vehicles, traffic signs, and lane obstacles.",
+    "citation": {
+      "label": "Wikipedia — Object detection",
+      "url": "https://en.wikipedia.org/wiki/Object_detection"
+    },
+    "index": 0
+  },
+  "sem4_data-science_2025_105701_q1_s8": {
+    "text": "Which is a type of supervised learning?",
+    "options": [
+      "Clustering",
+      "Reinforcement feedback",
+      "Classification",
+      "Random guessing"
+    ],
+    "body": "Classification learns from labeled input–output pairs and is a core type of supervised learning.",
+    "citation": {
+      "label": "Wikipedia — Supervised learning",
+      "url": "https://en.wikipedia.org/wiki/Supervised_learning"
+    },
+    "index": 2
+  },
+  "sem4_data-science_2025_105701_q1_s9": {
+    "text": "Which of the following is a classification algorithm?",
+    "options": [
+      "Linear Regression",
+      "K-Means",
+      "Naïve Bayes",
+      "PCA"
+    ],
+    "body": "Naive Bayes is a probabilistic classification algorithm (linear regression predicts continuous values; k-means clusters; PCA reduces dimensionality).",
+    "citation": {
+      "label": "Wikipedia — Naive Bayes classifier",
+      "url": "https://en.wikipedia.org/wiki/Naive_Bayes_classifier"
+    },
+    "index": 2
+  },
+  "sem4_data-science_2025_105701_q1_s10": {
+    "text": "Object recognition is related to",
+    "options": [
+      "Identifying objects in images",
+      "Writing poems",
+      "Drawing charts",
+      "Compressing files"
+    ],
+    "body": "Object recognition is the computer-vision task of identifying and locating objects in digital images or video.",
+    "citation": {
+      "label": "Wikipedia — Object detection",
+      "url": "https://en.wikipedia.org/wiki/Object_detection"
+    },
+    "index": 0
+  },
+  "sem4_deep-learning_2025_155701_q1_s1": {
+    "text": "Part of a biological neuron that receives signals from other neurons is called",
+    "options": [
+      "Axon",
+      "Dendrite",
+      "Soma",
+      "Synapse"
+    ],
+    "body": "Dendrites are the branched extensions of a biological neuron that receive incoming signals from other neurons.",
+    "citation": {
+      "label": "Wikipedia — Dendrite",
+      "url": "https://en.wikipedia.org/wiki/Dendrite"
+    },
+    "index": 1
+  },
+  "sem4_deep-learning_2025_155701_q1_s2": {
+    "text": "In MLP training, which algorithm computes gradients layer by layer?",
+    "options": [
+      "Forward propagation",
+      "Back-propagation",
+      "Hebbian learning",
+      "K-means clustering"
+    ],
+    "body": "Back-propagation applies the chain rule from the output layer backward through a multi-layer perceptron (MLP) to compute gradients layer by layer.",
+    "citation": {
+      "label": "Wikipedia — Backpropagation",
+      "url": "https://en.wikipedia.org/wiki/Backpropagation"
+    },
+    "index": 1
+  },
+  "sem4_deep-learning_2025_155701_q1_s3": {
+    "text": "____________ helps back-propagation avoid overfitting?",
+    "options": [
+      "Increasing learning rate",
+      "Early stopping and regularization",
+      "Large momentum only",
+      "Removing hidden layers"
+    ],
+    "body": "Early stopping and regularization (L1/L2, dropout) prevent neural networks from memorizing training noise and reduce overfitting.",
+    "citation": {
+      "label": "Wikipedia — Overfitting",
+      "url": "https://en.wikipedia.org/wiki/Overfitting"
+    },
+    "index": 1
+  },
+  "sem4_deep-learning_2025_155701_q1_s4": {
+    "text": "Optimization technique that uses a moving average of the gradient to smooth updates and navigate ravines faster is",
+    "options": [
+      "RMSProp",
+      "Momentum",
+      "Batch Gradient Descent",
+      "AdaGrad"
+    ],
+    "body": "Gradient descent with Momentum maintains an exponentially weighted moving average of past gradients to damp oscillations and accelerate convergence across ravines.",
+    "citation": {
+      "label": "Wikipedia — Stochastic gradient descent",
+      "url": "https://en.wikipedia.org/wiki/Stochastic_gradient_descent"
+    },
+    "index": 1
+  },
+  "sem4_deep-learning_2025_155701_q1_s5": {
+    "text": "What is the fundamental input to the Generator network in a GAN?",
+    "options": [
+      "Real training data",
+      "Labeled class information",
+      "Random noise vector",
+      "Output from the Discriminator"
+    ],
+    "body": "The Generator network in a standard Generative Adversarial Network (GAN) takes a random latent noise vector \\(\\mathbf{z}\\) as input and maps it to a synthetic sample.",
+    "citation": {
+      "label": "Wikipedia — Generative adversarial network",
+      "url": "https://en.wikipedia.org/wiki/Generative_adversarial_network"
+    },
+    "index": 2
+  },
+  "sem4_deep-learning_2025_155701_q1_s6": {
+    "text": "When the generator produces limited variety of samples, the problem is called",
+    "options": [
+      "Overfitting",
+      "Mode collapse",
+      "Gradient vanishing",
+      "Underfitting"
+    ],
+    "body": "Mode collapse occurs when a GAN generator repeatedly produces only a narrow, limited variety of outputs that fool the discriminator.",
+    "citation": {
+      "label": "Wikipedia — Generative adversarial network",
+      "url": "https://en.wikipedia.org/wiki/Generative_adversarial_network"
+    },
+    "index": 1
+  },
+  "sem4_deep-learning_2025_155701_q1_s7": {
+    "text": "Which mechanism allows the decoder to access encoder outputs?",
+    "options": [
+      "Masked Self-Attention",
+      "Positional Encoding",
+      "Cross-Attention",
+      "Feed-Forward Networks"
+    ],
+    "body": "In an encoder–decoder Transformer, cross-attention lets decoder queries attend to the encoder's output keys and values.",
+    "citation": {
+      "label": "Wikipedia — Transformer (deep learning)",
+      "url": "https://en.wikipedia.org/wiki/Transformer_(deep_learning)"
+    },
+    "index": 2
+  },
+  "sem4_deep-learning_2025_155701_q1_s8": {
+    "text": "Which model is famous for being \"Bidirectional\"",
+    "options": [
+      "GPT",
+      "BERT",
+      "RNN",
+      "LSTM"
+    ],
+    "body": "BERT stands for Bidirectional Encoder Representations from Transformers, famous for deeply bidirectional context modeling.",
+    "citation": {
+      "label": "Wikipedia — BERT (language model)",
+      "url": "https://en.wikipedia.org/wiki/BERT_(language_model)"
+    },
+    "index": 1
+  },
+  "sem4_deep-learning_2025_155701_q1_s9": {
+    "text": "In CNNs, what is the effect of using a stride greater than 1 during convolution?",
+    "options": [
+      "Increases output feature map size",
+      "Reduces output feature map size",
+      "Adds more channels",
+      "Normalizes the input"
+    ],
+    "body": "Using a stride greater than 1 in a convolutional layer skips intermediate positions and downsamples (reduces) the spatial dimensions of the output feature map.",
+    "citation": {
+      "label": "Wikipedia — Convolutional neural network",
+      "url": "https://en.wikipedia.org/wiki/Convolutional_neural_network"
+    },
+    "index": 1
+  },
+  "sem4_deep-learning_2025_155701_q1_s10": {
+    "text": "GoogLeNet introduced ______ module to improve computational efficiency",
+    "options": [
+      "Residual connection",
+      "Pooling pyramid",
+      "Inception module",
+      "Dense block"
+    ],
+    "body": "GoogLeNet (Inception-v1) introduced the Inception module, combining parallel convolutions of multiple kernel sizes with \\(1\\times 1\\) bottlenecks to improve computational efficiency.",
+    "citation": {
+      "label": "Wikipedia — Inception (deep learning architecture)",
+      "url": "https://en.wikipedia.org/wiki/Inception_(deep_learning_architecture)"
+    },
+    "index": 2
+  },
+  "sem4_electromagnetic-waves_2022_100704_q1_s1": {
+    "text": "The non existence of the magnetic monopole is due to which operation?",
+    "options": [
+      "Gradient",
+      "Divergence",
+      "Curl",
+      "Laplacian"
+    ],
+    "body": "Maxwell's divergence equation \\(\\nabla \\cdot \\mathbf{B} = 0\\) expresses the non-existence of isolated magnetic monopoles.",
+    "citation": {
+      "label": "Wikipedia — Gauss's law",
+      "url": "https://en.wikipedia.org/wiki/Gauss%27s_law"
+    },
+    "index": 1
+  },
+  "sem4_electromagnetic-waves_2022_100704_q1_s2": {
+    "text": "The charge density of a electrostatic field is given by",
+    "options": [
+      "Curl of E",
+      "Divergence of E",
+      "Curl of D",
+      "Divergence of D"
+    ],
+    "body": "By the differential form of Gauss's law for electricity, the volume charge density equals the divergence of the electric flux density: \\(\\rho_v = \\nabla \\cdot \\mathbf{D}\\).",
+    "citation": {
+      "label": "Wikipedia — Gauss's law",
+      "url": "https://en.wikipedia.org/wiki/Gauss%27s_law"
+    },
+    "index": 3
+  },
+  "sem4_electromagnetic-waves_2022_100704_q1_s3": {
+    "text": "The Brewster angle is valid for which type of polarisation?",
+    "options": [
+      "S polarised",
+      "P polarised",
+      "Elliptical",
+      "Linear"
+    ],
+    "body": "Brewster's angle (zero reflection at a dielectric interface) exists only for p-polarized (parallel/TM-polarized) electromagnetic waves.",
+    "citation": {
+      "label": "Wikipedia — Brewster's angle",
+      "url": "https://en.wikipedia.org/wiki/Brewster%27s_angle"
+    },
+    "index": 1
+  },
+  "sem4_electromagnetic-waves_2022_100704_q1_s4": {
+    "text": "In conductors, which condition will be true?",
+    "options": [
+      "σ/ωε > 1",
+      "σωε > 1",
+      "σ/ωε < 1",
+      "σωε < 1"
+    ],
+    "body": "A material behaves as a good conductor at angular frequency \\(\\omega\\) when conduction current dominates displacement current: \\(\\frac{\\sigma}{\\omega\\varepsilon} \\gg 1\\) (greater than 1).",
+    "citation": {
+      "label": "Wikipedia — Skin effect",
+      "url": "https://en.wikipedia.org/wiki/Skin_effect"
+    },
+    "index": 0
+  },
+  "sem4_electromagnetic-waves_2022_100704_q1_s5": {
+    "text": "Power density is basically termed as -------------- power per unit area.",
+    "options": [
+      "Reflected",
+      "Refracted",
+      "Radiated",
+      "Diffracted"
+    ],
+    "body": "In antenna and EM wave theory, power density is defined as the radiated electromagnetic power per unit surface area (\\(\\text{W/m}^2\\)).",
+    "citation": {
+      "label": "Wikipedia — Poynting vector",
+      "url": "https://en.wikipedia.org/wiki/Poynting_vector"
+    },
+    "index": 2
+  },
+  "sem4_electromagnetic-waves_2022_100704_q1_s6": {
+    "text": "Most of the radar antennas use ------------.",
+    "options": [
+      "Dipole",
+      "Collinear array",
+      "Broadside array",
+      "Horn and parabolic reflector"
+    ],
+    "body": "Most radar systems use horn-fed parabolic reflector antennas to produce highly directional, narrow pencil beams with high gain.",
+    "citation": {
+      "label": "Wikipedia — Parabolic antenna",
+      "url": "https://en.wikipedia.org/wiki/Parabolic_antenna"
+    },
+    "index": 3
+  },
+  "sem4_electromagnetic-waves_2022_100704_q1_s7": {
+    "text": "In an electrical circuit, which nature of impedance causes the current and voltages in phase?",
+    "options": [
+      "Reactive",
+      "Resistive",
+      "Capacitive",
+      "Inductive"
+    ],
+    "body": "In a purely resistive circuit (or at resonance where net reactance cancels), voltage and current are exactly in phase (\\(0^\\circ\\) phase difference).",
+    "citation": {
+      "label": "Wikipedia — Electrical impedance",
+      "url": "https://en.wikipedia.org/wiki/Electrical_impedance"
+    },
+    "index": 1
+  },
+  "sem4_electromagnetic-waves_2022_100704_q1_s8": {
+    "text": "Magnetic field can be produced by ________________.",
+    "options": [
+      "Conduction current",
+      "Displacement current",
+      "Both conduction and displacement current",
+      "None of the above"
+    ],
+    "body": "By the Ampère–Maxwell law (\\(\\nabla \\times \\mathbf{H} = \\mathbf{J}_c + \\frac{\\partial \\mathbf{D}}{\\partial t}\\)), a magnetic field is produced by both conduction current and displacement current.",
+    "citation": {
+      "label": "Wikipedia — Displacement current",
+      "url": "https://en.wikipedia.org/wiki/Displacement_current"
+    },
+    "index": 2
+  },
+  "sem4_electromagnetic-waves_2022_100704_q1_s9": {
+    "text": "The ratio of radiation intensity in a given direction from antenna to the radiation intensity over all directions is called as___________.",
+    "options": [
+      "Directivity",
+      "Radiation power density",
+      "Gain of antenna",
+      "Array Factor"
+    ],
+    "body": "Directivity of an antenna is defined as the ratio of the radiation intensity in a given direction to the average radiation intensity over all directions.",
+    "citation": {
+      "label": "Wikipedia — Directivity",
+      "url": "https://en.wikipedia.org/wiki/Directivity"
+    },
+    "index": 0
+  },
+  "sem4_electromagnetic-waves_2022_100704_q1_s10": {
+    "text": "The phenomenon employed in the waveguide operation is",
+    "options": [
+      "Reflection",
+      "Refraction",
+      "Total internal reflection",
+      "Adsorption"
+    ],
+    "body": "Hollow metallic waveguides guide microwave energy along their length by successive reflections off the conducting inner walls.",
+    "citation": {
+      "label": "Wikipedia — Waveguide (electromagnetism)",
+      "url": "https://en.wikipedia.org/wiki/Waveguide_(electromagnetism)"
+    },
+    "index": 0
+  },
+  "sem4_embedded-systems_2025_105816_q1_s1": {
+    "text": "Which of the following processors can perform exponential, logarithmic and trigonometric functions?",
+    "options": [
+      "8086",
+      "8087",
+      "8080",
+      "8088"
+    ],
+    "body": "The Intel 8087 is the floating-point math coprocessor for the 8086/8088, providing hardware instructions for exponential, logarithmic, trigonometric, and square-root functions.",
+    "citation": {
+      "label": "Wikipedia — Intel 8087",
+      "url": "https://en.wikipedia.org/wiki/Intel_8087"
+    },
+    "index": 1
+  },
+  "sem4_embedded-systems_2025_105816_q1_s2": {
+    "text": "How many stack register does an 8087 have?",
+    "options": [
+      "4",
+      "8",
+      "16",
+      "32"
+    ],
+    "body": "The Intel 8087 numeric coprocessor contains a stack of eight 80-bit floating-point registers (`ST(0)` through `ST(7)`).",
+    "citation": {
+      "label": "Wikipedia — Intel 8087",
+      "url": "https://en.wikipedia.org/wiki/Intel_8087"
+    },
+    "index": 1
+  },
+  "sem4_embedded-systems_2025_105816_q1_s3": {
+    "text": "How are negative numbers stored in a coprocessor?",
+    "options": [
+      "1's complement",
+      "2's complement",
+      "decimal",
+      "gray"
+    ],
+    "body": "Signed integers inside processors and coprocessors are standardly represented in two's complement form (for uniform addition/subtraction hardware).",
+    "citation": {
+      "label": "Wikipedia — Two's complement",
+      "url": "https://en.wikipedia.org/wiki/Two%27s_complement"
+    },
+    "index": 1
+  },
+  "sem4_embedded-systems_2025_105816_q1_s4": {
+    "text": "How is memory accessed in RISC architecture?",
+    "options": [
+      "load and store instruction",
+      "opcode instruction",
+      "memory instruction",
+      "bus instruction"
+    ],
+    "body": "RISC (Reduced Instruction Set Computer) architectures follow a load/store design: only explicit `LOAD` and `STORE` instructions access main memory.",
+    "citation": {
+      "label": "Wikipedia — Reduced instruction set computer",
+      "url": "https://en.wikipedia.org/wiki/Reduced_instruction_set_computer"
+    },
+    "index": 0
+  },
+  "sem4_embedded-systems_2025_105816_q1_s5": {
+    "text": "Princeton architecture is also known as :",
+    "options": [
+      "Harvard architecture",
+      "Von Neumann architecture",
+      "RISC",
+      "CISC"
+    ],
+    "body": "Princeton architecture (shared memory and bus for both instructions and data) is another name for the Von Neumann architecture.",
+    "citation": {
+      "label": "Wikipedia — Von Neumann architecture",
+      "url": "https://en.wikipedia.org/wiki/Von_Neumann_architecture"
+    },
+    "index": 1
+  },
+  "sem4_embedded-systems_2025_105816_q1_s6": {
+    "text": "What is the use of address bus?",
+    "options": [
+      "to provide data to and from the chip",
+      "to select a specified chip",
+      "to select a location within the memory chip",
+      "to select a read/write cycle"
+    ],
+    "body": "The address bus carries the binary memory address from the CPU to select a specific storage location inside the memory chip or peripheral.",
+    "citation": {
+      "label": "Wikipedia — Address bus",
+      "url": "https://en.wikipedia.org/wiki/Address_bus"
+    },
+    "index": 2
+  },
+  "sem4_embedded-systems_2025_105816_q1_s7": {
+    "text": "Which of the following can affect the long distance communication?",
+    "options": [
+      "clock",
+      "resistor",
+      "inductor",
+      "capacitor"
+    ],
+    "body": "In long-distance digital communication lines, parasitic/distributed capacitance limits rise time and causes signal attenuation, distortion, and crosstalk.",
+    "citation": {
+      "label": "Wikipedia — Capacitance",
+      "url": "https://en.wikipedia.org/wiki/Capacitance"
+    },
+    "index": 3
+  },
+  "sem4_embedded-systems_2025_105816_q1_s8": {
+    "text": "What is the use of address bus?",
+    "options": [
+      "to provide data to and from the chip",
+      "to select a specified chip",
+      "to select a location within the memory chip",
+      "to select a read/write cycle"
+    ],
+    "body": "The address bus selects a specific memory location within the addressed memory chip.",
+    "citation": {
+      "label": "Wikipedia — Address bus",
+      "url": "https://en.wikipedia.org/wiki/Address_bus"
+    },
+    "index": 2
+  },
+  "sem4_embedded-systems_2025_105816_q1_s9": {
+    "text": "Which of the following can transfer multiple bits of data simultaneously?",
+    "options": [
+      "serial port",
+      "sequential port",
+      "concurrent unit",
+      "parallel port"
+    ],
+    "body": "A parallel port transfers multiple bits of data simultaneously over separate parallel conductors (whereas a serial port sends one bit at a time).",
+    "citation": {
+      "label": "Wikipedia — Parallel port",
+      "url": "https://en.wikipedia.org/wiki/Parallel_port"
+    },
+    "index": 3
+  },
+  "sem4_embedded-systems_2025_105816_q1_s10": {
+    "text": "Which is the most basic non-volatile memory?",
+    "options": [
+      "Flash memory",
+      "PROM",
+      "EPROM",
+      "ROM"
+    ],
+    "body": "ROM (Read-Only Memory) is the most basic form of non-volatile memory, retaining its stored contents even when power is removed.",
+    "citation": {
+      "label": "Wikipedia — Read-only memory",
+      "url": "https://en.wikipedia.org/wiki/Read-only_memory"
+    },
+    "index": 3
+  },
+  "sem4_soft-skills-and-interpersonal-communication_2025_100713_q1_s1": {
+    "text": "SWOT analysis includes",
+    "options": [
+      "Strength and weaknesses",
+      "Financial auditing only",
+      "Opportunities and threats",
+      "Both internal and external factors"
+    ],
+    "body": "SWOT analysis evaluates both internal factors (Strengths and Weaknesses) and external factors (Opportunities and Threats).",
+    "citation": {
+      "label": "Wikipedia — SWOT analysis",
+      "url": "https://en.wikipedia.org/wiki/SWOT_analysis"
+    },
+    "index": 3
+  },
+  "sem4_soft-skills-and-interpersonal-communication_2025_100713_q1_s2": {
+    "text": "Intrinsic motivation is driven by",
+    "options": [
+      "Peer pressure",
+      "Monetary rewards",
+      "Punishment",
+      "Internal satisfaction"
+    ],
+    "body": "Intrinsic motivation comes from within — driven by personal interest, enjoyment, curiosity, or internal satisfaction.",
+    "citation": {
+      "label": "Wikipedia — Motivation",
+      "url": "https://en.wikipedia.org/wiki/Motivation"
+    },
+    "index": 3
+  },
+  "sem4_soft-skills-and-interpersonal-communication_2025_100713_q1_s3": {
+    "text": "Time management primarily helps to",
+    "options": [
+      "Reduce productivity",
+      "Avoid deadlines",
+      "Increase confusion",
+      "Organize tasks effectively"
+    ],
+    "body": "Effective time management helps organize, prioritize, and schedule tasks to meet deadlines and increase productivity.",
+    "citation": {
+      "label": "Wikipedia — Time management",
+      "url": "https://en.wikipedia.org/wiki/Time_management"
+    },
+    "index": 3
+  },
+  "sem4_soft-skills-and-interpersonal-communication_2025_100713_q1_s4": {
+    "text": "Lateral thinking promotes",
+    "options": [
+      "Mechanical repetition",
+      "Rigid mindset",
+      "Traditional routine methods",
+      "Creative problem solving"
+    ],
+    "body": "Lateral thinking approaches problems indirectly and imaginatively to promote creative, non-traditional problem solving.",
+    "citation": {
+      "label": "Wikipedia — Lateral thinking",
+      "url": "https://en.wikipedia.org/wiki/Lateral_thinking"
+    },
+    "index": 3
+  },
+  "sem4_soft-skills-and-interpersonal-communication_2025_100713_q1_s5": {
+    "text": "Positive attitude results in",
+    "options": [
+      "Improved performance",
+      "Increased stress",
+      "Poor teamwork",
+      "Low motivation"
+    ],
+    "body": "A positive attitude fosters resilience, motivation, collaboration, and improved overall performance.",
+    "citation": {
+      "label": "Wikipedia — Attitude (psychology)",
+      "url": "https://en.wikipedia.org/wiki/Attitude_(psychology)"
+    },
+    "index": 0
+  },
+  "sem4_soft-skills-and-interpersonal-communication_2025_100713_q1_s6": {
+    "text": "Self-esteem is related to",
+    "options": [
+      "Fear of failure",
+      "Arrogance",
+      "Respect for oneself",
+      "Ignoring feedback"
+    ],
+    "body": "Self-esteem reflects a person's overall subjective sense of self-worth and healthy respect for oneself.",
+    "citation": {
+      "label": "Wikipedia — Self-esteem",
+      "url": "https://en.wikipedia.org/wiki/Self-esteem"
+    },
+    "index": 2
+  },
+  "sem4_soft-skills-and-interpersonal-communication_2025_100713_q1_s7": {
+    "text": "SMART goals must be",
+    "options": [
+      "Specific",
+      "Time-bound",
+      "Measurable",
+      "All of the above"
+    ],
+    "body": "SMART goals are Specific, Measurable, Achievable, Relevant, and Time-bound.",
+    "citation": {
+      "label": "Wikipedia — SMART criteria",
+      "url": "https://en.wikipedia.org/wiki/SMART_criteria"
+    },
+    "index": 3
+  },
+  "sem4_soft-skills-and-interpersonal-communication_2025_100713_q1_s8": {
+    "text": "Interpersonal skills are essential for",
+    "options": [
+      "Isolation",
+      "Building relationships",
+      "Avoiding teamwork",
+      "Ignoring communication"
+    ],
+    "body": "Interpersonal skills (communication, empathy, active listening) are essential for building effective personal and professional relationships.",
+    "citation": {
+      "label": "Wikipedia — Soft skills",
+      "url": "https://en.wikipedia.org/wiki/Soft_skills"
+    },
+    "index": 1
+  },
+  "sem4_soft-skills-and-interpersonal-communication_2025_100713_q1_s9": {
+    "text": "Networking supports",
+    "options": [
+      "Professional growth",
+      "Poor leadership",
+      "Conflict creation",
+      "Lack of cooperation"
+    ],
+    "body": "Professional networking expands opportunities, mentorship, knowledge sharing, and career/professional growth.",
+    "citation": {
+      "label": "Wikipedia — Soft skills",
+      "url": "https://en.wikipedia.org/wiki/Soft_skills"
+    },
+    "index": 0
+  },
+  "sem4_soft-skills-and-interpersonal-communication_2025_100713_q1_s10": {
+    "text": "Teamwork enhances",
+    "options": [
+      "Personal ego",
+      "Miscommunication",
+      "Collaboration",
+      "Individual Isolation"
+    ],
+    "body": "Teamwork combines diverse strengths and enhances collaboration toward shared goals.",
+    "citation": {
+      "label": "Wikipedia — Soft skills",
+      "url": "https://en.wikipedia.org/wiki/Soft_skills"
+    },
+    "index": 2
+  },
+  "sem4_big-data-analytics_2022_100813_q1_s1": {
+    "text": "Which of the following is not a characteristic of Big Data?",
+    "options": [
+      "Volume",
+      "Variability",
+      "Variety",
+      "Velocity"
+    ],
+    "body": "The classic three defining \"V\" characteristics of Big Data are Volume, Variety, and Velocity (not Variability in the original 3-V definition).",
+    "citation": {
+      "label": "Wikipedia — Big data",
+      "url": "https://en.wikipedia.org/wiki/Big_data"
+    },
+    "index": 1
+  },
+  "sem4_big-data-analytics_2022_100813_q1_s2": {
+    "text": "Which of the following terms is used to denote the small subsets of a large file created by HDFS?",
+    "options": [
+      "NameNode",
+      "DataNode",
+      "Blocks",
+      "Namespace"
+    ],
+    "body": "Hadoop Distributed File System (HDFS) splits large files into fixed-size chunks called blocks (e.g., 128 MB) distributed across DataNodes.",
+    "citation": {
+      "label": "Wikipedia — Apache Hadoop",
+      "url": "https://en.wikipedia.org/wiki/Apache_Hadoop"
+    },
+    "index": 2
+  },
+  "sem4_big-data-analytics_2022_100813_q1_s3": {
+    "text": "Technology that manages traffic between virtual and physical machines is known as",
+    "options": [
+      "MapReduce",
+      "Hadoop",
+      "Hypervisors",
+      "Virtualization"
+    ],
+    "body": "Hypervisors mediate hardware access and manage resource/traffic allocation between virtual machines and the underlying physical host.",
+    "citation": {
+      "label": "Wikipedia — Hypervisor",
+      "url": "https://en.wikipedia.org/wiki/Hypervisor"
+    },
+    "index": 2
+  },
+  "sem4_big-data-analytics_2022_100813_q1_s4": {
+    "text": "What happens, if the mapper output does not match the reducer input?",
+    "options": [
+      "The Hadoop API will convert the data to the type needed by the reducer",
+      "Data input/output inconsistency is not permitted. Therefore, a preliminary validation check is executed prior to the full execution of the job to ensure consistency",
+      "The Java compiler will report an error during compilation, but the job will complete with exceptions",
+      "A real-time exception will be thrown, and the MapReduce job will fail"
+    ],
+    "body": "In Hadoop MapReduce, if the mapper's output key/value types do not match the reducer's expected input types, a runtime type-mismatch exception is thrown and the job fails.",
+    "citation": {
+      "label": "Wikipedia — MapReduce",
+      "url": "https://en.wikipedia.org/wiki/MapReduce"
+    },
+    "index": 3
+  },
+  "sem4_big-data-analytics_2022_100813_q1_s5": {
+    "text": "Which of the following is YARN scheduler?",
+    "options": [
+      "Fair Scheduler",
+      "Quartz Scheduler",
+      "Huge Data",
+      "None of the above"
+    ],
+    "body": "Apache Hadoop YARN includes three built-in schedulers: FIFO, Capacity Scheduler, and Fair Scheduler.",
+    "citation": {
+      "label": "Wikipedia — Apache Hadoop",
+      "url": "https://en.wikipedia.org/wiki/Apache_Hadoop"
+    },
+    "index": 0
+  },
+  "sem4_big-data-analytics_2022_100813_q1_s6": {
+    "text": "The CREATE statement in Hive is related to",
+    "options": [
+      "DDL statements",
+      "DML statements",
+      "Session control statements",
+      "Embedded SQL statements"
+    ],
+    "body": "The `CREATE` statement in Apache Hive (HiveQL) defines database/table schemas and is therefore a Data Definition Language (DDL) statement.",
+    "citation": {
+      "label": "Wikipedia — Apache Hive",
+      "url": "https://en.wikipedia.org/wiki/Apache_Hive"
+    },
+    "index": 0
+  },
+  "sem4_big-data-analytics_2022_100813_q1_s7": {
+    "text": "Which mode of Pig is also known as the Hadoop mode?",
+    "options": [
+      "Local mode",
+      "MapReduce mode",
+      "Global mode",
+      "Universal mode"
+    ],
+    "body": "Apache Pig's MapReduce execution mode runs Pig Latin scripts on a Hadoop cluster and is also referred to as Hadoop mode.",
+    "citation": {
+      "label": "Wikipedia — Apache Pig",
+      "url": "https://en.wikipedia.org/wiki/Apache_Pig"
+    },
+    "index": 1
+  },
+  "sem4_big-data-analytics_2022_100813_q1_s8": {
+    "text": "Which of the following is a part of the unsupervised learning concept?",
+    "options": [
+      "Data mining",
+      "Recommendation",
+      "Bar-graph representation",
+      "K-means"
+    ],
+    "body": "k-means is a classic unsupervised learning (clustering) algorithm that groups unlabeled data into \\(k\\) clusters.",
+    "citation": {
+      "label": "Wikipedia — k-means clustering",
+      "url": "https://en.wikipedia.org/wiki/K-means_clustering"
+    },
+    "index": 3
+  },
+  "sem4_big-data-analytics_2022_100813_q1_s9": {
+    "text": "Which of the following analytical tools is mostly used in social sciences, marketing and healthcare?",
+    "options": [
+      "R",
+      "SPSS",
+      "JMP",
+      "Spotfire"
+    ],
+    "body": "SPSS (Statistical Package for the Social Sciences) is widely used for statistical analysis in social sciences, marketing, and healthcare.",
+    "citation": {
+      "label": "Wikipedia — SPSS",
+      "url": "https://en.wikipedia.org/wiki/SPSS"
+    },
+    "index": 1
+  },
+  "sem2_disaster_2023_70_q1_s1": {
+    "text": "In a case of fire, the initial evacuation is",
+    "options": [
+      "vertical upwards",
+      "vertical downwards",
+      "horizontal",
+      "imaginatively"
+    ],
+    "body": "In standard building fire-safety evacuation, initial evacuation moves horizontally away from the immediate hazard zone toward a fire-rated exit route or safe refuge compartment before descending vertically.",
+    "citation": {
+      "label": "Wikipedia — Emergency evacuation",
+      "url": "https://en.wikipedia.org/wiki/Emergency_evacuation"
+    },
+    "index": 2
+  },
+  "sem2_disaster_2023_70_q1_s2": {
+    "text": "A written statement of disaster plan is",
+    "options": [
+      "Disaster Networking",
+      "Disaster Alert",
+      "Disaster Mock exercise",
+      "Disaster Manual"
+    ],
+    "body": "A Disaster Manual is the formal written document recording an organization's disaster preparedness and response plan, roles, and standard operating procedures.",
+    "citation": {
+      "label": "Wikipedia — Emergency management",
+      "url": "https://en.wikipedia.org/wiki/Emergency_management"
+    },
+    "index": 3
+  },
+  "sem2_disaster_2023_70_q1_s3": {
+    "text": "Structural and non-structural measures are elements of high category of Risk Reduction measures",
+    "options": [
+      "Socio-economic measures",
+      "Physical measures",
+      "Environmental measures",
+      "Post disaster measures"
+    ],
+    "body": "Structural (engineered defenses) and non-structural (building codes, zoning, warning systems) measures are core categories of physical disaster risk reduction measures.",
+    "citation": {
+      "label": "Wikipedia — Emergency management",
+      "url": "https://en.wikipedia.org/wiki/Emergency_management"
+    },
+    "index": 1
+  },
+  "sem2_disaster_2023_70_q1_s4": {
+    "text": "Rapid and direct dissemination of cyclone warning are made to the designated address at isolated places in local languages through",
+    "options": [
+      "Internet",
+      "INSAT Satellite",
+      "Radio",
+      "Newspaper"
+    ],
+    "body": "The India Meteorological Department's Cyclone Warning Dissemination System broadcasts rapid, direct cyclone alerts in local languages to isolated coastal stations via the INSAT satellite system.",
+    "citation": {
+      "label": "Wikipedia — Indian National Satellite System",
+      "url": "https://en.wikipedia.org/wiki/Indian_National_Satellite_System"
+    },
+    "index": 1
+  },
+  "sem2_disaster_2023_70_q1_s5": {
+    "text": "Pre-disaster planning includes all except",
+    "options": [
+      "awareness and information programme",
+      "training and education to volunteers",
+      "evacuation of injured",
+      "coordination with government agencies"
+    ],
+    "body": "Evacuation and rescue of injured victims takes place during the *post-disaster response* phase, not during pre-disaster planning/preparedness.",
+    "citation": {
+      "label": "Wikipedia — Emergency management",
+      "url": "https://en.wikipedia.org/wiki/Emergency_management"
+    },
+    "index": 2
+  },
+  "sem4_sustainable-development_2021_241807_q1_s10": {
+    "text": "Which of the following is not an objective of sustainable development? ( Choose the correct option )",
+    "options": [
+      "Continue to implement the family planning program",
+      "Maintain a dynamic balance of arable land (not less than 123 million hectares) and implement an agricultural development strategy",
+      "Maintain a dynamic balance of water resources by reducing water consumption for every unit of gross development product growth and agricultural value-added",
+      "To bring about a gradual and sometimes catastrophic transformation of the environment"
+    ],
+    "body": "Sustainable development explicitly aims to protect and preserve the environment — bringing about a \"gradual and sometimes catastrophic transformation of the environment\" is the opposite of its objective.",
+    "citation": {
+      "label": "Wikipedia — Sustainable development",
+      "url": "https://en.wikipedia.org/wiki/Sustainable_development"
+    },
+    "index": 3
   }
 }
