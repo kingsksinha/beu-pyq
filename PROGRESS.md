@@ -11,13 +11,13 @@ Run `npm test` (or `node scripts/audit_answers.mjs`) to reproduce:
 | Examination papers | 508 | 508 | 0 |
 | Subjects | 125 | 125 | 0 |
 | Total subquestions | 12,738 | 12,738 | 0 |
-| Total `src/data/solutions.json` entries | **4,654** | 4,629 | +25 |
+| Total `src/data/solutions.json` entries | **4,672** | 4,654 | +18 |
 | Referenced MCQ answers | **3,731** | 3,731 | 0 |
-| Referenced written answers | **716** | 691 | +25 |
+| Referenced written answers | **734** | 716 | +18 |
 | Referenced but ungraded MCQs | **207** | 207 | 0 |
 | Unverified study notes | **0** | 0 | 0 |
 | Missing question statements | 110 | 110 | 0 |
-| Missing solutions | **7,974** | 7,999 | -25 |
+| Missing solutions | **7,956** | 7,974 | -18 |
 
 Note: Solutions are academically referenced study solutions, not official BEU answer keys.
 
@@ -26,7 +26,10 @@ Note: Solutions are academically referenced study solutions, not official BEU an
 ### Lint Cleanup (`32c8426`) — 0 Warnings, 0 Errors
 - Fixed all 14 pre-existing `oxlint` warnings across `scripts/audit_math_formatting.cjs`, `scripts/extract_data.cjs`, `scripts/verify_app.cjs`, `src/utils/formatters.ts`, `src/context/ThemeContext.tsx`, `src/pages/BookmarksPage.tsx`, `src/pages/HistoryPage.tsx`, `src/pages/PracticeModePage.tsx`, and `src/components/search/SearchModal.tsx`.
 
-### Written Batch 87 (current) — 25 Engineering Mathematics-2 (2019) Solutions (100% of `math2`!)
+### Written Batch 88 (current) — 18 Engineering Physics (2026) Solutions
+- **`sem1_phy_2026_100201`** (18/18): He–Ne laser with schematic energy-level diagram, Coriolis effect, damped harmonic oscillator derivation & regimes, diffraction grating intensity derivation, Michelson interferometer, Kronig–Penney model, Bloch's theorem, torque on magnetic dipole, dia/para/ferro comparison, Poynting theorem derivation, Maxwell's four equations, 1D infinite potential well eigenvalues ($n^2h^2/8ma^2$), Einstein photoelectric equation, resonance, dielectric polarization mechanisms, Compton scattering, and Newton's rings. All 17 Wikipedia citation URLs verified HTTP 200.
+
+### Written Batch 87 (`23f3756`) — 25 Engineering Mathematics-2 (2019) Solutions (100% of `math2`!)
 - **`sem1_math2_2019_65`** (25/25): Directional derivative ($37/3$), $\nabla\cdot[r\nabla(r^{-3})]=3/r^4$, ODE order/degree, exact ODE, residue/Cauchy integrals, pole definition, Möbius map $w=-1/z$, $\int_a^b |(x-a)+(x-b)|\,dx=(b-a)^2/2$, change of order integral ($1$), ellipse quadrant mass ($ka^2b^2/8$), line integrals ($5$ and $13/3$), homogeneous-group exact ODE, Clairaut reduction, Rodrigues' formula proof, Bessel recurrence, Frobenius series ($(\sin x, \cos x)/x^3$), sufficient analyticity proof, Milne–Thomson reconstruction, $(1-\cosh z)/z^3$ simple pole ($-1/2$), conformal image ($|w-1|>2/r$), ellipse contour integral ($2\pi i\sin^2 1/7$), and indented semicircle integral ($\frac{\pi}{2a^2}(1-e^{-ma})$). Flagged OCR/limit-order issue on `q2_s1` honestly without fabricating.
 - **Milestone:** **100%** of all non-empty questions across **`iwd`, `pp`, `pps`, and `math2`** are now solved!
 

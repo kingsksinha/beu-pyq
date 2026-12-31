@@ -64544,5 +64544,149 @@
       "label": "Wikipedia — Contour integration",
       "url": "https://en.wikipedia.org/wiki/Contour_integration"
     }
+  },
+  "sem1_phy_2026_100201_q2_s1": {
+    "text": "Discuss the structure and working of He-Ne LASER. Draw its energy level diagram.",
+    "body": "**He–Ne Laser (4-Level Gas Laser):**\n**Structure:**\n1. **Active Medium:** A quartz discharge tube filled with a **10:1** (or 5:1–20:1) mixture of Helium and Neon at low pressure (~1 Torr). **Neon** is the lasing atom; **Helium** aids excitation.\n2. **Pumping Source:** High-voltage DC electric discharge accelerates electrons that excite He atoms to metastable states.\n3. **Optical Resonator:** Two parallel mirrors at opposite ends—one ~100% reflective, the other ~99% reflective (output coupler)—mounted at Brewster's angle windows for polarized output.\n\n**Working Principle:**\n1. Electron collisions excite He atoms to metastable levels $2^3S$ (**19.81 eV**) and $2^1S$ (**20.61 eV**).\n2. Through **resonant energy transfer** during He–Ne collisions, Ne atoms are excited to the matching $2s$ and $3s$ levels (**18.7 eV** and **20.66 eV**).\n3. Population inversion builds between the $3s$ (upper) and $2p$ (lower) levels of Ne.\n4. Stimulated emission $3s \\to 2p$ produces the prominent visible red laser line at **$\\lambda = 632.8\\text{ nm}$** (other lines: 1.15 µm, 3.39 µm).\n5. Atoms rapidly decay spontaneously from $2p \\to 1s$ (~600 nm) and de-excite to the ground state via tube-wall collisions, keeping $2p$ empty.\n\n**Energy Level Diagram (schematic):**\n```text\n     Helium (He)                      Neon (Ne)\n  2^1S (20.61 eV) ---energy xfer--->  3s (20.66 eV) [upper lasing]\n                                         |\n                                         | 632.8 nm (laser)\n                                         v\n  2^3S (19.81 eV) ---energy xfer--->  2p (~18.7 eV) [lower lasing]\n        ^                                | spontaneous (~600 nm)\n  elec. |                                v\n  pump  |                             1s (wall collisions)\n        |                                |\n  Ground State (0 eV)                 Ground State (0 eV)\n```",
+    "citation": {
+      "label": "Wikipedia — Helium–neon laser",
+      "url": "https://en.wikipedia.org/wiki/Helium%E2%80%93neon_laser"
+    }
+  },
+  "sem1_phy_2026_100201_q2_s2": {
+    "text": "Explain Coriolis effect and its applications in weather system.",
+    "body": "**Coriolis Effect:** An apparent (fictitious) force acting on any object moving with velocity $\\vec{v}$ inside a reference frame rotating with angular velocity $\\vec{\\omega}$:\n$$\\vec{F}_c = -2m(\\vec{\\omega} \\times \\vec{v})$$\nIt deflects moving objects to the **right** in the Northern Hemisphere and to the **left** in the Southern Hemisphere.\n\n**Applications in Weather Systems:**\n1. **Cyclones & Anticyclones:** Drives counter-clockwise spin around low-pressure centers in the Northern Hemisphere (clockwise in the Southern Hemisphere).\n2. **Trade Winds & Westerlies:** Deflects north–south atmospheric circulation into prevailing global wind belts.\n3. **Ocean Currents:** Helps form large-scale circulating gyres (e.g., Gulf Stream).",
+    "citation": {
+      "label": "Wikipedia — Coriolis force",
+      "url": "https://en.wikipedia.org/wiki/Coriolis_force"
+    }
+  },
+  "sem1_phy_2026_100201_q3_s1": {
+    "text": "What is damping? Derive the differential equation for Damped Harmonic Oscillator. Give its solution.",
+    "body": "**Damping:** The progressive loss of mechanical energy and decrease in amplitude of an oscillating system due to resistive/dissipative forces such as friction or fluid drag.\n\n**Derivation of the Differential Equation:**\nA mass $m$ experiences a Hookean restoring force $-kx$ and a viscous damping force $-b\\frac{dx}{dt}$ ($b > 0$). By Newton's second law:\n$$m\\frac{d^2 x}{dt^2} = -kx - b\\frac{dx}{dt}$$\nDivide by $m$ and set $2\\gamma = \\frac{b}{m}$ and $\\omega_0^2 = \\frac{k}{m}$:\n$$\\frac{d^2 x}{dt^2} + 2\\gamma\\frac{dx}{dt} + \\omega_0^2 x = 0$$\n\n**General Solution:** Try $x = e^{\\alpha t}$ → characteristic equation $\\alpha^2 + 2\\gamma\\alpha + \\omega_0^2 = 0$:\n$$\\alpha = -\\gamma \\pm \\sqrt{\\gamma^2 - \\omega_0^2}$$\n$$x(t) = A e^{(-\\gamma + \\sqrt{\\gamma^2 - \\omega_0^2})t} + B e^{(-\\gamma - \\sqrt{\\gamma^2 - \\omega_0^2})t}$$\nFor the common **underdamped** case ($\\gamma < \\omega_0$), let $\\omega_d = \\sqrt{\\omega_0^2 - \\gamma^2}$:\n$$x(t) = A_0 e^{-\\gamma t}\\cos(\\omega_d t + \\phi)$$",
+    "citation": {
+      "label": "Wikipedia — Damped harmonic oscillator",
+      "url": "https://en.wikipedia.org/wiki/Harmonic_oscillator#Damped_harmonic_oscillator"
+    }
+  },
+  "sem1_phy_2026_100201_q3_s2": {
+    "text": "Differentiate between under damped, over damped and critically damped harmonic oscillation including graphical representation.",
+    "body": "| Regime | Condition | Motion |\n|---|---|---|\n| **Underdamped** | $\\gamma < \\omega_0$ | Oscillates with exponentially decaying amplitude $e^{-\\gamma t}$ |\n| **Critically damped** | $\\gamma = \\omega_0$ | Returns to equilibrium in **shortest time without oscillating** ($x=(A+Bt)e^{-\\gamma t}$) |\n| **Overdamped** | $\\gamma > \\omega_0$ | Returns slowly to equilibrium without oscillating (sum of two decaying exponentials) |\n\n**Schematic Displacement vs. Time:**\n```text\nx(t)\n |\\\n | \\         underdamped: crosses axis, decays as exp(-gamma t)\n |  \\   /\\\n +---\\-/--\\-----/-----> t\n |    \\/   \\___/  (critical returns fastest to 0; overdamped decays slowest)\n```",
+    "citation": {
+      "label": "Wikipedia — Damped harmonic oscillator",
+      "url": "https://en.wikipedia.org/wiki/Harmonic_oscillator#Damped_harmonic_oscillator"
+    }
+  },
+  "sem1_phy_2026_100201_q4_s1": {
+    "text": "What is a diffraction grating? Derive the expression for resultant intensity. Discuss the diffraction pattern due to a grating with intensities distribution curve.",
+    "body": "**Diffraction Grating:** An optical element consisting of a large number $N$ of closely spaced, parallel, equidistant transparent slits of width $a$ separated by opaque gaps of width $b$ (grating element $d = a + b$).\n\n**Resultant Intensity Derivation:**\nThe electric field amplitude from each single slit at diffraction angle $\\theta$ is $A\\frac{\\sin\\alpha}{\\alpha}$, where $\\alpha = \\frac{\\pi a\\sin\\theta}{\\lambda}$.\nThe phase difference between adjacent slits is $\\delta = 2\\beta = \\frac{2\\pi d\\sin\\theta}{\\lambda}$. Summing $N$ phasors as a geometric series:\n$$I(\\theta) = I_0 \\left(\\frac{\\sin\\alpha}{\\alpha}\\right)^2 \\left(\\frac{\\sin N\\beta}{\\sin\\beta}\\right)^2$$\n- $\\left(\\frac{\\sin\\alpha}{\\alpha}\\right)^2$: **Single-slit diffraction envelope**.\n- $\\left(\\frac{\\sin N\\beta}{\\sin\\beta}\\right)^2$: **Multi-slit interference factor**.\n\n**Pattern Characteristics:**\n- **Principal Maxima:** Occur where $\\beta = m\\pi$, i.e., **$(a + b)\\sin\\theta = m\\lambda$** ($m = 0, \\pm 1, \\pm 2, \\dots$), with peak intensity $N^2 I_0$ (modulated by the envelope).\n- **Minima:** Occur where $N\\beta = k\\pi$ ($k$ not a multiple of $N$), giving $(N-1)$ minima between consecutive principal maxima.\n- **Secondary Maxima:** $(N-2)$ weak maxima between principal maxima, negligible for large $N$.",
+    "citation": {
+      "label": "Wikipedia — Diffraction grating",
+      "url": "https://en.wikipedia.org/wiki/Diffraction_grating"
+    }
+  },
+  "sem1_phy_2026_100201_q4_s2": {
+    "text": "Write a short note on Michelson's interferometer.",
+    "body": "**Michelson Interferometer:** An optical instrument that divides a coherent light beam by **amplitude splitting** at a 50:50 beam splitter into two perpendicular arms terminated by mirrors $M_1$ (fixed) and $M_2$ (movable), then recombines them to form interference fringes.\n- A **compensating plate** of equal thickness ensures both beams travel the same optical path through glass.\n- Path difference $\\Delta = 2d\\cos\\theta$; shifting $M_2$ by $\\lambda/2$ causes one fringe to cross the field of view: $2\\Delta d = N\\lambda$.\n- **Applications:** Measuring wavelength of light, thickness/refractive index of thin films, precision metrology, and the **Michelson–Morley experiment**.",
+    "citation": {
+      "label": "Wikipedia — Michelson interferometer",
+      "url": "https://en.wikipedia.org/wiki/Michelson_interferometer"
+    }
+  },
+  "sem1_phy_2026_100201_q5_s1": {
+    "text": "Discuss Kronig-Penney model for the motion of an electron in a periodic potential and the existence of allowed and forbidden energy bands.",
+    "body": "**Kronig–Penney Model:** Models an electron in a 1D crystalline solid using a periodic array of rectangular potential barriers of height $V_0$, barrier width $b$, and well width $a$ (lattice period $a + b$).\n\nApplying **Bloch's theorem** and matching $\\psi$ and $\\psi'$ at the boundaries, in the limit $V_0 \\to \\infty$, $b \\to 0$ with $V_0 b = \\text{const}$ (defining dimensionless barrier strength $P = \\frac{m a V_0 b}{\\hbar^2}$), the allowed energies $E = \\frac{\\hbar^2 \\alpha^2}{2m}$ satisfy:\n$$P\\frac{\\sin(\\alpha a)}{\\alpha a} + \\cos(\\alpha a) = \\cos(ka)$$\n\n**Origin of Allowed and Forbidden Energy Bands:**\n- Since the RHS satisfies $-1 \\le \\cos(ka) \\le +1$, only those values of $\\alpha a$ (and hence energy $E$) for which the LHS lies in $[-1, +1]$ are **allowed energy bands**.\n- Ranges of $\\alpha a$ where $|\\text{LHS}| > 1$ have no real $k$ solution and form **forbidden energy gaps (band gaps)**.\n- **Limits:** As $P \\to 0$ (free electron), gaps vanish; as $P \\to \\infty$ (tightly bound), levels sharpen into discrete lines $\\alpha a = n\\pi$.",
+    "citation": {
+      "label": "Wikipedia — Kronig–Penney model",
+      "url": "https://en.wikipedia.org/wiki/Particle_in_a_one-dimensional_lattice"
+    }
+  },
+  "sem1_phy_2026_100201_q5_s2": {
+    "text": "State and explain Bloch's theorem for a particle in a periodic potential.",
+    "body": "**Bloch's Theorem:** For an electron moving in a strictly periodic potential $V(x + a) = V(x)$ (such as a crystalline lattice), the eigenstates of the Schrödinger equation take the form of a plane wave modulated by a lattice-periodic function:\n$$\\psi_k(x) = u_k(x)\\,e^{ikx}, \\qquad \\text{where } u_k(x + a) = u_k(x)$$\n- Equivalently: $\\psi_k(x + a) = e^{ika}\\psi_k(x)$, so the probability density $|\\psi_k(x)|^2$ is strictly periodic with period $a$.\n- It explains why electrons propagate without scattering through an ideal periodic crystal and gives rise to electronic **energy bands**.",
+    "citation": {
+      "label": "Wikipedia — Bloch's theorem",
+      "url": "https://en.wikipedia.org/wiki/Bloch%27s_theorem"
+    }
+  },
+  "sem1_phy_2026_100201_q6_s1": {
+    "text": "Derive an expression for torque on a magnetic dipole inside a uniform magnetic field. Define magnetic moment.",
+    "body": "**Magnetic Dipole Moment ($\\vec{m}$):** For a planar current loop of area $A$, $N$ turns, and current $I$, the magnetic moment is $\\vec{m} = N I A\\,\\hat{n}$ (units: $\\text{A}\\cdot\\text{m}^2$ or $\\text{J/T}$), pointing perpendicular to the loop by the right-hand rule.\n\n**Torque in a Uniform Magnetic Field $\\vec{B}$:**\nConsider a rectangular loop of sides $l$ (vertical) and $b$ (horizontal) with its normal $\\hat{n}$ at angle $\\theta$ to $\\vec{B}$:\n- Forces on top and bottom sides cancel out.\n- Each vertical side carries force $F = I l B$ in opposite directions (forming a **couple**).\n- Perpendicular distance between the two forces is $b\\sin\\theta$.\n$$\\tau = F \\cdot (b\\sin\\theta) = I (lb) B \\sin\\theta = m B \\sin\\theta$$\nFor $N$ turns, in vector form:\n$$\\vec{\\tau} = \\vec{m} \\times \\vec{B}$$",
+    "citation": {
+      "label": "Wikipedia — Magnetic dipole",
+      "url": "https://en.wikipedia.org/wiki/Magnetic_dipole"
+    }
+  },
+  "sem1_phy_2026_100201_q6_s2": {
+    "text": "Distinguish among dia, para and ferro magnetic materials on the basis of orientation of atomic magnetic moments under the external magnetic fields.",
+    "body": "| Property | Diamagnetic | Paramagnetic | Ferromagnetic |\n|---|---|---|---|\n| Atomic dipole moments | None (all paired) | Permanent, randomly oriented | Permanent, aligned in **domains** |\n| In external field $\\vec{B}$ | Weak induced dipole **opposite** to $\\vec{B}$ | Weak alignment **along** $\\vec{B}$ | Strong parallel alignment; domains grow along $\\vec{B}$ |\n| Susceptibility $\\chi_m$ | Small & negative ($\\sim -10^{-5}$) | Small & positive ($\\sim +10^{-5}$ to $10^{-3}$) | Very large & positive ($\\gg 1$) |\n| Behavior after removing $\\vec{B}$ | Zero magnetization | Returns to zero | Retains magnetization (hysteresis) |\n| Examples | Bi, Cu, $\\text{H}_2\\text{O}$ | Al, Pt, $\\text{O}_2$ | Fe, Co, Ni |",
+    "citation": {
+      "label": "Wikipedia — Magnetism (Paramagnetism)",
+      "url": "https://en.wikipedia.org/wiki/Paramagnetism"
+    }
+  },
+  "sem1_phy_2026_100201_q7_s1": {
+    "text": "State Poynting theorem and define Poynting vector. Use Maxwell's equations to derive the theorem.",
+    "body": "**Poynting Vector:** $\\vec{S} = \\vec{E} \\times \\vec{H} = \\frac{1}{\\mu_0}(\\vec{E} \\times \\vec{B})$ (units: $\\text{W/m}^2$). Gives the magnitude and direction of electromagnetic power flow per unit area.\n\n**Poynting Theorem (Conservation of EM Energy):**\nStart from Faraday's and Ampère–Maxwell's laws:\n- $\\nabla \\times \\vec{E} = -\\frac{\\partial \\vec{B}}{\\partial t}$\n- $\\nabla \\times \\vec{H} = \\vec{J} + \\frac{\\partial \\vec{D}}{\\partial t}$\n\nUse the vector identity $\\nabla\\cdot(\\vec{E}\\times\\vec{H}) = \\vec{H}\\cdot(\\nabla\\times\\vec{E}) - \\vec{E}\\cdot(\\nabla\\times\\vec{H})$:\n$$\\nabla\\cdot(\\vec{E}\\times\\vec{H}) = -\\vec{H}\\cdot\\frac{\\partial \\vec{B}}{\\partial t} - \\vec{E}\\cdot\\frac{\\partial \\vec{D}}{\\partial t} - \\vec{E}\\cdot\\vec{J}$$\nFor linear isotropic media ($u = \\frac{1}{2}(\\vec{E}\\cdot\\vec{D} + \\vec{B}\\cdot\\vec{H})$):\n$$-\\nabla\\cdot\\vec{S} = \\frac{\\partial u}{\\partial t} + \\vec{E}\\cdot\\vec{J}$$\nIntegrating over a volume $V$ with boundary surface $A$ (Divergence Theorem):\n$$-\\oint_A \\vec{S}\\cdot d\\vec{A} = \\frac{d}{dt}\\int_V u\\,dV + \\int_V \\vec{E}\\cdot\\vec{J}\\,dV$$\nPower flowing inward across $A$ equals the rate of increase of stored EM energy plus Joule heating dissipation.",
+    "citation": {
+      "label": "Wikipedia — Poynting's theorem",
+      "url": "https://en.wikipedia.org/wiki/Poynting%27s_theorem"
+    }
+  },
+  "sem1_phy_2026_100201_q7_s2": {
+    "text": "Write down four Maxwell's equations in differential form. Name the terms.",
+    "body": "**Maxwell's Four Equations in Differential Form:**\n1. **Gauss's Law for Electricity:** $\\nabla \\cdot \\vec{E} = \\dfrac{\\rho}{\\varepsilon_0}$ (or $\\nabla\\cdot\\vec{D} = \\rho_f$).\n2. **Gauss's Law for Magnetism:** $\\nabla \\cdot \\vec{B} = 0$ (no magnetic monopoles).\n3. **Faraday's Law of Induction:** $\\nabla \\times \\vec{E} = -\\dfrac{\\partial \\vec{B}}{\\partial t}$.\n4. **Ampère–Maxwell Law:** $\\nabla \\times \\vec{B} = \\mu_0 \\vec{J} + \\mu_0 \\varepsilon_0 \\dfrac{\\partial \\vec{E}}{\\partial t}$.\n\n**Terms:** $\\vec{E}$ = electric field, $\\vec{B}$ = magnetic flux density, $\\vec{D}$ = electric displacement, $\\rho$ = volume charge density, $\\vec{J}$ = current density, $\\varepsilon_0$ = permittivity of free space, $\\mu_0$ = permeability of free space, $\\mu_0\\varepsilon_0\\frac{\\partial\\vec{E}}{\\partial t}$ = displacement current term.",
+    "citation": {
+      "label": "Wikipedia — Maxwell's equations",
+      "url": "https://en.wikipedia.org/wiki/Maxwell%27s_equations"
+    }
+  },
+  "sem1_phy_2026_100201_q8_s1": {
+    "text": "Write down Schrödinger's wave equation for a particle in one dimensional potential well given by:\nV(x) = 0, 0 < x < a\n= ∞, x ≤ 0 and x ≥ a\nSolve it to obtain the energy eigen values.",
+    "body": "**1D Infinite Potential Well ($V = 0$ for $0 < x < a$, $V = \\infty$ outside):**\n\nInside the well ($0 < x < a$), the time-independent Schrödinger equation is:\n$$-\\frac{\\hbar^2}{2m}\\frac{d^2\\psi}{dx^2} = E\\psi \\implies \\frac{d^2\\psi}{dx^2} + k^2\\psi = 0, \\qquad k = \\frac{\\sqrt{2mE}}{\\hbar}$$\nGeneral solution: $\\psi(x) = A\\sin(kx) + B\\cos(kx)$.\n\n**Apply Boundary Conditions:**\n- $\\psi(0) = 0 \\implies B = 0$, so $\\psi(x) = A\\sin(kx)$.\n- $\\psi(a) = 0 \\implies A\\sin(ka) = 0 \\implies ka = n\\pi$ ($n = 1, 2, 3, \\dots$; $n=0$ gives trivial $\\psi \\equiv 0$).\n\n**Energy Eigenvalues:**\n$$E_n = \\frac{\\hbar^2 k_n^2}{2m} = \\frac{n^2 \\pi^2 \\hbar^2}{2ma^2} = \\mathbf{\\frac{n^2 h^2}{8ma^2}}, \\qquad n = 1, 2, 3, \\dots$$",
+    "citation": {
+      "label": "Wikipedia — Particle in a box",
+      "url": "https://en.wikipedia.org/wiki/Particle_in_a_box"
+    }
+  },
+  "sem1_phy_2026_100201_q8_s2": {
+    "text": "Derive Einstein's photo-electric equation.",
+    "body": "**Einstein's Photoelectric Equation:**\nLight consists of quanta (photons) each carrying energy $E = h\\nu$. When a photon strikes a metal surface with work function $\\phi_0 = h\\nu_0$ (minimum energy needed to liberate an electron), energy conservation gives:\n$$h\\nu = \\phi_0 + K_{\\max} \\implies \\mathbf{K_{\\max} = \\frac{1}{2}m v_{\\max}^2 = h\\nu - \\phi_0 = h(\\nu - \\nu_0)}$$\nIn terms of stopping potential $V_0$: $eV_0 = h\\nu - \\phi_0$. No emission occurs if $\\nu < \\nu_0$ regardless of intensity.",
+    "citation": {
+      "label": "Wikipedia — Photoelectric effect",
+      "url": "https://en.wikipedia.org/wiki/Photoelectric_effect"
+    }
+  },
+  "sem1_phy_2026_100201_q9_s1": {
+    "text": "Resonance",
+    "body": "**Resonance:** The phenomenon in which a driven oscillatory system responds with **maximum amplitude** when the driving frequency $\\omega$ approaches the system's natural frequency $\\omega_0$. For a lightly damped oscillator, amplitude is $A(\\omega) = \\frac{F_0/m}{\\sqrt{(\\omega_0^2 - \\omega^2)^2 + 4\\gamma^2\\omega^2}}$, peaking sharply at $\\omega_r = \\sqrt{\\omega_0^2 - 2\\gamma^2}$.\n- **Examples:** Tuning RLC radio circuits, musical instruments, MRI, and structural failure such as bridges under periodic wind/footstep loading.",
+    "citation": {
+      "label": "Wikipedia — Resonance",
+      "url": "https://en.wikipedia.org/wiki/Resonance"
+    }
+  },
+  "sem1_phy_2026_100201_q9_s2": {
+    "text": "Polarization mechanisms in dielectrics",
+    "body": "**Polarization Mechanisms in Dielectrics:**\n1. **Electronic Polarization:** Displacement of the electron cloud relative to the nucleus (present in all atoms; fastest, up to optical frequencies $\\sim 10^{15}\\text{ Hz}$).\n2. **Ionic Polarization:** Opposite displacement of positive and negative ions in ionic crystals (infrared frequencies $\\sim 10^{13}\\text{ Hz}$).\n3. **Orientational (Dipolar) Polarization:** Alignment of permanent molecular dipoles (e.g., $\\text{H}_2\\text{O}$) along $\\vec{E}$; strongly temperature-dependent (microwave/radio frequencies).\n4. **Space-Charge (Interfacial) Polarization:** Accumulation of mobile charge carriers at grain boundaries or interfaces (lowest frequencies).",
+    "citation": {
+      "label": "Wikipedia — Dielectric polarization",
+      "url": "https://en.wikipedia.org/wiki/Dielectric#Electric_polarization"
+    }
+  },
+  "sem1_phy_2026_100201_q9_s3": {
+    "text": "Compton scattering",
+    "body": "**Compton Scattering:** Inelastic scattering of an X-ray or gamma-ray photon off a nearly free electron, resulting in an increase in photon wavelength (decrease in energy). Applying relativistic conservation of energy and momentum gives the **Compton shift**:\n$$\\Delta\\lambda = \\lambda' - \\lambda = \\frac{h}{m_e c}(1 - \\cos\\theta)$$\nwhere $\\lambda_C = \\frac{h}{m_e c} \\approx 2.426 \\times 10^{-12}\\text{ m}$ is the electron **Compton wavelength**. Provides direct evidence for the **particle nature (momentum $p = h/\\lambda$) of light**.",
+    "citation": {
+      "label": "Wikipedia — Compton scattering",
+      "url": "https://en.wikipedia.org/wiki/Compton_scattering"
+    }
+  },
+  "sem1_phy_2026_100201_q9_s4": {
+    "text": "Newton's ring experiment",
+    "body": "**Newton's Rings:** Concentric circular interference fringes (equal thickness fringes) formed by reflection from the thin air film trapped between a convex lens of large radius $R$ and a flat glass plate.\n- Due to a $\\pi$ phase reversal upon reflection from the lower denser glass surface, the center ($t = 0$) is **dark**.\n- **Dark rings:** $D_n^2 = 4n\\lambda R$.\n- **Bright rings:** $D_n^2 = 2(2n - 1)\\lambda R$.\n- **Wavelength formula:** $\\lambda = \\frac{D_{n+p}^2 - D_n^2}{4pR}$ (eliminates zero-error/imperfect contact).",
+    "citation": {
+      "label": "Wikipedia — Newton's rings",
+      "url": "https://en.wikipedia.org/wiki/Newton%27s_rings"
+    }
   }
 }
