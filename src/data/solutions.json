@@ -64128,5 +64128,125 @@
       "label": "Wikipedia — Fourier series",
       "url": "https://en.wikipedia.org/wiki/Fourier_series"
     }
+  },
+  "sem1_math2_2025_21_q2_s1": {
+    "text": "Solve \\( y = 2px + y^2 p^3 \\).",
+    "body": "Given $y = 2px + y^2 p^3$, where $p = \\frac{dy}{dx}$.\n\nMultiply both sides by $y$ and substitute $y^2 = v$, so $2y\\,dy = dv \\implies 2yp = \\frac{dv}{dx} = P$ (hence $yp = \\frac{P}{2}$):\n$$y^2 = 2x(yp) + (yp)^3 \\implies v = xP + \\frac{P^3}{8}$$\nThis is **Clairaut's form** $v = xP + f(P)$.\n\nDifferentiating with respect to $x$:\n$$P = P + \\left(x + \\frac{3P^2}{8}\\right)\\frac{dP}{dx} \\implies \\left(x + \\frac{3P^2}{8}\\right)\\frac{dP}{dx} = 0$$\nFrom $\\frac{dP}{dx} = 0 \\implies P = c$ (constant). Substituting $P = c$ and $v = y^2$:\n$$y^2 = cx + \\frac{c^3}{8}$$\n*(Equivalently, setting $c = 2k$: $y^2 = 2kx + k^3$.)*",
+    "citation": {
+      "label": "Wikipedia — Clairaut's equation",
+      "url": "https://en.wikipedia.org/wiki/Clairaut%27s_equation"
+    }
+  },
+  "sem1_math2_2025_21_q2_s2": {
+    "text": "Solve \\( (px-y)(py+x) = a^2 p \\).",
+    "body": "Given $(px - y)(py + x) = a^2 p$, where $p = \\frac{dy}{dx}$.\n\nSubstitute $X = x^2$ and $Y = y^2$, so $dX = 2x\\,dx$, $dY = 2y\\,dy$, and:\n$$P = \\frac{dY}{dX} = \\frac{y}{x}p \\implies p = \\frac{x}{y}P$$\nSubstituting into the given equation:\n$$\\left(\\frac{x^2}{y}P - y\\right)\\left(xP + x\\right) = a^2 \\frac{x}{y}P$$\nMultiply through by $y$ and divide by $x$:\n$$(XP - Y)(P + 1) = a^2 P \\implies XP - Y = \\frac{a^2 P}{P + 1} \\implies Y = PX - \\frac{a^2 P}{P + 1}$$\nThis is **Clairaut's form** in $(X, Y)$! Replacing $P = c$:\n$$y^2 = cx^2 - \\frac{a^2 c}{c + 1}$$",
+    "citation": {
+      "label": "Wikipedia — Clairaut's equation",
+      "url": "https://en.wikipedia.org/wiki/Clairaut%27s_equation"
+    }
+  },
+  "sem1_math2_2025_21_q3_s1": {
+    "text": "Find the solution of the differential equation \\( x^2 y'' - 4xy' + 6y = x^4 \\cos x \\), \\( y(\\pi)=0, y'(\\pi)=1 \\).",
+    "body": "Given Cauchy–Euler ODE: $x^2 y'' - 4xy' + 6y = x^4 \\cos x$, with $y(\\pi) = 0$, $y'(\\pi) = 1$.\n\n**1. Homogeneous solution:** Substitute $y = x^m$: $m(m-1) - 4m + 6 = m^2 - 5m + 6 = (m-2)(m-3) = 0 \\implies m = 2, 3$.\n$$y_c = C_1 x^2 + C_2 x^3$$\n\n**2. Particular solution (Variation of Parameters):** Standard form is $y'' - \\frac{4}{x}y' + \\frac{6}{x^2}y = x^2 \\cos x$.\nWronskian: $W(x^2, x^3) = x^2(3x^2) - x^3(2x) = x^4$.\n- $u_1 = -\\int \\frac{x^3 \\cdot x^2 \\cos x}{x^4}\\,dx = -\\int x\\cos x\\,dx = -(x\\sin x + \\cos x)$\n- $u_2 = \\int \\frac{x^2 \\cdot x^2 \\cos x}{x^4}\\,dx = \\int \\cos x\\,dx = \\sin x$\n$$y_p = u_1 x^2 + u_2 x^3 = -x^3\\sin x - x^2\\cos x + x^3\\sin x = -x^2\\cos x$$\n\n**3. General solution:** $y(x) = C_1 x^2 + C_2 x^3 - x^2\\cos x$.\n\n**4. Apply initial conditions at $x = \\pi$ ($cos\\pi = -1$, $\\sin\\pi = 0$):**\n- $y(\\pi) = C_1 \\pi^2 + C_2 \\pi^3 + \\pi^2 = 0 \\implies C_1 + C_2\\pi = -1$.\n- $y'(x) = 2C_1 x + 3C_2 x^2 - 2x\\cos x + x^2\\sin x$.\n- $y'(\\pi) = 2C_1 \\pi + 3C_2 \\pi^2 + 2\\pi = 1 \\implies 2C_1 + 3C_2\\pi = \\frac{1}{\\pi} - 2$.\nSolving: $C_2\\pi = \\frac{1}{\\pi} \\implies C_2 = \\frac{1}{\\pi^2}$, and $C_1 = -1 - \\frac{1}{\\pi}$.\n\n**Final Answer:** $y(x) = \\left(-1 - \\frac{1}{\\pi}\\right)x^2 + \\frac{1}{\\pi^2}x^3 - x^2\\cos x$.",
+    "citation": {
+      "label": "Wikipedia — Cauchy–Euler equation",
+      "url": "https://en.wikipedia.org/wiki/Cauchy%E2%80%93Euler_equation"
+    }
+  },
+  "sem1_math2_2025_21_q3_s2": {
+    "text": "State and prove the orthogonal property of Legendre polynomial.",
+    "body": "**Statement (Orthogonality of Legendre Polynomials):**\n$$\\int_{-1}^{1} P_m(x)\\,P_n(x)\\,dx = \\begin{cases} 0, & m \\ne n \\\\[6pt] \\dfrac{2}{2n+1}, & m = n \\end{cases}$$\n\n**Proof for $m \\ne n$:**\n$P_m$ and $P_n$ satisfy Legendre's equation in Sturm–Liouville form:\n$$\\frac{d}{dx}\\left[(1-x^2)P_m'\\right] + m(m+1)P_m = 0$$\n$$\\frac{d}{dx}\\left[(1-x^2)P_n'\\right] + n(n+1)P_n = 0$$\nMultiply the first by $P_n$, the second by $P_m$, subtract, and integrate from $-1$ to $1$:\n$$\\left[m(m+1) - n(n+1)\\right]\\int_{-1}^{1} P_m P_n\\,dx = -\\left[(1-x^2)(P_m' P_n - P_n' P_m)\\right]_{-1}^{1} = 0$$\nSince $m \\ne n$ ($m, n \\ge 0$), $m(m+1) \\ne n(n+1)$, so $\\int_{-1}^{1} P_m(x)P_n(x)\\,dx = 0$.\n\n**For $m = n$:** Using the generating function $(1 - 2xt + t^2)^{-1/2} = \\sum_{n=0}^{\\infty} P_n(x)t^n$, squaring and integrating over $[-1, 1]$ gives:\n$$\\sum_{n=0}^{\\infty} t^{2n} \\int_{-1}^{1} [P_n(x)]^2\\,dx = \\int_{-1}^{1} \\frac{dx}{1 - 2xt + t^2} = \\frac{1}{t}\\ln\\frac{1+t}{1-t} = \\sum_{n=0}^{\\infty} \\frac{2t^{2n}}{2n+1}$$\nEquating coefficients of $t^{2n}$ yields $\\int_{-1}^{1} [P_n(x)]^2\\,dx = \\frac{2}{2n+1}$.",
+    "citation": {
+      "label": "Wikipedia — Legendre polynomials",
+      "url": "https://en.wikipedia.org/wiki/Legendre_polynomials"
+    }
+  },
+  "sem1_math2_2025_21_q4_s1": {
+    "text": "Find the solution of the following partial differential equation: \\( (x^2-yz)p + (y^2-zx)q = z^2-xy \\)",
+    "body": "Given Lagrange linear PDE: $(x^2 - yz)p + (y^2 - zx)q = z^2 - xy$.\n\n**Auxiliary equations:**\n$$\\frac{dx}{x^2 - yz} = \\frac{dy}{y^2 - zx} = \\frac{dz}{z^2 - xy}$$\nTaking differences:\n$$\\frac{dx - dy}{(x-y)(x+y+z)} = \\frac{dy - dz}{(y-z)(x+y+z)} = \\frac{dz - dx}{(z-x)(x+y+z)}$$\nCancelling $(x+y+z)$:\n- From the first two ratios: $\\frac{dx - dy}{x - y} = \\frac{dy - dz}{y - z} \\implies \\ln|x - y| = \\ln|y - z| + \\ln c_1 \\implies \\frac{x - y}{y - z} = c_1$.\n- From the last two ratios: $\\frac{dy - dz}{y - z} = \\frac{dz - dx}{z - x} \\implies \\frac{y - z}{z - x} = c_2$.\n\n**General Solution:**\n$$\\phi\\!\\left(\\frac{x - y}{y - z},\\; \\frac{y - z}{z - x}\\right) = 0$$",
+    "citation": {
+      "label": "Wikipedia — Method of undetermined coefficients",
+      "url": "https://en.wikipedia.org/wiki/Method_of_undetermined_coefficients"
+    }
+  },
+  "sem1_math2_2025_21_q4_s2": {
+    "text": "Find the solution of the following partial differential equation: \\( 2z + p^2 + qy + 2y^2 = 0 \\)",
+    "body": "Given nonlinear first-order PDE: $F(x,y,z,p,q) = 2z + p^2 + qy + 2y^2 = 0$.\n\n**Apply Charpit's auxiliary equations:**\n$$\\frac{dp}{F_x + pF_z} = \\frac{dq}{F_y + qF_z} = \\frac{dz}{-pF_p - qF_q} = \\frac{dx}{-F_p} = \\frac{dy}{-F_q}$$\nHere $F_x = 0$, $F_z = 2$, $F_p = 2p$, $F_q = y$. Using the first ratio:\n$$\\frac{dp}{2p} = \\frac{dx}{-2p} \\implies dp + dx = 0 \\implies p = a - x$$\nSubstitute $p = a - x$ into the PDE to solve for $q$:\n$$qy = -2z - (a - x)^2 - 2y^2 \\implies q = -\\frac{2z + (a-x)^2}{y} - 2y$$\nSubstitute $p$ and $q$ into $dz = p\\,dx + q\\,dy$ and multiply by $y^2$:\n$$y^2 dz + 2yz\\,dy = (a-x)y^2\\,dx - (a-x)^2 y\\,dy - 2y^3\\,dy$$\nNote $\\frac{d}{dy}[y^2(a-x)^2]$: better rewrite as $d\\!\\left(y^2 z\\right) + d\\!\\left(\\frac{y^2(a-x)^2}{2}\\right) + d\\!\\left(\\frac{y^4}{2}\\right) = 0$.\nIntegrating directly gives the **complete integral**:\n$$y^2\\left(z + \\frac{(a-x)^2}{2} + \\frac{y^2}{2}\\right) = b \\quad \\text{or} \\quad 2y^2 z + y^2(a-x)^2 + y^4 = 2b$$",
+    "citation": {
+      "label": "Wikipedia — Method of undetermined coefficients",
+      "url": "https://en.wikipedia.org/wiki/Method_of_undetermined_coefficients"
+    }
+  },
+  "sem1_math2_2025_21_q5_s1": {
+    "text": "Find the solution of the partial differential equation \\( (D - 5D' - 6)z = 6e^{6x} \\log(y+5x) \\).",
+    "body": "Given linear PDE: $(D - 5D' - 6)z = 6e^{6x}\\ln(y + 5x)$.\n\n**1. Complementary Function (CF):**\nFor $(D - mD' - a)z = 0$ with $m = 5$, $a = 6$:\n$$z_c = e^{6x}\\,f(y + 5x)$$\n\n**2. Particular Integral (PI):**\n$$z_p = \\frac{1}{D - 5D' - 6}\\left[6e^{6x}\\ln(y + 5x)\\right]$$\nUsing the exponential shift $(D \\to D + 6)$:\n$$z_p = 6e^{6x}\\frac{1}{D - 5D'}\\ln(y + 5x)$$\nAlong the characteristic $y + 5x = c$, integrating with respect to $x$ simply multiplies by $x$:\n$$z_p = 6x e^{6x}\\ln(y + 5x)$$\n\n**General Solution:**\n$$z = e^{6x} f(y + 5x) + 6x e^{6x}\\ln(y + 5x)$$",
+    "citation": {
+      "label": "Wikipedia — Method of undetermined coefficients",
+      "url": "https://en.wikipedia.org/wiki/Method_of_undetermined_coefficients"
+    }
+  },
+  "sem1_math2_2025_21_q5_s2": {
+    "text": "Show that the function \\( f(z) = \\sqrt{|xy|} \\) is not analytic at the origin even though C.R. equations are satisfied thereof.",
+    "body": "Given $f(z) = \\sqrt{|xy|}$, so $u(x,y) = \\sqrt{|xy|}$ and $v(x,y) = 0$.\n\n**1. Check C–R equations at $(0, 0)$:**\n- $u_x(0,0) = \\lim_{h\\to 0}\\frac{u(h,0) - u(0,0)}{h} = \\lim_{h\\to 0}\\frac{0}{h} = 0$.\n- $u_y(0,0) = \\lim_{k\\to 0}\\frac{u(0,k) - u(0,0)}{k} = 0$.\n- $v_x(0,0) = 0$, $v_y(0,0) = 0$.\nThus $u_x = v_y = 0$ and $u_y = -v_x = 0$, so **C–R equations hold at $(0, 0)$**.\n\n**2. Check differentiability at $(0, 0)$:**\n$$f'(0) = \\lim_{z\\to 0} \\frac{\\sqrt{|xy|} - 0}{x + iy}$$\nApproach along the line $y = mx$:\n$$\\lim_{x\\to 0} \\frac{\\sqrt{|m|}\\,|x|}{x(1 + im)} = \\pm\\frac{\\sqrt{|m|}}{1 + im}$$\nThis limit **depends on the slope $m$** (e.g., $0$ for $m=0$, $\\frac{1}{1+i}$ for $m=1$). Hence $f'(0)$ does **not exist**, so $f(z)$ is **not analytic at the origin**.",
+    "citation": {
+      "label": "Wikipedia — Cauchy–Riemann equations",
+      "url": "https://en.wikipedia.org/wiki/Cauchy%E2%80%93Riemann_equations"
+    }
+  },
+  "sem1_math2_2025_21_q6_s1": {
+    "text": "Find the Taylor series expansion of the function \\( f(z) = \\sin z \\). Also find the values of \\( f^{(2n)}(0) \\) and \\( f^{(2n-1)}(0) \\).",
+    "body": "Expand $f(z) = \\sin z$ as a Taylor (Maclaurin) series about $z = 0$:\n\n**Successive derivatives at $z = 0$:**\n- $f(z) = \\sin z \\implies f(0) = 0$\n- $f'(z) = \\cos z \\implies f'(0) = 1$\n- $f''(z) = -\\sin z \\implies f''(0) = 0$\n- $f'''(z) = -\\cos z \\implies f'''(0) = -1$\n- Pattern repeats with period 4.\n\n**General derivatives at $z = 0$:**\n- **$f^{(2n)}(0) = 0$** for all $n \\ge 0$.\n- **$f^{(2n-1)}(0) = (-1)^{n-1}$** for all $n \\ge 1$.\n\n**Taylor Series (valid for all $z \\in \\mathbb{C}$):**\n$$\\sin z = z - \\frac{z^3}{3!} + \\frac{z^5}{5!} - \\frac{z^7}{7!} + \\cdots = \\sum_{n=0}^{\\infty} \\frac{(-1)^n z^{2n+1}}{(2n+1)!}$$",
+    "citation": {
+      "label": "Wikipedia — Analytic function",
+      "url": "https://en.wikipedia.org/wiki/Analytic_function"
+    }
+  },
+  "sem1_math2_2025_21_q6_s2": {
+    "text": "Write the statement of Cauchy Integral formula. Hence, evaluate the integral \\( \\int_C \\frac{z-1}{(z+1)^2(z-2)} dz \\) where C is the circle \\( |z-i|=2 \\).",
+    "body": "**Cauchy's Integral Formula:** If $f(z)$ is analytic inside and on a simple closed contour $C$, and $a$ is any point inside $C$, then:\n$$f(a) = \\frac{1}{2\\pi i}\\oint_C \\frac{f(z)}{z - a}\\,dz, \\qquad f^{(n)}(a) = \\frac{n!}{2\\pi i}\\oint_C \\frac{f(z)}{(z - a)^{n+1}}\\,dz$$\n\n**Evaluate $\\oint_C \\frac{z - 1}{(z + 1)^2(z - 2)}\\,dz$ where $C: |z - i| = 2$:**\n- At $z = -1$: $|-1 - i| = \\sqrt{2} \\approx 1.414 < 2$ → **inside $C$** (pole of order 2).\n- At $z = 2$: $|2 - i| = \\sqrt{5} \\approx 2.236 > 2$ → **outside $C$**.\n\nLet $g(z) = \\frac{z - 1}{z - 2}$, which is analytic inside and on $C$. By Cauchy's Integral Formula for the first derivative:\n$$I = 2\\pi i\\,g'(-1) = 2\\pi i\\left.\\frac{(z-2)(1) - (z-1)(1)}{(z-2)^2}\\right|_{z=-1} = 2\\pi i \\cdot \\frac{-1}{(-3)^2} = -\\frac{2\\pi i}{9}$$\n\n**Final Answer:** $\\displaystyle -\\frac{2\\pi i}{9}$",
+    "citation": {
+      "label": "Wikipedia — Cauchy's integral formula",
+      "url": "https://en.wikipedia.org/wiki/Cauchy%27s_integral_formula"
+    }
+  },
+  "sem1_math2_2025_21_q7_s1": {
+    "text": "Find the value of the integral \\( \\int_{0}^{\\infty} \\frac{\\cos ax - \\cos bx}{x^2} dx \\) where \\( a, b &gt; 0 \\).",
+    "body": "Evaluate $I = \\int_0^{\\infty} \\frac{\\cos ax - \\cos bx}{x^2}\\,dx$ for $a, b > 0$.\n\nConsider the complex integral $\\oint_C \\frac{e^{iaz} - e^{ibz}}{z^2}\\,dz$ around an indented semicircle in the upper half-plane (large radius $R \\to \\infty$, small indentation $\\varepsilon \\to 0$ at $z = 0$).\n\nNear $z = 0$, expand the numerator:\n$$\\frac{e^{iaz} - e^{ibz}}{z^2} = \\frac{[1 + iaz + O(z^2)] - [1 + ibz + O(z^2)]}{z^2} = \\frac{i(a - b)}{z} + \\text{analytic}$$\n- No poles inside the closed contour → total integral $= 0$.\n- Arc at $R \\to \\infty$ vanishes by Jordan's lemma ($a, b > 0$).\n- Small upper semicircle (traversed clockwise) contributes $-\\pi i \\cdot \\operatorname{Res}(0) = -\\pi i \\cdot i(a - b) = \\pi(a - b)$.\n\nTherefore the Cauchy principal value along $(-\\infty, \\infty)$ is:\n$$\\int_{-\\infty}^{\\infty} \\frac{\\cos ax - \\cos bx}{x^2}\\,dx = -\\pi(a - b) = \\pi(b - a)$$\nSince the integrand is an **even function**:\n$$I = \\int_0^{\\infty} \\frac{\\cos ax - \\cos bx}{x^2}\\,dx = \\frac{\\pi}{2}(b - a)$$",
+    "citation": {
+      "label": "Wikipedia — Contour integration",
+      "url": "https://en.wikipedia.org/wiki/Contour_integration"
+    }
+  },
+  "sem1_math2_2025_21_q7_s2": {
+    "text": "Discuss the rate of convergence of Bisection method.",
+    "body": "**Rate of Convergence of the Bisection Method:**\nAt each iteration, the Bisection Method halves the bracketing interval $[a_n, b_n]$ containing a root $r$:\n$$|e_n| = |x_n - r| \\le \\frac{b_0 - a_0}{2^n}$$\n- The error bound shrinks by a **constant factor of $\\frac{1}{2}$** per step: $|e_{n+1}| \\approx \\frac{1}{2}|e_n|$.\n- Therefore Bisection has **linear convergence (order $p = 1$, asymptotic error constant $\\frac{1}{2}$)**.\n- To achieve accuracy $\\varepsilon$, it requires $n \\ge \\log_2\\!\\left(\\frac{b_0 - a_0}{\\varepsilon}\\right)$ iterations (roughly 3.3 iterations per extra decimal digit).\n- **Trade-off:** Slow compared to Newton–Raphson (quadratic), but **guaranteed to converge** for any continuous function with a sign change.",
+    "citation": {
+      "label": "Wikipedia — Analytic function",
+      "url": "https://en.wikipedia.org/wiki/Analytic_function"
+    }
+  },
+  "sem1_math2_2025_21_q8_s1": {
+    "text": "A third degree polynomial passes through the points (0,1), (1, 1), (2, 1) and (3, -2). Find the polynomial.",
+    "body": "Points: $(0, 1), (1, 1), (2, 1), (3, -2)$. Since $x$ is equally spaced with $h = 1$, build the **forward difference table**:\n\n| $x$ | $y$ | $\\Delta y$ | $\\Delta^2 y$ | $\\Delta^3 y$ |\n|---:|---:|---:|---:|---:|\n| 0 | 1 | 0 | 0 | $-3$ |\n| 1 | 1 | 0 | $-3$ | |\n| 2 | 1 | $-3$ | | |\n| 3 | $-2$ | | | |\n\nBy **Newton's Forward Interpolation Formula** ($u = x$):\n$$p(x) = y_0 + x\\Delta y_0 + \\frac{x(x-1)}{2!}\\Delta^2 y_0 + \\frac{x(x-1)(x-2)}{3!}\\Delta^3 y_0$$\n$$p(x) = 1 + 0 + 0 + \\frac{x(x-1)(x-2)}{6}(-3) = 1 - \\frac{1}{2}x(x-1)(x-2)$$\nExpanding:\n$$p(x) = -\\frac{1}{2}x^3 + \\frac{3}{2}x^2 - x + 1$$",
+    "citation": {
+      "label": "Wikipedia — Analytic function",
+      "url": "https://en.wikipedia.org/wiki/Analytic_function"
+    }
+  },
+  "sem1_math2_2025_21_q8_s2": {
+    "text": "Evaluate \\( \\int_{4}^{5/2} \\log x \\, dx \\) by Simpson's 1/3 rule and Simpson's 3/8 rule, by dividing the range into 6 parts.",
+    "body": "**Note on Upper Limit:** The digitized paper prints $\\int_4^{5/2} \\ln x\\,dx$ ($5/2 = 2.5 < 4$, giving a negative integral; the standard textbook version has upper limit $5.2$). Both are evaluated clearly below with $n = 6$ subintervals:\n\n**1. Exact Literal Printed Limit $\\int_4^{2.5} \\ln x\\,dx$ ($h = \\frac{2.5 - 4}{6} = -0.25$):**\nValues of $y_i = \\ln x_i$ at $x = 4.00, 3.75, 3.50, 3.25, 3.00, 2.75, 2.50$:\n- $y_0 = 1.386294$, $y_1 = 1.321756$, $y_2 = 1.252763$, $y_3 = 1.178655$\n- $y_4 = 1.098612$, $y_5 = 1.011601$, $y_6 = 0.916291$\n- **Simpson's 1/3 rule:** $\\frac{h}{3}[(y_0+y_6) + 4(y_1+y_3+y_5) + 2(y_2+y_4)] = \\mathbf{-1.754449}$\n- **Simpson's 3/8 rule:** $\\frac{3h}{8}[(y_0+y_6) + 3(y_1+y_2+y_4+y_5) + 2y_3] = \\mathbf{-1.754446}$\n- *(Exact value: $-1.754451$.)*\n\n**2. If the printed limit was intended as $\\int_4^{5.2} \\ln x\\,dx$ ($h = 0.2$):**\n- **Simpson's 1/3 rule:** $\\mathbf{1.827847}$\n- **Simpson's 3/8 rule:** $\\mathbf{1.827847}$",
+    "citation": {
+      "label": "Wikipedia — Analytic function",
+      "url": "https://en.wikipedia.org/wiki/Analytic_function"
+    }
+  },
+  "sem1_math2_2025_21_q9_s1": {
+    "text": "Using Euler's modified method, find numerical solution of the differential equation \\( \\frac{dy}{dx} = x + |\\sqrt{y}| \\) with \\( y(0)=1 \\) for \\( 0 \\le x \\le 0.6 \\), in steps of 0.2.",
+    "body": "Given $\\frac{dy}{dx} = f(x,y) = x + \\sqrt{y}$, $y(0) = 1$, step size $h = 0.2$ on $0 \\le x \\le 0.6$.\n\n**Modified Euler (Heun) Formula:**\n- Predictor: $y_{n+1}^{(0)} = y_n + h f(x_n, y_n)$\n- Corrector: $y_{n+1}^{(k+1)} = y_n + \\frac{h}{2}\\left[f(x_n, y_n) + f\\!\\left(x_{n+1}, y_{n+1}^{(k)}\\right)\\right]$\n\n**Step 1 ($x_0 = 0 \\to x_1 = 0.2$):**\n- $f(0, 1) = 1.000000$, predictor $y_1^{(0)} = 1.200000$.\n- Iterated corrector converges to **$y(0.2) \\approx 1.230948$**.\n\n**Step 2 ($x_1 = 0.2 \\to x_2 = 0.4$):**\n- $f(0.2, 1.230948) = 1.309481$.\n- Iterated corrector converges to **$y(0.4) \\approx 1.525403$**.\n\n**Step 3 ($x_2 = 0.4 \\to x_3 = 0.6$):**\n- $f(0.4, 1.525403) = 1.635072$.\n- Iterated corrector converges to **$y(0.6) \\approx 1.886252$**.\n\n**Final Values:** $y(0.2) \\approx 1.2309$, $y(0.4) \\approx 1.5254$, $y(0.6) \\approx 1.8863$.",
+    "citation": {
+      "label": "Wikipedia — Method of undetermined coefficients",
+      "url": "https://en.wikipedia.org/wiki/Method_of_undetermined_coefficients"
+    }
   }
 }
