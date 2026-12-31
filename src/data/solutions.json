@@ -72864,5 +72864,1493 @@
       "label": "Wikipedia · Welding",
       "url": "https://en.wikipedia.org/wiki/Welding"
     }
+  },
+  "sem1_che_2025_9_q2_s2": {
+    "text": "(i) Explain VSEPR theory, Predict the structures of \\( NH_3 \\), \\( H_2O \\), and \\( SF_6 \\).<br/> (ii) Discuss Bent's rule and its significance in predicting molecular shapes.",
+    "body": "**(i) VSEPR Theory:** Valence shell electron pairs (bonding + lone pairs) around a central atom arrange themselves as far apart as possible to minimize electrostatic repulsion. Repulsion order: $\\text{LP–LP} > \\text{LP–BP} > \\text{BP–BP}$.\n- **$\\text{NH}_3$:** 3 bond pairs + 1 lone pair (steric number 4, $sp^3$) → **trigonal pyramidal** geometry, bond angle compressed from $109.5^\\circ$ to $\\approx 107^\\circ$.\n- **$\\text{H}_2\\text{O}$:** 2 bond pairs + 2 lone pairs (steric number 4, $sp^3$) → **bent / V-shaped**, bond angle compressed to $\\approx 104.5^\\circ$.\n- **$\\text{SF}_6$:** 6 bond pairs + 0 lone pairs (steric number 6, $sp^3d^2$) → symmetrical **octahedral**, all angles $90^\\circ$.\n\n**(ii) Bent's Rule:** *\"Atomic $s$-character concentrates in orbitals directed toward **electropositive** substituents, while $p$-character concentrates in orbitals directed toward **electronegative** substituents.\"* Significance: Explains bond-angle contractions/expansions (e.g., $\\text{CH}_2\\text{F}_2$ has wider $\\angle\\text{H–C–H}$ and narrower $\\angle\\text{F–C–F}$), bond-length variations, and why electronegative atoms prefer **axial** positions in trigonal bipyramidal molecules like $\\text{PCl}_3\\text{F}_2$.",
+    "citation": {
+      "label": "Wikipedia · VSEPR theory",
+      "url": "https://en.wikipedia.org/wiki/VSEPR_theory"
+    }
+  },
+  "sem1_che_2025_9_q3_s1": {
+    "text": "(i) What are metal carbonyls? Explain in brief the synthesis, structure and geometry of \\( Ni(CO)_{4} \\).<br/> (ii) Define isomerism in coordination compounds. Enumerate the different types of isomerism in coordination compounds with suitable examples.",
+    "body": "**(i) Metal Carbonyls & $\\text{Ni(CO)}_4$:** Transition-metal complexes containing carbon monoxide ($\\text{CO}$) as ligands, stabilized by **synergistic bonding** ($sigma$ donation from CO to metal + $\\pi$-backdonation from filled metal $d$-orbitals to empty CO $\\pi^*$ orbitals).\n- *Synthesis (Mond process):* $\\text{Ni(s)} + 4\\,\\text{CO(g)} \\xrightarrow{50^\\circ\\text{C}} \\text{Ni(CO)}_4\\text{(g)}$ (decomposes above $180^\\circ\\text{C}$ to pure Ni).\n- *Structure & Geometry:* Ni is in oxidation state **0** ($3d^{10}$ after pairing $4s^2$ into $3d$), $sp^3$ hybridized → **tetrahedral**, **diamagnetic**.\n\n**(ii) Isomerism in Coordination Compounds:** Compounds sharing the same molecular formula but different connectivity or spatial arrangement:\n- *Structural:* **Ionization** ($[\\text{Co(NH}_3)_5\\text{Br}]\\text{SO}_4$ vs $[\\text{Co(NH}_3)_5\\text{SO}_4]\\text{Br}$), **Hydrate/Solvate**, **Linkage** ($-\\text{NO}_2$ vs $-\\text{ONO}$), **Coordination** ($[\\text{Co(NH}_3)_6][\\text{Cr(CN)}_6]$).\n- *Stereoisomerism:* **Geometrical** (*cis/trans* in $[\\text{Pt(NH}_3)_2\\text{Cl}_2]$, *fac/mer*) and **Optical** (non-superimposable mirror images like $[\\text{Co(en)}_3]^{3+}$).",
+    "citation": {
+      "label": "Wikipedia · Metal carbonyl",
+      "url": "https://en.wikipedia.org/wiki/Metal_carbonyl"
+    }
+  },
+  "sem1_che_2025_9_q5_s2": {
+    "text": "(i) State Beer's and Lambert's law and derive mathematical expression for Lambert-Beer's law.<br/> (ii) Explain the basic principle and applications of Nuclear Magnetic Resonance (NMR) spectroscopy.",
+    "body": "**(i) Beer–Lambert Law:**\n- *Lambert's law:* Fractional decrease in light intensity with path length $dx$ is constant: $-\\frac{dI}{dx} \\propto I$.\n- *Beer's law:* Absorption is also proportional to molar concentration $c$ of the absorbing species.\nCombining both: $-\\frac{dI}{I} = k\\,c\\,dx$. Integrating from $I_0$ ($x=0$) to $I$ ($x=l$):\n$$\\ln\\left(\\frac{I_0}{I}\\right) = kcl \\implies A = \\log_{10}\\left(\\frac{I_0}{I}\\right) = \\varepsilon\\,c\\,l$$\nwhere $A$ = absorbance, $\\varepsilon$ = molar absorptivity ($\\text{L mol}^{-1}\\text{cm}^{-1}$), $c$ = concentration ($\\text{mol L}^{-1}$), $l$ = path length (cm).\n\n**(ii) NMR Spectroscopy:** Nuclei with odd mass/atomic number (e.g., $^1\\text{H}, ^{13}\\text{C}$) possess nuclear spin. In a strong external magnetic field $B_0$, spin states split by $\\Delta E = \\gamma \\hbar B_0$; absorbing radio-frequency (RF) radiation flips spins (resonance). Chemical shielding shifts peak positions (**chemical shift $\\delta$** in ppm), splitting reveals neighbors (**spin–spin coupling**), and integration counts equivalent nuclei—making NMR essential for **molecular structure elucidation** and **MRI** imaging.",
+    "citation": {
+      "label": "Wikipedia · Beer–Lambert law",
+      "url": "https://en.wikipedia.org/wiki/Beer%E2%80%93Lambert_law"
+    }
+  },
+  "sem1_che_2025_9_q7_s1": {
+    "text": "Explain scale formation, caustic embrittlement, priming and foaming in boilers. What are the methods employed to remove these defects.",
+    "body": "**Major Boiler Troubles & Remedies:**\n1. **Scale Formation:** Hard, adherent mineral crusts ($\\text{CaSO}_4, \\text{Mg(OH)}_2, \\text{CaCO}_3$) insulator reducing heat transfer, wasting fuel, and causing overheating/bursting. *Remedy:* External softening (**lime-soda, zeolite, ion-exchange**) and internal conditioning (**Calgon, phosphate, carbonate, colloidal**).\n2. **Caustic Embrittlement:** Intergranular cracking of stressed boiler plates/rivets due to high-pH $\\text{NaOH}$ concentration in crevices (from excess $\\text{Na}_2\\text{CO}_3$). *Remedy:* Maintain neutral/low carbonate alkalinity using **sodium phosphate** conditioning, add **tannin/lignin**, or keep sulfate-to-alkalinity ratio high.\n3. **Priming & Foaming:** *Priming* = wet steam carrying water droplets due to high steam velocity/sudden boiling; *Foaming* = persistent surface bubbles from oil, grease, or dissolved solids. *Remedy:* Remove oil by coagulation/filtration, maintain proper water level, add **anti-foaming agents** (castor oil), and perform regular **blow-down**.",
+    "citation": {
+      "label": "Wikipedia · Boiler water",
+      "url": "https://en.wikipedia.org/wiki/Boiler_water"
+    }
+  },
+  "sem1_che_2025_9_q8_s1": {
+    "text": "Write short notes on:<br/> (i) Silicones<br/> (ii) Buna-S rubber<br/> (iii) Epoxy resin",
+    "body": "**(i) Silicones:** Inorganic-backbone polymers ($[-\\text{R}_2\\text{Si–O}-]_n$) synthesized by hydrolysis and condensation of chlorosilanes. Thermal stability, water repellency, electrical insulation, and flexibility across $-50^\\circ\\text{C}$ to $+250^\\circ\\text{C}$ make them ideal for sealants, lubricants, medical implants, and cable insulation.\n\n**(ii) Buna-S Rubber (SBR):** Copolymer of **1,3-butadiene (~75%)** and **styrene (~25%)** made via emulsion polymerization. High abrasion resistance, good aging/load-bearing properties; widely used in **automotive tyres**, conveyor belts, hoses, and footwear soles.\n\n**(iii) Epoxy Resin:** Thermosetting polymer formed by reacting **epichlorohydrin** with **bisphenol-A**, cured with amines/anhydrides. Exhibits exceptional **adhesion, chemical/corrosion resistance, electrical insulation, and low shrinkage**—used in structural adhesives, PCB laminates, composites, and protective coatings.",
+    "citation": {
+      "label": "Wikipedia · Silicone",
+      "url": "https://en.wikipedia.org/wiki/Silicone"
+    }
+  },
+  "sem1_che_2025_9_q9_s2": {
+    "text": "(i) Give the mechanism and industrial applications of Diels-Alder cyclization reaction.<br/> (ii) What are drug molecules? Explain in brief synthesis of aspirin including the reaction conditions, and uses.",
+    "body": "**(i) Diels–Alder Reaction:** Concerted $[4+2]$ **pericyclic cycloaddition** between a **conjugated diene** (4 $\\pi$-electrons, $s$-cis conformation) and an electron-deficient **dienophile** (2 $\\pi$-electrons) forming a **six-membered cyclohexene ring** via a single cyclic transition state (*syn* stereospecificity, endo preference). *Industrial uses:* Synthesis of pharmaceuticals, fragrances, cyclopentadiene resins, norbornene polymers, and agrochemicals.\n\n**(ii) Drug Molecules & Aspirin Synthesis:** Drug molecules are bioactive compounds that interact with biological targets (enzymes/receptors) to diagnose, prevent, or treat disease. **Aspirin (acetylsalicylic acid)** is synthesized by **acetylation of salicylic acid** with **acetic anhydride** using catalytic conc. $\\text{H}_2\\text{SO}_4$ (or $\\text{H}_3\\text{PO}_4$) at ~50–60 °C:\n$$\\text{Salicylic Acid} + (\\text{CH}_3\\text{CO})_2\\text{O} \\xrightarrow{\\text{H}_2\\text{SO}_4} \\text{Aspirin} + \\text{CH}_3\\text{COOH}$$\n*Uses:* Analgesic (pain relief), antipyretic (fever reduction), anti-inflammatory, and low-dose antiplatelet therapy.",
+    "citation": {
+      "label": "Wikipedia · Diels–Alder reaction",
+      "url": "https://en.wikipedia.org/wiki/Diels%E2%80%93Alder_reaction"
+    }
+  },
+  "sem1_che_2025_16_q2_s2": {
+    "text": "(i) Explain the dual nature of matter and radiation. Describe de Broglie's hypothesis and briefly discuss its experimental verification.<br/> (ii) Explain the principles of combination of atomic orbitals to form molecular orbitals.",
+    "body": "**(i) Wave–Particle Duality & de Broglie Hypothesis:** Light shows both wave (interference/diffraction) and particle (photoelectric effect) behavior. Louis de Broglie (1924) proposed matter also has wave nature with wavelength $\\lambda = \\dfrac{h}{p} = \\dfrac{h}{mv}$. *Experimental verification:* **Davisson–Germer (1927)** observed diffraction of an electron beam from a Ni crystal lattice, quantitatively matching $\\lambda = h/p$.\n\n**(ii) LCAO Rules for Forming Molecular Orbitals:** Combining atomic orbitals must have: (1) **comparable energies**, (2) **same symmetry** about the internuclear axis, and (3) **significant spatial overlap**. $N$ atomic orbitals combine to yield $N$ molecular orbitals (equal numbers of lower-energy **bonding** and higher-energy **antibonding** MOs).",
+    "citation": {
+      "label": "Wikipedia · Matter wave",
+      "url": "https://en.wikipedia.org/wiki/Matter_wave"
+    }
+  },
+  "sem1_che_2025_16_q3_s1": {
+    "text": "Draw the molecular orbital energy level diagrams for (i) \\( N_2 \\) and (ii) \\( O_{2} \\) molecules. Write their molecular orbital electronic configurations, calculate their bond orders, and explain their magnetic properties.",
+    "body": "**(i) $\\text{N}_2$ (14 electrons, $s$–$p$ mixing active):**\n- MO config: $(\\sigma_{1s})^2(\\sigma^*_{1s})^2(\\sigma_{2s})^2(\\sigma^*_{2s})^2(\\pi_{2p_x})^2(\\pi_{2p_y})^2(\\sigma_{2p_z})^2$\n- **Bond order:** $\\dfrac{1}{2}(N_b - N_a) = \\dfrac{1}{2}(10 - 4) = \\mathbf{3}$ (triple bond, very strong)\n- **Magnetic property:** **Diamagnetic** (no unpaired electrons).\n\n**(ii) $\\text{O}_2$ (16 electrons, no $s$–$p$ mixing):**\n- MO config: $(\\sigma_{1s})^2(\\sigma^*_{1s})^2(\\sigma_{2s})^2(\\sigma^*_{2s})^2(\\sigma_{2p_z})^2(\\pi_{2p_x})^2(\\pi_{2p_y})^2(\\pi^*_{2p_x})^1(\\pi^*_{2p_y})^1$\n- **Bond order:** $\\dfrac{1}{2}(10 - 6) = \\mathbf{2}$ (double bond)\n- **Magnetic property:** **Paramagnetic** (2 unpaired electrons in degenerate $\\pi^*$ orbitals).",
+    "citation": {
+      "label": "Wikipedia · Molecular orbital theory",
+      "url": "https://en.wikipedia.org/wiki/Molecular_orbital_theory"
+    }
+  },
+  "sem1_che_2025_16_q3_s2": {
+    "text": "(i) What are the salient features of crystal field theory? Also explain the crystal field splitting in octahedral complexes with energy level diagram.<br/> (ii) Differentiate between the coordination number and oxidation number of a metal ion. Further, calculate the coordination number and oxidation number of Fe in \\( K_{4}[Fe(CN)_{6}] \\) and Ni in \\( Ni(CO)_4 \\).",
+    "body": "**(i) Crystal Field Theory (Octahedral Splitting):** Treats ligands as negative point charges interacting electrostatically with central metal $d$-orbitals. In an **octahedral field**, ligands lie along $\\pm x, \\pm y, \\pm z$, repelling the **$e_g$ orbitals ($d_{x^2-y^2}, d_{z^2}$)** strongly (+0.6$\\Delta_o$) and stabilizing the **$t_{2g}$ orbitals ($d_{xy}, d_{yz}, d_{zx}$)** (−0.4$\\Delta_o$). Total gap is **$\\Delta_o$ ($10Dq$)**.\n\n**(ii) Coordination Number vs. Oxidation Number:**\n- *Coordination number (CN):* Number of ligand donor atoms directly bonded to the central metal.\n- *Oxidation number (ON):* Hypothetical charge remaining on the metal if all ligands are removed with their shared electron pairs.\n- **$\\text{K}_4[\\text{Fe(CN)}_6]$:** CN of Fe = **6**; ON: $4(+1) + x + 6(-1) = 0 \\implies x = \\mathbf{+2}$.\n- **$\\text{Ni(CO)}_4$:** CN of Ni = **4**; ON: $x + 4(0) = 0 \\implies x = \\mathbf{0}$.",
+    "citation": {
+      "label": "Wikipedia · Crystal field theory",
+      "url": "https://en.wikipedia.org/wiki/Crystal_field_theory"
+    }
+  },
+  "sem1_che_2025_16_q4_s1": {
+    "text": "(i) State the principle of vibrational spectroscopy and derive the selection rule for vibrational transitions in diatomic molecules.<br/> (ii) Explain the mechanism of fluorescence and give its important applications.",
+    "body": "**(i) Vibrational (IR) Spectroscopy:** Molecules absorb infrared photons matching natural bond-vibrational frequencies ($\\tilde{\\nu} = \\frac{1}{2\\pi c}\\sqrt{\\frac{k}{\\mu}}$). **Selection rules:** (1) Gross rule: **vibration must cause a change in electric dipole moment** ($d\\mu/dq \\neq 0$; homonuclear diatomics like $\\text{N}_2, \\text{O}_2$ are IR-inactive); (2) Quantum harmonic oscillator rule: **$\\Delta v = \\pm 1$** (weak overtones $\\Delta v = \\pm 2, \\pm 3$ arise from anharmonicity).\n\n**(ii) Fluorescence:** Rapid emission of a longer-wavelength photon when an electronically excited molecule relaxes from the lowest **singlet excited state ($S_1$)** back to the **ground state ($S_0$)** (spin-allowed, lifetime $\\sim 10^{-9}\\text{–}10^{-7}\\text{ s}$, Stokes-shifted). *Applications:* Fluorescence microscopy, DNA sequencing, LED phosphors, environmental sensing, and medical diagnostics.",
+    "citation": {
+      "label": "Wikipedia · Infrared spectroscopy",
+      "url": "https://en.wikipedia.org/wiki/Infrared_spectroscopy"
+    }
+  },
+  "sem1_che_2025_16_q4_s2": {
+    "text": "Write informative notes on any two of the following:",
+    "body": "*Note: The printed paper reads \"Write informative notes on any two of the following:\" with the bulleted list of topics **missing** from the digitized text. No topics are invented here.*\n\nCommonly examined **BEU Chemistry Unit II / Spectroscopy** short-note topics to review alongside the original paper sheet include: **Beer–Lambert Law**, **UV–Visible electronic transitions**, **Fluorescence vs. Phosphorescence (Jablonski diagram)**, **NMR chemical shift**, and **MRI principles**.",
+    "citation": {
+      "label": "Wikipedia · Fluorescence",
+      "url": "https://en.wikipedia.org/wiki/Fluorescence"
+    }
+  },
+  "sem1_che_2025_16_q5_s1": {
+    "text": "(i) Derive the Van der Waals' equation of state for n moles of gas. Explain the significance of Van der Waals' constants.<br/> (ii) Describe the deviations of real gases from ideal behaviour and discuss their causes.",
+    "body": "**(i) Van der Waals Equation Derivation:**\n1. *Volume correction:* Gas molecules occupy finite volume $nb$, so free volume available is $(V - nb)$.\n2. *Pressure correction:* Intermolecular attractions reduce wall impact pressure by $\\frac{an^2}{V^2}$, so ideal pressure is $\\left(P + \\frac{an^2}{V^2}\\right)$.\nSubstituting into $P_{\\text{id}}V_{\\text{id}} = nRT$:\n$$\\left(P + \\frac{an^2}{V^2}\\right)(V - nb) = nRT$$\n- **$a$** measures strength of **intermolecular attractive forces**; **$b$** measures **excluded molecular volume** (~4× actual volume of 1 mole of molecules).\n\n**(ii) Deviations of Real Gases:** Real gases deviate most at **high pressure** (molecular volume $nb$ becomes significant) and **low temperature** (intermolecular attractions $an^2/V^2$ dominate), approaching ideal behavior ($Z = PV/nRT \\to 1$) at low $P$ and high $T$.",
+    "citation": {
+      "label": "Wikipedia · Van der Waals equation",
+      "url": "https://en.wikipedia.org/wiki/Van_der_Waals_equation"
+    }
+  },
+  "sem1_che_2025_16_q5_s2": {
+    "text": "(i) Explain ionic, dipolar, and van der Waals interactions with suitable examples.<br/> (ii) Differentiate among ionization energy, electron affinity, and electronegativity, highlighting their definitions and periodic trends.",
+    "body": "**(i) Intermolecular / Bonding Interactions:**\n- **Ionic:** Electrostatic attraction between oppositely charged ions (e.g., $\\text{NaCl}$, $\\text{MgO}$).\n- **Dipolar (Dipole–Dipole):** Attraction between permanent polar molecules (e.g., $\\text{HCl}$, $\\text{H}_2\\text{O}$ H-bonding).\n- **Van der Waals (London Dispersion / Induced Dipole):** Weak, universal temporary-dipole attractions present in all atoms/non-polar molecules (e.g., $\\text{Ar}, \\text{CH}_4, \\text{I}_2$).\n\n**(ii) Periodic Trends (across a period → / down a group ↓):**\n| Property | Definition | Across Period | Down Group |\n|---|---|---|---|\n| **Ionization Energy** | Energy to remove outermost $e^-$ from gaseous atom | **Increases** | Decreases |\n| **Electron Affinity** | Energy change when gaseous atom gains an $e^-$ | Generally **more negative** | Less negative |\n| **Electronegativity** | Ability of bonded atom to attract shared electrons | **Increases** | Decreases |",
+    "citation": {
+      "label": "Wikipedia · Van der Waals force",
+      "url": "https://en.wikipedia.org/wiki/Van_der_Waals_force"
+    }
+  },
+  "sem1_che_2025_16_q6_s1": {
+    "text": "(i) What is electronic configuration? Also give the electronic configuration of Cu, \\( Al^{3+} \\) and \\( Cl^- \\).<br/> (ii) Explain the variation of s, p, d, and f orbital energies across the periodic table.",
+    "body": "**(i) Electronic Configuration:** Distribution of electrons in atomic orbitals following **Aufbau**, **Pauli exclusion**, and **Hund's** rules:\n- **Cu ($Z = 29$):** $[\\text{Ar}]\\,3d^{10}\\,4s^1$ *(exception for extra stability of filled $3d^{10}$ subshell)*.\n- **$\\text{Al}^{3+}$ ($13 - 3 = 10\\,e^-$):** $1s^2\\,2s^2\\,2p^6$ ($[\\text{Ne}]$).\n- **$\\text{Cl}^-$ ($17 + 1 = 18\\,e^-$):** $1s^2\\,2s^2\\,2p^6\\,3s^2\\,3p^6$ ($[\\text{Ar}]$).\n\n**(ii) Variation of $s, p, d, f$ Energies:** Across a period, increasing **effective nuclear charge ($Z_{\\text{eff}}$)** lowers all orbital energies. Within a shell, energy order follows $s < p < d < f$ due to **penetration & shielding** ($s$-electrons penetrate closest to the nucleus). As $Z$ increases (e.g., past Ca), $3d$ drops below $4s$ in energy.",
+    "citation": {
+      "label": "Wikipedia · Electron configuration",
+      "url": "https://en.wikipedia.org/wiki/Electron_configuration"
+    }
+  },
+  "sem1_che_2025_16_q6_s2": {
+    "text": "What do you understand by hybridization? Giving suitable examples explain \\( sp^{3} \\), \\( sp^{3}d \\) and \\( sp^3d^2 \\) hybridization.",
+    "body": "**Hybridization:** Mixing of nearly equal-energy atomic orbitals on the same atom to form an equal number of identical, directionally oriented **hybrid orbitals** minimizing repulsion and maximizing bond overlap.\n- **$sp^3$:** 1 $s$ + 3 $p$ → 4 orbitals, **tetrahedral**, $109.5^\\circ$ (e.g., $\\text{CH}_4$, $\\text{CCl}_4$).\n- **$sp^3d$:** 1 $s$ + 3 $p$ + 1 $d$ → 5 orbitals, **trigonal bipyramidal**, $90^\\circ$ & $120^\\circ$ (e.g., $\\text{PCl}_5$).\n- **$sp^3d^2$:** 1 $s$ + 3 $p$ + 2 $d$ → 6 orbitals, **octahedral**, $90^\\circ$ (e.g., $\\text{SF}_6$).",
+    "citation": {
+      "label": "Wikipedia · Orbital hybridisation",
+      "url": "https://en.wikipedia.org/wiki/Orbital_hybridisation"
+    }
+  },
+  "sem1_che_2025_16_q7_s1": {
+    "text": "(i) Predict at what temperature would the following reaction be spontaneous, given that \\( \\Delta H=9.080~kJ/mol \\) and \\( \\Delta S=0.0357~kJ/(K \\cdot mol) \\).<br/> \\( 4NH_{3} + 5O_{2} \\rightarrow 4NO + 6H_{2}O \\)<br/> (ii) What is the Ellingham diagram and discuss its importance in metallurgical processes.",
+    "body": "**(i) Spontaneity Temperature Calculation:**\nGiven $\\Delta H = 9.080\\text{ kJ/mol}$ and $\\Delta S = 0.0357\\text{ kJ/(K}\\cdot\\text{mol)}$. A reaction is spontaneous when $\\Delta G = \\Delta H - T\\Delta S < 0$:\n$$T > \\frac{\\Delta H}{\\Delta S} = \\frac{9.080}{0.0357} \\approx \\mathbf{254.34\\text{ K}} \\quad (-18.81^\\circ\\text{C})$$\nSo the reaction is spontaneous at any temperature **above $254.34\\text{ K}$**.\n\n**(ii) Ellingham Diagram:** Plot of standard Gibbs free energy of oxide/sulfide formation ($\\Delta G^\\circ$) vs. temperature ($T$) per mole of $\\text{O}_2$. *Importance in metallurgy:* Predicts **thermal reduction feasibility** (any metal lower on the graph can reduce the oxide of a metal above it), reveals phase-change slopes, and shows why **carbon (CO line sloping downward)** becomes an effective reducing agent at high temperatures.",
+    "citation": {
+      "label": "Wikipedia · Ellingham diagram",
+      "url": "https://en.wikipedia.org/wiki/Ellingham_diagram"
+    }
+  },
+  "sem1_che_2025_16_q7_s2": {
+    "text": "(i) Derive Nernst equation and write its applications.<br/> (ii) A sample of water on analysis has been found to contain the following in ppm: \\( Ca(HCO_{3})_{2}=4.86 \\); \\( Mg(HCO_{3})_{2}=5.84 \\); \\( CaSO_{4}=6.80 \\); \\( MgSO_{4}=8.40 \\). Calculate the temporary and permanent hardness of the water.",
+    "body": "**(i) Nernst Equation:** From $\\Delta G = \\Delta G^\\circ + RT\\ln Q$ and $\\Delta G = -nFE$:\n$$E = E^\\circ - \\frac{RT}{nF}\\ln Q \\xrightarrow{298\\text{ K}} E = E^\\circ - \\frac{0.0591}{n}\\log_{10} Q$$\n*Applications:* Calculating cell EMF under non-standard concentrations, determining pH, equilibrium constants $K$, and solubility products $K_{sp}$.\n\n**(ii) Water Hardness Calculation (in ppm $\\text{CaCO}_3$ eq.):**\n- **Temporary hardness:**\n  - $\\text{Ca(HCO}_3)_2$: $4.86 \\times \\frac{100}{162} = 3.00\\text{ ppm}$\n  - $\\text{Mg(HCO}_3)_2$: $5.84 \\times \\frac{100}{146} = 4.00\\text{ ppm}$\n  - **Total Temporary Hardness** = $3.00 + 4.00 = \\mathbf{7.00\\text{ ppm CaCO}_3\\text{ eq.}}$\n- **Permanent hardness:**\n  - $\\text{CaSO}_4$: $6.80 \\times \\frac{100}{136} = 5.00\\text{ ppm}$\n  - $\\text{MgSO}_4$: $8.40 \\times \\frac{100}{120} = 7.00\\text{ ppm}$\n  - **Total Permanent Hardness** = $5.00 + 7.00 = \\mathbf{12.00\\text{ ppm CaCO}_3\\text{ eq.}}$",
+    "citation": {
+      "label": "Wikipedia · Nernst equation",
+      "url": "https://en.wikipedia.org/wiki/Nernst_equation"
+    }
+  },
+  "sem1_che_2025_16_q8_s1": {
+    "text": "(i) What is principle of EDTA titration? How is the permanent hardness of water is determined using EDTA method?<br/> (ii) What are the ion-exchange resins? How will you purify water by using the resins? What are the advantages of this method over other methods.",
+    "body": "**(i) EDTA Titration:** Disodium EDTA forms stable 1:1 chelate complexes with $\\text{Ca}^{2+}$ and $\\text{Mg}^{2+}$ at **pH 10** ($\text{NH}_3/\\text{NH}_4\\text{Cl}$ buffer) using **Eriochrome Black-T (EBT)** indicator (wine-red metal–EBT complex → **sky-blue** free EBT at endpoint). Total hardness uses unboiled water; **permanent hardness** repeats titration after **boiling** (precipitating bicarbonates) and filtering.\n\n**(ii) Ion-Exchange Resins:** Cross-linked polymers carrying exchangeable $\\text{H}^+$ (**cation exchanger**, $\\text{R–H}^+$) or $\\text{OH}^-$ (**anion exchanger**, $\\text{R}'\\text{–OH}^-$). Passing hard water removes **both** cations ($\\text{Ca}^{2+}, \\text{Mg}^{2+}, \\text{Na}^+$) and anions ($\\text{Cl}^-, \\text{SO}_4^{2-}$), yielding pure **demineralized (deionized) water** ($\\text{H}^+ + \\text{OH}^- \\to \\text{H}_2\\text{O}$). *Advantages:* Very low residual hardness (~0–2 ppm), handles acidic/alkaline water, compact, and resins regenerate easily with acid/alkali.",
+    "citation": {
+      "label": "Wikipedia · Ion-exchange resin",
+      "url": "https://en.wikipedia.org/wiki/Ion-exchange_resin"
+    }
+  },
+  "sem1_che_2025_16_q8_s2": {
+    "text": "(i) What are the stereoisomers? How are they classified.<br/> (ii) Explain the term chirality. Discuss the optical isomerism of chiral organic compounds using the example of tartaric acid.",
+    "body": "**(i) Stereoisomers:** Molecules with the same molecular formula and bond connectivity but different **3D spatial arrangements**. Classified into **Conformational** (rotational) and **Configurational** (**Geometrical** *cis/trans, E/Z* and **Optical** *enantiomers, diastereomers*).\n\n**(ii) Chirality & Tartaric Acid:** A molecule is **chiral** if it is non-superimposable on its mirror image (lacks internal plane/center of symmetry). **Tartaric acid** ($\\text{HOOC–CH(OH)–CH(OH)–COOH}$) has **2 stereocenters**, yielding **3 stereoisomers** (not 4 because of symmetry):\n- **$(+)$-Tartaric acid** ($2R,3R$) and **$(-)$-Tartaric acid** ($2S,3S$): optically active **enantiomers**.\n- ***meso*-Tartaric acid** ($2R,3S$): has an internal **mirror plane**, so it is **achiral and optically inactive** (diastereomer of the active pair).",
+    "citation": {
+      "label": "Wikipedia · Stereoisomerism",
+      "url": "https://en.wikipedia.org/wiki/Stereoisomerism"
+    }
+  },
+  "sem1_che_2025_16_q9_s1": {
+    "text": "(i) Draw and describe the conformations of cyclohexane. Discuss the relative stability of conformers.<br/> (ii) What are the different types of reactive intermediates involved in organic reactions?",
+    "body": "**(i) Conformations of Cyclohexane:** To relieve Baeyer angle strain and Pitzer torsional strain, cyclohexane adopts puckered conformations. Relative stability order:\n$$\\mathbf{\\text{Chair}} > \\text{Twist-Boat} > \\text{Boat} > \\text{Half-Chair}$$\n*Chair* is strain-free (all angles $\\approx 109.5^\\circ$, perfectly staggered bonds); *Boat* suffers eclipsing and flagpole $\\text{H–H}$ repulsion; *Half-chair* is highest-energy transition state.\n\n**(ii) Reactive Intermediates:** Short-lived, high-energy species formed during multi-step organic reactions: **Carbocations** ($\\text{R}_3\\text{C}^+$, $sp^2$, trigonal planar), **Carbanions** ($\\text{R}_3\\text{C}^-$, $sp^3$, pyramidal), **Free Radicals** ($\\text{R}_3\\text{C}^\\bullet$, unpaired $e^-$), **Carbenes** ($:\\text{CR}_2$), and **Nitrenes/Benzynes**.",
+    "citation": {
+      "label": "Wikipedia · Cyclohexane conformation",
+      "url": "https://en.wikipedia.org/wiki/Cyclohexane_conformation"
+    }
+  },
+  "sem1_che_2025_16_q9_s2": {
+    "text": "(i) Discuss elimination and substitution reactions with examples.<br/> (ii) Give a brief note on the synthesis of aspirin.",
+    "body": "**(i) Substitution vs. Elimination:**\n- **Substitution ($S_N1/S_N2$):** One atom/group replaces another—e.g., $\\text{CH}_3\\text{Br} + \\text{OH}^- \\to \\text{CH}_3\\text{OH} + \\text{Br}^-$.\n- **Elimination ($E1/E2$):** Removal of two adjacent atoms/groups (e.g., $\\text{HX}$) to form a $\\pi$-bond—e.g., $\\text{CH}_3\\text{CH}_2\\text{Br} + \\text{alc. KOH} \\to \\text{CH}_2=\\text{CH}_2 + \\text{KBr} + \\text{H}_2\\text{O}$.\n\n**(ii) Synthesis of Aspirin:** Acetylating **salicylic acid** with **acetic anhydride** using catalytic conc. $\\text{H}_2\\text{SO}_4$ at 50–60 °C yields **acetylsalicylic acid (aspirin)** + acetic acid, purified by recrystallization.",
+    "citation": {
+      "label": "Wikipedia · Aspirin",
+      "url": "https://en.wikipedia.org/wiki/Aspirin"
+    }
+  },
+  "sem1_che_2024_23_q2_s1": {
+    "text": "Discuss the nature of metal-carbon bonding (synergistic effect) in metal carbonyls.",
+    "body": "In **metal carbonyls** ($\\text{M–CO}$), bonding is stabilized by a **synergistic effect** combining two simultaneous interactions:\n1. **$\\sigma$-donation:** Filled lone-pair orbital on carbon donates electron density into an empty metal $d/s/p$ hybrid orbital ($\\text{M} \\leftarrow \\text{CO}$).\n2. **$\\pi$-backdonation:** Filled metal $d$-orbitals donate electron density back into the empty **antibonding $\\pi^*$ orbitals** of CO ($\\text{M} \\to \\text{CO}$).\nEach interaction strengthens the other, reinforcing the **M–C bond** (shortening it) while weakening the **C–O bond** (lowering IR stretching frequency $\\nu_{\\text{CO}}$ below free CO's $2143\\text{ cm}^{-1}$).",
+    "citation": {
+      "label": "Wikipedia · Metal carbonyl",
+      "url": "https://en.wikipedia.org/wiki/Metal_carbonyl"
+    }
+  },
+  "sem1_che_2024_23_q2_s2": {
+    "text": "What is VSEPR theory? Give its important postulates &amp; predict the structure of \\( H_2O \\), \\( NH_3 \\) &amp; \\( CH_4 \\) using this theory.",
+    "body": "**VSEPR Theory Postulates:** Shape depends on total valence electron pairs (bonding + lone pairs) around the central atom arranged to minimize repulsion ($\\text{LP–LP} > \\text{LP–BP} > \\text{BP–BP}$); multiple bonds count as one effective region.\n- **$\\text{CH}_4$:** 4 BP, 0 LP → **tetrahedral** ($109.5^\\circ$).\n- **$\\text{NH}_3$:** 3 BP, 1 LP → **trigonal pyramidal** ($approx 107^\\circ$).\n- **$\\text{H}_2\\text{O}$:** 2 BP, 2 LP → **bent / V-shaped** ($approx 104.5^\\circ$).",
+    "citation": {
+      "label": "Wikipedia · VSEPR theory",
+      "url": "https://en.wikipedia.org/wiki/VSEPR_theory"
+    }
+  },
+  "sem1_che_2024_23_q3_s1": {
+    "text": "Write note on different types of electronic transition caused by absorption of energy in the UV region.",
+    "body": "**Electronic Transitions in UV–Visible Spectroscopy** (energy order: $\\sigma\\to\\sigma^* > n\\to\\sigma^* > \\pi\\to\\pi^* > n\\to\\pi^*$):\n1. **$\\sigma \\to \\sigma^*$:** Very high energy (vacuum UV, $< 200\\text{ nm}$); saturated alkanes.\n2. **$n \\to \\sigma^*$:** Non-bonding lone pair to $\\sigma^*$ (~150–250 nm); alcohols, amines, halides.\n3. **$\\pi \\to \\pi^*$:** Strong, intense absorption (~180–300+ nm, bathochromic shift with conjugation); alkenes, aromatics, carbonyls.\n4. **$n \\to \\pi^*$:** Low energy, weak (symmetry-forbidden) absorption (~270–350 nm); $\\text{C=O}, \\text{C=N}, \\text{–N=O}$ chromophores.",
+    "citation": {
+      "label": "Wikipedia · Beer–Lambert law",
+      "url": "https://en.wikipedia.org/wiki/Beer%E2%80%93Lambert_law"
+    }
+  },
+  "sem1_che_2024_23_q4_s1": {
+    "text": "Discuss in brief about Chemical or Dry corrosion.",
+    "body": "**Dry (Chemical) Corrosion** is the direct chemical attack of dry gases ($\\text{O}_2, \\text{Cl}_2, \\text{SO}_2, \\text{H}_2\\text{S}$) on a metal surface without liquid electrolyte—most commonly **oxidation corrosion**: $2\\text{M} + \\frac{n}{2}\\text{O}_2 \\to \\text{M}_2\\text{O}_n$. The oxide film's protectiveness is predicted by the **Pilling–Bedworth Ratio** ($\\text{PBR} = \\frac{V_{\\text{oxide}}}{V_{\\text{metal}}}$): porous/non-protective if $\\text{PBR} < 1$ (e.g., Na, Mg), protective if $1 \\le \\text{PBR} \\le 2$ (e.g., Al, Cr), cracking/flaking if $\\text{PBR} > 2$.",
+    "citation": {
+      "label": "Wikipedia · Corrosion",
+      "url": "https://en.wikipedia.org/wiki/Corrosion"
+    }
+  },
+  "sem1_che_2024_23_q4_s2": {
+    "text": "What is proximate and ultimate analysis of water. Explain how proximate analysis of a coal sample is done?",
+    "body": "*(Note: \"proximate and ultimate analysis of **water**\" is a typo for **coal/solid fuel**.)*\n- **Proximate analysis** determines empirical heating quality: **Moisture**, **Volatile Matter**, **Ash**, and **Fixed Carbon** ($100 - \\%\\text{M} - \\%\\text{VM} - \\%\\text{Ash}$).\n- **Ultimate analysis** determines elemental percentages: **C, H, N, S, O**, and ash.\n\n**Proximate Analysis Procedure for Coal:**\n1. *Moisture:* Heat 1 g air-dried coal at $105\\text{–}110^\\circ\\text{C}$ for 1 hour; measure weight loss.\n2. *Volatile Matter:* Heat moisture-free sample in covered crucible at $925 \\pm 20^\\circ\\text{C}$ for 7 minutes; measure loss.\n3. *Ash:* Burn remaining sample in open crucible at $700\\text{–}750^\\circ\\text{C}$ to constant weight.\n4. *Fixed Carbon:* Subtract total (%M + %VM + %Ash) from 100%.",
+    "citation": {
+      "label": "Wikipedia · Coal analysis",
+      "url": "https://en.wikipedia.org/wiki/Coal_analysis"
+    }
+  },
+  "sem1_che_2024_23_q5_s1": {
+    "text": "Discuss in brief about the Internal treatment methods for prevention of scale formation in boiler.",
+    "body": "**Internal Treatment Methods for Boiler Scale Prevention** (chemicals added directly to boiler water):\n1. **Colloidal Conditioning:** Tannin/agar/kerosene coats growing scale nuclei into soft non-adherent sludge removed by blow-down.\n2. **Phosphate Conditioning:** Adding $\\text{Na}_3\\text{PO}_4$ precipitates $\\text{Ca}^{2+}$ as soft, easily removable **calcium phosphate** sludge.\n3. **Carbonate Conditioning:** $\\text{Na}_2\\text{CO}_3$ converts hard $\\text{CaSO}_4$ into softer $\\text{CaCO}_3$ (low-pressure boilers only, to avoid caustic embrittlement).\n4. **Calgon Conditioning:** Sodium hexametaphosphate ($\\text{Na}_2[\\text{Na}_4(\\text{PO}_3)_6]$) sequesters $\\text{Ca}^{2+}$ into soluble stable complexes.",
+    "citation": {
+      "label": "Wikipedia · Boiler water",
+      "url": "https://en.wikipedia.org/wiki/Boiler_water"
+    }
+  },
+  "sem1_che_2024_23_q6_s1": {
+    "text": "Calculate the amount of lime (92% pure) and soda (98% pure) required for treatment of 30000 litre of water whose analysis is as follows: \\( Mg(HCO_3)_2 = 36.5 \\) ppm, \\( Ca(HCO_3)_2 = 40.5 \\) ppm, \\( MgSO_4 = 30.0 \\) ppm, \\( CaCl_2 = 27.75 \\) ppm, \\( CaSO_4 = 34.0 \\) &amp; \\( NaCl = 10.0 \\) ppm.",
+    "body": "**Convert all hardness salts to ppm $\\text{CaCO}_3$ equivalent** (volume $V = 30{,}000\\text{ L}$; $\\text{NaCl}$ causes no hardness):\n- $\\text{Mg(HCO}_3)_2$: $36.5 \\times \\frac{100}{146} = 25\\text{ ppm}$ *(needs 2× lime)*\n- $\\text{Ca(HCO}_3)_2$: $40.5 \\times \\frac{100}{162} = 25\\text{ ppm}$ *(needs 1× lime)*\n- $\\text{MgSO}_4$: $30.0 \\times \\frac{100}{120} = 25\\text{ ppm}$ *(needs 1× lime + 1× soda)*\n- $\\text{CaCl}_2$: $27.75 \\times \\frac{100}{111} = 25\\text{ ppm}$ *(needs 1× soda)*\n- $\\text{CaSO}_4$: $34.0 \\times \\frac{100}{136} = 25\\text{ ppm}$ *(needs 1× soda)*\n\n**Lime Required (92% pure):**\n$$\\text{Lime} = \\frac{74}{100}\\left[\\text{Ca(HCO}_3)_2 + 2\\,\\text{Mg(HCO}_3)_2 + \\text{MgSO}_4\\right] \\times \\frac{V}{10^6} \\times \\frac{100}{92}$$\n$$= 0.74(25 + 50 + 25) \\times \\frac{30{,}000}{10^6} \\times \\frac{100}{92} = \\frac{2.22}{0.92} \\approx \\mathbf{2.413\\text{ kg}}$$\n\n**Soda Required (98% pure):**\n$$\\text{Soda} = \\frac{106}{100}\\left[\\text{MgSO}_4 + \\text{CaCl}_2 + \\text{CaSO}_4\\right] \\times \\frac{V}{10^6} \\times \\frac{100}{98}$$\n$$= 1.06(25 + 25 + 25) \\times \\frac{30{,}000}{10^6} \\times \\frac{100}{98} = \\frac{2.385}{0.98} \\approx \\mathbf{2.434\\text{ kg}}$$",
+    "citation": {
+      "label": "Wikipedia · Water hardness",
+      "url": "https://en.wikipedia.org/wiki/Water_hardness"
+    }
+  },
+  "sem1_che_2024_23_q6_s2": {
+    "text": "Give properties &amp; uses of the polyethylene, polyvinyl Chloride &amp; Buna-S.",
+    "body": "- **Polyethylene (PE):** Lightweight, flexible, moisture/chemical-resistant, electrical insulator → bags, pipes, bottles, cable jackets.\n- **Polyvinyl Chloride (PVC):** Rigid/flexible, flame-retardant, weather-resistant, cheap → plumbing pipes, conduits, window frames, insulation.\n- **Buna-S (SBR):** Copolymer of 1,3-butadiene + styrene; high abrasion resistance, durable → car/truck tyres, conveyor belts, hoses, shoe soles.",
+    "citation": {
+      "label": "Wikipedia · Synthetic rubber",
+      "url": "https://en.wikipedia.org/wiki/Synthetic_rubber"
+    }
+  },
+  "sem1_che_2024_23_q7_s1": {
+    "text": "How are polymerization reactions classified on the basis of mechanism. Discuss the mechanism of free radical polymerization reaction.",
+    "body": "**Classification by Mechanism:** **Chain-growth (addition) polymerization** (free-radical, cationic, anionic) and **Step-growth (condensation) polymerization** (eliminating small molecules like $\\text{H}_2\\text{O}/\\text{HCl}$).\n\n**Free-Radical Polymerization Mechanism** (e.g., ethylene → polyethylene):\n1. **Initiation:** Peroxide initiator splits homolytically ($\\text{I–I} \\to 2\\text{I}^\\bullet$); radical adds to monomer ($\\text{I}^\\bullet + \\text{M} \\to \\text{IM}^\\bullet$).\n2. **Propagation:** Active radical rapidly adds monomers sequentially ($\\text{IM}_n^\\bullet + \\text{M} \\to \\text{IM}_{n+1}^\\bullet$).\n3. **Termination:** Two radicals combine (**coupling**) or transfer hydrogen (**disproportionation**), halting chain growth.",
+    "citation": {
+      "label": "Wikipedia · Radical polymerization",
+      "url": "https://en.wikipedia.org/wiki/Radical_polymerization"
+    }
+  },
+  "sem1_che_2024_23_q7_s2": {
+    "text": "Differentiate between Thermoplastic &amp; thermosetting resins. Write the synthesis &amp; application of phenol-formaldehyde resin.",
+    "body": "**Thermoplastic vs. Thermosetting:** Thermoplastics are linear/branched, soften reversibly on heating, and are recyclable (PE, PVC, Nylon); thermosets are cross-linked 3D networks that cure irreversibly and char on reheating (Bakelite, Epoxy).\n\n**Phenol–Formaldehyde Resin (Bakelite):** Condensation of **phenol + formaldehyde** with acid/base catalyst yields **Novolac** (linear) → **Resol** → cross-linked 3D **Bakelite** on heating. *Uses:* Electrical switches/sockets, cooker handles, adhesive laminates, brake pads.",
+    "citation": {
+      "label": "Wikipedia · Phenol formaldehyde resin",
+      "url": "https://en.wikipedia.org/wiki/Phenol_formaldehyde_resin"
+    }
+  },
+  "sem1_che_2024_23_q8_s1": {
+    "text": "Discuss the mechanism of Diels Elder ring Cyclization reaction.",
+    "body": "**Diels–Alder Reaction:** Concerted $[4+2]$ cycloaddition between a conjugated **$s$-cis diene** (4 $\\pi$-electrons) and a **dienophile** (2 $\\pi$-electrons) forming a **cyclohexene ring** in a single pericyclic step (no intermediate, *syn* addition, *endo* product kinetically favored). Accelerated by electron-donating groups on the diene and electron-withdrawing groups on the dienophile.",
+    "citation": {
+      "label": "Wikipedia · Diels–Alder reaction",
+      "url": "https://en.wikipedia.org/wiki/Diels%E2%80%93Alder_reaction"
+    }
+  },
+  "sem1_che_2024_23_q8_s2": {
+    "text": "Describe the mechanism of preparation of Aspirin.",
+    "body": "**Preparation of Aspirin:** Salicylic acid undergoes **O-acetylation** with **acetic anhydride** in the presence of catalytic conc. $\\text{H}_2\\text{SO}_4$ (protonating the carbonyl to enhance electrophilicity). The phenolic $-\\text{OH}$ attacks the activated carbonyl, followed by proton transfer and loss of acetic acid, yielding **acetylsalicylic acid (aspirin)** upon cooling and crystallization.",
+    "citation": {
+      "label": "Wikipedia · Aspirin",
+      "url": "https://en.wikipedia.org/wiki/Aspirin"
+    }
+  },
+  "sem1_che_2024_23_q9_s4": {
+    "text": "Silicons",
+    "body": "**Silicones:** Organosilicon polymers containing repeating $[-\\text{R}_2\\text{Si–O}-]_n$ chains synthesized by hydrolyzing alkyl/aryl chlorosilanes followed by condensation. Water-repellent, thermally stable, chemically inert, and good electrical insulators—used in sealants, lubricants, electronics, and medical implants.",
+    "citation": {
+      "label": "Wikipedia · Silicone",
+      "url": "https://en.wikipedia.org/wiki/Silicone"
+    }
+  },
+  "sem1_che_2024_34_q2_s2": {
+    "text": "Explain the photoelectric effect and de Broglie hypothesis.",
+    "body": "- **Photoelectric Effect:** Ejection of electrons from a metal surface when struck by light above a threshold frequency $\\nu_0$; explained by Einstein ($h\\nu = \\phi + \\frac{1}{2}mv_{\\max}^2$), proving light carries quantized packets (**photons**).\n- **de Broglie Hypothesis:** Matter particles also exhibit wave properties with wavelength $\\lambda = \\dfrac{h}{p} = \\dfrac{h}{mv}$ (confirmed by electron diffraction in Davisson–Germer experiment).",
+    "citation": {
+      "label": "Wikipedia · Matter wave",
+      "url": "https://en.wikipedia.org/wiki/Matter_wave"
+    }
+  },
+  "sem1_che_2024_34_q3_s1": {
+    "text": "Explain the formation of molecular orbitals using the linear combination of atomic orbitals (LCAO) approach. Differentiate between bonding and antibonding orbitals.",
+    "body": "In **LCAO (Linear Combination of Atomic Orbitals)**, molecular wavefunctions are built as $\\psi_{\\text{MO}} = c_A\\phi_A \\pm c_B\\phi_B$:\n- **Bonding MO ($\\psi_+ = \\phi_A + \\phi_B$):** Constructive overlap concentrates electron density **between nuclei**, **lowering energy** and stabilizing the bond.\n- **Antibonding MO ($\\psi_- = \\phi_A - \\phi_B$):** Destructive overlap creates a **node between nuclei**, **raising energy** and destabilizing the bond.",
+    "citation": {
+      "label": "Wikipedia · Molecular orbital theory",
+      "url": "https://en.wikipedia.org/wiki/Molecular_orbital_theory"
+    }
+  },
+  "sem1_che_2024_34_q3_s2": {
+    "text": "Discuss the crystal field splitting of d-orbital in Tetrahedral complexes.",
+    "body": "In a **tetrahedral complex** (4 ligands positioned between the coordinate axes), the **$t_2$ orbitals ($d_{xy}, d_{yz}, d_{zx}$)** point closer to the ligands and rise in energy ($+0.4\\Delta_t$), while the **$e$ orbitals ($d_{x^2-y^2}, d_{z^2}$)** point further away and drop ($-0.6\\Delta_t$). Because fewer ligands approach directly, tetrahedral splitting is smaller than octahedral: **$\\Delta_t \\approx \\frac{4}{9}\\Delta_o$** (almost always **high-spin**).",
+    "citation": {
+      "label": "Wikipedia · Crystal field theory",
+      "url": "https://en.wikipedia.org/wiki/Crystal_field_theory"
+    }
+  },
+  "sem1_che_2024_34_q4_s1": {
+    "text": "Explain the principles of vibrational and rotational spectroscopy. What are the selection rules for rotational transitions in diatomic molecules?",
+    "body": "- **Vibrational (IR) spectroscopy:** Probes bond stretching/bending ($Delta\\mu \\neq 0$, $Delta v = \\pm 1$).\n- **Rotational (Microwave) spectroscopy:** Probes molecular end-over-end rotation. **Selection rules for diatomic molecules:** (1) Molecule must possess a **permanent electric dipole moment** (e.g., $\\text{HCl}, \\text{CO}$ active; $\\text{H}_2, \\text{N}_2$ inactive); (2) Quantum number change **$\\Delta J = \\pm 1$**.",
+    "citation": {
+      "label": "Wikipedia · Infrared spectroscopy",
+      "url": "https://en.wikipedia.org/wiki/Infrared_spectroscopy"
+    }
+  },
+  "sem1_che_2024_34_q4_s2": {
+    "text": "Derive van der Waal's equation for real gases.",
+    "body": "Accounting for finite molecular volume ($V_{\\text{free}} = V - nb$) and intermolecular attractions ($P_{\\text{id}} = P + \\frac{an^2}{V^2}$) in the ideal gas law $P_{\\text{id}}V_{\\text{id}} = nRT$ gives the **Van der Waals equation**:\n$$\\left(P + \\frac{an^2}{V^2}\\right)(V - nb) = nRT$$",
+    "citation": {
+      "label": "Wikipedia · Van der Waals equation",
+      "url": "https://en.wikipedia.org/wiki/Van_der_Waals_equation"
+    }
+  },
+  "sem1_che_2024_34_q5_s1": {
+    "text": "Discuss the deviation of real gases from ideal behavior. Under what conditions is the deviation more significant?",
+    "body": "Real gases deviate from $PV = nRT$ because molecules have **finite volume** and experience **intermolecular attractions**. Deviation (measured by compressibility factor $Z = PV/nRT \\neq 1$) is **most significant at high pressure** (close packing) and **low temperature** (attractions dominate). At low pressure and high temperature, gases approach ideal behavior.",
+    "citation": {
+      "label": "Wikipedia · Van der Waals equation",
+      "url": "https://en.wikipedia.org/wiki/Van_der_Waals_equation"
+    }
+  },
+  "sem1_che_2024_34_q5_s2": {
+    "text": "Discuss the basic principle of Nuclear Magnetic Resonance (NMR) spectroscopy. How is it useful for structural elucidation of organic compounds?",
+    "body": "**NMR Spectroscopy Principle:** Magnetic nuclei ($^1\\text{H}, ^{13}\\text{C}$) split into spin states in a strong magnetic field $B_0$ and absorb RF radiation matching Larmor precession frequency. **Use in structural elucidation:** (1) **Chemical shift ($\\delta$)** identifies functional-group environments; (2) **Signal count** gives non-equivalent nuclei; (3) **Integration** yields proton ratios; (4) **Spin–spin splitting ($n+1$ rule)** reveals neighboring connectivity.",
+    "citation": {
+      "label": "Wikipedia · Nuclear magnetic resonance",
+      "url": "https://en.wikipedia.org/wiki/Nuclear_magnetic_resonance"
+    }
+  },
+  "sem1_che_2024_34_q6_s1": {
+    "text": "Explain the Nernst equation and its applications in calculating EMF of electrochemical cells.",
+    "body": "The **Nernst equation** calculates electrode/cell EMF at any non-standard concentration and temperature:\n$$E_{\\text{cell}} = E^\\circ_{\\text{cell}} - \\frac{RT}{nF}\\ln Q \\xrightarrow{298\\text{ K}} E^\\circ_{\\text{cell}} - \\frac{0.0591}{n}\\log_{10} Q$$\n*Applications:* Predicting spontaneity/direction of redox reactions, measuring **pH**, finding **equilibrium constants ($K$)**, and determining **solubility product ($K_{sp}$)** and corrosion potentials.",
+    "citation": {
+      "label": "Wikipedia · Nernst equation",
+      "url": "https://en.wikipedia.org/wiki/Nernst_equation"
+    }
+  },
+  "sem1_che_2024_34_q7_s1": {
+    "text": "Explain the HSAB (Hard and Soft Acids and Bases) principle with suitable examples.",
+    "body": "**HSAB (Hard and Soft Acids and Bases) Principle (Pearson):** *\"Hard acids prefer to bind to hard bases; soft acids prefer to bind to soft bases.\"*\n- **Hard** = small, high charge density, low polarizability (*acids:* $\\text{H}^+, \\text{Li}^+, \\text{Al}^{3+}, \\text{Fe}^{3+}$; *bases:* $\\text{F}^-, \\text{OH}^-, \\text{H}_2\\text{O}, \\text{NH}_3$).\n- **Soft** = large, low charge density, high polarizability (*acids:* $\\text{Ag}^+, \\text{Hg}^{2+}, \\text{Cu}^+, \\text{Pt}^{2+}$; *bases:* $\\text{I}^-, \\text{S}^{2-}, \\text{CN}^-, \\text{CO}$).\n*Examples:* $\\text{AgI}$ (soft–soft) is very stable/insoluble, while $\\text{AlF}_3$ (hard–hard) is strongly ionic and stable.",
+    "citation": {
+      "label": "Wikipedia · HSAB theory",
+      "url": "https://en.wikipedia.org/wiki/HSAB_theory"
+    }
+  },
+  "sem1_che_2024_34_q7_s2": {
+    "text": "Define ionization energy &amp; electron affinity, How do these vary in the periodic table as the atomic number increases.",
+    "body": "- **Ionization Energy (IE):** Energy required to remove an electron from an isolated gaseous atom. **Increases across a period** (higher $Z_{\\text{eff}}$, smaller radius) and **decreases down a group** (more shells, stronger shielding).\n- **Electron Affinity (EA):** Energy change when a gaseous atom accepts an electron. Generally becomes **more negative across a period** (halogens peak) and **less negative down a group**.",
+    "citation": {
+      "label": "Wikipedia · Electron configuration",
+      "url": "https://en.wikipedia.org/wiki/Electron_configuration"
+    }
+  },
+  "sem1_che_2024_34_q8_s1": {
+    "text": "Discuss the relationship between hybridization and molecular geometry. Provide examples of common geometries like tetrahedral, linear, and trigonal planar.",
+    "body": "Hybridization fixes the spatial orientation of bonding orbitals, directly determining molecular geometry:\n- **$sp$:** **Linear** ($180^\\circ$) — e.g., $\\text{BeCl}_2, \\text{CO}_2, \\text{C}_2\\text{H}_2$.\n- **$sp^2$:** **Trigonal planar** ($120^\\circ$) — e.g., $\\text{BF}_3, \\text{C}_2\\text{H}_4$.\n- **$sp^3$:** **Tetrahedral** ($109.5^\\circ$) — e.g., $\\text{CH}_4, \\text{CCl}_4$.",
+    "citation": {
+      "label": "Wikipedia · Orbital hybridisation",
+      "url": "https://en.wikipedia.org/wiki/Orbital_hybridisation"
+    }
+  },
+  "sem1_che_2024_34_q8_s2": {
+    "text": "Define stereoisomerism. Differentiate between structural isomers, enantiomers, and diastereomers with examples.",
+    "body": "**Stereoisomerism:** Isomers sharing identical molecular formulas and bond connectivity but differing in **3D spatial arrangement**.\n- **Structural isomers:** Differ in **atom connectivity** (e.g., *n*-butane vs. isobutane).\n- **Enantiomers:** Non-superimposable **mirror images** (e.g., $R$- and $S$-lactic acid).\n- **Diastereomers:** Stereoisomers that are **not mirror images** (e.g., *cis*- and *trans*-2-butene, or *meso*- vs. $(+)$-tartaric acid).",
+    "citation": {
+      "label": "Wikipedia · Stereoisomerism",
+      "url": "https://en.wikipedia.org/wiki/Stereoisomerism"
+    }
+  },
+  "sem1_che_2024_34_q9_s1": {
+    "text": "Describe the mechanism of epoxide ring opening reactions under acidic and basic conditions.",
+    "body": "**Epoxide Ring-Opening Mechanisms:**\n- **Basic / Nucleophilic conditions:** Direct **$S_N2$ attack** at the **less sterically hindered (less substituted) carbon** with **inversion** of configuration.\n- **Acidic conditions:** Oxygen is **protonated first**, building partial positive charge on the **more substituted carbon** (better stabilizing $\\delta^+$), so the nucleophile attacks predominantly at the **more substituted carbon** with inversion.",
+    "citation": {
+      "label": "Wikipedia · Epoxide",
+      "url": "https://en.wikipedia.org/wiki/Epoxide"
+    }
+  },
+  "sem1_che_2024_34_q9_s2": {
+    "text": "Outline the synthesis of aspirin from salicylic acid. Include the reagents, reaction mechanism, and significance of the reaction.",
+    "body": "**Aspirin Synthesis:** Salicylic acid + acetic anhydride $\\xrightarrow{\\text{conc. H}_2\\text{SO}_4, \\,50\\text{–}60^\\circ\\text{C}}$ Aspirin (acetylsalicylic acid) + acetic acid.\n**Mechanism:** Protonation activates acetic anhydride → nucleophilic attack by the phenolic $-\\text{OH}$ of salicylic acid → proton transfer → elimination of acetic acid.\n**Significance:** Industrial benchmark green/efficient acetylation converting irritating salicylic acid into a widely used **analgesic, antipyretic, anti-inflammatory, and cardioprotective** drug.",
+    "citation": {
+      "label": "Wikipedia · Aspirin",
+      "url": "https://en.wikipedia.org/wiki/Aspirin"
+    }
+  },
+  "sem1_che_2026_100215_q2_s1": {
+    "text": "Discuss the Photoelectric Effect and Heisenberg's Uncertainty Principle with suitable examples.",
+    "body": "- **Photoelectric Effect:** Ejection of electrons from a metal surface when illuminated above threshold frequency $\\nu_0$. Einstein's equation: $h\\nu = \\phi + \\frac{1}{2}mv_{\\max}^2$ (work function $\\phi = h\\nu_0$). *Example:* Solar photovoltaic cells and automatic street-light photo-sensors.\n- **Heisenberg's Uncertainty Principle:** Impossible to simultaneously determine exact position and momentum of a quantum particle: $\\Delta x \\cdot \\Delta p \\ge \\dfrac{\\hbar}{2}$. *Example:* Explains why electrons in atoms occupy probabilistic **orbitals** rather than crisp circular Bohr orbits.",
+    "citation": {
+      "label": "Wikipedia · Uncertainty principle",
+      "url": "https://en.wikipedia.org/wiki/Uncertainty_principle"
+    }
+  },
+  "sem1_che_2026_100215_q2_s2": {
+    "text": "Describe the formation of Molecular Orbitals using the Linear Combination of Atomic Orbitals. Draw and explain the molecular orbital diagram of O₂.",
+    "body": "**LCAO Formation of Molecular Orbitals:** Atomic orbitals of comparable energy, matching symmetry, and good overlap combine linearly ($\\psi_{\\pm} = c_A\\phi_A \\pm c_B\\phi_B$) to form lower-energy **bonding** (constructive) and higher-energy **antibonding** (destructive) MOs.\n\n**$\\text{O}_2$ (16 electrons):**\n- Config: $(\\sigma_{1s})^2(\\sigma^*_{1s})^2(\\sigma_{2s})^2(\\sigma^*_{2s})^2(\\sigma_{2p_z})^2(\\pi_{2p_x})^2(\\pi_{2p_y})^2(\\pi^*_{2p_x})^1(\\pi^*_{2p_y})^1$\n- **Bond order:** $\\frac{1}{2}(10 - 6) = \\mathbf{2}$ (double bond)\n- **Magnetism:** **Paramagnetic** (2 unpaired electrons in $\\pi^*$ orbitals).",
+    "citation": {
+      "label": "Wikipedia · Molecular orbital theory",
+      "url": "https://en.wikipedia.org/wiki/Molecular_orbital_theory"
+    }
+  },
+  "sem1_che_2026_100215_q3_s1": {
+    "text": "Explain the principles of rotational and vibrational spectroscopy and applications of these techniques in structural elucidation of organic molecule.",
+    "body": "- **Rotational (Microwave) Spectroscopy:** Transitions between quantized rotational levels ($\\Delta J = \\pm 1$, permanent dipole required) yield moment of inertia $I$, bond length $r$, and isotope masses.\n- **Vibrational (IR) Spectroscopy:** Transitions between vibrational levels ($\\Delta v = \\pm 1$, changing dipole moment $d\\mu/dq \\neq 0$) reveal characteristic **functional groups** ($-\\text{OH}, \\text{C=O}, \\text{C=C}, \\text{N–H}$) and exact molecular **fingerprint** for structural elucidation.",
+    "citation": {
+      "label": "Wikipedia · Infrared spectroscopy",
+      "url": "https://en.wikipedia.org/wiki/Infrared_spectroscopy"
+    }
+  },
+  "sem1_che_2026_100215_q3_s2": {
+    "text": "Describe the principle, instrumentation, and applications of UV-Visible spectroscopy in chemistry.",
+    "body": "**UV–Visible Spectroscopy:**\n- **Principle:** Absorbing UV (200–400 nm) or visible (400–800 nm) photons promotes valence electrons ($sigma\\to\\sigma^*, n\\to\\sigma^*, \\pi\\to\\pi^*, n\\to\\pi^*$). Governed by **Beer–Lambert Law**: $A = \\log_{10}(I_0/I) = \\varepsilon c l$.\n- **Instrumentation:** Light source ($\\text{D}_2$ / tungsten lamp) → Monochromator (prism/grating) → Sample & reference cuvettes (quartz) → Detector (photodiode/PMT) → Readout.\n- **Applications:** Quantitative concentration analysis, detecting conjugation/chromophores, enzyme kinetics, and water-pollutant monitoring.",
+    "citation": {
+      "label": "Wikipedia · Beer–Lambert law",
+      "url": "https://en.wikipedia.org/wiki/Beer%E2%80%93Lambert_law"
+    }
+  },
+  "sem1_che_2026_100215_q4_s1": {
+    "text": "Derive the Nernst equation and explain its significance in determining the EMF of electrochemical cells under non-standard conditions.",
+    "body": "From $\\Delta G = \\Delta G^\\circ + RT\\ln Q$ and $\\Delta G = -nFE$:\n$$E = E^\\circ - \\frac{RT}{nF}\\ln Q \\xrightarrow{298\\text{ K}} E = E^\\circ - \\frac{0.0591}{n}\\log_{10} Q$$\n**Significance:** Standard potentials ($E^\\circ$) apply only at 1 M / 1 atm / 298 K. The Nernst equation lets engineers compute **actual cell voltage** at arbitrary concentrations, pressures, and temperatures—vital for batteries, pH meters, equilibrium constants ($K$), and corrosion prediction.",
+    "citation": {
+      "label": "Wikipedia · Nernst equation",
+      "url": "https://en.wikipedia.org/wiki/Nernst_equation"
+    }
+  },
+  "sem1_che_2026_100215_q4_s2": {
+    "text": "Explain the mechanism of corrosion. Discuss different types of corrosion with suitable examples.",
+    "body": "**Corrosion** is the gradual deterioration of metals by chemical or electrochemical reaction with the environment.\n- **Electrochemical (Wet) Mechanism:** Anodic oxidation ($\\text{Fe} \\to \\text{Fe}^{2+} + 2e^-$) and cathodic reduction (acidic: $2\\text{H}^+ + 2e^- \\to \\text{H}_2$; neutral/alkaline: $\\text{O}_2 + 2\\text{H}_2\\text{O} + 4e^- \\to 4\\text{OH}^-$), yielding rust ($\\text{Fe}_2\\text{O}_3\\cdot x\\text{H}_2\\text{O}$).\n- **Types:** Uniform/dry oxidation, **galvanic** (dissimilar metals), **pitting** (localized $\\text{Cl}^-$ attack), **crevice**, **waterline**, and **stress-corrosion cracking**.",
+    "citation": {
+      "label": "Wikipedia · Corrosion",
+      "url": "https://en.wikipedia.org/wiki/Corrosion"
+    }
+  },
+  "sem1_che_2026_100215_q5_s1": {
+    "text": "What is hardness of water? Explain the types of hardness and describe the estimation of hardness by the EDTA method.",
+    "body": "**Hardness of Water:** Inability to lather freely with soap due to dissolved $\\text{Ca}^{2+}$ and $\\text{Mg}^{2+}$ salts (reported in ppm $\\text{CaCO}_3$ eq.).\n- **Temporary (Carbonate) Hardness:** $\\text{Ca(HCO}_3)_2, \\text{Mg(HCO}_3)_2$ — removed by boiling.\n- **Permanent (Non-carbonate) Hardness:** $\\text{CaSO}_4, \\text{MgSO}_4, \\text{CaCl}_2, \\text{MgCl}_2$ — requires chemical treatment.\n- **EDTA Method:** Complexometric titration at **pH 10** using **Eriochrome Black-T (EBT)** indicator (wine-red → sky-blue endpoint). Boil and filter to isolate permanent hardness; subtract from total to get temporary hardness.",
+    "citation": {
+      "label": "Wikipedia · Water hardness",
+      "url": "https://en.wikipedia.org/wiki/Water_hardness"
+    }
+  },
+  "sem1_che_2026_100215_q5_s2": {
+    "text": "Discuss in details the Lime-Soda process for the removal of hardness of water.",
+    "body": "**Lime–Soda Process** precipitates dissolved $\\text{Ca}^{2+}$ and $\\text{Mg}^{2+}$ ions as insoluble $\\text{CaCO}_3$ and $\\text{Mg(OH)}_2$ sludge using calculated **slaked lime ($\\text{Ca(OH)}_2$)** and **soda ash ($\\text{Na}_2\\text{CO}_3$)**.\n- *Cold process (room temp):* Residual hardness ~50–60 ppm (needs coagulant like alum).\n- *Hot process (80–100 °C):* Faster reaction, no coagulant needed, residual hardness ~15–30 ppm.\n$$\\text{Lime} = \\frac{74}{100}\\left[\\text{Ca(HCO}_3)_2 + 2\\text{Mg(HCO}_3)_2 + \\text{MgSO}_4 + \\text{MgCl}_2 + \\text{CO}_2\\right]$$\n$$\\text{Soda} = \\frac{106}{100}\\left[\\text{CaSO}_4 + \\text{CaCl}_2 + \\text{MgSO}_4 + \\text{MgCl}_2\\right]$$",
+    "citation": {
+      "label": "Wikipedia · Water hardness",
+      "url": "https://en.wikipedia.org/wiki/Water_hardness"
+    }
+  },
+  "sem1_che_2026_100215_q6_s1": {
+    "text": "Differentiate between thermoplastics and thermosetting plastics. Discuss the preparation, properties and applications of commercially important thermoplastics such as Polyethylene, Polyvinyl Chloride and Polystyrene.",
+    "body": "**Thermoplastics vs. Thermosets:** Thermoplastics are linear/branched, soften reversibly on heating, and are recyclable; thermosets are cross-linked 3D networks that cure irreversibly and char on reheating.\n- **Polyethylene (PE):** Addition polymerization of ethylene; flexible, moisture-proof → bags, bottles, pipes, cable jackets.\n- **Polyvinyl Chloride (PVC):** Polymerization of vinyl chloride; rigid, flame-retardant, weatherproof → plumbing pipes, conduits, insulation.\n- **Polystyrene (PS):** Polymerization of styrene; rigid, transparent, lightweight (foamed EPS) → packaging, disposable cups, appliance housings.",
+    "citation": {
+      "label": "Wikipedia · Polystyrene",
+      "url": "https://en.wikipedia.org/wiki/Polystyrene"
+    }
+  },
+  "sem1_che_2026_100215_q6_s2": {
+    "text": "Describe the preparation, properties and applications of Phenol-Formaldehyde resin (Bakelite).",
+    "body": "**Phenol–Formaldehyde Resin (Bakelite):** Prepared by step-growth condensation of **phenol** with **formaldehyde** under acid/base catalysis (forming linear **Novolac** → cross-linked **Bakelite** on curing with hexamethylenetetramine). *Properties:* Hard, rigid, excellent electrical insulator, heat- and chemical-resistant. *Applications:* Electrical switches/plugs, saucepan handles, adhesive laminates, brake linings.",
+    "citation": {
+      "label": "Wikipedia · Phenol formaldehyde resin",
+      "url": "https://en.wikipedia.org/wiki/Phenol_formaldehyde_resin"
+    }
+  },
+  "sem1_che_2026_100215_q7_s1": {
+    "text": "Explain the Diels–Alder cyclization reaction and epoxide ring-opening reaction and their applications in organic synthesis.",
+    "body": "- **Diels–Alder Reaction:** Concerted $[4+2]$ cycloaddition of a conjugated diene ($s$-cis) + dienophile → 6-membered cyclohexene ring (*syn* stereospecific, endo favored). *Uses:* Pharmaceuticals, fragrances, polymers, agrochemicals.\n- **Epoxide Ring Opening:** Strained 3-membered cyclic ether opens under **basic** ($S_N2$ at less substituted carbon) or **acidic** (protonated oxygen; attack at more substituted carbon) conditions. *Uses:* Diols, surfactants, epoxy adhesives, drug intermediates.",
+    "citation": {
+      "label": "Wikipedia · Diels–Alder reaction",
+      "url": "https://en.wikipedia.org/wiki/Diels%E2%80%93Alder_reaction"
+    }
+  },
+  "sem1_che_2026_100215_q7_s2": {
+    "text": "Discuss the synthesis of aspirin from salicylic acid. Explain the reaction mechanism and significance of aspirin as an important pharmaceutical drug.",
+    "body": "**Aspirin Synthesis:** Acetylation of **salicylic acid** with **acetic anhydride** using catalytic conc. $\\text{H}_2\\text{SO}_4$ at 50–60 °C yields **acetylsalicylic acid (aspirin)** + acetic acid. *Mechanism:* Acid activates carbonyl → nucleophilic attack by phenolic $-\\text{OH}$ → proton transfer → acetic acid loss. *Significance:* Essential analgesic, antipyretic, anti-inflammatory, and cardioprotective antiplatelet drug.",
+    "citation": {
+      "label": "Wikipedia · Aspirin",
+      "url": "https://en.wikipedia.org/wiki/Aspirin"
+    }
+  },
+  "sem1_che_2026_100215_q8_s1": {
+    "text": "Chemical Shift in NMR spectroscopy.",
+    "body": "**Chemical Shift ($\\delta$) in NMR:** Difference between a nucleus's resonance frequency and the reference standard **TMS (tetramethylsilane, $\\delta = 0$)**, normalized by spectrometer frequency:\n$$\\delta\\text{ (ppm)} = \\frac{\\nu_{\\text{sample}} - \\nu_{\\text{TMS}}}{\\nu_{\\text{spectrometer (MHz)}}}$$\nIndependent of magnetic field strength; electronegative neighbors **deshield** nuclei (higher $\\delta$, downfield).",
+    "citation": {
+      "label": "Wikipedia · Nuclear magnetic resonance",
+      "url": "https://en.wikipedia.org/wiki/Nuclear_magnetic_resonance"
+    }
+  },
+  "sem1_che_2026_100215_q8_s2": {
+    "text": "Working and advantages of fuel cells.",
+    "body": "**Fuel Cells** (e.g., $\\text{H}_2\\text{–O}_2$ PEMFC) convert chemical energy of continuously supplied fuel directly into DC electricity without combustion:\n- Anode: $2\\text{H}_2 \\to 4\\text{H}^+ + 4e^-$\n- Cathode: $\\text{O}_2 + 4\\text{H}^+ + 4e^- \\to 2\\text{H}_2\\text{O}$\n- **Advantages:** High efficiency (~50–60% vs. IC engines), **only water as exhaust**, quiet operation, continuous supply (no long recharging).",
+    "citation": {
+      "label": "Wikipedia · Fuel cell",
+      "url": "https://en.wikipedia.org/wiki/Fuel_cell"
+    }
+  },
+  "sem1_che_2026_100215_q9_s1": {
+    "text": "Bonding metal carbonyls",
+    "body": "**Bonding in Metal Carbonyls:** Stabilized by **synergistic bonding**: (1) $\\sigma$-donation from CO carbon lone pair into empty metal orbital, and (2) $\\pi$-backdonation from filled metal $d$-orbitals into empty CO $\\pi^*$ antibonding orbitals—strengthening M–C and slightly weakening C–O.",
+    "citation": {
+      "label": "Wikipedia · Metal carbonyl",
+      "url": "https://en.wikipedia.org/wiki/Metal_carbonyl"
+    }
+  },
+  "sem1_che_2026_100215_q9_s2": {
+    "text": "Boiler problems such as sludge formation, scale formation, priming and foaming",
+    "body": "**Boiler Problems:** *Sludge* = loose, slimy precipitate (removed by blow-down); *Scale* = hard insulating crust reducing heat transfer and causing overheating; *Priming* = wet steam carry-over from rapid boiling; *Foaming* = stable surface bubbles caused by oil/dissolved solids.",
+    "citation": {
+      "label": "Wikipedia · Boiler water",
+      "url": "https://en.wikipedia.org/wiki/Boiler_water"
+    }
+  },
+  "sem1_che_2026_100215_q9_s3": {
+    "text": "Oxidation-reduction reactions in organic chemistry",
+    "body": "**Oxidation–Reduction in Organic Chemistry:** *Oxidation* increases C–O/C–X bonds or decreases C–H bonds (e.g., $1^\\circ$ alcohol → aldehyde/acid with $\\text{KMnO}_4, \\text{CrO}_3, \\text{PCC}$); *Reduction* increases C–H bonds or decreases C–O bonds (e.g., ketone → alcohol with $\\text{NaBH}_4$ or $\\text{LiAlH}_4$).",
+    "citation": {
+      "label": "Wikipedia · Aspirin",
+      "url": "https://en.wikipedia.org/wiki/Aspirin"
+    }
+  },
+  "sem1_che_2026_100215_q9_s4": {
+    "text": "Mechanism of free radical polymerization reaction",
+    "body": "**Free-Radical Polymerization:** Three steps—(1) **Initiation** (peroxide splits into radicals, adds to monomer); (2) **Propagation** (rapid chain growth by sequential monomer addition); (3) **Termination** (coupling or disproportionation of two radicals).",
+    "citation": {
+      "label": "Wikipedia · Radical polymerization",
+      "url": "https://en.wikipedia.org/wiki/Radical_polymerization"
+    }
+  },
+  "sem1_che_2024_59_q1_s4": {
+    "text": "Arrange the following intermediate into decreasing order of stability.",
+    "body": "*Note: The specific list of reactive intermediates to rank is **missing** from the digitized text. No fabricated ranking is given.*\n\n**General Carbocation Stability Order** (most common exam variant):\n$$\\text{Benzylic / Allylic} > 3^\\circ > 2^\\circ > 1^\\circ > \\text{CH}_3^+ > \\text{Vinyl}$$\n*(stabilized by resonance, hyperconjugation, and $+I$ inductive effect; reversed for **carbanions**.)*",
+    "citation": {
+      "label": "Wikipedia · Carbocation",
+      "url": "https://en.wikipedia.org/wiki/Carbocation"
+    }
+  },
+  "sem1_che_2024_59_q2_s1": {
+    "text": "Write short notes on:",
+    "body": "*Note: The printed paper reads \"Write short notes on:\" with the listed topics **missing** from the digitized text.* Refer to the original printed sheet for the specific subtopics (commonly Quantum numbers, Heisenberg uncertainty, wave–particle duality, or Schrödinger equation in Unit I).",
+    "citation": {
+      "label": "Wikipedia · Quantum number",
+      "url": "https://en.wikipedia.org/wiki/Quantum_number"
+    }
+  },
+  "sem1_che_2024_59_q2_s2": {
+    "text": "What are Quantum numbers and what do they signify? How are these numbers related with each other?",
+    "body": "**Four Quantum Numbers:**\n1. **Principal ($n = 1, 2, 3, \\dots$):** Energy shell and orbital size.\n2. **Azimuthal / Orbital ($l = 0, 1, \\dots, n-1$):** Subshell shape ($s, p, d, f$) and orbital angular momentum $\\sqrt{l(l+1)}\\hbar$.\n3. **Magnetic ($m_l = -l, \\dots, +l$):** 3D orientation of orbital ($2l+1$ values per subshell).\n4. **Spin ($m_s = +\\frac{1}{2}, -\\frac{1}{2}$):** Intrinsic electron spin orientation.",
+    "citation": {
+      "label": "Wikipedia · Quantum number",
+      "url": "https://en.wikipedia.org/wiki/Quantum_number"
+    }
+  },
+  "sem1_che_2024_59_q3_s1": {
+    "text": "Give reason for the following:-",
+    "body": "*Note: The printed paper reads \"Give reason for the following:-\" with the specific sub-statements **missing** from the digitized text.* Check the original printed question sheet for the exact statements to explain.",
+    "citation": {
+      "label": "Wikipedia · Molecular orbital theory",
+      "url": "https://en.wikipedia.org/wiki/Molecular_orbital_theory"
+    }
+  },
+  "sem1_che_2024_59_q3_s2": {
+    "text": "Find out the bond orders of CO, \\( \\text{N}_2 \\), \\( \\text{O}_2^\\text{2-} \\), \\( \\text{O}_2^\\text{2+} \\)",
+    "body": "Using MO theory, $\\text{BO} = \\frac{1}{2}(N_b - N_a)$:\n- **CO** (14 $e^-$): $\\frac{1}{2}(10 - 4) = \\mathbf{3.0}$\n- **$\\text{N}_2$** (14 $e^-$): $\\frac{1}{2}(10 - 4) = \\mathbf{3.0}$\n- **$\\text{O}_2^{2-}$** (18 $e^-$): $\\frac{1}{2}(10 - 8) = \\mathbf{1.0}$\n- **$\\text{O}_2^{2+}$** (14 $e^-$): $\\frac{1}{2}(10 - 4) = \\mathbf{3.0}$",
+    "citation": {
+      "label": "Wikipedia · Molecular orbital theory",
+      "url": "https://en.wikipedia.org/wiki/Molecular_orbital_theory"
+    }
+  },
+  "sem1_che_2024_59_q3_s3": {
+    "text": "Which of the following two molecules has a higher bond length (i) \\( \\text{O}_2 \\): (ii) \\( \\text{O}_2^- \\)? Explain using Molecular orbital Theory.",
+    "body": "- **$\\text{O}_2$** (16 $e^-$): $\\text{BO} = \\frac{1}{2}(10 - 6) = \\mathbf{2.0}$\n- **$\\text{O}_2^-$** (17 $e^-$): extra electron enters an antibonding $\\pi^*$ orbital → $\\text{BO} = \\frac{1}{2}(10 - 7) = \\mathbf{1.5}$\n\nSince bond length is **inversely proportional to bond order**, **$\\text{O}_2^-$ has the higher (longer) bond length** than $\\text{O}_2$.",
+    "citation": {
+      "label": "Wikipedia · Molecular orbital theory",
+      "url": "https://en.wikipedia.org/wiki/Molecular_orbital_theory"
+    }
+  },
+  "sem1_che_2024_59_q4_s1": {
+    "text": "Describe and compare the splitting of d- orbitals under the influence of octahedral and tetrahedral ligand fields.",
+    "body": "| Feature | Octahedral Field (6 ligands) | Tetrahedral Field (4 ligands) |\n|---|---|---|\n| **Higher-energy set** | $e_g$ ($d_{x^2-y^2}, d_{z^2}$) at $+0.6\\Delta_o$ | $t_2$ ($d_{xy}, d_{yz}, d_{zx}$) at $+0.4\\Delta_t$ |\n| **Lower-energy set** | $t_{2g}$ ($d_{xy}, d_{yz}, d_{zx}$) at $-0.4\\Delta_o$ | $e$ ($d_{x^2-y^2}, d_{z^2}$) at $-0.6\\Delta_t$ |\n| **Splitting magnitude** | $\\Delta_o$ (larger; low/high spin possible) | $\\Delta_t \\approx \\frac{4}{9}\\Delta_o$ (smaller; almost always high-spin) |",
+    "citation": {
+      "label": "Wikipedia · Crystal field theory",
+      "url": "https://en.wikipedia.org/wiki/Crystal_field_theory"
+    }
+  },
+  "sem1_che_2024_59_q4_s2": {
+    "text": "Explain Crystal Field Stabilization Energy (CFSE) and pairing Energy (PE). How do the CFSE values related to the corresponding colours of d-block metal complexes?",
+    "body": "- **CFSE (Crystal Field Stabilization Energy):** Net energy stabilization of $d$-electrons relative to the spherical barycenter (octahedral: $\\text{CFSE} = (-0.4n_{t_{2g}} + 0.6n_{e_g})\\Delta_o$).\n- **Pairing Energy ($P$):** Energy required to pair two electrons in the same orbital (repulsion + exchange loss). If $\\Delta_o > P$ → **low-spin**; if $\\Delta_o < P$ → **high-spin**.\n- **Color of Complexes:** Partially filled $d$-orbitals absorb visible light of energy $\\Delta_o = hc/\\lambda$ for **$d$–$d$ transitions**; we perceive the **complementary color** of the absorbed wavelength.",
+    "citation": {
+      "label": "Wikipedia · Crystal field theory",
+      "url": "https://en.wikipedia.org/wiki/Crystal_field_theory"
+    }
+  },
+  "sem1_che_2024_59_q5_s1": {
+    "text": "Why is methanol a good solvent for U.V. Visible but not for IR spectroscopy?",
+    "body": "**Methanol ($\\text{CH}_3\\text{OH}$)** is **transparent** in the UV–Visible region above ~205 nm (no $\\pi$ chromophores, only high-energy $\\sigma\\to\\sigma^*$ and $n\\to\\sigma^*$ transitions), making it an ideal solvent for UV–Vis. However, it has strong polar **O–H, C–H, and C–O IR absorption bands** across almost the entire infrared spectrum, masking sample peaks and making it unsuitable for IR spectroscopy.",
+    "citation": {
+      "label": "Wikipedia · Infrared spectroscopy",
+      "url": "https://en.wikipedia.org/wiki/Infrared_spectroscopy"
+    }
+  },
+  "sem1_che_2024_59_q5_s2": {
+    "text": "Calculate the number of vibrational degrees of freedom in the following compounds",
+    "body": "*Note: The list of compounds is **missing** from the digitized text.* Use the standard formulas once the compounds are known:\n- **Linear molecule** ($N$ atoms): **$3N - 5$** vibrational modes (e.g., $\\text{CO}_2$: $3(3)-5 = 4$).\n- **Non-linear molecule** ($N$ atoms): **$3N - 6$** vibrational modes (e.g., $\\text{H}_2\\text{O}$: $3(3)-6 = 3$; $\\text{CH}_4$: $9$; $\\text{C}_6\\text{H}_6$: $30$).",
+    "citation": {
+      "label": "Wikipedia · Infrared spectroscopy",
+      "url": "https://en.wikipedia.org/wiki/Infrared_spectroscopy"
+    }
+  },
+  "sem1_che_2024_59_q5_s3": {
+    "text": "What is the importance of fingerprint region in IR spectra?",
+    "body": "The **fingerprint region** ($\\sim 1500\\text{–}400\\text{ cm}^{-1}$) contains complex coupled skeletal bending and C–C / C–O / C–N stretching vibrations unique to each specific molecule (like a human fingerprint). Comparing this region against reference spectra confirms **exact identity** of two compounds even if their functional-group regions look identical.",
+    "citation": {
+      "label": "Wikipedia · Infrared spectroscopy",
+      "url": "https://en.wikipedia.org/wiki/Infrared_spectroscopy"
+    }
+  },
+  "sem1_che_2024_59_q6_s1": {
+    "text": "Discuss spin-spin relaxation in NMR spectroscopy and draw and explain the splitting pattern observed in the 1H NMR of \\( \\text{CHCl}_2\\text{CH}_2\\text{Cl} \\).",
+    "body": "- **Spin–Spin ($T_2$) Relaxation:** Loss of phase coherence among precessing nuclear spins due to mutual magnetic energy exchange without net energy transfer to the lattice; broader peaks correspond to shorter $T_2$.\n- **$^1\\text{H}$ NMR of $\\text{CHCl}_2\\text{CH}_2\\text{Cl}$:** Two non-equivalent proton sets:\n  - **$-\\text{CHCl}_2$** (1 H, adjacent to 2 H): splits into a **triplet** ($n+1 = 3$, ratio 1:2:1), further **downfield** (more deshielded by 2 Cl atoms).\n  - **$-\\text{CH}_2\\text{Cl}$** (2 H, adjacent to 1 H): splits into a **doublet** ($n+1 = 2$, ratio 1:1), relatively upfield.\n  - Peak area integration ratio = **1 : 2**.",
+    "citation": {
+      "label": "Wikipedia · Nuclear magnetic resonance",
+      "url": "https://en.wikipedia.org/wiki/Nuclear_magnetic_resonance"
+    }
+  },
+  "sem1_che_2024_59_q6_s2": {
+    "text": "The frequency of oscillation of HF is \\( 4.12 \\times 10^{-14} \\) Hz. Calculate the vibrational energy and its force constant. \\( M_{H} = 1.0078u \\), \\( M_{F} = 18.9984u \\).",
+    "body": "*Note: Printed exponent `10^{-14}` Hz is clearly an OCR/typographical sign error for $10^{+14}$ Hz (true HF IR frequency is $\\sim 1.2\\times 10^{14}$ Hz; calculations below use $\\nu = 4.12\\times 10^{14}$ Hz as printed with positive exponent).*\n\n- **Reduced mass:** $\\mu = \\dfrac{1.0078\\times 18.9984}{1.0078 + 18.9984}\\times 1.6605\\times 10^{-27} \\approx \\mathbf{1.589\\times 10^{-27}\\text{ kg}}$\n- **Vibrational energy quantum ($\\Delta E = h\\nu$):** $(6.626\\times 10^{-34})(4.12\\times 10^{14}) \\approx \\mathbf{2.730\\times 10^{-19}\\text{ J}}$ *(Zero-point energy $\\frac{1}{2}h\\nu \\approx \\mathbf{1.365\\times 10^{-19}\\text{ J}}$).*\n- **Force constant ($k = 4\\pi^2\\nu^2\\mu$):** $4\\pi^2(4.12\\times 10^{14})^2(1.589\\times 10^{-27}) \\approx \\mathbf{10{,}650\\text{ N/m}}$.",
+    "citation": {
+      "label": "Wikipedia · Reduced mass",
+      "url": "https://en.wikipedia.org/wiki/Reduced_mass"
+    }
+  },
+  "sem1_che_2024_59_q7_s1": {
+    "text": "What are ion exchange Resins? Discuss their application in water softening. How are spent resins regenerated?",
+    "body": "**Ion-Exchange Resins** are insoluble cross-linked polymers containing exchangeable $\\text{H}^+$ (**cation exchanger**, $\\text{R–H}^+$) or $\\text{OH}^-$ (**anion exchanger**, $\\text{R}'\\text{–OH}^-$) groups that remove all hardness ions and dissolved salts to yield **deionized water**.\n**Regeneration of Spent Resins:**\n- *Cation exchanger:* Flush with dilute acid (**HCl / $\\text{H}_2\\text{SO}_4$**): $\\text{R}_2\\text{Ca} + 2\\text{HCl} \\to 2\\text{RH} + \\text{CaCl}_2$.\n- *Anion exchanger:* Flush with dilute alkali (**NaOH**): $\\text{R}'_2\\text{SO}_4 + 2\\text{NaOH} \\to 2\\text{R}'\\text{OH} + \\text{Na}_2\\text{SO}_4$.",
+    "citation": {
+      "label": "Wikipedia · Ion-exchange resin",
+      "url": "https://en.wikipedia.org/wiki/Ion-exchange_resin"
+    }
+  },
+  "sem1_che_2024_59_q7_s2": {
+    "text": "9.67ml of EDTA solution consumes exactly 10.2 mg of \\( \\text{CaCO}_3 \\) equivalents. 100 ml of a given Hard water sample consumes 17.5 ml of above EDTA solution. 250 ml of the above hard water sample was boiled completely and boiled off sample consumed 35 ml of above EDTA solution. Calculate the temporary and permanent hardness of the above hardware sample in \\( ^{\\circ}C \\), \\( ^{\\circ}F \\) and as \\( \\text{CaCO}_3 \\) equivalents.",
+    "body": "**Step 1 — Standardize EDTA:**\n$$1\\text{ mL EDTA} = \\frac{10.2}{9.67} \\approx 1.0548\\text{ mg CaCO}_3\\text{ eq.}$$\n\n**Step 2 — Total Hardness** (100 mL unboiled water takes 17.5 mL EDTA):\n$$\\text{Total} = \\frac{17.5 \\times 1.0548}{100} \\times 1000 \\approx \\mathbf{184.59\\text{ ppm CaCO}_3}$$\n\n**Step 3 — Permanent Hardness** (250 mL boiled water takes 35 mL EDTA):\n$$\\text{Permanent} = \\frac{35 \\times 1.0548}{250} \\times 1000 \\approx \\mathbf{147.67\\text{ ppm CaCO}_3}$$\n\n**Step 4 — Temporary Hardness:** $184.59 - 147.67 = \\mathbf{36.92\\text{ ppm CaCO}_3}$\n\n**Unit Conversions** ($1\\text{ ppm} = 0.07\\,^\\circ\\text{Cl} = 0.1\\,^\\circ\\text{Fr}$):\n- **Permanent:** $\\mathbf{147.67\\text{ ppm}} = \\mathbf{10.34\\,^\\circ\\text{Cl}} = \\mathbf{14.77\\,^\\circ\\text{Fr}}$\n- **Temporary:** $\\mathbf{36.92\\text{ ppm}} = \\mathbf{2.58\\,^\\circ\\text{Cl}} = \\mathbf{3.69\\,^\\circ\\text{Fr}}$",
+    "citation": {
+      "label": "Wikipedia · Water hardness",
+      "url": "https://en.wikipedia.org/wiki/Water_hardness"
+    }
+  },
+  "sem1_che_2024_59_q8_s1": {
+    "text": "Differentiate between terms Configuration and Conformation with suitable examples.",
+    "body": "- **Configuration:** Fixed 3D spatial arrangement that **cannot interconvert without breaking covalent bonds** (e.g., *cis*/*trans*-2-butene, $R$/$S$ enantiomers).\n- **Conformation:** Temporary 3D arrangement that **freely interconverts by rotation about single $\\sigma$-bonds** (e.g., staggered vs. eclipsed ethane, chair vs. boat cyclohexane).",
+    "citation": {
+      "label": "Wikipedia · Stereoisomerism",
+      "url": "https://en.wikipedia.org/wiki/Stereoisomerism"
+    }
+  },
+  "sem1_che_2024_59_q8_s2": {
+    "text": "Discuss stereochemistry of tartaric acid.",
+    "body": "**Tartaric acid** ($\text{HOOC–CH(OH)–CH(OH)–COOH}$) has **2 identical chiral centers** → **3 stereoisomers**: $(+)$-tartaric acid ($2R,3R$) and $(-)$-tartaric acid ($2S,3S$) are optically active **enantiomers**, while ***meso*-tartaric acid** ($2R,3S$) possesses an internal plane of symmetry (internally compensated, **optically inactive**).",
+    "citation": {
+      "label": "Wikipedia · Stereoisomerism",
+      "url": "https://en.wikipedia.org/wiki/Stereoisomerism"
+    }
+  },
+  "sem1_che_2024_59_q8_s3": {
+    "text": "Explain racemisation of optical isomers with suitable examples.",
+    "body": "**Racemisation** is the conversion of an **optically active** enantiomer into an **optically inactive 50:50 racemic mixture** ($\\pm$) via thermal, acid/base-catalyzed, or $S_N1$ planar-intermediate pathways (e.g., base-catalyzed keto–enol tautomerization of optically active lactic acid derivatives or $S_N1$ solvolysis forming a planar carbocation).",
+    "citation": {
+      "label": "Wikipedia · Racemization",
+      "url": "https://en.wikipedia.org/wiki/Racemization"
+    }
+  },
+  "sem1_che_2024_59_q9_s1": {
+    "text": "What do you mean by cyclization and ring opening reactions give two examples of each type of these reactions.",
+    "body": "- **Cyclization reactions:** Open-chain precursors form rings—e.g., (1) **Diels–Alder** $[4+2]$ cycloaddition, (2) **Dieckmann / intramolecular aldol condensation** or epoxidation of alkenes.\n- **Ring-opening reactions:** Cyclic compounds cleave to acyclic products—e.g., (1) **Acid/base-catalyzed epoxide ring opening** to diols, (2) **Hydrolysis of lactones / cyclic esters** or ring-opening polymerization of caprolactam (Nylon-6).",
+    "citation": {
+      "label": "Wikipedia · Epoxide",
+      "url": "https://en.wikipedia.org/wiki/Epoxide"
+    }
+  },
+  "sem1_che_2024_59_q9_s2": {
+    "text": "What are carbonium ions? Show hybridisation in the structure of carbonium ion and discuss the stability of primary, secondary and tertiary carbonium ions.",
+    "body": "**Carbonium ions (Carbocations):** Positively charged, electron-deficient (6 valence $e^-$) carbon species—**$sp^2$ hybridized**, **trigonal planar** ($120^\\circ$) with an **empty unhybridized $p$-orbital** perpendicular to the plane.\n**Stability Order:** $3^\\circ > 2^\\circ > 1^\\circ > \\text{CH}_3^+$ — because alkyl groups donate electron density via **$+I$ inductive effect** and **hyperconjugation** ($3^\\circ$ has 9 $\\alpha$-H, $2^\\circ$ has 6, $1^\\circ$ has 3, $\\text{CH}_3^+$ has 0).",
+    "citation": {
+      "label": "Wikipedia · Carbocation",
+      "url": "https://en.wikipedia.org/wiki/Carbocation"
+    }
+  },
+  "sem1_che_2022_60_q1_s4": {
+    "text": "Which of \\( \\text{NH}_3 \\), \\( \\text{PH}_3 \\), \\( \\text{AsH}_3 \\) and \\( \\text{SbH}_3 \\) possesses largest bond angle? Give reason.",
+    "body": "**$\\text{NH}_3$** possesses the **largest bond angle** ($approx 107^\\circ$; order: $\\text{NH}_3 > \\text{PH}_3 > \\text{AsH}_3 > \\text{SbH}_3$). Nitrogen is smaller and **most electronegative**, pulling bonding electron pairs closer to the central atom and increasing BP–BP repulsion relative to heavier hydrides (which approach pure $p$-orbital $\\sim 90^\\circ$ bonding).",
+    "citation": {
+      "label": "Wikipedia · VSEPR theory",
+      "url": "https://en.wikipedia.org/wiki/VSEPR_theory"
+    }
+  },
+  "sem1_che_2022_60_q1_s5": {
+    "text": "Out of \\( \\text{Cr}^{2+} \\) and \\( \\text{Cr}^{3+} \\), which one is stable in aqueous solution?",
+    "body": "**$\\text{Cr}^{3+}$** is more stable in aqueous solution because its **$3d^3$** configuration achieves a **half-filled $t_{2g}^3$** subshell in an octahedral aqua complex ($[\\text{Cr(H}_2\\text{O)}_6]^{3+}$), maximizing **CFSE** ($-1.2\\Delta_o$) and resisting oxidation compared to $\\text{Cr}^{2+}$ ($d^4$, strong reducing agent).",
+    "citation": {
+      "label": "Wikipedia · Crystal field theory",
+      "url": "https://en.wikipedia.org/wiki/Crystal_field_theory"
+    }
+  },
+  "sem1_che_2022_60_q1_s6": {
+    "text": "\\( \\text{Cu}^+ \\) is colourless, but \\( \\text{Cu}^{2+} \\) is coloured. Why?",
+    "body": "**$\\text{Cu}^+$** has a completely filled **$3d^{10}$** configuration (no unpaired electrons, no possible **$d$–$d$ transition**), so it is colorless. **$\\text{Cu}^{2+}$** has **$3d^9$** (1 unpaired electron), allowing visible-light **$d$–$d$ transitions** that absorb red/orange light and transmit characteristic **blue**.",
+    "citation": {
+      "label": "Wikipedia · Crystal field theory",
+      "url": "https://en.wikipedia.org/wiki/Crystal_field_theory"
+    }
+  },
+  "sem1_che_2022_60_q1_s10": {
+    "text": "The presence of \\( \\text{CO}_2 \\) in boiler feed water should be avoided. Why?",
+    "body": "Dissolved **$\\text{CO}_2$** forms weak **carbonic acid** ($\\text{CO}_2 + \\text{H}_2\\text{O} \\rightleftharpoons \\text{H}_2\\text{CO}_3$), lowering pH and causing **acidic corrosion** of boiler tubes, drums, and condensate lines.",
+    "citation": {
+      "label": "Wikipedia · Boiler water",
+      "url": "https://en.wikipedia.org/wiki/Boiler_water"
+    }
+  },
+  "sem1_che_2022_60_q2_s1": {
+    "text": "Write short notes on the following:",
+    "body": "*Note: The listed short-note topics are **missing** from the digitized paper text.* Refer to the printed question sheet for the exact items.",
+    "citation": {
+      "label": "Wikipedia · Quantum number",
+      "url": "https://en.wikipedia.org/wiki/Quantum_number"
+    }
+  },
+  "sem1_che_2022_60_q2_s3": {
+    "text": "How many photons of light having a wavelength of 4000 Å are necessary to provide 1 J of energy? \\( (h = 6.626 \\times 10^{-34} \\, \\text{J s}) \\)",
+    "body": "**Given:** $\\lambda = 4000\\text{ \\AA} = 4.0 \\times 10^{-7}\\text{ m}$, $h = 6.626 \\times 10^{-34}\\text{ J}\\cdot\\text{s}$, $c = 3 \\times 10^8\\text{ m/s}$.\n$$E_{\\text{photon}} = \\frac{hc}{\\lambda} = \\frac{6.626\\times 10^{-34} \\times 3\\times 10^8}{4.0\\times 10^{-7}} \\approx 4.9695\\times 10^{-19}\\text{ J}$$\n$$N = \\frac{1\\text{ J}}{4.9695\\times 10^{-19}\\text{ J}} \\approx \\mathbf{2.01 \\times 10^{18}\\text{ photons}}$$",
+    "citation": {
+      "label": "Wikipedia · Photoelectric effect",
+      "url": "https://en.wikipedia.org/wiki/Photoelectric_effect"
+    }
+  },
+  "sem1_che_2022_60_q3_s1": {
+    "text": "Which of the following two molecules has a higher bond length? (i) \\( \\text{O}_2 \\) (ii) \\( \\text{O}_2^+ \\) (iii) \\( \\text{O}_2^- \\) Explain using molecular orbital theory.",
+    "body": "Bond orders from MO theory: **$\\text{O}_2^+$** (15 $e^-$) = **2.5**, **$\\text{O}_2$** (16 $e^-$) = **2.0**, **$\\text{O}_2^-$** (17 $e^-$) = **1.5**. Since bond length varies inversely with bond order, **$\\text{O}_2^-$ has the longest (highest) bond length** (order: $\\text{O}_2^- > \\text{O}_2 > \\text{O}_2^+$).",
+    "citation": {
+      "label": "Wikipedia · Molecular orbital theory",
+      "url": "https://en.wikipedia.org/wiki/Molecular_orbital_theory"
+    }
+  },
+  "sem1_che_2022_60_q3_s2": {
+    "text": "Draw the MO energy level diagram for NO molecule. Using this diagram, calculate and explain bond order and magnetic behaviour of (i) NO, (ii) \\( \\text{NO}^+ \\) and (iii) \\( \\text{NO}^- \\).",
+    "body": "**NO Molecule (15 electrons):** $(\\sigma_{1s})^2(\\sigma^*_{1s})^2(\\sigma_{2s})^2(\\sigma^*_{2s})^2(\\sigma_{2p_z})^2(\\pi_{2p_x})^2(\\pi_{2p_y})^2(\\pi^*_{2p_x})^1$.\n- **(i) NO** (15 $e^-$): $\\text{BO} = \\frac{1}{2}(10 - 5) = \\mathbf{2.5}$, **paramagnetic** (1 unpaired $e^-$).\n- **(ii) $\\text{NO}^+$** (14 $e^-$): $\\text{BO} = \\frac{1}{2}(10 - 4) = \\mathbf{3.0}$, **diamagnetic**.\n- **(iii) $\\text{NO}^-$** (16 $e^-$): $\\text{BO} = \\frac{1}{2}(10 - 6) = \\mathbf{2.0}$, **paramagnetic** (2 unpaired $e^-$).",
+    "citation": {
+      "label": "Wikipedia · Molecular orbital theory",
+      "url": "https://en.wikipedia.org/wiki/Molecular_orbital_theory"
+    }
+  },
+  "sem1_che_2022_60_q4_s1": {
+    "text": "The internuclear distance of NaCl is \\( 2.36 \\times 10^{-10} \\text{ m} \\). Calculate the reduced mass and moment of inertia of NaCl. (Atomic mass of Cl = \\( 35 \\times 10^{-3} \\text{ kg mol}^{-1} \\) and Na = \\( 23 \\times 10^{-3} \\text{ kg mol}^{-1} \\)).",
+    "body": "**Given:** $M_{\\text{Na}} = 23\\times 10^{-3}\\text{ kg/mol}$, $M_{\\text{Cl}} = 35\\times 10^{-3}\\text{ kg/mol}$, $r = 2.36\\times 10^{-10}\\text{ m}$.\n- **Reduced mass:**\n  $$\\mu = \\frac{23\\times 10^{-3} \\times 35\\times 10^{-3}}{(23 + 35)\\times 10^{-3} \\times 6.022\\times 10^{23}} \\approx \\mathbf{2.305 \\times 10^{-26}\\text{ kg}}$$\n- **Moment of inertia:**\n  $$I = \\mu r^2 = (2.3048\\times 10^{-26})(2.36\\times 10^{-10})^2 \\approx \\mathbf{1.284 \\times 10^{-45}\\text{ kg}\\cdot\\text{m}^2}$$",
+    "citation": {
+      "label": "Wikipedia · Reduced mass",
+      "url": "https://en.wikipedia.org/wiki/Reduced_mass"
+    }
+  },
+  "sem1_che_2022_60_q4_s2": {
+    "text": "Calculate the force constant for CO, if it absorbs at \\( 2.143 \\times 10^{5} \\, \\text{m}^{-1} \\). (Atomic mass of C = \\( 12 \\times 10^{-3} \\, \\text{kg mol}^{-1} \\) and O = \\( 16 \\times 10^{-3} \\, \\text{kg mol}^{-1} \\))",
+    "body": "**Given:** $\\bar{\\nu} = 2.143\\times 10^5\\text{ m}^{-1}$, $M_C = 12\\times 10^{-3}\\text{ kg/mol}$, $M_O = 16\\times 10^{-3}\\text{ kg/mol}$.\n- **Reduced mass:** $\\mu = \\dfrac{12\\times 16}{28\\times 6.022\\times 10^{23}}\\times 10^{-3} \\approx 1.1387\\times 10^{-26}\\text{ kg}$.\n- **Force constant:**\n  $$k = 4\\pi^2 c^2 \\bar{\\nu}^2 \\mu = 4\\pi^2 (3\\times 10^8)^2 (2.143\\times 10^5)^2 (1.1387\\times 10^{-26}) \\approx \\mathbf{1858\\text{ N/m}}$$",
+    "citation": {
+      "label": "Wikipedia · Infrared spectroscopy",
+      "url": "https://en.wikipedia.org/wiki/Infrared_spectroscopy"
+    }
+  },
+  "sem1_che_2022_60_q4_s3": {
+    "text": "Which type of electronic transition(s) is/are observed in UV-visible spectrum of phenol in the range 200 nm to 900 nm? Justify your answer.",
+    "body": "In **phenol** ($\\text{C}_6\\text{H}_5\\text{OH}$) between 200–900 nm, **$\\pi \\to \\pi^*$** transitions dominate (strong benzene-ring *E*-band ~210 nm and *B*-band ~270 nm, bathochromically shifted by the $-\\text{OH}$ auxochrome). Weak **$n \\to \\sigma^*$** lies below 200 nm.",
+    "citation": {
+      "label": "Wikipedia · Beer–Lambert law",
+      "url": "https://en.wikipedia.org/wiki/Beer%E2%80%93Lambert_law"
+    }
+  },
+  "sem1_che_2022_60_q5_s1": {
+    "text": "How many types of \\( ^{1}\\text{H} \\) NMR signals are expected for (i) \\( \\text{CH}_2\\text{BrCH}_2\\text{Cl} \\) and (ii) \\( \\text{CH}_3\\text{OCH}_3 \\)? Mention relative intensity ratio for the signal(s) observed for (i) and (ii).",
+    "body": "- **(i) $\\text{CH}_2\\text{Br–CH}_2\\text{Cl}$:** **2 distinct $^1\\text{H}$ NMR signals** (two chemically non-equivalent $-\\text{CH}_2-$ groups), relative intensity ratio **1 : 1** (2H : 2H; two triplets).\n- **(ii) $\\text{CH}_3\\text{OCH}_3$ (dimethyl ether):** **1 single $^1\\text{H}$ NMR signal** (all 6 protons equivalent by symmetry), singlet.",
+    "citation": {
+      "label": "Wikipedia · Nuclear magnetic resonance",
+      "url": "https://en.wikipedia.org/wiki/Nuclear_magnetic_resonance"
+    }
+  },
+  "sem1_che_2022_60_q5_s2": {
+    "text": "At what frequency shift from TMS, would a group of nuclei with δ = 1:5 resonate in NMR spectrometers operating at 60 MHz and 400 MHz?",
+    "body": "*(Note: Printed `δ = 1:5` is an OCR typo for $\\delta = 1.5\\text{ ppm}$.)* Using $\\Delta\\nu = \\delta \\times \\nu_0\\text{ (MHz)}$:\n- At **60 MHz:** $1.5 \\times 60 = \\mathbf{90\\text{ Hz}}$\n- At **400 MHz:** $1.5 \\times 400 = \\mathbf{600\\text{ Hz}}$",
+    "citation": {
+      "label": "Wikipedia · Nuclear magnetic resonance",
+      "url": "https://en.wikipedia.org/wiki/Nuclear_magnetic_resonance"
+    }
+  },
+  "sem1_che_2022_60_q5_s3": {
+    "text": "2 mol of \\( \\text{NH}_3 \\) at 300 K occupy a volume of \\( 5 \\times 10^{-3} \\, \\text{m}^3 \\). Calculate the pressure using van der Waals equation \\( (a = 0.417 \\, \\text{Nm}^4 \\, \\text{mol}^{-2} \\) and \\( b = 0.037 \\times 10^{-3} \\, \\text{m}^3 \\, \\text{mol}^{-1}) \\). Compare the above result with the pressure calculated using ideal gas equation.",
+    "body": "**Given:** $n = 2\\text{ mol}$, $T = 300\\text{ K}$, $V = 5\\times 10^{-3}\\text{ m}^3$, $a = 0.417$, $b = 0.037\\times 10^{-3}$, $R = 8.314\\text{ J mol}^{-1}\\text{K}^{-1}$.\n- **Van der Waals pressure:**\n  $$P_{\\text{vdW}} = \\frac{nRT}{V - nb} - \\frac{an^2}{V^2} = \\frac{2(8.314)(300)}{4.926\\times 10^{-3}} - \\frac{0.417(4)}{25\\times 10^{-6}} \\approx \\mathbf{945.95\\text{ kPa}}$$\n- **Ideal gas pressure:**\n  $$P_{\\text{ideal}} = \\frac{nRT}{V} = \\frac{2(8.314)(300)}{5\\times 10^{-3}} = \\mathbf{997.68\\text{ kPa}}$$\n*Comparison:* Real $\\text{NH}_3$ exerts ~**51.7 kPa lower pressure** than ideal due to strong intermolecular attractions (H-bonding).",
+    "citation": {
+      "label": "Wikipedia · Van der Waals equation",
+      "url": "https://en.wikipedia.org/wiki/Van_der_Waals_equation"
+    }
+  },
+  "sem1_che_2022_60_q6_s1": {
+    "text": "7 mol of a monatomic ideal gas are compressed reversibly and adiabatically. The initial volume is 16 dm³ and the final volume is 7 dm³. The initial temperature is 27 °C.",
+    "body": "*Note: Final question line (asking for $T_2, W, \\Delta U$) was cut off in the digitized prompt. Standard results computed below for $n = 7\\text{ mol}$ monatomic ideal gas ($\\gamma = 5/3$, $C_v = \\frac{3}{2}R$), $V_1 = 16\\text{ dm}^3$, $V_2 = 7\\text{ dm}^3$, $T_1 = 300.15\\text{ K}$:*\n- **Final temperature:** $T_2 = T_1(V_1/V_2)^{\\gamma - 1} = 300.15(16/7)^{2/3} \\approx \\mathbf{520.82\\text{ K}}$ ($247.67^\\circ\\text{C}$)\n- **Work done ($q = 0$):** $\\Delta U = w = n C_v (T_2 - T_1) = 7(1.5)(8.314)(220.67) \\approx \\mathbf{+19.26\\text{ kJ}}$",
+    "citation": {
+      "label": "Wikipedia · Van der Waals equation",
+      "url": "https://en.wikipedia.org/wiki/Van_der_Waals_equation"
+    }
+  },
+  "sem1_che_2022_60_q6_s2": {
+    "text": "Write a cell (in proper cell representation) whose cell reaction is \\( \\text{AgCl} \\rightarrow \\text{Ag}^+ + \\text{Cl}^- \\), using the following standard electrode potentials at 298 K:",
+    "body": "*Note: The printed standard electrode potentials ($E^\\circ$) were dropped in OCR.* The standard cell representation for $\\text{AgCl(s)} \\to \\text{Ag}^+ + \\text{Cl}^-$ is:\n$$\\text{Ag(s)}\\mid \\text{Ag}^+(\\text{aq}) \\parallel \\text{Cl}^-(\\text{aq})\\mid \\text{AgCl(s)}\\mid \\text{Ag(s)}$$",
+    "citation": {
+      "label": "Wikipedia · Nernst equation",
+      "url": "https://en.wikipedia.org/wiki/Nernst_equation"
+    }
+  },
+  "sem1_che_2022_60_q7_s1": {
+    "text": "A water sample had the following constituents per litre:",
+    "body": "*Note: The water-analysis table of constituents was omitted in the digitized text.* Convert each salt to ppm $\\text{CaCO}_3$ eq. ($\\text{conc.} \\times \\frac{100}{M}$) and apply the lime–soda formulas once the printed table values are available.",
+    "citation": {
+      "label": "Wikipedia · Water hardness",
+      "url": "https://en.wikipedia.org/wiki/Water_hardness"
+    }
+  },
+  "sem1_che_2022_60_q7_s2": {
+    "text": "In an experiment to determine the hardness of a sample of water, 25 ml of N/50 \\( \\text{Na}_2\\text{CO}_3 \\) solution was added to 100 ml of water sample. After complete precipitation of insoluble carbonate, the unreacted \\( \\text{Na}_2\\text{CO}_3 \\) was titrated against N/50 \\( \\text{H}_2\\text{SO}_4 \\) solution, when 10 ml of acid was required. Calculate the hardness and comment on the nature of hardness so determined.",
+    "body": "**Given:** 100 mL water sample; 25 mL of N/50 $\\text{Na}_2\\text{CO}_3$ added; 10 mL of N/50 $\\text{H}_2\\text{SO}_4$ neutralized excess.\n- Volume of N/50 $\\text{Na}_2\\text{CO}_3$ consumed by hardness ions $= 25 - 10 = \\mathbf{15\\text{ mL}}$.\n- Since $1\\text{ mL of N/50 }\\text{Na}_2\\text{CO}_3 \\equiv 1\\text{ mg CaCO}_3$:\n  $$\\text{Hardness} = \\frac{15\\text{ mg}}{100\\text{ mL}} \\times 1000 = \\mathbf{150\\text{ ppm CaCO}_3\\text{ eq.}}$$\n- *Comment:* $\\text{Na}_2\\text{CO}_3$ precipitates only non-carbonate salts (and is typically used for **permanent hardness**).",
+    "citation": {
+      "label": "Wikipedia · Water hardness",
+      "url": "https://en.wikipedia.org/wiki/Water_hardness"
+    }
+  },
+  "sem1_che_2022_60_q8_s1": {
+    "text": "Write notes on the following:",
+    "body": "*Note: The listed short-note topics are **missing** from the digitized text.* Refer to the printed paper sheet for the exact items.",
+    "citation": {
+      "label": "Wikipedia · Stereoisomerism",
+      "url": "https://en.wikipedia.org/wiki/Stereoisomerism"
+    }
+  },
+  "sem1_che_2022_60_q8_s2": {
+    "text": "Differentiate between the following:",
+    "body": "*Note: The listed comparison pairs are **missing** from the digitized text.* Refer to the printed paper sheet for the exact pairs.",
+    "citation": {
+      "label": "Wikipedia · Stereoisomerism",
+      "url": "https://en.wikipedia.org/wiki/Stereoisomerism"
+    }
+  },
+  "sem1_che_2022_60_q9_s1": {
+    "text": "Explain the following:",
+    "body": "*Note: The listed reaction/explanation items are **missing** from the digitized text.* Refer to the printed paper sheet.",
+    "citation": {
+      "label": "Wikipedia · Diels–Alder reaction",
+      "url": "https://en.wikipedia.org/wiki/Diels%E2%80%93Alder_reaction"
+    }
+  },
+  "sem1_che_2022_60_q9_s2": {
+    "text": "Arrange the following carbocations in order of increasing stability with suitable reasons:",
+    "body": "*Note: The specific list of carbocations is **missing** from the digitized text.* General increasing stability order: $\\text{Vinyl} < \\text{CH}_3^+ < 1^\\circ < 2^\\circ < 3^\\circ < \\text{Allylic/Benzylic}$ (via inductive $+I$, hyperconjugation, and resonance).",
+    "citation": {
+      "label": "Wikipedia · Carbocation",
+      "url": "https://en.wikipedia.org/wiki/Carbocation"
+    }
+  },
+  "sem1_che_2021_61_q1_s3": {
+    "text": "What are the shapes of \\( \\text{BF}_3 \\) and \\( \\text{ClF}_3 \\) molecules?",
+    "body": "- **$\\text{BF}_3$:** 3 BP, 0 LP ($sp^2$) → **Trigonal planar** ($120^\\circ$).\n- **$\\text{ClF}_3$:** 3 BP, 2 LP ($sp^3d$) → **T-shaped** (two lone pairs occupy equatorial positions).",
+    "citation": {
+      "label": "Wikipedia · VSEPR theory",
+      "url": "https://en.wikipedia.org/wiki/VSEPR_theory"
+    }
+  },
+  "sem1_che_2021_61_q1_s4": {
+    "text": "Out of \\( \\text{NH}_3 \\), \\( \\text{PH}_3 \\), \\( \\text{AsH}_2 \\) and \\( \\text{SbH}_2 \\), which possesses largest bond angle? Give reason.",
+    "body": "*(Note: OCR printed `AsH_2, SbH_2` for $\\text{AsH}_3, \\text{SbH}_3$.)* **$\\text{NH}_3$** has the largest bond angle ($\\approx 107^\\circ$) because nitrogen is smallest and most electronegative, pulling bonding pairs closer to itself and increasing BP–BP repulsion.",
+    "citation": {
+      "label": "Wikipedia · VSEPR theory",
+      "url": "https://en.wikipedia.org/wiki/VSEPR_theory"
+    }
+  },
+  "sem1_che_2021_61_q1_s5": {
+    "text": "Out of \\( \\text{Cr}^{2+} \\) and \\( \\text{Cr}^{3+} \\), which one is stable in aqueous solution?",
+    "body": "**$\\text{Cr}^{3+}$** ($3d^3$) is more stable in aqueous solution because its half-filled **$t_{2g}^3$** subshell maximizes CFSE ($-1.2\\Delta_o$) in octahedral aqua complexes.",
+    "citation": {
+      "label": "Wikipedia · Crystal field theory",
+      "url": "https://en.wikipedia.org/wiki/Crystal_field_theory"
+    }
+  },
+  "sem1_che_2021_61_q1_s6": {
+    "text": "\\( \\text{Cu}^+ \\) is colourless but \\( \\text{Cu}^{2+} \\) is coloured. Why?",
+    "body": "**$\\text{Cu}^+$** ($3d^{10}$) has no unpaired electrons and cannot undergo **$d$–$d$ transitions** (colorless). **$\\text{Cu}^{2+}$** ($3d^9$) has 1 unpaired electron, absorbing visible red/orange light for **$d$–$d$ transitions** (appears **blue**).",
+    "citation": {
+      "label": "Wikipedia · Crystal field theory",
+      "url": "https://en.wikipedia.org/wiki/Crystal_field_theory"
+    }
+  },
+  "sem1_che_2021_61_q1_s10": {
+    "text": "The presence of \\( \\text{CO}_2 \\) in boiler feed water should be avoided. Why?",
+    "body": "Dissolved **$\\text{CO}_2$** forms weak carbonic acid ($\\text{H}_2\\text{CO}_3$), lowering pH and causing **acidic corrosion** of boiler tubes and condensate lines.",
+    "citation": {
+      "label": "Wikipedia · Boiler water",
+      "url": "https://en.wikipedia.org/wiki/Boiler_water"
+    }
+  },
+  "sem1_che_2021_61_q2_s1": {
+    "text": "A water sample had the following constituents per litre:",
+    "body": "*Note: The water-constituent table was omitted in the digitized text.* Convert each salt to ppm $\\text{CaCO}_3$ eq. ($\\text{conc.} \\times \\frac{100}{M}$) and apply lime–soda formulas once the original table is available.",
+    "citation": {
+      "label": "Wikipedia · Water hardness",
+      "url": "https://en.wikipedia.org/wiki/Water_hardness"
+    }
+  },
+  "sem1_che_2021_61_q2_s2": {
+    "text": "In an experiment to determine the hardness of a sample of water, 50 mL of \\( N/50 \\, \\text{Na}_2\\text{CO}_3 \\) solution was added to 200 mL of water sample. After complete precipitation of insoluble carbonate, the unreacted \\( \\text{Na}_2\\text{CO}_3 \\) was titrated against \\( N/50 \\, \\text{H}_2\\text{SO}_4 \\) solution, when 20 mL of acid was required. Calculate the hardness and comment on the nature of hardness so determined.",
+    "body": "**Given:** 200 mL water + 50 mL N/50 $\\text{Na}_2\\text{CO}_3$; back-titrated with 20 mL N/50 $\\text{H}_2\\text{SO}_4$.\n- Consumed N/50 $\\text{Na}_2\\text{CO}_3 = 50 - 20 = 30\\text{ mL}$ ($equiv 30\\text{ mg CaCO}_3$).\n- **Hardness:** $\\dfrac{30\\text{ mg}}{200\\text{ mL}} \\times 1000 = \\mathbf{150\\text{ ppm CaCO}_3\\text{ eq.}}$ *(reflects **permanent / non-carbonate** hardness precipitated by $\\text{Na}_2\\text{CO}_3$).*",
+    "citation": {
+      "label": "Wikipedia · Water hardness",
+      "url": "https://en.wikipedia.org/wiki/Water_hardness"
+    }
+  },
+  "sem1_che_2021_61_q3_s1": {
+    "text": "Write short notes on the following:",
+    "body": "*Note: The short-note topic list was omitted in the digitized paper text.* Refer to the printed sheet for the specific items.",
+    "citation": {
+      "label": "Wikipedia · Quantum number",
+      "url": "https://en.wikipedia.org/wiki/Quantum_number"
+    }
+  },
+  "sem1_che_2021_61_q3_s2": {
+    "text": "How many photons of light having a wavelength of 3000 Å are necessary to provide 1 J of energy? \\( (h = 6 \\cdot 626 \\times 10^{-34} \\, \\text{J-s}) \\)",
+    "body": "**Given:** $\\lambda = 3000\\text{ \\AA} = 3.0\\times 10^{-7}\\text{ m}$, $h = 6.626\\times 10^{-34}\\text{ J}\\cdot\\text{s}$, $c = 3\\times 10^8\\text{ m/s}$.\n$$E_{\\text{photon}} = \\frac{hc}{\\lambda} = 6.626\\times 10^{-19}\\text{ J} \\implies N = \\frac{1}{6.626\\times 10^{-19}} \\approx \\mathbf{1.51 \\times 10^{18}\\text{ photons}}$$",
+    "citation": {
+      "label": "Wikipedia · Photoelectric effect",
+      "url": "https://en.wikipedia.org/wiki/Photoelectric_effect"
+    }
+  },
+  "sem1_che_2021_61_q4_s1": {
+    "text": "Explain the behaviour of CO as ligand with different metal ions using molecular orbital theory.",
+    "body": "**CO as a Ligand (MO Theory):** CO's HOMO ($5\\sigma$, localized mainly on C) acts as a **$\\sigma$-donor** into empty metal orbitals, while CO's low-lying empty LUMOs ($2\\pi^*$) accept **$\\pi$-backdonation** from filled metal $d$-orbitals. This **synergistic $\\sigma$-donation + $\\pi$-backbonding** makes CO a very **strong-field ligand** (high $\\Delta_o$, low-spin complexes) stabilizing low oxidation states (e.g., $\\text{Ni(CO)}_4, \\text{Fe(CO)}_5$).",
+    "citation": {
+      "label": "Wikipedia · Metal carbonyl",
+      "url": "https://en.wikipedia.org/wiki/Metal_carbonyl"
+    }
+  },
+  "sem1_che_2021_61_q4_s2": {
+    "text": "Draw the MO energy-level diagram for NO molecule. Using this diagram, calculate and explain bond order and magnetic behaviour of (i) NO, (ii) \\( \\text{NO}^+ \\) and (iii) \\( \\text{NO}^- \\).",
+    "body": "**NO (15 $e^-$):** $(\\sigma_{1s})^2(\\sigma^*_{1s})^2(\\sigma_{2s})^2(\\sigma^*_{2s})^2(\\sigma_{2p_z})^2(\\pi_{2p_x})^2(\\pi_{2p_y})^2(\\pi^*_{2p_x})^1$.\n- **(i) NO** (15 $e^-$): BO $= \\mathbf{2.5}$, **paramagnetic** (1 unpaired $e^-$).\n- **(ii) $\\text{NO}^+$** (14 $e^-$): BO $= \\mathbf{3.0}$, **diamagnetic**.\n- **(iii) $\\text{NO}^-$** (16 $e^-$): BO $= \\mathbf{2.0}$, **paramagnetic** (2 unpaired $e^-$).",
+    "citation": {
+      "label": "Wikipedia · Molecular orbital theory",
+      "url": "https://en.wikipedia.org/wiki/Molecular_orbital_theory"
+    }
+  },
+  "sem1_che_2021_61_q5_s1": {
+    "text": "Which type of electronic transition(s) is/are observed in UV-visible spectrum of aniline in the range 200 nm to 900 nm? Justify your answer with suitable figure.",
+    "body": "In **aniline** ($\\text{C}_6\\text{H}_5\\text{NH}_2$) between 200–900 nm, **$\\pi \\to \\pi^*$** aromatic ring transitions appear strongly (shifted red by $-\\text{NH}_2$ lone-pair conjugation: ~230 nm *E*-band and ~280 nm *B*-band); weak **$n \\to \\pi^*$ / $n \\to \\sigma^*$** involvement enhances the *B*-band intensity.",
+    "citation": {
+      "label": "Wikipedia · Beer–Lambert law",
+      "url": "https://en.wikipedia.org/wiki/Beer%E2%80%93Lambert_law"
+    }
+  },
+  "sem1_che_2021_61_q5_s2": {
+    "text": "The internuclear distance of NaCl is \\( 2 \\cdot 36 \\times 10^{-10} \\, \\text{m} \\). Calculate the reduced mass and moment of inertia of NaCl. (Atomic mass of Cl = \\( 35 \\times 10^{-3} \\, \\text{kg mol}^{-1} \\) and Na = \\( 23 \\times 10^{-3} \\, \\text{kg mol}^{-1} \\))",
+    "body": "**Given:** $M_{\\text{Na}} = 23\\times 10^{-3}$, $M_{\\text{Cl}} = 35\\times 10^{-3}\\text{ kg/mol}$, $r = 2.36\\times 10^{-10}\\text{ m}$.\n- **Reduced mass:** $\\mu \\approx \\mathbf{2.305 \\times 10^{-26}\\text{ kg}}$\n- **Moment of inertia:** $I = \\mu r^2 \\approx \\mathbf{1.284 \\times 10^{-45}\\text{ kg}\\cdot\\text{m}^2}$",
+    "citation": {
+      "label": "Wikipedia · Reduced mass",
+      "url": "https://en.wikipedia.org/wiki/Reduced_mass"
+    }
+  },
+  "sem1_che_2021_61_q5_s3": {
+    "text": "Calculate the force constant for CO, if it absorbs at \\( 2 \\cdot 143 \\times 10^{5} \\, \\text{m}^{-1} \\). (Atomic mass of C = \\( 12 \\times 10^{-3} \\, \\text{kg mol}^{-1} \\) and O = \\( 16 \\times 10^{-3} \\, \\text{kg mol}^{-1} \\))",
+    "body": "**Given:** $\\bar{\\nu} = 2.143\\times 10^5\\text{ m}^{-1}$, $\\mu_{\\text{CO}} = 1.1387\\times 10^{-26}\\text{ kg}$.\n$$k = 4\\pi^2 c^2 \\bar{\\nu}^2 \\mu \\approx \\mathbf{1858\\text{ N/m}}$$",
+    "citation": {
+      "label": "Wikipedia · Infrared spectroscopy",
+      "url": "https://en.wikipedia.org/wiki/Infrared_spectroscopy"
+    }
+  },
+  "sem1_che_2021_61_q6_s1": {
+    "text": "How many types of \\( ^{1}\\text{H} \\) NMR signals are expected for (i) \\( \\text{CH}_3\\text{COOCH}_2\\text{CH}_3 \\) and (ii) \\( \\text{CH}_3\\text{CHCl}_2 \\)? Mention the relative intensity ratio for the signal(s) observed for (i) and (ii).",
+    "body": "- **(i) $\\text{CH}_3\\text{COOCH}_2\\text{CH}_3$ (ethyl acetate):** **3 distinct $^1\\text{H}$ NMR signals**, relative intensity ratio **3 : 2 : 3** ($-\\text{CH}_3$ singlet, $-\\text{OCH}_2-$ quartet, $-\\text{CH}_3$ triplet).\n- **(ii) $\\text{CH}_3\\text{CHCl}_2$:** **2 distinct $^1\\text{H}$ NMR signals**, ratio **3 : 1** ($-\\text{CH}_3$ doublet, $-\\text{CHCl}_2$ quartet).",
+    "citation": {
+      "label": "Wikipedia · Nuclear magnetic resonance",
+      "url": "https://en.wikipedia.org/wiki/Nuclear_magnetic_resonance"
+    }
+  },
+  "sem1_che_2021_61_q6_s2": {
+    "text": "0-6 mol of \\( \\text{NH}_3 \\) at 25°C occupies a volume of 3 dm³. Calculate the pressure using van der Waals equation \\( (a = 0.417 \\, \\text{N m}^4 \\, \\text{mol}^{-2} \\) and \\( b = 0.037 \\times 10^{-3} \\, \\text{m}^3 \\, \\text{mol}^{-1}) \\). Compare the above result with the pressure calculated using ideal gas equation.",
+    "body": "**Given:** $n = 0.6\\text{ mol}$, $T = 298.15\\text{ K}$, $V = 3\\times 10^{-3}\\text{ m}^3$, $a = 0.417$, $b = 0.037\\times 10^{-3}$, $R = 8.314$.\n- **Van der Waals:** $P_{\\text{vdW}} = \\dfrac{0.6(8.314)(298.15)}{3\\times 10^{-3} - 0.6(0.037\\times 10^{-3})} - \\dfrac{0.417(0.36)}{9\\times 10^{-6}} \\approx \\mathbf{482.78\\text{ kPa}}$\n- **Ideal gas:** $P_{\\text{id}} = \\dfrac{0.6(8.314)(298.15)}{3\\times 10^{-3}} \\approx \\mathbf{495.76\\text{ kPa}}$ *(real gas is ~13.0 kPa lower due to intermolecular attractions).*",
+    "citation": {
+      "label": "Wikipedia · Van der Waals equation",
+      "url": "https://en.wikipedia.org/wiki/Van_der_Waals_equation"
+    }
+  },
+  "sem1_che_2021_61_q7_s1": {
+    "text": "7 mol of a monatomic ideal gas are compressed reversibly and adiabatically. The initial volume is 15 dm³ and the final volume is 9 dm³. The initial temperature is 27 °C. (i) What would be the final temperature in this process? (ii) Calculate w, q and ΔU for the process. Given, \\( C_v = 20 \\cdot 91 \\, \\text{J K}^{-1} \\, \\text{mol}^{-1} \\) and \\( \\gamma = 1 \\cdot 4 \\).",
+    "body": "**Given:** $n = 7\\text{ mol}$, $V_1 = 15\\text{ dm}^3$, $V_2 = 9\\text{ dm}^3$, $T_1 = 300.15\\text{ K}$, $C_v = 20.91\\text{ J K}^{-1}\\text{mol}^{-1}$, $\\gamma = 1.4$.\n- **(i) Final temperature:**\n  $$T_2 = T_1\\left(\\frac{V_1}{V_2}\\right)^{\\gamma - 1} = 300.15\\left(\\frac{15}{9}\\right)^{0.4} \\approx \\mathbf{368.19\\text{ K}} \\quad (95.04^\\circ\\text{C})$$\n- **(ii) Thermodynamic quantities (adiabatic reversible):**\n  - **$q = 0$**\n  - **$\\Delta U = nC_v(T_2 - T_1) = 7(20.91)(68.04) \\approx \\mathbf{+9.96\\text{ kJ}}$**\n  - **$w = \\Delta U \\approx \\mathbf{+9.96\\text{ kJ}}$** *(work done **on** the gas).*",
+    "citation": {
+      "label": "Wikipedia · Van der Waals equation",
+      "url": "https://en.wikipedia.org/wiki/Van_der_Waals_equation"
+    }
+  },
+  "sem1_che_2021_61_q7_s2": {
+    "text": "Write a cell representation (in proper cell representation) whose cell reaction is \\( \\text{AgCl} \\rightarrow \\text{Ag}^+ + \\text{Cl}^- \\), using the following standard electrode potentials at 298 K:",
+    "body": "*Note: Standard electrode potential values ($E^\\circ$) were dropped in OCR.* Proper cell representation for $\\text{AgCl(s)} \\to \\text{Ag}^+ + \\text{Cl}^-$:\n$$\\text{Ag(s)}\\mid \\text{Ag}^+(\\text{aq}) \\parallel \\text{Cl}^-(\\text{aq})\\mid \\text{AgCl(s)}\\mid \\text{Ag(s)}$$",
+    "citation": {
+      "label": "Wikipedia · Nernst equation",
+      "url": "https://en.wikipedia.org/wiki/Nernst_equation"
+    }
+  },
+  "sem1_che_2021_61_q8_s1": {
+    "text": "Write notes on the following:",
+    "body": "*Note: The listed short-note topics are missing from the digitized text.* Refer to the printed paper sheet.",
+    "citation": {
+      "label": "Wikipedia · Stereoisomerism",
+      "url": "https://en.wikipedia.org/wiki/Stereoisomerism"
+    }
+  },
+  "sem1_che_2021_61_q8_s2": {
+    "text": "Differentiate between the following:",
+    "body": "*Note: The listed comparison pairs are missing from the digitized text.* Refer to the printed paper sheet.",
+    "citation": {
+      "label": "Wikipedia · Stereoisomerism",
+      "url": "https://en.wikipedia.org/wiki/Stereoisomerism"
+    }
+  },
+  "sem1_che_2021_61_q9_s1": {
+    "text": "Explain the following:",
+    "body": "*Note: The specific items to explain are missing from the digitized text.* Refer to the printed paper sheet.",
+    "citation": {
+      "label": "Wikipedia · Diels–Alder reaction",
+      "url": "https://en.wikipedia.org/wiki/Diels%E2%80%93Alder_reaction"
+    }
+  },
+  "sem1_che_2021_61_q9_s2": {
+    "text": "Arrange the following carbocations in order of increasing stability with suitable reasons:",
+    "body": "*Note: The specific carbocation list is missing from the digitized text.* General increasing stability order: $\\text{Vinyl} < \\text{CH}_3^+ < 1^\\circ < 2^\\circ < 3^\\circ < \\text{Allylic/Benzylic}$.",
+    "citation": {
+      "label": "Wikipedia · Carbocation",
+      "url": "https://en.wikipedia.org/wiki/Carbocation"
+    }
+  },
+  "sem1_che_2021_61_q9_s3": {
+    "text": "Write short notes on the following:",
+    "body": "*Note: The short-note topic list is missing from the digitized text.* Refer to the printed paper sheet.",
+    "citation": {
+      "label": "Wikipedia · Diels–Alder reaction",
+      "url": "https://en.wikipedia.org/wiki/Diels%E2%80%93Alder_reaction"
+    }
+  },
+  "sem1_che_2021_62_q1_s1": {
+    "text": "What are the shapes of \\( \\text{NF}_3 \\), \\( \\text{BF}_3 \\) and \\( \\text{ClF}_3 \\) molecules?",
+    "body": "- **$\\text{NF}_3$:** 3 BP, 1 LP ($sp^3$) → **Trigonal pyramidal**\n- **$\\text{BF}_3$:** 3 BP, 0 LP ($sp^2$) → **Trigonal planar**\n- **$\\text{ClF}_3$:** 3 BP, 2 LP ($sp^3d$) → **T-shaped**",
+    "citation": {
+      "label": "Wikipedia · VSEPR theory",
+      "url": "https://en.wikipedia.org/wiki/VSEPR_theory"
+    }
+  },
+  "sem1_che_2021_62_q1_s2": {
+    "text": "How many \\( \\text{sp}^3 \\)-, \\( \\text{sp}^2 \\)- and sp-hybridized carbon atoms are present in \\( (\\text{CH}_3)_2\\text{CH}-\\text{CH}=\\text{CH}-\\text{C}=\\text{C}-\\text{CH}=\\text{CH}_2 \\)?",
+    "body": "*(Note: OCR printed `-C=C-` for the internal alkyne `-C≡C-`.)* In $(\\text{CH}_3)_2\\text{CH–CH=CH–C}\\equiv\\text{C–CH=CH}_2$:\n- **$sp^3$ carbons:** **3** (two $-\\text{CH}_3$ and one $-\\text{CH}-$)\n- **$sp^2$ carbons:** **4** (two alkene pairs)\n- **$sp$ carbons:** **2** (the $-\\text{C}\\equiv\\text{C}-$ triple bond).",
+    "citation": {
+      "label": "Wikipedia · Orbital hybridisation",
+      "url": "https://en.wikipedia.org/wiki/Orbital_hybridisation"
+    }
+  },
+  "sem1_che_2021_62_q1_s3": {
+    "text": "Arrange molecular species \\( \\text{N}_2 \\), \\( \\text{N}_2^+ \\), \\( \\text{N}_2^- \\) and \\( \\text{N}_2^{2-} \\) in increasing order of stability.",
+    "body": "Bond orders: $\\text{N}_2$ = **3.0**, $\\text{N}_2^+$ = **2.5**, $\\text{N}_2^-$ = **2.5** (extra $e^-$ in $\\pi^*$ → slightly weaker than $\\text{N}_2^+$), $\\text{N}_2^{2-}$ = **2.0**.\n**Increasing stability order:** $\\mathbf{\\text{N}_2^{2-} < \\text{N}_2^- < \\text{N}_2^+ < \\text{N}_2}$.",
+    "citation": {
+      "label": "Wikipedia · Molecular orbital theory",
+      "url": "https://en.wikipedia.org/wiki/Molecular_orbital_theory"
+    }
+  },
+  "sem1_che_2021_62_q1_s5": {
+    "text": "What type of magnetism is exhibited by \\( [\\text{Mn(H}_2\\text{O)}_6]^{2+} \\) ion?",
+    "body": "$\\text{Mn}^{2+}$ is high-spin $3d^5$ ($t_{2g}^3 e_g^2$, weak-field $\\text{H}_2\\text{O}$ ligand) with **5 unpaired electrons** → strongly **paramagnetic** ($\\mu \\approx 5.92\\text{ BM}$).",
+    "citation": {
+      "label": "Wikipedia · Crystal field theory",
+      "url": "https://en.wikipedia.org/wiki/Crystal_field_theory"
+    }
+  },
+  "sem1_che_2021_62_q1_s7": {
+    "text": "Name any two coagulants.",
+    "body": "Two common **coagulants** used in water treatment: **Alum** ($\\text{K}_2\\text{SO}_4\\cdot\\text{Al}_2(\\text{SO}_4)_3\\cdot 24\\text{H}_2\\text{O}$) and **Sodium aluminate** ($\\text{NaAlO}_2$) *(or ferric chloride, $\\text{FeCl}_3$)*.",
+    "citation": {
+      "label": "Wikipedia · Water hardness",
+      "url": "https://en.wikipedia.org/wiki/Water_hardness"
+    }
+  },
+  "sem1_che_2021_62_q1_s9": {
+    "text": "Under what condition, \\( \\Delta H = \\Delta U \\)?",
+    "body": "Since $\\Delta H = \\Delta U + \\Delta(PV) = \\Delta U + \\Delta n_g RT$, we have **$\\Delta H = \\Delta U$** when: (1) the reaction occurs at **constant volume** ($\\Delta V = 0$) with $\\Delta P = 0$, or (2) there is **no change in moles of gas** ($\\Delta n_g = 0$, e.g., condensed-phase reactions).",
+    "citation": {
+      "label": "Wikipedia · Van der Waals equation",
+      "url": "https://en.wikipedia.org/wiki/Van_der_Waals_equation"
+    }
+  },
+  "sem1_che_2021_62_q1_s10": {
+    "text": "What type of transition can take place in \\( \\text{CH}_3\\text{NO}_2 \\) in UV spectroscopy?",
+    "body": "In **nitromethane ($\\text{CH}_3\\text{NO}_2$)**, the $-\\text{NO}_2$ group shows **$\\pi \\to \\pi^*$** (~210 nm, strong) and **$n \\to \\pi^*$** (~270 nm, weak) UV electronic transitions.",
+    "citation": {
+      "label": "Wikipedia · Beer–Lambert law",
+      "url": "https://en.wikipedia.org/wiki/Beer%E2%80%93Lambert_law"
+    }
+  },
+  "sem1_che_2021_62_q2_s2": {
+    "text": "How many photons of light having a wavelength of 4000 Å are necessary to provide 1 J of energy? \\( (h = 6 \\cdot 626 \\times 10^{-34} \\, \\text{J-s}) \\).",
+    "body": "For $\\lambda = 4000\\text{ \\AA} = 4\\times 10^{-7}\\text{ m}$: $E_{\\text{ph}} = hc/\\lambda \\approx 4.9695\\times 10^{-19}\\text{ J} \\implies N = \\mathbf{2.01 \\times 10^{18}\\text{ photons}}$.",
+    "citation": {
+      "label": "Wikipedia · Photoelectric effect",
+      "url": "https://en.wikipedia.org/wiki/Photoelectric_effect"
+    }
+  },
+  "sem1_che_2021_62_q2_s3": {
+    "text": "If the electron in an unexcited hydrogen atom is excited by absorption of \\( 1.76 \\times 10^{-18} \\, \\text{J} \\) per atom, what would be the wavelength of radiation emitted when the atom returns to its ground state? \\( (c = 3 \\times 10^8 \\, \\text{m s}^{-1}, \\, h = 6 \\cdot 626 \\times 10^{-34} \\, \\text{J-s}) \\)",
+    "body": "**Given:** $\\Delta E = 1.76\\times 10^{-18}\\text{ J}$.\n$$\\lambda = \\frac{hc}{\\Delta E} = \\frac{6.626\\times 10^{-34} \\times 3\\times 10^8}{1.76\\times 10^{-18}} \\approx 1.1294\\times 10^{-7}\\text{ m} = \\mathbf{112.94\\text{ nm}}$$ *(UV region).*",
+    "citation": {
+      "label": "Wikipedia · Photoelectric effect",
+      "url": "https://en.wikipedia.org/wiki/Photoelectric_effect"
+    }
+  },
+  "sem1_che_2021_62_q3_s1": {
+    "text": "Draw the MO energy level diagram for \\( \\text{B}_2 \\) and based on the diagram, explain the magnetic property observed in \\( \\text{B}_2 \\).",
+    "body": "**$\\text{B}_2$ (10 electrons, $s$–$p$ mixing active):** $(\\sigma_{1s})^2(\\sigma^*_{1s})^2(\\sigma_{2s})^2(\\sigma^*_{2s})^2(\\pi_{2p_x})^1(\\pi_{2p_y})^1$.\n- **Bond order:** $\\frac{1}{2}(6 - 4) = \\mathbf{1.0}$.\n- **Magnetism:** **Paramagnetic** (2 unpaired electrons occupying degenerate $\\pi_{2p_x}$ and $\\pi_{2p_y}$ bonding MOs per Hund's rule).",
+    "citation": {
+      "label": "Wikipedia · Molecular orbital theory",
+      "url": "https://en.wikipedia.org/wiki/Molecular_orbital_theory"
+    }
+  },
+  "sem1_che_2021_62_q3_s2": {
+    "text": "Which type of isomerism is observed with the metal complex having molecular formula, \\( \\text{CoBr(SO}_4) \\cdot \\text{5NH}_3 \\)? Draw their structures. Write one chemical test (reaction) in favour of each structure.",
+    "body": "**Ionization Isomerism:**\n1. **$[\\text{Co(NH}_3)_5\\text{Br}]\\text{SO}_4$** (red-violet): releases free **$\\text{SO}_4^{2-}$** → white ppt with **$\\text{BaCl}_2$** solution (no ppt with $\\text{AgNO}_3$).\n2. **$[\\text{Co(NH}_3)_5\\text{SO}_4]\\text{Br}$** (red): releases free **$\\text{Br}^-$** → pale-yellow ppt with **$\\text{AgNO}_3$** solution (no ppt with $\\text{BaCl}_2$).",
+    "citation": {
+      "label": "Wikipedia · Coordination complex",
+      "url": "https://en.wikipedia.org/wiki/Coordination_complex"
+    }
+  },
+  "sem1_che_2021_62_q4_s1": {
+    "text": "Calculate the frequency (in Hz and cm⁻¹) of O-H bond, if the force constant and reduced mass of the atom pair are 770 N m⁻¹ and \\( 1.563 \\times 10^{-27} \\, \\text{kg} \\) respectively.",
+    "body": "**Given:** $k = 770\\text{ N/m}$, $\\mu = 1.563\\times 10^{-27}\\text{ kg}$.\n$$\\nu = \\frac{1}{2\\pi}\\sqrt{\\frac{k}{\\mu}} = \\frac{1}{2\\pi}\\sqrt{\\frac{770}{1.563\\times 10^{-27}}} \\approx \\mathbf{1.117 \\times 10^{14}\\text{ Hz}}$$\n$$\\bar{\\nu} = \\frac{\\nu}{c} = \\frac{1.1171\\times 10^{14}}{3\\times 10^{10}\\text{ cm/s}} \\approx \\mathbf{3723.6\\text{ cm}^{-1}}$$",
+    "citation": {
+      "label": "Wikipedia · Infrared spectroscopy",
+      "url": "https://en.wikipedia.org/wiki/Infrared_spectroscopy"
+    }
+  },
+  "sem1_che_2021_62_q4_s2": {
+    "text": "Microwave spectrum of gaseous HCl molecule exhibits a series of equally spaced lines with interspacing of 20-7 cm⁻¹. Calculate the internuclear distance of HCl molecule.",
+    "body": "**Given:** Line spacing $2B = 20.7\\text{ cm}^{-1} \\implies B = 10.35\\text{ cm}^{-1} = 1035\\text{ m}^{-1}$.\n- $I = \\dfrac{h}{8\\pi^2 c B} = \\dfrac{6.626\\times 10^{-34}}{8\\pi^2(3\\times 10^8)(1035)} \\approx 2.703\\times 10^{-47}\\text{ kg}\\cdot\\text{m}^2$.\n- $\\mu_{\\text{HCl}} = \\dfrac{1.008\\times 35.45}{36.458}\\times 1.6605\\times 10^{-27} \\approx 1.628\\times 10^{-27}\\text{ kg}$.\n- **Internuclear distance:** $r = \\sqrt{\\dfrac{I}{\\mu}} \\approx \\mathbf{1.289\\times 10^{-10}\\text{ m}} = \\mathbf{128.9\\text{ pm}}$.",
+    "citation": {
+      "label": "Wikipedia · Reduced mass",
+      "url": "https://en.wikipedia.org/wiki/Reduced_mass"
+    }
+  },
+  "sem1_che_2021_62_q4_s3": {
+    "text": "Draw a relative energy diagram showing \\( \\sigma \\), \\( \\pi \\), \\( n \\), \\( \\pi^* \\) and \\( \\sigma^* \\) energy levels. Using this diagram, discuss the variation of energy levels for \\( \\pi \\rightarrow \\pi^* \\) and \\( n \\rightarrow \\pi^* \\) transitions with increase in solvent polarity qualitatively.",
+    "body": "Energy ordering: $\\sigma < \\pi < n < \\pi^* < \\sigma^*$. Increasing **solvent polarity**:\n- **$\\pi \\to \\pi^*$:** Polar excited state stabilized **more** than ground state → **red shift (bathochromic)**, lower $\\Delta E$.\n- **$n \\to \\pi^*$:** Polar solvent H-bonds strongly to lone pair ($n$) in ground state, stabilizing it more → **blue shift (hypsochromic)**, higher $\\Delta E$.",
+    "citation": {
+      "label": "Wikipedia · Beer–Lambert law",
+      "url": "https://en.wikipedia.org/wiki/Beer%E2%80%93Lambert_law"
+    }
+  },
+  "sem1_che_2021_62_q5_s1": {
+    "text": "At what frequency shift from TMS, would a group of nuclei with δ = 7.50 resonate in an NMR spectrometer operating at 500 MHz?",
+    "body": "$$\\Delta\\nu = \\delta \\times \\nu_0 = 7.50 \\times 500 = \\mathbf{3750\\text{ Hz}}$$",
+    "citation": {
+      "label": "Wikipedia · Nuclear magnetic resonance",
+      "url": "https://en.wikipedia.org/wiki/Nuclear_magnetic_resonance"
+    }
+  },
+  "sem1_che_2021_62_q5_s2": {
+    "text": "Write the number of \\( ^{1}\\text{H} \\)-NMR signals and splitting pattern of the signals (singlet, doublet, etc.) due to spin-spin coupling for the following molecules with proper justification:",
+    "body": "*Note: The list of molecules to analyze was omitted in the digitized text.* Apply the **$(n+1)$ splitting rule** once the molecules are available ($n$ = equivalent vicinal protons).",
+    "citation": {
+      "label": "Wikipedia · Nuclear magnetic resonance",
+      "url": "https://en.wikipedia.org/wiki/Nuclear_magnetic_resonance"
+    }
+  },
+  "sem1_che_2021_62_q5_s3": {
+    "text": "Use the equation of state of van der Waals to calculate the pressure of 5 moles of \\( \\text{NH}_3(g) \\) occupying a volume of 7 L at 373 K. (Given, \\( a = 4 \\cdot 17 \\, \\text{L}^2 \\, \\text{atm mol}^{-2} \\), \\( b = 0 \\cdot 0371 \\, \\text{L mol}^{-1} \\)). Compare the above result with the pressure calculated using ideal gas equation.",
+    "body": "**Given:** $n = 5\\text{ mol}$, $V = 7\\text{ L}$, $T = 373\\text{ K}$, $a = 4.17$, $b = 0.0371$, $R = 0.08206\\text{ L atm mol}^{-1}\\text{K}^{-1}$.\n- **Van der Waals:** $P_{\\text{vdW}} = \\dfrac{5(0.08206)(373)}{7 - 5(0.0371)} - \\dfrac{4.17(25)}{49} \\approx \\mathbf{20.33\\text{ atm}}$.\n- **Ideal gas:** $P_{\\text{id}} = \\dfrac{5(0.08206)(373)}{7} \\approx \\mathbf{21.86\\text{ atm}}$ *(real pressure is ~1.53 atm lower).*",
+    "citation": {
+      "label": "Wikipedia · Van der Waals equation",
+      "url": "https://en.wikipedia.org/wiki/Van_der_Waals_equation"
+    }
+  },
+  "sem1_che_2021_62_q6_s1": {
+    "text": "1 mole of an ideal gas expands isothermally and reversibly from 5 dm³ to 10 dm³ at 300 K. Calculate \\( q \\), \\( w \\), \\( \\Delta U \\), \\( \\Delta H \\), \\( \\Delta G \\) and \\( \\Delta A \\).",
+    "body": "**Given:** $n = 1\\text{ mol}$ ideal gas, isothermal reversible ($T = 300\\text{ K}$), $V_1 = 5\\text{ dm}^3 \\to V_2 = 10\\text{ dm}^3$.\n- **$\\Delta U = 0$**, **$\\Delta H = 0$** (ideal gas depends only on $T$).\n- **$q = nRT\\ln(V_2/V_1) = 8.314(300)\\ln 2 \\approx \\mathbf{+1728.8\\text{ J}}$**.\n- **$w = -q \\approx \\mathbf{-1728.8\\text{ J}}$** (IUPAC: work done by gas).\n- **$\\Delta G = \\Delta A = -nRT\\ln(V_2/V_1) \\approx \\mathbf{-1728.8\\text{ J}}$**.",
+    "citation": {
+      "label": "Wikipedia · Van der Waals equation",
+      "url": "https://en.wikipedia.org/wiki/Van_der_Waals_equation"
+    }
+  },
+  "sem1_che_2021_62_q6_s2": {
+    "text": "Design electrochemical cells (in proper cell representation/notation) in which each of the following reactions occurs:",
+    "body": "*Note: The specific chemical reactions were omitted in the digitized text.* Write oxidation half-cell on the **left (anode)** and reduction half-cell on the **right (cathode)** separated by a salt bridge ($parallel$).",
+    "citation": {
+      "label": "Wikipedia · Nernst equation",
+      "url": "https://en.wikipedia.org/wiki/Nernst_equation"
+    }
+  },
+  "sem1_che_2021_62_q7_s1": {
+    "text": "Write the principle for lime soda process for softening of hard water.",
+    "body": "**Lime–Soda Principle:** Adding calculated quantities of **slaked lime ($\\text{Ca(OH)}_2$)** and **soda ash ($\\text{Na}_2\\text{CO}_3$)** converts soluble $\\text{Ca}^{2+}$ and $\\text{Mg}^{2+}$ hardness salts into insoluble **$\\text{CaCO}_3$** and **$\\text{Mg(OH)}_2$** precipitates removed by sedimentation/filtration.",
+    "citation": {
+      "label": "Wikipedia · Water hardness",
+      "url": "https://en.wikipedia.org/wiki/Water_hardness"
+    }
+  },
+  "sem1_che_2021_62_q7_s2": {
+    "text": "Calculate the amount of lime and soda required for the softening of a million litres of hard water containing \\( \\text{CaCO}_3 = 25 \\, ppm \\), \\( \\text{MgCO}_3 = 144 \\, ppm \\), \\( \\text{CaCl}_2 = 111 \\, ppm \\), \\( \\text{MgCl}_2 = 95 \\, ppm \\), \\( \\text{Na}_2\\text{SO}_4 = 15 \\, ppm \\), \\( \\text{Fe}_2\\text{O}_3 = 25 \\, ppm \\).",
+    "body": "**Convert to ppm $\\text{CaCO}_3$ eq.** ($V = 10^6\\text{ L}$; $\\text{Na}_2\\text{SO}_4, \\text{Fe}_2\\text{O}_3$ ignored):\n- $\\text{CaCO}_3$: $25 \\times \\frac{100}{100} = 25\\text{ ppm}$ *(1× lime)*\n- $\\text{MgCO}_3$: $144 \\times \\frac{100}{84} = 171.43\\text{ ppm}$ *(2× lime)*\n- $\\text{CaCl}_2$: $111 \\times \\frac{100}{111} = 100\\text{ ppm}$ *(1× soda)*\n- $\\text{MgCl}_2$: $95 \\times \\frac{100}{95} = 100\\text{ ppm}$ *(1× lime + 1× soda)*\n\n$$\\text{Lime} = \\frac{74}{100}[25 + 2(171.43) + 100] \\approx \\mathbf{346.21\\text{ kg}}$$\n$$\\text{Soda} = \\frac{106}{100}[100 + 100] = \\mathbf{212.00\\text{ kg}}$$",
+    "citation": {
+      "label": "Wikipedia · Water hardness",
+      "url": "https://en.wikipedia.org/wiki/Water_hardness"
+    }
+  },
+  "sem1_che_2021_62_q8_s1": {
+    "text": "Distinguish between the Pauling and Mulliken electronegativity scales.",
+    "body": "- **Pauling Scale:** Based on **bond dissociation energies** ($\\Delta_{AB} = D_{AB} - \\sqrt{D_{AA}D_{BB}}$); assigns $\\text{F} = 3.98$.\n- **Mulliken Scale:** Average of first ionization energy and electron affinity: $\\chi_M = \\frac{IE + EA}{2}$ (linearly related to Pauling scale).",
+    "citation": {
+      "label": "Wikipedia · Electron configuration",
+      "url": "https://en.wikipedia.org/wiki/Electron_configuration"
+    }
+  },
+  "sem1_che_2021_62_q8_s2": {
+    "text": "Draw all the optical isomers of tartaric acid. Identify the pair(s) of enantiomers and diastereomers from the above optical isomers.",
+    "body": "**Tartaric acid** has **3 stereoisomers**: $(+)$-tartaric ($2R,3R$) and $(-)$-tartaric ($2S,3S$) form an **enantiomeric pair** (non-superimposable mirror images), while ***meso*-tartaric** ($2R,3S$, internal mirror plane) is a **diastereomer** of both $(+)$ and $(-)$.",
+    "citation": {
+      "label": "Wikipedia · Stereoisomerism",
+      "url": "https://en.wikipedia.org/wiki/Stereoisomerism"
+    }
+  },
+  "sem1_che_2021_62_q9_s1": {
+    "text": "Explain the following:",
+    "body": "*Note: The specific items to explain were omitted in the digitized text.* Refer to the printed question sheet.",
+    "citation": {
+      "label": "Wikipedia · Diels–Alder reaction",
+      "url": "https://en.wikipedia.org/wiki/Diels%E2%80%93Alder_reaction"
+    }
+  },
+  "sem1_che_2021_62_q9_s2": {
+    "text": "0.5 g of \\( \\text{CaCO}_3 \\) was dissolved in HCl and the solution was made up to 500 mL with distilled water. 50 mL of this solution required 48 mL of EDTA solution for titration. 50 mL of water sample required 15 mL of EDTA and after boiling and filtering required 10 mL of EDTA solution. Calculate total hardness, non-carbonate hardness and carbonate hardness of the water sample.",
+    "body": "**Standardization:** 0.5 g $\\text{CaCO}_3$ in 500 mL = $1\\text{ mg/mL}$ SHW. 50 mL SHW ($50\\text{ mg CaCO}_3$) = 48 mL EDTA $\\implies 1\\text{ mL EDTA} = \\frac{50}{48} \\approx 1.0417\\text{ mg CaCO}_3$.\n- **Total Hardness** (50 mL sample takes 15 mL EDTA): $\\frac{15 \\times 1.0417}{50}\\times 1000 = \\mathbf{312.50\\text{ ppm}}$\n- **Non-carbonate (Permanent)** (boiled sample takes 10 mL EDTA): $\\frac{10 \\times 1.0417}{50}\\times 1000 = \\mathbf{208.33\\text{ ppm}}$\n- **Carbonate (Temporary):** $312.50 - 208.33 = \\mathbf{104.17\\text{ ppm}}$",
+    "citation": {
+      "label": "Wikipedia · Water hardness",
+      "url": "https://en.wikipedia.org/wiki/Water_hardness"
+    }
+  },
+  "sem1_che_2020_63_q1_s1": {
+    "text": "Arrange the following in increasing order of stability:",
+    "body": "*Note: The species to rank were omitted in the digitized text.* Refer to the printed question sheet.",
+    "citation": {
+      "label": "Wikipedia · Molecular orbital theory",
+      "url": "https://en.wikipedia.org/wiki/Molecular_orbital_theory"
+    }
+  },
+  "sem1_che_2020_63_q1_s3": {
+    "text": "Which of \\( \\text{Cr}^+ \\) or \\( \\text{Cu}^+ \\) is expected to be coloured?",
+    "body": "**$\\text{Cr}^+$** ($3d^5$, unpaired electrons) can show **$d$–$d$ transitions** (though spin-forbidden/weak), whereas **$\\text{Cu}^+$** ($3d^{10}$) has zero unpaired electrons and is completely **colorless**.",
+    "citation": {
+      "label": "Wikipedia · Crystal field theory",
+      "url": "https://en.wikipedia.org/wiki/Crystal_field_theory"
+    }
+  },
+  "sem1_che_2020_63_q1_s4": {
+    "text": "\\( ^{13}\\text{C} \\) is NMR active, but \\( ^{12}\\text{C} \\) is not. Why?",
+    "body": "$^{13}\\text{C}$ has nuclear spin **$I = \\frac{1}{2}$** (magnetic moment $\\neq 0$) → **NMR active**. $^{12}\\text{C}$ has even protons & neutrons (**$I = 0$**, zero magnetic moment) → **NMR inactive**.",
+    "citation": {
+      "label": "Wikipedia · Nuclear magnetic resonance",
+      "url": "https://en.wikipedia.org/wiki/Nuclear_magnetic_resonance"
+    }
+  },
+  "sem1_che_2020_63_q1_s5": {
+    "text": "What is the direction of a reaction when \\( \\Delta G = 0 \\)?",
+    "body": "When **$\\Delta G = 0$**, the system is at **dynamic chemical equilibrium** — no net forward or reverse spontaneous reaction occurs.",
+    "citation": {
+      "label": "Wikipedia · Van der Waals equation",
+      "url": "https://en.wikipedia.org/wiki/Van_der_Waals_equation"
+    }
+  },
+  "sem1_che_2020_63_q1_s6": {
+    "text": "Why is work not a state function?",
+    "body": "Work ($w = -\\int P_{\\text{ext}}\\,dV$) depends on the **specific path** (reversible vs. irreversible, isothermal vs. adiabatic) taken between two states, not solely on the initial and final state coordinates.",
+    "citation": {
+      "label": "Wikipedia · Van der Waals equation",
+      "url": "https://en.wikipedia.org/wiki/Van_der_Waals_equation"
+    }
+  },
+  "sem1_che_2020_63_q1_s7": {
+    "text": "Write the relationship between parts per million [ppm] and Clarke's degree [°C].",
+    "body": "$$\\mathbf{1\\text{ ppm} = 0.07\\,^\\circ\\text{Cl}} \\qquad (\\text{equivalently } 1\\,^\\circ\\text{Cl} \\approx 14.3\\text{ ppm CaCO}_3)$$",
+    "citation": {
+      "label": "Wikipedia · Water hardness",
+      "url": "https://en.wikipedia.org/wiki/Water_hardness"
+    }
+  },
+  "sem1_che_2020_63_q1_s8": {
+    "text": "What is critical temperature of a gas?",
+    "body": "The **critical temperature ($T_c$)** is the highest temperature above which a gas **cannot be liquefied by pressure alone**, no matter how high the applied pressure.",
+    "citation": {
+      "label": "Wikipedia · Van der Waals equation",
+      "url": "https://en.wikipedia.org/wiki/Van_der_Waals_equation"
+    }
+  },
+  "sem1_che_2020_63_q1_s9": {
+    "text": "Arrange the following ligands in order of increasing field strength:",
+    "body": "*Note: The specific ligands list was omitted in the digitized text.* Standard **spectrochemical series**: $\\text{I}^- < \\text{Br}^- < \\text{Cl}^- < \\text{F}^- < \\text{OH}^- < \\text{H}_2\\text{O} < \\text{NH}_3 < \\text{en} < \\text{CN}^- < \\text{CO}$.",
+    "citation": {
+      "label": "Wikipedia · Crystal field theory",
+      "url": "https://en.wikipedia.org/wiki/Crystal_field_theory"
+    }
+  },
+  "sem1_che_2020_63_q1_s10": {
+    "text": "Arrange the following in order of their increasing reactivity in nucleophilic substitution reaction:",
+    "body": "*Note: The specific alkyl-halide list was omitted in the digitized text.* In **$S_N2$**: $3^\\circ < 2^\\circ < 1^\\circ < \\text{CH}_3\\text{X}$. In **$S_N1$**: $\\text{CH}_3\\text{X} < 1^\\circ < 2^\\circ < 3^\\circ$.",
+    "citation": {
+      "label": "Wikipedia · Carbocation",
+      "url": "https://en.wikipedia.org/wiki/Carbocation"
+    }
+  },
+  "sem1_che_2020_63_q2_s1": {
+    "text": "At what temperature will water boil when the applied pressure is 528 mm of Hg? (Latent heat of vaporisation of water = 545.5 cal/g)",
+    "body": "**Clausius–Clapeyron Equation:** $\\Delta H_{\\text{vap}} = 545.5 \\times 18 \\times 4.184 \\approx 41{,}082.7\\text{ J/mol}$.\nWith $P_1 = 760\\text{ mmHg}$, $T_1 = 373.15\\text{ K}$, $P_2 = 528\\text{ mmHg}$:\n$$\\frac{1}{T_2} = \\frac{1}{373.15} - \\frac{8.314}{41{,}082.7}\\ln\\left(\\frac{528}{760}\\right) \\implies T_2 \\approx \\mathbf{363.16\\text{ K}} \\approx \\mathbf{90.0^\\circ\\text{C}}$$",
+    "citation": {
+      "label": "Wikipedia · Van der Waals equation",
+      "url": "https://en.wikipedia.org/wiki/Van_der_Waals_equation"
+    }
+  },
+  "sem1_che_2020_63_q2_s2": {
+    "text": "At NTP, 2.8 L of \\( \\text{O}_2 \\) were mixed with 19.6 L of \\( \\text{H}_2 \\). Calculate the increase in entropy (assume ideal gas behaviour).",
+    "body": "At NTP ($22.4\\text{ L/mol}$): $n_{\\text{O}_2} = 2.8/22.4 = 0.125\\text{ mol}$, $n_{\\text{H}_2} = 19.6/22.4 = 0.875\\text{ mol}$ ($n_{\\text{tot}} = 1.0\\text{ mol}$).\n$$\\Delta S_{\\text{mix}} = -R\\sum n_i\\ln x_i = -8.314\\left[0.125\\ln(0.125) + 0.875\\ln(0.875)\\right] \\approx \\mathbf{3.13\\text{ J/K}}$$",
+    "citation": {
+      "label": "Wikipedia · Van der Waals equation",
+      "url": "https://en.wikipedia.org/wiki/Van_der_Waals_equation"
+    }
+  },
+  "sem1_che_2020_63_q2_s3": {
+    "text": "The equilibrium constants for the reaction \\( \\text{H}_2[g] + \\text{S(s)} \\rightarrow \\text{H}_2\\text{S[g]} \\) are 18.5 at 925 K and 9.25 at 1000 K. Calculate standard enthalpy of the reaction. Also calculate \\( \\Delta G^\\circ \\) and \\( \\Delta S^\\circ \\) at 925 K.",
+    "body": "**van't Hoff Equation** ($K_1 = 18.5$ at $925\\text{ K}$, $K_2 = 9.25$ at $1000\\text{ K}$):\n$$\\Delta H^\\circ = -R\\frac{\\ln(K_2/K_1)}{\\frac{1}{T_2} - \\frac{1}{T_1}} = -8.314\\frac{\\ln(0.5)}{0.001 - 1/925} \\approx \\mathbf{-71.07\\text{ kJ/mol}}$$\nAt $T = 925\\text{ K}$:\n- **$\\Delta G^\\circ = -RT\\ln K_1 = -8.314(925)\\ln(18.5) \\approx \\mathbf{-22.44\\text{ kJ/mol}}$**\n- **$\\Delta S^\\circ = \\dfrac{\\Delta H^\\circ - \\Delta G^\\circ}{T} = \\dfrac{-71070 - (-22440)}{925} \\approx \\mathbf{-52.58\\text{ J/(K}\\cdot\\text{mol)}}$**",
+    "citation": {
+      "label": "Wikipedia · Van der Waals equation",
+      "url": "https://en.wikipedia.org/wiki/Van_der_Waals_equation"
+    }
+  },
+  "sem1_che_2020_63_q3_s1": {
+    "text": "The uncertainties in the position and velocity of a particle are \\( 9.5 \\times 10^{-10} \\, \\text{m} \\) and \\( 5.5 \\times 10^{-20} \\, \\text{ms}^{-1} \\), respectively. Calculate the mass of the particle. \\( (h = 6.626 \\times 10^{-34} \\, \\text{J·s}) \\)",
+    "body": "From Heisenberg's uncertainty principle $\\Delta x \\cdot m\\Delta v \\ge \\dfrac{h}{4\\pi}$:\n$$m = \\frac{6.626\\times 10^{-34}}{4\\pi(9.5\\times 10^{-10})(5.5\\times 10^{-20})} \\approx \\mathbf{1.01 \\times 10^{-6}\\text{ kg}}$$",
+    "citation": {
+      "label": "Wikipedia · Uncertainty principle",
+      "url": "https://en.wikipedia.org/wiki/Uncertainty_principle"
+    }
+  },
+  "sem1_che_2020_63_q3_s2": {
+    "text": "Calculate the kinetic energy of a moving electron which has a wavelength of 48 pm. [Mass of electron = \\( 9.11 \\times 10^{-31} \\, \\text{kg} \\)]",
+    "body": "**Given:** $\\lambda = 48\\text{ pm} = 4.8\\times 10^{-11}\\text{ m}$, $m = 9.11\\times 10^{-31}\\text{ kg}$.\n$$KE = \\frac{h^2}{2m\\lambda^2} = \\frac{(6.626\\times 10^{-34})^2}{2(9.11\\times 10^{-31})(4.8\\times 10^{-11})^2} \\approx \\mathbf{1.046 \\times 10^{-16}\\text{ J}} \\approx \\mathbf{652.8\\text{ eV}}$$",
+    "citation": {
+      "label": "Wikipedia · Matter wave",
+      "url": "https://en.wikipedia.org/wiki/Matter_wave"
+    }
+  },
+  "sem1_che_2020_63_q3_s3": {
+    "text": "Discuss the failures of classical mechanics to explain properties of particles at atomic and sub-atomic levels.",
+    "body": "**Failures of Classical Mechanics at Atomic Scales:** Could not explain (1) **blackbody radiation** (UV catastrophe), (2) **photoelectric effect** (threshold frequency), (3) **discrete atomic line spectra** (hydrogen stability), (4) **Compton scattering**, or (5) **electron diffraction / wave–particle duality**.",
+    "citation": {
+      "label": "Wikipedia · Photoelectric effect",
+      "url": "https://en.wikipedia.org/wiki/Photoelectric_effect"
+    }
+  },
+  "sem1_che_2020_63_q4_s1": {
+    "text": "Draw the MO energy-level diagram for \\( \\text{O}_2 \\) and based on the diagram, and explain the magnetic property observed in \\( \\text{O}_2 \\), \\( \\text{O}_2^+ \\) and \\( \\text{O}_2^- \\).",
+    "body": "Using the $\\text{O}_2$ MO diagram (no $s$–$p$ mixing):\n- **$\\text{O}_2$** (16 $e^-$): BO $= 2.0$, **2 unpaired $e^-$** in $\\pi^*$ → **paramagnetic**.\n- **$\\text{O}_2^+$** (15 $e^-$): BO $= 2.5$, **1 unpaired $e^-$** → **paramagnetic**.\n- **$\\text{O}_2^-$** (17 $e^-$): BO $= 1.5$, **1 unpaired $e^-$** → **paramagnetic**.",
+    "citation": {
+      "label": "Wikipedia · Molecular orbital theory",
+      "url": "https://en.wikipedia.org/wiki/Molecular_orbital_theory"
+    }
+  },
+  "sem1_che_2020_63_q4_s2": {
+    "text": "Explain geometrical isomerism and optical isomerism for transition metal complex with an example for each.",
+    "body": "- **Geometrical isomerism:** Different spatial positions of ligands around the metal—e.g., ***cis*- and *trans*-$[\\text{Pt(NH}_3)_2\\text{Cl}_2]$**.\n- **Optical isomerism:** Non-superimposable mirror-image enantiomers rotating plane-polarized light—e.g., **$d$- and $l$-$[\\text{Co(en)}_3]^{3+}$**.",
+    "citation": {
+      "label": "Wikipedia · Coordination complex",
+      "url": "https://en.wikipedia.org/wiki/Coordination_complex"
+    }
+  },
+  "sem1_che_2020_63_q5_s1": {
+    "text": "The internuclear distance of NaCl is \\( 2.36 \\times 10^{-10} \\, \\text{m} \\). Calculate the reduced mass and moment of inertia of NaCl. (Atomic mass of Cl = \\( 35 \\times 10^{-3} \\, \\text{kg mol}^{-1} \\) and Na = \\( 23 \\times 10^{-3} \\, \\text{kg mol}^{-1} \\))",
+    "body": "For NaCl ($r = 2.36\\times 10^{-10}\\text{ m}$): **$\\mu \\approx 2.305\\times 10^{-26}\\text{ kg}$**, **$I = \\mu r^2 \\approx 1.284\\times 10^{-45}\\text{ kg}\\cdot\\text{m}^2$**.",
+    "citation": {
+      "label": "Wikipedia · Reduced mass",
+      "url": "https://en.wikipedia.org/wiki/Reduced_mass"
+    }
+  },
+  "sem1_che_2020_63_q5_s2": {
+    "text": "Calculate the force constant for CO, if it absorbs at \\( 2.143 \\times 10^{5} \\, \\text{m}^{-1} \\). (Atomic mass of C = \\( 12 \\times 10^{-3} \\, \\text{kg mol}^{-1} \\) and O = \\( 16 \\times 10^{-3} \\, \\text{kg mol}^{-1} \\))",
+    "body": "For CO ($\\bar{\\nu} = 2.143\\times 10^5\\text{ m}^{-1}$): **$\\mu \\approx 1.139\\times 10^{-26}\\text{ kg}$**, **$k = 4\\pi^2 c^2\\bar{\\nu}^2\\mu \\approx 1858\\text{ N/m}$**.",
+    "citation": {
+      "label": "Wikipedia · Infrared spectroscopy",
+      "url": "https://en.wikipedia.org/wiki/Infrared_spectroscopy"
+    }
+  },
+  "sem1_che_2020_63_q5_s3": {
+    "text": "How many \\( ^{1}\\text{H} \\) NMR signals are there in—",
+    "body": "*Note: The list of compounds was omitted in the digitized text.* Count chemically non-equivalent proton sets (e.g., $\\text{CH}_3\\text{OCH}_3$: 1; $\\text{CH}_3\\text{CH}_2\\text{Cl}$: 2; $\\text{CH}_3\\text{COOCH}_2\\text{CH}_3$: 3).",
+    "citation": {
+      "label": "Wikipedia · Nuclear magnetic resonance",
+      "url": "https://en.wikipedia.org/wiki/Nuclear_magnetic_resonance"
+    }
+  },
+  "sem1_che_2020_63_q6_s1": {
+    "text": "2 mole of \\( \\text{NH}_3 \\) at 300 K occupy a volume of \\( 5 \\times 10^{-3} \\, \\text{m}^3 \\). Calculate the pressure using van der Waals equation \\( (a = 0.417 \\, \\text{N m}^4 \\, \\text{mol}^{-2} \\) and \\( b = 0.037 \\times 10^{-3} \\, \\text{m}^3 \\, \\text{mol}^{-1}) \\). Compare the above result with the pressure calculated using ideal gas equation.",
+    "body": "For $n = 2\\text{ mol}$ $\\text{NH}_3$, $T = 300\\text{ K}$, $V = 5\\times 10^{-3}\\text{ m}^3$: **$P_{\\text{vdW}} \\approx 945.95\\text{ kPa}$**, **$P_{\\text{ideal}} = 997.68\\text{ kPa}$** (real pressure is ~51.7 kPa lower due to intermolecular attractions).",
+    "citation": {
+      "label": "Wikipedia · Van der Waals equation",
+      "url": "https://en.wikipedia.org/wiki/Van_der_Waals_equation"
+    }
+  },
+  "sem1_che_2020_63_q6_s2": {
+    "text": "Write short notes on the following:",
+    "body": "*Note: The short-note topic list was omitted in the digitized text.* Refer to the printed paper sheet.",
+    "citation": {
+      "label": "Wikipedia · Van der Waals equation",
+      "url": "https://en.wikipedia.org/wiki/Van_der_Waals_equation"
+    }
+  },
+  "sem1_che_2020_63_q7_s1": {
+    "text": "Consider the following half-cell reactions:",
+    "body": "*Note: The half-cell reactions were omitted in the digitized text.* Place oxidation at anode (left) and reduction at cathode (right), compute $E^\\circ_{\\text{cell}} = E^\\circ_{\\text{cathode}} - E^\\circ_{\\text{anode}}$, and apply the Nernst equation.",
+    "citation": {
+      "label": "Wikipedia · Nernst equation",
+      "url": "https://en.wikipedia.org/wiki/Nernst_equation"
+    }
+  },
+  "sem1_che_2020_63_q7_s2": {
+    "text": "A water sample had the following constituents per litre:",
+    "body": "*Note: The water-constituent table was omitted in the digitized text.* Convert each salt to ppm $\\text{CaCO}_3$ eq. and apply lime–soda formulas once table values are available.",
+    "citation": {
+      "label": "Wikipedia · Water hardness",
+      "url": "https://en.wikipedia.org/wiki/Water_hardness"
+    }
+  },
+  "sem1_che_2020_63_q8_s1": {
+    "text": "Describe two methods used for resolving racemic mixtures into optically active compounds.",
+    "body": "**Two Methods for Resolving Racemic Mixtures:**\n1. **Chemical resolution (diastereomeric salt formation):** React $(\\pm)$-acid with an optically pure base to yield diastereomeric salts with different **solubilities**; separate by fractional crystallization and regenerate pure enantiomers.\n2. **Chiral chromatography / Biochemical (enzymatic) method:** Enzymes selectively react with one enantiomer, or chiral stationary phases elute enantiomers at different speeds.",
+    "citation": {
+      "label": "Wikipedia · Racemization",
+      "url": "https://en.wikipedia.org/wiki/Racemization"
+    }
+  },
+  "sem1_che_2020_63_q8_s2": {
+    "text": "Write the possible optical isomers of tartaric acid and indicate the point of symmetry or plane of symmetry (if any) in the isomers.",
+    "body": "**Tartaric acid optical isomers:** $(+)$-tartaric ($2R,3R$) and $(-)$-tartaric ($2S,3S$) have **no plane or center of symmetry** (optically active enantiomers). ***meso*-Tartaric acid** ($2R,3S$) has an **internal plane of symmetry** bisecting the C2–C3 bond (internally compensated, **optically inactive**).",
+    "citation": {
+      "label": "Wikipedia · Stereoisomerism",
+      "url": "https://en.wikipedia.org/wiki/Stereoisomerism"
+    }
+  },
+  "sem1_che_2020_63_q8_s3": {
+    "text": "Differentiate between (i) enantiomers and diastereomers and (ii) racemic mixture and meso compounds.",
+    "body": "- **(i) Enantiomers vs. Diastereomers:** Enantiomers are non-superimposable **mirror images** (identical physical properties except optical rotation sign); diastereomers are stereoisomers that are **not mirror images** (different melting/boiling points and solubilities).\n- **(ii) Racemic Mixture vs. Meso Compound:** A racemic mixture is an equimolar **50:50 mixture of two enantiomers** (optically inactive by **external compensation**); a *meso* compound is a **single achiral molecule** with stereocenters and an internal mirror plane (inactive by **internal compensation**).",
+    "citation": {
+      "label": "Wikipedia · Stereoisomerism",
+      "url": "https://en.wikipedia.org/wiki/Stereoisomerism"
+    }
+  },
+  "sem1_che_2020_63_q9_s1": {
+    "text": "How do you decide whether the reaction \\( \\text{CH}_3\\text{Br} + \\text{OH}^- \\rightleftharpoons \\text{CH}_3\\text{OH} + \\text{Br}^- \\) proceeds by \\( S_N1 \\) or \\( S_N2 \\) reaction? Give justification in favour of your answer.",
+    "body": "$\\text{CH}_3\\text{Br} + \\text{OH}^- \\to \\text{CH}_3\\text{OH} + \\text{Br}^-$ proceeds strictly by the **$S_N2$ mechanism**: (1) **methyl halide** has zero steric hindrance and forms a very unstable $\\text{CH}_3^+$ carbocation (ruling out $S_N1$); (2) **$\\text{OH}^-$** is a strong unhindered nucleophile favoring concerted backside attack with **Walden inversion** (second-order rate $= k[\\text{CH}_3\\text{Br}][\\text{OH}^-]$).",
+    "citation": {
+      "label": "Wikipedia · Carbocation",
+      "url": "https://en.wikipedia.org/wiki/Carbocation"
+    }
+  },
+  "sem1_che_2020_63_q9_s2": {
+    "text": "Draw the energy profile diagram for the following reaction:",
+    "body": "*Note: The specific reaction equation was omitted in the digitized text.* Refer to the printed sheet to draw the appropriate single-step ($S_N2/E2$, one peak) or two-step ($S_N1/E1$, intermediate valley) energy profile.",
+    "citation": {
+      "label": "Wikipedia · Diels–Alder reaction",
+      "url": "https://en.wikipedia.org/wiki/Diels%E2%80%93Alder_reaction"
+    }
+  },
+  "sem1_che_2020_63_q9_s3": {
+    "text": "Write short notes on the following:",
+    "body": "*Note: The short-note topic list was omitted in the digitized text.* Refer to the printed question sheet.",
+    "citation": {
+      "label": "Wikipedia · Diels–Alder reaction",
+      "url": "https://en.wikipedia.org/wiki/Diels%E2%80%93Alder_reaction"
+    }
   }
 }

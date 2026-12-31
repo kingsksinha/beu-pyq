@@ -11,19 +11,25 @@ Run `npm test` (or `node scripts/audit_answers.mjs`) to reproduce:
 | Examination papers | 508 | 508 | 0 |
 | Subjects | 125 | 125 | 0 |
 | Total subquestions | 12,738 | 12,738 | 0 |
-| Total `src/data/solutions.json` entries | **5,694** | 5,520 | +174 |
+| Total `src/data/solutions.json` entries | **5,880** | 5,694 | +186 |
 | Referenced MCQ answers | **3,731** | 3,731 | 0 |
-| Referenced written answers | **1,756** | 1,582 | +174 |
+| Referenced written answers | **1,942** | 1,756 | +186 |
 | Referenced but ungraded MCQs | **207** | 207 | 0 |
 | Unverified study notes | **0** | 0 | 0 |
 | Missing question statements | 110 | 110 | 0 |
-| Missing solutions | **6,934** | 7,108 | -174 |
+| Missing solutions | **6,748** | 6,934 | -186 |
 
 Note: Solutions are academically referenced study solutions, not official BEU answer keys.
 
 ## Completed Batches
 
-### Written Batches 111–114 (current) — 174 Workshop & Manufacturing Practices (2019–2026) Solutions (100% of `wp`!)
+### Written Batches 115–117 (current) — 186 Engineering Chemistry (2020–2026) Solutions (100% of `che` & **100% of ALL Year 1!**)
+- **Batch 115** (+48): **`sem1_che_2025_9`** (6/6), **`sem1_che_2025_16`** (15/15), **`sem1_che_2024_23`** (13/13), **`sem1_che_2024_34`** (14/14). VSEPR & Bent's rule, metal carbonyls (`Ni(CO)4`), Beer–Lambert & NMR, boiler troubles/internal treatment, silicones/Buna-S/epoxy/Bakelite, Diels–Alder & aspirin, MOT (`N2`/`O2`), CFT octahedral/tetrahedral, IR/fluorescence, van der Waals, HSAB, epoxide ring opening, `T > 254.34 K`, water hardness (`7 / 12 / 19 ppm`), lime–soda (`2.413 / 2.434 kg`).
+- **Batch 116** (+60): **`sem1_che_2026_100215`** (18/18), **`sem1_che_2024_59`** (20/20), **`sem1_che_2022_60`** (22/22). Photoelectric/uncertainty, corrosion, fuel cells, UV–Vis solvent shift, EDTA (`184.59 / 147.67 / 36.92 ppm`), HF vibration (flagged `-14` exponent typo), NaCl (`μ = 2.305e-26, I = 1.284e-45`), CO force constant (`1858 N/m`), NMR shifts (`90 / 600 Hz`), NH3 vdW (`945.95 kPa`), adiabatic compression (`520.82 K, +19.26 kJ`), and back-titration hardness (`150 ppm`).
+- **Batch 117** (+78): **`sem1_che_2021_61`** (23/23), **`sem1_che_2021_62`** (25/25), **`sem1_che_2020_63`** (30/30). `BF3`/`ClF3`/`NF3`, `Cr3+`/`Cu+`/`Mn2+`, `B2`/`NO`/`O2±`, O–H IR (`3723.6 cm^-1`), HCl bond length (`128.9 pm`), lime–soda (`346.21 / 212.00 kg`), EDTA (`312.5 / 208.33 / 104.17 ppm`), Clausius–Clapeyron (`90.0°C`), entropy of mixing (`3.13 J/K`), van't Hoff (`-71.07 kJ/mol, -22.44 kJ/mol, -52.58 J/K·mol`), uncertainty mass (`1.01e-6 kg`), electron KE (`652.8 eV`), and racemic resolution. Missing OCR sub-item lists explicitly flagged without fabricating prompts.
+- **HISTORIC MILESTONE:** **100% of ALL 106 First-Year B.Tech (`sem1_*`) papers across ALL 14 subjects (`iwd`, `pp`, `pps`, `math1`, `math2`, `phy`, `bee`, `electronics`, `egd`, `eme`, `eng`, `mechanics`, `wp`, `che`) are now completely solved — `0` remaining non-empty questions!** **5,880 total solutions (1,942 written answers)!**
+
+### Written Batches 111–114 (`a9733f9`) — 174 Workshop & Manufacturing Practices (2019–2026) Solutions (100% of `wp`!)
 - **Batch 111** (+36): **`sem1_wp_2025_5`** (2/2), **`sem1_wp_2025_7`** (5/5), **`sem1_wp_2025_18`** (16/16), **`sem1_wp_2024_28`** (13/13). Hexagonal box & funnel sheet-metal layouts, workshop safety, joining classification, eye-nail casting, hot vs cold working, forging vs extrusion, rolling, AM vs CNC, carpentry joints/seasoning, injection moulding, glass cutting, arc vs gas welding, brazing vs soldering, flux/HAZ, patterns, moulding sands, and fitting files.
 - **Batch 112** (+54): **`sem1_wp_2024_38`** (18/18), **`sem1_wp_2026_100206`** (18/18), **`sem1_wp_2026_100211`** (18/18). Casting vs machining/forming, FSW, mortise & tenon, thermoplastics vs thermosets, vernier/micrometer/SWG, shop safety suites, wood lathe, oxy-acetylene flames, match-plate/gated patterns, and foundry tools.
 - **Batch 113** (+49): **`sem1_wp_2023_80`** (14/14), **`sem1_wp_2022_81`** (17/17), **`sem1_wp_2021_82`** (18/18). Plant/foundry shop layout, pattern allowances, casting & forging & welding defects, centre lathe, quick-return shaper mechanism, spring hammer, hem vs seam, FDM 3D printing, 3-jaw vs 4-jaw chuck, DCEN/DCEP polarity, steel/alloy classification, and glass moulding.
