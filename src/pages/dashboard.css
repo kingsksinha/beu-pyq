@@ -1,0 +1,55 @@
+.vault-hero {
+  background: radial-gradient(ellipse at 81% 42%,#125386 0%,transparent 40%),
+    linear-gradient(115deg,#121d49,#162f75 64%,#0a234c);
+  box-shadow: inset 0 0 0 1px #75cdff38;
+}
+.vault-figure { filter: drop-shadow(0 6px 18px #00cbff40); }
+.vault-year {
+  --ink:#2563eb;
+  --glow:#60a5fa;
+  background-image: radial-gradient(ellipse at 95% 30%,color-mix(in srgb,var(--glow) 14%,transparent),transparent 68%);
+}
+.vault-year:nth-child(2) { --ink:#00786b; --glow:#2dd4bf; }
+.vault-year:nth-child(3) { --ink:#7835c6; --glow:#bd93ff; }
+.vault-year:nth-child(4) { --ink:#bd4709; --glow:#ffac60; }
+.dark .vault-year { --ink:var(--glow); }
+.vault-year :is(span:first-child,svg) { color:var(--ink); }
+.vault-art {
+  height:82px;
+  margin:12px 0;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  color:var(--ink);
+  background:radial-gradient(circle,color-mix(in srgb,var(--ink) 25%,transparent) .8px,transparent 1px) center / 10px 10px;
+  mask-image:linear-gradient(transparent,#000 12%,#000 88%,transparent);
+}
+.vault-art span {
+  font:800 72px/1 system-ui;
+  letter-spacing:-.08em;
+  padding-right:6px;
+  color:transparent;
+  -webkit-text-stroke:1px var(--ink);
+  opacity:.55;
+}
+.vault-art svg { width:54px;height:54px;filter:drop-shadow(0 0 10px color-mix(in srgb,var(--glow) 40%,transparent)); }
+.vault-year:hover { border-color:var(--ink); }
+@media(prefers-reduced-motion:no-preference) {
+  .vault-year:hover { transform:translateY(-3px); }
+  .vault-figure { animation:drift 7s ease-in-out infinite; }
+  @keyframes drift { 50% { transform:translateY(-5px); } }
+}
+@media(max-width:767px) {
+  .vault-hero .vault-figure { width:40%;top:39%;right:-4%; }
+  .vault-copy h1 { max-width:60%;text-wrap:balance; }
+  .vault-copy h1 + p { max-width:68%; margin-top:10px; }
+  .vault-actions { gap:6px; margin-top:18px; }
+  .vault-actions a { padding:0 4px;min-height:44px;flex:1;justify-content:center;font-size:12px;gap:5px; }
+  .vault-history { display:flex;overflow:auto;scroll-snap-type:x mandatory; }
+  .vault-history a { flex:0 0 76%;min-width:0;scroll-snap-align:start; }
+  .vault-art { height:60px; }
+  .vault-art span { font-size:48px; }
+  .vault-art svg { width:38px; }
+  .vault-year h3 { font-size:14px; }
+  .vault-year > div:first-child > div:first-child span { font-size:10px; padding-inline:2px; }
+}

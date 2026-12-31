@@ -1,3 +1,5 @@
+import './dashboard.css';
+import { Atom, CircuitBoard, Cog, Network, FileText } from 'lucide-react';
 import React, { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { 
@@ -68,16 +70,16 @@ export const HomePage: React.FC = () => {
 
   return (
     <div className="space-y-7 pb-6">
-      <section className="relative isolate overflow-hidden rounded-3xl bg-[#17265e] text-white">
+      <section className="vault-hero relative isolate overflow-hidden rounded-3xl bg-[#17265e] text-white">
         <div aria-hidden="true" className="absolute inset-0 -z-10 opacity-50"
           style={{backgroundImage: 'linear-gradient(90deg,#16245f,transparent),linear-gradient(#93c5fd22 1px,transparent 1px),linear-gradient(90deg,#93c5fd22 1px,transparent 1px)',backgroundSize:'100% 100%,26px 26px,26px 26px'}} />
-        <img src={import.meta.env.BASE_URL + 'drawing.svg'} alt="" className="absolute -z-10 right-[1%] top-1/2 -translate-y-1/2 w-[40%] max-h-[93%] hidden md:block" />
-        <div className="p-6 sm:p-9 lg:p-11 md:w-[64%]">
-          <p className="text-sm text-cyan-200 font-medium">Bihar Engineering University · B.Tech</p>
+        <img src={import.meta.env.BASE_URL + 'drawing.svg'} alt="" className="absolute -z-10 right-[1%] top-1/2 -translate-y-1/2 w-[40%] max-h-[93%] vault-figure" />
+        <div className="vault-copy p-5 sm:p-9 lg:p-10 md:w-[64%]">
+          <p className="text-xs text-cyan-200 font-semibold tracking-wide">Bihar Engineering University · B.Tech</p>
           <h1 className="mt-3 text-3xl sm:text-4xl xl:text-5xl font-bold tracking-tight leading-[1.12]">Previous year papers</h1>
           <p className="mt-4 leading-relaxed text-indigo-100 text-sm sm:text-base">{stats?.totalPapers} papers across {stats?.totalSubjects} subjects, from 2012 to 2026.</p>
-          <div className="flex flex-wrap items-center gap-3 mt-6">
-            <Link to="/papers" className="inline-flex items-center gap-3 rounded-xl bg-white hover:bg-cyan-100 text-indigo-950 font-semibold text-sm px-5 py-3">Browse papers <ArrowRight size={17}/></Link>
+          <div className="vault-actions flex flex-wrap items-center gap-3 mt-6">
+            <Link to="/papers" className="inline-flex items-center gap-3 rounded-xl bg-cyan-200 hover:bg-cyan-100 text-indigo-950 font-semibold text-sm px-5 py-3">Browse papers <ArrowRight size={17}/></Link>
             <Link to={history.length ? '/paper/' + history[0].paperId : '/subjects'} className="inline-flex items-center gap-2 rounded-xl border border-indigo-300/50 hover:bg-white/10 px-4 py-3 text-sm font-semibold">
               <BookOpen size={17}/>{history.length ? 'Resume reading' : 'Browse subjects'}
             </Link>
@@ -105,19 +107,21 @@ export const HomePage: React.FC = () => {
             </Link>
           </div>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-3">
+          <div className="vault-history grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-3">
             {history.map(item => (
               <Link
                 key={item.paperId}
                 to={`/paper/${item.paperId}`}
-                className="p-3.5 rounded-xl bg-white dark:bg-slate-900/90 border border-slate-200 dark:border-slate-800 hover:border-indigo-400 dark:hover:border-indigo-500 transition block shadow-xs"
+                className="p-3.5 rounded-xl bg-white dark:bg-slate-900/90 border border-slate-200 dark:border-slate-800 hover:border-indigo-400 dark:hover:border-indigo-500 transition flex gap-3 items-center shadow-xs"
               >
-                <div className="text-[10px] text-slate-400 font-mono">
+                <FileText size={34} className="rounded-lg p-2 shrink-0 bg-indigo-500/10 text-indigo-500 dark:text-indigo-300"/>
+                <div className="min-w-0">
+                <div className="text-[11px] text-slate-500 dark:text-slate-400 font-mono">
                   Sem {item.semester} · {item.year}
                 </div>
                 <h4 className="font-semibold text-xs text-slate-900 dark:text-slate-100 truncate mt-1">
                   {item.subject_name}
-                </h4>
+                </h4></div>
               </Link>
             ))}
           </div>
@@ -147,7 +151,7 @@ export const HomePage: React.FC = () => {
             <Link
               key={s.yearNum}
               to={`/semesters?sem=${s.yearNum}`}
-              className="group p-3 sm:p-5 rounded-2xl bg-white dark:bg-slate-900/90 border border-slate-200 dark:border-slate-800 hover:border-indigo-400 dark:hover:border-indigo-500 transition shadow-xs flex flex-col justify-between"
+              className="vault-year group p-3 sm:p-5 rounded-2xl bg-white dark:bg-slate-900/90 border border-slate-200 dark:border-slate-800 hover:border-indigo-400 dark:hover:border-indigo-500 transition shadow-xs flex flex-col justify-between"
             >
               <div>
                 <div className="flex flex-wrap gap-1 items-center justify-between mb-2">
@@ -157,6 +161,10 @@ export const HomePage: React.FC = () => {
                   <span className="px-2 py-0.5 text-[11px] font-semibold rounded-full bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 border border-slate-200/60 dark:border-slate-700">
                     {s.papers} Papers
                   </span>
+                </div>
+                <div className="vault-art" aria-hidden="true">
+                  {React.createElement([Atom, CircuitBoard, Cog, Network][s.yearNum - 1], { strokeWidth: 1.25 })}
+                  <span>0{s.yearNum}</span>
                 </div>
                 <h3 className="font-bold text-base text-slate-900 dark:text-slate-100 group-hover:text-indigo-600 dark:group-hover:text-indigo-400 transition">
                   {s.name}

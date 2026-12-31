@@ -431,9 +431,17 @@ const PracticeMode: React.FC<{ id?: string }> = ({ id }) => {
 
 
       <section className="study-banner">
+        <div className="attempt-ring" role="progressbar" aria-label="Practice completed" aria-valuenow={progressPercent}>
+          <svg viewBox="0 0 48 48" fill="none" strokeWidth="4" aria-hidden="true">
+            <circle cx="24" cy="24" r="21" stroke="#ffffff30" />
+            <circle cx="24" cy="24" r="21" stroke="#67e8f9" pathLength="100"
+              strokeDasharray="100" strokeDashoffset={100 - progressPercent} />
+          </svg>
+          {progressPercent}%
+        </div>
         <div className="text-xs font-semibold text-cyan-200 tracking-wide">Practice · {paper.year}</div>
         <h1 className="mt-1 text-xl sm:text-2xl font-bold tracking-tight">{paper.subject_name}</h1>
-        <div className="flex justify-between gap-2 mt-4 text-xs font-semibold tabular-nums">
+        <div className="clear-both flex flex-wrap justify-between gap-2 pt-4 text-xs font-semibold tabular-nums">
           <span>Q.{safeIndex + 1} of {activeItems.length}</span>
           <span>{scoreStats.totalAttempted} attempted</span>
           <span>{scoreStats.totalMarksEarned}/{scoreStats.totalPossibleMarks} marks</span>
@@ -579,7 +587,7 @@ const PracticeMode: React.FC<{ id?: string }> = ({ id }) => {
                     <button
                       key={optIdx}
                       type="button"
-                      disabled={hasAnswered}
+                      aria-pressed={isSelected} disabled={hasAnswered}
                       onClick={() => handleOptionSelect(optIdx)}
                       className={`w-full text-left flex items-start gap-3 p-3.5 rounded-xl border text-base transition ${hasAnswered ? 'cursor-default' : 'cursor-pointer'} ${optionStyle}`}
                     >

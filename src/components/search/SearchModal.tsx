@@ -24,6 +24,13 @@ export const SearchModal: React.FC<SearchModalProps> = ({ isOpen, onClose }) => 
   const resultsContainerRef = useRef<HTMLDivElement>(null);
   const navigate = useNavigate();
 
+  const panel = useRef<HTMLDialogElement>(null);
+  useEffect(() => {
+    const dialog = panel.current;
+    if (isOpen) dialog?.showModal();
+    return () => dialog?.close();
+  }, [isOpen]);
+
   // Load data on open
   useEffect(() => {
     if (isOpen) {
@@ -69,6 +76,8 @@ export const SearchModal: React.FC<SearchModalProps> = ({ isOpen, onClose }) => 
         setQuery('');
         setSelectedIndex(0);
         onClose();
+      } else if (e.target !== inputRef.current) {
+        return;
       } else if (e.key === 'ArrowDown') {
         e.preventDefault();
         setSelectedIndex(prev => (prev < results.length - 1 ? prev + 1 : prev));
@@ -105,7 +114,8 @@ export const SearchModal: React.FC<SearchModalProps> = ({ isOpen, onClose }) => 
   if (!isOpen) return null;
 
   return (
-    <div className="fixed inset-0 z-50 flex items-start justify-center pt-10 sm:pt-24 px-2.5 sm:px-4 bg-slate-950/70 backdrop-blur-md animate-in fade-in duration-150">
+    <dialog ref={panel} role="dialog" aria-label="Search papers and subjects"
+      className="spotlight" onClick={onClose}>
       <div 
         className="w-full max-w-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl shadow-2xl overflow-hidden flex flex-col max-h-[88vh] sm:max-h-[80vh]"
         onClick={e => e.stopPropagation()}
@@ -118,12 +128,12 @@ export const SearchModal: React.FC<SearchModalProps> = ({ isOpen, onClose }) => 
             type="text"
             value={query}
             onChange={e => setQuery(e.target.value)}
-            placeholder="Search by subject, code, year, exam code..."
-            className="flex-1 bg-transparent text-slate-900 dark:text-slate-100 placeholder-slate-400 focus:outline-none text-base font-medium"
+            aria-label="Search papers" placeholder="Subject, code or year"
+            className="min-w-0 flex-1 bg-transparent text-slate-900 dark:text-slate-100 placeholder-slate-400 focus:outline-none text-base font-medium"
           />
           {query && (
             <button
-              onClick={() => setQuery('')}
+              aria-label="Clear search" onClick={() => setQuery('')}
               className="p-1 hover:bg-slate-200 dark:hover:bg-slate-800 rounded-md text-slate-400 hover:text-slate-200"
             >
               <X className="w-4 h-4" />
@@ -132,6 +142,7 @@ export const SearchModal: React.FC<SearchModalProps> = ({ isOpen, onClose }) => 
           <kbd className="hidden sm:inline-flex items-center px-2 py-0.5 text-[11px] font-mono text-slate-500 bg-slate-200 dark:bg-slate-800 rounded border border-slate-300 dark:border-slate-700">
             ESC
           </kbd>
+          <button onClick={onClose} className="sm:hidden text-sm font-semibold text-indigo-600 dark:text-indigo-300 py-2">Close</button>
         </div>
 
         {/* Content Area */}
@@ -205,8 +216,8 @@ export const SearchModal: React.FC<SearchModalProps> = ({ isOpen, onClose }) => 
                   </div>
 
                   <div className="flex-1 min-w-0">
-                    <div className="flex items-center justify-between gap-2">
-                      <h4 className="text-sm font-semibold truncate">
+                    <div className="flex flex-wrap items-center justify-between gap-1">
+                      <h4 className="text-sm font-semibold break-words">
                         <SearchHighlight text={item.title} query={query} />
                       </h4>
                       {item.badge && (
@@ -215,7 +226,7 @@ export const SearchModal: React.FC<SearchModalProps> = ({ isOpen, onClose }) => 
                         </span>
                       )}
                     </div>
-                    <p className="text-xs text-slate-500 dark:text-slate-400 mt-0.5 truncate">
+                    <p className="text-xs text-slate-500 dark:text-slate-400 mt-0.5 line-clamp-2">
                       <SearchHighlight text={item.subtitle} query={query} />
                     </p>
                   </div>
@@ -238,13 +249,13 @@ export const SearchModal: React.FC<SearchModalProps> = ({ isOpen, onClose }) => 
 
         {/* Modal Footer */}
         <div className="px-4 py-2.5 bg-slate-50 dark:bg-slate-950/80 border-t border-slate-200 dark:border-slate-800 flex items-center justify-between text-[11px] text-slate-400">
-          <div className="flex items-center gap-3">
+          <div className="hidden sm:flex items-center gap-3">
             <span><kbd className="px-1.5 py-0.5 bg-slate-200 dark:bg-slate-800 rounded font-mono">↑↓</kbd> to navigate</span>
             <span><kbd className="px-1.5 py-0.5 bg-slate-200 dark:bg-slate-800 rounded font-mono">↵</kbd> to open</span>
           </div>
           <span className="font-mono">Showing {results.length} results</span>
         </div>
       </div>
-    </div>
+    </dialog>
   );
 };

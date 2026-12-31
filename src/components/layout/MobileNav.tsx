@@ -47,7 +47,7 @@ export const MobileNav: React.FC<MobileNavProps> = ({
         >
           {/* Drawer Content */}
           <div
-            className="w-72 max-w-[85vw] h-full bg-white dark:bg-slate-900 border-r border-slate-200 dark:border-slate-800 flex flex-col p-4 shadow-2xl animate-in slide-in-from-left duration-200"
+            className="w-72 max-w-[85vw] h-full overflow-y-auto bg-white/95 dark:bg-slate-900/90 backdrop-blur-xl border-r border-slate-200 dark:border-slate-800 flex flex-col p-4 shadow-2xl animate-in slide-in-from-left duration-200"
             onClick={e => e.stopPropagation()}
           >
             <div className="flex items-center justify-between pb-4 mb-2 border-b border-slate-200 dark:border-slate-800">

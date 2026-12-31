@@ -1,3 +1,4 @@
+import { SubjectIcon } from '../components/ui/SubjectIcon';
 import React, { useEffect, useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowRight, Flame, Library, Search } from 'lucide-react';
@@ -115,7 +116,7 @@ export const SubjectDirectoryPage: React.FC = () => {
             <Link
               key={subj.code}
               to={`/papers?subject=${subj.code}`}
-              className="group p-4 sm:p-5 rounded-2xl bg-white dark:bg-slate-900/90 border border-slate-200 dark:border-slate-800 hover:border-indigo-400 dark:hover:border-indigo-500 transition flex flex-col justify-between shadow-xs hover:shadow-md"
+              className="subject-tile group p-4 sm:p-5 rounded-2xl bg-white dark:bg-slate-900/90 border border-slate-200 dark:border-slate-800 hover:border-indigo-400 dark:hover:border-indigo-500 transition flex flex-col justify-between shadow-xs hover:shadow-md"
             >
               <div>
                 <div className="flex items-center justify-between gap-2 mb-2">
@@ -142,9 +143,10 @@ export const SubjectDirectoryPage: React.FC = () => {
                   </span>
                 </div>
 
+              <div className="flex items-center gap-3 mt-4"><SubjectIcon name={subj.name} />
               <h3 className="font-bold text-sm sm:text-base text-slate-900 dark:text-white group-hover:text-indigo-600 dark:group-hover:text-indigo-400 transition line-clamp-2">
                 {subj.name}
-              </h3>
+              </h3></div>
 
               <div className="mt-3 flex items-center justify-between text-xs text-slate-500 dark:text-slate-400">
                 <span>{subj.totalSubquestions} Questions</span>

@@ -1,0 +1,88 @@
+@media screen {
+  .dark .vault-shell {
+    background: radial-gradient(ellipse at top left,#07162c,transparent 54rem),#000;
+    --color-slate-900:#0b111e;
+    --color-slate-950:#030609;
+    --color-indigo-600:#315bef;
+    --color-indigo-400:#89adff;
+  }
+  .vault-shell :is(aside,header,.global-mobile-bar) {
+    backdrop-filter: blur(24px) saturate(155%);
+  }
+  .dark .vault-shell :is(aside,header,.global-mobile-bar) {
+    background: #080f1bc9;
+    border-color:#b0d6ff1c;
+  }
+  .vault-shell aside a[aria-current="page"] {
+    background:linear-gradient(105deg,#3986ff22,#6497ff0d);
+    box-shadow:inset 3px 0 #488aff,inset 0 0 0 1px #6eacff44;
+  }
+  .global-mobile-bar {
+    padding-bottom:env(safe-area-inset-bottom);
+    height:calc(4rem + env(safe-area-inset-bottom));
+  }
+  .global-mobile-bar :is(a,button) { padding-inline:0; flex:1; min-height:46px; }
+  .global-mobile-bar a[aria-current] svg { filter:drop-shadow(0 0 6px #5293ffa8); }
+  .discipline {
+    display:grid;place-items:center;flex:none;width:42px;height:42px;
+    border-radius:13px;
+    background:color-mix(in srgb,currentColor 11%,transparent);
+    border:1px solid color-mix(in srgb,currentColor 23%,transparent);
+  }
+  .discipline svg { color:color-mix(in srgb,currentColor 74%,black); }
+  .dark .discipline svg { color:color-mix(in srgb,currentColor 68%,white); }
+  .paper-row .discipline { width:34px; height:34px; }
+  .difficulty {
+    background:transparent; font-size:12px; font-weight:600; cursor:pointer;
+    padding:6px;border:1px solid var(--border-main);border-radius:9px;
+    min-height:38px;
+  }
+  .dark .difficulty { color-scheme:dark; }
+  .difficulty[data-level=Easy] {color:#047857;background:#d1fae5;}
+  .difficulty[data-level=Medium] {color:#92400e;background:#fef3c7;}
+  .difficulty[data-level=Hard] {color:#9f1239;background:#ffe4e6;}
+  .spotlight {
+    width: min(42rem,96vw);
+    margin: min(10dvh,6rem) auto auto;
+    background:transparent;
+    color:inherit;
+    border-radius:1rem;
+    box-shadow:0 30px 90px #0005,0 0 0 1px #70aaff66,0 0 48px #3177ff30;
+  }
+  .spotlight::backdrop { background:#030817ab;backdrop-filter:blur(12px); }
+  body:has(.spotlight[open]) { overflow:hidden; }
+  .spotlight > div { max-height:80dvh; }
+  .spotlight input { outline:none; }
+  .spotlight:focus-within { outline:2px solid #628bff; }
+  .attempt-ring {
+    position:relative;display:grid;place-items:center; float:right;
+    width:52px;height:52px;margin-left:12px;
+    font-size:12px;font-weight:700;font-variant-numeric:tabular-nums;
+  }
+  .attempt-ring svg { position:absolute;inset:0;transform:rotate(-90deg); }
+  .practice-session h1 { overflow-wrap:anywhere; }
+  @media (max-width:639px) {
+    .spotlight { margin-top: max(12px,env(safe-area-inset-top)); }
+    .spotlight > div { max-height:calc(100dvh - 40px); }
+    .paper-row .discipline { display:none; }
+    .paper-tile > div:last-child a { min-height:44px; font-size:14px; }
+    .paper-tile > div:last-child a:last-child { padding-inline:16px; }
+    .dark .session-tools a, .dark .global-mobile-bar a:not([aria-current]) { color:#9cabc3; }
+    .paper-tile button[aria-pressed] { min-width:40px;min-height:40px; }
+    .vault-shell header button { min-height:40px; }
+  }
+  @media (prefers-reduced-motion:no-preference) {
+    .spotlight[open] { animation:surface-in .19s ease-out; }
+    .attempt-ring circle { transition:stroke-dashoffset .4s ease; }
+    .practice-session button[aria-pressed=true],button[aria-pressed=true] .lucide-bookmark,
+    button .lucide-bookmark.fill-current { animation:confirm-selection .28s ease-out; }
+    .vault-shell :is(button,a):active { scale:.98; }
+    .discipline,.vault-history a { transition:transform .2s ease; }
+    @media (hover:hover) {
+      :is(.paper-tile,.subject-tile,.vault-history a):hover { transform:translateY(-3px); box-shadow:0 9px 22px #12346915; }
+      :is(.paper-tile,.subject-tile,.paper-row):hover .discipline { transform:rotate(-5deg) scale(1.07); }
+    }
+  }
+}
+@keyframes surface-in { from {opacity:0;transform:translateY(-8px) scale(.98);} }
+@keyframes confirm-selection { 45% {transform:scale(.97);} 75% {transform:scale(1.01);} }

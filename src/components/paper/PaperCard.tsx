@@ -1,3 +1,4 @@
+import { SubjectIcon } from '../ui/SubjectIcon';
 import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { 
@@ -13,6 +14,30 @@ import { curriculumService } from '../../services/curriculumService';
 import type { PaperCatalogItem } from '../../types/paper';
 import { StarFrequency } from '../ui/StarFrequency';
 import { formatBTechYear } from '../../utils/formatters';
+
+function Difficulty({ paper }: { paper: PaperCatalogItem }) {
+  const key = 'beu_difficulty_' + paper.id;
+  const [level, setLevel] = useState(() => {
+    try { return localStorage.getItem(key) || ''; } catch { return ''; }
+  });
+  return (
+    <select aria-label={'My difficulty for ' + paper.subject_name + ' ' + paper.year}
+      className="difficulty" data-level={level} value={level}
+      onChange={event => {
+        const value = event.target.value;
+        setLevel(value);
+        try {
+          if (value) localStorage.setItem(key, value);
+          else localStorage.removeItem(key);
+        } catch { /* Private browsing may restrict storage. */ }
+      }}>
+      <option value="">My difficulty</option>
+      <option>Easy</option>
+      <option>Medium</option>
+      <option>Hard</option>
+    </select>
+  );
+}
 
 interface PaperCardProps {
   compact?: boolean;
@@ -55,7 +80,8 @@ export const PaperCard: React.FC<PaperCardProps> = ({ paper, onBookmarkChange, c
   };
 
   if (compact) return (
-    <article className="flex items-center gap-2 sm:gap-4 bg-white dark:bg-slate-900 hover:bg-indigo-50 dark:hover:bg-slate-800 px-3 sm:px-5 py-3">
+    <article className="paper-row flex items-center gap-2 sm:gap-4 bg-white dark:bg-slate-900 hover:bg-indigo-50 dark:hover:bg-slate-800 px-3 sm:px-5 py-3">
+      <SubjectIcon name={paper.subject_name} />
       <span className="font-mono text-sm font-semibold text-indigo-700 dark:text-indigo-300">{paper.year}</span>
       <Link className="min-w-0 flex-1" to={`/paper/${paper.id}`} onClick={recordHistory}>
         <h3 className="text-sm sm:text-base font-semibold dark:text-white">{paper.subject_name}{paper.variant && " · " + paper.variant}</h3>
@@ -71,7 +97,7 @@ export const PaperCard: React.FC<PaperCardProps> = ({ paper, onBookmarkChange, c
   );
 
   return (
-    <div className="group relative bg-white dark:bg-slate-900/90 border border-slate-200 dark:border-slate-800/90 hover:border-slate-400 dark:hover:border-slate-600 rounded-2xl p-4 sm:p-5 shadow-xs hover:shadow-sm transition-all flex flex-col justify-between max-w-full overflow-hidden">
+    <div className="paper-tile group relative bg-white dark:bg-slate-900/90 border border-slate-200 dark:border-slate-800/90 hover:border-slate-400 dark:hover:border-slate-600 rounded-2xl p-4 sm:p-5 shadow-xs hover:shadow-sm transition-all flex flex-col justify-between max-w-full overflow-hidden">
       <div>
         {/* Top Badges */}
         <div className="flex items-start justify-between gap-2 mb-2.5 sm:mb-3">
@@ -98,7 +124,7 @@ export const PaperCard: React.FC<PaperCardProps> = ({ paper, onBookmarkChange, c
           </div>
 
           <button
-            onClick={handleBookmarkToggle}
+            aria-pressed={isBookmarked} onClick={handleBookmarkToggle}
             className={`p-1.5 rounded-lg border transition shrink-0 cursor-pointer ${
               isBookmarked
                 ? 'bg-amber-500/10 border-amber-500/30 text-amber-500'
@@ -111,7 +137,8 @@ export const PaperCard: React.FC<PaperCardProps> = ({ paper, onBookmarkChange, c
         </div>
 
         {/* Paper Title */}
-        <Link to={`/paper/${paper.id}`} onClick={recordHistory} className="block">
+        <Link to={`/paper/${paper.id}`} onClick={recordHistory} className="flex items-center gap-3">
+          <SubjectIcon name={paper.subject_name} />
           <h3 className="font-semibold text-sm sm:text-base text-slate-900 dark:text-white group-hover:text-indigo-600 dark:group-hover:text-indigo-400 transition line-clamp-2 break-words">
             {paper.subject_name}{paper.variant && " · " + paper.variant}
           </h3>
@@ -131,11 +158,14 @@ export const PaperCard: React.FC<PaperCardProps> = ({ paper, onBookmarkChange, c
             <HelpCircle className="w-3.5 h-3.5 text-slate-400 shrink-0" />
             <span className="truncate">{paper.question_count} Questions ({paper.total_subquestions} items)</span>
           </div>
+          <div className="flex flex-wrap gap-2 items-center justify-between sm:col-span-2">
+            <Difficulty key={paper.id} paper={paper} />
           {paper.max_freq > 1 && (
             <div className="sm:col-span-2">
               <StarFrequency freq={paper.max_freq} size="sm" />
             </div>
           )}
+          </div>
         </div>
       </div>
 
