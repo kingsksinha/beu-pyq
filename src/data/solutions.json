@@ -63648,5 +63648,341 @@
       "label": "Python Documentation — More Control Flow Tools",
       "url": "https://docs.python.org/3/tutorial/controlflow.html"
     }
+  },
+  "sem1_pps_2026_100203_q2_s1": {
+    "text": "Explain the role of operating system and compiler. Differentiate between syntax errors and logical errors in programming with appropriate examples.",
+    "body": "**1. Role of Operating System (OS):** Acts as the intermediary between computer hardware and user programs. It manages CPU scheduling, memory allocation, file systems, device drivers/I/O, process synchronization, security, and provides the execution environment in which compiled programs run.\n\n**2. Role of Compiler:** Translates an entire high-level source program (e.g., C) into machine code or an object file before execution. Its major phases include lexical analysis, syntax analysis, semantic analysis, optimization, and code generation. It reports syntax and static type errors at compile time.\n\n**3. Syntax Errors vs. Logical Errors:**\n\n| Feature | Syntax Error | Logical Error |\n|---|---|---|\n| Definition | Violation of the language grammar rules | Valid code that computes the wrong result |\n| Detected by | Compiler at compile time | Testing/debugging at runtime |\n| Execution | Program fails to compile/run | Program compiles and runs cleanly |\n| Example in C | `int x = 5` (missing `;`) | `avg = a + b / 2;` instead of `(a + b) / 2;` |",
+    "citation": {
+      "label": "Wikipedia — Algorithm",
+      "url": "https://en.wikipedia.org/wiki/Algorithm"
+    }
+  },
+  "sem1_pps_2026_100203_q2_s2": {
+    "text": "Define Algorithm along with its characteristics. Draw the flowchart to illustrate the concept of break and continue statements taking suitable examples.",
+    "body": "**Algorithm:** A finite, step-by-step, unambiguous procedure for solving a well-defined computational problem.\n\n**Characteristics of a Good Algorithm:**\n1. **Input:** Zero or more well-defined inputs.\n2. **Output:** At least one well-defined output.\n3. **Definiteness:** Every step is clear and unambiguous.\n4. **Finiteness:** Always terminates after a finite number of steps.\n5. **Effectiveness:** Each step is basic enough to be executed in finite time.\n\n**Flowchart concept for `break` and `continue`:**\n```text\n[Start Loop] --> <Condition?> --No--> [Exit Loop]\n                      | Yes\n               [Check inner if]\n               /            \\\n          (break)        (continue)\n             |               |\n        [Exit Loop]   [Jump to next iteration / condition]\n```\n- `break` terminates the innermost enclosing loop immediately (e.g., stopping a linear search once the key is found).\n- `continue` skips the remaining body of the current iteration and jumps straight to the next iteration (e.g., skipping negative numbers while summing positive inputs).",
+    "citation": {
+      "label": "Wikipedia — Algorithm",
+      "url": "https://en.wikipedia.org/wiki/Algorithm"
+    }
+  },
+  "sem1_pps_2026_100203_q3_s1": {
+    "text": "What is tail recursion? Write a recursive function to display the first n terms of the Fibonacci series. Also write the main program.",
+    "body": "**Tail Recursion:** A recursive function is *tail-recursive* when the recursive call is the **very last operation** performed before returning, with no pending computation afterward. Compilers can optimize tail recursion into a loop (tail-call optimization) using $O(1)$ stack space.\n\n**C Program (Tail-Recursive Fibonacci Series):**\n```c\n#include <stdio.h>\n\nvoid printFib(int n, long long a, long long b) {\n    if (n <= 0) return;\n    printf(\"%lld \", a);\n    printFib(n - 1, b, a + b); /* tail call */\n}\n\nint main(void) {\n    int n;\n    printf(\"Enter number of terms: \");\n    if (scanf(\"%d\", &n) != 1 || n < 0) return 1;\n    printFib(n, 0, 1);\n    printf(\"\\n\");\n    return 0;\n}\n```\n**Sample Output (for `n = 7`):** `0 1 1 2 3 5 8 `",
+    "citation": {
+      "label": "Wikipedia — Tail call",
+      "url": "https://en.wikipedia.org/wiki/Tail_call"
+    }
+  },
+  "sem1_pps_2026_100203_q3_s2": {
+    "text": "Write a C program to find the greatest of the three numbers entered through the keyboard using (i) nested if-else and (ii) conditional operators.",
+    "body": "**C Program to Find Greatest of Three Numbers:**\n```c\n#include <stdio.h>\n\nint main(void) {\n    int a, b, c, max1, max2;\n    printf(\"Enter three integers: \");\n    if (scanf(\"%d %d %d\", &a, &b, &c) != 3) return 1;\n\n    /* (i) Nested if-else */\n    if (a >= b) {\n        if (a >= c) max1 = a;\n        else        max1 = c;\n    } else {\n        if (b >= c) max1 = b;\n        else        max1 = c;\n    }\n\n    /* (ii) Conditional (ternary) operator */\n    max2 = (a >= b) ? ((a >= c) ? a : c) : ((b >= c) ? b : c);\n\n    printf(\"Greatest (nested if-else) = %d\\n\", max1);\n    printf(\"Greatest (conditional op) = %d\\n\", max2);\n    return 0;\n}\n```\n**Sample Output (for `12 45 27`):** `Greatest (nested if-else) = 45` and `Greatest (conditional op) = 45`.",
+    "citation": {
+      "label": "cppreference — C comparison operators",
+      "url": "https://en.cppreference.com/w/c/language/operator_comparison"
+    }
+  },
+  "sem1_pps_2026_100203_q4_s1": {
+    "text": "Write a C program to generate the following pattern:\nGFEDCBA\nFEDCBA\nEDCBA\nDCBA\nCBA\nBA\nA",
+    "body": "**C Program to Print Pattern `GFEDCBA` down to `A`:**\n```c\n#include <stdio.h>\n\nint main(void) {\n    for (char start = 'G'; start >= 'A'; start--) {\n        for (char ch = start; ch >= 'A'; ch--) {\n            putchar(ch);\n        }\n        putchar('\\n');\n    }\n    return 0;\n}\n```\n**Output:**\n```text\nGFEDCBA\nFEDCBA\nEDCBA\nDCBA\nCBA\nBA\nA\n```",
+    "citation": {
+      "label": "cppreference — C while loop",
+      "url": "https://en.cppreference.com/w/c/language/while"
+    }
+  },
+  "sem1_pps_2026_100203_q4_s2": {
+    "text": "Compare the working of while and do-while loops using flow diagram and examples.",
+    "body": "**Comparison of `while` and `do-while` Loops:**\n\n| Feature | `while` loop | `do-while` loop |\n|---|---|---|\n| Type | Entry-controlled | Exit-controlled |\n| Condition check | Before executing loop body | After executing loop body |\n| Minimum executions | `0` times | `1` time |\n| Trailing semicolon | Not required | Required (`while (cond);`) |\n\n**Flow Diagrams:**\n```text\nwhile:     [Condition?] --True--> [Body] --loop back--> [Condition?]\n                | False -> [Exit]\n\ndo-while:  [Body] --> [Condition?] --True--> [Body]\n                           | False -> [Exit]\n```\n**Example:**\n```c\nint i = 5;\nwhile (i < 5) { printf(\"%d\\n\", i); i++; }       /* prints nothing */\ndo { printf(\"%d\\n\", i); i++; } while (i < 5);   /* prints 5 once */\n```",
+    "citation": {
+      "label": "cppreference — C do-while loop",
+      "url": "https://en.cppreference.com/w/c/language/do"
+    }
+  },
+  "sem1_pps_2026_100203_q5_s1": {
+    "text": "Compare switch and else-if ladder. Write a program in C which prints all the digits of a positive integer number entered by user into words. E.g., if 732 is entered through the keyboard, the program should output \"seven three two\".",
+    "body": "**Comparison of `switch` and `else-if` Ladder:**\n- `switch` tests a single integral/character expression against constant `case` labels (clean, often compiled to a jump table).\n- `else-if` ladder can evaluate ranges, floating-point values, strings, and compound boolean expressions (`&&`, `||`).\n- `switch` requires `break` to prevent fall-through.\n\n**C Program to Print Digits of a Positive Integer in Words:**\n```c\n#include <stdio.h>\n\nvoid printDigitWord(int d) {\n    switch (d) {\n        case 0: printf(\"zero \");  break;\n        case 1: printf(\"one \");   break;\n        case 2: printf(\"two \");   break;\n        case 3: printf(\"three \"); break;\n        case 4: printf(\"four \");  break;\n        case 5: printf(\"five \");  break;\n        case 6: printf(\"six \");   break;\n        case 7: printf(\"seven \"); break;\n        case 8: printf(\"eight \"); break;\n        case 9: printf(\"nine \");  break;\n    }\n}\n\nvoid printWords(int n) {\n    if (n >= 10) printWords(n / 10);\n    printDigitWord(n % 10);\n}\n\nint main(void) {\n    int n;\n    printf(\"Enter a positive integer: \");\n    if (scanf(\"%d\", &n) != 1 || n < 0) return 1;\n    printWords(n);\n    printf(\"\\n\");\n    return 0;\n}\n```\n**Sample Output (for `732`):** `seven three two `",
+    "citation": {
+      "label": "cppreference — C switch statement",
+      "url": "https://en.cppreference.com/w/c/language/switch"
+    }
+  },
+  "sem1_pps_2026_100203_q5_s2": {
+    "text": "Discuss about some built-in string functions. Write a C program to test whether a given string is a palindrome string.",
+    "body": "**Common Built-in String Functions (`<string.h>`):**\n- `strlen(s)`: Returns length of string excluding `'\\0'`.\n- `strcpy(dst, src)` / `strncpy(...)`: Copies string `src` into `dst`.\n- `strcat(dst, src)` / `strncat(...)`: Appends `src` to `dst`.\n- `strcmp(a, b)`: Compares lexicographically (`0` if equal, `<0` or `>0` otherwise).\n- `strchr(s, ch)`: Returns pointer to first occurrence of `ch`.\n\n**C Program to Check Palindrome String:**\n```c\n#include <stdio.h>\n#include <string.h>\n\nint main(void) {\n    char s[100];\n    printf(\"Enter a word: \");\n    if (scanf(\"%99s\", s) != 1) return 1;\n    size_t i = 0, j = strlen(s);\n    int isPal = 1;\n    while (j > i) {\n        if (s[i++] != s[--j]) { isPal = 0; break; }\n    }\n    printf(\"%s is %sa palindrome.\\n\", s, isPal ? \"\" : \"not \");\n    return 0;\n}\n```\n**Sample Output (for `madam`):** `madam is a palindrome.`",
+    "citation": {
+      "label": "cppreference — C null-terminated byte strings",
+      "url": "https://en.cppreference.com/w/c/string/byte"
+    }
+  },
+  "sem1_pps_2026_100203_q6_s1": {
+    "text": "Discuss the difference between Call by value and Call by reference with suitable examples.",
+    "body": "**Call by Value vs. Call by Reference (Simulated via Pointers in C):**\n\n| Feature | Call by Value | Call by Reference (via Pointer) |\n|---|---|---|\n| What is passed | Copy of the argument value | Memory address (`&var`) |\n| Original variable | Cannot be modified | Can be modified via dereference (`*p`) |\n| Safety | Safer against accidental mutation | Useful for returning multiple values / avoiding large copies |\n\n**Example:**\n```c\n#include <stdio.h>\n\nvoid swapByValue(int x, int y)     { int t = x; x = y; y = t; }\nvoid swapByRef(int *x, int *y)     { int t = *x; *x = *y; *y = t; }\n\nint main(void) {\n    int a = 10, b = 20;\n    swapByValue(a, b);\n    printf(\"After value swap: a=%d b=%d\\n\", a, b); /* 10 20 */\n    swapByRef(&a, &b);\n    printf(\"After ref swap:   a=%d b=%d\\n\", a, b); /* 20 10 */\n    return 0;\n}\n```",
+    "citation": {
+      "label": "Wikipedia — Evaluation strategy (Call by value)",
+      "url": "https://en.wikipedia.org/wiki/Call_by_value#Call_by_value"
+    }
+  },
+  "sem1_pps_2026_100203_q6_s2": {
+    "text": "Explain the memory representation of one- and two-dimensional arrays in C programming with neat diagrams. Write a C program to multiply matrices A1 (m×n) and A2 (n×q) and store the results in matrix R (m×q).",
+    "body": "**Memory Representation of Arrays in C:**\n- **1D Array (`int a[4]`):** Stored in contiguous memory cells. Address of `a[i]` is $\\text{base} + i \\times \\text{sizeof}(a[0])$.\n```text\n[ a[0] | a[1] | a[2] | a[3] ]   (contiguous bytes)\n```\n- **2D Array (`int m[2][3]`):** Stored in **row-major order** (row 0 followed immediately by row 1). Address of `m[i][j]` is $\\text{base} + (i \\cdot C + j) \\times \\text{sizeof}(m[0][0])$, where $C$ is the number of columns.\n```text\n[ m[0][0] | m[0][1] | m[0][2] | m[1][0] | m[1][1] | m[1][2] ]\n```\n\n**C Program to Multiply $A_1(m \\times n)$ and $A_2(n \\times q)$ into $R(m \\times q)$:**\n```c\n#include <stdio.h>\n\nint main(void) {\n    int m, n, q;\n    int A1[20][20], A2[20][20], R[20][20] = {0};\n    scanf(\"%d %d %d\", &m, &n, &q);\n    for (int i = 0; i < m; i++)\n        for (int j = 0; j < n; j++) scanf(\"%d\", &A1[i][j]);\n    for (int i = 0; i < n; i++)\n        for (int j = 0; j < q; j++) scanf(\"%d\", &A2[i][j]);\n\n    for (int i = 0; i < m; i++) {\n        for (int j = 0; j < q; j++) {\n            int sum = 0;\n            for (int k = 0; k < n; k++) sum += A1[i][k] * A2[k][j];\n            R[i][j] = sum;\n        }\n    }\n    for (int i = 0; i < m; i++) {\n        for (int j = 0; j < q; j++) printf(\"%d \", R[i][j]);\n        printf(\"\\n\");\n    }\n    return 0;\n}\n```",
+    "citation": {
+      "label": "cppreference — C array declaration",
+      "url": "https://en.cppreference.com/w/c/language/array"
+    }
+  },
+  "sem1_pps_2026_100203_q7_s1": {
+    "text": "Differentiate between structure and union. For what kind of applications are unions useful? Explain with an example.",
+    "body": "**Structure vs. Union:**\n\n| Feature | `struct` | `union` |\n|---|---|---|\n| Memory allocation | Separate storage for every member | All members share the **same** memory location |\n| Size | $\\ge$ sum of member sizes (with padding) | $\\ge$ size of largest member (with padding) |\n| Simultaneous access | All members hold values simultaneously | Only the most recently written member is valid |\n\n**Applications of Unions:** Useful in **memory-constrained embedded systems**, **tagged variants** (representing one of several types at a time), and **protocol packet/register overlays** where fields are mutually exclusive.\n```c\nunion Value {\n    int i;\n    float f;\n    char c;\n};\n```",
+    "citation": {
+      "label": "cppreference — C union declaration",
+      "url": "https://en.cppreference.com/w/c/language/union"
+    }
+  },
+  "sem1_pps_2026_100203_q7_s2": {
+    "text": "Arrange the following given numbers in ascending order using selection sort technique: 17, 7, 4, 9, 11, 3, 15. Clearly explain every pass. Write a C function to implement selection sort and analyse its performance in terms of time complexity.",
+    "body": "**Selection Sort on `[17, 7, 4, 9, 11, 3, 15]` (ascending):**\nAt pass $i$, find the minimum in subarray `[i..n-1]` and swap it with `a[i]`.\n- **Pass 1 ($i=0$):** Min is `3` (index 5) → swap with `17` → **`[3, 7, 4, 9, 11, 17, 15]`**\n- **Pass 2 ($i=1$):** Min is `4` (index 2) → swap with `7` → **`[3, 4, 7, 9, 11, 17, 15]`**\n- **Pass 3 ($i=2$):** Min is `7` (index 2) → already in place → **`[3, 4, 7, 9, 11, 17, 15]`**\n- **Pass 4 ($i=3$):** Min is `9` (index 3) → already in place → **`[3, 4, 7, 9, 11, 17, 15]`**\n- **Pass 5 ($i=4$):** Min is `11` (index 4) → already in place → **`[3, 4, 7, 9, 11, 17, 15]`**\n- **Pass 6 ($i=5$):** Min is `15` (index 6) → swap with `17` → **`[3, 4, 7, 9, 11, 15, 17]`**\n\n**C Function:**\n```c\nvoid selectionSort(int a[], int n) {\n    for (int i = 0; i < n - 1; i++) {\n        int minIdx = i;\n        for (int j = i + 1; j < n; j++) {\n            if (a[j] < a[minIdx]) minIdx = j;\n        }\n        if (minIdx != i) {\n            int t = a[i]; a[i] = a[minIdx]; a[minIdx] = t;\n        }\n    }\n}\n```\n**Complexity Analysis:**\n- Comparisons: $\\frac{n(n-1)}{2}$ in best, average, and worst cases → **Time: $O(n^2)$**.\n- Swaps: at most $n - 1$ ($O(n)$).\n- **Auxiliary Space:** $O(1)$ (in-place). Standard selection sort is **not stable**.",
+    "citation": {
+      "label": "Wikipedia — Selection sort",
+      "url": "https://en.wikipedia.org/wiki/Selection_sort"
+    }
+  },
+  "sem1_pps_2026_100203_q8_s1": {
+    "text": "Write a C program using structures to read the following information of 50 employees: employee name, employee id-number, experience (in years) and salary. The program should print the number and names of all the employees who have 5 years or more experience but salary less than Rs. 10,000.",
+    "body": "**C Program Using Structures for 50 Employees:**\n```c\n#include <stdio.h>\n\n#define N 50\n\nstruct Employee {\n    char name[60];\n    int id;\n    int experience;\n    double salary;\n};\n\nint main(void) {\n    struct Employee emp[N];\n    for (int i = 0; i < N; i++) {\n        printf(\"Employee %d (name id experience salary): \", i + 1);\n        scanf(\"%59s %d %d %lf\", emp[i].name, &emp[i].id,\n              &emp[i].experience, &emp[i].salary);\n    }\n\n    printf(\"\\nEmployees with >= 5 yrs experience and salary < Rs. 10,000:\\n\");\n    for (int i = 0; i < N; i++) {\n        if (emp[i].experience >= 5 && emp[i].salary < 10000.0) {\n            printf(\"ID: %d, Name: %s\\n\", emp[i].id, emp[i].name);\n        }\n    }\n    return 0;\n}\n```\nEach employee record is stored in a `struct Employee` array of size `50`, and the second loop filters on `experience >= 5 && salary < 10000.0`.",
+    "citation": {
+      "label": "cppreference — C struct declaration",
+      "url": "https://en.cppreference.com/w/c/language/struct"
+    }
+  },
+  "sem1_pps_2026_100203_q8_s2": {
+    "text": "Write a program in C to count the number of lines, words, and characters in a given text file.",
+    "body": "**C Program to Count Lines, Words, and Characters in a Text File:**\n```c\n#include <ctype.h>\n#include <stdio.h>\n\nint main(void) {\n    char filename[128];\n    printf(\"Enter file name: \");\n    if (scanf(\"%127s\", filename) != 1) return 1;\n\n    FILE *fp = fopen(filename, \"r\");\n    if (!fp) { perror(\"fopen\"); return 1; }\n\n    int ch, inWord = 0;\n    long lines = 0, words = 0, chars = 0;\n    while ((ch = fgetc(fp)) != EOF) {\n        chars++;\n        if (ch == '\\n') lines++;\n        if (isspace(ch)) {\n            inWord = 0;\n        } else if (!inWord) {\n            inWord = 1;\n            words++;\n        }\n    }\n    if (chars > 0 && ch != '\\n') lines++; /* count last line if non-empty */\n    fclose(fp);\n    printf(\"Lines: %ld\\nWords: %ld\\nCharacters: %ld\\n\", lines, words, chars);\n    return 0;\n}\n```\n*(Note: for an exact last-line check, track `int last = '\\n';` inside the loop and increment `lines` if `chars > 0 && last != '\\n'`.)*",
+    "citation": {
+      "label": "cppreference — C file input/output",
+      "url": "https://en.cppreference.com/w/c/io"
+    }
+  },
+  "sem1_pps_2026_100203_q9_s1": {
+    "text": "Operator Precedence and Associativity",
+    "body": "**Operator Precedence and Associativity in C:**\n- **Precedence** determines which operator binds more tightly when an expression contains multiple operators (e.g., `5 + 3 * 2 = 5 + 6 = 11`, because `*` has higher precedence than `+`).\n- **Associativity** determines the grouping direction when operators share the same precedence:\n  - **Left-to-right:** `* / %`, `+ -`, `< <= > >=`, `== !=`, `&&`, `||`. Example: `10 - 3 - 2 = (10 - 3) - 2 = 5`.\n  - **Right-to-left:** Unary operators (`++`, `--`, `!`, `&`, `*`), ternary `?:`, and assignment `=`, `+=`. Example: `a = b = 5` parses as `a = (b = 5)`.\n- Use parentheses `(...)` whenever precedence is not obvious.",
+    "citation": {
+      "label": "cppreference — C operator precedence",
+      "url": "https://en.cppreference.com/w/c/language/operator_precedence"
+    }
+  },
+  "sem1_pps_2026_100203_q9_s2": {
+    "text": "Bitwise Operators",
+    "body": "**Bitwise Operators in C:** Operate directly on individual bits of integer operands.\n- `&` (AND): Bit is `1` if both bits are `1` (`6 & 3 = 2`).\n- `|` (OR): Bit is `1` if either bit is `1` (`6 | 3 = 7`).\n- `^` (XOR): Bit is `1` if bits differ (`6 ^ 3 = 5`).\n- `~` (NOT): Flips every bit (one’s complement).\n- `<<` (Left shift): Shifts bits left, filling with `0` (multiplies non-overflowing unsigned integers by $2^k$).\n- `>>` (Right shift): Shifts bits right (divides unsigned integers by $2^k$).\n**Common uses:** Bit masks, hardware registers, flags, and fast power-of-two scaling.",
+    "citation": {
+      "label": "cppreference — C operator precedence",
+      "url": "https://en.cppreference.com/w/c/language/operator_precedence"
+    }
+  },
+  "sem1_pps_2026_100203_q9_s3": {
+    "text": "Pointer to an Array",
+    "body": "**Pointer to an Array:** A pointer variable that holds the address of an entire fixed-size array (different from an *array of pointers*).\n```c\nint a[5] = {10, 20, 30, 40, 50};\nint (*p)[5] = &a;   /* pointer to an array of 5 ints */\n```\n- Parentheses around `(*p)` are mandatory because `[]` has higher precedence than `*`. Without them, `int *p[5]` declares an array of 5 `int *` pointers.\n- `(*p)[2]` accesses element `a[2]` (`30`).\n- Incrementing `p` (`p + 1`) advances the address by `sizeof(int[5])` bytes, not `sizeof(int)` bytes. This is useful when passing 2D arrays to functions: `void f(int (*m)[COLS], int rows);`.",
+    "citation": {
+      "label": "cppreference — C pointer declaration",
+      "url": "https://en.cppreference.com/w/c/language/pointer"
+    }
+  },
+  "sem1_pps_2026_100203_q9_s4": {
+    "text": "Binary Search",
+    "body": "**Binary Search:** An efficient search algorithm for a **sorted** array that repeatedly halves the search interval.\n1. Set `low = 0`, `high = n - 1`.\n2. While `low <= high`, compute `mid = low + (high - low) / 2`.\n3. If `a[mid] == key`, return `mid`; if `a[mid] < key`, set `low = mid + 1`; else set `high = mid - 1`.\n4. If loop ends, return `-1` (not found).\n```c\nint binarySearch(const int a[], int n, int key) {\n    int low = 0, high = n - 1;\n    while (low <= high) {\n        int mid = low + (high - low) / 2;\n        if (a[mid] == key) return mid;\n        if (a[mid] < key)  low = mid + 1;\n        else               high = mid - 1;\n    }\n    return -1;\n}\n```\n**Complexity:** Best $O(1)$, Average/Worst **$O(\\log n)$** time, **$O(1)$** extra space (iterative).",
+    "citation": {
+      "label": "Wikipedia — Binary search",
+      "url": "https://en.wikipedia.org/wiki/Binary_search"
+    }
+  },
+  "sem1_pps_2024_48_q1_s1": {
+    "text": "Which of the following is a valid variable name in C?",
+    "body": "**Missing Options Note:** This question asks *\"Which of the following is a valid variable name in C?\"* but the multiple-choice options were not preserved in the digitized paper.\n\n**Identifier Rules in C:** A valid variable name must start with a letter (`A`–`Z`, `a`–`z`) or underscore (`_`), may contain letters, digits (`0`–`9`), and underscores afterward, contains no spaces or special symbols, is case-sensitive, and cannot be a C keyword (e.g., `int`, `return`, `float`). Valid examples: `count`, `_total`, `marks1`. Invalid examples: `1name`, `total-marks`, `int`.",
+    "citation": {
+      "label": "cppreference — C fundamental types",
+      "url": "https://en.cppreference.com/w/c/language/types"
+    }
+  },
+  "sem1_pps_2024_48_q1_s2": {
+    "text": "Which of these is not a valid data type in C?",
+    "body": "**Missing Options Note:** This question asks *\"Which of these is not a valid data type in C?\"* but the multiple-choice options were not preserved in the digitized paper.\n\n**Valid Basic Data Types in C:** `char`, `signed char`, `unsigned char`, `short`, `int`, `long`, `long long` (with `signed`/`unsigned`), `float`, `double`, `long double`, `_Bool` (or `bool` via `<stdbool.h>`), and `void`. Common non-C exam distractors include `string` or `boolean` (not built-in keywords in standard C11).",
+    "citation": {
+      "label": "cppreference — C fundamental types",
+      "url": "https://en.cppreference.com/w/c/language/types"
+    }
+  },
+  "sem1_pps_2024_48_q1_s3": {
+    "text": "Which of the following is the correct syntax for if statement?",
+    "body": "**Missing Options Note:** This question asks *\"Which of the following is the correct syntax for if statement?\"* but the multiple-choice options were not preserved in the digitized paper.\n\n**Correct C Syntax:**\n```c\nif (condition) {\n    /* statements executed when condition is non-zero (true) */\n}\n```\nParentheses around `condition` are mandatory, and no semicolon should be placed immediately after `if (condition)`.",
+    "citation": {
+      "label": "cppreference — C comparison operators",
+      "url": "https://en.cppreference.com/w/c/language/operator_comparison"
+    }
+  },
+  "sem1_pps_2024_48_q1_s4": {
+    "text": "What is the output of printf(\"%d\", 5 + 3 * 2)?",
+    "body": "**Output: `11`**\n\nMultiplication (`*`) has higher precedence than addition (`+`), so `5 + 3 * 2` is evaluated as `5 + (3 * 2) = 5 + 6 = 11`.",
+    "citation": {
+      "label": "cppreference — C operator precedence",
+      "url": "https://en.cppreference.com/w/c/language/operator_precedence"
+    }
+  },
+  "sem1_pps_2024_48_q1_s5": {
+    "text": "Which header file is required to use printf()?",
+    "body": "**Answer: `<stdio.h>`**\n\nThe standard input/output header `<stdio.h>` declares `printf()`, `scanf()`, `puts()`, `fgets()`, and file I/O functions.",
+    "citation": {
+      "label": "cppreference — C file input/output",
+      "url": "https://en.cppreference.com/w/c/io"
+    }
+  },
+  "sem1_pps_2024_48_q1_s6": {
+    "text": "Which keyword is used to define a constant in C?",
+    "body": "**Answer: `const`**\n\nIn C, the `const` type qualifier marks a variable as read-only (e.g., `const double PI = 3.14159;`). Preprocessor macro constants can also be defined with `#define PI 3.14159`.",
+    "citation": {
+      "label": "cppreference — C fundamental types",
+      "url": "https://en.cppreference.com/w/c/language/types"
+    }
+  },
+  "sem1_pps_2024_48_q1_s7": {
+    "text": "What is the index of the first element in an array?",
+    "body": "**Answer: `0`**\n\nC uses **zero-based indexing**, so an array of size `n` has valid indices from `0` through `n - 1`.",
+    "citation": {
+      "label": "cppreference — C array declaration",
+      "url": "https://en.cppreference.com/w/c/language/array"
+    }
+  },
+  "sem1_pps_2024_48_q1_s8": {
+    "text": "Which one is the logical AND operator in C?",
+    "body": "**Answer: `&&`**\n\nThe logical AND operator is `&&` (short-circuiting: returns `1` only if both operands are non-zero). Note that single `&` is the **bitwise** AND operator.",
+    "citation": {
+      "label": "cppreference — C operator precedence",
+      "url": "https://en.cppreference.com/w/c/language/operator_precedence"
+    }
+  },
+  "sem1_pps_2024_48_q1_s9": {
+    "text": "Which format specifier is used for printing float values?",
+    "body": "**Answer: `%f`**\n\n`%f` is used with `printf()` to print floating-point values (and `float` promotes to `double` in variadic calls). Precision can be controlled with e.g. `%.2f`.",
+    "citation": {
+      "label": "cppreference — C file input/output",
+      "url": "https://en.cppreference.com/w/c/io"
+    }
+  },
+  "sem1_pps_2024_48_q1_s10": {
+    "text": "Which of these is not a loop in C?",
+    "body": "**Missing Options Note:** This question asks *\"Which of these is not a loop in C?\"* but the multiple-choice options were not preserved in the digitized paper.\n\n**Loops in C:** C provides exactly three loop statements: **`for`**, **`while`**, and **`do-while`**. Common exam distractors such as `foreach`, `repeat-until`, or `switch` are not loops in C.",
+    "citation": {
+      "label": "cppreference — C while loop",
+      "url": "https://en.cppreference.com/w/c/language/while"
+    }
+  },
+  "sem1_pps_2024_48_q2_s1": {
+    "text": "Explain the structure of a C program with an example.",
+    "body": "**Structure of a C Program:**\n1. **Documentation section:** Comments describing the program’s purpose and author.\n2. **Link / Preprocessor section:** `#include` directives (e.g., `#include <stdio.h>`).\n3. **Definition section:** Symbolic constants (`#define PI 3.14`).\n4. **Global declaration section:** Global variables and function prototypes.\n5. **`main()` function:** Mandatory entry point with declarations and executable statements.\n6. **User-defined functions:** Helper functions called by `main()`.\n\n```c\n/* Documentation: Area of a circle */\n#include <stdio.h>\n#define PI 3.14159\n\ndouble circleArea(double r); /* prototype */\n\nint main(void) {\n    double r = 5.0;\n    printf(\"Area = %.2f\\n\", circleArea(r));\n    return 0;\n}\n\ndouble circleArea(double r) {\n    return PI * r * r;\n}\n```",
+    "citation": {
+      "label": "cppreference — C file input/output",
+      "url": "https://en.cppreference.com/w/c/io"
+    }
+  },
+  "sem1_pps_2024_48_q2_s2": {
+    "text": "Describe basic data types in C with memory size.",
+    "body": "**Basic Data Types in C (typical sizes on 64-bit desktop/LP64 & LLP64; C guarantees minimum ranges, not fixed sizes):**\n\n| Data Type | Typical Size | Format Specifier | Purpose |\n|---|---:|---|---|\n| `char` | 1 byte | `%c` | Single ASCII character / small integer |\n| `short` | 2 bytes | `%hd` | Short integer |\n| `int` | 4 bytes | `%d` | Standard integer |\n| `long` | 4 or 8 bytes | `%ld` | Long integer (4 B Windows, 8 B Linux) |\n| `long long` | 8 bytes | `%lld` | Extended integer (at least 64 bits) |\n| `float` | 4 bytes | `%f` | Single-precision floating point |\n| `double` | 8 bytes | `%lf` / `%f` | Double-precision floating point |\n| `long double` | 8–16 bytes | `%Lf` | Extended-precision floating point |\n\nUse `sizeof(type)` to query the exact byte size on a given compiler and target architecture.",
+    "citation": {
+      "label": "cppreference — C fundamental types",
+      "url": "https://en.cppreference.com/w/c/language/types"
+    }
+  },
+  "sem1_pps_2024_48_q3_s1": {
+    "text": "What is an algorithm. Write an algorithm to perform the addition of two numbers in C and draw a flowchart to represent the addition of two numbers.",
+    "body": "**Algorithm:** A finite, unambiguous, step-by-step procedure to solve a problem.\n\n**Algorithm to Add Two Numbers:**\n1. Start.\n2. Read two numbers `a` and `b`.\n3. Compute `sum = a + b`.\n4. Display `sum`.\n5. Stop.\n\n**Flowchart:**\n```text\n   ( Start )\n       |\n       v\n  / Read a, b /\n       |\n       v\n [ sum = a + b ]\n       |\n       v\n  / Print sum /\n       |\n       v\n   ( Stop )\n```",
+    "citation": {
+      "label": "Wikipedia — Algorithm",
+      "url": "https://en.wikipedia.org/wiki/Algorithm"
+    }
+  },
+  "sem1_pps_2024_48_q3_s2": {
+    "text": "Write a program to check whether a number is even or odd using if-else.",
+    "body": "**C Program to Check Even or Odd Using `if-else`:**\n```c\n#include <stdio.h>\n\nint main(void) {\n    int n;\n    printf(\"Enter an integer: \");\n    if (scanf(\"%d\", &n) != 1) return 1;\n\n    if (n % 2 == 0) {\n        printf(\"%d is Even.\\n\", n);\n    } else {\n        printf(\"%d is Odd.\\n\", n);\n    }\n    return 0;\n}\n```\n**Sample Output:** For `14` → `14 is Even.`; for `7` → `7 is Odd.`",
+    "citation": {
+      "label": "cppreference — C comparison operators",
+      "url": "https://en.cppreference.com/w/c/language/operator_comparison"
+    }
+  },
+  "sem1_pps_2024_48_q4_s1": {
+    "text": "Explain Arithmetic and Logical operators in C with example programs.",
+    "body": "**Arithmetic Operators:** `+`, `-`, `*`, `/`, `%` (modulo for integers).\n**Logical Operators:** `&&` (AND), `||` (OR), `!` (NOT) — evaluate to `1` (true) or `0` (false).\n```c\n#include <stdio.h>\n\nint main(void) {\n    int a = 10, b = 3;\n    printf(\"add=%d sub=%d mul=%d div=%d mod=%d\\n\",\n           a + b, a - b, a * b, a / b, a % b);\n    printf(\"AND=%d OR=%d NOT=%d\\n\",\n           (a > 5 && b < 5), (a < 5 || b < 5), !(a == b));\n    return 0;\n}\n```\n**Output:** `add=13 sub=7 mul=30 div=3 mod=1` and `AND=1 OR=1 NOT=1`.",
+    "citation": {
+      "label": "cppreference — C operator precedence",
+      "url": "https://en.cppreference.com/w/c/language/operator_precedence"
+    }
+  },
+  "sem1_pps_2024_48_q4_s2": {
+    "text": "Explain Relational and Bitwise operators with example programs.",
+    "body": "**Relational Operators:** `==`, `!=`, `<`, `>`, `<=`, `>=` — compare two values and return `1` or `0`.\n**Bitwise Operators:** `&`, `|`, `^`, `~`, `<<`, `>>` — manipulate individual bits of integers.\n```c\n#include <stdio.h>\n\nint main(void) {\n    int x = 6, y = 3;\n    printf(\"x>y:%d x==y:%d x!=y:%d\\n\", x > y, x == y, x != y);\n    printf(\"x&y:%d x|y:%d x^y:%d x<<1:%d x>>1:%d\\n\",\n           x & y, x | y, x ^ y, x << 1, x >> 1);\n    return 0;\n}\n```\n**Output:** `x>y:1 x==y:0 x!=y:1` and `x&y:2 x|y:7 x^y:5 x<<1:12 x>>1:3`.",
+    "citation": {
+      "label": "cppreference — C comparison operators",
+      "url": "https://en.cppreference.com/w/c/language/operator_comparison"
+    }
+  },
+  "sem1_pps_2024_48_q5_s1": {
+    "text": "Explain call by value and call by reference with examples.",
+    "body": "**Call by Value vs. Call by Reference (via Pointers):**\n- **Call by Value:** Copies the argument’s value into the parameter; changes inside the function do **not** affect the caller’s variable.\n- **Call by Reference (simulated in C with pointers):** Passes the variable’s address (`&x`); dereferencing (`*p`) inside the function modifies the caller’s variable directly.\n```c\n#include <stdio.h>\n\nvoid incByValue(int n)  { n += 10; }\nvoid incByRef(int *n)   { *n += 10; }\n\nint main(void) {\n    int a = 5;\n    incByValue(a);  printf(\"After value: %d\\n\", a); /* 5 */\n    incByRef(&a);   printf(\"After ref:   %d\\n\", a); /* 15 */\n    return 0;\n}\n```",
+    "citation": {
+      "label": "Wikipedia — Evaluation strategy (Call by value)",
+      "url": "https://en.wikipedia.org/wiki/Call_by_value#Call_by_value"
+    }
+  },
+  "sem1_pps_2024_48_q5_s2": {
+    "text": "What is the difference between library functions and user-defined functions?",
+    "body": "**Library Functions vs. User-Defined Functions:**\n\n| Feature | Library Functions | User-Defined Functions |\n|---|---|---|\n| Definition | Pre-written and shipped with the C standard library | Written by the programmer |\n| Header files | Declared in headers (`<stdio.h>`, `<math.h>`, `<string.h>`) | Declared with user prototypes |\n| Examples | `printf()`, `scanf()`, `sqrt()`, `strlen()` | `factorial()`, `isPrime()`, `swap()` |\n| Modifiability | Cannot be modified directly | Fully customizable to task requirements |",
+    "citation": {
+      "label": "cppreference — C file input/output",
+      "url": "https://en.cppreference.com/w/c/io"
+    }
+  },
+  "sem1_pps_2024_48_q6_s1": {
+    "text": "What is an array in C programming? Write advantages of using arrays. Explain a one-dimensional array with a suitable example program.",
+    "body": "**Array in C:** A fixed-size, contiguous collection of elements of the **same** data type accessed via zero-based indices (`0` to `n - 1`).\n\n**Advantages:** Constant-time $O(1)$ random access, compact contiguous memory layout (cache-friendly), clean loop-based processing, and eliminates declaring dozens of separate variables.\n\n**1D Array Example (Sum and Average):**\n```c\n#include <stdio.h>\n\nint main(void) {\n    int marks[5] = {80, 75, 90, 85, 70};\n    int sum = 0;\n    for (int i = 0; i < 5; i++) sum += marks[i];\n    printf(\"Sum = %d, Average = %.2f\\n\", sum, sum / 5.0);\n    return 0;\n}\n```\n**Output:** `Sum = 400, Average = 80.00`",
+    "citation": {
+      "label": "cppreference — C array declaration",
+      "url": "https://en.cppreference.com/w/c/language/array"
+    }
+  },
+  "sem1_pps_2024_48_q6_s2": {
+    "text": "Describe the difference between character array and string.",
+    "body": "**Character Array vs. String in C:**\n\n| Feature | Character Array | C String |\n|---|---|---|\n| Null terminator | Not required | **Must** end with `'\\0'` |\n| Library support | Cannot safely pass to `strlen`/`printf(\"%s\")` | Works with `<string.h>` functions and `%s` |\n| Declaration example | `char c[3] = {'A', 'B', 'C'};` | `char s[] = \"ABC\";` (size 4: `A B C \\0`) |\n\nEvery C string is stored inside a character array, but a character array without a terminating `'\\0'` is **not** a valid C string.",
+    "citation": {
+      "label": "cppreference — C null-terminated byte strings",
+      "url": "https://en.cppreference.com/w/c/string/byte"
+    }
+  },
+  "sem1_pps_2024_48_q7_s1": {
+    "text": "Write the difference Between Array and Structure in C programming.",
+    "body": "**Array vs. Structure in C:**\n\n| Feature | Array | Structure (`struct`) |\n|---|---|---|\n| Element types | Homogeneous (all same type) | Heterogeneous (can mix `int`, `float`, `char[]`, etc.) |\n| Access syntax | Numeric index `a[i]` | Named member `s.field` (or `p->field`) |\n| Memory layout | Contiguous same-size elements | Contiguous fields (possibly with alignment padding) |\n| Use case | List of marks, temperatures, vectors | Student, employee, or point records |",
+    "citation": {
+      "label": "cppreference — C struct declaration",
+      "url": "https://en.cppreference.com/w/c/language/struct"
+    }
+  },
+  "sem1_pps_2024_48_q7_s2": {
+    "text": "Write the difference Between Structure and Union in C programming.",
+    "body": "**Structure vs. Union in C:**\n\n| Feature | `struct` | `union` |\n|---|---|---|\n| Memory | Each member gets its own memory | All members share the **same** memory |\n| Total size | $\\ge$ sum of member sizes (+ padding) | $\\ge$ largest member size (+ padding) |\n| Active members | All members can hold values at once | Only one member holds a valid value at a time |\n| Keyword | `struct` | `union` |",
+    "citation": {
+      "label": "cppreference — C union declaration",
+      "url": "https://en.cppreference.com/w/c/language/union"
+    }
+  },
+  "sem1_pps_2024_48_q8_s1": {
+    "text": "What is a pointer? Explain pointer declaration and initialization with sample program.",
+    "body": "**Pointer:** A variable that stores the **memory address** of another variable of a specified type.\n- **Declaration:** `int *p;` (pointer to `int`).\n- **Initialization:** `p = &x;` (using the address-of operator `&`). Always initialize pointers (or set to `NULL`).\n- **Dereferencing:** `*p` accesses the value stored at that address.\n```c\n#include <stdio.h>\n\nint main(void) {\n    int x = 42;\n    int *p = &x;\n    printf(\"Value of x   = %d\\n\", x);\n    printf(\"Address of x = %p\\n\", (void *)p);\n    printf(\"Value via *p = %d\\n\", *p);\n    return 0;\n}\n```",
+    "citation": {
+      "label": "cppreference — C pointer declaration",
+      "url": "https://en.cppreference.com/w/c/language/pointer"
+    }
+  },
+  "sem1_pps_2024_48_q8_s2": {
+    "text": "What is file? Explain text file and binary file in details.",
+    "body": "**File in C:** A named collection of data stored persistently on secondary storage, accessed in C through a `FILE *` stream (`fopen`, `fclose`, `fprintf`, `fscanf`, `fread`, `fwrite`).\n\n**Text File vs. Binary File:**\n\n| Feature | Text File | Binary File |\n|---|---|---|\n| Encoding | Human-readable characters (ASCII/UTF-8) | Raw bytes matching in-memory representation |\n| Open modes | `\"r\"`, `\"w\"`, `\"a\"` | `\"rb\"`, `\"wb\"`, `\"ab\"` |\n| Newline handling | Platform may translate `\\n` ↔ `\\r\\n` | No translation; exact byte fidelity |\n| Size & speed | Larger for numbers; parsing overhead | Compact and faster via `fread`/`fwrite` |\n| Portability | High across platforms | Depends on endianness and struct padding |",
+    "citation": {
+      "label": "cppreference — C file input/output",
+      "url": "https://en.cppreference.com/w/c/io"
+    }
   }
 }
