@@ -11,19 +11,24 @@ Run `npm test` (or `node scripts/audit_answers.mjs`) to reproduce:
 | Examination papers | 508 | 508 | 0 |
 | Subjects | 125 | 125 | 0 |
 | Total subquestions | 12,738 | 12,738 | 0 |
-| Total `src/data/solutions.json` entries | **6,348** | 6,243 | +105 |
+| Total `src/data/solutions.json` entries | **6,437** | 6,348 | +89 |
 | Referenced MCQ answers | **3,731** | 3,731 | 0 |
-| Referenced written answers | **2,410** | 2,305 | +105 |
+| Referenced written answers | **2,499** | 2,410 | +89 |
 | Referenced but ungraded MCQs | **207** | 207 | 0 |
 | Unverified study notes | **0** | 0 | 0 |
 | Missing question statements | 110 | 110 | 0 |
-| Missing solutions | **6,280** | 6,385 | -105 |
+| Missing solutions | **6,191** | 6,280 | -89 |
 
 Note: Solutions are academically referenced study solutions, not official BEU answer keys.
 
 ## Completed Batches
 
-### Written Batches 127–129 (current) — 105 Computer Organization & Architecture (`sem2_coa`, 2017–2026) Solutions (100% of `sem2_coa`!)
+### Written Batches 130–131 (current) — 89 Design & Analysis of Algorithms (`sem2_daa`, 2018–2026) Solutions (100% of `sem2_daa`!)
+- **Batch 130** (+36): **`sem2_daa_2026_105403`** (18/18) & **`sem2_daa_2025_105402`** (18/18). Recursion tree (`Θ(n log n)`), asymptotic notations, Merge vs Quick Sort, bottom-up max-heap (`[33,28,25,15,7,12,18]`), fractional knapsack (`240` & `260`), job sequencing (`[J3,J1,J5], 142`), LCS (`ABCBDAB, BDCABA` → `4`), bin-packing, BFS/DFS, Bellman–Ford (`S:0,A:4,B:2,C:5` & matrix from 3: `6,7,0,5,3`), Matrix Chain (`2,173, ((F1(F2(F3F4)))F5)`), 5-city Held–Karp TSP (`85, 1→2→4→5→3→1`), Master theorem (`Θ(n^{log_2 3})`), Kruskal, Dijkstra, DP Fibonacci, P/NP/NPC/Cook–Levin, and Huffman/heuristics.
+- **Batch 131** (+53): **`sem2_daa_2023_59`** (16/16), **`sem2_daa_2022_60`** (9/9), **`sem2_daa_2020_61`** (7/7), **`sem2_daa_2019_62`** (10/10), **`sem2_daa_2018_63`** (11/11). Huffman tree (`WPL = 778 bits`, avg `3.05`), `T(n)=2T(√n)+log n = Θ(log n log log n)`, MCM (`2,200` & `2,060`), job seq (`23`), KMP, N-Queens, Max-Flow Min-Cut, `T(n)=√n T(√n)+n = Θ(n log log n)`, activity selection proof, Strassen (`Θ(n^{log_2 7})`), Order-Statistic BST (17th smallest `38`, rank of `28` = `14`), shifted Counting Sort, DAG shortest path `O(V+E)`, and Held–Karp vs Greedy TSP. Missing graph figures flagged honestly.
+- **MILESTONE:** **100% completion of `sem2_daa`** (`0` remaining across all 7 papers) — **5th core Year-2 subject done (`sem2_cn`, `sem2_de`, `sem2_discrete`, `sem2_coa`, `sem2_daa`)!** **6,437 total solutions (2,499 written answers)!**
+
+### Written Batches 127–129 (`a1462c0`) — 105 Computer Organization & Architecture (`sem2_coa`, 2017–2026) Solutions (100% of `sem2_coa`!)
 - **Batch 127** (+34): **`sem2_coa_2026_105401`** (18/18) & **`sem2_coa_2025_105401`** (16/16). Functional blocks, RTL execution, signed representations, Booth `(+5)×(-3) = 11110001 (-15)`, restoring division `1101÷0011 = 0100 R 0001`, RCA vs CLA, hardwired vs microprogrammed CU, I/O modes & DMA, privileged ops, pipelining/hazards, cache coherency (MESI), direct-mapped cache addr `37` (`Line 1, Word Offset 1, Tag 1`), addressing modes, IEEE 754, x86, SRAM vs DRAM, USB, superscalar, and memory interleaving.
 - **Batch 128** (+38): **`sem2_coa_2024_46`** (12/12), **`sem2_coa_2023_47`** (14/14), **`sem2_coa_2022_48`** (12/12). Pipeline speedup (`4.76`), 4-way set-associative cache (`TAG 20, SET 7, Offset 5`), direct-mapped cache final state (`L0:24..L7:63`), Booth `20×(-19) = 111010000100 (-380)`, stage-delay throughput (`+33.33%`), 10's complement `72530-13250 = 59280`, x86 DAA, MIPS/speedup (`625 / 2000 MIPS, 3.20×`), RISC register windows, 20-bit control word, and Amdahl effective MIPS derivation.
 - **Batch 129** (+33): **`sem2_coa_2019_49`** (16/16) & **`sem2_coa_2017_50`** (17/17). CPU perf equation, paging/TLB, daisy-chaining vs polling vs independent arbitration, autoincrement/autodecrement, 32 × 16:1 MUX bus (4 select lines), IEEE 754 `+46.25 = 0x42390000`, SIMD array processors, DMA cycle-stealing slowdown (`0.12%`), von Neumann bottleneck, page faults, and ROM expansion (flagged omitted chip size cleanly).

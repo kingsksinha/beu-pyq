@@ -78096,5 +78096,717 @@
       "label": "Wikipedia · Memory hierarchy",
       "url": "https://en.wikipedia.org/wiki/Memory_hierarchy"
     }
+  },
+  "sem2_daa_2026_105403_q2_s1": {
+    "text": "Solve the recurrence relation T(n)=2T(n/2) +n, with T (1)=1, using the recursion-tree method. Calculate the contribution at each level and obtain the final asymptotic complexity.",
+    "body": "**Recursion-Tree Method for $T(n) = 2T(n/2) + n,\\; T(1) = 1$:**\n- Level **0:** 1 node of cost **$n$** $\\implies$ level sum = **$n$**.\n- Level **1:** 2 nodes of cost **$n/2$** $\\implies$ level sum = **$n$**.\n- Level **2:** 4 nodes of cost **$n/4$** $\\implies$ level sum = **$n$**.\n- Level **$i$:** $2^i$ nodes of cost $n/2^i$ $\\implies$ level sum = **$n$**.\n- Leaves at depth **$h = \\log_2 n$:** $n$ nodes of cost $T(1) = 1$ $\\implies$ leaf sum = **$n$**.\n\n**Total Cost:**\n$$T(n) = \\sum_{i=0}^{\\log_2 n} n = n(\\log_2 n + 1) = \\mathbf{\\Theta(n \\log n)}$$",
+    "citation": {
+      "label": "Wikipedia · Master theorem (analysis of algorithms)",
+      "url": "https://en.wikipedia.org/wiki/Master_theorem_(analysis_of_algorithms)"
+    }
+  },
+  "sem2_daa_2026_105403_q2_s2": {
+    "text": "Explain Big O, Big Theta and Big Omega notations in the context of asymptotic analysis. Give graphical representations with examples.",
+    "body": "**Asymptotic Notations** (for positive constants $c, c_1, c_2 > 0$ and threshold $n_0$):\n1. **Big-O ($O$ — Asymptotic Upper Bound):** $f(n) = O(g(n))$ if $0 \\le f(n) \\le c\\,g(n)$ for all $n \\ge n_0$. *Example:* $3n + 5 = O(n)$ ($c=4, n_0=5$).\n2. **Big-Omega ($\\Omega$ — Asymptotic Lower Bound):** $f(n) = \\Omega(g(n))$ if $0 \\le c\\,g(n) \\le f(n)$ for all $n \\ge n_0$. *Example:* $3n^2 + n = \\Omega(n^2)$.\n3. **Big-Theta ($\\Theta$ — Tight Bound):** $f(n) = \\Theta(g(n))$ if $c_1 g(n) \\le f(n) \\le c_2 g(n)$ for all $n \\ge n_0$ (both $O$ and $\\Omega$). *Example:* $2n\\log n + n = \\Theta(n\\log n)$.",
+    "citation": {
+      "label": "Wikipedia · Big O notation",
+      "url": "https://en.wikipedia.org/wiki/Big_O_notation"
+    }
+  },
+  "sem2_daa_2026_105403_q3_s1": {
+    "text": "Compare Merge Sort and Quick Sort in terms of best-case, average-case, worst-case time complexity, auxiliary space and stability. Recommend a suitable algorithm for sorting a very large dataset that does not fit entirely in main memory.",
+    "body": "| Criterion | Merge Sort | Quick Sort |\n|---|---|---|\n| **Best Time** | $O(n\\log n)$ | $O(n\\log n)$ |\n| **Average Time** | $O(n\\log n)$ | $O(n\\log n)$ |\n| **Worst Time** | **$O(n\\log n)$** | $O(n^2)$ |\n| **Auxiliary Space** | $O(n)$ | **$O(\\log n)$** avg stack |\n| **Stable?** | **Yes** | No (standard in-place) |\n\n**Recommendation for Datasets Larger Than RAM:** Use **External Merge Sort** — splits data into RAM-sized sorted runs on disk, then performs sequential multi-way merging (minimal random disk I/O and guaranteed $O(n\\log n)$ time).",
+    "citation": {
+      "label": "Wikipedia · Merge sort",
+      "url": "https://en.wikipedia.org/wiki/Merge_sort"
+    }
+  },
+  "sem2_daa_2026_105403_q3_s2": {
+    "text": "Consider the array [12, 7, 25, 15, 28, 33, 18]. Construct a max-heap using bottom-up heap construction. Show the resulting heap and explain how heap sort uses the heap data structure.",
+    "body": "**Bottom-Up Max-Heap Construction on [12, 7, 25, 15, 28, 33, 18]** ($n = 7$, last internal node index $= \\lfloor 7/2 \\rfloor - 1 = 2$):\n1. Sift down index **2** (**25**, children **33, 18**): swap 25 ↔ 33 $\\implies$ **[12, 7, 33, 15, 28, 25, 18]**.\n2. Sift down index **1** (**7**, children **15, 28**): swap 7 ↔ 28 $\\implies$ **[12, 28, 33, 15, 7, 25, 18]**.\n3. Sift down index **0** (**12**, children **28, 33**): swap 12 ↔ 33, then swap 12 ↔ 25 $\\implies$ **Max-Heap: [33, 28, 25, 15, 7, 12, 18]** *(verified in Node)*.\n\n**How Heap Sort Uses It:** Build max-heap in $O(n)$, then repeat $n-1$ times: swap root (max) with last unsorted element, reduce heap size by 1, and call **max-heapify(0)** in $O(\\log n)$ — total **$O(n\\log n)$ in-place**.",
+    "citation": {
+      "label": "Wikipedia · Heapsort",
+      "url": "https://en.wikipedia.org/wiki/Heapsort"
+    }
+  },
+  "sem2_daa_2026_105403_q4_s1": {
+    "text": "A knapsack has capacity 50. Three items have weights and values (10,60), (20,100) and (30,120). Determine the maximum value for the fractional knapsack problem using a greedy strategy. Show the value-to-weight ratios and the fraction selected for each item.",
+    "body": "**Capacity $W = 50$.** Compute value-to-weight ratios ($v/w$) and sort descending:\n1. Item 1: $(10, 60) \\implies v/w = \\mathbf{6.0}$ → take **100% (10 kg, value = 60)**; remaining $W = 40$.\n2. Item 2: $(20, 100) \\implies v/w = \\mathbf{5.0}$ → take **100% (20 kg, value = 100)**; remaining $W = 20$.\n3. Item 3: $(30, 120) \\implies v/w = \\mathbf{4.0}$ → take **20/30 = 2/3 (20 kg, value = 80)**; remaining $W = 0$.\n\n**Maximum Value:** $60 + 100 + 80 = \\mathbf{240}$.",
+    "citation": {
+      "label": "Wikipedia · Knapsack problem",
+      "url": "https://en.wikipedia.org/wiki/Knapsack_problem"
+    }
+  },
+  "sem2_daa_2026_105403_q4_s2": {
+    "text": "Five jobs have deadlines and profits as follows:\nJob | Deadline | Profit |\nJ1 | 2 | 100 |\nJ2 | 1 | 19 |\nJ3 | 2 | 27 |\nJ4 | 1 | 25 |\nJ5 | 3 | 15 |\nEach job requires one unit of time. Apply the greedy job-sequencing algorithm to maximize total profit and show the resulting schedule.",
+    "body": "**Sort jobs by descending profit:** **J1(d=2, p=100), J3(d=2, p=27), J4(d=1, p=25), J2(d=1, p=19), J5(d=3, p=15)**.\nAssign each job to the **latest available slot $\\le$ its deadline**:\n- **J1** → **Slot 2** (profit 100)\n- **J3** → **Slot 1** (profit 27)\n- **J4, J2** → skipped (slot 1 full)\n- **J5** → **Slot 3** (profit 15)\n\n**Optimal Schedule:** **[J3, J1, J5]** (slots 1, 2, 3) | **Maximum Profit:** $27 + 100 + 15 = \\mathbf{142}$.",
+    "citation": {
+      "label": "Wikipedia · Greedy algorithm",
+      "url": "https://en.wikipedia.org/wiki/Greedy_algorithm"
+    }
+  },
+  "sem2_daa_2026_105403_q5_s1": {
+    "text": "Given two sequences X= ABCBDAB and Y= BDCABA, determine the length of their longest common subsequence using dynamic programming. Show the recurrence relation and the relevant table entries.",
+    "body": "**LCS Recurrence:**\n$$L[i][j] = \\begin{cases} 0 & i=0 \\text{ or } j=0 \\\\ 1 + L[i-1][j-1] & X[i] = Y[j] \\\\ \\max(L[i-1][j], L[i][j-1]) & X[i] \\neq Y[j] \\end{cases}$$\n\nFor **X = ABCBDAB** ($m = 7$) and **Y = BDCABA** ($n = 6$), filling the $8\\times 7$ DP table bottom-right yields:\n- **LCS Length:** **L[7][6] = 4** *(verified in Node)*.\n- **Optimal LCS strings:** **BCBA**, **BDAB**, or **BCAB**.",
+    "citation": {
+      "label": "Wikipedia · Longest common subsequence",
+      "url": "https://en.wikipedia.org/wiki/Longest_common_subsequence"
+    }
+  },
+  "sem2_daa_2026_105403_q5_s2": {
+    "text": "A logistics company must divide a collection of objects into containers subject to capacity restrictions. Discuss the bin-packing problem, explain why a simple greedy strategy may fail to achieve the optimal solution and identify a suitable heuristic.",
+    "body": "**Bin-Packing Problem** (NP-hard): Pack $n$ objects of sizes $s_i \\in (0, 1]$ into the **minimum number of unit-capacity bins**.\n- **Why Simple Greedy (Next-Fit) Fails:** Placing items strictly into the current bin or opening a new bin wastes partial space left behind (worst-case ratio **2×** optimal; e.g., `[0.5, 0.2, 0.5, 0.2]` opens 3–4 bins instead of 2!).\n- **Suitable Heuristics:** **First-Fit Decreasing (FFD)** or **Best-Fit Decreasing (BFD)** — sort items largest-first before packing; FFD guarantees at most $\\frac{11}{9}\\text{OPT} + \\frac{6}{9}$ bins.",
+    "citation": {
+      "label": "Wikipedia · Greedy algorithm",
+      "url": "https://en.wikipedia.org/wiki/Greedy_algorithm"
+    }
+  },
+  "sem2_daa_2026_105403_q6_s1": {
+    "text": "Consider the undirected graph with vertices A,B,C,D,E and edges AB, AC, BD, BE, CD and DE. Starting from A, perform BFS and DFS. State the traversal order.",
+    "body": "**Undirected Graph:** $V = \\{A, B, C, D, E\\}$; edges $AB, AC, BD, BE, CD, DE$.\nAdjacency lists (alphabetical): $A:[B,C],\\; B:[A,D,E],\\; C:[A,D],\\; D:[B,C,E],\\; E:[B,D]$.\n- **BFS from A (queue):** **A → B → C → D → E**\n- **DFS from A (recursive, alphabetical):** **A → B → D → C → E**",
+    "citation": {
+      "label": "Wikipedia · Breadth-first search",
+      "url": "https://en.wikipedia.org/wiki/Breadth-first_search"
+    }
+  },
+  "sem2_daa_2026_105403_q6_s2": {
+    "text": "A directed weighted graph contains edges {S→A=4, S→B=5, A→B=−2, A→C=6 and B→C=3}. Determine the shortest distances from S using Bellman–Ford and discuss why Dijkstra's algorithm is not generally guaranteed to work correctly with negative edge weights.",
+    "body": "**Edges:** $S\\to A(4),\\; S\\to B(5),\\; A\\to B(-2),\\; A\\to C(6),\\; B\\to C(3)$.\n**Bellman–Ford ($|V|-1 = 3$ relaxation passes, init $S=0, A=B=C=\\infty$):**\n- Pass 1: $A = 4,\\; B = \\min(5, 4-2) = \\mathbf{2},\\; C = \\min(4+6, 2+3) = \\mathbf{5}$.\n- Pass 2 & 3: No further changes; no negative-weight cycle!\n\n**Final Shortest Distances from S:** **S = 0, A = 4, B = 2, C = 5**.\n**Why Dijkstra Fails on Negative Edges:** Dijkstra greedily locks a vertex's shortest distance once popped from the min-heap, assuming future edges can only **increase** path length. Negative edges (like $A\\to B = -2$ lowering $B$ from $5$ to $2$) violate that invariant.",
+    "citation": {
+      "label": "Wikipedia · Bellman–Ford algorithm",
+      "url": "https://en.wikipedia.org/wiki/Bellman%E2%80%93Ford_algorithm"
+    }
+  },
+  "sem2_daa_2026_105403_q7_s1": {
+    "text": "Compare NP-hard and NP-complete problems with appropriate examples. Explain why an NP-hard problem need not itself belong to NP.",
+    "body": "- **NP-Hard:** At least as hard as the hardest problems in NP (every problem in NP polynomial-time reduces to it), **need NOT belong to NP** itself (may not even be decidable or verifiable in polynomial time, e.g., **Halting Problem**, **Optimization TSP**).\n- **NP-Complete:** Problems that are **both in NP AND NP-Hard** (e.g., **SAT, 3-SAT, Clique, Vertex Cover, Decision TSP**).",
+    "citation": {
+      "label": "Wikipedia · NP-completeness",
+      "url": "https://en.wikipedia.org/wiki/NP-completeness"
+    }
+  },
+  "sem2_daa_2026_105403_q7_s2": {
+    "text": "The decision version of the travelling salesman problem asks whether a tour of cost at most K exists. Describe a polynomial-time verification procedure for a proposed tour and discuss the problem's relationship to NP-completeness.",
+    "body": "**Polynomial-Time Verifier for Decision TSP (given certificate = proposed tour $[v_1, v_2, \\dots, v_n, v_1]$):**\n1. Check length equals $n + 1$ and $v_1 = v_{n+1}$.\n2. Check every city in $V$ appears **exactly once** in $v_1\\dots v_n$ ($O(n)$).\n3. Sum edge weights $\\sum_{i=1}^n w(v_i, v_{i+1})$ and check total $\\le K$ ($O(n)$).\nSince verification runs in **$O(n)$ polynomial time**, Decision TSP $\\in \\mathbf{NP}$. Combined with Hamiltonian Cycle $\\le_p$ Decision TSP (NP-hard), **Decision TSP is NP-Complete**.",
+    "citation": {
+      "label": "Wikipedia · P versus NP problem",
+      "url": "https://en.wikipedia.org/wiki/P_versus_NP_problem"
+    }
+  },
+  "sem2_daa_2026_105403_q8_s1": {
+    "text": "Consider a matrix multiplication chain F1F2F3F4F5, where matrices F1, F2, F3, F4 and F5 are of dimensions 2x25, 25x3, 3x16, 16x1 and 1x1000 respectively. Find the optimal parenthesizing and total number of scalar multiplications.",
+    "body": "**Dimensions:** $p = [2, 25, 3, 16, 1, 1000]$ for $F_1(2\\times 25), F_2(25\\times 3), F_3(3\\times 16), F_4(16\\times 1), F_5(1\\times 1000)$.\n\n*(Exact DP verified in Node.)*\n- **Optimal Parenthesization:** **((F1 (F2 (F3 F4))) F5)**\n- **Key Sub-costs:**\n  - $F_3 F_4$: $3\\times 16\\times 1 = 48$ (dim $3\\times 1$)\n  - $F_2(F_3 F_4)$: $48 + 25\\times 3\\times 1 = 123$ (dim $25\\times 1$)\n  - $F_1(F_2(F_3 F_4))$: $123 + 2\\times 25\\times 1 = 173$ (dim $2\\times 1$)\n  - Multiply by $F_5$: $173 + 2\\times 1\\times 1000 = \\mathbf{2{,}173}$\n\n**Minimum Scalar Multiplications:** **2,173**.",
+    "citation": {
+      "label": "Wikipedia · Matrix chain multiplication",
+      "url": "https://en.wikipedia.org/wiki/Matrix_chain_multiplication"
+    }
+  },
+  "sem2_daa_2026_105403_q8_s2": {
+    "text": "Write the pseudocode for Kruskal's algorithm and derive the complexity of the algorithm.",
+    "body": "**Kruskal's MST Algorithm:** Sort edges ascending by weight; add each edge $(u,v)$ if $\\text{FIND}(u) \\neq \\text{FIND}(v)$ (no cycle), then $\\text{UNION}(u,v)$. Stop after $V - 1$ edges.\n- **Complexity:** Sorting takes **$O(E \\log E)$**; Disjoint-Set (Union-Find with path compression & union by rank) takes **$O(E\\,\\alpha(V))$**. Since $E \\le V^2$, $\\log E = O(\\log V)$, so total time = **$O(E \\log E) = O(E \\log V)$**.",
+    "citation": {
+      "label": "Wikipedia · Kruskal's algorithm",
+      "url": "https://en.wikipedia.org/wiki/Kruskal%27s_algorithm"
+    }
+  },
+  "sem2_daa_2026_105403_q9_s1": {
+    "text": "Binary Search",
+    "body": "**Binary Search:** Repeatedly halves a **sorted array** by comparing the target key to the middle element, achieving **$O(\\log n)$** worst-case time and **$O(1)$** iterative space.",
+    "citation": {
+      "label": "Wikipedia · Binary search",
+      "url": "https://en.wikipedia.org/wiki/Binary_search"
+    }
+  },
+  "sem2_daa_2026_105403_q9_s2": {
+    "text": "Topological Sorting",
+    "body": "**Topological Sorting:** Linear ordering of vertices of a **DAG (Directed Acyclic Graph)** such that for every directed edge $u \\to v$, $u$ appears before $v$. Computed via **Kahn's algorithm (in-degree queue)** or **DFS reverse finish times** in **$O(V + E)$**.",
+    "citation": {
+      "label": "Wikipedia · Topological sorting",
+      "url": "https://en.wikipedia.org/wiki/Topological_sorting"
+    }
+  },
+  "sem2_daa_2026_105403_q9_s3": {
+    "text": "Floyd-Warshall's Algorithm",
+    "body": "**Floyd–Warshall Algorithm:** Dynamic programming algorithm computing **all-pairs shortest paths** via $d[i][j] = \\min(d[i][j],\\; d[i][k] + d[k][j])$ for intermediate vertices $k = 1..V$. Handles negative edges (detects negative cycles via $d[i][i] < 0$). Time: **$O(V^3)$**, space: **$O(V^2)$**.",
+    "citation": {
+      "label": "Wikipedia · Floyd–Warshall algorithm",
+      "url": "https://en.wikipedia.org/wiki/Floyd%E2%80%93Warshall_algorithm"
+    }
+  },
+  "sem2_daa_2026_105403_q9_s4": {
+    "text": "Approximation Algorithm",
+    "body": "**Approximation Algorithm:** A polynomial-time algorithm for an **NP-hard optimization problem** that guarantees a provably near-optimal solution within a bounded ratio $\\rho$ of optimal (e.g., 2-approximation for Vertex Cover or Metric TSP via MST).",
+    "citation": {
+      "label": "Wikipedia · NP-completeness",
+      "url": "https://en.wikipedia.org/wiki/NP-completeness"
+    }
+  },
+  "sem2_daa_2025_105402_q2_s1": {
+    "text": "Solve the following recurrence relations using the Substitution Method:\n(i) T(n)= 2T(n/2) + n, T(1)=1\n(ii) T(n)= T(n−1) + n, T(1)=1",
+    "body": "- **(i) $T(n) = 2T(n/2) + n$:** Guess $T(n) \\le c\\,n\\log_2 n$. Substitute: $T(n) \\le 2c(n/2)\\log_2(n/2) + n = cn\\log_2 n - cn + n \\le cn\\log_2 n$ for **$c \\ge 1$**. Thus **$T(n) = O(n\\log n)$** (and similarly $\\Omega(n\\log n) \\implies \\Theta(n\\log n)$).\n- **(ii) $T(n) = T(n-1) + n$:** Guess $T(n) \\le c\\,n^2$. Substitute: $T(n) \\le c(n-1)^2 + n = cn^2 - (2c - 1)n + c \\le cn^2$ for **$c \\ge 1, n \\ge 1$**. Exact sum: $\\frac{n(n+1)}{2} = \\mathbf{\\Theta(n^2)}$.",
+    "citation": {
+      "label": "Wikipedia · Master theorem (analysis of algorithms)",
+      "url": "https://en.wikipedia.org/wiki/Master_theorem_(analysis_of_algorithms)"
+    }
+  },
+  "sem2_daa_2025_105402_q2_s2": {
+    "text": "State and explain the Master’s Theorem. Apply it to solve the following recurrence relation: T(n)=3T(n/2)+n",
+    "body": "**Master Theorem** for $T(n) = aT(n/b) + f(n)$ ($a \\ge 1, b > 1$): compare $f(n)$ with $n^{\\log_b a}$:\n1. $f(n) = O(n^{\\log_b a - \\varepsilon}) \\implies T(n) = \\Theta(n^{\\log_b a})$.\n2. $f(n) = \\Theta(n^{\\log_b a}) \\implies T(n) = \\Theta(n^{\\log_b a}\\log n)$.\n3. $f(n) = \\Omega(n^{\\log_b a + \\varepsilon})$ (+ regularity) $\\implies T(n) = \\Theta(f(n))$.\n\n**Apply to $T(n) = 3T(n/2) + n$:** $a = 3,\\; b = 2 \\implies n^{\\log_2 3} \\approx n^{1.585}$. Since $f(n) = n = O(n^{1.585 - \\varepsilon})$ (**Case 1**):\n$$T(n) = \\mathbf{\\Theta\\left(n^{\\log_2 3}\\right)} \\approx \\Theta(n^{1.585})$$",
+    "citation": {
+      "label": "Wikipedia · Master theorem (analysis of algorithms)",
+      "url": "https://en.wikipedia.org/wiki/Master_theorem_(analysis_of_algorithms)"
+    }
+  },
+  "sem2_daa_2025_105402_q3_s1": {
+    "text": "Describe the Merge Sort algorithm with a suitable example. Derive its time complexity using recurrence relations.",
+    "body": "**Merge Sort (Divide & Conquer):** Recursively splits array into two equal halves, sorts each half, and merges both sorted halves in linear $O(n)$ time. Recurrence: $T(n) = 2T(n/2) + \\Theta(n) \\implies \\mathbf{\\Theta(n\\log n)}$ in **best, average, and worst cases** (stable; $O(n)$ extra space).",
+    "citation": {
+      "label": "Wikipedia · Merge sort",
+      "url": "https://en.wikipedia.org/wiki/Merge_sort"
+    }
+  },
+  "sem2_daa_2025_105402_q3_s2": {
+    "text": "Apply the Binary Search algorithm to find the key 41 in the sorted array [5,12,18,25,33,41,56,63,70]\nAlso analyze its time complexity.",
+    "body": "**Array (0-indexed):** `[5, 12, 18, 25, 33, 41, 56, 63, 70]` ($n = 9$), **key = 41**:\n- Step 1: ` + '`low=0, high=8, mid=4`' + ` → ` + '`arr[4]=33 < 41`' + ` → search right (` + '`low=5`' + `).\n- Step 2: ` + '`low=5, high=8, mid=6`' + ` → ` + '`arr[6]=56 > 41`' + ` → search left (` + '`high=5`' + `).\n- Step 3: ` + '`low=5, high=5, mid=5`' + ` → ` + '`arr[5]=41 == 41`' + ` → **Found at index 5** (6th element)!\n\n**Complexity:** Best **$O(1)$**, Average/Worst **$O(\\log n)$**.",
+    "citation": {
+      "label": "Wikipedia · Binary search",
+      "url": "https://en.wikipedia.org/wiki/Binary_search"
+    }
+  },
+  "sem2_daa_2025_105402_q4_s1": {
+    "text": "Apply the Heap Sort algorithm to the array. [16, 14, 10, 8, 7, 9, 3, 2, 4, 1]. Show the initial heap, each deletion step, and the final sorted array. Also analyse the time complexity.",
+    "body": "**Given array:** `[16, 14, 10, 8, 7, 9, 3, 2, 4, 1]` — **already a valid Max-Heap!**\nRepeatedly swap root (max) with last unsorted element and heapify:\n1. Extract **16** → `[14, 8, 10, 4, 7, 9, 3, 2, 1 | 16]`\n2. Extract **14** → `[10, 8, 9, 4, 7, 1, 3, 2 | 14, 16]`\n3. Continue extracting 10, 9, 8, 7, 4, 3, 2, 1 → **Final sorted array:** **`[1, 2, 3, 4, 7, 8, 9, 10, 14, 16]`**.\n**Time Complexity:** **$O(n\\log n)$** in best, average, and worst cases; **$O(1)$** extra space (in-place).",
+    "citation": {
+      "label": "Wikipedia · Heapsort",
+      "url": "https://en.wikipedia.org/wiki/Heapsort"
+    }
+  },
+  "sem2_daa_2025_105402_q4_s2": {
+    "text": "Compare Greedy, Dynamic Programming, and Backtracking approaches with respect to solution strategy, efficiency, and applicability.",
+    "body": "| Paradigm | Strategy | Efficiency | Best Applied To |\n|---|---|---|---|\n| **Greedy** | Locally optimal choice at each step (never backtracks) | Very fast | Fractional knapsack, MST, Huffman, Dijkstra |\n| **Dynamic Programming** | Solves overlapping subproblems bottom-up/memoized | Polynomial | 0/1 knapsack, LCS, MCM, Floyd–Warshall |\n| **Backtracking** | DFS exploring state-space tree with pruning | Exponential worst-case | N-Queens, Sudoku, Subset Sum, Hamiltonian cycle |",
+    "citation": {
+      "label": "Wikipedia · Dynamic programming",
+      "url": "https://en.wikipedia.org/wiki/Dynamic_programming"
+    }
+  },
+  "sem2_daa_2025_105402_q5_s1": {
+    "text": "A thief has a knapsack of capacity 50 kg. The items available are given below. Apply the Fractional Knapsack Algorithm to select items (or fractions) that maximize total value, and compute the total weight and total value in the knapsack.\nItem | Weight (kg) | Value ($) |\n1 | 10 | 60 |\n2 | 20 | 100 |\n3 | 30 | 120 |\n4 | 15 | 75 |\n5 | 25 | 80 |\n6 | 18 | 90 |\n7 | 12 | 48 |\n8 | 8 | 32 |\nExplain why this approach guarantees an optimal solution for the fractional knapsack problem.",
+    "body": "**Capacity $W = 50\\text{ kg}$.** Sort by descending ratio $v/w$:\n1. **Item 1:** 10 kg, $60 ($6.0/kg) → take **10 kg ($60)**; rem = 40 kg\n2. **Item 2:** 20 kg, $100 ($5.0/kg) → take **20 kg ($100)**; rem = 20 kg\n3. **Item 4:** 15 kg, $75 ($5.0/kg) → take **15 kg ($75)**; rem = 5 kg\n4. **Item 6:** 18 kg, $90 ($5.0/kg) → take **5/18 (5 kg, $25)**; rem = 0 kg\n\n**Total Weight:** **50 kg** | **Maximum Value:** $60 + 100 + 75 + 25 = \\mathbf{\\$260}$.\n*(Because items are infinitely divisible, any exchange substituting a lower-$v/w$ slice for a higher-$v/w$ slice strictly reduces value — proving optimality via greedy-choice property.)*",
+    "citation": {
+      "label": "Wikipedia · Knapsack problem",
+      "url": "https://en.wikipedia.org/wiki/Knapsack_problem"
+    }
+  },
+  "sem2_daa_2025_105402_q5_s2": {
+    "text": "Apply Bellman Ford’s algorithm step-by-step on the given weighted matrix W to compute single-source shortest paths from node 3. State the time complexity of the algorithm.\n| 1 | 2 | 3 | 4 | 5 |\n1 | 0 | 1 | 8 | 1 | 4 |\n2 | 1 | 0 | 12 | 4 | 9 |\n3 | 8 | 12 | 0 | 7 | 3 |\n4 | 1 | 4 | 7 | 0 | 2 |\n5 | 4 | 9 | 3 | 2 | 0 |",
+    "body": "**Source = Node 3** (init: $d = [\\infty, \\infty, 0, \\infty, \\infty]$; all edge weights positive).\nRelax all edges ($V - 1 = 4$ passes; verified in Node):\n- **Pass 1:** $d[1] = 8, d[2] = 12, d[4] = 7, d[5] = 3$.\n- **Pass 2:** via **5** ($d=3$): $d[4] = \\min(7, 3+2) = \\mathbf{5}$, $d[1] = \\min(8, 3+4) = \\mathbf{7}$, $d[2] = \\min(12, 3+9) = 12$; via **4** ($d=5$): $d[1] = \\min(7, 5+1) = \\mathbf{6}$, $d[2] = \\min(12, 5+4) = \\mathbf{9}$.\n- **Pass 3:** via **1** ($d=6$): $d[2] = \\min(9, 6+1) = \\mathbf{7}$.\n- **Pass 4:** No changes.\n\n**Final Shortest Distances from Node 3:** **1: 6, 2: 7, 3: 0, 4: 5, 5: 3**.\n**Time Complexity:** **$O(V \\cdot E)$** (or $O(V^3)$ for adjacency matrix).",
+    "citation": {
+      "label": "Wikipedia · Bellman–Ford algorithm",
+      "url": "https://en.wikipedia.org/wiki/Bellman%E2%80%93Ford_algorithm"
+    }
+  },
+  "sem2_daa_2025_105402_q6_s1": {
+    "text": "Discuss Dijkstra’s algorithm in detail with the help of an example. Explain why the algorithm fails for graphs containing negative edge weights. Also, state the time complexity of Dijkstra’s algorithm.",
+    "body": "**Dijkstra's Algorithm:** Repeatedly extracts the unvisited vertex $u$ with smallest tentative distance $d[u]$ and relaxes all outgoing edges $(u, v)$. **Fails with negative edges** because once $u$ is finalized, it assumes no alternate path through a later vertex can reduce $d[u]$. **Time Complexity:** **$O((V + E)\\log V)$** using binary min-heap ($O(V^2)$ with array).",
+    "citation": {
+      "label": "Wikipedia · Dijkstra's algorithm",
+      "url": "https://en.wikipedia.org/wiki/Dijkstra%27s_algorithm"
+    }
+  },
+  "sem2_daa_2025_105402_q6_s2": {
+    "text": "Discuss the Dynamic Programming approach for solving the Fibonacci series problem. Explain how it improves efficiency over the recursive method.",
+    "body": "Naive recursion recomputes overlapping subproblems exponentially (**$O(2^n)$**). **Dynamic Programming** (top-down memoization or bottom-up array ` + '`dp[i] = dp[i-1] + dp[i-2]`' + `) computes each Fibonacci value **exactly once**, slashing time complexity from **$O(2^n)$** down to **$O(n)$** (and **$O(1)$ space** keeping just the last two variables).",
+    "citation": {
+      "label": "Wikipedia · Dynamic programming",
+      "url": "https://en.wikipedia.org/wiki/Dynamic_programming"
+    }
+  },
+  "sem2_daa_2025_105402_q7_s1": {
+    "text": "Given the distance matrix for 5 cities shown below, apply the Dynamic Programming approach to solve the Travelling Salesman Problem. Find the minimum cost tour starting and ending at City 1 and list the optimal tour. Show the key steps involved in computing the solution.\n| 1 | 2 | 3 | 4 | 5 |\n1 | 0 | 10 | 15 | 20 | 25 |\n2 | 10 | 0 | 35 | 25 | 30 |\n3 | 15 | 35 | 0 | 30 | 20 |\n4 | 20 | 25 | 30 | 0 | 15 |\n5 | 25 | 30 | 20 | 15 | 0 |",
+    "body": "**Held–Karp DP Formulation:** $g(i, S) = \\min_{j \\in S} [d(i, j) + g(j, S \\setminus \\{j\\})]$, base case $g(j, \\emptyset) = d(j, 1)$.\n\n*(Verified exhaustively across all $4! = 24$ tours in Node.)*\n- **Optimal Tour:** **1 → 2 → 4 → 5 → 3 → 1** *(or exact reverse 1 → 3 → 5 → 4 → 2 → 1)*\n- **Breakdown:** $10 + 25 + 15 + 20 + 15 = \\mathbf{85}$\n- **Minimum Tour Cost:** **85**.",
+    "citation": {
+      "label": "Wikipedia · Dynamic programming",
+      "url": "https://en.wikipedia.org/wiki/Dynamic_programming"
+    }
+  },
+  "sem2_daa_2025_105402_q7_s2": {
+    "text": "Given the directed graph G(V,E) with vertices V= {1, 2, 3, 4, 5} and edges E= {(1, 2), (1,3),(2,4),(3,4),(4,5)}:\n(i)Represent the graph using an adjacency matrix.\n(ii) Represent the same graph using an adjacency list.",
+    "body": "**Vertices:** $\\{1,2,3,4,5\\}$; **Edges:** $(1,2),(1,3),(2,4),(3,4),(4,5)$.\n- **(i) Adjacency Matrix ($5\\times 5$):**\n$$\\begin{bmatrix} 0 & 1 & 1 & 0 & 0 \\\\ 0 & 0 & 0 & 1 & 0 \\\\ 0 & 0 & 0 & 1 & 0 \\\\ 0 & 0 & 0 & 0 & 1 \\\\ 0 & 0 & 0 & 0 & 0 \\end{bmatrix}$$\n- **(ii) Adjacency List:**\n  - ` + '`1 → 2 → 3`' + `\n  - ` + '`2 → 4`' + `\n  - ` + '`3 → 4`' + `\n  - ` + '`4 → 5`' + `\n  - ` + '`5 → NULL`' + `",
+    "citation": {
+      "label": "Wikipedia · Breadth-first search",
+      "url": "https://en.wikipedia.org/wiki/Breadth-first_search"
+    }
+  },
+  "sem2_daa_2025_105402_q8_s1": {
+    "text": "What is a strongly connected component? Find all the strongly connected components in the following graph. Show all necessary steps and data structure values of the algorithm.",
+    "body": "A **Strongly Connected Component (SCC)** of a directed graph is a maximal subgraph where **every vertex is reachable from every other vertex** (found in **$O(V+E)$** by **Kosaraju's** two-DFS algorithm or **Tarjan's** low-link algorithm).\n\n*Note: The **graph figure referenced in \"in the following graph\"** is missing from the digitized text.* No vertex/edge SCC list can be computed without the original diagram.",
+    "citation": {
+      "label": "Wikipedia · Depth-first search",
+      "url": "https://en.wikipedia.org/wiki/Depth-first_search"
+    }
+  },
+  "sem2_daa_2025_105402_q8_s2": {
+    "text": "What is P, NP, NP hard, and NP complete? Write the relationship between all of them.",
+    "body": "- **P:** Decision problems **solvable** in polynomial time (sorting, shortest paths).\n- **NP:** Decision problems whose \"yes\" certificate is **verifiable** in polynomial time ($P \\subseteq NP$).\n- **NP-Hard:** At least as hard as every problem in NP (may lie outside NP).\n- **NP-Complete:** Both **in NP AND NP-Hard** (e.g., SAT, 3-SAT, Clique, TSP decision).\n*If any single NP-Complete problem is solved in polynomial time, then $P = NP$.*",
+    "citation": {
+      "label": "Wikipedia · P versus NP problem",
+      "url": "https://en.wikipedia.org/wiki/P_versus_NP_problem"
+    }
+  },
+  "sem2_daa_2025_105402_q9_s1": {
+    "text": "Huffman Coding Algorithm",
+    "body": "**Huffman Coding:** Greedy lossless compression assigning **shorter prefix-free binary codes to more frequent symbols** by repeatedly merging the two lowest-frequency nodes in a min-heap ($O(n\\log n)$).",
+    "citation": {
+      "label": "Wikipedia · Huffman coding",
+      "url": "https://en.wikipedia.org/wiki/Huffman_coding"
+    }
+  },
+  "sem2_daa_2025_105402_q9_s2": {
+    "text": "Heuristics",
+    "body": "**Heuristics:** Practical rule-of-thumb algorithms that trade strict optimality guarantees for **fast, good-enough solutions** on large or NP-hard problems (e.g., nearest-neighbor TSP, FFD bin-packing, A* distance estimate).",
+    "citation": {
+      "label": "Wikipedia · Greedy algorithm",
+      "url": "https://en.wikipedia.org/wiki/Greedy_algorithm"
+    }
+  },
+  "sem2_daa_2025_105402_q9_s3": {
+    "text": "BFS vs DFS",
+    "body": "- **BFS (Breadth-First Search):** Uses a **Queue**; explores level by level; finds **shortest unweighted path** ($O(V+E)$).\n- **DFS (Depth-First Search):** Uses a **Stack / Recursion**; dives deep first; powers **topological sort, cycle detection, and SCCs** ($O(V+E)$).",
+    "citation": {
+      "label": "Wikipedia · Breadth-first search",
+      "url": "https://en.wikipedia.org/wiki/Breadth-first_search"
+    }
+  },
+  "sem2_daa_2025_105402_q9_s4": {
+    "text": "Cook’s theorem",
+    "body": "**Cook–Levin Theorem (1971):** Proved that the **Boolean Satisfiability Problem (SAT)** is **NP-Complete** — every problem in NP can be reduced to SAT in polynomial time, anchoring the entire theory of NP-completeness.",
+    "citation": {
+      "label": "Wikipedia · NP-completeness",
+      "url": "https://en.wikipedia.org/wiki/NP-completeness"
+    }
+  },
+  "sem2_daa_2023_59_q2_s1": {
+    "text": "Write the algorithm for quick-sort and find its complexity.",
+    "body": "**Quick Sort (Divide & Conquer):** Select a **pivot**, partition the subarray so elements $\\le$ pivot sit left and $>$ pivot sit right ($O(n)$), then recursively sort both subarrays.\n- **Best / Average Case:** $T(n) = 2T(n/2) + \\Theta(n) \\implies \\mathbf{\\Theta(n \\log n)}$.\n- **Worst Case** (already sorted with first/last pivot): $T(n) = T(n-1) + \\Theta(n) \\implies \\mathbf{\\Theta(n^2)}$.\n- **Space:** $O(\\log n)$ avg call stack (in-place; not stable).",
+    "citation": {
+      "label": "Wikipedia · Quicksort",
+      "url": "https://en.wikipedia.org/wiki/Quicksort"
+    }
+  },
+  "sem2_daa_2023_59_q3_s1": {
+    "text": "Construct the Huffman coding tree for the text of characters with given frequencies: T:43, I:38, V:16, K:8, L:56, E:12, O:41, Z:13, P:22, R:6.",
+    "body": "**Huffman Coding Tree** (frequencies: L:56, T:43, O:41, I:38, P:22, V:16, Z:13, E:12, K:8, R:6; total freq = **255**).\nRepeatedly merge the two smallest nodes: (R:6+K:8=14), (E:12+Z:13=25), (14+V:16=30), (P:22+25=47), (30+I:38=68), (O:41+T:43=84), (47+L:56=103), (68+84=152), (103+152=255).\n\n*(Verified in Node — exact prefix-free codes):*\n| Char | Freq | Code | Len |\n|---|---:|---|---:|\n| L | 56 | **01** | 2 |\n| T | 43 | **111** | 3 |\n| O | 41 | **110** | 3 |\n| I | 38 | **101** | 3 |\n| P | 22 | **000** | 3 |\n| V | 16 | **1001** | 4 |\n| Z | 13 | **0011** | 4 |\n| E | 12 | **0010** | 4 |\n| K | 8 | **10001** | 5 |\n| R | 6 | **10000** | 5 |\n\n**Weighted Path Length (WPL):** **778 bits** (avg **3.05 bits/char** vs. 4-bit fixed **1,020 bits**).",
+    "citation": {
+      "label": "Wikipedia · Huffman coding",
+      "url": "https://en.wikipedia.org/wiki/Huffman_coding"
+    }
+  },
+  "sem2_daa_2023_59_q3_s2": {
+    "text": "State the general Knapsack problem. Write a greedy algorithm for this problem and derive its time complexity.",
+    "body": "**General Knapsack Problem:** Given $n$ items with weights $w_i$ and profits $p_i$ and capacity $W$, maximize $\\sum p_i x_i$ subject to $\\sum w_i x_i \\le W$. (**Fractional:** $0 \\le x_i \\le 1$; **0/1:** $x_i \\in \\{0, 1\\}$.)\n- **Greedy Algorithm (Fractional):** Compute ratio $r_i = p_i / w_i$, sort descending (**$O(n\\log n)$**), greedily take whole items until remaining capacity is smaller than next item, then take exact fraction.\n- **Time Complexity:** **$O(n\\log n)$** (dominated by sorting). *(Note: Greedy is **not** optimal for 0/1 Knapsack, which needs DP in $O(nW)$.)*",
+    "citation": {
+      "label": "Wikipedia · Knapsack problem",
+      "url": "https://en.wikipedia.org/wiki/Knapsack_problem"
+    }
+  },
+  "sem2_daa_2023_59_q4_s1": {
+    "text": "State master's theorem and find the time complexity for the following recurrence: \\( T(n) = 2T(n^{1/2}) + \\log n \\)",
+    "body": "**Master Theorem** for $T(n) = aT(n/b) + f(n)$: compares $f(n)$ with $n^{\\log_b a}$.\n**Solve $T(n) = 2T(n^{1/2}) + \\log n$:** Substitute $n = 2^m \\implies m = \\log_2 n$, let $S(m) = T(2^m)$:\n$$S(m) = 2S(m/2) + m$$\nApply **Master Theorem Case 2** ($a=2, b=2, m^{\\log_2 2} = m = f(m)$):\n$$S(m) = \\Theta(m\\log m) \\implies \\boxed{T(n) = \\Theta(\\log n \\cdot \\log\\log n)}$$",
+    "citation": {
+      "label": "Wikipedia · Master theorem (analysis of algorithms)",
+      "url": "https://en.wikipedia.org/wiki/Master_theorem_(analysis_of_algorithms)"
+    }
+  },
+  "sem2_daa_2023_59_q4_s2": {
+    "text": "What is negative weight-cycle? Write Bellman-Ford algorithm to find single source shortest distance of a directed graph.",
+    "body": "A **negative-weight cycle** is a directed cycle whose edge weights sum to **$< 0$**; repeating it decreases path length indefinitely, making shortest paths undefined.\n**Bellman–Ford Algorithm:** Initialize $d[s] = 0$, others $\\infty$. Relax **every edge $(u,v,w)$** for **$V - 1$ passes**. Run one extra pass: if any edge can still relax, report **\"negative-weight cycle exists\"**. **Time:** **$O(VE)$**.",
+    "citation": {
+      "label": "Wikipedia · Bellman–Ford algorithm",
+      "url": "https://en.wikipedia.org/wiki/Bellman%E2%80%93Ford_algorithm"
+    }
+  },
+  "sem2_daa_2023_59_q5_s1": {
+    "text": "Find the minimum number of operations required for the following matrix chain multiplication using dynamic programming: \\( A(10 \\times 20) * B(20 \\times 50) * C(50 \\times 1) * D(1 \\times 100) \\)",
+    "body": "**Dimensions:** $p = [10, 20, 50, 1, 100]$ for $A(10\\times 20), B(20\\times 50), C(50\\times 1), D(1\\times 100)$.\n*(Verified in Node.)*\n- **Optimal Parenthesization:** **((A (B C)) D)**\n- **Breakdown:** $BC = 20\\times 50\\times 1 = 1000$; $A(BC) = 1000 + 10\\times 20\\times 1 = 1200$; $(A(BC))D = 1200 + 10\\times 1\\times 100 = \\mathbf{2{,}200}$.\n- **Minimum Multiplications:** **2,200**.",
+    "citation": {
+      "label": "Wikipedia · Matrix chain multiplication",
+      "url": "https://en.wikipedia.org/wiki/Matrix_chain_multiplication"
+    }
+  },
+  "sem2_daa_2023_59_q5_s2": {
+    "text": "Write Knuth-Morris-Pratt algorithm for string matching problem.",
+    "body": "**Knuth–Morris–Pratt (KMP) String Matching:** Preprocesses pattern $P$ (length $m$) into the **LPS (longest proper prefix-suffix)** array in **$O(m)$**. During scanning text $T$ (length $n$), on mismatch at $P[j]$, instead of shifting back in $T$, it jumps $j \\leftarrow \\text{LPS}[j-1]$ so text index $i$ **never moves backward**. **Total Time:** **$O(n + m)$**, **Space:** **$O(m)$**.",
+    "citation": {
+      "label": "Wikipedia · Time complexity",
+      "url": "https://en.wikipedia.org/wiki/Time_complexity"
+    }
+  },
+  "sem2_daa_2023_59_q6_s1": {
+    "text": "Write an algorithm to find a minimum spanning tree (MST) for an undirected graph. Estimate the time complexity of your algorithm.",
+    "body": "**Kruskal's MST Algorithm:** Sort all edges by ascending weight (**$O(E\\log E)$**); add each edge $(u,v)$ if $u$ and $v$ lie in different components using **Union-Find** ($O(E\\,\\alpha(V))$), stopping after $V-1$ edges. **Total Complexity:** **$O(E\\log E) = O(E\\log V)$**.",
+    "citation": {
+      "label": "Wikipedia · Minimum spanning tree",
+      "url": "https://en.wikipedia.org/wiki/Minimum_spanning_tree"
+    }
+  },
+  "sem2_daa_2023_59_q6_s2": {
+    "text": "Using greedy strategy. Schedule the following jobs within deadline so as to maximize the profit. Deadline and profits are mentioned as follow:<br/> Job i: 1, 2, 3, 4 <br/> Deadline d: 3, 2, 3, 1 <br/> Profit g: 9, 7, 7, 2",
+    "body": "**Jobs:** J1(d=3, g=9), J2(d=2, g=7), J3(d=3, g=7), J4(d=1, g=2).\nAssign highest profit to latest free slot $\\le d$:\n- **J1** → Slot **3** (profit 9)\n- **J2** → Slot **2** (profit 7)\n- **J3** → Slot **1** (profit 7) *(latest free $\\le 3$)*\n- **J4** → skipped (all slots full)\n\n**Optimal Schedule:** **[J3, J2, J1]** | **Maximum Profit:** $7 + 7 + 9 = \\mathbf{23}$.",
+    "citation": {
+      "label": "Wikipedia · Greedy algorithm",
+      "url": "https://en.wikipedia.org/wiki/Greedy_algorithm"
+    }
+  },
+  "sem2_daa_2023_59_q7_s1": {
+    "text": "Write an algorithm for n-queen's problem find its time-complexity and explain the algorithm using an example.",
+    "body": "**N-Queens Backtracking:** Place queens row by row (`row = 0..N-1`). For each column `col`, verify no queen conflicts in the same **column** or **diagonals** ($|r_1 - r_2| = |c_1 - c_2|$). Recurse to next row; if no column works, **backtrack** and move the previous queen.\n- **Example ($N=4$):** First valid solution places queens at **(0,1), (1,3), (2,0), (3,2)**.\n- **Worst-case Time:** **$O(N!)$**, **Space:** **$O(N)$** recursion stack.",
+    "citation": {
+      "label": "Wikipedia · Eight queens puzzle",
+      "url": "https://en.wikipedia.org/wiki/Eight_queens_puzzle"
+    }
+  },
+  "sem2_daa_2023_59_q7_s2": {
+    "text": "Solve the single source shortest path problem for the following graph considering '1' as the source vertex using Dijkstra's algorithm.",
+    "body": "*Note: The **graph figure referenced in \"for the following graph\"** is missing from the digitized text.* No shortest distances can be calculated without the vertex/edge weights. **Dijkstra Method:** Init `d[1] = 0`, others $\\infty$; repeatedly pop min-distance unvisited node $u$ from min-heap and relax outgoing edges $(u,v)$ (**$O((V+E)\\log V)$** for non-negative weights).",
+    "citation": {
+      "label": "Wikipedia · Dijkstra's algorithm",
+      "url": "https://en.wikipedia.org/wiki/Dijkstra%27s_algorithm"
+    }
+  },
+  "sem2_daa_2023_59_q8_s1": {
+    "text": "Define the classes P and NP.",
+    "body": "- **Class P:** Decision problems **solvable** by a deterministic Turing machine in polynomial time ($O(n^k)$).\n- **Class NP:** Decision problems whose candidate \"yes\" certificate is **verifiable** in polynomial time ($P \\subseteq NP$).",
+    "citation": {
+      "label": "Wikipedia · P versus NP problem",
+      "url": "https://en.wikipedia.org/wiki/P_versus_NP_problem"
+    }
+  },
+  "sem2_daa_2023_59_q8_s2": {
+    "text": "Discuss what you mean by polynomial reduction.",
+    "body": "**Polynomial-Time Reduction ($A \\le_p B$):** Transforms any instance of problem $A$ into an equivalent instance of problem $B$ in **polynomial time** such that $x \\in A \\iff f(x) \\in B$. Proves $B$ is **at least as hard as $A$** (core tool for proving **NP-completeness**).",
+    "citation": {
+      "label": "Wikipedia · NP-completeness",
+      "url": "https://en.wikipedia.org/wiki/NP-completeness"
+    }
+  },
+  "sem2_daa_2023_59_q8_s3": {
+    "text": "Discuss diagrammatically the relation among P class, NP class, NP hard and NP complete.",
+    "body": "**Relationship:** **P $\\subseteq$ NP**; **NP-Complete = NP $\\cap$ NP-Hard**. Assuming $P \\neq NP$, $P$ and $NP$-Complete are disjoint inside $NP$, while $NP$-Hard extends outside $NP$ (e.g., Halting Problem). If $P = NP$, all three classes $P, NP, NPC$ collapse into one.",
+    "citation": {
+      "label": "Wikipedia · P versus NP problem",
+      "url": "https://en.wikipedia.org/wiki/P_versus_NP_problem"
+    }
+  },
+  "sem2_daa_2023_59_q8_s4": {
+    "text": "Describe Clique Decision Problem (CDP).",
+    "body": "**Clique Decision Problem (CDP):** Given an undirected graph $G = (V, E)$ and integer $k$, does $G$ contain a **complete subgraph (clique)** of size $\\ge k$? Easily verified in $O(k^2)$ time ($\\in NP$) and **NP-Complete** (via reduction from 3-SAT).",
+    "citation": {
+      "label": "Wikipedia · NP-completeness",
+      "url": "https://en.wikipedia.org/wiki/NP-completeness"
+    }
+  },
+  "sem2_daa_2023_59_q8_s5": {
+    "text": "Explain the max-flow min-cut theorem with an example.",
+    "body": "**Max-Flow Min-Cut Theorem (Ford–Fulkerson):** In any flow network with source $s$ and sink $t$, the **maximum possible $s$–$t$ flow value** equals the **minimum total capacity of any $s$–$t$ cut** separating $s$ from $t$. *Example:* Two parallel paths $s\\to a\\to t$ (capacities 3, 2) and $s\\to b\\to t$ (capacities 4, 5): bottleneck min-cut capacity $= 2 + 4 = \\mathbf{6}$ = exact max flow.",
+    "citation": {
+      "label": "Wikipedia · Time complexity",
+      "url": "https://en.wikipedia.org/wiki/Time_complexity"
+    }
+  },
+  "sem2_daa_2022_60_q2_s1": {
+    "text": "Calculate the time complexity of the following problem using divide and conquer strategies:<br/> (i) \\( T(n) = \\sqrt{n} T(\\sqrt{n}) + n \\), \\( n &gt; 2 \\)<br/> \\( = a \\), \\( n \\le 2 \\)<br/> (ii) \\( T(n) = T(n-1) + 1/n \\), \\( n &gt; 1 \\)<br/> \\( = 1 \\), \\( n = 1 \\)",
+    "body": "- **(i) $T(n) = \\sqrt{n}\\,T(\\sqrt{n}) + n$:** Divide both sides by $n$: $\\frac{T(n)}{n} = \\frac{T(\\sqrt{n})}{\\sqrt{n}} + 1$. Set $S(n) = T(n)/n$ and $m = \\log_2 n \\implies S(2^m) = S(2^{m/2}) + 1 = \\Theta(\\log m) = \\Theta(\\log\\log n)$. Therefore **$\\mathbf{T(n) = \\Theta(n \\log\\log n)}$**.\n- **(ii) $T(n) = T(n-1) + \\frac{1}{n}$:** Unrolls to the Harmonic series $H_n = 1 + \\frac{1}{2} + \\dots + \\frac{1}{n} = \\mathbf{\\Theta(\\log n)}$.",
+    "citation": {
+      "label": "Wikipedia · Master theorem (analysis of algorithms)",
+      "url": "https://en.wikipedia.org/wiki/Master_theorem_(analysis_of_algorithms)"
+    }
+  },
+  "sem2_daa_2022_60_q2_s2": {
+    "text": "Write time function and calculate the time complexity, space complexity and number of function calls of the following pseudocode using substitution method:<br/> rec (n) {<br/> if (\\( n \\le 1 \\)) return(1);<br/> else { rec (n/2); for (\\( i=1; i \\le n; i++ \\)) printf(\"algorithm\"); }<br/> }",
+    "body": "**Recurrence:** $T(n) = T(n/2) + n$ with $T(1) = 1$.\n- **Time Complexity:** Geometric series $n + n/2 + n/4 + \\dots \\le 2n = \\mathbf{\\Theta(n)}$.\n- **Space Complexity:** Recursion stack depth = **$\\mathbf{\\Theta(\\log n)}$**.\n- **Number of Function Calls:** **$\\lfloor \\log_2 n \\rfloor + 1 = \\mathbf{\\Theta(\\log n)}$**.",
+    "citation": {
+      "label": "Wikipedia · Master theorem (analysis of algorithms)",
+      "url": "https://en.wikipedia.org/wiki/Master_theorem_(analysis_of_algorithms)"
+    }
+  },
+  "sem2_daa_2022_60_q3_s2": {
+    "text": "What are the rules of manipulate Big-Oh expression and about the typical growth rates of algorithms.",
+    "body": "**Big-O Manipulation Rules:** (1) Drop constants: $O(c\\cdot f) = O(f)$; (2) Sum rule: $O(f) + O(g) = O(\\max(f, g))$; (3) Product rule: $O(f)\\cdot O(g) = O(fg)$; (4) Transitivity.\n**Typical Growth Order:** $O(1) < O(\\log n) < O(n) < O(n\\log n) < O(n^2) < O(n^3) < O(2^n) < O(n!)$.",
+    "citation": {
+      "label": "Wikipedia · Big O notation",
+      "url": "https://en.wikipedia.org/wiki/Big_O_notation"
+    }
+  },
+  "sem2_daa_2022_60_q4_s1": {
+    "text": "What is heap sort? What is the effect of calling MAX-HEAPIFY(A, i) when the element A[i] is larger than its children?",
+    "body": "**Heap Sort** builds a max-heap in $O(n)$ and repeatedly swaps the max root to the sorted tail, running **MAX-HEAPIFY** in $O(\\log n)$ — total **$O(n\\log n)$ in-place**.\n**If `A[i]` is already larger than both children:** MAX-HEAPIFY **performs zero swaps and terminates immediately** in **$O(1)$ time** (heap property is already satisfied).",
+    "citation": {
+      "label": "Wikipedia · Heapsort",
+      "url": "https://en.wikipedia.org/wiki/Heapsort"
+    }
+  },
+  "sem2_daa_2022_60_q4_s2": {
+    "text": "Explain how radix sort works, to what inputs it can be applied and what is its asymptotic complexity?",
+    "body": "**Radix Sort** sorts fixed-length integers/strings **digit by digit** (least-significant to most-significant) using a **stable** subroutine (Counting Sort). **Applies to:** Integers, fixed-length strings, keys in finite radix $b$. **Complexity:** **$O(d(n + b))$**, where $d$ = number of digits (linear **$O(n)$** when $d$ is constant and $b = O(n)$).",
+    "citation": {
+      "label": "Wikipedia · Time complexity",
+      "url": "https://en.wikipedia.org/wiki/Time_complexity"
+    }
+  },
+  "sem2_daa_2022_60_q5_s1": {
+    "text": "What do you mean by optimal solution in greedy approach? Define the properties and function of greedy approach. Consider the given graph \\( G=(V,E) \\) and find the minimum spanning tree by Prim's algorithms.",
+    "body": "**Greedy Optimal Solution:** Achieves global optimum via two properties: (1) **Greedy-choice property** (locally best step leads to global optimum) and (2) **Optimal substructure**.\n*Note: The **graph figure $G=(V,E)$** was omitted in the digitized text.* **Prim's MST Method:** Start at any vertex, grow one tree by repeatedly picking the **minimum-weight crossing edge** into an unvisited vertex (**$O(E\\log V)$** with binary min-heap).",
+    "citation": {
+      "label": "Wikipedia · Prim's algorithm",
+      "url": "https://en.wikipedia.org/wiki/Prim%27s_algorithm"
+    }
+  },
+  "sem2_daa_2022_60_q6_s1": {
+    "text": "Find the optimal way to multiply the following matrices to perform the fewest multiplications:<br/> A1: \\( 5 \\times 11 \\), A2: \\( 11 \\times 4 \\), A3: \\( 4 \\times 15 \\), A4: \\( 15 \\times 23 \\)",
+    "body": "**Dimensions:** $p = [5, 11, 4, 15, 23]$ ($A_1:5\\times 11, A_2:11\\times 4, A_3:4\\times 15, A_4:15\\times 23$).\n*(Verified in Node.)*\n- **Optimal Parenthesization:** **((A1 A2) (A3 A4))**\n- **Breakdown:** $A_1 A_2 = 5\\times 11\\times 4 = 220$; $A_3 A_4 = 4\\times 15\\times 23 = 1380$; $(A_1A_2)(A_3A_4) = 220 + 1380 + 5\\times 4\\times 23 = \\mathbf{2{,}060}$.",
+    "citation": {
+      "label": "Wikipedia · Matrix chain multiplication",
+      "url": "https://en.wikipedia.org/wiki/Matrix_chain_multiplication"
+    }
+  },
+  "sem2_daa_2022_60_q7_s1": {
+    "text": "You are given a graph containing n vertices and m edges and given that the graph doesn't contain cycle of odd length. What is the time complexity of the best known algorithm to find out whether the graph is bipartite or not?",
+    "body": "Checking whether a graph is **bipartite** (equivalent to containing **no odd-length cycle**, or being **2-colorable**) runs via **BFS or DFS 2-coloring** in optimal linear time:\n$$\\mathbf{O(V + E) = O(n + m)}$$\n*(If already promised no odd cycle, the answer is trivially \"Yes\" in $O(1)$!)*",
+    "citation": {
+      "label": "Wikipedia · Breadth-first search",
+      "url": "https://en.wikipedia.org/wiki/Breadth-first_search"
+    }
+  },
+  "sem2_daa_2022_60_q8_s1": {
+    "text": "What is activity selection problem? Suppose that instead of always selecting the first activity to finish, we select the last activity to start that is compatible with all previously selected activities. Describe how this approach is a greedy algorithm, and prove that it yields an optimal solution.",
+    "body": "**Activity Selection Problem:** Pick maximum mutually compatible (non-overlapping) activities.\n**Proof that \"Latest Start Time\" Greedy is Optimal (Exchange Argument):**\nLet $a_k$ be the activity with the **latest start time** $s_k$, and let $O$ be any optimal schedule. Pick the activity $a_m \\in O$ with the latest start time in $O$. Since $s_k \\ge s_m$, replacing $a_m$ with $a_k$ keeps $a_k$ **compatible with every earlier activity in $O$** (all finish $\\le s_m \\le s_k$) without shrinking $|O|$. Repeat inductively on the remaining compatible subproblem to prove exact optimality!",
+    "citation": {
+      "label": "Wikipedia · Greedy algorithm",
+      "url": "https://en.wikipedia.org/wiki/Greedy_algorithm"
+    }
+  },
+  "sem2_daa_2020_61_q2_s1": {
+    "text": "Write the asymptomatic notation used for best case, average case and worst case analysis of algorithm. Write an algorithm for finding maximum element in an array. Give best, worst and average case complexities.",
+    "body": "**Notations:** **$Omega$** (lower bound / best case), **$Theta$** (tight / average), **$O$** (upper bound / worst case).\n**Find Max Algorithm:** Set `max = A[0]`; loop `i = 1..n-1`: if `A[i] > max`, `max = A[i]`.\n**Complexity:** **Best, Average, and Worst case are all $\\Theta(n)$** (must inspect all $n$ elements; $O(1)$ space).",
+    "citation": {
+      "label": "Wikipedia · Big O notation",
+      "url": "https://en.wikipedia.org/wiki/Big_O_notation"
+    }
+  },
+  "sem2_daa_2020_61_q3_s1": {
+    "text": "Explain the brute force method to find the two closet points in a set of n points in k-dimensional space.",
+    "body": "**Brute-Force Closest Pair in $k$-Dimensional Space:** Loop over all $\\binom{n}{2}$ pairs $(p_i, p_j)$, compute Euclidean distance $d(p_i, p_j) = \\sqrt{\\sum_{m=1}^k (p_{im} - p_{jm})^2}$ in $O(k)$ time (can skip `sqrt`), and track the minimum. **Time Complexity:** **$O(k n^2)$**, **Space:** **$O(1)$**.",
+    "citation": {
+      "label": "Wikipedia · Time complexity",
+      "url": "https://en.wikipedia.org/wiki/Time_complexity"
+    }
+  },
+  "sem2_daa_2020_61_q4_s1": {
+    "text": "Write an algorithm based on divide-and-conquer strategy to search an element in a given list. Assume that the elements of list are in sorted order.",
+    "body": "**Binary Search (Divide & Conquer):** Compare key with middle element `mid = low + (high - low)/2`; return if equal, else recurse on left half (`key < A[mid]`) or right half (`key > A[mid]`). Recurrence: $T(n) = T(n/2) + O(1) \\implies \\mathbf{O(\\log n)}$.",
+    "citation": {
+      "label": "Wikipedia · Binary search",
+      "url": "https://en.wikipedia.org/wiki/Binary_search"
+    }
+  },
+  "sem2_daa_2020_61_q4_s2": {
+    "text": "What is the relationship among P, NP and NP-complete problems? Show with the help of a diagram.",
+    "body": "**P $\\subseteq$ NP**; **NP-Complete = NP $\\cap$ NP-Hard**. Every NP problem polynomial-reduces to every NP-Complete problem; if any NPC problem is in P, then $P = NP$.",
+    "citation": {
+      "label": "Wikipedia · P versus NP problem",
+      "url": "https://en.wikipedia.org/wiki/P_versus_NP_problem"
+    }
+  },
+  "sem2_daa_2020_61_q5_s1": {
+    "text": "Give the complete solution (step-by-step using state space tree) for N-Queen problem using back-tracking with pseudocode. Give the complexity analysis.",
+    "body": "**N-Queens Backtracking:** Place one queen per row, prune branches whenever same column or diagonal conflicts ($|r_1 - r_2| = |c_1 - c_2|$). First 4-Queens solution: **(0,1), (1,3), (2,0), (3,2)**. **Worst-case Time:** **$O(N!)$**, **Space:** **$O(N)$**.",
+    "citation": {
+      "label": "Wikipedia · Eight queens puzzle",
+      "url": "https://en.wikipedia.org/wiki/Eight_queens_puzzle"
+    }
+  },
+  "sem2_daa_2020_61_q6_s1": {
+    "text": "Construct the Huffman coding tree for the text of characters with given frequencies: T:43, I:38, V:16, K:8, L:56, E:12, O:41, Z:13, P:22, R:6. Also find the variable length Huffman codes and frequency path length for corresponding above characters.",
+    "body": "**Huffman Codes** (L:56, T:43, O:41, I:38, P:22, V:16, Z:13, E:12, K:8, R:6; total freq = **255**):\n- **L(56):** `01` (2) | **T(43):** `111` (3) | **O(41):** `110` (3) | **I(38):** `101` (3) | **P(22):** `000` (3)\n- **V(16):** `1001` (4) | **Z(13):** `0011` (4) | **E(12):** `0010` (4) | **K(8):** `10001` (5) | **R(6):** `10000` (5)\n\n**Total Weighted Path Length (WPL):** **778 bits** (avg **3.05 bits/char**).",
+    "citation": {
+      "label": "Wikipedia · Huffman coding",
+      "url": "https://en.wikipedia.org/wiki/Huffman_coding"
+    }
+  },
+  "sem2_daa_2020_61_q7_s1": {
+    "text": "Find the optimal way to multiply the following matrices to perform the fewest multiplications:<br/> \\( A_1: 5 \\times 11 \\), \\( A_2: 11 \\times 4 \\), \\( A_3: 4 \\times 15 \\), \\( A_4: 15 \\times 23 \\)",
+    "body": "**Dimensions:** $p = [5, 11, 4, 15, 23]$. **Optimal Parenthesization:** **((A1 A2) (A3 A4))** | **Minimum Scalar Multiplications:** **2,060** ($220 + 1380 + 460$).",
+    "citation": {
+      "label": "Wikipedia · Matrix chain multiplication",
+      "url": "https://en.wikipedia.org/wiki/Matrix_chain_multiplication"
+    }
+  },
+  "sem2_daa_2019_62_q2_s1": {
+    "text": "Discuss the steps in mathematical analysis for recursive algorithm. Do the same for finding the factorial of a number?",
+    "body": "**Steps to Analyze Recursive Algorithms:** (1) Identify input size parameter $n$; (2) Identify basic operation; (3) Set up **recurrence relation** + base case; (4) Solve recurrence (substitution / tree / Master theorem).\n**Factorial (`fact(n)`):** Basic op = multiplication; $M(n) = M(n-1) + 1,\\; M(0) = 0 \\implies M(n) = n = \\mathbf{\\Theta(n)}$ time and **$\\Theta(n)$** stack space.",
+    "citation": {
+      "label": "Wikipedia · Master theorem (analysis of algorithms)",
+      "url": "https://en.wikipedia.org/wiki/Master_theorem_(analysis_of_algorithms)"
+    }
+  },
+  "sem2_daa_2019_62_q2_s2": {
+    "text": "What are the rules of manipulate Big-Oh expression? Write about the typical growth rates of algorithms.",
+    "body": "**Big-O Rules:** Drop constants, keep dominant term in sums, multiply bounds for nested loops, transitivity. **Growth order:** $O(1) < O(\\log n) < O(n) < O(n\\log n) < O(n^2) < O(2^n) < O(n!)$.",
+    "citation": {
+      "label": "Wikipedia · Big O notation",
+      "url": "https://en.wikipedia.org/wiki/Big_O_notation"
+    }
+  },
+  "sem2_daa_2019_62_q3_s1": {
+    "text": "What are the advantages of merge-sort over the quick-sort algorithm?",
+    "body": "**Advantages of Merge Sort over Quick Sort:** (1) **Guaranteed $O(n\\log n)$ worst-case** (no $O(n^2)$ trap); (2) **Stable** (preserves equal-key order); (3) Superior for **linked lists** ($O(1)$ extra space) and **external disk sorting** (sequential reads).",
+    "citation": {
+      "label": "Wikipedia · Merge sort",
+      "url": "https://en.wikipedia.org/wiki/Merge_sort"
+    }
+  },
+  "sem2_daa_2019_62_q3_s2": {
+    "text": "What is the time complexity of the matrix multiplication and Strassen's algorithm?",
+    "body": "- **Standard $n\\times n$ Matrix Multiplication:** 3 nested loops, 8 sub-multiplications $\\implies T(n) = 8T(n/2) + \\Theta(n^2) = \\mathbf{\\Theta(n^3)}$.\n- **Strassen's Algorithm:** Uses **7 sub-multiplications** + 18 additions $\\implies T(n) = 7T(n/2) + \\Theta(n^2) = \\mathbf{\\Theta(n^{\\log_2 7}) \\approx \\Theta(n^{2.81})}$.",
+    "citation": {
+      "label": "Wikipedia · Strassen algorithm",
+      "url": "https://en.wikipedia.org/wiki/Strassen_algorithm"
+    }
+  },
+  "sem2_daa_2019_62_q4_s1": {
+    "text": "Prove that if \\( f_1(n) = O(g_1(n)) \\) and \\( f_2(n) = O(g_2(n)) \\), then \\( f_1(n)+f_2(n) = O(g_1(n)+g_2(n)) \\).",
+    "body": "By definition: $\\exists c_1, n_1$ with $f_1(n) \\le c_1 g_1(n)$ for $n \\ge n_1$, and $\\exists c_2, n_2$ with $f_2(n) \\le c_2 g_2(n)$ for $n \\ge n_2$. Set **$c = \\max(c_1, c_2)$** and **$n_0 = \\max(n_1, n_2)$**. Then for all $n \\ge n_0$:\n$$f_1(n) + f_2(n) \\le c_1 g_1(n) + c_2 g_2(n) \\le c(g_1(n) + g_2(n))$$\nHence $f_1(n) + f_2(n) = O(g_1(n) + g_2(n))$. *(Q.E.D.)*",
+    "citation": {
+      "label": "Wikipedia · Big O notation",
+      "url": "https://en.wikipedia.org/wiki/Big_O_notation"
+    }
+  },
+  "sem2_daa_2019_62_q5_s1": {
+    "text": "What is the relationship among P, NP and NP complete problems? Show with the help of a diagram.",
+    "body": "**P $\\subseteq$ NP** and **NP-Complete = NP $\\cap$ NP-Hard**. Every problem in NP reduces to every NPC problem in polynomial time.",
+    "citation": {
+      "label": "Wikipedia · P versus NP problem",
+      "url": "https://en.wikipedia.org/wiki/P_versus_NP_problem"
+    }
+  },
+  "sem2_daa_2019_62_q5_s2": {
+    "text": "Compare the various programming paradigms such as divide-and-conquer, dynamic programming and greedy approach.",
+    "body": "| Paradigm | Subproblems | Choices | Typical Complexity |\n|---|---|---|---|\n| **Divide & Conquer** | **Independent** | Splits blindly | $O(n\\log n)$ |\n| **Dynamic Programming** | **Overlapping** | Considers **all** choices | Polynomial |\n| **Greedy** | One subproblem left | Single **locally best** choice | Fast ($O(n\\log n)$) |",
+    "citation": {
+      "label": "Wikipedia · Dynamic programming",
+      "url": "https://en.wikipedia.org/wiki/Dynamic_programming"
+    }
+  },
+  "sem2_daa_2019_62_q6_s1": {
+    "text": "Consider the array A = {26, 17, 41, 14, 21, 30, 47, 10, 16, 19, 21, 28, 38, 7, 12, 14, 20, 35, 39, 3}. Create binary search tree with one more attributes its size of node. Retrieve 17th smallest element in the tree and rank the 12th element.",
+    "body": "**Order-Statistic BST** stores **subtree size** `node.size = left.size + right.size + 1` at each node.\n- **Sorted sequence of all 20 elements in A:**\n  `3, 7, 10, 12, 14, 14, 16, 17, 19, 20, 21, 21, 26, 28, 30, 35, 38, 39, 41, 47`\n- **17th smallest element** (OS-SELECT(root, 17)): **38** *(verified in Node)*.\n- **12th element in input array A** (1-based: `A[11]` = **28**): its **1-based rank** (OS-RANK) is **14** *(13 strictly smaller/equal elements precede it)*.",
+    "citation": {
+      "label": "Wikipedia · Binary search",
+      "url": "https://en.wikipedia.org/wiki/Binary_search"
+    }
+  },
+  "sem2_daa_2019_62_q7_s1": {
+    "text": "What do you mean by optimal solution in greedy approach? Define the properties and function of greedy approach. Consider a graph \\( G=(V,E) \\) and find the minimum spanning tree by Prim's algorithms.",
+    "body": "**Greedy Optimal Solution:** Relies on **greedy-choice property** and **optimal substructure**. *Note: Specific graph figure $G=(V,E)$ was omitted in the digitized text.* **Prim's MST Algorithm:** Grows one connected tree by repeatedly adding the minimum-weight edge connecting an in-tree vertex to an unvisited vertex (**$O(E\\log V)$**).",
+    "citation": {
+      "label": "Wikipedia · Prim's algorithm",
+      "url": "https://en.wikipedia.org/wiki/Prim%27s_algorithm"
+    }
+  },
+  "sem2_daa_2019_62_q8_s1": {
+    "text": "Explain back-tracking, DFS and BFS with help of small example. Differentiate in between backtracking and dynamic programming. Apply the backtracking algorithm to solve the three-colouring problem for the graph using state space tree. Assume three colours red, green and blue.",
+    "body": "- **Backtracking vs. DP:** Backtracking explores a state-space tree via **DFS + pruning** (finds one/all feasible solutions, exponential worst-case); DP caches **overlapping subproblems** (polynomial).\n- **BFS vs. DFS:** BFS uses a Queue (level-order, shortest unweighted path); DFS uses a Stack/Recursion (deep exploration, cycle/topo sort).\n- **3-Coloring Backtracking:** Assign **Red/Green/Blue** vertex by vertex; prune if any neighbor shares the same color; backtrack when no color fits. *(Specific graph diagram omitted in digitized text.)*",
+    "citation": {
+      "label": "Wikipedia · Backtracking",
+      "url": "https://en.wikipedia.org/wiki/Backtracking"
+    }
+  },
+  "sem2_daa_2018_63_q2_s1": {
+    "text": "Solve the following recurrence by successive substitution method:<br/> \\( f(1) = 1 \\), if \\( n=1 \\)<br/> \\( f(n) = 3f(n/2) + 6 \\), if \\( n&gt;1 \\)",
+    "body": "**Successive Substitution for $f(n) = 3f(n/2) + 6,\\; f(1) = 1$:**\n- $f(n) = 3(3f(n/4) + 6) + 6 = 3^2 f(n/2^2) + 6(1 + 3)$\n- After $k$ steps: $f(n) = 3^k f(n/2^k) + 6\\sum_{i=0}^{k-1} 3^i = 3^k f(n/2^k) + 3(3^k - 1)$.\nAt base case $n/2^k = 1 \\implies k = \\log_2 n$ and $3^k = n^{\\log_2 3}$:\n$$\\boxed{f(n) = 4\\,n^{\\log_2 3} - 3 = \\Theta\\left(n^{\\log_2 3}\\right) \\approx \\Theta(n^{1.585})}$$",
+    "citation": {
+      "label": "Wikipedia · Master theorem (analysis of algorithms)",
+      "url": "https://en.wikipedia.org/wiki/Master_theorem_(analysis_of_algorithms)"
+    }
+  },
+  "sem2_daa_2018_63_q3_s1": {
+    "text": "COUNTING SORT algorithm assumes that each of the n input elements is an integer in the range 0 to k, for some integer k. When \\( k=O(n) \\), the sort runs in \\( \\Theta(n) \\) time. Change COUNTING SORT algorithm for the numbers lying in the range p to q where \\( (q-p) \\) is still \\( O(n) \\). Also analyze the new complexity.",
+    "body": "**Counting Sort for Range $[p, q]$ where $r = q - p + 1 = O(n)$:**\nAllocate count array `C[0..r-1]` (initialized to 0) and **shift every key by subtracting $p$**:\n1. Count: `for i=0..n-1: C[A[i] - p]++`\n2. Prefix sums: `for j=1..r-1: C[j] += C[j-1]`\n3. Place stably (backward): `for i=n-1..0: B[--C[A[i] - p]] = A[i]`\n**Complexity:** Time **$\\Theta(n + (q - p)) = \\Theta(n)$**, Space **$\\Theta(n + (q - p)) = \\Theta(n)$** (stable).",
+    "citation": {
+      "label": "Wikipedia · Time complexity",
+      "url": "https://en.wikipedia.org/wiki/Time_complexity"
+    }
+  },
+  "sem2_daa_2018_63_q4_s1": {
+    "text": "Consider a directed acyclic graph with non-negative edge costs and with a given start vertex s. Write an algorithm to compute distances from source s in \\( O(E+V) \\) time. Justify why your algorithm is correct.",
+    "body": "**Single-Source Shortest Paths in a DAG in $O(V + E)$:**\n1. Compute a **topological ordering** of the DAG (**$O(V + E)$**).\n2. Initialize `dist[s] = 0`, all other vertices $\\infty$.\n3. Process each vertex $u$ in topological order and relax every outgoing edge $(u, v, w)$: if `dist[u] + w < dist[v]`, update `dist[v] = dist[u] + w`.\n**Correctness:** Because all edges go strictly forward in topological order, by the time $u$ is processed every possible incoming path to $u$ has **already been relaxed** — so `dist[u]` is guaranteed final!",
+    "citation": {
+      "label": "Wikipedia · Topological sorting",
+      "url": "https://en.wikipedia.org/wiki/Topological_sorting"
+    }
+  },
+  "sem2_daa_2018_63_q4_s2": {
+    "text": "Explain, with an example, why Dijkstra's algorithm might take \\( \\Omega(V \\log V) \\) time.",
+    "body": "In Dijkstra's algorithm with a binary min-heap, vertices are extracted strictly in non-decreasing distance order. For a graph of $V$ vertices where all $V$ vertices are reachable from $s$ (e.g., a simple chain or star), Dijkstra performs **$V$ `EXTRACT-MIN` operations** — equivalent to **sorting $V$ distinct distances**, which obeys the **$\\Omega(V\\log V)$** comparison-sorting lower bound.",
+    "citation": {
+      "label": "Wikipedia · Dijkstra's algorithm",
+      "url": "https://en.wikipedia.org/wiki/Dijkstra%27s_algorithm"
+    }
+  },
+  "sem2_daa_2018_63_q5_s1": {
+    "text": "Consider the two standard representations of directed graphs: the adjacency-list representation and the adjacency-matrix representation. Find a problem that can be solved more efficiently in the adjacency-list representation than in the adjacency-matrix representation, and another problem that can be solved more efficiently in the adjacency-matrix representation than in the adjacency-list representation.",
+    "body": "- **Better in Adjacency List ($O(V + E)$ vs. $O(V^2)$):** **BFS / DFS** on a **sparse graph** ($E \\ll V^2$) — lists iterate only real edges instead of scanning mostly zeros.\n- **Better in Adjacency Matrix ($O(1)$ vs. $O(\\deg u)$):** **Checking whether edge $(u, v)$ exists** (or dense-graph **Floyd–Warshall**).",
+    "citation": {
+      "label": "Wikipedia · Breadth-first search",
+      "url": "https://en.wikipedia.org/wiki/Breadth-first_search"
+    }
+  },
+  "sem2_daa_2018_63_q6_s1": {
+    "text": "Differentiate between the following: Fractional Knapsack vs. 0/1 Knapsack.",
+    "body": "**Fractional Knapsack:** Items divisible ($0 \\le x_i \\le 1$); solved **optimally by Greedy** ($O(n\\log n)$).\n**0/1 Knapsack:** Items indivisible ($x_i \\in \\{0, 1\\}$); Greedy fails; solved by **Dynamic Programming** ($O(nW)$ pseudo-polynomial; NP-complete decision version).",
+    "citation": {
+      "label": "Wikipedia · Knapsack problem",
+      "url": "https://en.wikipedia.org/wiki/Knapsack_problem"
+    }
+  },
+  "sem2_daa_2018_63_q6_s2": {
+    "text": "Differentiate between the following: Kruskal's vs. Prim's Algorithm.",
+    "body": "**Kruskal's Algorithm:** **Edge-based**, sorts all edges, uses Union-Find, grows a **forest** merging components — **$O(E\\log E)$**, best for **sparse graphs**.\n**Prim's Algorithm:** **Vertex-based**, uses min-heap, grows **one single tree** from a start vertex — **$O(E\\log V)$** (or $O(V^2)$ dense matrix), best for **dense graphs**.",
+    "citation": {
+      "label": "Wikipedia · Kruskal's algorithm",
+      "url": "https://en.wikipedia.org/wiki/Kruskal%27s_algorithm"
+    }
+  },
+  "sem2_daa_2018_63_q7_s1": {
+    "text": "What are NP-complete problems? Write some problems which are P, NP and NP-hard. Explain any NP-hard problem in detail.",
+    "body": "**NP-Complete:** Both **in NP and NP-Hard** (e.g., SAT, 3-SAT, Clique, Vertex Cover, Decision TSP). **P:** Sorting, MST, Dijkstra. **NP:** Integer factorization, graph isomorphism. **NP-Hard (outside NP):** **Halting Problem** (undecidable — no algorithm can even decide all instances!).",
+    "citation": {
+      "label": "Wikipedia · NP-completeness",
+      "url": "https://en.wikipedia.org/wiki/NP-completeness"
+    }
+  },
+  "sem2_daa_2018_63_q8_s1": {
+    "text": "Explain quicksort and its asymptotic complexities. Take some distinct numbers and perform quicksort over it.",
+    "body": "**Quick Sort:** Partitions around a pivot, recurses on both halves. Best/Avg **$O(n\\log n)$**, Worst **$O(n^2)$**, Space $O(\\log n)$ stack.\n*Example:* **`[38, 12, 45, 7, 29]`** (pivot **29**) → left **`[12, 7]`**, right **`[38, 45]`** → sort recursively → **`[7, 12, 29, 38, 45]`**.",
+    "citation": {
+      "label": "Wikipedia · Quicksort",
+      "url": "https://en.wikipedia.org/wiki/Quicksort"
+    }
+  },
+  "sem2_daa_2018_63_q9_s1": {
+    "text": "Explain travelling salesman problem using Greedy method.",
+    "body": "**Greedy TSP (Nearest-Neighbor Heuristic):** Start at a city, repeatedly move to the **closest unvisited city**, and finally return to start. Runs in **$O(n^2)$**, fast for large instances, **does NOT guarantee the optimal minimum-cost tour** (can get trapped into one huge closing edge).",
+    "citation": {
+      "label": "Wikipedia · Greedy algorithm",
+      "url": "https://en.wikipedia.org/wiki/Greedy_algorithm"
+    }
+  },
+  "sem2_daa_2018_63_q9_s2": {
+    "text": "Explain travelling salesman problem using Dynamic programming method.",
+    "body": "**Dynamic Programming TSP (Held–Karp):** Computes $g(i, S) = \\min_{j\\in S}[d(i,j) + g(j, S\\setminus\\{j\\})]$ over all subsets $S \\subseteq V\\setminus\\{1\\}$. **Guarantees exact global optimum** in **$O(n^2 2^n)$ time** and **$O(n 2^n)$ space** — vastly faster than brute force $O(n!)$ for moderate $n$.",
+    "citation": {
+      "label": "Wikipedia · Dynamic programming",
+      "url": "https://en.wikipedia.org/wiki/Dynamic_programming"
+    }
   }
 }
