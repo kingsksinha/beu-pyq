@@ -100,7 +100,7 @@ function parsePaper(sectionHtml, indexItem) {
   // Header metadata
   const timeMatch = sectionHtml.match(/Time:\s*([^<]+)/i);
   const fullMarksMatch = sectionHtml.match(/Full Marks:\s*(\d+)/i);
-  const examCodeMatch = sectionHtml.match(/Code:\s*([A-Za-z0-9_\-\/\s]+?)(?:<\/span>|Full Marks|<)/i);
+  const examCodeMatch = sectionHtml.match(/Code:\s*([A-Za-z0-9_\-/\s]+?)(?:<\/span>|Full Marks|<)/i);
 
   const code = examCodeMatch ? cleanText(examCodeMatch[1]) : indexItem.exam_code;
 

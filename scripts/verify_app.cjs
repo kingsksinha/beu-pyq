@@ -50,7 +50,6 @@ const subjects = JSON.parse(fs.readFileSync(subjectsPath, 'utf8'));
 if (!Array.isArray(subjects) || subjects.length === 0) {
   throw new Error(`subjects.json is empty or invalid`);
 }
-const subjectCodes = new Set(subjects.map(s => s.code));
 console.log(`✓ subjects.json verified (${subjects.length} unique subject codes)`);
 
 // 4. Verify stats.json dynamically matches catalog

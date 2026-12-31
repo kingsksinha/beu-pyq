@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from 'react';
+import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { Bookmark, ExternalLink, HelpCircle, Trash2 } from 'lucide-react';
 import { MathText } from '../components/ui/MathText';
@@ -7,12 +7,8 @@ import { formatBTechYear } from '../utils/formatters';
 import type { BookmarkItem } from '../types/paper';
 
 export const BookmarksPage: React.FC = () => {
-  const [bookmarks, setBookmarks] = useState<BookmarkItem[]>([]);
+  const [bookmarks, setBookmarks] = useState<BookmarkItem[]>(() => storageService.getBookmarks());
   const [activeTab, setActiveTab] = useState<'papers' | 'questions'>('papers');
-
-  useEffect(() => {
-    setBookmarks(storageService.getBookmarks());
-  }, []);
 
   const handleRemove = (id: string) => {
     storageService.removeBookmark(id);

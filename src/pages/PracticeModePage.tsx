@@ -113,12 +113,6 @@ const PracticeMode: React.FC<{ id?: string }> = ({ id }) => {
     ? (currentIndex >= activeItems.length ? 0 : Math.max(0, currentIndex))
     : 0;
 
-  useEffect(() => {
-    if (currentIndex >= activeItems.length && activeItems.length > 0) {
-      setCurrentIndex(0);
-    }
-  }, [activeItems.length, currentIndex]);
-
   const currentItem = activeItems[safeIndex];
 
   const handleToggleHighYield = () => {

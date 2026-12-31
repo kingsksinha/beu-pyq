@@ -1,4 +1,4 @@
-import React, { useEffect, useRef, useState } from 'react';
+import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { BookOpen, Clock, FileText, Search, Sparkles, X } from 'lucide-react';
 import { dataService } from '../../services/dataService';
@@ -15,9 +15,8 @@ interface SearchModalProps {
 
 export const SearchModal: React.FC<SearchModalProps> = ({ isOpen, onClose }) => {
   const [query, setQuery] = useState('');
-  const [results, setResults] = useState<SearchResultItem[]>([]);
   const [selectedIndex, setSelectedIndex] = useState(0);
-  const [history, setHistory] = useState<string[]>([]);
+  const [history, setHistory] = useState<string[]>(() => storageService.getSearchHistory());
   const [papers, setPapers] = useState<PaperCatalogItem[]>([]);
   const [subjects, setSubjects] = useState<SubjectItem[]>([]);
   
@@ -28,28 +27,37 @@ export const SearchModal: React.FC<SearchModalProps> = ({ isOpen, onClose }) => 
   // Load data on open
   useEffect(() => {
     if (isOpen) {
-      setHistory(storageService.getSearchHistory());
-      dataService.getCatalog().then(setPapers);
-      dataService.getSubjects().then(setSubjects);
-      setTimeout(() => inputRef.current?.focus(), 50);
-    } else {
-      setQuery('');
-      setResults([]);
-      setSelectedIndex(0);
+      let active = true;
+      dataService.getCatalog().then(data => {
+        if (active) setPapers(data);
+      });
+      dataService.getSubjects().then(data => {
+        if (active) setSubjects(data);
+      });
+      const timer = setTimeout(() => {
+        setHistory(storageService.getSearchHistory());
+        inputRef.current?.focus();
+      }, 50);
+      return () => {
+        active = false;
+        clearTimeout(timer);
+      };
     }
   }, [isOpen]);
 
   // Perform search
-  useEffect(() => {
-    if (!query.trim()) {
-      setResults([]);
-      setSelectedIndex(0);
-      return;
-    }
-    const res = searchService.search(query, papers, subjects);
-    setResults(res);
-    setSelectedIndex(0);
+  const results = useMemo(() => {
+    if (!query.trim()) return [];
+    return searchService.search(query, papers, subjects);
   }, [query, papers, subjects]);
+
+  const handleSelect = useCallback((item: SearchResultItem) => {
+    storageService.addSearchHistory(query);
+    setQuery('');
+    setSelectedIndex(0);
+    onClose();
+    navigate(item.url);
+  }, [navigate, onClose, query]);
 
   // Keyboard navigation
   useEffect(() => {
@@ -58,6 +66,8 @@ export const SearchModal: React.FC<SearchModalProps> = ({ isOpen, onClose }) => 
 
       if (e.key === 'Escape') {
         e.preventDefault();
+        setQuery('');
+        setSelectedIndex(0);
         onClose();
       } else if (e.key === 'ArrowDown') {
         e.preventDefault();
@@ -75,7 +85,7 @@ export const SearchModal: React.FC<SearchModalProps> = ({ isOpen, onClose }) => 
 
     window.addEventListener('keydown', handleKeyDown);
     return () => window.removeEventListener('keydown', handleKeyDown);
-  }, [isOpen, results, selectedIndex]);
+  }, [isOpen, results, selectedIndex, onClose, handleSelect]);
 
   // Scroll active item into view
   useEffect(() => {
@@ -86,12 +96,6 @@ export const SearchModal: React.FC<SearchModalProps> = ({ isOpen, onClose }) => 
       }
     }
   }, [selectedIndex]);
-
-  const handleSelect = (item: SearchResultItem) => {
-    storageService.addSearchHistory(query);
-    onClose();
-    navigate(item.url);
-  };
 
   const handleHistoryClick = (histQuery: string) => {
     setQuery(histQuery);

@@ -10,11 +10,13 @@ export const HistoryPage: React.FC = () => {
   const [activeTab, setActiveTab] = useState<'papers' | 'scores'>('papers');
   const [history, setHistory] = useState<HistoryItem[]>(() => storageService.getHistory());
   const [scores, setScores] = useState<PracticeScoreRecord[]>(() => storageService.getPracticeScores());
+  const [now, setNow] = useState<number>(() => Date.now());
 
   useEffect(() => {
     const refresh = () => {
       setHistory(storageService.getHistory());
       setScores(storageService.getPracticeScores());
+      setNow(Date.now());
     };
     refresh();
 
@@ -46,7 +48,7 @@ export const HistoryPage: React.FC = () => {
   };
 
   const formatTime = (timestamp: number) => {
-    const diff = Date.now() - timestamp;
+    const diff = Math.max(0, now - timestamp);
     const minutes = Math.floor(diff / (1000 * 60));
     const hours = Math.floor(minutes / 60);
     const days = Math.floor(hours / 24);

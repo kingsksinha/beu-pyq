@@ -66,7 +66,7 @@ export function resolveSubQuestionMarks(
 
   // 4. Parent marks parsing
   if (parentMarks && parentMarks.trim()) {
-    const cleanParent = parentMarks.replace(/[\[\]]/g, '').trim();
+    const cleanParent = parentMarks.replace(/[[\]]/g, '').trim();
 
     // Check addition splits like 7+7=14, 6+8=14, 4+4+6=14
     const sumPart = cleanParent.includes('=') ? cleanParent.split('=')[0] : cleanParent;

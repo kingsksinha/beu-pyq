@@ -17,7 +17,7 @@ function decodeHtmlEntities(raw) {
 function renderKatexSafe(math, displayMode) {
   try {
     return katex.renderToString(math, { displayMode, throwOnError: true });
-  } catch (e1) {
+  } catch {
     let fixed = math;
     // 1. Escape unescaped % (in LaTeX, % comments out the rest of the line/macro)
     fixed = fixed.replace(/(?<!\\)%/g, '\\%');
@@ -34,7 +34,7 @@ function renderKatexSafe(math, displayMode) {
 
     try {
       return katex.renderToString(fixed, { displayMode, throwOnError: true });
-    } catch (e2) {
+    } catch {
       return katex.renderToString(fixed, { displayMode, throwOnError: false });
     }
   }
@@ -52,7 +52,7 @@ for (const f of files) {
     if (!txt) return;
     const decoded = decodeHtmlEntities(txt);
     const normalized = decoded.replace(/\\\\([()[\]])/g, '\\$1');
-    const mathRegex = /(\\\[[\s\S]*?\\\]|\$\$[\s\S]*?\$\$|\\\([\s\S]*?\\\)|\$[^\$\n]+?\$)/g;
+    const mathRegex = /(\\\[[\s\S]*?\\\]|\$\$[\s\S]*?\$\$|\\\([\s\S]*?\\\)|\$[^$\n]+?\$)/g;
     const parts = normalized.split(mathRegex);
 
     for (const part of parts) {
