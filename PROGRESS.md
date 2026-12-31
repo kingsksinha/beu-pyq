@@ -11,13 +11,13 @@ Run `npm test` (or `node scripts/audit_answers.mjs`) to reproduce:
 | Examination papers | 508 | 508 | 0 |
 | Subjects | 125 | 125 | 0 |
 | Total subquestions | 12,738 | 12,738 | 0 |
-| Total `src/data/solutions.json` entries | **3,511** | 3,407 | +104 |
-| Referenced MCQ answers | **2,758** | 2,662 | +96 |
+| Total `src/data/solutions.json` entries | **3,668** | 3,511 | +157 |
+| Referenced MCQ answers | **2,902** | 2,758 | +144 |
 | Referenced written answers | **585** | 585 | 0 |
-| Referenced but ungraded MCQs | **168** | 160 | +8 |
+| Referenced but ungraded MCQs | **181** | 168 | +13 |
 | Unverified study notes | **0** | 0 | 0 |
 | Missing question statements | 110 | 110 | 0 |
-| Missing solutions | **9,117** | 9,221 | -104 |
+| Missing solutions | **8,960** | 9,117 | -157 |
 
 Note: Solutions are academically referenced study solutions, not official BEU answer keys.
 
@@ -189,12 +189,21 @@ Downloaded and visually read 7 original PDFs from `Beuconnect/beu-pyq-pdfs` (`10
 - Verified all numericals in Node (`19.0%`, `30°`, `0.866`, `0.955`, `600 rpm`, `0.002 pu`, `0.000000`, `8 MJ/MVA`, `37.5 MW`, `1+j2 A`).
 - All Wikipedia citation URLs verified HTTP 200 before writing.
 
-### Batch 44–46 (current) — 104 MTE, Signals & Systems & ECA MCQs (**Crossed 3,500+ Total Solutions!**)
+### Batch 44–46 (`4e4dcb0`) — 104 MTE, Signals & Systems & ECA MCQs (**Crossed 3,500+ Total Solutions!**)
 - **Materials Testing & Engineering (`mte`)**: Completed all **38/38** remaining MCQs (**36 graded**, **2 ungraded**: `2022_79_q1_s6` compacting factor `0.88` boundary, `2024_77_q1_s5` aluminium soldering ambiguity).
 - **Signals & Systems (`signals`)**: Completed all **31/31** remaining MCQs (**27 graded**, **4 ungraded**: `2023_51_q1_s4` missing `π/2`, `2023_51_q1_s6` spurious `t` in denominator, `2024_50_q1_s3` missing `2.0 s`, `2024_50_q1_s4` causal and time-invariant both true).
 - **Electrical Circuit Analysis (`eca`)**: Completed all **35/35** remaining MCQs (**33 graded**, **2 ungraded**: `2020_15_q1_s1` & `s6` missing figures).
 - Verified all numericals in Node (`G = 48 kN/mm²`, `|Z| = 20 Ω`, `R = 14.14 Ω`, `C = 225.2 μF`, `k = 0.4`, `I = 80 A`).
 - All 66 Wikipedia citation URLs verified HTTP 200 before writing.
+
+### Batch 47–51 (current) — 157 Concrete Structures, DE, Analog, CS & Web Tech MCQs (**Missing < 9,000!**)
+- **Design of Concrete Structures (`cons`)**: Completed all **37/37** remaining MCQs (**34 graded**, **3 ungraded**: `2020_54_q1_s8` IS 456:2000 cover mismatch, `2020_54_q1_s9` missing pedestal figure, `2023_51_q1_s3` missing `12` threshold).
+- **Digital Electronics (`de`)**: Completed all **30/30** remaining MCQs (**29 graded**, **1 ungraded**: `2025_100403_q1_s8` missing `C'`).
+- **Analog Circuits (`analog`)**: Completed all **30/30** remaining MCQs (**25 graded**, **5 ungraded**: `2023_13_q1_s4/s6/s7`, `2024_100302_q1_s8` self-contradictory, `s10` CC = Emitter Follower).
+- **Control Systems (`cs`)**: Completed all **30/30** remaining MCQs (**26 graded**, **4 ungraded**: `2024_100502_q1_s2/s3/s8/s9` lag/eigenvalues/`k=5`/breakaway `-0.465`).
+- **Web & Internet Technology (`web-and-internet-technology`)**: Completed all **30/30** remaining MCQs (**all 30 graded**).
+- Verified all numericals in Node (`144 mm`, `1125 mm`, `13.33`, `9.77 mV`, `19.53 mV`, `31.36 mA`, `193.4 mS`, `52.9 mA`, `1.125 mA`, `36.87°`, `k=5`, `-0.465`).
+- All 91 Wikipedia/MDN citation URLs verified HTTP 200 before writing.
 
 ## Unresolved Diagram & Stem Issues
 - **Missing `100212` (BEE 2026) diagrams**: `Q2(a)` partial (supply voltage missing), `Q4(a)` missing, `Q5(b)` missing, `Q7(b)` missing. No alternate source found online; no values fabricated.

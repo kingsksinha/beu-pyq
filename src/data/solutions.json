@@ -48357,5 +48357,2347 @@
       "url": "https://en.wikipedia.org/wiki/Two-port_network"
     },
     "index": 1
+  },
+  "sem2_cons_2020_54_q1_s1": {
+    "text": "Deflection can be controlled by using the appropriate",
+    "options": [
+      "aspect ratio",
+      "modular ratio",
+      "span/depth ratio",
+      "water/cement ratio"
+    ],
+    "body": "Under IS 456:2000 (Cl. 23.2), vertical deflection of reinforced concrete beams and slabs is controlled primarily by keeping the span-to-effective-depth ratio within specified limits.",
+    "citation": {
+      "label": "Wikipedia — Deflection (engineering)",
+      "url": "https://en.wikipedia.org/wiki/Deflection_(engineering)"
+    },
+    "index": 2
+  },
+  "sem2_cons_2020_54_q1_s2": {
+    "text": "The probability of failure implied in limit state design is of the order of",
+    "options": [
+      "\\( 10^{-2} \\)",
+      "\\( 10^{-3} \\)",
+      "\\( 10^{-4} \\)",
+      "\\( 10^{-5} \\)"
+    ],
+    "body": "Using characteristic loads, characteristic strengths, and partial safety factors, the implied probability of failure in limit state design is of the order of \\(10^{-4}\\) (approximately 1 in 10,000).",
+    "citation": {
+      "label": "Wikipedia — Limit state design",
+      "url": "https://en.wikipedia.org/wiki/Limit_state_design"
+    },
+    "index": 2
+  },
+  "sem2_cons_2020_54_q1_s3": {
+    "text": "The main reinforcement of an RC slab consists of 10 mm bars @ 100 mm spacing. It is desired to replace 10 mm bars by 12 mm bars, then the spacing of 12 mm bars should be",
+    "options": [
+      "120 mm",
+      "140 mm",
+      "144 mm",
+      "160 mm"
+    ],
+    "body": "To keep the steel area per unit width unchanged, \\(s_2 = s_1 \\left(\\frac{d_2}{d_1}\\right)^2 = 100 \\times \\left(\\frac{12}{10}\\right)^2 = 144\\text{ mm}\\).",
+    "citation": {
+      "label": "Wikipedia — Rebar",
+      "url": "https://en.wikipedia.org/wiki/Rebar"
+    },
+    "index": 2
+  },
+  "sem2_cons_2020_54_q1_s4": {
+    "text": "Flexural collapse in over-reinforced beam is due to",
+    "options": [
+      "primary compression failure",
+      "secondary compression failure",
+      "primary tension failure",
+      "bond failure"
+    ],
+    "body": "In an over-reinforced beam, the extreme concrete fibre reaches its ultimate compressive strain before the tension steel yields, causing sudden primary compression failure (crushing of concrete).",
+    "citation": {
+      "label": "Wikipedia — Reinforced concrete",
+      "url": "https://en.wikipedia.org/wiki/Reinforced_concrete"
+    },
+    "index": 0
+  },
+  "sem2_cons_2020_54_q1_s5": {
+    "text": "As per IS-456, side face reinforcement, not less than 0.05% of web area, is provided on each side when the depth of web is not less than",
+    "options": [
+      "300 mm",
+      "400 mm",
+      "500 mm",
+      "750 mm"
+    ],
+    "body": "Per IS 456:2000 (Cl. 26.5.1.3), when the depth of the web in a beam exceeds 750 mm, side-face reinforcement of at least 0.1% of the web area (0.05% on each face) must be provided.",
+    "citation": {
+      "label": "Wikipedia — Reinforced concrete",
+      "url": "https://en.wikipedia.org/wiki/Reinforced_concrete"
+    },
+    "index": 3
+  },
+  "sem2_cons_2020_54_q1_s6": {
+    "text": "Shear span is defined as the zone, where",
+    "options": [
+      "bending moment is zero",
+      "shear force is zero",
+      "shear force is constant",
+      "bending moment is constant"
+    ],
+    "body": "Shear span is defined as the zone of a beam where the shear force is constant (and bending moment varies linearly).",
+    "citation": {
+      "label": "Wikipedia — Beam (structure)",
+      "url": "https://en.wikipedia.org/wiki/Beam_(structure)"
+    },
+    "index": 2
+  },
+  "sem2_cons_2020_54_q1_s7": {
+    "text": "Lap length of reinforcement in compression shall not be less than",
+    "options": [
+      "\\( 30\\phi \\)",
+      "\\( 24\\phi \\)",
+      "\\( 20\\phi \\)",
+      "\\( 15\\phi \\)"
+    ],
+    "body": "Per IS 456:2000 (Cl. 26.2.5.1), the lap length for reinforcement bars in compression shall be equal to the development length in compression, and not less than \\(24\\phi\\).",
+    "citation": {
+      "label": "Wikipedia — Rebar",
+      "url": "https://en.wikipedia.org/wiki/Rebar"
+    },
+    "index": 1
+  },
+  "sem2_cons_2020_54_q1_s8": {
+    "text": "The minimum clear cover (in mm) to the main steel bars in slab, beam, column and footing respectively are",
+    "options": [
+      "10, 15, 20, 25",
+      "15, 25, 40, 40",
+      "20, 25, 30, 40",
+      "20, 35, 40, 75"
+    ],
+    "body": "Ungraded: Per IS 456:2000 (Table 16, mild exposure), the nominal clear covers are 20 mm (slab), 25 mm (beam), 40 mm (column), and 50 mm (footing). None of the printed options matches this exact set.",
+    "citation": {
+      "label": "Wikipedia — Reinforced concrete",
+      "url": "https://en.wikipedia.org/wiki/Reinforced_concrete"
+    }
+  },
+  "sem2_cons_2020_54_q1_s9": {
+    "text": "A concrete pedestal made of M-20 concrete is shown in the figure below. The \\( \\tan \\alpha \\) value in this case will be",
+    "options": [
+      "not less than 3.5",
+      "less than or equal to 3.6",
+      "greater than 3.6",
+      "greater than or equal to 3.6"
+    ],
+    "body": "Ungraded: The referenced pedestal figure is missing from the imported paper data, so \\(\\tan\\alpha\\) cannot be calculated without fabricating dimensions.",
+    "citation": {
+      "label": "Wikipedia — Foundation (engineering)",
+      "url": "https://en.wikipedia.org/wiki/Foundation_(engineering)"
+    }
+  },
+  "sem2_cons_2020_54_q1_s10": {
+    "text": "A square column section of size 350 mm x 350 mm is reinforced with four bars of 25 mm and four bars of 16 mm. Then the transverse steel should be",
+    "options": [
+      "8 mm @ 350 c/c",
+      "8 mm @ 250 c/c",
+      "6 mm @ 250 c/c",
+      "5 mm @ 240 c/c"
+    ],
+    "body": "Per IS 456:2000 (Cl. 26.5.3.2): tie diameter \\(\\ge \\max(25/4,\\,6) = 6.25\\text{ mm} \\implies 8\\text{ mm}\\). Maximum pitch \\(\\le \\min(350,\\,16\\times 16 = 256,\\,300) = 256\\text{ mm} \\implies 250\\text{ mm c/c}\\).",
+    "citation": {
+      "label": "Wikipedia — Column",
+      "url": "https://en.wikipedia.org/wiki/Column"
+    },
+    "index": 1
+  },
+  "sem2_cons_2021_53_q1_s1": {
+    "text": "In the limit state method, balanced design of a reinforced concrete beam gives the",
+    "options": [
+      "smallest concrete section and maximum area of reinforcement",
+      "largest concrete section and maximum area of reinforcement",
+      "smallest concrete section and minimum area of reinforcement",
+      "largest concrete section and minimum area of reinforcement"
+    ],
+    "body": "In limit state design, a balanced section simultaneously reaches the limiting concrete strain and steel yield strain, giving the smallest concrete section (for a given moment) with the maximum allowable tension steel area.",
+    "citation": {
+      "label": "Wikipedia — Limit state design",
+      "url": "https://en.wikipedia.org/wiki/Limit_state_design"
+    },
+    "index": 0
+  },
+  "sem2_cons_2021_53_q1_s2": {
+    "text": "The bond strength between steel and concrete is due to",
+    "options": [
+      "friction",
+      "adhesion",
+      "both friction and adhesion",
+      "None of the above"
+    ],
+    "body": "The bond between reinforcing steel and surrounding concrete is developed through chemical adhesion, frictional resistance, and (for deformed bars) mechanical interlock.",
+    "citation": {
+      "label": "Wikipedia — Rebar",
+      "url": "https://en.wikipedia.org/wiki/Rebar"
+    },
+    "index": 2
+  },
+  "sem2_cons_2021_53_q1_s3": {
+    "text": "The depth of footing for an isolated column is governed by",
+    "options": [
+      "maximum bending moment",
+      "shear force",
+      "punching shear",
+      "All of the above"
+    ],
+    "body": "The required depth of an isolated column footing is checked and governed by maximum bending moment, one-way shear force, and two-way (punching) shear.",
+    "citation": {
+      "label": "Wikipedia — Foundation (engineering)",
+      "url": "https://en.wikipedia.org/wiki/Foundation_(engineering)"
+    },
+    "index": 3
+  },
+  "sem2_cons_2021_53_q1_s4": {
+    "text": "To minimise the effect of differential settlement, the area of a footing should be designed for",
+    "options": [
+      "dead load only",
+      "dead load + live load",
+      "dead load + fraction of live load",
+      "live load + fraction of dead load"
+    ],
+    "body": "To minimize differential settlement between footings carrying different proportions of live load, footing plan areas are proportioned using dead load plus a fraction of the live load.",
+    "citation": {
+      "label": "Wikipedia — Foundation (engineering)",
+      "url": "https://en.wikipedia.org/wiki/Foundation_(engineering)"
+    },
+    "index": 2
+  },
+  "sem2_cons_2021_53_q1_s5": {
+    "text": "Maximum percentage of reinforcement in case of slabs is limited to",
+    "options": [
+      "2",
+      "4",
+      "6",
+      "8"
+    ],
+    "body": "Per IS 456:2000, the maximum area of tension reinforcement in slabs (and beams) shall not exceed 4% of the gross cross-sectional area.",
+    "citation": {
+      "label": "Wikipedia — Reinforced concrete",
+      "url": "https://en.wikipedia.org/wiki/Reinforced_concrete"
+    },
+    "index": 1
+  },
+  "sem2_cons_2021_53_q1_s6": {
+    "text": "The main reason for providing number of reinforcing bars at a support in a simply supported beam is to resist",
+    "options": [
+      "compressive stress",
+      "shear stress",
+      "bond stress",
+      "tensile stress"
+    ],
+    "body": "Extending sufficient longitudinal reinforcing bars into the support of a simply supported beam ensures adequate anchorage/development length to resist bond stress.",
+    "citation": {
+      "label": "Wikipedia — Rebar",
+      "url": "https://en.wikipedia.org/wiki/Rebar"
+    },
+    "index": 2
+  },
+  "sem2_cons_2021_53_q1_s7": {
+    "text": "When shear stress exceeds the permissible limit in a slab, then it is reduced by",
+    "options": [
+      "increasing the depth",
+      "providing shear reinforcement",
+      "using high strength steel",
+      "using thinner bars but more in number"
+    ],
+    "body": "Since shear stirrups are normally not provided in solid slabs, excessive shear stress is reduced by increasing the slab depth.",
+    "citation": {
+      "label": "Wikipedia — Shear stress",
+      "url": "https://en.wikipedia.org/wiki/Shear_stress"
+    },
+    "index": 0
+  },
+  "sem2_cons_2021_53_q1_s8": {
+    "text": "Minimum pitch of transverse reinforcement in a column is",
+    "options": [
+      "the least lateral dimension of the member",
+      "sixteen times the smallest diameter of longitudinal reinforcement bar to be tied",
+      "forty-eight times the diameter of transverse reinforcement",
+      "Lesser of the above three values"
+    ],
+    "body": "In column design, the spacing (pitch) of lateral ties must not exceed the least of the three governing limits (least lateral dimension, \\(16\\phi_{\\min}\\), or the tie-diameter limit / 300 mm in IS 456:2000).",
+    "citation": {
+      "label": "Wikipedia — Column",
+      "url": "https://en.wikipedia.org/wiki/Column"
+    },
+    "index": 3
+  },
+  "sem2_cons_2021_53_q1_s9": {
+    "text": "For a simply supported beam of span 15 m, the minimum effective depth to satisfy the vertical deflection limits should be",
+    "options": [
+      "60 cm",
+      "75 cm",
+      "90 cm",
+      "more than 1 m"
+    ],
+    "body": "For a simply supported beam of span \\(L = 15\\text{ m} > 10\\text{ m}\\), the basic \\(L/d\\) limit of 20 is multiplied by \\(10/L\\): \\(d_{\\min} = \\frac{15000}{20 \\times (10/15)} = 1125\\text{ mm} = 1.125\\text{ m}\\) (more than 1 m).",
+    "citation": {
+      "label": "Wikipedia — Deflection (engineering)",
+      "url": "https://en.wikipedia.org/wiki/Deflection_(engineering)"
+    },
+    "index": 3
+  },
+  "sem2_cons_2021_53_q1_s10": {
+    "text": "According to IS: 456, minimum slenderness ratio for a short column is",
+    "options": [
+      "less than 12",
+      "less than 18",
+      "between 18 and 24",
+      "more than 24"
+    ],
+    "body": "Per IS 456:2000 (Cl. 25.1.2), a compression member is classified as a short column when its effective-length-to-least-lateral-dimension (slenderness) ratio is less than 12.",
+    "citation": {
+      "label": "Wikipedia — Buckling",
+      "url": "https://en.wikipedia.org/wiki/Buckling"
+    },
+    "index": 0
+  },
+  "sem2_cons_2022_52_q1_s1": {
+    "text": "The characteristic strength of concrete is defined as that compressive strength below which not more than",
+    "options": [
+      "10% of result fail",
+      "20% of result fail",
+      "5% of result fail",
+      "None of the above"
+    ],
+    "body": "Per IS 456:2000, the characteristic compressive strength (\\(f_{ck}\\)) of concrete is defined as the strength below which not more than 5% of the test results are expected to fall.",
+    "citation": {
+      "label": "Wikipedia — Concrete",
+      "url": "https://en.wikipedia.org/wiki/Concrete"
+    },
+    "index": 2
+  },
+  "sem2_cons_2022_52_q1_s2": {
+    "text": "By controlling the span to depth ratio of beam, which of the following can be controlled",
+    "options": [
+      "shear stress in beam",
+      "flexural stress in beam",
+      "deflection of beam.",
+      "all of the above."
+    ],
+    "body": "Span-to-effective-depth ratio limits in IS 456 are specifically intended to control vertical deflection of beams and slabs.",
+    "citation": {
+      "label": "Wikipedia — Deflection (engineering)",
+      "url": "https://en.wikipedia.org/wiki/Deflection_(engineering)"
+    },
+    "index": 2
+  },
+  "sem2_cons_2022_52_q1_s3": {
+    "text": "The minimum area of tension steel for Fe415 in the slab as per IS 456:2000 is",
+    "options": [
+      "0.10% of gross area",
+      "0.12% of gross area",
+      "0.15% of gross area",
+      "0.20% of gross area"
+    ],
+    "body": "Per IS 456:2000 (Cl. 26.5.2.1), the minimum reinforcement in slabs using high-yield strength deformed bars (Fe415/Fe500) is 0.12% of the total cross-sectional area (0.15% for mild steel Fe250).",
+    "citation": {
+      "label": "Wikipedia — Reinforced concrete",
+      "url": "https://en.wikipedia.org/wiki/Reinforced_concrete"
+    },
+    "index": 1
+  },
+  "sem2_cons_2022_52_q1_s4": {
+    "text": "As per IS456:2000, the ultimate compressive strain in concrete in bending is assumed as",
+    "options": [
+      "0.002",
+      "0.0035",
+      "0.003",
+      "0.004"
+    ],
+    "body": "Per IS 456:2000 (Cl. 38.1), the maximum compressive strain in concrete at the outermost compression fibre in bending is taken as 0.0035.",
+    "citation": {
+      "label": "Wikipedia — Limit state design",
+      "url": "https://en.wikipedia.org/wiki/Limit_state_design"
+    },
+    "index": 1
+  },
+  "sem2_cons_2022_52_q1_s5": {
+    "text": "The material factor of safety for concrete and steel in the limit state method of design are respectively:",
+    "options": [
+      "1.0 and 1.5",
+      "1.5 and 1.5",
+      "1.5 and 1.15",
+      "1.15 and 1.15"
+    ],
+    "body": "In the limit state method of IS 456:2000, the partial safety factors for material strength are 1.5 for concrete and 1.15 for reinforcing steel.",
+    "citation": {
+      "label": "Wikipedia — Limit state design",
+      "url": "https://en.wikipedia.org/wiki/Limit_state_design"
+    },
+    "index": 2
+  },
+  "sem2_cons_2022_52_q1_s6": {
+    "text": "A reinforced concrete structure has to be constructed along a seacoast. The minimum grade of concrete to be used as per IS 456:2000 is",
+    "options": [
+      "M-15",
+      "M-20",
+      "M-25",
+      "M-30"
+    ],
+    "body": "Coastal exposure to seawater/sea spray is classified as severe exposure in IS 456:2000 (Table 5), which requires a minimum concrete grade of M-30 for reinforced concrete.",
+    "citation": {
+      "label": "Wikipedia — Concrete",
+      "url": "https://en.wikipedia.org/wiki/Concrete"
+    },
+    "index": 3
+  },
+  "sem2_cons_2022_52_q1_s7": {
+    "text": "In a singly reinforced beam the tensile steel reaches its maximum allowable stress earlier than concrete. Such section is known as",
+    "options": [
+      "Under Reinforced section.",
+      "Over Reinforced section",
+      "Balanced section",
+      "Economic section"
+    ],
+    "body": "When the tensile steel yields before the concrete reaches its ultimate compressive strain, the beam is called an under-reinforced section (preferred because it fails ductiley with warning).",
+    "citation": {
+      "label": "Wikipedia — Reinforced concrete",
+      "url": "https://en.wikipedia.org/wiki/Reinforced_concrete"
+    },
+    "index": 0
+  },
+  "sem2_cons_2022_52_q1_s8": {
+    "text": "The lateral ties in a reinforced concrete rectangular column under axial compression are used to",
+    "options": [
+      "avoid the buckling of longitudinal steel under compression.",
+      "provide adequate shear capacity",
+      "provide adequate confinement to concrete",
+      "Reduce the axial deformation of column"
+    ],
+    "body": "Lateral ties in an axially loaded rectangular RC column primarily hold the longitudinal bars in position and prevent their outward buckling under compression.",
+    "citation": {
+      "label": "Wikipedia — Column",
+      "url": "https://en.wikipedia.org/wiki/Column"
+    },
+    "index": 0
+  },
+  "sem2_cons_2022_52_q1_s9": {
+    "text": "To minimize the effect of differential settlement, the area of a footing should be designed for",
+    "options": [
+      "dead load only",
+      "dead load + live load",
+      "dead load + fraction of live load",
+      "fraction of dead load + live load"
+    ],
+    "body": "Footing areas are sized for dead load plus a fraction of live load to reduce differential settlement between adjacent foundations.",
+    "citation": {
+      "label": "Wikipedia — Foundation (engineering)",
+      "url": "https://en.wikipedia.org/wiki/Foundation_(engineering)"
+    },
+    "index": 2
+  },
+  "sem2_cons_2022_52_q1_s10": {
+    "text": "The modulus of rupture of concrete in terms of its characteristic cube compressive strength \\( f_{ck} \\) (in MPa) according to IS 456:2000 is",
+    "options": [
+      "\\( 7000\\sqrt{f_{ck}} \\)",
+      "\\( 0.7\\sqrt{f_{ck}} \\)",
+      "\\( 0.07\\sqrt{f_{ck}} \\)",
+      "\\( 7\\sqrt{f_{ck}} \\)"
+    ],
+    "body": "Per IS 456:2000 (Cl. 6.2.2), the flexural tensile strength (modulus of rupture) of concrete is \\(f_{cr} = 0.7\\sqrt{f_{ck}}\\) (in MPa).",
+    "citation": {
+      "label": "Wikipedia — Concrete",
+      "url": "https://en.wikipedia.org/wiki/Concrete"
+    },
+    "index": 1
+  },
+  "sem2_cons_2023_51_q1_s1": {
+    "text": "The maximum area of tension reinforcement in beams shall not exceed-",
+    "options": [
+      "2%",
+      "4%",
+      "0.15%",
+      "0.12%"
+    ],
+    "body": "Per IS 456:2000 (Cl. 26.5.1.1), the maximum area of tension reinforcement in a beam shall not exceed 4% of the gross cross-sectional area (\\(0.04\\,bD\\)).",
+    "citation": {
+      "label": "Wikipedia — Reinforced concrete",
+      "url": "https://en.wikipedia.org/wiki/Reinforced_concrete"
+    },
+    "index": 1
+  },
+  "sem2_cons_2023_51_q1_s2": {
+    "text": "Longitudinal bars diameter in column design should never be less than-",
+    "options": [
+      "6 mm",
+      "8 mm",
+      "12 mm",
+      "10 mm"
+    ],
+    "body": "Per IS 456:2000 (Cl. 26.5.3.1), the minimum diameter of longitudinal reinforcement bars in a column shall not be less than 12 mm.",
+    "citation": {
+      "label": "Wikipedia — Column",
+      "url": "https://en.wikipedia.org/wiki/Column"
+    },
+    "index": 2
+  },
+  "sem2_cons_2023_51_q1_s3": {
+    "text": "RCC columns is treated as long if its slenderness ratio is greater than-",
+    "options": [
+      "30",
+      "40",
+      "35",
+      "50"
+    ],
+    "body": "Ungraded: Per IS 456:2000 (Cl. 25.1.2), an RCC column is classified as long (slender) when its slenderness ratio (\\(l_{\\text{eff}}/b\\) or \\(l_{\\text{eff}}/D\\)) is greater than 12. That threshold is not listed among the options.",
+    "citation": {
+      "label": "Wikipedia — Buckling",
+      "url": "https://en.wikipedia.org/wiki/Buckling"
+    }
+  },
+  "sem2_cons_2023_51_q1_s4": {
+    "text": "An RCC beam not given shear reinforcement may lead to development of crack in its bottom inclined roughly to the horizontal at-",
+    "options": [
+      "\\( 25^{\\circ} \\)",
+      "\\( 30^{\\circ} \\)",
+      "\\( 45^{\\circ} \\)",
+      "\\( 55^{\\circ} \\)"
+    ],
+    "body": "Principal diagonal tension cracks due to shear in an RC beam without shear reinforcement typically propagate at an inclination of roughly \\(45^\\circ\\) to the horizontal.",
+    "citation": {
+      "label": "Wikipedia — Shear stress",
+      "url": "https://en.wikipedia.org/wiki/Shear_stress"
+    },
+    "index": 2
+  },
+  "sem2_cons_2023_51_q1_s5": {
+    "text": "The recommended imposed load on staircase in residential building as per IS 875 is:",
+    "options": [
+      "\\( 5 \\, kN/m^2 \\)",
+      "\\( 3 \\, kN/m^2 \\)",
+      "\\( 1.5 \\, kN/m^2 \\)",
+      "\\( 1.2 \\, kN/m^2 \\)"
+    ],
+    "body": "Per IS 875 (Part 2), the recommended imposed (live) load for staircases in residential buildings (not liable to overcrowding) is \\(3\\text{ kN/m}^2\\).",
+    "citation": {
+      "label": "Wikipedia — Reinforced concrete",
+      "url": "https://en.wikipedia.org/wiki/Reinforced_concrete"
+    },
+    "index": 1
+  },
+  "sem2_cons_2023_51_q1_s6": {
+    "text": "The modular ratio for M20 grade of concrete is:",
+    "options": [
+      "13.33",
+      "15.54",
+      "12.89",
+      "11.56"
+    ],
+    "body": "By IS 456:2000 (working stress method), the modular ratio is \\(m = \\frac{280}{3\\sigma_{cbc}}\\). For M20 concrete (\\(\\sigma_{cbc} = 7\\text{ N/mm}^2\\)), \\(m = \\frac{280}{21} = 13.33\\).",
+    "citation": {
+      "label": "Wikipedia — Young's modulus",
+      "url": "https://en.wikipedia.org/wiki/Young%27s_modulus"
+    },
+    "index": 0
+  },
+  "sem2_cons_2023_51_q1_s7": {
+    "text": "The minimum clear cover for RCC column shall be",
+    "options": [
+      "greater of 25 mm or diameter",
+      "greater of 40 mm or diameter",
+      "smaller of 40 mm or diameter",
+      "smaller of 25 mm or diameter"
+    ],
+    "body": "Per IS 456:2000, the minimum clear cover for longitudinal reinforcement in a column shall be 40 mm or the bar diameter, whichever is greater.",
+    "citation": {
+      "label": "Wikipedia — Column",
+      "url": "https://en.wikipedia.org/wiki/Column"
+    },
+    "index": 1
+  },
+  "sem2_de_2020_75_q1_s1": {
+    "text": "Dynamic RAM employs",
+    "options": [
+      "capacitor or MOSFET",
+      "FET or JFET",
+      "capacitor or BJT",
+      "BJT or MOS"
+    ],
+    "body": "A standard DRAM memory cell (1T1C) stores one bit of data as electric charge on a tiny capacitor accessed through a MOSFET pass transistor.",
+    "citation": {
+      "label": "Wikipedia — Dynamic random-access memory",
+      "url": "https://en.wikipedia.org/wiki/Dynamic_random-access_memory"
+    },
+    "index": 0
+  },
+  "sem2_de_2020_75_q1_s2": {
+    "text": "The resolution of a 10-bit AD converter for an input range of 10 V is approximately",
+    "options": [
+      "1 V",
+      "1 mV",
+      "10 mV",
+      "100 mV"
+    ],
+    "body": "The resolution (step size) of a 10-bit ADC over a 10 V full-scale range is \\(\\frac{10\\text{ V}}{2^{10}} = \\frac{10}{1024}\\text{ V} \\approx 9.77\\text{ mV} \\approx 10\\text{ mV}\\).",
+    "citation": {
+      "label": "Wikipedia — Analog-to-digital converter",
+      "url": "https://en.wikipedia.org/wiki/Analog-to-digital_converter"
+    },
+    "index": 2
+  },
+  "sem2_de_2020_75_q1_s3": {
+    "text": "The evolution of PLD begins with",
+    "options": [
+      "EROM",
+      "RAM",
+      "PROM",
+      "EEPROM"
+    ],
+    "body": "The historical evolution of programmable logic devices (PLDs) began with the Programmable Read-Only Memory (PROM), followed by PAL, PLA, CPLD, and FPGA.",
+    "citation": {
+      "label": "Wikipedia — Programmable logic device",
+      "url": "https://en.wikipedia.org/wiki/Programmable_logic_device"
+    },
+    "index": 2
+  },
+  "sem2_de_2020_75_q1_s4": {
+    "text": "The parameter through which 16 distinct values can be represented is known as",
+    "options": [
+      "bit",
+      "byte",
+      "word",
+      "nibble"
+    ],
+    "body": "Four bits represent \\(2^4 = 16\\) distinct values and are collectively called a nibble (half a byte).",
+    "citation": {
+      "label": "Wikipedia — Nibble",
+      "url": "https://en.wikipedia.org/wiki/Nibble"
+    },
+    "index": 3
+  },
+  "sem2_de_2020_75_q1_s5": {
+    "text": "The number of full and half adders required to add 16-bit number is",
+    "options": [
+      "8 HA, 8 FA",
+      "1 HA, 15 FA",
+      "16 HA, 0 FA",
+      "4 HA, 12 FA"
+    ],
+    "body": "Adding two 16-bit numbers requires 1 half adder for the least significant bit (no carry-in) and 15 full adders for the remaining 15 bit positions.",
+    "citation": {
+      "label": "Wikipedia — Adder (electronics)",
+      "url": "https://en.wikipedia.org/wiki/Adder_(electronics)"
+    },
+    "index": 1
+  },
+  "sem2_de_2020_75_q1_s6": {
+    "text": "If we record any music in any recorder, such type of process is called",
+    "options": [
+      "multiplexing",
+      "encoding",
+      "decoding",
+      "demultiplexing"
+    ],
+    "body": "Converting an analog audio signal into a stored digital/coded representation for recording is called encoding.",
+    "citation": {
+      "label": "Wikipedia — Encoder",
+      "url": "https://en.wikipedia.org/wiki/Encoder"
+    },
+    "index": 1
+  },
+  "sem2_de_2020_75_q1_s7": {
+    "text": "The no. of D flip-flop required to form a 5-bit ring counter is",
+    "options": [
+      "3",
+      "4",
+      "5",
+      "None of the above"
+    ],
+    "body": "An \\(n\\)-bit ring counter uses \\(n\\) flip-flops connected in a circular shift register, so a 5-bit ring counter requires 5 D flip-flops.",
+    "citation": {
+      "label": "Wikipedia — Ring counter",
+      "url": "https://en.wikipedia.org/wiki/Ring_counter"
+    },
+    "index": 2
+  },
+  "sem2_de_2020_75_q1_s8": {
+    "text": "An overflow is a/an",
+    "options": [
+      "hardware problem",
+      "software problem",
+      "user-input problem",
+      "input-output problem"
+    ],
+    "body": "Arithmetic overflow occurs when a computation produces a value outside the representable range of the chosen numeric type; it is treated as a software/programming error to prevent or handle properly.",
+    "citation": {
+      "label": "Wikipedia — Integer overflow",
+      "url": "https://en.wikipedia.org/wiki/Integer_overflow"
+    },
+    "index": 1
+  },
+  "sem2_de_2020_75_q1_s9": {
+    "text": "The systematic reduction of logic circuits is accomplished by",
+    "options": [
+      "symbolic reduction",
+      "TTL logic",
+      "Boolean algebra",
+      "truth table"
+    ],
+    "body": "Boolean algebra provides the algebraic laws and theorems used for the systematic simplification (minimization) of combinational logic circuits.",
+    "citation": {
+      "label": "Wikipedia — Boolean algebra",
+      "url": "https://en.wikipedia.org/wiki/Boolean_algebra"
+    },
+    "index": 2
+  },
+  "sem2_de_2020_75_q1_s10": {
+    "text": "A latch is an example of a/an",
+    "options": [
+      "monostable multivibrator",
+      "astable multivibrator",
+      "bistable multivibrator",
+      "555 timer"
+    ],
+    "body": "A latch has two stable output states (0 and 1) and retains its state indefinitely while powered, making it a bistable multivibrator.",
+    "citation": {
+      "label": "Wikipedia — Flip-flop (electronics)",
+      "url": "https://en.wikipedia.org/wiki/Flip-flop_(electronics)"
+    },
+    "index": 2
+  },
+  "sem2_de_2025_100403_q1_s1": {
+    "text": "A DAC with reference voltage 5 V and 8 bits has an LSB =……",
+    "options": [
+      "19.5 mV",
+      "39 mV",
+      "5 mV",
+      "78 mV"
+    ],
+    "body": "For an 8-bit DAC with \\(V_{\\text{ref}} = 5\\text{ V}\\), the LSB voltage step is \\(\\frac{5}{2^8} = \\frac{5}{256} \\approx 0.01953\\text{ V} \\approx 19.5\\text{ mV}\\).",
+    "citation": {
+      "label": "Wikipedia — Digital-to-analog converter",
+      "url": "https://en.wikipedia.org/wiki/Digital-to-analog_converter"
+    },
+    "index": 0
+  },
+  "sem2_de_2025_100403_q1_s2": {
+    "text": "A designer needs flexible logic. Best device",
+    "options": [
+      "PAL",
+      "PLA",
+      "ROM",
+      "FPGA"
+    ],
+    "body": "An FPGA (Field-Programmable Gate Array) offers the highest logic density and reconfigurability among the listed devices, making it the best choice for flexible digital designs.",
+    "citation": {
+      "label": "Wikipedia — Field-programmable gate array",
+      "url": "https://en.wikipedia.org/wiki/Field-programmable_gate_array"
+    },
+    "index": 3
+  },
+  "sem2_de_2025_100403_q1_s3": {
+    "text": "A 1-bit memory can be implemented using",
+    "options": [
+      "2 XOR gates",
+      "2 NOR gates cross-coupled",
+      "1 inverter",
+      "3 OR gates"
+    ],
+    "body": "A basic 1-bit memory element (SR latch) can be implemented using two cross-coupled NOR gates (or two cross-coupled NAND gates).",
+    "citation": {
+      "label": "Wikipedia — Flip-flop (electronics)",
+      "url": "https://en.wikipedia.org/wiki/Flip-flop_(electronics)"
+    },
+    "index": 1
+  },
+  "sem2_de_2025_100403_q1_s4": {
+    "text": "RAM is",
+    "options": [
+      "Permanent",
+      "Volatile",
+      "Magnetic",
+      "Optical"
+    ],
+    "body": "Standard RAM (SRAM/DRAM) is volatile memory: it loses its stored contents when electrical power is removed.",
+    "citation": {
+      "label": "Wikipedia — Random-access memory",
+      "url": "https://en.wikipedia.org/wiki/Random-access_memory"
+    },
+    "index": 1
+  },
+  "sem2_de_2025_100403_q1_s5": {
+    "text": "Which logic family has the lowest power consumption?",
+    "options": [
+      "TTL",
+      "ECL",
+      "CMOS",
+      "RTL"
+    ],
+    "body": "CMOS (Complementary Metal–Oxide–Semiconductor) logic has the lowest static power consumption among TTL, ECL, CMOS, and RTL because no direct DC path exists between supply and ground in steady state.",
+    "citation": {
+      "label": "Wikipedia — CMOS",
+      "url": "https://en.wikipedia.org/wiki/CMOS"
+    },
+    "index": 2
+  },
+  "sem2_de_2025_100403_q1_s6": {
+    "text": "BCD has how many valid binary combinations?",
+    "options": [
+      "8",
+      "9",
+      "10",
+      "12"
+    ],
+    "body": "Binary-Coded Decimal (BCD) encodes the decimal digits 0 through 9 using 4 bits, giving 10 valid binary combinations (0000 to 1001).",
+    "citation": {
+      "label": "Wikipedia — Binary-coded decimal",
+      "url": "https://en.wikipedia.org/wiki/Binary-coded_decimal"
+    },
+    "index": 2
+  },
+  "sem2_de_2025_100403_q1_s7": {
+    "text": "A Johnson counter with 5 FFs generates",
+    "options": [
+      "5 states",
+      "10 states",
+      "8 states",
+      "16 states"
+    ],
+    "body": "A twisted-ring (Johnson) counter with \\(n\\) flip-flops produces \\(2n\\) unique states. For \\(n = 5\\), it generates \\(2 \\times 5 = 10\\) states.",
+    "citation": {
+      "label": "Wikipedia — Ring counter",
+      "url": "https://en.wikipedia.org/wiki/Ring_counter"
+    },
+    "index": 1
+  },
+  "sem2_de_2025_100403_q1_s8": {
+    "text": "The Boolean function F = Σm(0,2,4,6) corresponds to which simplified form?",
+    "options": [
+      "A′B′",
+      "B′",
+      "A′",
+      "A′C′"
+    ],
+    "body": "Ungraded: The question does not specify variable order. For the standard 3-variable order \\(F(A,B,C) = \\sum m(0,2,4,6)\\), the minterms are 000, 010, 100, and 110, which simplify to \\(C'\\) — not listed among the options.",
+    "citation": {
+      "label": "Wikipedia — Karnaugh map",
+      "url": "https://en.wikipedia.org/wiki/Karnaugh_map"
+    }
+  },
+  "sem2_de_2025_100403_q1_s9": {
+    "text": "Expanding memory size requires",
+    "options": [
+      "Adding ALUs",
+      "Decoder only",
+      "Chip select logic",
+      "Encoder only"
+    ],
+    "body": "Expanding memory capacity by combining multiple memory ICs requires chip-select (CS) decoding logic so that only the addressed chip drives the shared data bus.",
+    "citation": {
+      "label": "Wikipedia — Chip select",
+      "url": "https://en.wikipedia.org/wiki/Chip_select"
+    },
+    "index": 2
+  },
+  "sem2_de_2025_100403_q1_s10": {
+    "text": "Tri-state logic provides",
+    "options": [
+      "High, Low, Open states",
+      "High, Low, Negative",
+      "Positive, Negative, Zero",
+      "High only"
+    ],
+    "body": "Tri-state logic outputs can take three states: logic High (1), logic Low (0), and High-Impedance (Open / disconnected).",
+    "citation": {
+      "label": "Wikipedia — Three-state logic",
+      "url": "https://en.wikipedia.org/wiki/Three-state_logic"
+    },
+    "index": 0
+  },
+  "sem2_de_2026_103401_q1_s1": {
+    "text": "Simplify F(A, B, C, D) = Σm(0,2,8,10)",
+    "options": [
+      "B'D'",
+      "A'C'",
+      "BD",
+      "B'D"
+    ],
+    "body": "The minterms 0 (0000), 2 (0010), 8 (1000), and 10 (1010) all share \\(B = 0\\) and \\(D = 0\\) while \\(A\\) and \\(C\\) vary over all 4 combinations. Thus \\(F(A,B,C,D) = B'D'\\).",
+    "citation": {
+      "label": "Wikipedia — Karnaugh map",
+      "url": "https://en.wikipedia.org/wiki/Karnaugh_map"
+    },
+    "index": 0
+  },
+  "sem2_de_2026_103401_q1_s2": {
+    "text": "How many 4:1 multiplexers are needed to build a 16:1 multiplexer?",
+    "options": [
+      "3",
+      "5",
+      "4",
+      "8"
+    ],
+    "body": "A first stage of four 4:1 multiplexers handles the 16 data inputs (producing 4 outputs), and a second stage of one 4:1 multiplexer selects among those 4 outputs: \\(4 + 1 = 5\\) multiplexers total.",
+    "citation": {
+      "label": "Wikipedia — Multiplexer",
+      "url": "https://en.wikipedia.org/wiki/Multiplexer"
+    },
+    "index": 1
+  },
+  "sem2_de_2026_103401_q1_s3": {
+    "text": "The minimum number of flip-flops required for a mod-12 counter is",
+    "options": [
+      "3",
+      "5",
+      "4",
+      "12"
+    ],
+    "body": "A mod-\\(N\\) binary counter requires at least \\(\\lceil \\log_2 N \\rceil\\) flip-flops. Since \\(2^3 = 8 < 12 \\le 16 = 2^4\\), a mod-12 counter requires at least 4 flip-flops.",
+    "citation": {
+      "label": "Wikipedia — Counter (digital)",
+      "url": "https://en.wikipedia.org/wiki/Counter_(digital)"
+    },
+    "index": 2
+  },
+  "sem2_de_2026_103401_q1_s4": {
+    "text": "Which pair of gates is called universal gates?",
+    "options": [
+      "AND, OR",
+      "NAND, NOR",
+      "NOT, AND",
+      "XOR, XNOR"
+    ],
+    "body": "NAND and NOR gates are called universal gates because any Boolean function (and any other logic gate) can be implemented using only NAND gates or only NOR gates.",
+    "citation": {
+      "label": "Wikipedia — NAND gate",
+      "url": "https://en.wikipedia.org/wiki/NAND_gate"
+    },
+    "index": 1
+  },
+  "sem2_de_2026_103401_q1_s5": {
+    "text": "A T flip-flop can be obtained from a JK flip-flop by connecting",
+    "options": [
+      "J = K = T",
+      "J = T, K = T'",
+      "J = 0, K = T",
+      "J = T, K = 0"
+    ],
+    "body": "Connecting both inputs of a JK flip-flop together (\\(J = K = T\\)) produces a T (toggle) flip-flop: it holds when \\(T = 0\\) and toggles when \\(T = 1\\).",
+    "citation": {
+      "label": "Wikipedia — Flip-flop (electronics)",
+      "url": "https://en.wikipedia.org/wiki/Flip-flop_(electronics)"
+    },
+    "index": 0
+  },
+  "sem2_de_2026_103401_q1_s6": {
+    "text": "The main property of Gray code is that",
+    "options": [
+      "it is a weighted code",
+      "successive numbers differ in only one bit",
+      "it is self-complementing",
+      "it uses 4 bits only for decimal digits"
+    ],
+    "body": "Gray code is a reflected, non-weighted binary code in which any two consecutive values differ in exactly one bit position, preventing spurious intermediate transitions.",
+    "citation": {
+      "label": "Wikipedia — Gray code",
+      "url": "https://en.wikipedia.org/wiki/Gray_code"
+    },
+    "index": 1
+  },
+  "sem2_de_2026_103401_q1_s7": {
+    "text": "The fastest type of ADC is",
+    "options": [
+      "dual slope",
+      "counting",
+      "successive approximation",
+      "parallel (flash)"
+    ],
+    "body": "The parallel (flash) ADC uses a bank of \\(2^n - 1\\) comparators operating simultaneously, making it the fastest ADC architecture (completing conversion in a single clock cycle).",
+    "citation": {
+      "label": "Wikipedia — Flash ADC",
+      "url": "https://en.wikipedia.org/wiki/Flash_ADC"
+    },
+    "index": 3
+  },
+  "sem2_de_2026_103401_q1_s8": {
+    "text": "An 8-bit successive approximation ADC uses a 1 MHz clock. The conversion time is:",
+    "options": [
+      "1 μs",
+      "255 μs",
+      "8 μs",
+      "256 μs"
+    ],
+    "body": "An \\(n\\)-bit successive-approximation (SAR) ADC requires \\(n\\) clock cycles per conversion. With \\(n = 8\\) and a 1 MHz clock (period \\(1\\,\\mu\\text{s}\\)), the conversion time is \\(8 \\times 1\\,\\mu\\text{s} = 8\\,\\mu\\text{s}\\).",
+    "citation": {
+      "label": "Wikipedia — Successive-approximation ADC",
+      "url": "https://en.wikipedia.org/wiki/Successive-approximation_ADC"
+    },
+    "index": 2
+  },
+  "sem2_de_2026_103401_q1_s9": {
+    "text": "CMOS has very low static power dissipation because",
+    "options": [
+      "it operates at a low voltage only",
+      "it uses no transistors",
+      "in steady state, only one of the complementary transistors conducts",
+      "it has high fan-out"
+    ],
+    "body": "In steady state, a CMOS logic gate has either its pull-up PMOS network or its pull-down NMOS network conducting, never both simultaneously, so static leakage current and power dissipation are extremely low.",
+    "citation": {
+      "label": "Wikipedia — CMOS",
+      "url": "https://en.wikipedia.org/wiki/CMOS"
+    },
+    "index": 2
+  },
+  "sem2_de_2026_103401_q1_s10": {
+    "text": "EPROM is erased using",
+    "options": [
+      "electrical pulses",
+      "ultraviolet light",
+      "magnetic field",
+      "heat"
+    ],
+    "body": "An EPROM (Erasable Programmable Read-Only Memory) is erased by exposing its quartz window to strong ultraviolet (UV) light.",
+    "citation": {
+      "label": "Wikipedia — EPROM",
+      "url": "https://en.wikipedia.org/wiki/EPROM"
+    },
+    "index": 1
+  },
+  "sem2_analog_2023_13_q1_s1": {
+    "text": "Which of these are incorrect about Darlington amplifier?",
+    "options": [
+      "It has a high input resistance",
+      "The output resistance is low",
+      "It has a unity voltage gain",
+      "It is a current buffer"
+    ],
+    "body": "A Darlington emitter-follower amplifier has very high input resistance, low output resistance, high current gain, and approximately unity voltage gain. It acts as a voltage buffer, not a current buffer.",
+    "citation": {
+      "label": "Wikipedia — Darlington transistor",
+      "url": "https://en.wikipedia.org/wiki/Darlington_transistor"
+    },
+    "index": 3
+  },
+  "sem2_analog_2023_13_q1_s2": {
+    "text": "What is a cascade amplifier?",
+    "options": [
+      "A cascade of two CE amplifiers",
+      "A cascade of two CB amplifiers",
+      "A cascade of CE and CB amplifiers",
+      "A cascade of CB and CC amplifiers"
+    ],
+    "body": "A cascade amplifier connects amplifier stages sequentially (typically two common-emitter stages in series) to increase overall voltage gain. (A CE–CB pair is specifically called a cascode amplifier.)",
+    "citation": {
+      "label": "Wikipedia — Multistage amplifier",
+      "url": "https://en.wikipedia.org/wiki/Multistage_amplifier"
+    },
+    "index": 0
+  },
+  "sem2_analog_2023_13_q1_s3": {
+    "text": "What is the output of a class B amplifier for sinusoidal input?",
+    "options": [
+      "Sinusoidal amplifier",
+      "Half-sinusoidal",
+      "Sinusoidal with higher frequency",
+      "Square wave"
+    ],
+    "body": "A single Class B transistor conducts only during one half-cycle (\\(180^\\circ\\)) of a sinusoidal input, producing a half-sinusoidal output current waveform.",
+    "citation": {
+      "label": "Wikipedia — Power amplifier classes",
+      "url": "https://en.wikipedia.org/wiki/Power_amplifier_classes"
+    },
+    "index": 1
+  },
+  "sem2_analog_2023_13_q1_s4": {
+    "text": "In a class B amplifier, it is found that DC power is 25W, find the ac power.",
+    "options": [
+      "10 W",
+      "62.5 W",
+      "25 W",
+      "50 W"
+    ],
+    "body": "Ungraded: The maximum theoretical efficiency of a Class B amplifier is \\(\\pi/4 \\approx 78.5\\%\\). For \\(P_{\\text{DC}} = 25\\text{ W}\\), the maximum possible AC output power is \\(0.785 \\times 25 \\approx 19.63\\text{ W}\\), which is not listed among the options.",
+    "citation": {
+      "label": "Wikipedia — Power amplifier classes",
+      "url": "https://en.wikipedia.org/wiki/Power_amplifier_classes"
+    }
+  },
+  "sem2_analog_2023_13_q1_s5": {
+    "text": "In an oscillator if phase of feedback is same as that of oscillation waveform then feedback is called",
+    "options": [
+      "Positive feedback",
+      "Negative feedback",
+      "Cannot be predicted",
+      "Either positive or negative depending upon frequency"
+    ],
+    "body": "When the feedback signal returns in phase (\\(0^\\circ\\) or \\(360^\\circ\\) loop phase shift) with the input oscillation, it reinforces the input and is called positive (regenerative) feedback.",
+    "citation": {
+      "label": "Wikipedia — Electronic oscillator",
+      "url": "https://en.wikipedia.org/wiki/Electronic_oscillator"
+    },
+    "index": 0
+  },
+  "sem2_analog_2023_13_q1_s6": {
+    "text": "For a MOSFET, the pinch-off voltage is -3V. Gate to source voltage is 20V. W/L ratio is 5. Process transconductance parameter is 40\\( \\mu A/V^2 \\). Find drain to source current in saturation.",
+    "options": [
+      "0.10 mA",
+      "0.05mA",
+      "- 0.05mA",
+      "-50A"
+    ],
+    "body": "Ungraded: Using \\(I_D = \\frac{1}{2}k_n'(W/L)(V_{GS}-V_P)^2 = 0.5 \\times 40\\,\\mu\\text{A/V}^2 \\times 5 \\times (20-(-3))^2 = 52.9\\text{ mA}\\), which does not match any of the printed options.",
+    "citation": {
+      "label": "Wikipedia — MOSFET",
+      "url": "https://en.wikipedia.org/wiki/MOSFET"
+    }
+  },
+  "sem2_analog_2023_13_q1_s7": {
+    "text": "For a MOSFET, the pinch-off voltage is -3V. Gate to source voltage is 20V. W/L ratio is 5. Process transconductance parameter is 40\\( \\mu A/V^2 \\). Find drain to source current in saturation.",
+    "options": [
+      "1100 \\( \\Omega \\)",
+      "11000 \\( \\Omega \\)",
+      "900 \\( \\Omega \\)",
+      "110 \\( \\Omega \\)"
+    ],
+    "body": "Ungraded: The question text duplicates the previous MOSFET drain-current question, while the options are resistance values in ohms (\\(\\Omega\\)). This is a corrupted question-paper extraction.",
+    "citation": {
+      "label": "Wikipedia — MOSFET",
+      "url": "https://en.wikipedia.org/wiki/MOSFET"
+    }
+  },
+  "sem2_analog_2023_13_q1_s8": {
+    "text": "The hybrid \\( \\pi \\) model is used for",
+    "options": [
+      "Analysis of BJT for low frequency",
+      "Analysis of BJT at high frequency",
+      "Analysis of BJT for feedback",
+      "Analysis of BJT for large signal"
+    ],
+    "body": "The hybrid-\\(\\pi\\) equivalent circuit includes junction capacitances (\\(C_\\pi, C_\\mu\\)) and is the standard small-signal model used for analyzing BJTs at high frequencies.",
+    "citation": {
+      "label": "Wikipedia — Hybrid-pi model",
+      "url": "https://en.wikipedia.org/wiki/Hybrid-pi_model"
+    },
+    "index": 1
+  },
+  "sem2_analog_2023_13_q1_s9": {
+    "text": "Which oscillator is characterized by a split capacitor in its tank circuit?",
+    "options": [
+      "RC phase shift oscillator",
+      "Colpitts oscillator",
+      "Wien bridge oscillator",
+      "none"
+    ],
+    "body": "A Colpitts oscillator uses a capacitive voltage divider (split capacitor, \\(C_1\\) and \\(C_2\\)) in parallel with an inductor in its LC tank circuit to provide feedback.",
+    "citation": {
+      "label": "Wikipedia — Colpitts oscillator",
+      "url": "https://en.wikipedia.org/wiki/Colpitts_oscillator"
+    },
+    "index": 1
+  },
+  "sem2_analog_2023_13_q1_s10": {
+    "text": "The gate voltage in a JFET at which drain current becomes zero is called",
+    "options": [
+      "pinch-off voltage.",
+      "saturation voltage",
+      "active voltage.",
+      "cut-off voltage."
+    ],
+    "body": "In a JFET, the gate-to-source voltage at which the channel is completely pinched off and the drain current drops to zero is called the pinch-off voltage (\\(V_P\\) or \\(V_{GS(\\text{off})}\\)).",
+    "citation": {
+      "label": "Wikipedia — JFET",
+      "url": "https://en.wikipedia.org/wiki/JFET"
+    },
+    "index": 0
+  },
+  "sem2_analog_2024_100302_q1_s1": {
+    "text": "A Zener diode rated 5.1V is used with a 220Ω resistor. If input is 12V, what is the Zener current?",
+    "options": [
+      "31.4 mA",
+      "50 mA",
+      "20 mA",
+      "10 mA"
+    ],
+    "body": "With no load connected, the current through the series resistor equals the Zener current: \\(I_Z = \\frac{V_{\\text{in}} - V_Z}{R} = \\frac{12 - 5.1}{220} = \\frac{6.9}{220} \\approx 31.4\\text{ mA}\\).",
+    "citation": {
+      "label": "Wikipedia — Zener diode",
+      "url": "https://en.wikipedia.org/wiki/Zener_diode"
+    },
+    "index": 0
+  },
+  "sem2_analog_2024_100302_q1_s2": {
+    "text": "At room temperature, a transistor has a collector current of 5 mA and V_(BE) = 0.7V. Find g_(m)",
+    "options": [
+      "7.14 S",
+      "194 mS",
+      "5 S",
+      "3.5 S"
+    ],
+    "body": "At room temperature (\\(V_T \\approx 25.8\\text{ mV}\\)), the BJT transconductance is \\(g_m = \\frac{I_C}{V_T} = \\frac{5\\text{ mA}}{25.8\\text{ mV}} \\approx 194\\text{ mS}\\).",
+    "citation": {
+      "label": "Wikipedia — Transconductance",
+      "url": "https://en.wikipedia.org/wiki/Transconductance"
+    },
+    "index": 1
+  },
+  "sem2_analog_2024_100302_q1_s3": {
+    "text": "Which region does a MOSFET operate in for amplification?",
+    "options": [
+      "Cutoff",
+      "Triode",
+      "Saturation",
+      "Ohmic"
+    ],
+    "body": "For linear small-signal amplification, a MOSFET is biased in its saturation (active) region, where drain current is controlled by \\(V_{GS}\\) and is largely independent of \\(V_{DS}\\).",
+    "citation": {
+      "label": "Wikipedia — MOSFET",
+      "url": "https://en.wikipedia.org/wiki/MOSFET"
+    },
+    "index": 2
+  },
+  "sem2_analog_2024_100302_q1_s4": {
+    "text": "The trans-conductance (gm) of a MOSFET is a measure of:",
+    "options": [
+      "Voltage gain",
+      "Input impedance",
+      "Output conductance",
+      "Change in drain current per unit change in gate voltage"
+    ],
+    "body": "MOSFET transconductance is defined as \\(g_m = \\frac{\\partial I_D}{\\partial V_{GS}}\\), the change in drain current per unit change in gate-to-source voltage.",
+    "citation": {
+      "label": "Wikipedia — Transconductance",
+      "url": "https://en.wikipedia.org/wiki/Transconductance"
+    },
+    "index": 3
+  },
+  "sem2_analog_2024_100302_q1_s5": {
+    "text": "Which parameter limits the maximum frequency response of an op-amp?",
+    "options": [
+      "Slew rate",
+      "Offset voltage",
+      "Input bias current",
+      "Common-mode gain"
+    ],
+    "body": "Slew rate (the maximum rate of change of output voltage, \\(dV_{\\text{out}}/dt\\)) limits the large-signal maximum frequency response (full-power bandwidth) of an operational amplifier.",
+    "citation": {
+      "label": "Wikipedia — Slew rate",
+      "url": "https://en.wikipedia.org/wiki/Slew_rate"
+    },
+    "index": 0
+  },
+  "sem2_analog_2024_100302_q1_s6": {
+    "text": "An inverting amplifier has Rf = 100 kΩ and Rin = 10 kΩ. What is the voltage gain?",
+    "options": [
+      "−100",
+      "−10",
+      "10",
+      "1"
+    ],
+    "body": "The closed-loop voltage gain of an ideal inverting op-amp amplifier is \\(A_v = -\\frac{R_f}{R_{\\text{in}}} = -\\frac{100\\text{ k}\\Omega}{10\\text{ k}\\Omega} = -10\\).",
+    "citation": {
+      "label": "Wikipedia — Operational amplifier",
+      "url": "https://en.wikipedia.org/wiki/Operational_amplifier"
+    },
+    "index": 1
+  },
+  "sem2_analog_2024_100302_q1_s7": {
+    "text": "Which op-amp circuit converts a sinusoidal input to a square wave output?",
+    "options": [
+      "Peak detector",
+      "Comparator",
+      "Schmitt trigger",
+      "Integrator"
+    ],
+    "body": "A Schmitt trigger uses positive feedback (hysteresis) to cleanly convert a slowly varying or noisy sinusoidal input into a sharp square wave output.",
+    "citation": {
+      "label": "Wikipedia — Schmitt trigger",
+      "url": "https://en.wikipedia.org/wiki/Schmitt_trigger"
+    },
+    "index": 2
+  },
+  "sem2_analog_2024_100302_q1_s8": {
+    "text": "A MOSFET has I_(D) = 2 mA and V_(GS) = 2.5. If Vth = 1 V and k_(n) = 1 mA/V^(2), what is the value of I_(D).",
+    "options": [
+      "1 mA",
+      "2 mA",
+      "3.5 mA",
+      "4 mA"
+    ],
+    "body": "Ungraded: The question statement is self-contradictory and defective. It gives \\(I_D = 2\\text{ mA}\\) and then asks for \\(I_D\\), while the saturation formula \\(I_D = \\frac{1}{2} k_n (V_{GS} - V_{th})^2 = 0.5 \\times 1 \\times (2.5 - 1)^2 = 1.125\\text{ mA}\\) is not listed.",
+    "citation": {
+      "label": "Wikipedia — MOSFET",
+      "url": "https://en.wikipedia.org/wiki/MOSFET"
+    }
+  },
+  "sem2_analog_2024_100302_q1_s9": {
+    "text": "Which component is used to maintain a constant voltage across the load?",
+    "options": [
+      "P-N junction diode",
+      "Zener diode",
+      "Schottky diode",
+      "Tunnel diode"
+    ],
+    "body": "A Zener diode operated in its reverse breakdown region maintains a nearly constant voltage across a parallel load despite variations in supply voltage or load current.",
+    "citation": {
+      "label": "Wikipedia — Zener diode",
+      "url": "https://en.wikipedia.org/wiki/Zener_diode"
+    },
+    "index": 1
+  },
+  "sem2_analog_2024_100302_q1_s10": {
+    "text": "Which configuration of BJT offers the highest current gain?",
+    "options": [
+      "Common Base",
+      "Common Collector",
+      "Common Emitter",
+      "Emitter Follower"
+    ],
+    "body": "Ungraded: Both \"Common Collector\" and \"Emitter Follower\" are two names for the exact same BJT configuration, which provides the highest current gain (\\(\\beta + 1\\)).",
+    "citation": {
+      "label": "Wikipedia — Common collector",
+      "url": "https://en.wikipedia.org/wiki/Common_collector"
+    }
+  },
+  "sem2_analog_2024_11_q1_s1": {
+    "text": "JFET can be operated with",
+    "options": [
+      "negative gate only",
+      "gate voltage only",
+      "positive as well as negative gate voltage",
+      "none of the above"
+    ],
+    "body": "For the standard n-channel JFET, the gate–channel p–n junction must remain reverse biased, so it is operated with a negative gate-to-source voltage. (A p-channel JFET uses a positive gate voltage.)",
+    "citation": {
+      "label": "Wikipedia — JFET",
+      "url": "https://en.wikipedia.org/wiki/JFET"
+    },
+    "index": 0
+  },
+  "sem2_analog_2024_11_q1_s2": {
+    "text": "Which power amplifier has the highest collector efficiency",
+    "options": [
+      "C",
+      "A",
+      "B",
+      "AB"
+    ],
+    "body": "A Class C power amplifier conducts for less than \\(180^\\circ\\) of the input cycle and achieves the highest theoretical collector efficiency (approaching 100% in tuned narrowband circuits).",
+    "citation": {
+      "label": "Wikipedia — Power amplifier classes",
+      "url": "https://en.wikipedia.org/wiki/Power_amplifier_classes"
+    },
+    "index": 0
+  },
+  "sem2_analog_2024_11_q1_s3": {
+    "text": "Which amplifier is used for 180-degree phase shift",
+    "options": [
+      "differential amplifier",
+      "non inverting amplifier",
+      "inverting amplifier",
+      "None of the above"
+    ],
+    "body": "An inverting amplifier produces an output signal that is inverted (\\(180^\\circ\\) out of phase) relative to its input.",
+    "citation": {
+      "label": "Wikipedia — Operational amplifier",
+      "url": "https://en.wikipedia.org/wiki/Operational_amplifier"
+    },
+    "index": 2
+  },
+  "sem2_analog_2024_11_q1_s4": {
+    "text": "A MOSFET has three terminals, namely",
+    "options": [
+      "cathode, anode, grid",
+      "source, gate, drain",
+      "emitter, base, collector",
+      "none of the above"
+    ],
+    "body": "A MOSFET is a field-effect transistor with three principal terminals: source, gate, and drain.",
+    "citation": {
+      "label": "Wikipedia — MOSFET",
+      "url": "https://en.wikipedia.org/wiki/MOSFET"
+    },
+    "index": 1
+  },
+  "sem2_analog_2024_11_q1_s5": {
+    "text": "The maximum efficiency of resistance loaded class B power amplifier is",
+    "options": [
+      "5%",
+      "50%",
+      "30%",
+      "None of the above"
+    ],
+    "body": "The maximum theoretical efficiency of a Class B push-pull power amplifier is \\(\\pi/4 \\approx 78.5\\%\\), which is not listed among 5%, 50%, or 30%.",
+    "citation": {
+      "label": "Wikipedia — Power amplifier classes",
+      "url": "https://en.wikipedia.org/wiki/Power_amplifier_classes"
+    },
+    "index": 3
+  },
+  "sem2_analog_2024_11_q1_s6": {
+    "text": "A JFET is also called _______ transistor",
+    "options": [
+      "unipolar",
+      "bipolar",
+      "injunction",
+      "none of the above"
+    ],
+    "body": "A JFET is called a unipolar transistor because current conduction depends on only one type of majority charge carrier (electrons in n-channel, holes in p-channel).",
+    "citation": {
+      "label": "Wikipedia — JFET",
+      "url": "https://en.wikipedia.org/wiki/JFET"
+    },
+    "index": 0
+  },
+  "sem2_analog_2024_11_q1_s7": {
+    "text": "In a phase shift oscillator, the frequency determining elements are",
+    "options": [
+      "L and C",
+      "R, L and C",
+      "R and C",
+      "None of the above"
+    ],
+    "body": "An RC phase-shift oscillator uses resistors (R) and capacitors (C) in its feedback network to determine the frequency of oscillation (\\(f = \\frac{1}{2\\pi R C \\sqrt{6}}\\)).",
+    "citation": {
+      "label": "Wikipedia — Phase-shift oscillator",
+      "url": "https://en.wikipedia.org/wiki/Phase-shift_oscillator"
+    },
+    "index": 2
+  },
+  "sem2_analog_2024_11_q1_s8": {
+    "text": "The leakage current across a pn junction is due to",
+    "options": [
+      "Minority carriers",
+      "Majority carriers",
+      "Junction capacitance",
+      "None of the above"
+    ],
+    "body": "The small reverse leakage (saturation) current across a reverse-biased p–n junction is due to thermally generated minority charge carriers swept across the depletion region.",
+    "citation": {
+      "label": "Wikipedia — p–n junction",
+      "url": "https://en.wikipedia.org/wiki/P%E2%80%93n_junction"
+    },
+    "index": 0
+  },
+  "sem2_analog_2024_11_q1_s9": {
+    "text": "An oscillator converts",
+    "options": [
+      "a.c. power into d.c. power",
+      "a.c. power into a.c. power",
+      "mechanical power into a.c. power",
+      "none of the above"
+    ],
+    "body": "An electronic oscillator converts DC power from the power supply into AC output power at the desired frequency. That option is not listed among the first three choices.",
+    "citation": {
+      "label": "Wikipedia — Electronic oscillator",
+      "url": "https://en.wikipedia.org/wiki/Electronic_oscillator"
+    },
+    "index": 3
+  },
+  "sem2_analog_2024_11_q1_s10": {
+    "text": "In a transistor",
+    "options": [
+      "\\( I_E = I_C - I_B \\)",
+      "\\( I_B = I_C + I_E \\)",
+      "\\( I_C = I_E + I_B \\)",
+      "\\( I_E = I_C + I_B \\)"
+    ],
+    "body": "By Kirchhoff's Current Law applied to a BJT, the emitter current equals the sum of the collector current and the base current: \\(I_E = I_C + I_B\\).",
+    "citation": {
+      "label": "Wikipedia — Bipolar junction transistor",
+      "url": "https://en.wikipedia.org/wiki/Bipolar_junction_transistor"
+    },
+    "index": 3
+  },
+  "sem3_cs_2022_100502_q1_s1": {
+    "text": "The Laplace transform of e^(−2t)sin2t is.",
+    "options": [
+      "4/(s+2)^(2)+4",
+      "4/s^(2)+4",
+      "2/s^(2)+4s+8",
+      "2/s^(2)+4"
+    ],
+    "body": "By the Laplace frequency-shifting property, \\(\\mathcal{L}\\{e^{-2t}\\sin(2t)\\} = \\frac{2}{(s+2)^2 + 4} = \\frac{2}{s^2 + 4s + 8}\\). (The printed option omits parentheses around the denominator.)",
+    "citation": {
+      "label": "Wikipedia — Laplace transform",
+      "url": "https://en.wikipedia.org/wiki/Laplace_transform"
+    },
+    "index": 2
+  },
+  "sem3_cs_2022_100502_q1_s2": {
+    "text": "The error detector element in a control system gives.",
+    "options": [
+      "The sum of the reference signal and feedback signal",
+      "The sum of the reference signal and output signal",
+      "The difference of the reference signal and output signal",
+      "The difference of the reference signal and the feedback signal"
+    ],
+    "body": "The error detector (summing junction) in a closed-loop control system computes the actuating error signal as the difference between the reference input signal and the feedback signal.",
+    "citation": {
+      "label": "Wikipedia — Negative feedback",
+      "url": "https://en.wikipedia.org/wiki/Negative_feedback"
+    },
+    "index": 3
+  },
+  "sem3_cs_2022_100502_q1_s3": {
+    "text": "The frequency at which the phase curve of a bode plot crosses −180° line is called",
+    "options": [
+      "Natural frequency",
+      "Phase crossover frequency",
+      "Gain crossover frequency",
+      "Corner frequency"
+    ],
+    "body": "The phase crossover frequency (\\(\\omega_{pc}\\)) is the frequency at which the open-loop phase curve of a Bode plot crosses the \\(-180^\\circ\\) line.",
+    "citation": {
+      "label": "Wikipedia — Bode plot",
+      "url": "https://en.wikipedia.org/wiki/Bode_plot"
+    },
+    "index": 1
+  },
+  "sem3_cs_2022_100502_q1_s4": {
+    "text": "A system is said to be marginally stable if",
+    "options": [
+      "repeated poles lie on the imaginary axis",
+      "non-repeated poles lie on the imaginary axis",
+      "poles lie on the right hand side of s-plane",
+      "None of these"
+    ],
+    "body": "A linear time-invariant system is marginally stable if all its poles lie in the closed left-half \\(s\\)-plane, with at least one non-repeated (simple) pole lying on the imaginary axis.",
+    "citation": {
+      "label": "Wikipedia — Marginal stability",
+      "url": "https://en.wikipedia.org/wiki/Marginal_stability"
+    },
+    "index": 1
+  },
+  "sem3_cs_2022_100502_q1_s5": {
+    "text": "If the characteristic equation of a system is given as, s^(4)+5s^(3)+2s^(2)+5s+k=0, then the range of ‘k’ for the system to be stable is",
+    "options": [
+      "k > 1",
+      "k < 0",
+      "0 < k < 1",
+      "−1 < k < 0"
+    ],
+    "body": "Constructing the Routh array for \\(s^4 + 5s^3 + 2s^2 + 5s + k = 0\\): the first column is \\([1,\\; 5,\\; 1,\\; 5(1-k),\\; k]\\). For all entries to be positive (stability), \\(0 < k < 1\\).",
+    "citation": {
+      "label": "Wikipedia — Routh–Hurwitz stability criterion",
+      "url": "https://en.wikipedia.org/wiki/Routh%E2%80%93Hurwitz_stability_criterion"
+    },
+    "index": 2
+  },
+  "sem3_cs_2022_100502_q1_s6": {
+    "text": "If an amplifier with resistive negative feedback has two left half planes poles in its open-loop transfer function then amplifier",
+    "options": [
+      "will always be unstable at high frequencies;",
+      "will be stable for all frequencies.",
+      "may be unstable, depending upon the feedback factor.",
+      "will oscillate at low frequencies."
+    ],
+    "body": "A two-pole open-loop system with both poles in the left-half plane has a phase lag that approaches \\(-180^\\circ\\) only as \\(\\omega \\to \\infty\\). With resistive negative feedback, the closed-loop system remains stable at all frequencies.",
+    "citation": {
+      "label": "Wikipedia — Negative feedback",
+      "url": "https://en.wikipedia.org/wiki/Negative_feedback"
+    },
+    "index": 1
+  },
+  "sem3_cs_2022_100502_q1_s7": {
+    "text": "The type 0 system has ____ at the origin.",
+    "options": [
+      "no pole",
+      "net pole",
+      "simple pole",
+      "two poles"
+    ],
+    "body": "The \"type\" of a control system is the number of open-loop poles at the origin (\\(s = 0\\)). A Type-0 system has no poles at the origin.",
+    "citation": {
+      "label": "Wikipedia — Control theory",
+      "url": "https://en.wikipedia.org/wiki/Control_theory"
+    },
+    "index": 0
+  },
+  "sem3_cs_2022_100502_q1_s8": {
+    "text": "Position error constant of a system is measured when the input to the system is unit",
+    "options": [
+      "Parabolic",
+      "Ramp",
+      "Impulse",
+      "Step"
+    ],
+    "body": "The static position error constant (\\(K_p = \\lim_{s\\to 0} G(s)H(s)\\)) is used to compute the steady-state error for a unit step input.",
+    "citation": {
+      "label": "Wikipedia — Control theory",
+      "url": "https://en.wikipedia.org/wiki/Control_theory"
+    },
+    "index": 3
+  },
+  "sem3_cs_2022_100502_q1_s9": {
+    "text": "The open loop transfer function of a unity feedback control system is given by G(s) = 5(S+1)/S^(2)(S+2). The stability characteristics of the open loop configuration.",
+    "options": [
+      "Stable",
+      "Unstable",
+      "Conditionally stable",
+      "Marginally stable"
+    ],
+    "body": "The open-loop transfer function \\(G(s) = \\frac{5(s+1)}{s^2(s+2)}\\) has a repeated (double) pole at the origin (\\(s = 0\\)), so its open-loop response grows linearly with time and is unstable.",
+    "citation": {
+      "label": "Wikipedia — Marginal stability",
+      "url": "https://en.wikipedia.org/wiki/Marginal_stability"
+    },
+    "index": 1
+  },
+  "sem3_cs_2022_100502_q1_s10": {
+    "text": "The slope of (1+jω) is",
+    "options": [
+      "+20db",
+      "+40db",
+      "−40db",
+      "−20db"
+    ],
+    "body": "A single simple left-half-plane zero factor \\((1 + j\\omega)\\) contributes a high-frequency asymptotic Bode magnitude slope of \\(+20\\text{ dB/decade}\\).",
+    "citation": {
+      "label": "Wikipedia — Bode plot",
+      "url": "https://en.wikipedia.org/wiki/Bode_plot"
+    },
+    "index": 0
+  },
+  "sem3_cs_2024_100502_q1_s1": {
+    "text": "A unity feedback system has G(s) = k/[s(s+3)]. What should be the value of k to achieve a steady-state error of 0.1 for a unit ramp input?",
+    "options": [
+      "3",
+      "10",
+      "30",
+      "100"
+    ],
+    "body": "The velocity error constant is \\(K_v = \\lim_{s\\to 0} s G(s) = \\frac{k}{3}\\). For a unit ramp steady-state error of \\(e_{ss} = \\frac{1}{K_v} = 0.1\\), we need \\(K_v = 10 \\implies k = 30\\).",
+    "citation": {
+      "label": "Wikipedia — Control theory",
+      "url": "https://en.wikipedia.org/wiki/Control_theory"
+    },
+    "index": 2
+  },
+  "sem3_cs_2024_100502_q1_s2": {
+    "text": "A lead compensator has transfer function G(s) = (s+4)/(s+1). What is the maximum phase lead it can",
+    "options": [
+      "45°",
+      "90°",
+      "60°",
+      "30°"
+    ],
+    "body": "Ungraded: \\(G(s) = \\frac{s+4}{s+1}\\) actually has its pole closer to the origin than its zero (a lag compensator, not lead), and even taking the magnitude of \\(\\sin\\phi_m = \\frac{4-1}{4+1} = 0.6\\) yields \\(\\phi_m = 36.87^\\circ\\), which is not among the options.",
+    "citation": {
+      "label": "Wikipedia — Lead–lag compensator",
+      "url": "https://en.wikipedia.org/wiki/Lead%E2%80%93lag_compensator"
+    }
+  },
+  "sem3_cs_2024_100502_q1_s3": {
+    "text": "The state-space model ẋ = [2 1; 0 2] x + [0; 1] u has eigenvalues:",
+    "options": [
+      "−1, −2",
+      "−2, −3",
+      "−1 ± j1",
+      "−1, −1"
+    ],
+    "body": "Ungraded: The upper-triangular matrix \\(A = \\begin{bmatrix} 2 & 1 \\\\ 0 & 2 \\end{bmatrix}\\) has repeated eigenvalues \\(\\lambda = 2, 2\\). None of the printed options matches (likely a missing minus sign on the diagonal).",
+    "citation": {
+      "label": "Wikipedia — State-space representation",
+      "url": "https://en.wikipedia.org/wiki/State-space_representation"
+    }
+  },
+  "sem3_cs_2024_100502_q1_s4": {
+    "text": "If the system is described by C(S)/R(S) = (S+3)/(S^(2)+4S+5), determine if it is stable",
+    "options": [
+      "Stable",
+      "Marginally stable",
+      "Unstable",
+      "Cannot determine"
+    ],
+    "body": "The characteristic equation is \\(s^2 + 4s + 5 = 0\\), with roots \\(s = -2 \\pm j1\\). Because both poles have strictly negative real parts (lie in the open left-half plane), the system is stable.",
+    "citation": {
+      "label": "Wikipedia — Routh–Hurwitz stability criterion",
+      "url": "https://en.wikipedia.org/wiki/Routh%E2%80%93Hurwitz_stability_criterion"
+    },
+    "index": 0
+  },
+  "sem3_cs_2024_100502_q1_s5": {
+    "text": "For a second-order system with ζ = 0.5 and ω_(n) = 4 rad/s. Compute the peak time.",
+    "options": [
+      "π/4",
+      "π/2",
+      "π/(2√3)",
+      "π/√3"
+    ],
+    "body": "The damped natural frequency is \\(\\omega_d = \\omega_n \\sqrt{1 - \\zeta^2} = 4\\sqrt{1 - 0.25} = 2\\sqrt{3}\\text{ rad/s}\\). The peak time is \\(t_p = \\frac{\\pi}{\\omega_d} = \\frac{\\pi}{2\\sqrt{3}}\\text{ s}\\).",
+    "citation": {
+      "label": "Wikipedia — Damping",
+      "url": "https://en.wikipedia.org/wiki/Damping"
+    },
+    "index": 2
+  },
+  "sem3_cs_2024_100502_q1_s6": {
+    "text": "Find steady-state value using the final value theorem for Y(S) = 2/(S^(2)+4)",
+    "options": [
+      "0",
+      "∞",
+      "2",
+      "−1 to +1"
+    ],
+    "body": "The inverse Laplace transform of \\(Y(s) = \\frac{2}{s^2+4}\\) is \\(y(t) = \\sin(2t)\\). Because its poles lie on the imaginary axis (\\(\\pm j2\\)), the Final Value Theorem does not apply; the output oscillates perpetually between \\(-1\\) and \\(+1\\).",
+    "citation": {
+      "label": "Wikipedia — Final value theorem",
+      "url": "https://en.wikipedia.org/wiki/Final_value_theorem"
+    },
+    "index": 3
+  },
+  "sem3_cs_2024_100502_q1_s7": {
+    "text": "A PID controller is used when the system requires:",
+    "options": [
+      "High accuracy and fast response",
+      "Poor robustness",
+      "High overshoot",
+      "Slow correction"
+    ],
+    "body": "A PID (Proportional–Integral–Derivative) controller combines fast transient correction (P, D) with zero steady-state error for step inputs (I) to achieve high accuracy and fast response.",
+    "citation": {
+      "label": "Wikipedia — Proportional–integral–derivative controller",
+      "url": "https://en.wikipedia.org/wiki/Proportional%E2%80%93integral%E2%80%93derivative_controller"
+    },
+    "index": 0
+  },
+  "sem3_cs_2024_100502_q1_s8": {
+    "text": "For the characteristic equation s^(4) + 4s^(3) + 6s^(2) + 4s + k = 0, determine the value of k for marginal stability.",
+    "options": [
+      "4",
+      "6",
+      "0",
+      "8"
+    ],
+    "body": "Ungraded: The Routh array for \\(s^4 + 4s^3 + 6s^2 + 4s + k = 0\\) has first column \\([1,\\; 4,\\; 5,\\; 4 - 0.8k,\\; k]\\). Marginal stability occurs when \\(4 - 0.8k = 0 \\implies k = 5\\), which is not listed among the printed options.",
+    "citation": {
+      "label": "Wikipedia — Routh–Hurwitz stability criterion",
+      "url": "https://en.wikipedia.org/wiki/Routh%E2%80%93Hurwitz_stability_criterion"
+    }
+  },
+  "sem3_cs_2024_100502_q1_s9": {
+    "text": "The breakaway point of the root locus of G(s)H(s) = k/[s(s+1)(s+4)] lies at:",
+    "options": [
+      "−2",
+      "−1.5",
+      "−3",
+      "−2.5"
+    ],
+    "body": "Ungraded: From \\(k = -(s^3 + 5s^2 + 4s)\\), setting \\(dk/ds = -(3s^2 + 10s + 4) = 0\\) gives \\(s = \\frac{-10 + \\sqrt{52}}{6} \\approx -0.465\\) as the valid breakaway point between the poles at 0 and \\(-1\\). None of the printed options matches.",
+    "citation": {
+      "label": "Wikipedia — Root locus",
+      "url": "https://en.wikipedia.org/wiki/Root_locus"
+    }
+  },
+  "sem3_cs_2024_100502_q1_s10": {
+    "text": "The Nyquist plot of H(s) = 1/(s+1) encircles the (−1 +j0) point how many times?",
+    "options": [
+      "0",
+      "1",
+      "−1",
+      "∞"
+    ],
+    "body": "The Nyquist plot of \\(H(s) = \\frac{1}{s+1}\\) is a circle in the right-half plane centered at \\((0.5, 0)\\) with radius 0.5, so it does not encircle the critical point \\((-1 + j0)\\): number of encirclements = 0.",
+    "citation": {
+      "label": "Wikipedia — Nyquist stability criterion",
+      "url": "https://en.wikipedia.org/wiki/Nyquist_stability_criterion"
+    },
+    "index": 0
+  },
+  "sem3_cs_2025_100502_q1_s1": {
+    "text": "A control system with feedback generally has",
+    "options": [
+      "Lower stability",
+      "Reduced steady-state error",
+      "Increased nonlinearity",
+      "Higher sensitivity to parameter variations"
+    ],
+    "body": "Negative feedback generally improves system accuracy by reducing steady-state error and reducing sensitivity to parameter variations and disturbances.",
+    "citation": {
+      "label": "Wikipedia — Negative feedback",
+      "url": "https://en.wikipedia.org/wiki/Negative_feedback"
+    },
+    "index": 1
+  },
+  "sem3_cs_2025_100502_q1_s2": {
+    "text": "In signal flow graph analysis, a loop in contact with another loop is called",
+    "options": [
+      "Forward path",
+      "Self-loop",
+      "Non-touching loop",
+      "Touching loop"
+    ],
+    "body": "In a signal-flow graph, two loops that share at least one common node are called touching loops.",
+    "citation": {
+      "label": "Wikipedia — Signal-flow graph",
+      "url": "https://en.wikipedia.org/wiki/Signal-flow_graph"
+    },
+    "index": 3
+  },
+  "sem3_cs_2025_100502_q1_s3": {
+    "text": "For a second-order underdamped system, increasing damping ratio decreases",
+    "options": [
+      "Rise time only",
+      "Peak overshoot",
+      "Settling time only",
+      "Natural frequency"
+    ],
+    "body": "In an underdamped second-order system, increasing the damping ratio \\(\\zeta\\) reduces the maximum percentage peak overshoot (\\(M_p = e^{-\\pi\\zeta/\\sqrt{1-\\zeta^2}}\\)).",
+    "citation": {
+      "label": "Wikipedia — Overshoot (signal)",
+      "url": "https://en.wikipedia.org/wiki/Overshoot_(signal)"
+    },
+    "index": 1
+  },
+  "sem3_cs_2025_100502_q1_s4": {
+    "text": "The number of branches in a root locus equals the number of",
+    "options": [
+      "Zeros",
+      "Closed-loop poles",
+      "Open-loop poles",
+      "Gain constants"
+    ],
+    "body": "For a proper system (number of poles \\(P \\ge Z\\)), the number of branches of the root locus equals the number of open-loop poles.",
+    "citation": {
+      "label": "Wikipedia — Root locus",
+      "url": "https://en.wikipedia.org/wiki/Root_locus"
+    },
+    "index": 2
+  },
+  "sem3_cs_2025_100502_q1_s5": {
+    "text": "Breakaway points in root locus occur where",
+    "options": [
+      "Gain becomes zero",
+      "Multiple roots exist",
+      "Poles cross imaginary axis",
+      "Characteristic equation changes sign"
+    ],
+    "body": "Breakaway (or break-in) points on a root locus occur at points where multiple (repeated) closed-loop roots exist, satisfying \\(dk/ds = 0\\).",
+    "citation": {
+      "label": "Wikipedia — Root locus",
+      "url": "https://en.wikipedia.org/wiki/Root_locus"
+    },
+    "index": 1
+  },
+  "sem3_cs_2025_100502_q1_s6": {
+    "text": "A Type-1 system has zero steady-state error for",
+    "options": [
+      "Step input",
+      "Ramp input",
+      "Parabolic input",
+      "Impulse input"
+    ],
+    "body": "A Type-1 unity-feedback system has one integrator (pole at the origin), yielding \\(K_p = \\infty\\) and therefore zero steady-state error for a step input.",
+    "citation": {
+      "label": "Wikipedia — Control theory",
+      "url": "https://en.wikipedia.org/wiki/Control_theory"
+    },
+    "index": 0
+  },
+  "sem3_cs_2025_100502_q1_s7": {
+    "text": "The slope of magnitude plot for a single pole in Bode plot is",
+    "options": [
+      "+20 dB/decade",
+      "−20 dB/decade",
+      "−40 dB/decade",
+      "+40 dB/decade"
+    ],
+    "body": "A single real pole contributes an asymptotic slope of \\(-20\\text{ dB/decade}\\) to the Bode magnitude plot beyond its corner frequency.",
+    "citation": {
+      "label": "Wikipedia — Bode plot",
+      "url": "https://en.wikipedia.org/wiki/Bode_plot"
+    },
+    "index": 1
+  },
+  "sem3_cs_2025_100502_q1_s8": {
+    "text": "Phase margin is the additional phase lag required to make the system",
+    "options": [
+      "Critically damped",
+      "Oscillatory",
+      "Unstable",
+      "Faster"
+    ],
+    "body": "Phase margin is the amount of additional phase lag at the gain crossover frequency needed to push the open-loop phase to \\(-180^\\circ\\), bringing the closed-loop system to the verge of instability (sustained oscillations).",
+    "citation": {
+      "label": "Wikipedia — Phase margin",
+      "url": "https://en.wikipedia.org/wiki/Phase_margin"
+    },
+    "index": 1
+  },
+  "sem3_cs_2025_100502_q1_s9": {
+    "text": "Root-locus based controller design mainly involves adjustment of",
+    "options": [
+      "Pole-zero locations",
+      "Sampling frequency",
+      "Input amplitude",
+      "State variables"
+    ],
+    "body": "Root-locus controller design shapes transient and steady-state performance by adjusting open-loop pole–zero locations (and gain) to move closed-loop poles into desired regions.",
+    "citation": {
+      "label": "Wikipedia — Root locus",
+      "url": "https://en.wikipedia.org/wiki/Root_locus"
+    },
+    "index": 0
+  },
+  "sem3_cs_2025_100502_q1_s10": {
+    "text": "State-space analysis is particularly useful for",
+    "options": [
+      "Nonlinear algebraic equations",
+      "Single-input single-output systems only",
+      "Multi-variable systems",
+      "Frequency response only"
+    ],
+    "body": "State-space representation models systems using first-order differential/difference equations in matrix form and handles multi-input multi-output (multi-variable) systems cleanly.",
+    "citation": {
+      "label": "Wikipedia — State-space representation",
+      "url": "https://en.wikipedia.org/wiki/State-space_representation"
+    },
+    "index": 2
+  },
+  "sem3_web-and-internet-technology_2023_105614_q1_s1": {
+    "text": "Which of the following tag is used to embed css in html page?",
+    "options": [
+      "<css>",
+      "<!DOCTYPE html>",
+      "<script>",
+      "<style>"
+    ],
+    "body": "The HTML `<style>` element embeds internal CSS style rules directly inside an HTML document (typically within `<head>`).",
+    "citation": {
+      "label": "MDN — <style>: The Style Information element",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTML/Element/style"
+    },
+    "index": 3
+  },
+  "sem3_web-and-internet-technology_2023_105614_q1_s2": {
+    "text": "Which of the following is not a web server?",
+    "options": [
+      "Apache tomcat",
+      "BlueGriffon",
+      "Jetty",
+      "Tornado"
+    ],
+    "body": "BlueGriffon is a WYSIWYG HTML/web page editor, not a web server. Apache Tomcat, Jetty, and Tornado are all web/application servers.",
+    "citation": {
+      "label": "Wikipedia — BlueGriffon",
+      "url": "https://en.wikipedia.org/wiki/BlueGriffon"
+    },
+    "index": 1
+  },
+  "sem3_web-and-internet-technology_2023_105614_q1_s3": {
+    "text": "Which of the following are automatically loaded and operate as a part of the browser?",
+    "options": [
+      "Add-ons",
+      "Plug-ins",
+      "Utilities",
+      "Widgets"
+    ],
+    "body": "Plug-ins are automatically loaded software components that operate as part of a web browser to extend its media or content-handling capabilities.",
+    "citation": {
+      "label": "Wikipedia — Plug-in (computing)",
+      "url": "https://en.wikipedia.org/wiki/Plug-in_(computing)"
+    },
+    "index": 1
+  },
+  "sem3_web-and-internet-technology_2023_105614_q1_s4": {
+    "text": "A characteristic of a file server is which of the following?",
+    "options": [
+      "Acts as a fat client and is limited to one PC",
+      "Manages file operations and is limited to one PC",
+      "Acts as a fat client and is shared on a network",
+      "Manages file operations and is shared on a network"
+    ],
+    "body": "A file server manages file storage and access operations and is shared among multiple clients over a computer network.",
+    "citation": {
+      "label": "Wikipedia — File server",
+      "url": "https://en.wikipedia.org/wiki/File_server"
+    },
+    "index": 3
+  },
+  "sem3_web-and-internet-technology_2023_105614_q1_s5": {
+    "text": "Which of the following is the correct syntax for adding an external style sheet?",
+    "options": [
+      "<style href='main.css'></style>",
+      "<style src='main.css'></style>",
+      "<link rel='stylesheet' type=\"text/css\" src='main.css'>",
+      "<link rel='stylesheet' type=\"text/css\" href='main.css'>"
+    ],
+    "body": "External stylesheets are linked in HTML using `<link rel=\"stylesheet\" type=\"text/css\" href=\"main.css\">` (note the `href` attribute, not `src`).",
+    "citation": {
+      "label": "MDN — <link>: The External Resource Link element",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTML/Element/link"
+    },
+    "index": 3
+  },
+  "sem3_web-and-internet-technology_2023_105614_q1_s6": {
+    "text": "What is HTML?",
+    "options": [
+      "HTML describes the structure of a webpage",
+      "HTML is the standard markup language mainly used to create web pages",
+      "HTML consists of a set of elements that helps the browser how to view the content",
+      "All of the mentioned"
+    ],
+    "body": "HTML (HyperText Markup Language) is the standard markup language for creating web pages; it describes page structure using elements that guide the browser on how to render content.",
+    "citation": {
+      "label": "MDN — HTML: HyperText Markup Language",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTML"
+    },
+    "index": 3
+  },
+  "sem3_web-and-internet-technology_2023_105614_q1_s7": {
+    "text": "What is an event in delegation event model used by Java programming language?",
+    "options": [
+      "An event is an object that describes a state change in a source",
+      "An event is an object that describes a state change in processing",
+      "An event is an object that describes any change by the user and system",
+      "An event is a class used for defining objects, to create events"
+    ],
+    "body": "In Java's delegation event model, an event is an object that encapsulates and describes a state change in an event source.",
+    "citation": {
+      "label": "Wikipedia — Event (computing)",
+      "url": "https://en.wikipedia.org/wiki/Event_(computing)"
+    },
+    "index": 0
+  },
+  "sem3_web-and-internet-technology_2023_105614_q1_s8": {
+    "text": "XML is designed to ____ and ____ data.",
+    "options": [
+      "design, style",
+      "design, send",
+      "store, style",
+      "store, transport"
+    ],
+    "body": "XML (eXtensible Markup Language) is designed to store and transport structured data in a self-descriptive, platform-independent format.",
+    "citation": {
+      "label": "Wikipedia — XML",
+      "url": "https://en.wikipedia.org/wiki/XML"
+    },
+    "index": 3
+  },
+  "sem3_web-and-internet-technology_2023_105614_q1_s9": {
+    "text": "What will be the output of the following JavaScript code snippet?\n<p id=\"demo\"></p>\nvar txt1 = \"BEU_\";\nvar txt2 = \"Javascript\";\ndocument.getElementById(\"demo\").innerHTML = txt1 + txt2;",
+    "options": [
+      "error",
+      "BEU_ Javascript",
+      "undefined",
+      "BEU_Javascript"
+    ],
+    "body": "The `+` operator concatenates strings `\"BEU_\"` and `\"Javascript\"` with no extra space, assigning `\"BEU_Javascript\"` to the element's `innerHTML`.",
+    "citation": {
+      "label": "MDN — Document Object Model (DOM)",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/Document_Object_Model"
+    },
+    "index": 3
+  },
+  "sem3_web-and-internet-technology_2023_105614_q1_s10": {
+    "text": "Which server supports Ajax?",
+    "options": [
+      "WWW",
+      "SMTP",
+      "HTTP",
+      "All of the above"
+    ],
+    "body": "AJAX requests communicate asynchronously with an HTTP web server using `XMLHttpRequest` (or `fetch`) over the HTTP/HTTPS protocol.",
+    "citation": {
+      "label": "Wikipedia — HTTP",
+      "url": "https://en.wikipedia.org/wiki/HTTP"
+    },
+    "index": 2
+  },
+  "sem3_web-and-internet-technology_2025_105614_q1_s1": {
+    "text": "Which of the following is NOT an Internet protocol?",
+    "options": [
+      "HTTP",
+      "SMTP",
+      "FTP",
+      "IDE"
+    ],
+    "body": "HTTP, SMTP, and FTP are all application-layer Internet protocols. An IDE (Integrated Development Environment) is a software tool for writing code.",
+    "citation": {
+      "label": "Wikipedia — HTTP",
+      "url": "https://en.wikipedia.org/wiki/HTTP"
+    },
+    "index": 3
+  },
+  "sem3_web-and-internet-technology_2025_105614_q1_s2": {
+    "text": "A URL consists of",
+    "options": [
+      "Browser, client, port",
+      "IP address only",
+      "Protocol, domain name, path",
+      "HTML document only"
+    ],
+    "body": "A standard URL consists of a scheme/protocol (e.g., `https://`), a host/domain name, and a resource path (plus optional port, query string, and fragment).",
+    "citation": {
+      "label": "MDN — URL",
+      "url": "https://developer.mozilla.org/en-US/docs/Glossary/URL"
+    },
+    "index": 2
+  },
+  "sem3_web-and-internet-technology_2025_105614_q1_s3": {
+    "text": "Which architecture involves multiple layers such as presentation, business logic, and database?",
+    "options": [
+      "Linear architecture",
+      "N-tier architecture",
+      "Client-side architecture",
+      "1-tier architecture"
+    ],
+    "body": "N-tier (multitier) architecture separates an application into distinct logical/physical layers such as presentation, business logic, and data/database tiers.",
+    "citation": {
+      "label": "Wikipedia — Multitier architecture",
+      "url": "https://en.wikipedia.org/wiki/Multitier_architecture"
+    },
+    "index": 1
+  },
+  "sem3_web-and-internet-technology_2025_105614_q1_s4": {
+    "text": "What does CSS stand for?",
+    "options": [
+      "Creative Style Sheet",
+      "Computer Style Sheet",
+      "Cascading Style Sheet",
+      "Color Styling Sheet"
+    ],
+    "body": "CSS stands for Cascading Style Sheets, the stylesheet language used to describe the presentation and layout of HTML/XML documents.",
+    "citation": {
+      "label": "MDN — CSS: Cascading Style Sheets",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS"
+    },
+    "index": 2
+  },
+  "sem3_web-and-internet-technology_2025_105614_q1_s5": {
+    "text": "Which HTML element is commonly used to create tables?",
+    "options": [
+      "<tlist>",
+      "<tbl>",
+      "<tab>",
+      "<table>"
+    ],
+    "body": "The standard HTML element for defining tabular data is `<table>`.",
+    "citation": {
+      "label": "MDN — <table>: The Table element",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTML/Element/table"
+    },
+    "index": 3
+  },
+  "sem3_web-and-internet-technology_2025_105614_q1_s6": {
+    "text": "Which of the following is NOT a feature of XML?",
+    "options": [
+      "XML is used to store data",
+      "XML displays data with rich formatting",
+      "XML is used to transport data",
+      "XML tags are user-defined"
+    ],
+    "body": "XML is designed to store and transport data with user-defined tags; it does not itself provide rich visual formatting (stylesheets such as CSS or XSL are used for display).",
+    "citation": {
+      "label": "Wikipedia — XML",
+      "url": "https://en.wikipedia.org/wiki/XML"
+    },
+    "index": 1
+  },
+  "sem3_web-and-internet-technology_2025_105614_q1_s7": {
+    "text": "A DTD is used to",
+    "options": [
+      "Format XML document",
+      "Create HTML style sheets",
+      "Define the structure and rules of an XML document",
+      "Validate JavaScript"
+    ],
+    "body": "A DTD (Document Type Definition) defines the legal building blocks, element structure, and attribute rules of an XML document.",
+    "citation": {
+      "label": "Wikipedia — Document type definition",
+      "url": "https://en.wikipedia.org/wiki/Document_type_definition"
+    },
+    "index": 2
+  },
+  "sem3_web-and-internet-technology_2025_105614_q1_s8": {
+    "text": "DOM stands for",
+    "options": [
+      "Document Object Model",
+      "Digital Online Model",
+      "Data Object Machine",
+      "Document Oriented Markup"
+    ],
+    "body": "DOM stands for Document Object Model, a tree-based programming interface representing HTML and XML documents as nodes and objects.",
+    "citation": {
+      "label": "MDN — Document Object Model (DOM)",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/Document_Object_Model"
+    },
+    "index": 0
+  },
+  "sem3_web-and-internet-technology_2025_105614_q1_s9": {
+    "text": "AJAX mainly works using",
+    "options": [
+      "PHP",
+      "Only HTML",
+      "XML + JavaScript + XMLHttpRequest",
+      "Only CSS"
+    ],
+    "body": "Classic AJAX (Asynchronous JavaScript and XML) combines JavaScript, XML (or JSON), and the `XMLHttpRequest` API to exchange data asynchronously without full page reloads.",
+    "citation": {
+      "label": "MDN — AJAX",
+      "url": "https://developer.mozilla.org/en-US/docs/Glossary/AJAX"
+    },
+    "index": 2
+  },
+  "sem3_web-and-internet-technology_2025_105614_q1_s10": {
+    "text": "PHP is a ______ scripting language.",
+    "options": [
+      "Client-side",
+      "Hardware-level",
+      "Server-side",
+      "Network-only"
+    ],
+    "body": "PHP is a server-side scripting language executed on the web server to generate dynamic web content before sending it to the client browser.",
+    "citation": {
+      "label": "Wikipedia — PHP",
+      "url": "https://en.wikipedia.org/wiki/PHP"
+    },
+    "index": 2
+  },
+  "sem3_web-and-internet-technology_2026_105614_q1_s1": {
+    "text": "Consider the following statements about a Web 2.0 application:\n(i) Users can generate and modify content\n(ii) The application supports collaboration among users\n(iii) Every interaction requires the server to send a completely new static HTML document\n(iv) User participation is an important part of the application\nWhich statements are consistent with the Web 2.0 paradigm?",
+    "options": [
+      "1 and 2 only",
+      "1, 2 and 4 only",
+      "2 and 3 only",
+      "1, 2, 3 and 4"
+    ],
+    "body": "Web 2.0 emphasizes user-generated content (i), collaboration (ii), and user participation (iv), typically using dynamic partial updates (AJAX) rather than forcing full static HTML reloads on every interaction.",
+    "citation": {
+      "label": "Wikipedia — Web 2.0",
+      "url": "https://en.wikipedia.org/wiki/Web_2.0"
+    },
+    "index": 1
+  },
+  "sem3_web-and-internet-technology_2026_105614_q1_s2": {
+    "text": "Consider the following statements:\n(i) HTML is primarily concerned with structuring/presenting web documents\n(ii) XML allows user-defined tags\n(iii) CSS is primarily used to define the presentation of HTML/XML content\n(iv) XSL is associated with transforming/presenting XML data\nWhich combination is correct?",
+    "options": [
+      "1 and 2 only",
+      "1, 2 and 3 only",
+      "1, 2, 3 and 4",
+      "2 and 4 only"
+    ],
+    "body": "All four statements are accurate: HTML structures web documents, XML supports user-defined tags, CSS styles HTML/XML content, and XSL transforms/presents XML data.",
+    "citation": {
+      "label": "Wikipedia — XML",
+      "url": "https://en.wikipedia.org/wiki/XML"
+    },
+    "index": 2
+  },
+  "sem3_web-and-internet-technology_2026_105614_q1_s3": {
+    "text": "A JavaScript program needs to:\n(i) Open a new browser window\n(ii) Determine the current URL\n(iii) Navigate to another URL\nWhich browser-related object is most relevant?",
+    "options": [
+      "document only",
+      "XML Schema",
+      "DTD",
+      "BOM-related objects such as window and location"
+    ],
+    "body": "Opening browser windows, reading the current URL, and navigating are handled through Browser Object Model (BOM) objects such as `window` and `location`.",
+    "citation": {
+      "label": "MDN — Window",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/Window"
+    },
+    "index": 3
+  },
+  "sem3_web-and-internet-technology_2026_105614_q1_s4": {
+    "text": "Consider the following program:\n<student roll=\"101\">\n<name>Ravi</name>\n</student>\nWhich statement is correct?",
+    "options": [
+      "roll is an attribute of the student element",
+      "roll is an element containing 101",
+      "101 is an XML declaration",
+      "student is an attribute of roll"
+    ],
+    "body": "In `<student roll=\"101\">`, `roll` is an attribute of the `student` XML element whose value is `\"101\"`.",
+    "citation": {
+      "label": "Wikipedia — XML",
+      "url": "https://en.wikipedia.org/wiki/XML"
+    },
+    "index": 0
+  },
+  "sem3_web-and-internet-technology_2026_105614_q1_s5": {
+    "text": "An XML document contains thousands of elements. An application needs to identify a specific fragment within that document rather than merely identifying the complete document. Which technology is specifically intended for this purpose?",
+    "options": [
+      "XLink",
+      "DTD",
+      "XPointer",
+      "XSL"
+    ],
+    "body": "XPointer is specifically designed to address and locate internal fragments or specific nodes inside an XML document.",
+    "citation": {
+      "label": "Wikipedia — XPointer",
+      "url": "https://en.wikipedia.org/wiki/XPointer"
+    },
+    "index": 2
+  },
+  "sem3_web-and-internet-technology_2026_105614_q1_s6": {
+    "text": "Which situation most strongly motivates using XML Schema rather than a basic DTD?",
+    "options": [
+      "The document requires only element names",
+      "The document requires richer data-type definitions",
+      "The document must contain HTML styling",
+      "The document must execute JavaScript"
+    ],
+    "body": "Compared with basic DTDs, XML Schema (XSD) provides built-in and custom data types (integers, dates, patterns, ranges) and namespace support.",
+    "citation": {
+      "label": "Wikipedia — XML Schema (W3C)",
+      "url": "https://en.wikipedia.org/wiki/XML_Schema_(W3C)"
+    },
+    "index": 1
+  },
+  "sem3_web-and-internet-technology_2026_105614_q1_s7": {
+    "text": "Suppose a program needs to repeatedly navigate from a parent XML element to its child elements and modify different nodes in memory.\nWhich model is more suitable?",
+    "options": [
+      "DOM",
+      "SAX",
+      "DTD",
+      "XPointer"
+    ],
+    "body": "DOM loads the XML document as an in-memory tree structure, allowing random navigation between parent/child nodes and in-place modification (unlike event-driven streaming SAX).",
+    "citation": {
+      "label": "MDN — Document Object Model (DOM)",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/Document_Object_Model"
+    },
+    "index": 0
+  },
+  "sem3_web-and-internet-technology_2026_105614_q1_s8": {
+    "text": "A web page retrieves updated XML data and modifies only a table on the page. The browser does not reload the entire HTML document. Which property of AJAX is being demonstrated?",
+    "options": [
+      "Asynchronous communication and partial page update",
+      "Static document rendering",
+      "XML validation",
+      "Client-side compilation"
+    ],
+    "body": "Fetching updated XML data and modifying only a single table without reloading the entire page demonstrates AJAX's asynchronous communication and partial page update capability.",
+    "citation": {
+      "label": "MDN — AJAX",
+      "url": "https://developer.mozilla.org/en-US/docs/Glossary/AJAX"
+    },
+    "index": 0
+  },
+  "sem3_web-and-internet-technology_2026_105614_q1_s9": {
+    "text": "Suppose an AJAX request has successfully received an XML response. Which sequence is most appropriate?",
+    "options": [
+      "Execute CSS → compile XML → send request",
+      "Update HTML → send response → access XML nodes",
+      "Modify DTD → reload browser → process response",
+      "Receive response → access XML nodes → process data → update HTML"
+    ],
+    "body": "The correct AJAX processing sequence after receiving an XML response is: receive response → access XML nodes → process data → update the HTML DOM.",
+    "citation": {
+      "label": "MDN — AJAX",
+      "url": "https://developer.mozilla.org/en-US/docs/Glossary/AJAX"
+    },
+    "index": 3
+  },
+  "sem3_web-and-internet-technology_2026_105614_q1_s10": {
+    "text": "Consider an ASP application in which a server-side object has:\n(i) Properties describing its state\n(ii) Methods performing operations\nWhich statement is consistent with the ASP topics in the syllabus?",
+    "options": [
+      "ASP variables cannot participate in control structures",
+      "ASP objects can only represent CSS styles",
+      "ASP does not support database connectivity",
+      "Properties and methods provide ways to work with ASP objects"
+    ],
+    "body": "In Active Server Pages (ASP), built-in and custom server-side objects expose properties (state) and methods (operations) for handling requests, responses, sessions, and databases.",
+    "citation": {
+      "label": "Wikipedia — Active Server Pages",
+      "url": "https://en.wikipedia.org/wiki/Active_Server_Pages"
+    },
+    "index": 3
   }
 }
