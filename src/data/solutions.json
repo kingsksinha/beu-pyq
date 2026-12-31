@@ -71472,5 +71472,1397 @@
       "label": "Wikipedia · Euler's equations (rigid body dynamics)",
       "url": "https://en.wikipedia.org/wiki/Euler%27s_equations_(rigid_body_dynamics)"
     }
+  },
+  "sem1_wp_2025_5_q8_s1": {
+    "text": "Write down the procedure of the product development: hexagonal box with cap in sheet metal shop.",
+    "body": "**Procedure for Developing a Hexagonal Box with Cap (Sheet Metal Shop):**\n1. **Design & Dimensions:** Choose side length $s$, box height $H$, cap flange height $h_c$ ($10\\text{–}15\\text{ mm}$), and seam/hem allowances ($5\\text{–}8\\text{ mm}$), using GI sheet (24–26 SWG).\n2. **Surface Development (Layout):**\n   - *Box body:* Lay out **6 consecutive rectangular faces** of width $s$ and height $H$ on the sheet, adding a folding seam flap at one end, hem allowance at the top rim, and 6 bottom flaps (or separate hexagonal base plate with tab allowances).\n   - *Box cap:* Construct a regular hexagon of side slightly larger than $s$ ($s + 1\\text{–}1.5\\text{ mm}$ clearance) surrounded by 6 side skirts of height $h_c$ and corner joining tabs.\n3. **Marking Out:** Transfer lines cleanly using steel rule, try square, scriber, and divider/compass.\n4. **Cutting & Notching:** Cut outer profiles with straight snips, trim corners (45° notches) at flaps to prevent overlap during bending.\n5. **Hemming & Bending:** Fold top edge hem on a hatchet stake for safety and stiffness; bend the 6 sides sharply at $120^\\circ$ interior ($60^\\circ$ bend) using a wooden/rubber mallet over a bar/edge stake.\n6. **Joining:** Close the vertical seam via **grooved seam** or **soldering/riveting**; join the base plate tabs neatly. Repeat bending and corner seaming for the cap.\n7. **Finishing & Inspection:** Smooth sharp burrs with a flat file, check cap fit on box, and inspect squareness and seam tightness.",
+    "citation": {
+      "label": "Wikipedia · Sheet metal",
+      "url": "https://en.wikipedia.org/wiki/Sheet_metal"
+    }
+  },
+  "sem1_wp_2025_5_q8_s2": {
+    "text": "What safety precautions should be considered and followed in a workshop during various operations?",
+    "body": "**General Workshop Safety Precautions:**\n1. **Personal Protective Equipment (PPE):** Wear fitted apron/boiler suit, closed leather safety shoes, safety goggles (grinding, chipping, machining), heat-resistant gloves (welding/foundry), and welding helmet/shield. Avoid loose clothing, ties, rings, or dangling hair.\n2. **Machine Safety:** Check guards and emergency stops before starting; never leave running machines unattended; stop the spindle before measuring, cleaning, or changing tools. Remove chuck keys immediately after tightening.\n3. **Hand Tool Discipline:** Use sharp, undamaged tools with firmly fitted handles; never strike hardened tools carelessly; carry sharp tools pointed downward.\n4. **Housekeeping & Fire Safety:** Keep floors dry and free of oil, chips, or scrap; sweep chips with a brush (never bare hands). Know the location of fire extinguishers (sand buckets, $\\text{CO}_2$/dry-powder), first-aid kit, and main power isolator.\n5. **Shop-Specific Precautions:** Ensure ventilation during welding/soldering/casting; keep flammables away from sparks; clamp workpieces securely in vices before filing, drilling, or sawing.",
+    "citation": {
+      "label": "Wikipedia · Occupational safety and health",
+      "url": "https://en.wikipedia.org/wiki/Occupational_safety_and_health"
+    }
+  },
+  "sem1_wp_2025_7_q2_s1": {
+    "text": "Classify the joining processes based on state of the filler material during joining.",
+    "body": "Joining processes are classified by the **physical state of the filler/base material** during joining:\n1. **Liquid-State (Fusion) Joining:** Base edges and filler melt completely to form a liquid weld pool that solidifies into a joint—e.g., **arc welding (SMAW, TIG, MIG)**, **gas (oxy-acetylene) welding**, **thermit welding**, **resistance spot/seam welding**.\n2. **Solid–Liquid State (Brazing & Soldering):** Only the **filler metal melts** while base metals stay solid; molten filler flows by capillary action into the joint:\n   - **Brazing:** Filler liquidus $> 450^\\circ\\text{C}$ (e.g., copper/silver alloys).\n   - **Soldering:** Filler liquidus $< 450^\\circ\\text{C}$ (e.g., tin–lead/lead-free alloys).\n   - **Braze welding:** Filler $> 450^\\circ\\text{C}$ deposited in a groove without deep base melting.\n3. **Solid-State Joining:** No melting of base or filler; bonding occurs through heat/pressure, diffusion, or plastic deformation—e.g., **forge welding**, **friction welding**, **friction stir welding**, **ultrasonic welding**, **cold pressure welding**.\n4. **Mechanical / Adhesive Joining (non-metallic/cold):** Bolts, rivets, and polymer adhesives (epoxy, cyanoacrylate).",
+    "citation": {
+      "label": "Wikipedia · Welding",
+      "url": "https://en.wikipedia.org/wiki/Welding"
+    }
+  },
+  "sem1_wp_2025_7_q5_s2": {
+    "text": "What are the carpentry joints and draw them with dimension?",
+    "body": "**Common Carpentry Joints** *(sketch each in orthogonal/isometric view with typical exam stock size, e.g., $150\\times 50\\times 25\\text{ mm}$ pieces)*:\n1. **Halving (Lap) Joint (T-halving / Cross-halving):** Half the thickness ($12.5\\text{ mm}$) is cut away from each overlapping piece so both faces sit flush. Used for frames and temporary structures.\n2. **Mortise and Tenon Joint:** A rectangular projecting tongue (**tenon**, width $\\approx 1/3$ thickness) fits tightly into a matching slot (**mortise**). Very strong; used in doors, chairs, and table legs.\n3. **Dovetail Joint:** Interlocking trapezoidal pins and tails resist pulling forces in one direction. Used in drawer boxes and cabinet corners.\n4. **Mitre Joint:** Two pieces beveled at $45^\\circ$ meet to form a clean $90^\\circ$ corner hiding end grain. Used in picture frames and moldings.\n5. **Butt / Bridle / Tongue-and-Groove Joints:** Used for simple boxing, corner frames, and wide flat paneling/flooring respectively.",
+    "citation": {
+      "label": "Wikipedia · Woodworking joint",
+      "url": "https://en.wikipedia.org/wiki/Woodworking_joint"
+    }
+  },
+  "sem1_wp_2025_7_q7_s2": {
+    "text": "Explain the operation used for developing the eye nail in foundry shop.",
+    "body": "*(Note: In BEU foundry/smithy lab practice, developing an **eye nail / eye bolt / hook** typically combines **foundry moulding/casting** or **forging** depending on the syllabus shop. Below is the standard **foundry sand-moulding sequence** for casting an eye nail.)*\n\n1. **Pattern Preparation:** Select a split/solid wooden or metal **eye-nail pattern** incorporating shrinkage and draft allowances (with a small core print if the eye hole is cored).\n2. **Moulding (Cope & Drag):**\n   - Place the drag upside down on the moulding board, position the pattern, dust parting sand, pack facing sand and backing sand, and ram evenly.\n   - Roll the drag over, align the cope with locating pins, insert sprue and riser pins, pack and ram sand, and vent with a vent wire.\n3. **Pattern Removal & Gating:** Lift the cope, cut runner, gate, and pouring basin, loosen the pattern gently with a draw spike, and withdraw carefully. Repair minor cavity edges with a trowel/slick.\n4. **Core Setting & Closing:** Place a small dried sand core (if required for the eye hole) and reassemble cope over drag accurately, weighting the mould.\n5. **Pouring & Solidification:** Pour molten metal (e.g., aluminum/brass/cast iron) steadily through the sprue until metal appears in the riser.\n6. **Shakeout & Fettling:** Break the sand mould after cooling, cut off sprue/riser/gates, remove the core, and grind/file the eye nail smooth.",
+    "citation": {
+      "label": "Wikipedia · Sand casting",
+      "url": "https://en.wikipedia.org/wiki/Sand_casting"
+    }
+  },
+  "sem1_wp_2025_7_q8_s1": {
+    "text": "What are safety precaution used in workshop during operation?",
+    "body": "Key **workshop safety precautions** during operations:\n1. Wear proper **PPE**: safety goggles, apron, closed leather shoes, gloves (when handling hot/sharp parts, *never* near rotating chucks), and welding shield when welding.\n2. Tie back long hair, remove jewelry, and avoid loose sleeves around rotating machinery.\n3. Inspect guards, tool handles, cables, and clamping devices before starting work.\n4. Never distract operators, never clean chips with bare hands (use a brush), and switch off power before measurements or adjustments.\n5. Maintain clean, oil-free floors, proper ventilation, and accessible fire extinguishers and first-aid kits.",
+    "citation": {
+      "label": "Wikipedia · Occupational safety and health",
+      "url": "https://en.wikipedia.org/wiki/Occupational_safety_and_health"
+    }
+  },
+  "sem1_wp_2025_7_q8_s2": {
+    "text": "Describe the processes and operations taught in Workshop Technology.",
+    "body": "**Workshop Technology / Manufacturing Practices** introduces core hands-on shaping, joining, and fabrication trades:\n1. **Carpentry Shop:** Timber seasoning, marking, sawing, planing, chiseling, and wood joints (lap, mortise-tenon, dovetail).\n2. **Fitting Shop:** Bench vice clamping, layout marking, hacksawing, filing, drilling, tapping, and precision gauging (vernier caliper, micrometer).\n3. **Smithy / Forging Shop:** Heating metals above recrystallization temperature and shaping by upsetting, drawing down, bending, punching, and fullering.\n4. **Sheet Metal Shop:** Surface development, marking, snipping, hemming, bending on stakes, seaming, and soldering (trays, funnels, boxes).\n5. **Foundry / Casting Shop:** Pattern making, moulding sand preparation, coping/dragging, gating, pouring molten metal, and fettling.\n6. **Welding Shop:** Permanent joining using arc (SMAW), gas (oxy-acetylene), soldering, and brazing, plus weld inspection.\n7. **Machine Shop (Basic CNC/Lathe):** Turning, facing, taper turning, knurling, drilling, and milling fundamentals.",
+    "citation": {
+      "label": "Wikipedia · Casting (metalworking)",
+      "url": "https://en.wikipedia.org/wiki/Casting_(metalworking)"
+    }
+  },
+  "sem1_wp_2025_18_q2_s1": {
+    "text": "What is casting? Explain any one type of casting process with a neat sketch.",
+    "body": "**Casting** is a primary manufacturing process in which molten metal is poured into a prepared **mould cavity** of the desired shape and allowed to solidify, producing near-net-shape components ranging from small brackets to large engine blocks.\n\n**Sand Casting Process** *(draw cross-section showing cope, drag, pouring basin, sprue, runner, gate, mould cavity, core, and riser)*:\n1. **Pattern making:** Build a wooden/metal replica with shrinkage, draft, and machining allowances.\n2. **Sand moulding:** Pack damp silica sand + clay + water around the pattern in drag and cope flasks.\n3. **Gating & venting:** Cut pouring basin, sprue, runner, ingates, and riser; pierce vent holes for gases.\n4. **Pattern withdrawal & core placement:** Remove pattern halves; insert sand cores for hollow interiors.\n5. **Pouring & cooling:** Pour molten metal through the pouring basin until it rises in the riser.\n6. **Shakeout & fettling:** Break away the sand mould, trim gates/risers, and clean/grind the casting.",
+    "citation": {
+      "label": "Wikipedia · Sand casting",
+      "url": "https://en.wikipedia.org/wiki/Sand_casting"
+    }
+  },
+  "sem1_wp_2025_18_q2_s2": {
+    "text": "Differentiate between hot working and cold working processes. Discuss their advantages and limitations.",
+    "body": "| Aspect | Hot Working | Cold Working |\n|---|---|---|\n| **Temperature** | **Above** recrystallization temperature ($T_R$) | **Below** recrystallization temperature (usually room temp) |\n| **Force required** | Lower (metal is softer & more ductile) | Higher (strain hardening resists deformation) |\n| **Surface finish & accuracy** | Poorer (scaling/oxidation, thermal distortion) | **Excellent** (smooth, bright, tight tolerances) |\n| **Mechanical properties** | Refines grain, heals porosity; **no** net work hardening | **Increases** strength & hardness; **reduces** ductility |\n| **Examples** | Hot rolling, drop forging, hot extrusion | Cold drawing, wire drawing, bending, coining |\n\n**Advantages / Limitations:** Hot working handles massive deformations cheaply but suffers scale loss and tool heat wear; cold working yields superior strength and finish but requires heavier presses and occasional intermediate annealing.",
+    "citation": {
+      "label": "Wikipedia · Work hardening",
+      "url": "https://en.wikipedia.org/wiki/Work_hardening"
+    }
+  },
+  "sem1_wp_2025_18_q3_s1": {
+    "text": "Describe the forging process. How does it differ from extrusion?",
+    "body": "**Forging** is a bulk metal-forming process where compressive forces (applied via hammer blows or hydraulic/mechanical presses) plastically deform heated or cold metal between **open or closed dies** to produce strong, directional grain-flow parts (crankshafts, connecting rods, gears, wrenches).\n\n**Forging vs. Extrusion:**\n| Aspect | Forging | Extrusion |\n|---|---|---|\n| **Action** | Intermittent/squeezing compression between dies | Continuous pushing of billet through a shaped **die orifice** |\n| **Cross-section** | **Discrete 3D shapes** (variable section) | **Uniform cross-section** long products (rods, tubes, window channels) |\n| **Typical materials** | Steels, alloy steels, titanium | Aluminum, copper, brass, plastics (also hot steel) |",
+    "citation": {
+      "label": "Wikipedia · Forging",
+      "url": "https://en.wikipedia.org/wiki/Forging"
+    }
+  },
+  "sem1_wp_2025_18_q3_s2": {
+    "text": "Discuss the factors affecting metal forming operations such as material properties, temperature, and strain rate.",
+    "body": "Key factors governing metal-forming operations:\n1. **Material Properties:** Yield strength, strain-hardening exponent ($n$), ductility, grain size, and anisotropy determine required forming force and maximum safe deformation before cracking.\n2. **Temperature:** Raising temperature lowers yield stress and increases ductility, enabling large reductions (hot working) while lowering press loads—but increases oxidation/scale and reduces dimensional accuracy.\n3. **Strain Rate ($\\dot{\\varepsilon}$):** Higher deformation speeds raise flow stress (especially in hot working) and generate adiabatic heating that can soften the workpiece or cause localized shear bands.\n4. **Friction & Lubrication:** Die–workpiece friction increases forming loads, causes barreling/uneven metal flow, and accelerates die wear.\n5. **Die Geometry & Tooling:** Radii, draft angles, and clearance govern material flow, residual stress, and defect prevention.",
+    "citation": {
+      "label": "Wikipedia · Forging",
+      "url": "https://en.wikipedia.org/wiki/Forging"
+    }
+  },
+  "sem1_wp_2025_18_q4_s1": {
+    "text": "Explain the rolling process in detail. What are its applications in the metal forming industry?",
+    "body": "**Rolling** is a compressive bulk deformation process in which metal stock (ingots, blooms, billets, slabs) is passed between one or more pairs of **rotating cylindrical rolls** separated by a gap smaller than the incoming thickness, reducing thickness and increasing length while grain structure elongates and refines.\n\n**Common Mill Configurations:** Two-high (reversing/non-reversing), three-high, four-high (small work rolls backed by large backup rolls for sheets), cluster (Sendzimir) mills, and tandem continuous mills.\n\n**Industrial Applications:**\n- **Structural sections:** I-beams, channels, angles, railway rails.\n- **Flat products:** Automotive body sheets, ship plates, tinplate, aluminum foil.\n- **Long products:** Reinforcing bars (rebar), wire rods, seamless pipes (rotary piercing).",
+    "citation": {
+      "label": "Wikipedia · Rolling (metalworking)",
+      "url": "https://en.wikipedia.org/wiki/Rolling_(metalworking)"
+    }
+  },
+  "sem1_wp_2025_18_q4_s2": {
+    "text": "What is additive manufacturing? Describe its applications in modern industries.",
+    "body": "**Additive Manufacturing (3D Printing)** builds three-dimensional parts **layer by layer** directly from a digital CAD model (sliced into G-code/STL layers), adding material only where needed—in contrast to subtractive machining that cuts away waste. Common methods include **FDM/FFF**, **SLA**, **SLS**, and metal **DMLS/LPBF**.\n\n**Modern Applications:**\n- **Rapid prototyping:** Functional concept validation in hours/days.\n- **Aerospace:** Lightweight topology-optimized brackets, turbine nozzles.\n- **Healthcare:** Patient-specific implants, prosthetics, dental aligners.\n- **Tooling & Automotive:** Conformal cooling moulds, custom jigs/fixtures, low-volume EV parts.",
+    "citation": {
+      "label": "Wikipedia · 3D printing",
+      "url": "https://en.wikipedia.org/wiki/3D_printing"
+    }
+  },
+  "sem1_wp_2025_18_q5_s1": {
+    "text": "Explain the working principle of CNC machining. Discuss its advantages over conventional machining.",
+    "body": "**CNC (Computer Numerical Control) Machining** automates machine tools (lathes, mills, routers, EDM) using a dedicated controller that executes programmed **G-code** (motion paths, interpolation) and **M-code** (spindle on/off, coolant, tool change) instructions derived from CAD/CAM software. Feedback encoders (closed-loop servos) continuously verify exact axis positions.\n\n**Advantages over Conventional Machining:**\n- High **accuracy, repeatability, and surface finish** across batch runs.\n- Easy production of **complex 2D/3D contours** (multi-axis machining).\n- Faster cycle times, lower scrap rates, reduced operator fatigue, and rapid design changeovers simply by editing the program.",
+    "citation": {
+      "label": "Wikipedia · Numerical control",
+      "url": "https://en.wikipedia.org/wiki/Numerical_control"
+    }
+  },
+  "sem1_wp_2025_18_q5_s2": {
+    "text": "Compare CNC machining and additive manufacturing in terms of material utilization, complexity of shapes, and cost.",
+    "body": "| Criterion | CNC Machining (Subtractive) | Additive Manufacturing (3D Printing) |\n|---|---|---|\n| **Material Utilization** | Lower — removes bulk stock as chips/swarf | **Very high** — deposits only needed material (near-net shape) |\n| **Geometric Complexity** | Limited by tool access/reach; struggles with internal lattices | **Excels** at hollow lattices, organic shapes, and internal channels |\n| **Cost Profile** | Economical for **medium-to-high volumes**; tooling/setup cost per part drops | Cost-effective for **prototypes, customization, and low volumes**; slower per-unit build time |",
+    "citation": {
+      "label": "Wikipedia · Numerical control",
+      "url": "https://en.wikipedia.org/wiki/Numerical_control"
+    }
+  },
+  "sem1_wp_2025_18_q6_s1": {
+    "text": "What is carpentry? Explain its importance in construction and furniture making.",
+    "body": "**Carpentry** is the skilled craft and trade of measuring, cutting, shaping, joining, and finishing **timber (wood)** and engineered wood products (plywood, MDF) to build structures and functional items.\n\n**Importance:**\n- **Construction:** Roof trusses, door/window frames, formwork/shuttering for concrete, flooring, staircases, and partition walls.\n- **Furniture & Interiors:** Tables, chairs, cabinets, wardrobes, ergonomic desks, and acoustic wall paneling—combining renewable aesthetics, durability, repairability, and good strength-to-weight ratio.",
+    "citation": {
+      "label": "Wikipedia · Carpentry",
+      "url": "https://en.wikipedia.org/wiki/Carpentry"
+    }
+  },
+  "sem1_wp_2025_18_q6_s2": {
+    "text": "Describe any three common carpentry joints with neat sketches.",
+    "body": "**Three Common Carpentry Joints** *(sketch each showing mating parts)*:\n1. **Mortise and Tenon Joint:** A projecting rectangular **tenon** fits snugly into a matching recessed **mortise** cavity. Offers superior bending and shear strength; widely used in chairs, tables, and door frames.\n2. **Dovetail Joint:** Fan-shaped interlocking **pins and tails** mechanically lock against tensile pull-out. Standard for high-strength drawer corners and boxes.\n3. **Half-Lap (Halving) Joint:** Half the depth of each timber piece is removed where they overlap, producing a flush surface with larger glue area. Used in light framing and cross-bracing.",
+    "citation": {
+      "label": "Wikipedia · Woodworking joint",
+      "url": "https://en.wikipedia.org/wiki/Woodworking_joint"
+    }
+  },
+  "sem1_wp_2025_18_q7_s1": {
+    "text": "What is plastic moulding? Explain any one type of plastic moulding process with a neat sketch.",
+    "body": "**Plastic Moulding** shapes heated/molten polymer pellets or resins inside a closed mould cavity using pressure and controlled cooling/curing to produce intricate, lightweight parts rapidly.\n\n**Injection Moulding** *(sketch hopper → heated barrel + reciprocating screw → nozzle → clamped split mould cavity → ejector pins)*:\n1. **Clamping:** The two mould halves close tightly under clamping force.\n2. **Injection:** Plastic pellets melt in the heated barrel and are forced by a reciprocating screw into the mould cavity under high pressure.\n3. **Cooling/Solidification:** Molten polymer cools and freezes into the cavity shape inside water-cooled channels.\n4. **Ejection:** The mould opens and ejector pins push out the finished part (bottle caps, electronics housings, toys, automotive trims).",
+    "citation": {
+      "label": "Wikipedia · Injection moulding",
+      "url": "https://en.wikipedia.org/wiki/Injection_moulding"
+    }
+  },
+  "sem1_wp_2025_18_q7_s2": {
+    "text": "Describe the procedure of glass cutting and list safety precautions to be followed.",
+    "body": "**Procedure of Glass Cutting:**\n1. Clean the glass sheet free of dust/oil and lay it flat on a padded, level cutting table.\n2. Mark the exact cut line using a washable marker/straightedge.\n3. Lubricate a **carbide-wheel glass cutter** slightly with kerosene/light oil, hold nearly vertical, and draw **one single, firm, continuous score line** from edge to edge (never re-score).\n4. Position the score line directly over a wooden dowel/table edge (or use running pliers) and apply gentle downward pressure on both sides to snap cleanly.\n5. Lightly dull sharp cut edges using a silicon-carbide whetstone/sanding block.\n\n**Safety Precautions:** Wear **cut-resistant gloves**, **safety goggles**, closed shoes, and long sleeves; sweep tiny glass shards immediately into a rigid disposal container (never bare hands).",
+    "citation": {
+      "label": "Wikipedia · Glass cutter",
+      "url": "https://en.wikipedia.org/wiki/Glass_cutter"
+    }
+  },
+  "sem1_wp_2025_18_q8_s1": {
+    "text": "Compare arc welding and gas welding in terms of working principle, applications, and advantages.",
+    "body": "| Feature | Arc Welding (SMAW/MIG/TIG) | Gas Welding (Oxy-Acetylene) |\n|---|---|---|\n| **Heat Source** | High-temp electric arc (~3500–6000 °C) | Combustion flame of $\\text{O}_2 + \\text{C}_2\\text{H}_2$ (~3100–3300 °C) |\n| **Speed & Penetration** | **Faster**, deep penetration, narrow HAZ | Slower, wider heating zone |\n| **Applications** | Structural steel, pipelines, pressure vessels, heavy fabrication | Thin sheets, repair work, brazing, non-ferrous metals, portable field jobs |\n| **Advantages** | High strength, high productivity, versatile for thick plates | No electricity required, good flame control for thin metals and cutting |",
+    "citation": {
+      "label": "Wikipedia · Arc welding",
+      "url": "https://en.wikipedia.org/wiki/Arc_welding"
+    }
+  },
+  "sem1_wp_2025_18_q8_s2": {
+    "text": "What is brazing? How does it differ from soldering? Give examples of applications for both.",
+    "body": "**Brazing** joins two base metals (without melting them) by melting a non-ferrous **filler alloy above $450^\\circ\\text{C}$** that flows into the close-fitting joint gap by **capillary action**.\n\n**Brazing vs. Soldering:**\n| Aspect | Brazing | Soldering |\n|---|---|---|\n| **Filler Melting Temp** | **$> 450^\\circ\\text{C}$** (below base metal melting point) | **$< 450^\\circ\\text{C}$** |\n| **Joint Strength** | **High** (stronger, resists higher temperatures) | Low to moderate |\n| **Typical Fillers** | Brass, silver alloys, copper–phosphorus | Tin–lead, SAC (tin–silver–copper) |\n| **Applications** | HVAC copper piping, bicycle frames, carbide tool tips | Electronics PCBs, wire joints, plumbing leaks |",
+    "citation": {
+      "label": "Wikipedia · Brazing",
+      "url": "https://en.wikipedia.org/wiki/Brazing"
+    }
+  },
+  "sem1_wp_2025_18_q9_s1": {
+    "text": "Write short notes on: Flux in welding.",
+    "body": "**Flux in Welding:** A chemical cleaning/shielding substance (coated on electrodes, granular powder, or paste) that melts during welding to:\n- Dissolve and remove **surface oxides** and impurities from the molten pool.\n- Form a protective **gaseous shield and liquid slag blanket** preventing atmospheric oxygen/nitrogen contamination.\n- Stabilize the electric arc and slow cooling slightly for a cleaner, defect-free bead.\n*Examples:* Borax (brazing), rutile/basic coatings (SMAW), rosin (electronics soldering).",
+    "citation": {
+      "label": "Wikipedia · Flux (metallurgy)",
+      "url": "https://en.wikipedia.org/wiki/Flux_(metallurgy)"
+    }
+  },
+  "sem1_wp_2025_18_q9_s2": {
+    "text": "Write short notes on: Heat-affected zone in welding.",
+    "body": "**Heat-Affected Zone (HAZ):** The narrow region of **unmelted base metal** immediately adjacent to the weld fusion boundary whose **microstructure and mechanical properties** are altered by the intense thermal cycle of welding (grain coarsening, softening, phase transformation, or hardening/brittleness). High heat input widens the HAZ and increases susceptibility to distortion, residual stress, and cracking.",
+    "citation": {
+      "label": "Wikipedia · Heat-affected zone",
+      "url": "https://en.wikipedia.org/wiki/Heat-affected_zone"
+    }
+  },
+  "sem1_wp_2024_28_q2_s2": {
+    "text": "List any five tools used in sheet metal working and describe their functions briefly.",
+    "body": "**Five Common Sheet Metal Tools and Functions:**\n1. **Snips (Straight / Aviation):** Hand shears for cutting straight and curved sheet-metal profiles.\n2. **Scriber:** Hardened steel needle for scribing accurate layout lines on metal sheets.\n3. **Wooden / Rubber Mallet:** Soft-faced hammer for bending, folding, and flattening sheets without denting or stretching them.\n4. **Stakes (Hatchet, Bick-iron, Funnel):** Shaped steel anvils supporting sheets during bending, hemming, and seaming.\n5. **Groover / Hand Seamer:** Forms clean, tight locked seams along overlapping sheet edges.",
+    "citation": {
+      "label": "Wikipedia · Sheet metal",
+      "url": "https://en.wikipedia.org/wiki/Sheet_metal"
+    }
+  },
+  "sem1_wp_2024_28_q3_s1": {
+    "text": "Describe the steps involved in manufacturing a funnel using sheet metal.",
+    "body": "**Steps to Manufacture a Sheet Metal Funnel:**\n1. **Design & Specification:** Decide top cone diameter $D$, bottom opening diameter $d$, slant height $L$, stem/spout length, and seam/hem allowance.\n2. **Radial-Line Development:** Extend cone sides to the apex $O$ to find slant radii $R_1$ and $R_2$. Compute sector angle $\\theta = \\dfrac{D}{2R_1}\\times 360^\\circ$, then swing concentric arcs of radii $R_1, R_2$ plus seam flap allowances.\n3. **Spout Layout:** Develop a rectangle (or slight taper) matching circumference $\\pi d$ and desired spout height with seam allowance.\n4. **Cutting:** Cut both developed blanks cleanly using straight/curved snips and notch corners.\n5. **Forming:** Roll the cone body over a **funnel stake** and roll the spout on a **round/mandrel stake** using a mallet.\n6. **Joining & Finishing:** Close longitudinal seams by grooved seaming or soldering, wire/hem the top rim for strength, join the spout to the cone neck via soldering, and file away sharp burrs.",
+    "citation": {
+      "label": "Wikipedia · Sheet metal",
+      "url": "https://en.wikipedia.org/wiki/Sheet_metal"
+    }
+  },
+  "sem1_wp_2024_28_q3_s2": {
+    "text": "Explain the process of arc welding and list the safety precautions to be followed during the operation.",
+    "body": "**Arc Welding Process (SMAW):**\nAn electric power source (AC/DC) creates a high-current, low-voltage **electric arc** between a flux-coated consumable electrode and the grounded workpiece. Intense arc heat (~3500–6000 °C) melts both the base-metal edges and the electrode core, forming a molten weld pool shielded by gases and slag produced by the burning flux. Upon cooling, the slag chips off cleanly to reveal a fused weld bead.\n\n**Safety Precautions:**\n- Use a dark **welding helmet/shield** (never look at the arc unprotected — prevents arc eye).\n- Wear leather apron, dry insulated gloves, safety shoes, and full-sleeve cotton clothes (avoid synthetics).\n- Ensure good **fume ventilation**, dry floors (prevent electric shock), and keep fire extinguishers nearby away from flammables.",
+    "citation": {
+      "label": "Wikipedia · Arc welding",
+      "url": "https://en.wikipedia.org/wiki/Arc_welding"
+    }
+  },
+  "sem1_wp_2024_28_q4_s1": {
+    "text": "List out different types of patterns used in foundry practice? Explain any three with advantages.",
+    "body": "**Common Foundry Patterns:** Single-piece (solid), split (two-piece), match-plate, cope-and-drag, gated, sweep, loose-piece, and skeleton patterns.\n\n**Three Examples & Advantages:**\n1. **Solid (Single-Piece) Pattern:** Simplest, cheapest, made as one unit for flat-backed shapes (*advantage:* lowest cost, easy moulding for simple jobs).\n2. **Split (Two-Piece) Pattern:** Divided along a parting plane and aligned with **dowel pins** (*advantage:* enables easy withdrawal of complex symmetrical shapes such as cylinders and pulleys).\n3. **Match-Plate Pattern:** Cope and drag halves mounted on opposite sides of one plate with built-in gating (*advantage:* high accuracy and rapid **mass production** on moulding machines).",
+    "citation": {
+      "label": "Wikipedia · Pattern (casting)",
+      "url": "https://en.wikipedia.org/wiki/Pattern_(casting)"
+    }
+  },
+  "sem1_wp_2024_28_q4_s2": {
+    "text": "Explain the steps involved in sand casting, starting from pattern preparation to cleaning of the final casting.",
+    "body": "**Complete Steps in Sand Casting:**\n1. **Pattern making:** Design and build pattern with shrinkage, draft, machining, and shake allowances.\n2. **Moulding sand preparation:** Mix silica sand, clay binder (bentonite), moisture, and additives.\n3. **Mould making:** Ram sand around the pattern inside drag and cope flasks; place locating pins.\n4. **Gating, riser & venting:** Cut pouring basin, sprue, runner, ingates, riser, and vent channels.\n5. **Pattern withdrawal & core setting:** Remove pattern halves cleanly; insert dried sand cores for internal cavities.\n6. **Closing & clamping:** Align and weight/clamp cope over drag.\n7. **Melting & pouring:** Pour molten metal smoothly until the riser fills.\n8. **Cooling & solidification:** Allow complete solidification and shrinkage compensation via riser.\n9. **Shakeout & fettling:** Break out sand, cut off gates/risers, shot-blast/grind rough fins, and inspect for defects.",
+    "citation": {
+      "label": "Wikipedia · Sand casting",
+      "url": "https://en.wikipedia.org/wiki/Sand_casting"
+    }
+  },
+  "sem1_wp_2024_28_q5_s1": {
+    "text": "Describe various types of molding sands and mention their properties and uses.",
+    "body": "**Types of Moulding Sands & Uses:**\n1. **Green Sand:** Moist mixture of silica sand + clay + water (~4–8%). Cheap, reusable, good collapsibility; used for light/medium ferrous & non-ferrous castings.\n2. **Dry Sand:** Green sand baked in ovens before pouring. Stronger, resists erosion, gives cleaner finish; used for large/heavy castings.\n3. **Loam Sand:** High clay content (~50%) applied wet like plaster. Used for large cylindrical/bell castings using sweep patterns.\n4. **Facing Sand:** Fine fresh sand coating directly against the pattern for smooth casting surface finish.\n5. **Backing Sand:** Reused floor sand filling the bulk of the flask behind facing sand for economy.\n6. **Core Sand:** Silica sand mixed with organic binders (linseed oil, resin) for high strength & collapsibility inside hollow cores.\n7. **Parting Sand:** Dry, clay-free silica dusted on parting planes so cope and drag separate cleanly.\n\n**Key Properties:** Permeability, cohesiveness (green/dry strength), refractoriness, flowability, and collapsibility.",
+    "citation": {
+      "label": "Wikipedia · Molding sand",
+      "url": "https://en.wikipedia.org/wiki/Molding_sand"
+    }
+  },
+  "sem1_wp_2024_28_q5_s2": {
+    "text": "List and describe the functions of any six tools used in pattern making and foundry practice.",
+    "body": "**Six Foundry & Pattern-Making Tools:**\n1. **Shovel / Riddle (Sieve):** Mixing, transferring, and screening sand free of lumps and foreign scraps.\n2. **Rammer (Peen & Flat):** Compacting moulding sand firmly around the pattern inside flasks.\n3. **Strike-Off Bar:** Straight edge used to level excess sand flush with the top of the flask.\n4. **Vent Wire:** Thin steel rod pierced into rammed sand to allow steam and gases to escape during pouring.\n5. **Trowel / Slick / Lifter:** Shaping, repairing, and smoothing mould cavity walls and loose sand.\n6. **Sprue Pin & Draw Spike:** Sprue pin forms the vertical pouring channel; draw spike lifts wooden patterns out gently.",
+    "citation": {
+      "label": "Wikipedia · Sand casting",
+      "url": "https://en.wikipedia.org/wiki/Sand_casting"
+    }
+  },
+  "sem1_wp_2024_28_q6_s1": {
+    "text": "Describe the various types of files and their uses in fitting practice.",
+    "body": "**Classification of Files (Fitting Shop):**\n- *By cross-section:* **Flat** (general surfaces), **Square** (keyways, slots), **Triangular** (60° corners, saw teeth), **Round/Rat-tail** (enlarging holes, fillets), **Half-round** (curved & flat surfaces), **Knife-edge** (acute narrow slots).\n- *By cut:* **Single-cut** (smooth finishing, soft metals), **Double-cut** (faster stock removal on steel), **Rasp-cut** (wood/leather/soft plastics).\n- *By grade (spacing):* **Rough, Bastard, Second-cut, Smooth, Dead-smooth**.",
+    "citation": {
+      "label": "Wikipedia · File (tool)",
+      "url": "https://en.wikipedia.org/wiki/File_(tool)"
+    }
+  },
+  "sem1_wp_2024_28_q6_s2": {
+    "text": "Explain the safety precautions that must be observed in a fitting shop. Also explain the difference between cross filing and draw filing.",
+    "body": "**Fitting Shop Safety Precautions:**\n- Clamp workpieces tightly in the bench vice; never hold metal in hand while filing or hacksawing.\n- Ensure every file has a **firmly fitted wooden handle** (never use a file without a handle).\n- Clear metal filings with a **file card or bench brush**—never blow with mouth or wipe with bare hands.\n- Wear safety goggles and closed shoes; keep floor clean of sharp off-cuts.\n\n**Cross Filing vs. Draw Filing:**\n| Aspect | Cross Filing | Draw Filing |\n|---|---|---|\n| **Motion** | Pushed **forward at ~45°–90°** across the work length | Pulled **sideways along the length** with both hands gripping the file ends |\n| **Purpose** | Rapid **stock removal** and rough flattening | **Fine finishing**, removing cross-file scratches for high flatness |",
+    "citation": {
+      "label": "Wikipedia · File (tool)",
+      "url": "https://en.wikipedia.org/wiki/File_(tool)"
+    }
+  },
+  "sem1_wp_2024_28_q7_s1": {
+    "text": "Describe the various forging operations performed in a smithy shop.",
+    "body": "**Common Forging (Smithy) Operations:**\n1. **Upsetting (Jumping):** Increasing cross-sectional area while decreasing length by axial hammering (e.g., bolt heads).\n2. **Drawing Down (Fullering):** Decreasing cross-section and increasing length by hammering between flat dies/fullers.\n3. **Bending:** Forming curves or sharp angles over an anvil beak or horn.\n4. **Punching & Drifting:** Creating a hole with a tapered punch and enlarging/sizing it with a drift.\n5. **Cutting / Chisel-work:** Dividing hot stock with hot/cold chisels over a hardy.\n6. **Swaging & Forge Welding:** Smoothing circular sections with swages; joining heated clean metals by hammering.",
+    "citation": {
+      "label": "Wikipedia · Forging",
+      "url": "https://en.wikipedia.org/wiki/Forging"
+    }
+  },
+  "sem1_wp_2024_28_q7_s2": {
+    "text": "Explain the differences between hot working and cold working processes with examples.",
+    "body": "| Aspect | Hot Working | Cold Working |\n|---|---|---|\n| **Temperature** | Above recrystallization temperature ($T_R$) | Below $T_R$ (room temp) |\n| **Strength / Ductility** | Soft, ductile, refines grains | Work-hardens (↑ strength, ↓ ductility) |\n| **Surface & Tolerances** | Oxide scale, rougher finish | Smooth, bright, tight tolerances |\n| **Energy / Press Load** | Lower forming forces | Higher forming forces |\n| **Examples** | Hot rolling, forging, hot extrusion | Wire drawing, cold rolling, bending, coining |",
+    "citation": {
+      "label": "Wikipedia · Work hardening",
+      "url": "https://en.wikipedia.org/wiki/Work_hardening"
+    }
+  },
+  "sem1_wp_2024_28_q8_s1": {
+    "text": "Discuss the process of seasoning of wood. What are the different methods of seasoning and why is it important in carpentry work?",
+    "body": "**Seasoning of Wood** is the controlled removal of excess free and bound **moisture** from freshly felled timber down to an equilibrium level (~10–15%) suited to service conditions.\n\n**Why Important:** Reduces weight, increases **strength, stiffness, and durability**, prevents **warping, cracking, and shrinkage** after carpentry assembly, improves glue/paint adhesion, and resists **fungal decay and insect attack**.\n\n**Methods of Seasoning:**\n1. **Natural (Air) Seasoning:** Stacking timber with spacing stickers under shaded, ventilated sheds for months to years (*cheap, uniform, slow*).\n2. **Artificial (Kiln) Seasoning:** Heated, humidity-controlled chambers dry timber in days/weeks (*fast, precise moisture control, higher cost*).\n3. **Water / Boiling / Chemical Seasoning:** Submerging or steaming logs to leach sap rapidly prior to drying.",
+    "citation": {
+      "label": "Wikipedia · Wood drying",
+      "url": "https://en.wikipedia.org/wiki/Wood_drying"
+    }
+  },
+  "sem1_wp_2024_28_q8_s2": {
+    "text": "Describe the various tools used in carpentry and their specific functions.",
+    "body": "**Major Carpentry Tools and Functions:**\n- **Marking & Measuring:** Steel rule, try square (90° checks), bevel gauge, marking gauge (parallel lines), mortise gauge, compass.\n- **Cutting (Saws):** Rip saw (along grain), cross-cut saw (across grain), tenon/back saw (fine joinery), coping saw (curves).\n- **Planing:** Jack plane (rough flattening), smoothing plane (fine surface), rebate/plough plane (grooves).\n- **Chiseling:** Firmer chisel (general paring), mortise chisel (chopping deep slots), mallet (striking wooden handles).\n- **Holding & Boring:** Carpenter's vice, C-clamp, hand drill/brace with auger bits.",
+    "citation": {
+      "label": "Wikipedia · Carpentry",
+      "url": "https://en.wikipedia.org/wiki/Carpentry"
+    }
+  },
+  "sem1_wp_2024_38_q2_s1": {
+    "text": "Explain the comparison between Casting and Machining in terms of process, cost, accuracy, and material wastage.",
+    "body": "| Criterion | Casting | Machining |\n|---|---|---|\n| **Process** | Pour molten metal into a mould cavity to solidify | Remove unwanted material as chips with cutting tools |\n| **Cost** | Economical for **complex shapes & high volumes** (low per-unit after tooling) | Economical for **small batches & high-precision parts** |\n| **Accuracy & Finish** | Moderate (sand casting); higher in die/investment casting | **Very high** tolerances (±0.01 mm) and smooth finish |\n| **Material Wastage** | Low (sprues/risers are **remelted and reused**) | Higher (chips/swarf require recycling) |",
+    "citation": {
+      "label": "Wikipedia · Casting (metalworking)",
+      "url": "https://en.wikipedia.org/wiki/Casting_(metalworking)"
+    }
+  },
+  "sem1_wp_2024_38_q2_s2": {
+    "text": "Explain Friction Stir Welding (FSW) as an advanced joining process. Describe its working principle.",
+    "body": "**Friction Stir Welding (FSW)** is an advanced **solid-state** joining process invented in 1991 for aluminum, magnesium, copper, and dissimilar alloys.\n\n**Working Principle:** A non-consumable **rotating cylindrical tool** with a profiled **pin (probe)** and larger **shoulder** is plunged into the joint line between two tightly clamped plates. Frictional heat from the shoulder softens the metal **without melting it** (below solidus). As the tool traverses along the seam, the pin mechanically stirs and plasticizes material from the leading edge to the trailing edge, forging a dense, fine-grained weld.\n\n**Advantages:** No filler wire/shielding gas, zero solidification cracking/porosity, minimal distortion, and excellent joint strength (aerospace fuselages, EV battery trays, shipbuilding).",
+    "citation": {
+      "label": "Wikipedia · Friction stir welding",
+      "url": "https://en.wikipedia.org/wiki/Friction_stir_welding"
+    }
+  },
+  "sem1_wp_2024_38_q3_s1": {
+    "text": "Explain the comparison between casting and forming with respect to their material applications, dimensional accuracy, and cost-effectiveness.",
+    "body": "| Criterion | Casting | Metal Forming (Forging/Rolling/Extrusion) |\n|---|---|---|\n| **Materials** | Wide range including **brittle** alloys (cast iron) and complex superalloys | Requires **ductile** metals (low-carbon steel, Al, Cu, Ti) |\n| **Dimensional Accuracy** | Moderate (needs machining allowance for tight fits) | Good to very high (especially cold forming) |\n| **Grain Structure & Strength** | Random/dendritic grains; possible porosity | **Refined, continuous grain flow** → superior toughness & fatigue strength |\n| **Cost-Effectiveness** | Best for **intricate internal cavities** & large housings | Best for **high-volume wrought shapes** and load-bearing parts |",
+    "citation": {
+      "label": "Wikipedia · Forging",
+      "url": "https://en.wikipedia.org/wiki/Forging"
+    }
+  },
+  "sem1_wp_2024_38_q3_s2": {
+    "text": "Explain the comparison between Additive Manufacturing (3D Printing) and Subtractive Manufacturing in terms of material usage, design flexibility, and typical applications.",
+    "body": "| Criterion | Additive Manufacturing (3D Printing) | Subtractive Manufacturing (CNC/Milling) |\n|---|---|---|\n| **Material Usage** | **Minimal waste** — builds layer by layer | Higher waste — cuts chips from solid billet |\n| **Design Flexibility** | **Extremely high** (internal lattices, hollow channels, organic geometry) | Restricted by tool access, cutter radius, and clamping |\n| **Typical Applications** | Rapid prototypes, aerospace brackets, custom medical implants | High-strength precision shafts, housings, engine blocks, mass batches |",
+    "citation": {
+      "label": "Wikipedia · 3D printing",
+      "url": "https://en.wikipedia.org/wiki/3D_printing"
+    }
+  },
+  "sem1_wp_2024_38_q4_s1": {
+    "text": "Explain the step-by-step procedure to make a mortise and tenon joint.",
+    "body": "**Step-by-Step Procedure for a Mortise and Tenon Joint:**\n1. **Plan & Square Stock:** Plane timber pieces straight, flat, and square to required dimensions.\n2. **Mark Out:** Use try square, steel rule, and **mortise gauge** (set to ~1/3 stock thickness) to scribe the mortise slot on one piece and matching tenon cheeks/shoulders on the other.\n3. **Cut the Mortise:** Clamp firmly; chop waste cleanly using a **mortise chisel** and mallet from both faces (or drill pilot holes first) down to exact depth, paring walls square.\n4. **Cut the Tenon:** Saw along cheek lines using a **tenon saw** down to the shoulder line; turn flat and saw off shoulder cheeks cleanly.\n5. **Test Fit & Trim:** Dry-fit carefully—never force-hammer. Trim tight spots lightly with a firmer chisel/shoulder plane until a snug push fit is achieved.\n6. **Assemble & Finish:** Apply wood glue evenly, clamp square (check diagonals), wipe excess glue, and plane/sand flush after curing.",
+    "citation": {
+      "label": "Wikipedia · Woodworking joint",
+      "url": "https://en.wikipedia.org/wiki/Woodworking_joint"
+    }
+  },
+  "sem1_wp_2024_38_q4_s2": {
+    "text": "Discuss the importance of proper seasoning of wood in carpentry. What are the common methods used for seasoning wood?",
+    "body": "**Seasoning** removes excess moisture from green timber (~10–15% target equilibrium). **Importance:** Increases strength and stiffness, prevents warping/splitting/shrinkage, lowers transport weight, improves paint/glue bonding, and resists fungal/insect decay.\n\n**Common Methods:**\n- **Natural (Air) Seasoning:** Stacked with spacers under open shaded sheds for months/years (low cost, slow).\n- **Artificial (Kiln) Seasoning:** Temperature- and humidity-controlled drying chambers (days/weeks, exact moisture control).\n- **Water / Boiling / Chemical Seasoning:** Leaches sap rapidly before drying.",
+    "citation": {
+      "label": "Wikipedia · Wood drying",
+      "url": "https://en.wikipedia.org/wiki/Wood_drying"
+    }
+  },
+  "sem1_wp_2024_38_q5_s1": {
+    "text": "Describe the process of injection moulding. Include the materials used, steps involved, and key advantages.",
+    "body": "**Injection Moulding** shapes thermoplastics rapidly inside water-cooled closed metal dies.\n- **Materials Used:** PP, PE, ABS, PVC, Nylon (PA), Polycarbonate (PC), Polystyrene (PS).\n- **Steps Involved:** (1) **Clamping** the split mould; (2) **Melting & Injection** via heated barrel and reciprocating screw; (3) **Packing/Holding** under pressure to offset shrinkage; (4) **Cooling/Solidification**; (5) **Mould Opening & Ejection** by ejector pins.\n- **Key Advantages:** Very fast cycle times, tight repeatability, intricate shapes with inserts/ribs, minimal finishing waste, and low per-part cost at high volume.",
+    "citation": {
+      "label": "Wikipedia · Injection moulding",
+      "url": "https://en.wikipedia.org/wiki/Injection_moulding"
+    }
+  },
+  "sem1_wp_2024_38_q5_s2": {
+    "text": "Compare thermoplastics and thermosetting plastics in the context of moulding. Provide examples of each.",
+    "body": "| Property | Thermoplastics | Thermosetting Plastics |\n|---|---|---|\n| **Structure** | Linear / branched chains (weak secondary bonds) | Heavily **cross-linked 3D network** |\n| **Effect of Heat** | **Soften on heating, harden on cooling** (reversible) | **Decompose/char** on reheating (irreversible cure) |\n| **Recyclability** | **Recyclable** / remouldable | Not remouldable |\n| **Typical Moulding** | Injection moulding, extrusion, blow moulding | Compression & transfer moulding |\n| **Examples** | PE, PP, PVC, ABS, PET, Nylon | Bakelite (phenolic), Epoxy, Melamine, Polyester |",
+    "citation": {
+      "label": "Wikipedia · Thermoplastic",
+      "url": "https://en.wikipedia.org/wiki/Thermoplastic"
+    }
+  },
+  "sem1_wp_2024_38_q6_s1": {
+    "text": "Explain the safety precautions and tools required for cutting glass accurately.",
+    "body": "**Tools Required:** Carbide-wheel glass cutter, straightedge/T-square, padded level worktable, light cutting oil/kerosene, running pliers (or wooden dowel), silicone-carbide whetstone/sanding block, and brush.\n\n**Safety Precautions:** Wear **cut-resistant gloves**, **safety goggles**, closed shoes, and long sleeves; avoid bare-hand contact with freshly scored edges; never catch falling glass; sweep and dispose of shards immediately in a rigid labeled container.",
+    "citation": {
+      "label": "Wikipedia · Glass cutter",
+      "url": "https://en.wikipedia.org/wiki/Glass_cutter"
+    }
+  },
+  "sem1_wp_2024_38_q6_s2": {
+    "text": "Describe the step-by-step method to cut a straight line on a sheet of glass.",
+    "body": "**Straight-Line Glass Cutting Procedure:**\n1. Clean the glass sheet thoroughly and lay it flat on a padded surface.\n2. Position a clamped/weighted straightedge along the measured mark (accounting for cutter offset ~2–3 mm).\n3. Dip the cutter wheel lightly in kerosene/cutting oil, hold upright, and pull **one smooth, continuous score** from edge to edge with steady pressure (listen for a soft crisp zip; never re-score).\n4. Place the score line directly over a wooden dowel/table edge (or grip with running pliers) and apply gentle downward pressure symmetrically on both sides to snap cleanly.\n5. Lightly blunt sharp cut edges with a whetstone.",
+    "citation": {
+      "label": "Wikipedia · Glass cutter",
+      "url": "https://en.wikipedia.org/wiki/Glass_cutter"
+    }
+  },
+  "sem1_wp_2024_38_q7_s1": {
+    "text": "Differentiate between arc welding and gas welding in terms of heat source, equipment, and applications.",
+    "body": "| Aspect | Arc Welding | Gas Welding (Oxy-Acetylene) |\n|---|---|---|\n| **Heat Source** | Electric arc (~3500–6000 °C) | Combustion of $\\text{O}_2 + \\text{C}_2\\text{H}_2$ (~3100–3300 °C) |\n| **Equipment** | AC/DC transformer/inverter, electrode holder, cables, clamp, coated electrodes | $\\text{O}_2$ & $\\text{C}_2\\text{H}_2$ cylinders, regulators, hoses, flash arrestors, torch/nozzle |\n| **Applications** | Structural steel, pipelines, pressure vessels, heavy plates | Thin sheet metal, auto repair, brazing, portable field work |",
+    "citation": {
+      "label": "Wikipedia · Arc welding",
+      "url": "https://en.wikipedia.org/wiki/Arc_welding"
+    }
+  },
+  "sem1_wp_2024_38_q7_s2": {
+    "text": "Describe the safety precautions to be followed during arc welding.",
+    "body": "**Arc Welding Safety Precautions:**\n- Wear a proper shade **welding helmet/shield** to prevent UV/IR arc-eye burns.\n- Use dry **leather gloves**, leather apron, safety boots, and non-synthetic full clothing.\n- Stand on a **dry insulated surface**, inspect cable insulation, and ensure proper earthing.\n- Provide **local exhaust ventilation** against fumes and remove flammable materials/fuels from the spark zone.\n- Chip hot slag away from your face while wearing clear goggles.",
+    "citation": {
+      "label": "Wikipedia · Arc welding",
+      "url": "https://en.wikipedia.org/wiki/Arc_welding"
+    }
+  },
+  "sem1_wp_2024_38_q8_s1": {
+    "text": "Explain the brazing process and mention the common materials used for filler metal.",
+    "body": "**Brazing** joins closely fitted base metals **without melting them** by drawing a molten non-ferrous **filler alloy (melting point $> 450^\\circ\\text{C}$)** into the joint via **capillary action** with the help of flux (e.g., borax) to remove oxides.\n\n**Common Filler Metals:**\n- **Copper–zinc (brass / spelter)** alloys\n- **Silver brazing alloys** (Ag–Cu–Zn)\n- **Copper–phosphorus** alloys (for copper-to-copper HVAC joints)\n- **Aluminum–silicon** alloys (for aluminum brazing)",
+    "citation": {
+      "label": "Wikipedia · Brazing",
+      "url": "https://en.wikipedia.org/wiki/Brazing"
+    }
+  },
+  "sem1_wp_2024_38_q8_s2": {
+    "text": "List the advantages and limitations of brazing compared to welding.",
+    "body": "**Advantages of Brazing over Welding:**\n- Joins **dissimilar metals** easily (e.g., copper to steel, carbide tips to steel shanks).\n- Lower heat input → **minimal distortion**, residual stress, and smaller HAZ.\n- Clean, smooth, leak-tight joints requiring little or no post-finishing.\n- Easily automated for mass production (furnace/induction brazing).\n\n**Limitations:**\n- **Lower strength** than a full-penetration fusion weld for heavy structural loads.\n- Unsuitable for high-temperature service approaching the filler's melting point.\n- Requires tight joint clearances (0.025–0.15 mm) and thorough pre-cleaning/fluxing.",
+    "citation": {
+      "label": "Wikipedia · Brazing",
+      "url": "https://en.wikipedia.org/wiki/Brazing"
+    }
+  },
+  "sem1_wp_2024_38_q9_s1": {
+    "text": "CNC Machining",
+    "body": "**CNC Machining:** Computer Numerical Control machining executes programmed **G-code** (tool motion) and **M-code** (spindle, coolant, tool change) commands via closed-loop servo controllers to shape metal/plastic parts with high precision (±0.01 mm), repeatability, and surface finish across lathes, mills, and multi-axis centers.",
+    "citation": {
+      "label": "Wikipedia · Numerical control",
+      "url": "https://en.wikipedia.org/wiki/Numerical_control"
+    }
+  },
+  "sem1_wp_2024_38_q9_s2": {
+    "text": "Plastic Mouldings",
+    "body": "**Plastic Mouldings:** Manufacturing processes that shape heated polymers inside closed dies—including **injection moulding** (thermoplastics like caps/housings), **blow moulding** (hollow bottles), **compression moulding** (thermosets like switches), **extrusion** (pipes/films), and **rotational moulding** (water tanks).",
+    "citation": {
+      "label": "Wikipedia · Injection moulding",
+      "url": "https://en.wikipedia.org/wiki/Injection_moulding"
+    }
+  },
+  "sem1_wp_2024_38_q9_s3": {
+    "text": "Soldering process",
+    "body": "**Soldering Process:** Joining metals below **$450^\\circ\\text{C}$** by melting a tin–lead or lead-free (Sn–Ag–Cu) filler alloy with flux (e.g., rosin) so it wets clean base surfaces and flows by capillary action without melting them. Essential for PCBs, wire harnesses, and thin sheet-metal seams.",
+    "citation": {
+      "label": "Wikipedia · Soldering",
+      "url": "https://en.wikipedia.org/wiki/Soldering"
+    }
+  },
+  "sem1_wp_2024_38_q9_s4": {
+    "text": "Carpentry",
+    "body": "**Carpentry:** The woodworking trade involving seasoning, marking, sawing, planing, chiseling, and joining timber (lap, mortise-and-tenon, dovetail, mitre joints) for building construction, formwork, doors/windows, and furniture.",
+    "citation": {
+      "label": "Wikipedia · Carpentry",
+      "url": "https://en.wikipedia.org/wiki/Carpentry"
+    }
+  },
+  "sem1_wp_2026_100206_q2_s1": {
+    "text": "Explain the various types of sheet metal materials used in workshop practice. Mention their properties and applications.",
+    "body": "**Common Sheet Metal Materials (Properties & Applications):**\n1. **Galvanized Iron (GI):** Zinc-coated mild steel; rust-resistant, affordable, easy to solder → ducts, water tanks, roofing, boxes.\n2. **Mild Steel (Black Iron):** Strong, cheap, weldable, corrodes easily → cabinets, vehicle panels, enclosures.\n3. **Stainless Steel (SS):** Excellent corrosion resistance, hygienic, attractive finish → kitchenware, medical/food-processing equipment.\n4. **Aluminum Sheets:** Lightweight, corrosion-resistant, good conductivity → aircraft skins, HVAC fins, reflectors.\n5. **Copper & Brass:** High electrical/thermal conductivity, ductile, anti-corrosive → heat exchangers, busbars, decorative items.\n6. **Tinplate:** Tin-coated thin steel; non-toxic, easy to solder → food cans and containers.",
+    "citation": {
+      "label": "Wikipedia · Sheet metal",
+      "url": "https://en.wikipedia.org/wiki/Sheet_metal"
+    }
+  },
+  "sem1_wp_2026_100206_q2_s2": {
+    "text": "Describe the tools used in sheet metal work with their functions.",
+    "body": "**Sheet Metal Tools & Functions:**\n- *Measuring/Marking:* Steel rule, try square, **scriber** (layout lines), **divider** (arcs/circles), **trammel** (large circles), **SWG wire gauge** (thickness).\n- *Cutting:* **Straight & aviation snips**, cold chisel, bench shear.\n- *Forming/Supporting:* **Wooden/rubber mallet**, ball-peen hammer, **stakes** (hatchet, bick-iron, funnel, blowhorn).\n- *Joining/Finishing:* **Groover/hand seamer**, soldering iron, rivet set, flat file.",
+    "citation": {
+      "label": "Wikipedia · Sheet metal",
+      "url": "https://en.wikipedia.org/wiki/Sheet_metal"
+    }
+  },
+  "sem1_wp_2026_100206_q3_s1": {
+    "text": "Explain the basic sheet metal operations.",
+    "body": "**Basic Sheet Metal Operations:**\n1. **Scribing / Layout:** Marking developed geometry onto sheet stock.\n2. **Shearing / Cutting:** Separating sheet with snips or bench shears.\n3. **Notching:** Removing small corner pieces so flaps fold cleanly without overlap.\n4. **Bending / Folding:** Forming flanges or angled walls over stakes or press brakes.\n5. **Hemming / Wiring:** Folding/rolling edges over (or around wire) for safety and stiffness.\n6. **Punching / Piercing & Blanking:** Creating holes or cutting out shaped blanks using punch and die.\n7. **Seaming & Soldering/Riveting:** Locking edges together to form leak-tight seams.",
+    "citation": {
+      "label": "Wikipedia · Sheet metal",
+      "url": "https://en.wikipedia.org/wiki/Sheet_metal"
+    }
+  },
+  "sem1_wp_2026_100206_q3_s2": {
+    "text": "Explain the procedure for fabrication of a hexagonal box with a cap using sheet metal.",
+    "body": "**Fabricating a Hexagonal Box with Cap:**\n1. Decide side $s$, height $H$, cap flange $h_c$, and seam/hem allowances ($5\\text{–}8\\text{ mm}$).\n2. Develop **6 contiguous rectangular faces** ($s\\times H$) on GI sheet plus seam flap, top hem allowance, and base tabs (repeat with $s + 1\\text{ mm}$ clearance and skirt $h_c$ for the cap).\n3. Mark out cleanly with rule, try square, scriber, and divider; cut outer profile with snips and **notch corners**.\n4. Fold top hem on a hatchet stake; bend each corner at $120^\\circ$ interior angle with a mallet.\n5. Lock/solder the vertical seam and base plate; assemble cap corners similarly.\n6. Deburr edges with a flat file and check snug cap fit.",
+    "citation": {
+      "label": "Wikipedia · Sheet metal",
+      "url": "https://en.wikipedia.org/wiki/Sheet_metal"
+    }
+  },
+  "sem1_wp_2026_100206_q4_s1": {
+    "text": "Classify the joining processes and explain Brazing and Soldering.",
+    "body": "**Classification of Joining Processes:**\n1. **Liquid-state (Fusion):** Arc, gas, thermit, laser, resistance welding.\n2. **Solid–liquid state:** **Brazing** and **soldering**.\n3. **Solid-state:** Forge, friction, friction-stir, ultrasonic welding.\n4. **Mechanical / Adhesive:** Bolts, rivets, adhesives.\n\n- **Brazing:** Capillary joining using non-ferrous filler melting **above $450^\\circ\\text{C}$** (base metals unmelted); strong joints for HVAC pipes, carbide tips, bicycle frames.\n- **Soldering:** Capillary joining using filler melting **below $450^\\circ\\text{C}$** (tin–lead/lead-free); ideal for electronics PCBs and light sheet seams.",
+    "citation": {
+      "label": "Wikipedia · Welding",
+      "url": "https://en.wikipedia.org/wiki/Welding"
+    }
+  },
+  "sem1_wp_2026_100206_q4_s2": {
+    "text": "Explain Arc Welding and Gas Welding with their advantages and applications.",
+    "body": "- **Arc Welding (SMAW/MIG/TIG):** Uses an electric arc (~3500–6000 °C) between electrode and workpiece with flux/gas shielding. *Advantages:* High speed, deep penetration, strong joints. *Applications:* Bridges, pipelines, pressure vessels, heavy steelwork.\n- **Gas Welding (Oxy-Acetylene):** Uses oxygen–acetylene combustion flame (~3100–3300 °C) with manual filler rod. *Advantages:* Portable (no electricity), good heat control for thin sheets, cutting/brazing versatility. *Applications:* Thin sheet metal, repair work, plumbing, auto bodywork.",
+    "citation": {
+      "label": "Wikipedia · Arc welding",
+      "url": "https://en.wikipedia.org/wiki/Arc_welding"
+    }
+  },
+  "sem1_wp_2026_100206_q5_s1": {
+    "text": "Explain the different pattern materials and types of patterns used in foundry practice.",
+    "body": "**Pattern Materials:** **Wood** (teak, pine, mahogany — cheap, easy to shape, absorbs moisture), **Metal** (cast iron, Al, brass — durable for mass production), **Plastics/Resins** (lightweight, wear-resistant), **Wax** (investment casting), **Plaster/POP** (master prototypes).\n\n**Pattern Types:** Solid (single-piece), Split (two-piece with dowels), Match-plate (mass production), Cope-and-drag, Gated, Sweep (large axisymmetric moulds), Loose-piece (undercuts), and Skeleton patterns.",
+    "citation": {
+      "label": "Wikipedia · Pattern (casting)",
+      "url": "https://en.wikipedia.org/wiki/Pattern_(casting)"
+    }
+  },
+  "sem1_wp_2026_100206_q5_s2": {
+    "text": "Describe the Sand-Casting process with neat sketch.",
+    "body": "**Sand Casting Process** *(sketch cope, drag, pouring basin, sprue, runner, gate, mould cavity, core, riser)*:\n1. Build pattern with shrinkage, draft, and machining allowances.\n2. Pack damp moulding sand (silica + clay + water) in drag and cope flasks around the pattern.\n3. Cut pouring basin, sprue, runner, ingates, riser, and vent holes.\n4. Withdraw pattern cleanly; place dried sand core if hollow.\n5. Close/clamp cope over drag and pour molten metal steadily until riser fills.\n6. After solidification, break out sand (**shakeout**), trim gates/risers, and clean/grind (**fettling**).",
+    "citation": {
+      "label": "Wikipedia · Sand casting",
+      "url": "https://en.wikipedia.org/wiki/Sand_casting"
+    }
+  },
+  "sem1_wp_2026_100206_q6_s1": {
+    "text": "Explain the various fitting tools used in a fitting shop and their functions.",
+    "body": "**Common Fitting Shop Tools:**\n- *Holding:* **Bench vice**, C-clamp, hand vice.\n- *Marking & Measuring:* **Surface plate**, **V-block**, **scribber & try square**, **divider/calipers**, **vernier caliper/micrometer**, **centre punch**.\n- *Cutting & Finishing:* **Hacksaw** (cutting stock), **files** (shaping/smoothing), **cold chisels** (chipping), **drills & taps/dies** (holes & internal/external threads).",
+    "citation": {
+      "label": "Wikipedia · File (tool)",
+      "url": "https://en.wikipedia.org/wiki/File_(tool)"
+    }
+  },
+  "sem1_wp_2026_100206_q6_s2": {
+    "text": "Describe the classification of files and explain the methods of filing.",
+    "body": "**Classification of Files:**\n- *By shape:* Flat, square, triangular, round, half-round, knife-edge.\n- *By cut:* Single-cut, double-cut, rasp-cut.\n- *By grade:* Rough, bastard, second-cut, smooth, dead-smooth.\n\n**Methods of Filing:**\n1. **Straight (Cross) Filing:** File pushed across workpiece (~45°–90°) for rapid stock removal.\n2. **Draw Filing:** Held with both hands and drawn sideways along the length for fine flatness and finish.\n3. **Curved Filing:** Gentle rocking/sweeping motion used with round/half-round files on curved profiles.",
+    "citation": {
+      "label": "Wikipedia · File (tool)",
+      "url": "https://en.wikipedia.org/wiki/File_(tool)"
+    }
+  },
+  "sem1_wp_2026_100206_q7_s1": {
+    "text": "Write the procedures of marking, sawing, and chipping operations in a fitting shop.",
+    "body": "- **Marking:** File one datum edge square; coat surface with chalk/marking blue; lay out dimensions from surface plate using try square, steel rule, height gauge, and scriber; lightly punch **witness dots** along lines.\n- **Sawing:** Clamp work securely near cut line; select hacksaw blade (TPI matching thickness) with **teeth pointing forward**; cut with smooth steady forward strokes (~40–50/min), lifting slightly on return stroke.\n- **Chipping:** Clamp tightly; hold **cold chisel** at ~30°–40° inclination while striking cleanly with a ball-peen hammer (wear goggles, keep eyes on cutting edge, never chip toward others).",
+    "citation": {
+      "label": "Wikipedia · File (tool)",
+      "url": "https://en.wikipedia.org/wiki/File_(tool)"
+    }
+  },
+  "sem1_wp_2026_100206_q7_s2": {
+    "text": "Explain the types of wood, seasoning of wood and defects in wood.",
+    "body": "- **Types of Wood:** *Softwoods* (conifers: pine, deodar, cedar — lightweight, easy to work, lower strength) and *Hardwoods* (deciduous: teak, sal, oak, mahogany — dense, strong, durable for furniture/structures).\n- **Seasoning:** Controlled drying (~10–15% moisture) via natural (air) or artificial (kiln) methods to prevent warping and decay.\n- **Common Defects:** *Knots* (embedded branches), *shakes/checks* (cracks along rings/rays), *warping/twisting* (uneven drying), *dry/wet rot* (fungi), and *insect/termite attack*.",
+    "citation": {
+      "label": "Wikipedia · Wood drying",
+      "url": "https://en.wikipedia.org/wiki/Wood_drying"
+    }
+  },
+  "sem1_wp_2026_100206_q8_s1": {
+    "text": "Describe various carpentry tools and explain common carpentry joints.",
+    "body": "**Carpentry Tools:** Steel rule, try square, marking/mortise gauge, rip/cross-cut/tenon saws, jack & smoothing planes, firmer & mortise chisels, wooden mallet, carpenter's vice, brace/hand drill.\n\n**Common Carpentry Joints:** Half-lap (halving) joint, mortise-and-tenon joint, dovetail joint, mitre joint, bridle joint, and tongue-and-groove joint—chosen according to load direction, appearance, and strength needs.",
+    "citation": {
+      "label": "Wikipedia · Woodworking joint",
+      "url": "https://en.wikipedia.org/wiki/Woodworking_joint"
+    }
+  },
+  "sem1_wp_2026_100206_q8_s2": {
+    "text": "Explain the forging tools and equipment and describe various forging operations used in a smithy shop.",
+    "body": "**Forging Tools & Equipment:** Hearth/furnace, blower, **anvil**, **swage block**, **tongs** (flat, round, hollow-bit), **hammers** (ball-peen, sledge, set hammer, flatter), **fullers, swages, punches, drifts, and hardy/chisels**.\n\n**Forging Operations:** Upsetting (thickening/shortening), drawing down (elongating), bending, punching & drifting, cutting/chiseling, swaging, and forge welding.",
+    "citation": {
+      "label": "Wikipedia · Forging",
+      "url": "https://en.wikipedia.org/wiki/Forging"
+    }
+  },
+  "sem1_wp_2026_100206_q9_s1": {
+    "text": "Moulding Sand and its Types",
+    "body": "**Moulding Sand:** Damp mixture of silica sand ($\text{SiO}_2$), clay binder (bentonite), water (~4–8%), and additives providing **permeability, strength, refractoriness, flowability, and collapsibility**. **Types:** Green sand, dry sand, loam sand, facing sand, backing sand, core sand, and parting sand.",
+    "citation": {
+      "label": "Wikipedia · Molding sand",
+      "url": "https://en.wikipedia.org/wiki/Molding_sand"
+    }
+  },
+  "sem1_wp_2026_100206_q9_s2": {
+    "text": "Safety and Precautions in Fitting Shop",
+    "body": "**Fitting Shop Safety:** Clamp work firmly in bench vice; fit wooden handles securely on all files; point hacksaw teeth forward and ease off at break-through; clear chips with a brush/file card (never bare hands); wear goggles and closed leather shoes.",
+    "citation": {
+      "label": "Wikipedia · Occupational safety and health",
+      "url": "https://en.wikipedia.org/wiki/Occupational_safety_and_health"
+    }
+  },
+  "sem1_wp_2026_100206_q9_s3": {
+    "text": "Safety and Precautions in Carpentry Shop",
+    "body": "**Carpentry Shop Safety:** Keep chisels/saws sharp and push cuts **away from your body**; secure timber in vice before planing/sawing; sweep sawdust regularly to prevent fire/slipping; wear dust mask/goggles when sanding or sawing; keep hands clear of rotating lathe/saw blades.",
+    "citation": {
+      "label": "Wikipedia · Occupational safety and health",
+      "url": "https://en.wikipedia.org/wiki/Occupational_safety_and_health"
+    }
+  },
+  "sem1_wp_2026_100206_q9_s4": {
+    "text": "Safety and Precautions in Smithy Shop",
+    "body": "**Smithy Shop Safety:** Wear leather apron, heat-resistant gloves, goggles, and closed boots; never touch black-hot metal bare-handed (it can still burn); use matching **tongs** that grip stock firmly; maintain dry floor around quench tank; inspect hammer wedges before striking.",
+    "citation": {
+      "label": "Wikipedia · Occupational safety and health",
+      "url": "https://en.wikipedia.org/wiki/Occupational_safety_and_health"
+    }
+  },
+  "sem1_wp_2026_100211_q2_s1": {
+    "text": "Describe the construction, working principle, and applications of the following sheet metal tools: (i) Steel Rule (ii) Vernier Caliper (iii) Micrometer (iv) Sheet Metal Gauge (v) Scriber and Divider",
+    "body": "1. **Steel Rule:** Graduated stainless-steel strip (mm/inch, least count 0.5–1 mm) for direct linear measurement and guiding scriber lines.\n2. **Vernier Caliper:** Main scale + sliding vernier scale (typical LC = **0.02 mm**); measures outer/inner diameters and depths accurately.\n3. **Micrometer (Screw Gauge):** Precision threaded spindle + thimble scale (typical LC = **0.01 mm**); measures exact sheet thickness and small diameters.\n4. **Sheet Metal Gauge (SWG):** Circular slotted plate with numbered notches matching **Standard Wire/Sheet Gauge** numbers for quick thickness identification.\n5. **Scriber & Divider:** Hardened steel **scriber** scores straight layout lines; two-legged **divider** transfers equal distances and scribes arcs/circles onto metal sheets.",
+    "citation": {
+      "label": "Wikipedia · Vernier scale",
+      "url": "https://en.wikipedia.org/wiki/Vernier_scale"
+    }
+  },
+  "sem1_wp_2026_100211_q2_s2": {
+    "text": "Explain the various operations performed in sheet metal working such as scribing, bending, shearing, punching, etc. Describe the procedure, tools used, and precautions for each operation with the help of sketches.",
+    "body": "**Sheet Metal Operations (Tools, Procedure & Precautions):**\n- **Scribing:** Score pattern using steel rule + scriber (*precaution:* keep tip sharp, clamp rule).\n- **Shearing/Cutting:** Cut along lines with straight/curved snips or bench shear (*precaution:* wear gloves, watch sharp burrs).\n- **Bending/Folding:** Clamp along bend line and fold evenly over a stake/press brake with a mallet (*precaution:* allow bend radius to prevent cracking).\n- **Punching/Blanking:** Position sheet over matching die, strike/press punch to create holes or blanks (*precaution:* maintain proper die clearance, keep fingers clear).",
+    "citation": {
+      "label": "Wikipedia · Sheet metal",
+      "url": "https://en.wikipedia.org/wiki/Sheet_metal"
+    }
+  },
+  "sem1_wp_2026_100211_q3_s1": {
+    "text": "Explain the Arc Welding process with a neat sketch. Discuss its principle, equipment, types of electrodes, advantages, and disadvantages.",
+    "body": "**Arc Welding (SMAW)** *(sketch power source → electrode holder & coated electrode → electric arc + shielding gas/slag → grounded workpiece)*:\n- **Principle:** High-current, low-voltage electric arc (~3500–6000 °C) fuses base edges and consumable core wire under protective flux gas/slag.\n- **Equipment:** AC/DC power source, electrode holder, ground clamp, cables, chipping hammer, wire brush, welding helmet.\n- **Electrode Types:** Rutile (general mild steel), Basic/Low-hydrogen (structural/thick steel), Cellulosic (deep penetration pipelines), Stainless/non-ferrous electrodes.\n- **Advantages / Disadvantages:** Strong, versatile, fast, low equipment cost / produces slag/fumes, limited to conductive metals, skill-dependent.",
+    "citation": {
+      "label": "Wikipedia · Arc welding",
+      "url": "https://en.wikipedia.org/wiki/Arc_welding"
+    }
+  },
+  "sem1_wp_2026_100211_q3_s2": {
+    "text": "Describe the soldering process with a neat sketch. Compare soft soldering and hard soldering, and mention their applications.",
+    "body": "**Soldering Process** *(sketch soldering iron tip + solder wire + flux + overlapping clean joint)*: Base metals are cleaned, fluxed, heated below **$450^\\circ\\text{C}$**, and joined as molten filler flows by capillary action.\n\n| Feature | Soft Soldering | Hard Soldering (Silver Brazing) |\n|---|---|---|\n| **Temperature** | **$< 450^\\circ\\text{C}$** (typ. 180–350 °C) | **$> 450^\\circ\\text{C}$** (typ. 600–850 °C) |\n| **Filler** | Tin–lead / lead-free (Sn–Ag–Cu) | Silver / brass / Cu–P alloys |\n| **Joint Strength** | Low to moderate | **High** (strong & heat-resistant) |\n| **Applications** | Electronics PCBs, wire joints, tin cans | HVAC pipes, jewelry, carbide tool tips |",
+    "citation": {
+      "label": "Wikipedia · Soldering",
+      "url": "https://en.wikipedia.org/wiki/Soldering"
+    }
+  },
+  "sem1_wp_2026_100211_q4_s1": {
+    "text": "List and explain various pattern materials used in foundry practice. Discuss their properties, advantages, limitations, and suitable applications.",
+    "body": "**Pattern Materials:**\n1. **Wood (Teak, Pine, Mahogany):** Cheap, easy to machine, lightweight; *limitation:* absorbs moisture, warps, wears quickly (low-volume jobs).\n2. **Metals (Aluminum, Cast Iron, Brass):** Very durable, dimensionally stable, smooth finish; *limitation:* expensive, heavy (mass production).\n3. **Plastics / Epoxy Resins:** Corrosion-proof, smooth, moderate cost; *limitation:* fragile under impact (medium–high volume).\n4. **Wax / Polystyrene:** Evaporated/melted away during investment or lost-foam casting (complex single-use precision parts).",
+    "citation": {
+      "label": "Wikipedia · Pattern (casting)",
+      "url": "https://en.wikipedia.org/wiki/Pattern_(casting)"
+    }
+  },
+  "sem1_wp_2026_100211_q4_s2": {
+    "text": "What are the different types of moulding sands used in foundry? Explain its properties, composition, and applications. Why are additives used in moulding sand?",
+    "body": "**Composition:** Silica sand (70–85%), clay binder/bentonite (10–20%), moisture (3–8%), plus additives.\n**Types:** Green, dry, loam, facing, backing, core, and parting sand.\n**Key Properties:** Permeability (venting gases), green/dry strength, refractoriness (heat resistance), flowability, and collapsibility.\n**Why Additives Are Used:** Coal dust (*sea coal*) improves surface finish on iron castings; wood flour/sawdust improves collapsibility and cushions expansion; dextrin/molasses increases dry strength.",
+    "citation": {
+      "label": "Wikipedia · Molding sand",
+      "url": "https://en.wikipedia.org/wiki/Molding_sand"
+    }
+  },
+  "sem1_wp_2026_100211_q5_s1": {
+    "text": "Discuss the various safety measures and precautions to be observed in the Fitting Shop. Explain common hazards, personal protective equipment and good housekeeping practices. Why is safety important in workshop practice?",
+    "body": "**Fitting Shop Safety:**\n- *Common Hazards:* Flying metal chips, sharp burrs/edges, loose file tangs, pinched fingers in vices, broken hacksaw blades, slips on oily floors.\n- *PPE:* Safety goggles, apron/boiler suit, closed leather safety shoes, gloves only for handling sharp stock (never on rotating drills).\n- *Housekeeping:* Sweep filings with brush/file card, store tools in racks, keep aisles dry and uncluttered.\n- *Importance:* Prevents painful injuries, protects equipment, improves concentration, and builds professional engineering discipline.",
+    "citation": {
+      "label": "Wikipedia · Occupational safety and health",
+      "url": "https://en.wikipedia.org/wiki/Occupational_safety_and_health"
+    }
+  },
+  "sem1_wp_2026_100211_q5_s2": {
+    "text": "Classify files used in fitting shop according to their cut, shape, and grade. Explain the construction, uses and specification of different types of files with neat sketches.",
+    "body": "**File Classification** *(sketch tang, heel, body, face, edge, tip + cross-sections)*:\n- **Cut:** Single-cut (soft metals/finishing), double-cut (fast steel removal), rasp-cut (wood).\n- **Shape:** Flat, square, triangular, round, half-round, knife-edge.\n- **Grade:** Rough, bastard, second-cut, smooth, dead-smooth.\n- **Specification:** Stated by **length** (tip to heel, e.g., 250 mm), **shape** (flat), **cut** (double-cut), and **grade** (bastard).",
+    "citation": {
+      "label": "Wikipedia · File (tool)",
+      "url": "https://en.wikipedia.org/wiki/File_(tool)"
+    }
+  },
+  "sem1_wp_2026_100211_q6_s1": {
+    "text": "Define carpentry and explain its importance in engineering workshop practice. Classify the types of wood and discuss their properties, advantages, and disadvantages.",
+    "body": "**Carpentry** involves shaping and joining timber for construction, formwork, foundry patterns, and furniture.\n**Classification of Wood:**\n- **Softwoods (Conifers — pine, deodar, cedar):** Fast-growing, lighter, easy to saw/nail, cheaper; *disadvantage:* lower strength and softer surface.\n- **Hardwoods (Deciduous — teak, sal, oak, mahogany):** Dense, strong, durable, fine grain, weather/termite resistant; *disadvantage:* costlier and harder to work manually.",
+    "citation": {
+      "label": "Wikipedia · Carpentry",
+      "url": "https://en.wikipedia.org/wiki/Carpentry"
+    }
+  },
+  "sem1_wp_2026_100211_q6_s2": {
+    "text": "What is seasoning of wood? Explain the necessity of seasoning. Describe the different seasoning methods (natural and artificial) and discuss the common defects in wood with their causes and effects.",
+    "body": "**Seasoning** removes excess moisture from green timber (~10–15% target) to increase strength, reduce weight, prevent warping/shrinkage, improve finishing, and resist fungal decay.\n- **Natural (Air) Seasoning:** Shaded, stacked outdoor drying (slow, cheap).\n- **Artificial (Kiln) Seasoning:** Controlled heated/humid chambers (fast, uniform).\n- **Common Wood Defects:** *Knots* (embedded branches), *shakes/splits* (shrinkage/stress cracks), *warping/cupping/twisting* (uneven drying), *rot* (fungal moisture decay), and *termite/borer damage*.",
+    "citation": {
+      "label": "Wikipedia · Wood drying",
+      "url": "https://en.wikipedia.org/wiki/Wood_drying"
+    }
+  },
+  "sem1_wp_2026_100211_q7_s1": {
+    "text": "Give a brief introduction to the Smithy Shop. Explain the differences between hot working and cold working processes. Discuss the advantages and limitations of each.",
+    "body": "The **Smithy Shop** shapes heated metals plastically using hammers, anvils, and dies.\n| Feature | Hot Working | Cold Working |\n|---|---|---|\n| **Temperature** | Above recrystallization temp ($T_R$) | Below $T_R$ (room temp) |\n| **Forming Force** | Lower | Higher |\n| **Surface / Accuracy** | Oxide scale, lower accuracy | **Smooth, tight tolerances** |\n| **Properties** | Refines grain, no net work hardening | **Work-hardens** (↑ strength, ↓ ductility) |",
+    "citation": {
+      "label": "Wikipedia · Work hardening",
+      "url": "https://en.wikipedia.org/wiki/Work_hardening"
+    }
+  },
+  "sem1_wp_2026_100211_q7_s2": {
+    "text": "What is forging? Explain the classification of forging processes. Discuss the advantages of forging over casting and machining.",
+    "body": "**Forging** plastically shapes metal under compressive forces (hammers/presses).\n**Classification:** Open-die (smith) forging, closed-die (impression) forging, drop forging, press forging, upset forging, and roll forging.\n**Advantages over Casting & Machining:** Continuous **directional grain flow** yields higher strength, toughness, and fatigue life; minimal porosity; lower material scrap than machining from solid bar stock.",
+    "citation": {
+      "label": "Wikipedia · Forging",
+      "url": "https://en.wikipedia.org/wiki/Forging"
+    }
+  },
+  "sem1_wp_2026_100211_q8_s1": {
+    "text": "With neat sketches, explain the construction and use of the following forging tools: (i) Anvil and Swage block (ii) Different types of Tongs (iii) Set Hammer and Flatter.",
+    "body": "1. **Anvil & Swage Block:** Heavy steel/cast-iron **anvil** (face, horn/beak, hardy hole, pritchel hole) supports hot metal during hammering and bending; **swage block** provides multiple grooved edges and holes for forming rounds, hexagons, squares, and headings.\n2. **Tongs:** Gripping hot stock safely—*flat-bit* (flat bars), *round/hollow-bit* (rods), *pick-up* (small pieces), *bolt* tongs.\n3. **Set Hammer & Flatter:** Struck with a sledgehammer to produce crisp **square shoulders/corners** (set hammer) or **smooth, flat, hammer-mark-free surfaces** (flatter).",
+    "citation": {
+      "label": "Wikipedia · Anvil",
+      "url": "https://en.wikipedia.org/wiki/Anvil"
+    }
+  },
+  "sem1_wp_2026_100211_q8_s2": {
+    "text": "Describe the construction and working of a Wood Working Lathe with a neat sketch. Explain the common operations performed on it.",
+    "body": "**Wood Working Lathe** *(sketch bed, headstock with live center/spur, tool rest, tailstock with dead center)*: Rotates clamped timber between headstock and tailstock while the operator guides handheld **gouges and chisels** across an adjustable **tool rest**.\n**Common Operations:** Cylindrical turning, facing, tapering, grooving/parting, beading/cove shaping, boring/hollowing, and sanding/polishing (table legs, bowls, lamp stands, wooden handles).",
+    "citation": {
+      "label": "Wikipedia · Woodturning",
+      "url": "https://en.wikipedia.org/wiki/Woodturning"
+    }
+  },
+  "sem1_wp_2026_100211_q9_s1": {
+    "text": "Working of Oxy-Acetylene Welding process with a neat sketch",
+    "body": "**Oxy-Acetylene Welding** burns oxygen and acetylene ($2\\text{C}_2\\text{H}_2 + 5\\text{O}_2 \\to 4\\text{CO}_2 + 2\\text{H}_2\\text{O}$) at a torch nozzle (~3100–3300 °C). Three flame types exist: **neutral** (balanced, most metals), **carburizing** (excess acetylene, high-carbon steel/surface hardening), and **oxidizing** (excess oxygen, brass/bronze).",
+    "citation": {
+      "label": "Wikipedia · Oxy-fuel welding and cutting",
+      "url": "https://en.wikipedia.org/wiki/Oxy-fuel_welding_and_cutting"
+    }
+  },
+  "sem1_wp_2026_100211_q9_s2": {
+    "text": "Carpentry joints with neat sketches and applications",
+    "body": "**Carpentry Joints:** *Half-lap* (flush framing), *mortise-and-tenon* (strong doors/chairs), *dovetail* (pull-resistant drawer corners), *mitre* (45° picture frames), and *tongue-and-groove* (flooring/paneling).",
+    "citation": {
+      "label": "Wikipedia · Woodworking joint",
+      "url": "https://en.wikipedia.org/wiki/Woodworking_joint"
+    }
+  },
+  "sem1_wp_2026_100211_q9_s3": {
+    "text": "Match Plate patterns and Gated patterns with neat sketches and applications",
+    "body": "- **Match-Plate Pattern:** Cope and drag pattern halves mounted on opposite sides of a single plate with built-in gating/runners — ideal for fast, accurate **mass production**.\n- **Gated Pattern:** Multiple small patterns joined together by connecting **gate/runner strips** so several identical small castings are poured simultaneously in one mould.",
+    "citation": {
+      "label": "Wikipedia · Pattern (casting)",
+      "url": "https://en.wikipedia.org/wiki/Pattern_(casting)"
+    }
+  },
+  "sem1_wp_2026_100211_q9_s4": {
+    "text": "Functions of the following foundry tools with neat sketches: Rammer, Trowel, Slick, Lifter, Sprue pin, Bellow, Mallet and Vent rod",
+    "body": "- **Rammer:** Compacts moulding sand around the pattern.\n- **Trowel:** Levels, shapes, and repairs flat mould surfaces.\n- **Slick:** Small oval/heart blade smoothing corners and curved cavity faces.\n- **Lifter:** Cleans loose sand from deep narrow pockets.\n- **Sprue Pin:** Forms the vertical pouring channel through the cope.\n- **Bellow:** Blows loose sand particles gently out of the mould cavity.\n- **Mallet:** Soft wooden hammer used to rap/loosen patterns gently.\n- **Vent Rod (Wire):** Pierces tiny air holes in rammed sand so gases escape during pouring.",
+    "citation": {
+      "label": "Wikipedia · Sand casting",
+      "url": "https://en.wikipedia.org/wiki/Sand_casting"
+    }
+  },
+  "sem1_wp_2023_80_q2_s1": {
+    "text": "What do you understand by plant layout and shop layout? List out the equipment required for a foundry shop and draw the shop layout.",
+    "body": "- **Plant Layout:** Overall physical arrangement of departments, buildings, storage, utilities, and material-handling routes across a factory to minimize travel, cost, and safety risks.\n- **Shop Layout:** Detailed internal placement of machines, benches, aisles, and tools within one specific shop (e.g., foundry shop).\n\n**Foundry Shop Equipment & Logical Flow:**\n*Pattern & Sand Yard* → *Sand Mixing/Mulling Area* → *Moulding & Core-Making Benches* → *Cupola/Crucible Furnace & Blower* → *Pouring Floor (with Overhead Crane/Ladles)* → *Shakeout & Fettling/Grinding Zone* → *Inspection & Dispatch*.",
+    "citation": {
+      "label": "Wikipedia · Plant layout study",
+      "url": "https://en.wikipedia.org/wiki/Plant_layout_study"
+    }
+  },
+  "sem1_wp_2023_80_q2_s2": {
+    "text": "Write a note on need and development of additive manufacturing system",
+    "body": "**Need for Additive Manufacturing (AM):** Traditional subtractive/tooling processes require expensive moulds, long lead times, and struggle with intricate internal geometries. AM builds parts **layer by layer** directly from CAD data—cutting prototyping time from weeks to hours, lowering scrap, and enabling mass customization and topology-optimized lightweight parts.\n\n**Development:** Evolved from 1980s **stereolithography (SLA)** rapid prototyping through **FDM/FFF**, **SLS**, and modern **metal laser powder-bed fusion (LPBF/DMLS)** now used for end-use aerospace, medical, and automotive components.",
+    "citation": {
+      "label": "Wikipedia · 3D printing",
+      "url": "https://en.wikipedia.org/wiki/3D_printing"
+    }
+  },
+  "sem1_wp_2023_80_q3_s1": {
+    "text": "Enumerate the safety precautions to be taken in a workshop.",
+    "body": "**Workshop Safety Precautions:**\n1. Wear proper **PPE** (goggles, apron, closed leather shoes, gloves for hot/sharp work—never near spinning chucks).\n2. Avoid loose clothes, rings, ties, and untied long hair around rotating machines.\n3. Check guards, clamps, power cords, and emergency stops before starting; remove chuck keys immediately.\n4. Use sharp, properly handled tools; brush away metal chips instead of using bare hands.\n5. Maintain dry, uncluttered floors, adequate ventilation, and accessible fire extinguishers and first-aid kits.",
+    "citation": {
+      "label": "Wikipedia · Occupational safety and health",
+      "url": "https://en.wikipedia.org/wiki/Occupational_safety_and_health"
+    }
+  },
+  "sem1_wp_2023_80_q3_s2": {
+    "text": "Distinguish between thermoplastic and thermosetting plastic.",
+    "body": "| Property | Thermoplastic | Thermosetting Plastic |\n|---|---|---|\n| **Molecular Structure** | Linear/branched chains | Heavily cross-linked 3D network |\n| **On Reheating** | Softens & melts (reversible) | Chars/decomposes (irreversible) |\n| **Recyclability** | Recyclable / remouldable | Non-recyclable |\n| **Examples** | PE, PP, PVC, ABS, Nylon | Bakelite, Epoxy, Melamine |",
+    "citation": {
+      "label": "Wikipedia · Thermoplastic",
+      "url": "https://en.wikipedia.org/wiki/Thermoplastic"
+    }
+  },
+  "sem1_wp_2023_80_q4_s1": {
+    "text": "Explain the meaning of metal forming. Give the classification of metal forming processes.",
+    "body": "**Metal Forming** shapes solid metal plastically by applying stresses above its yield strength without melting or cutting chips.\n\n**Classification:**\n- **Bulk Deformation Processes** (low surface-area-to-volume ratio): **Rolling**, **Forging**, **Extrusion**, **Wire/Rod Drawing**.\n- **Sheet-Metal Forming Processes** (high surface-area-to-volume ratio): **Shearing/Blanking/Punching**, **Bending**, **Deep Drawing**, **Spinning**.",
+    "citation": {
+      "label": "Wikipedia · Forging",
+      "url": "https://en.wikipedia.org/wiki/Forging"
+    }
+  },
+  "sem1_wp_2023_80_q4_s2": {
+    "text": "What is the difference between hot forming and cold forming? Discuss any three metal forming processes with neat sketches.",
+    "body": "- **Hot Forming vs. Cold Forming:** Hot forming operates **above recrystallization temperature ($T_R$)** (lower force, refines grain, oxide scale); cold forming operates **below $T_R$** (higher force, work-hardens, smooth finish, tight tolerances).\n- **Three Metal Forming Processes:**\n  1. **Rolling:** Reduces slab/sheet thickness between rotating opposing rolls.\n  2. **Forging:** Compresses billet between open/closed dies for strong directional grain flow.\n  3. **Extrusion:** Forces billet through a shaped die orifice to yield uniform rods, tubes, or channels.",
+    "citation": {
+      "label": "Wikipedia · Work hardening",
+      "url": "https://en.wikipedia.org/wiki/Work_hardening"
+    }
+  },
+  "sem1_wp_2023_80_q5_s1": {
+    "text": "What is a pattern? Name various allowances associated with pattern and why are they provided?",
+    "body": "A **pattern** is a slightly modified replica of the desired casting used to form the mould cavity in sand.\n\n**Pattern Allowances & Purpose:**\n1. **Shrinkage (Contraction) Allowance:** Slightly oversize to compensate for solid metal contraction while cooling.\n2. **Draft (Taper) Allowance:** Slight taper (1°–3°) on vertical faces for easy withdrawal without damaging mould walls.\n3. **Machining (Finishing) Allowance:** Extra stock on faces to be finished on machines.\n4. **Distortion (Camber) Allowance:** Intentional counter-bend to offset uneven cooling warpage.\n5. **Shake (Rapping) Allowance:** Slight reduction (negative allowance) because rapping loosens and enlarges the cavity.",
+    "citation": {
+      "label": "Wikipedia · Pattern (casting)",
+      "url": "https://en.wikipedia.org/wiki/Pattern_(casting)"
+    }
+  },
+  "sem1_wp_2023_80_q5_s2": {
+    "text": "Discuss the different types of defects in casting process",
+    "body": "**Common Casting Defects:**\n1. **Blowholes / Pinholes:** Trapped gas bubbles caused by low sand permeability or excess moisture.\n2. **Shrinkage Cavity:** Void formed inside thick sections when riser metal cannot feed solidification shrinkage.\n3. **Cold Shut / Misrun:** Two molten streams fail to fuse or solidify before filling the mould (low pouring temp).\n4. **Hot Tears:** Jagged cracks formed during solidification due to restrained contraction.\n5. **Slag Inclusions & Sand Wash:** Non-metallic impurities or eroded sand trapped inside the metal.\n6. **Fins / Flash:** Thin unwanted metal sheets along parting lines from loose clamping.",
+    "citation": {
+      "label": "Wikipedia · Casting defect",
+      "url": "https://en.wikipedia.org/wiki/Casting_defect"
+    }
+  },
+  "sem1_wp_2023_80_q6_s1": {
+    "text": "Make a sketch of centre lathe and label its main parts.",
+    "body": "**Main Parts of a Centre Lathe** *(sketch side view left-to-right)*:\n- **Bed:** Rigid cast-iron base with precision guideways.\n- **Headstock:** Houses spindle, gearbox, speed levers, and chuck holding/rotating the workpiece.\n- **Carriage Assembly:** **Saddle**, **cross-slide**, **compound rest**, **tool post**, and **apron** (feed controls).\n- **Tailstock:** Sliding unit on right carrying dead center or drill chuck to support long jobs.\n- **Lead Screw & Feed Rod:** Drive carriage automatically for threading and turning.",
+    "citation": {
+      "label": "Wikipedia · Lathe",
+      "url": "https://en.wikipedia.org/wiki/Lathe"
+    }
+  },
+  "sem1_wp_2023_80_q6_s2": {
+    "text": "Explain any three operations performed on a lathe machine with neat sketches.",
+    "body": "**Three Common Lathe Operations:**\n1. **Facing:** Tool feeds radially across the workpiece end to create a flat, square surface and adjust length.\n2. **Plain (Straight) Turning:** Tool feeds parallel to the spindle axis to reduce outer diameter uniformly.\n3. **Taper Turning:** Produces a conical surface by setting over the tailstock, swiveling the compound rest, or using a taper attachment. *(Other ops: knurling, grooving, parting, threading, drilling.)*",
+    "citation": {
+      "label": "Wikipedia · Lathe",
+      "url": "https://en.wikipedia.org/wiki/Lathe"
+    }
+  },
+  "sem1_wp_2023_80_q7_s1": {
+    "text": "Sketch the quick return motion mechanism used to shaper and explain why it is provided in it.",
+    "body": "**Crank-and-Slotted-Link Quick Return Mechanism (Shaper)** *(sketch driving bull-gear crank rotating uniformly + slotted rocker arm + connecting link + ram)*:\n- During the **cutting (forward) stroke**, the crank pin sweeps the **larger arc ($\\alpha > 180^\\circ$)** at steady rotational speed, giving a slower, controlled cutting stroke.\n- During the **idle (return) stroke**, it sweeps the **smaller arc ($\\beta = 360^\\circ - \\alpha < 180^\\circ$)**, returning the ram **much faster**.\n- **Why Provided:** Cuts unproductive idle return time, improving overall **machining efficiency and output rate** (quick-return ratio $= \\alpha / \\beta > 1$).",
+    "citation": {
+      "label": "Wikipedia · Quick return mechanism",
+      "url": "https://en.wikipedia.org/wiki/Quick_return_mechanism"
+    }
+  },
+  "sem1_wp_2023_80_q7_s2": {
+    "text": "List out the different types of files. Write the use of any three types of files with neat sketch.",
+    "body": "**Types of Files:** Flat, square, triangular, round, half-round, knife-edge (by shape); single-cut, double-cut, rasp-cut (by cut); rough, bastard, second-cut, smooth, dead-smooth (by grade).\n**Three Uses:**\n1. **Flat File:** Flattening external plane surfaces and squaring edges.\n2. **Round File:** Enlarging circular holes and finishing concave fillets.\n3. **Triangular File:** Filing sharp 60° internal corners, grooves, and sharpening saw teeth.",
+    "citation": {
+      "label": "Wikipedia · File (tool)",
+      "url": "https://en.wikipedia.org/wiki/File_(tool)"
+    }
+  },
+  "sem1_wp_2023_80_q8_s1": {
+    "text": "Describe the principle of oxyacetylene gas welding with neat sketch.",
+    "body": "**Oxy-Acetylene Gas Welding Principle** *(sketch $\\text{O}_2$ & $\\text{C}_2\\text{H}_2$ cylinders + pressure regulators + hoses + torch + flame cone + filler rod)*: Oxygen and acetylene mix in the torch and burn at the nozzle tip ($2\\text{C}_2\\text{H}_2 + 5\\text{O}_2 \\to 4\\text{CO}_2 + 2\\text{H}_2\\text{O}$, ~3100–3300 °C), melting base edges and filler rod into a fused weld pool. Adjusting the gas ratio gives **neutral**, **carburizing**, or **oxidizing** flames.",
+    "citation": {
+      "label": "Wikipedia · Oxy-fuel welding and cutting",
+      "url": "https://en.wikipedia.org/wiki/Oxy-fuel_welding_and_cutting"
+    }
+  },
+  "sem1_wp_2023_80_q8_s2": {
+    "text": "Distinguish between welding, brazing and soldering. Which process produces the strongest joints and why?",
+    "body": "| Criterion | Welding | Brazing | Soldering |\n|---|---|---|---|\n| **Base Metal Melted?** | **Yes** | No | No |\n| **Filler Temp** | Above base $T_m$ | $> 450^\\circ\\text{C}$ | $< 450^\\circ\\text{C}$ |\n| **Joint Strength** | **Strongest** | Moderate–High | Lowest |\n\n**Why Welding is Strongest:** Base metals and filler **metallurgically fuse** into a single continuous crystalline structure, matching (or exceeding) parent-metal strength—unlike brazing/soldering, which rely on surface capillary bonding.",
+    "citation": {
+      "label": "Wikipedia · Welding",
+      "url": "https://en.wikipedia.org/wiki/Welding"
+    }
+  },
+  "sem1_wp_2022_81_q2_s1": {
+    "text": "List any six forging defects.",
+    "body": "**Six Common Forging Defects:**\n1. **Unfilled Section:** Metal fails to fill die cavities completely (insufficient stock/heat).\n2. **Cold Shut:** Folded metal laps back without welding together.\n3. **Scale Pits:** Shallow depressions left by hammered-in oxide scale.\n4. **Die Shift (Mismatch):** Misalignment between upper and lower die halves.\n5. **Internal Cracks / Bursts:** Excessive forging stress or improper temperature.\n6. **Fins / Flashes & Burning:** Excessive flash or grain-boundary oxidation from overheating.",
+    "citation": {
+      "label": "Wikipedia · Forging",
+      "url": "https://en.wikipedia.org/wiki/Forging"
+    }
+  },
+  "sem1_wp_2022_81_q3_s1": {
+    "text": "List out the different types of files. Write the use of any three types of files with sketches.",
+    "body": "**Types of Files:** Flat, square, triangular, round, half-round, knife-edge (shape); single-cut, double-cut, rasp-cut (cut); rough to dead-smooth (grade).\n**Three Examples:** **Flat file** (flat surfaces/edges), **Square file** (keyways/rectangular slots), **Half-round file** (both flat and curved internal contours).",
+    "citation": {
+      "label": "Wikipedia · File (tool)",
+      "url": "https://en.wikipedia.org/wiki/File_(tool)"
+    }
+  },
+  "sem1_wp_2022_81_q3_s2": {
+    "text": "Describe the working of spring hammer with neat sketch.",
+    "body": "**Spring Hammer** *(sketch motor/flywheel + eccentric/crank + pivoted laminated **leaf spring** + tup/ram + anvil)*: An electric motor drives an eccentric that oscillates a pivoted **leaf spring**. The free end connects to the vertical **ram (tup)**, which stores and amplifies elastic energy on the upstroke and delivers rapid, cushioned, repetitive forging blows onto hot work resting on the anvil—eliminating operator fatigue compared to hand sledgehammers.",
+    "citation": {
+      "label": "Wikipedia · Forging",
+      "url": "https://en.wikipedia.org/wiki/Forging"
+    }
+  },
+  "sem1_wp_2022_81_q4_s1": {
+    "text": "Write four advantages of hot working process. Explain the principle of hot rolling.",
+    "body": "**Four Advantages of Hot Working:**\n1. Lower forming forces / energy required.\n2. Refines coarse cast grains and heals internal porosity.\n3. No net strain hardening — massive deformations possible without cracking.\n4. High production rate for heavy structural parts.\n\n**Principle of Hot Rolling:** Metal heated above recrystallization temperature ($T_R$) is drawn between two counter-rotating rolls separated by a smaller gap by **friction**, compressing thickness while elongating length and dynamically recrystallizing grains.",
+    "citation": {
+      "label": "Wikipedia · Rolling (metalworking)",
+      "url": "https://en.wikipedia.org/wiki/Rolling_(metalworking)"
+    }
+  },
+  "sem1_wp_2022_81_q4_s2": {
+    "text": "Explain the following hot working processes: i. Extrusion ii. Drawing",
+    "body": "- **(i) Extrusion:** A heated billet is placed in a closed container and forced by a ram through a shaped **die orifice** (direct, indirect, or hydrostatic) to produce continuous constant-cross-section rods, tubes, or aluminum profiles.\n- **(ii) Drawing:** A billet/rod is **pulled** in tension through a tapered die opening to reduce diameter and increase length (e.g., wire, rod, and tube drawing; deep drawing for cups/cans).",
+    "citation": {
+      "label": "Wikipedia · Extrusion",
+      "url": "https://en.wikipedia.org/wiki/Extrusion"
+    }
+  },
+  "sem1_wp_2022_81_q5_s1": {
+    "text": "List out various fastening methods those are used in sheet metal and explain any two of them.",
+    "body": "**Sheet Metal Fastening Methods:** Seaming, soldering, brazing, riveting, spot welding, bolting/screwing, crimping, and adhesive bonding.\n1. **Riveting:** Overlapping sheets are punched/drilled, a cylindrical rivet is inserted, and its tail is upset/headed to form a permanent mechanical lock.\n2. **Seaming (Grooved/Locked Seam):** Sheet edges are folded back, hooked together, and flattened tightly with a groover and mallet for leak-tight duct/container joints.",
+    "citation": {
+      "label": "Wikipedia · Sheet metal",
+      "url": "https://en.wikipedia.org/wiki/Sheet_metal"
+    }
+  },
+  "sem1_wp_2022_81_q5_s2": {
+    "text": "What is the difference between hem and seam?",
+    "body": "- **Hem:** A **single sheet's own edge** folded back 180° onto itself (or doubled/wired) to remove sharp edges and add local stiffness.\n- **Seam:** A **joint connecting two sheet edges** (lap, grooved, locked, or double seam) to assemble parts into a box, duct, or cylinder.",
+    "citation": {
+      "label": "Wikipedia · Sheet metal",
+      "url": "https://en.wikipedia.org/wiki/Sheet_metal"
+    }
+  },
+  "sem1_wp_2022_81_q6_s1": {
+    "text": "Write the specific application of any three measuring tools in carpentry. List out the different holding tools used in carpentry.",
+    "body": "- **Three Measuring Tools (Applications):**\n  1. **Folding / Steel Rule:** Direct length, width, and thickness checks.\n  2. **Try Square:** Checking 90° squareness of planed edges and scribing right angles.\n  3. **Marking / Mortise Gauge:** Scribing parallel layout lines for thicknessing and mortise slots.\n- **Holding Tools:** Carpenter's bench vice, G-clamp/C-clamp, bar/sash clamp, bench stop, and holdfast.",
+    "citation": {
+      "label": "Wikipedia · Carpentry",
+      "url": "https://en.wikipedia.org/wiki/Carpentry"
+    }
+  },
+  "sem1_wp_2022_81_q6_s2": {
+    "text": "Explain the following handsaws used in carpentry with neat sketch: i. Rip saw ii. Bow saw iii. Dovetail Saw iv. Keyhole saw",
+    "body": "1. **Rip Saw:** Large chisel-shaped teeth; cuts **along (parallel to) the grain**.\n2. **Bow Saw:** Narrow tensioned blade held in a wooden H-frame; cuts **tight external/internal curves** in thick timber.\n3. **Dovetail Saw:** Fine-tooth, stiff brass-backed blade; makes **ultra-accurate shallow cuts** for dovetails and fine joinery.\n4. **Keyhole (Compass) Saw:** Long narrow tapered blade; starts from a drilled hole to cut **internal curves and small openings**.",
+    "citation": {
+      "label": "Wikipedia · Carpentry",
+      "url": "https://en.wikipedia.org/wiki/Carpentry"
+    }
+  },
+  "sem1_wp_2022_81_q7_s1": {
+    "text": "Discuss different type of electrodes and why electrode is coating.",
+    "body": "**Electrode Types:** *Bare* (obsolete, unstable arc), *Lightly coated* (arc stabilization), and *Heavy flux-coated (shielded)* electrodes—classified as **rutile** (general), **basic/low-hydrogen** (high strength), **cellulosic** (deep penetration), and **stainless/non-ferrous**.\n\n**Why Electrodes Are Coated:** To generate a protective **shielding gas** and **slag blanket** keeping oxygen/nitrogen out, stabilize the arc, add **deoxidizers & alloying elements**, ease slag removal, and slow cooling rate to prevent cracking.",
+    "citation": {
+      "label": "Wikipedia · Arc welding",
+      "url": "https://en.wikipedia.org/wiki/Arc_welding"
+    }
+  },
+  "sem1_wp_2022_81_q7_s2": {
+    "text": "What are the welding defects occurs during welding. Explain any four.",
+    "body": "**Four Common Welding Defects:**\n1. **Porosity:** Small gas pockets trapped in solidifying weld metal (moisture, dirty plates).\n2. **Slag Inclusion:** Non-metallic slag trapped between weld passes (incomplete cleaning).\n3. **Undercut:** Grooved depression melted along weld toe (excess current/angle).\n4. **Cracks (Hot/Cold):** Fractures from residual stress, rapid cooling, or hydrogen embrittlement.",
+    "citation": {
+      "label": "Wikipedia · Welding defect",
+      "url": "https://en.wikipedia.org/wiki/Welding_defect"
+    }
+  },
+  "sem1_wp_2022_81_q8_s1": {
+    "text": "List any four materials used for pattern making.",
+    "body": "Four common pattern-making materials: **Wood** (teak, pine, mahogany), **Metals** (cast iron, aluminum, brass), **Plastics/Epoxy resins**, and **Wax** (for investment casting).",
+    "citation": {
+      "label": "Wikipedia · Pattern (casting)",
+      "url": "https://en.wikipedia.org/wiki/Pattern_(casting)"
+    }
+  },
+  "sem1_wp_2022_81_q8_s2": {
+    "text": "Explain any four properties of moulding sand.",
+    "body": "**Four Properties of Moulding Sand:**\n1. **Permeability:** Lets steam and mould gases escape freely during pouring.\n2. **Cohesiveness (Strength):** Holds cavity shape against molten metal pressure without collapsing.\n3. **Refractoriness:** Withstands high molten metal temperatures without fusing/burning.\n4. **Collapsibility:** Crumbles easily after solidification so casting contracts without tearing.",
+    "citation": {
+      "label": "Wikipedia · Molding sand",
+      "url": "https://en.wikipedia.org/wiki/Molding_sand"
+    }
+  },
+  "sem1_wp_2022_81_q8_s3": {
+    "text": "What is meant by sand binder? Name the types of sand binders.",
+    "body": "A **sand binder** holds individual silica sand grains together to impart strength and cohesion to moulds and cores.\n**Types:**\n- *Inorganic binders:* Clay (**bentonite**, fireclay, kaolinite), **sodium silicate**, Portland cement.\n- *Organic binders:* Linseed oil, dextrin, molasses, cereal, synthetic resins (**phenol-formaldehyde, furan**).",
+    "citation": {
+      "label": "Wikipedia · Molding sand",
+      "url": "https://en.wikipedia.org/wiki/Molding_sand"
+    }
+  },
+  "sem1_wp_2022_81_q9_s1": {
+    "text": "What is 3D printing? Write some important applications of 3D Printing.",
+    "body": "**3D Printing (Additive Manufacturing)** builds physical 3D parts **layer by layer** directly from a sliced digital CAD file. **Applications:** Rapid prototyping, patient-specific medical implants/prosthetics, lightweight aerospace brackets, automotive tooling/fixtures, and educational models.",
+    "citation": {
+      "label": "Wikipedia · 3D printing",
+      "url": "https://en.wikipedia.org/wiki/3D_printing"
+    }
+  },
+  "sem1_wp_2022_81_q9_s2": {
+    "text": "Discuss Fused Deposition Modeling process of 3D printing.",
+    "body": "**Fused Deposition Modeling (FDM / FFF):** A spool of **thermoplastic filament** (PLA, ABS, PETG, TPU) is fed into a heated liquefier nozzle that melts and extrudes thin beads along computer-controlled $(x,y)$ toolpaths onto a build plate. After each layer cools and bonds, the bed lowers (or head rises) by one layer height (0.1–0.3 mm) until the complete 3D part is formed.",
+    "citation": {
+      "label": "Wikipedia · Fused filament fabrication",
+      "url": "https://en.wikipedia.org/wiki/Fused_filament_fabrication"
+    }
+  },
+  "sem1_wp_2022_81_q9_s3": {
+    "text": "Differentiate between Soldering and Brazing.",
+    "body": "| Feature | Soldering | Brazing |\n|---|---|---|\n| **Filler Melting Temp** | **$< 450^\\circ\\text{C}$** | **$> 450^\\circ\\text{C}$** |\n| **Joint Strength** | Lower | **Higher** |\n| **Fillers** | Tin–lead / Sn–Ag–Cu | Brass, silver, Cu–P alloys |\n| **Applications** | Electronics PCBs, wire joints | HVAC copper piping, carbide tips |",
+    "citation": {
+      "label": "Wikipedia · Brazing",
+      "url": "https://en.wikipedia.org/wiki/Brazing"
+    }
+  },
+  "sem1_wp_2021_82_q1_s1": {
+    "text": "Differentiate between wood and timber.",
+    "body": "**Wood** is the raw, natural fibrous material of a standing or freshly felled tree (high moisture). **Timber** is felled wood that has been **felled, seasoned, converted, and graded** for structural, carpentry, or engineering use.",
+    "citation": {
+      "label": "Wikipedia · Wood drying",
+      "url": "https://en.wikipedia.org/wiki/Wood_drying"
+    }
+  },
+  "sem1_wp_2021_82_q1_s2": {
+    "text": "Differentiate between hot working and cold working.",
+    "body": "**Hot working** deforms metal **above recrystallization temperature ($T_R$)** (lower force, refines grain, oxide scale). **Cold working** deforms metal **below $T_R$** (higher force, work-hardens, smooth finish, tight tolerances).",
+    "citation": {
+      "label": "Wikipedia · Work hardening",
+      "url": "https://en.wikipedia.org/wiki/Work_hardening"
+    }
+  },
+  "sem1_wp_2021_82_q1_s3": {
+    "text": "Explain the types of flames in gas welding.",
+    "body": "Three oxy-acetylene flames: **Neutral** ($\\text{O}_2:\\text{C}_2\\text{H}_2 \\approx 1:1$, mild steel/Al/Cu), **Carburizing/Reducing** (excess $\\text{C}_2\\text{H}_2$, high-carbon steel/hardfacing), and **Oxidizing** (excess $\\text{O}_2$, brass/bronze).",
+    "citation": {
+      "label": "Wikipedia · Oxy-fuel welding and cutting",
+      "url": "https://en.wikipedia.org/wiki/Oxy-fuel_welding_and_cutting"
+    }
+  },
+  "sem1_wp_2021_82_q1_s4": {
+    "text": "Explain forming process.",
+    "body": "**Forming** shapes solid metal plastically using compressive/tensile forces above yield stress (rolling, forging, extrusion, drawing, bending) without melting or removing chips.",
+    "citation": {
+      "label": "Wikipedia · Forging",
+      "url": "https://en.wikipedia.org/wiki/Forging"
+    }
+  },
+  "sem1_wp_2021_82_q1_s5": {
+    "text": "Differentiate between machining center and machine tool.",
+    "body": "A **machine tool** (e.g., standard lathe/drill press) performs usually one primary operation manually or semi-automatically. A **machining center** is a **CNC-controlled multi-axis machine** equipped with an **automatic tool changer (ATC)** capable of performing milling, drilling, boring, and tapping in one setup.",
+    "citation": {
+      "label": "Wikipedia · Numerical control",
+      "url": "https://en.wikipedia.org/wiki/Numerical_control"
+    }
+  },
+  "sem1_wp_2021_82_q1_s6": {
+    "text": "Explain the role of polarity in electric arc welding.",
+    "body": "In **DC arc welding**, polarity controls heat distribution: **DCEN (Straight Polarity, electrode −)** puts ~2/3 of the heat at the **workpiece** for deeper penetration on thick plates; **DCEP (Reverse Polarity, electrode +)** puts ~2/3 at the **electrode** for shallower penetration and oxide cleaning (thin sheets/Al).",
+    "citation": {
+      "label": "Wikipedia · Arc welding",
+      "url": "https://en.wikipedia.org/wiki/Arc_welding"
+    }
+  },
+  "sem1_wp_2021_82_q1_s7": {
+    "text": "List the properties of materials.",
+    "body": "Key engineering material properties: **Mechanical** (strength, hardness, toughness, ductility, elasticity, fatigue), **Physical** (density, melting point, thermal/electrical conductivity), **Chemical** (corrosion resistance), and **Technological** (castability, weldability, machinability, formability).",
+    "citation": {
+      "label": "Wikipedia · Alloy",
+      "url": "https://en.wikipedia.org/wiki/Alloy"
+    }
+  },
+  "sem1_wp_2021_82_q1_s8": {
+    "text": "Explain alloys.",
+    "body": "An **alloy** is a metallic solid solution or mixture combining a base metal with one or more additional elements (metals or non-metals) to enhance strength, hardness, corrosion resistance, or castability—e.g., **steel** (Fe + C), **brass** (Cu + Zn), **bronze** (Cu + Sn).",
+    "citation": {
+      "label": "Wikipedia · Alloy",
+      "url": "https://en.wikipedia.org/wiki/Alloy"
+    }
+  },
+  "sem1_wp_2021_82_q1_s9": {
+    "text": "Differentiate between 3-jaw and 4-jaw chuck.",
+    "body": "- **3-Jaw Chuck (Self-Centering):** All three jaws move together simultaneously via a scroll plate → fast clamping for **round/hexagonal** concentric work.\n- **4-Jaw Chuck (Independent):** Each jaw moves separately → holds **square, rectangular, or irregular** parts and allows exact eccentric centering.",
+    "citation": {
+      "label": "Wikipedia · Lathe",
+      "url": "https://en.wikipedia.org/wiki/Lathe"
+    }
+  },
+  "sem1_wp_2021_82_q1_s10": {
+    "text": "Write on the classification of steel.",
+    "body": "Plain carbon **steel** is classified by carbon content: **Low-carbon (mild) steel** ($< 0.25\\%$ C), **Medium-carbon steel** ($0.25\\text{–}0.60\\%$ C), and **High-carbon steel** ($0.60\\text{–}1.5\\%$ C). Alloy steels add Cr, Ni, Mo, V (e.g., **stainless steel** with $\\ge 10.5\\%$ Cr).",
+    "citation": {
+      "label": "Wikipedia · Steel",
+      "url": "https://en.wikipedia.org/wiki/Steel"
+    }
+  },
+  "sem1_wp_2021_82_q2_s1": {
+    "text": "Classify various manufacturing processes along with the suitable materials that can be used in each process.",
+    "body": "**Classification of Manufacturing Processes & Suitable Materials:**\n1. **Casting:** Pouring molten metal into moulds (*cast iron, Al, brass, bronze, steel*).\n2. **Forming:** Plastic deformation (*ductile mild/alloy steel, Al, Cu, Ti*).\n3. **Machining (Subtractive):** Chip removal (*steel, Al, brass, engineering plastics*).\n4. **Joining:** Welding, brazing, soldering, adhesives (*steel, Al, Cu, polymers*).\n5. **Additive Manufacturing (3D Printing):** Layer-by-layer build (*PLA/ABS/resins, Ti, SS, Al powders*).\n6. **Finishing / Heat Treatment:** Grinding, plating, annealing, hardening (*steels, coated metals*).",
+    "citation": {
+      "label": "Wikipedia · Casting (metalworking)",
+      "url": "https://en.wikipedia.org/wiki/Casting_(metalworking)"
+    }
+  },
+  "sem1_wp_2021_82_q3_s1": {
+    "text": "List the various additive manufacturing processes and explain 3D printing in detail.",
+    "body": "**Major Additive Manufacturing (3D Printing) Processes:**\n1. **FDM / FFF:** Extruding molten thermoplastic filament layer by layer.\n2. **SLA / DLP:** UV-laser/projector curing of liquid photopolymer resin.\n3. **SLS:** Laser sintering of polymer powders (nylon) with no support needed.\n4. **LPBF / DMLS / SLM:** High-power laser melting fine metal powders (Ti, SS, Al) for aerospace/medical parts.\n5. **Binder Jetting & Material Jetting:** Inkjet-depositing binders or droplets.\n\n**Workflow:** 3D CAD → STL mesh → Slicer (G-code + supports) → Layer-by-layer build → Post-processing (support removal, curing, sanding).",
+    "citation": {
+      "label": "Wikipedia · 3D printing",
+      "url": "https://en.wikipedia.org/wiki/3D_printing"
+    }
+  },
+  "sem1_wp_2021_82_q4_s1": {
+    "text": "Explain the various operations that can be performed in fitting shop.",
+    "body": "**Fitting Shop Operations:** Marking/layout (surface plate, scriber, punch), **sawing** (hacksaw), **filing** (cross/draw filing for flatness & squareness), **chipping** (cold chisel), **scraping** (high-precision bearing seats), **drilling & reaming**, **tapping** (internal threads), **die threading** (external threads), and **lapping/polishing**.",
+    "citation": {
+      "label": "Wikipedia · File (tool)",
+      "url": "https://en.wikipedia.org/wiki/File_(tool)"
+    }
+  },
+  "sem1_wp_2021_82_q5_s1": {
+    "text": "Explain the different types of saw used in carpentry shop along with neat sketches.",
+    "body": "**Carpentry Saws:** **Rip saw** (along grain), **cross-cut saw** (across grain), **tenon/back saw** (precise joinery), **dovetail saw** (fine-tooth joints), **bow/coping saw** (tight curves), and **keyhole/compass saw** (internal cutouts).",
+    "citation": {
+      "label": "Wikipedia · Carpentry",
+      "url": "https://en.wikipedia.org/wiki/Carpentry"
+    }
+  },
+  "sem1_wp_2021_82_q6_s1": {
+    "text": "Explain the various techniques used for glass moulding.",
+    "body": "**Glass Moulding Techniques:**\n1. **Blow Moulding (Blow-and-Blow / Press-and-Blow):** Molten glass gob (*parison*) is inflated by compressed air inside split metal moulds to make hollow bottles and jars.\n2. **Press Moulding:** Molten gob is compressed between plunger and die cavity to form thick solid items (lenses, dishes, tumblers).\n3. **Float Glass Process:** Molten glass floats on a molten tin bath producing optically flat window sheets.\n4. **Drawing / Spinning:** Forming tubes, rods, or fiberglass strands.",
+    "citation": {
+      "label": "Wikipedia · Glass production",
+      "url": "https://en.wikipedia.org/wiki/Glass_production"
+    }
+  },
+  "sem1_wp_2021_82_q7_s1": {
+    "text": "Classify and explain the various casting defects along with neat sketches.",
+    "body": "**Classification of Casting Defects:**\n- *Gas defects:* **Blowholes, pinholes, open blows** (poor venting/moisture).\n- *Shrinkage defects:* **Shrinkage cavity, piping** (inadequate riser feeding).\n- *Pouring defects:* **Misrun, cold shut** (low temp or slow pouring).\n- *Mould/sand defects:* **Sand wash, scab, drop, swell, metal penetration** (weak ramming/low strength).\n- *Metallurgical defects:* **Hot tears, slag inclusions, hard spots**.",
+    "citation": {
+      "label": "Wikipedia · Casting defect",
+      "url": "https://en.wikipedia.org/wiki/Casting_defect"
+    }
+  },
+  "sem1_wp_2021_82_q8_s1": {
+    "text": "Explain the types of welding joints. Also differentiate clearly between soldering and brazing along with its applications.",
+    "body": "**Five Basic Welding Joints:** **Butt joint**, **Lap joint**, **T-joint**, **Corner joint**, and **Edge joint**.\n\n**Soldering vs. Brazing:** Soldering uses filler melting **$< 450^\\circ\\text{C}$** (tin–lead/lead-free; electronics PCBs, wire joints, lower strength); brazing uses filler melting **$> 450^\\circ\\text{C}$** (brass, silver, Cu–P; HVAC copper pipes, carbide tips, much stronger).",
+    "citation": {
+      "label": "Wikipedia · Welding",
+      "url": "https://en.wikipedia.org/wiki/Welding"
+    }
+  },
+  "sem1_wp_2021_82_q9_s1": {
+    "text": "With the help of a neat sketch, explain the gas welding process.",
+    "body": "**Gas (Oxy-Acetylene) Welding Process** *(sketch cylinders → regulators → hoses → flash arrestors → torch/tip → flame → molten pool + filler rod)*: Oxygen and acetylene burn cleanly at ~3100–3300 °C to melt joint edges and manual filler rod without electric power. Flame chemistry is tuned via gas valves (**neutral**, **carburizing**, **oxidizing**) for thin steel sheets, repairs, cutting, and brazing.",
+    "citation": {
+      "label": "Wikipedia · Oxy-fuel welding and cutting",
+      "url": "https://en.wikipedia.org/wiki/Oxy-fuel_welding_and_cutting"
+    }
+  },
+  "sem1_wp_2019_83_q2_s1": {
+    "text": "Draw a neat sketch of metal jack plane and name its parts.",
+    "body": "**Main Parts of a Metal Jack Plane** *(sketch cast-iron body/sole with frog, angled blade/iron, cap iron, lever cap, front knob, rear tote handle, and depth-adjustment wheel)*:\n- **Sole & Body:** Flat heavy cast-iron base guiding straight cuts.\n- **Plane Iron (Blade) & Cap Iron (Chip Breaker):** Hardened cutting blade angled at ~45°; cap iron curls and breaks shavings cleanly.\n- **Lever Cap & Frog:** Clamp blade assembly firmly and set mouth opening.\n- **Depth-Adjustment Wheel & Lateral Lever:** Fine-tune shaving thickness and blade parallelism.\n- **Tote (Rear Handle) & Knob (Front Handle):** Controlled two-hand pushing grip.",
+    "citation": {
+      "label": "Wikipedia · Jack plane",
+      "url": "https://en.wikipedia.org/wiki/Jack_plane"
+    }
+  },
+  "sem1_wp_2019_83_q2_s2": {
+    "text": "Write the specific use of (i) spokeshave and (ii) router plane.",
+    "body": "- **(i) Spokeshave:** Short-soled, two-handled shaving tool used for shaping and smoothing **curved, rounded, or contoured wooden surfaces** (wheel spokes, chair legs, tool handles, arches).\n- **(ii) Router Plane:** Plane with a narrow L-shaped projecting cutter used to **level the flat bottoms of grooves, dadoes, recesses, and tenon cheeks** to uniform depth parallel to the workpiece face.",
+    "citation": {
+      "label": "Wikipedia · Spokeshave",
+      "url": "https://en.wikipedia.org/wiki/Spokeshave"
+    }
+  },
+  "sem1_wp_2019_83_q3_s1": {
+    "text": "List out the different types of files. Write the use of any three types of files with sketches.",
+    "body": "**Types of Files:** Flat, square, triangular, round, half-round, knife-edge (shape); single-cut, double-cut, rasp-cut (cut); rough to dead-smooth (grade). **Uses of three:** *Flat* (general flat surfaces/edges), *Round* (enlarging circular holes/fillets), *Triangular* (sharp 60° corners and saw teeth).",
+    "citation": {
+      "label": "Wikipedia · File (tool)",
+      "url": "https://en.wikipedia.org/wiki/File_(tool)"
+    }
+  },
+  "sem1_wp_2019_83_q3_s2": {
+    "text": "Describe the working of spring hammer with neat sketch.",
+    "body": "**Spring Hammer:** Motor-driven eccentric oscillates a pivoted **laminated leaf spring** linked to the forging **ram (tup)**. Elastic energy stored in the spring accelerates rapid, cushioned hammering strokes onto hot metal on the anvil—reducing fatigue while maintaining controlled blow intensity.",
+    "citation": {
+      "label": "Wikipedia · Forging",
+      "url": "https://en.wikipedia.org/wiki/Forging"
+    }
+  },
+  "sem1_wp_2019_83_q4_s1": {
+    "text": "What is tap? Explain the different types of tap that are used in fitting with neat sketch.",
+    "body": "A **tap** is a hardened, fluted multi-point cutting tool used to cut **internal screw threads** inside a pre-drilled hole (tap-drill size).\n\n**Three Hand Taps in a Standard Set:**\n1. **Taper (First) Tap:** First 8–10 threads tapered — starts cleanly and aligns the thread in the hole.\n2. **Second (Plug) Tap:** First 3–5 threads tapered — deepens threads after the taper tap (most common for through holes).\n3. **Bottoming (Third) Tap:** Only 1–2 threads chamfered — finishes full-depth threads down to the **bottom of a blind hole**.",
+    "citation": {
+      "label": "Wikipedia · Tap and die",
+      "url": "https://en.wikipedia.org/wiki/Tap_and_die"
+    }
+  },
+  "sem1_wp_2019_83_q4_s2": {
+    "text": "List out the forging operations. Explain any four forging operations' with a suitable diagram.",
+    "body": "**Forging Operations:** Upsetting, drawing down, bending, punching & drifting, cutting/chiseling, swaging, fullering, and forge welding.\n**Four Explained:**\n1. **Upsetting:** Axial compression shortens length and increases cross-section (bolt heads).\n2. **Drawing Down:** Lateral hammering elongates stock and thins cross-section.\n3. **Bending:** Forming curves/angles over an anvil horn.\n4. **Punching & Drifting:** Piercing hot holes with a punch and sizing them accurately with a drift.",
+    "citation": {
+      "label": "Wikipedia · Forging",
+      "url": "https://en.wikipedia.org/wiki/Forging"
+    }
+  },
+  "sem1_wp_2019_83_q5_s1": {
+    "text": "List any four materials used for pattern making.",
+    "body": "Four common pattern-making materials: **Wood** (teak, pine, mahogany), **Metals** (cast iron, aluminum, brass), **Plastics/Epoxy resins**, and **Wax** (investment casting).",
+    "citation": {
+      "label": "Wikipedia · Pattern (casting)",
+      "url": "https://en.wikipedia.org/wiki/Pattern_(casting)"
+    }
+  },
+  "sem1_wp_2019_83_q5_s2": {
+    "text": "Explain any four properties of moulding sand.",
+    "body": "**Four Key Properties of Moulding Sand:**\n1. **Permeability:** Permits gases/steam to escape during pouring.\n2. **Cohesiveness (Strength):** Maintains cavity shape under molten-metal pressure.\n3. **Refractoriness:** Resists high heat without fusing or burning.\n4. **Collapsibility:** Breaks down easily during cooling to prevent hot tears.",
+    "citation": {
+      "label": "Wikipedia · Molding sand",
+      "url": "https://en.wikipedia.org/wiki/Molding_sand"
+    }
+  },
+  "sem1_wp_2019_83_q5_s3": {
+    "text": "What is meant by sand binder? Name the types of sand binders.",
+    "body": "A **sand binder** coats silica grains so moulding/core sand holds its shape firmly.\n**Types:** *Inorganic* (bentonite clay, fireclay, kaolinite, sodium silicate, cement) and *Organic* (linseed oil, dextrin, molasses, synthetic phenolic/furan resins).",
+    "citation": {
+      "label": "Wikipedia · Molding sand",
+      "url": "https://en.wikipedia.org/wiki/Molding_sand"
+    }
+  },
+  "sem1_wp_2019_83_q6_s1": {
+    "text": "Write four advantages of hot working process. Explain the principle of hot rolling.",
+    "body": "**Four Advantages of Hot Working:** Lower press/rolling forces, grain refinement & healing of porosity, no net strain hardening (large reductions without cracking), and high output rate.\n\n**Principle of Hot Rolling:** Metal heated above $T_R$ is gripped by friction between two counter-rotating rolls separated by a smaller gap, reducing thickness and elongating length while grains dynamically recrystallize.",
+    "citation": {
+      "label": "Wikipedia · Rolling (metalworking)",
+      "url": "https://en.wikipedia.org/wiki/Rolling_(metalworking)"
+    }
+  },
+  "sem1_wp_2019_83_q6_s2": {
+    "text": "Explain the following hot working processes : (i) Extrusion (ii) Drawing",
+    "body": "- **(i) Extrusion:** Pushing a heated billet inside a container through a shaped **die orifice** to make continuous uniform-section rods, tubes, or aluminum channels.\n- **(ii) Drawing:** **Pulling** rod/wire in tension through a tapered die opening to reduce diameter and lengthen stock (wire, rod, and tube drawing).",
+    "citation": {
+      "label": "Wikipedia · Extrusion",
+      "url": "https://en.wikipedia.org/wiki/Extrusion"
+    }
+  },
+  "sem1_wp_2019_83_q7_s1": {
+    "text": "Explain any four operations performed on lathe machine with neat sketch.",
+    "body": "**Four Lathe Operations:**\n1. **Facing:** Radial feed across end face for flatness and exact length.\n2. **Plain Turning:** Axial feed reducing outer diameter uniformly.\n3. **Taper Turning:** Conical cutting using compound rest swivel, tailstock offset, or taper attachment.\n4. **Knurling / Threading:** Diamond-patterned grip rolling or precision helical thread cutting synchronized with the lead screw.",
+    "citation": {
+      "label": "Wikipedia · Lathe",
+      "url": "https://en.wikipedia.org/wiki/Lathe"
+    }
+  },
+  "sem1_wp_2019_83_q7_s2": {
+    "text": "Write a short note on sine bar.",
+    "body": "**Sine Bar:** A precision hardened-steel bar mounted on two accurately lapped rollers separated by an exact center distance $L$ (commonly 100 mm, 200 mm, or 250 mm). Used with **slip gauges** on a surface plate to measure or set angles accurately via:\n$$\\sin\\theta = \\frac{h}{L}$$\nwhere $h$ is the slip-gauge stack height difference beneath the two rollers. *(Accurate for angles up to ~45°.)*",
+    "citation": {
+      "label": "Wikipedia · Sine bar",
+      "url": "https://en.wikipedia.org/wiki/Sine_bar"
+    }
+  },
+  "sem1_wp_2019_83_q8_s1": {
+    "text": "Write the specific application of any three measuring tools in carpentry. List out the different holding tools used in carpentry.",
+    "body": "- **Three Carpentry Measuring Tools:** **Steel/Folding Rule** (direct lengths), **Try Square** (90° flatness/edge checks), **Marking/Mortise Gauge** (parallel layout lines).\n- **Holding Tools:** Carpenter's bench vice, C/G-clamp, bar/sash clamp, bench stop, holdfast.",
+    "citation": {
+      "label": "Wikipedia · Carpentry",
+      "url": "https://en.wikipedia.org/wiki/Carpentry"
+    }
+  },
+  "sem1_wp_2019_83_q8_s2": {
+    "text": "Explain the following handsaws used in carpentry with neat sketch : (i) Rip saw (ii) Bow saw (iii) Dovetail saw (iv) Keyhole saw",
+    "body": "1. **Rip Saw:** Coarse chisel teeth; cuts **along the grain**.\n2. **Bow Saw:** Narrow tensioned blade in wooden frame; cuts **tight curves**.\n3. **Dovetail Saw:** Fine teeth with stiff brass back; cuts **accurate joinery**.\n4. **Keyhole Saw:** Narrow tapered blade; starts from a hole for **internal cutouts**.",
+    "citation": {
+      "label": "Wikipedia · Carpentry",
+      "url": "https://en.wikipedia.org/wiki/Carpentry"
+    }
+  },
+  "sem1_wp_2019_83_q9_s1": {
+    "text": "What is the minimum flange length in sheet metal bend?",
+    "body": "The **minimum flange length ($L_{\\min}$)** in sheet-metal V-die bending must be long enough to bridge the die opening shoulder properly without slipping inside the die cavity—typically:\n$$L_{\\min} \\approx 4t + R_i \\quad (\\text{or roughly } \\tfrac{V}{2} + \\text{margin})$$\nwhere $t$ is sheet thickness, $R_i$ is inside bend radius, and $V$ is die opening width (for a standard $V \\approx 8t$ die, $L_{\\min} \\approx 4t\\text{–}6t$).",
+    "citation": {
+      "label": "Wikipedia · Bending (metalworking)",
+      "url": "https://en.wikipedia.org/wiki/Bending_(metalworking)"
+    }
+  },
+  "sem1_wp_2019_83_q9_s2": {
+    "text": "Draw and explain four types of seam in sheet metal operation.",
+    "body": "**Four Types of Sheet Metal Seams:**\n1. **Lap Seam:** One sheet edge simply overlaps another and is joined by soldering, riveting, or spot welding.\n2. **Grooved (Locked) Seam:** Opposite edges are folded into hooks, interlocked, and pressed tight with a groover (cylindrical pipes/ducts).\n3. **Standing Seam:** Both edges turn up at 90° and fold over together along roofing joints for watertightness.\n4. **Double Seam (Pittsburgh / Box Bottom):** Used to attach circular/rectangular bottoms firmly to bodies with extra mechanical lock and leak resistance.",
+    "citation": {
+      "label": "Wikipedia · Sheet metal",
+      "url": "https://en.wikipedia.org/wiki/Sheet_metal"
+    }
+  },
+  "sem1_wp_2019_84_q1_s1": {
+    "text": "Explain the functions of Runner and Riser in casting.",
+    "body": "- **Runner:** Horizontal channel distributing molten metal smoothly from the bottom of the sprue to the ingates while trapping slag/dross.\n- **Riser:** Vertical reservoir of molten metal that feeds extra liquid into the casting to **compensate for solidification shrinkage** and vent trapped air.",
+    "citation": {
+      "label": "Wikipedia · Sand casting",
+      "url": "https://en.wikipedia.org/wiki/Sand_casting"
+    }
+  },
+  "sem1_wp_2019_84_q1_s2": {
+    "text": "Explain the different types of flames in gas welding.",
+    "body": "Three oxy-acetylene flames: **Neutral** (balanced $\\text{O}_2:\\text{C}_2\\text{H}_2 \\approx 1:1$, most metals), **Carburizing/Reducing** (excess $\\text{C}_2\\text{H}_2$, high-carbon steel), and **Oxidizing** (excess $\\text{O}_2$, brass/bronze).",
+    "citation": {
+      "label": "Wikipedia · Oxy-fuel welding and cutting",
+      "url": "https://en.wikipedia.org/wiki/Oxy-fuel_welding_and_cutting"
+    }
+  },
+  "sem1_wp_2019_84_q1_s3": {
+    "text": "Explain the function of gating design in casting.",
+    "body": "**Gating design** (pouring basin, sprue, runner, ingates) controls **smooth, laminar filling** of molten metal into the mould cavity—minimizing turbulence, air entrapment, sand erosion, and slag inclusions while ensuring complete filling before freezing.",
+    "citation": {
+      "label": "Wikipedia · Sand casting",
+      "url": "https://en.wikipedia.org/wiki/Sand_casting"
+    }
+  },
+  "sem1_wp_2019_84_q1_s4": {
+    "text": "Differentiate between wood and timber.",
+    "body": "**Wood** is raw fibrous material from a living or freshly felled tree. **Timber** is felled wood that has been **seasoned, converted into standard sections, and graded** for carpentry and engineering construction.",
+    "citation": {
+      "label": "Wikipedia · Wood drying",
+      "url": "https://en.wikipedia.org/wiki/Wood_drying"
+    }
+  },
+  "sem1_wp_2019_84_q1_s5": {
+    "text": "Explain forming with its applications.",
+    "body": "**Forming** plastically reshapes solid metal above yield stress without melting or cutting chips. *Applications:* Rolled I-beams/sheets, forged crankshafts/wrenches, extruded aluminum frames, drawn electrical wires, and stamped car-body panels.",
+    "citation": {
+      "label": "Wikipedia · Forging",
+      "url": "https://en.wikipedia.org/wiki/Forging"
+    }
+  },
+  "sem1_wp_2019_84_q1_s6": {
+    "text": "Differentiate between hot working and cold working.",
+    "body": "**Hot working** occurs **above recrystallization temperature ($T_R$)** (lower force, refines grains, oxide scale). **Cold working** occurs **below $T_R$** (higher force, work-hardens, smooth finish, tight tolerances).",
+    "citation": {
+      "label": "Wikipedia · Work hardening",
+      "url": "https://en.wikipedia.org/wiki/Work_hardening"
+    }
+  },
+  "sem1_wp_2019_84_q1_s7": {
+    "text": "Explain the types of joining operations.",
+    "body": "Major **joining operations**: (1) **Fusion welding** (arc, gas, resistance, laser), (2) **Solid–liquid joining** (**brazing** $> 450^\\circ\\text{C}$, **soldering** $< 450^\\circ\\text{C}$), (3) **Solid-state welding** (forge, friction, FSW, ultrasonic), and (4) **Mechanical/adhesive** (bolts, rivets, epoxy).",
+    "citation": {
+      "label": "Wikipedia · Welding",
+      "url": "https://en.wikipedia.org/wiki/Welding"
+    }
+  },
+  "sem1_wp_2019_84_q1_s8": {
+    "text": "Mention various advanced manufacturing methods.",
+    "body": "**Advanced Manufacturing Methods:** CNC multi-axis machining, **Additive Manufacturing (3D printing: FDM/SLA/SLS/LPBF)**, **EDM (Electrical Discharge Machining)**, **LBM (Laser Beam Machining)**, **AWJM (Abrasive Water Jet Machining)**, **USM (Ultrasonic Machining)**, and **Friction Stir Welding (FSW)**.",
+    "citation": {
+      "label": "Wikipedia · 3D printing",
+      "url": "https://en.wikipedia.org/wiki/3D_printing"
+    }
+  },
+  "sem1_wp_2019_84_q1_s9": {
+    "text": "Discuss the operations that can be performed on lathe machine.",
+    "body": "Common **lathe operations**: Facing, plain/straight turning, step turning, taper turning, grooving, parting-off, knurling, chamfering, drilling, boring, reaming, and internal/external thread cutting.",
+    "citation": {
+      "label": "Wikipedia · Lathe",
+      "url": "https://en.wikipedia.org/wiki/Lathe"
+    }
+  },
+  "sem1_wp_2019_84_q1_s10": {
+    "text": "Differentiate between machine and machine tool.",
+    "body": "A **machine** is any device that transforms or transmits energy/force to do useful work (e.g., pump, engine, crane). A **machine tool** is a **power-driven machine specifically designed to shape/cut rigid materials (usually metals)** by removing chips or forming to precise geometry (e.g., lathe, milling machine, grinder).",
+    "citation": {
+      "label": "Wikipedia · Machine tool",
+      "url": "https://en.wikipedia.org/wiki/Machine_tool"
+    }
+  },
+  "sem1_wp_2019_84_q2_s1": {
+    "text": "What do you understand by manufacturing process? Classify various manufacturing processes.",
+    "body": "A **manufacturing process** converts raw materials into finished, useful products with specified geometry, dimensions, and properties through controlled physical, chemical, or mechanical operations.\n\n**Classification:**\n1. **Casting Processes:** Sand, die, investment, centrifugal casting.\n2. **Forming Processes:** Rolling, forging, extrusion, drawing, sheet-metal bending/stamping.\n3. **Machining (Material Removal):** Turning, milling, drilling, grinding, EDM/LBM.\n4. **Joining Processes:** Welding, brazing, soldering, riveting, bolting, adhesives.\n5. **Additive Manufacturing:** FDM, SLA, SLS, metal DMLS.\n6. **Surface Finishing & Heat Treatment:** Annealing, hardening, electroplating, painting.",
+    "citation": {
+      "label": "Wikipedia · Casting (metalworking)",
+      "url": "https://en.wikipedia.org/wiki/Casting_(metalworking)"
+    }
+  },
+  "sem1_wp_2019_84_q3_s1": {
+    "text": "What do you understand by additive manufacturing? Explain with neat sketch any one additive manufacturing process.",
+    "body": "**Additive Manufacturing (3D Printing)** constructs physical parts **layer by layer** directly from a sliced digital CAD model, minimizing material waste and enabling complex internal geometries.\n\n**FDM / FFF Process** *(sketch filament spool → pinch rollers → heated nozzle → extruded bead → lowering build plate)*: Thermoplastic filament (PLA/ABS/PETG) is melted in a heated nozzle and deposited along programmed $(x,y)$ paths; the platform indexes down one layer height after each pass until the full part solidifies.",
+    "citation": {
+      "label": "Wikipedia · Fused filament fabrication",
+      "url": "https://en.wikipedia.org/wiki/Fused_filament_fabrication"
+    }
+  },
+  "sem1_wp_2019_84_q4_s1": {
+    "text": "Explain the tapping operation in fitting. Also explain in detail the various taps used for the same.",
+    "body": "**Tapping Operation (Fitting Shop):** Cutting internal threads inside a pre-drilled **tap-drill hole**.\n1. Clamp workpiece securely in bench vice; select matching tap-drill size ($D_{\\text{drill}} \\approx D_{\\text{major}} - \\text{pitch}$).\n2. Mount **taper (first) tap** squarely in tap wrench; apply cutting oil; turn clockwise 1/2–1 turn then reverse 1/4 turn to break chips.\n3. Follow with **second (plug) tap**, and for blind holes finish cleanly with **bottoming (third) tap**.",
+    "citation": {
+      "label": "Wikipedia · Tap and die",
+      "url": "https://en.wikipedia.org/wiki/Tap_and_die"
+    }
+  },
+  "sem1_wp_2019_84_q5_s1": {
+    "text": "Explain any two tools used for the following operations in carpentry: (a) Cutting (b) Finishing (c) Striking",
+    "body": "- **(a) Cutting:** **Rip saw** (along grain) and **Cross-cut saw** (across grain).\n- **(b) Finishing:** **Smoothing plane** (fine surface finish) and **Wood rasp / sandpaper** (smoothing edges/curves).\n- **(c) Striking:** **Wooden mallet** (driving chisels without splitting handles) and **Claw hammer** (driving/pulling nails).",
+    "citation": {
+      "label": "Wikipedia · Carpentry",
+      "url": "https://en.wikipedia.org/wiki/Carpentry"
+    }
+  },
+  "sem1_wp_2019_84_q6_s1": {
+    "text": "Explain in detail the technique for plastic moulding.",
+    "body": "**Major Plastic Moulding Techniques:**\n1. **Injection Moulding:** Molten thermoplastic forced into cooled split mould under high pressure (caps, housings, gears).\n2. **Blow Moulding:** Heated polymer parison inflated by compressed air inside a mould (bottles, hollow tanks).\n3. **Compression Moulding:** Thermoset resin placed in heated open die and compressed until cured (electrical switches, handles).\n4. **Extrusion:** Continuous pushing through a die orifice (PVC pipes, window profiles, films).\n5. **Rotational Moulding:** Powder melted inside a biaxially rotating oven mould (large water tanks).",
+    "citation": {
+      "label": "Wikipedia · Injection moulding",
+      "url": "https://en.wikipedia.org/wiki/Injection_moulding"
+    }
+  },
+  "sem1_wp_2019_84_q7_s1": {
+    "text": "Explain with neat sketches the various casting of defects.",
+    "body": "**Common Casting Defects:** **Blowholes/pinholes** (trapped gases), **shrinkage cavity** (poor riser feeding), **cold shut/misrun** (incomplete fusion/filling due to low pouring temp), **hot tears** (solidification contraction cracks), **sand wash/scab** (weak rammed sand), **slag inclusions**, and **flash/fins** (loose mould clamping).",
+    "citation": {
+      "label": "Wikipedia · Casting defect",
+      "url": "https://en.wikipedia.org/wiki/Casting_defect"
+    }
+  },
+  "sem1_wp_2019_84_q8_s1": {
+    "text": "Explain in detail with neat sketch the gas welding process.",
+    "body": "**Gas (Oxy-Acetylene) Welding** *(sketch $\\text{O}_2$ and $\\text{C}_2\\text{H}_2$ cylinders → regulators → hoses → flash arrestors → torch/nozzle → flame + filler rod)*: Burns oxygen and acetylene at ~3100–3300 °C to fuse base-metal edges and filler rod. Flame tuning yields **neutral** (most metals), **carburizing** (high-carbon steel), or **oxidizing** (brass/bronze) flames.",
+    "citation": {
+      "label": "Wikipedia · Oxy-fuel welding and cutting",
+      "url": "https://en.wikipedia.org/wiki/Oxy-fuel_welding_and_cutting"
+    }
+  },
+  "sem1_wp_2019_84_q9_s1": {
+    "text": "Explain the various welding positions. Also clearly differentiate between soldering and brazing along with its applications.",
+    "body": "**Four Standard Welding Positions:**\n1. **Flat (Downhand, 1G/1F):** Easiest & fastest; gravity assists molten pool.\n2. **Horizontal (2G/2F):** Axis horizontal on vertical plate; moderate control.\n3. **Vertical (3G/3F):** Welding upward/downward along vertical seam.\n4. **Overhead (4G/4F):** Most difficult; gravity pulls molten metal away from joint.\n\n**Soldering vs. Brazing:** Soldering uses filler melting **$< 450^\\circ\\text{C}$** (tin–lead/lead-free; PCBs, light wires, lower strength); brazing uses filler melting **$> 450^\\circ\\text{C}$** (brass, silver, Cu–P; HVAC pipes, carbide tips, much higher strength).",
+    "citation": {
+      "label": "Wikipedia · Welding",
+      "url": "https://en.wikipedia.org/wiki/Welding"
+    }
   }
 }

@@ -11,19 +11,26 @@ Run `npm test` (or `node scripts/audit_answers.mjs`) to reproduce:
 | Examination papers | 508 | 508 | 0 |
 | Subjects | 125 | 125 | 0 |
 | Total subquestions | 12,738 | 12,738 | 0 |
-| Total `src/data/solutions.json` entries | **5,520** | 5,413 | +107 |
+| Total `src/data/solutions.json` entries | **5,694** | 5,520 | +174 |
 | Referenced MCQ answers | **3,731** | 3,731 | 0 |
-| Referenced written answers | **1,582** | 1,475 | +107 |
+| Referenced written answers | **1,756** | 1,582 | +174 |
 | Referenced but ungraded MCQs | **207** | 207 | 0 |
 | Unverified study notes | **0** | 0 | 0 |
 | Missing question statements | 110 | 110 | 0 |
-| Missing solutions | **7,108** | 7,215 | -107 |
+| Missing solutions | **6,934** | 7,108 | -174 |
 
 Note: Solutions are academically referenced study solutions, not official BEU answer keys.
 
 ## Completed Batches
 
-### Written Batches 108–110 (current) — 107 Engineering Mechanics (2020–2024) Solutions (100% of `mechanics`!)
+### Written Batches 111–114 (current) — 174 Workshop & Manufacturing Practices (2019–2026) Solutions (100% of `wp`!)
+- **Batch 111** (+36): **`sem1_wp_2025_5`** (2/2), **`sem1_wp_2025_7`** (5/5), **`sem1_wp_2025_18`** (16/16), **`sem1_wp_2024_28`** (13/13). Hexagonal box & funnel sheet-metal layouts, workshop safety, joining classification, eye-nail casting, hot vs cold working, forging vs extrusion, rolling, AM vs CNC, carpentry joints/seasoning, injection moulding, glass cutting, arc vs gas welding, brazing vs soldering, flux/HAZ, patterns, moulding sands, and fitting files.
+- **Batch 112** (+54): **`sem1_wp_2024_38`** (18/18), **`sem1_wp_2026_100206`** (18/18), **`sem1_wp_2026_100211`** (18/18). Casting vs machining/forming, FSW, mortise & tenon, thermoplastics vs thermosets, vernier/micrometer/SWG, shop safety suites, wood lathe, oxy-acetylene flames, match-plate/gated patterns, and foundry tools.
+- **Batch 113** (+49): **`sem1_wp_2023_80`** (14/14), **`sem1_wp_2022_81`** (17/17), **`sem1_wp_2021_82`** (18/18). Plant/foundry shop layout, pattern allowances, casting & forging & welding defects, centre lathe, quick-return shaper mechanism, spring hammer, hem vs seam, FDM 3D printing, 3-jaw vs 4-jaw chuck, DCEN/DCEP polarity, steel/alloy classification, and glass moulding.
+- **Batch 114** (+35): **`sem1_wp_2019_83`** (17/17), **`sem1_wp_2019_84`** (18/18). Jack plane, spokeshave, router plane, hand taps (taper/plug/bottoming), sine bar ($\sin\theta = h/L$), minimum flange length, sheet-metal seams, runner/riser/gating, machine vs machine tool, and welding positions. All Wikipedia URLs verified HTTP 200.
+- **MILESTONE:** **100%** of all non-empty questions across **13 first-year subjects: `iwd`, `pp`, `pps`, `math1`, `math2`, `phy`, `bee`, `electronics`, `egd`, `eme`, `eng`, `mechanics`, and `wp`!** **5,694 total solutions (1,756 written answers)! Only `che` (186 remaining) left in Year 1!**
+
+### Written Batches 108–110 (`8290682`) — 107 Engineering Mechanics (2020–2024) Solutions (100% of `mechanics`!)
 - **Batch 108** (+39): **`sem1_mechanics_2024_26`** (11/11) & **`sem1_mechanics_2024_36`** (28/28). Virtual work, resolved parts, race-car acceleration (`6.61 s`), cone+hemisphere upright limit (`h = √3 r`), hollow sphere MOI, rolling disc proof, conservative/polar/Euler laws, effective potential orbits, orbital speed change (`-2.41%`), disc `L = 2.5`, torque `-2.5 N·m`, SSB SFD/BMD (`R_A = 6.67, R_B = 3.33, M_max = 13.33 kN·m`), shaft torsion (`35.37 MPa, 1.69°`), generalized Hooke's law, Coriolis, Foucault, strain hardening, and Castigliano. Explicitly flagged missing figures (`2024_26 q2_s1`, `q3_s1`) and missing rod length (`2024_36 q6_s2`).
 - **Batch 109** (+25): **`sem1_mechanics_2023_76`** (15/15) & **`sem1_mechanics_2022_77`** (10/10). Rotation matrices, rotating-frame Coriolis derivation, equipotential perpendicularity, path independence & `W = +8`, damped/forced oscillators & resonance, MOI tensor & principal axes, Euler's equations, CM angular momentum decomposition, freight cars (`F/3, 2F/3`), and Node-verified cross products (`|L| = 389.40`, `|τ| = 259.60`). Flagged omitted `ω0` symbol (`2023_76 q7_s2`) and unit typo (`2022_77 q2_s1`).
 - **Batch 110** (+43): **`sem1_mechanics_2021_78`** (23/23) & **`sem1_mechanics_2020_79`** (20/20). Euler angles, virial theorem, Foucault at equator/pole, RLC oscillatory check (`R_crit = 894.43 Ω`), pendulum (`1.42 s`), radial vanishing (`β = ±ω`), swinging truck door (`ω = √(3A/w)`), cylindrical/spherical elements, Kepler→Newton, flying saucer stability, rolling hoop (`√2 Ω`), log decrement (`4.7124`), LC freq (`355.88 Hz`), Stokes' theorem, spherical shell potential, zero-potential sphere (`x²+y²+z² = 36`), and turntable rod SHM. All numericals Node-verified; all Wikipedia URLs HTTP 200.
