@@ -11,13 +11,13 @@ Run `npm test` (or `node scripts/audit_answers.mjs`) to reproduce:
 | Examination papers | 508 | 508 | 0 |
 | Subjects | 125 | 125 | 0 |
 | Total subquestions | 12,738 | 12,738 | 0 |
-| Total `src/data/solutions.json` entries | **4,584** | 4,542 | +42 |
+| Total `src/data/solutions.json` entries | **4,602** | 4,584 | +18 |
 | Referenced MCQ answers | **3,731** | 3,731 | 0 |
-| Referenced written answers | **646** | 604 | +42 |
+| Referenced written answers | **664** | 646 | +18 |
 | Referenced but ungraded MCQs | **207** | 207 | 0 |
 | Unverified study notes | **0** | 0 | 0 |
 | Missing question statements | 110 | 110 | 0 |
-| Missing solutions | **8,044** | 8,086 | -42 |
+| Missing solutions | **8,026** | 8,044 | -18 |
 
 Note: Solutions are academically referenced study solutions, not official BEU answer keys.
 
@@ -26,7 +26,10 @@ Note: Solutions are academically referenced study solutions, not official BEU an
 ### Lint Cleanup (`32c8426`) — 0 Warnings, 0 Errors
 - Fixed all 14 pre-existing `oxlint` warnings across `scripts/audit_math_formatting.cjs`, `scripts/extract_data.cjs`, `scripts/verify_app.cjs`, `src/utils/formatters.ts`, `src/context/ThemeContext.tsx`, `src/pages/BookmarksPage.tsx`, `src/pages/HistoryPage.tsx`, `src/pages/PracticeModePage.tsx`, and `src/components/search/SearchModal.tsx`.
 
-### Written Batches 82–83 (current) — 42 PPS Written Solutions (100% of `pps`)
+### Written Batch 84 (current) — 18 Engineering Mathematics-2 (2026) Solutions
+- **`sem1_math2_2026_100202`** (18/18): Analyticity of $z^3$, harmonic conjugate of $e^x(x\cos y - y\sin y)$, Cauchy Integral Formula, Laurent series on $0<|z|<1$, residue integration $\int_0^{2\pi} d\theta/(5+4\cos\theta)=2\pi/3$, repeated-root ODE, Cauchy–Euler ODE, variation of parameters, Ratio & Raabe's tests, inverse Laplace transform, Laplace IVP, Fourier series of $x$, half-range sine series of $x(\pi-x)$, and short notes (C–R equations, Laurent series, Convolution theorem, Parseval's theorem). All numerical/ODE/partial-fraction results verified in Node; all Wikipedia citation URLs verified HTTP 200.
+
+### Written Batches 82–83 (`30bf7db`) — 42 PPS Written Solutions (100% of `pps`)
 - **`sem1_pps_2026_100203`** (18/18): OS/compiler, algorithms & flowcharts, tail-recursive Fibonacci, nested `if-else`/ternary max, `GFEDCBA..A` pattern, `while` vs `do-while`, `switch` vs `else-if` + digits-to-words, palindrome string, call by value/reference, 1D/2D memory layout + matrix multiplication, `struct` vs `union`, selection sort pass-by-pass (`[17, 7, 4, 9, 11, 3, 15]`), 50-employee struct filter, file word/line/char counter, precedence/associativity, bitwise operators, pointer to array, binary search. Core C11 programs compiled and verified with GCC 16.2 (`-std=c11 -Wall -Wextra`, 0 warnings).
 - **`sem1_pps_2024_48`** (24/24): Objective Q1 items (4 items with missing options explicitly noted without guessing; 6 direct answers provided) + all descriptive/program Q2–Q8 answers (C structure, data types, flowchart, even/odd, operators, functions, arrays vs strings, structs vs unions, pointers, text vs binary files).
 - All cppreference and Wikipedia citation URLs verified HTTP 200 before writing.

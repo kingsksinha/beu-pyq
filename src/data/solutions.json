@@ -63984,5 +63984,149 @@
       "label": "cppreference — C file input/output",
       "url": "https://en.cppreference.com/w/c/io"
     }
+  },
+  "sem1_math2_2026_100202_q2_s1": {
+    "text": "Prove that the function f(z) = z³ is analytic.",
+    "body": "Let $z = x + iy$. Then:\n$$f(z) = z^3 = (x+iy)^3 = (x^3 - 3xy^2) + i(3x^2y - y^3)$$\nSo $u(x,y) = x^3 - 3xy^2$ and $v(x,y) = 3x^2y - y^3$.\n\n**Partial derivatives:**\n- $u_x = 3x^2 - 3y^2$, $\\; u_y = -6xy$\n- $v_x = 6xy$, $\\; v_y = 3x^2 - 3y^2$\n\n**Check Cauchy–Riemann equations:**\n- $u_x = v_y = 3x^2 - 3y^2$\n- $u_y = -v_x = -6xy$\n\nSince $u_x, u_y, v_x, v_y$ are polynomials, they are **continuous everywhere** in $\\mathbb{C}$ and satisfy the Cauchy–Riemann equations at every point $(x,y) \\in \\mathbb{R}^2$. Therefore $f(z) = z^3$ is **analytic everywhere** (an entire function), with $f'(z) = 3z^2$.",
+    "citation": {
+      "label": "Wikipedia — Analytic function",
+      "url": "https://en.wikipedia.org/wiki/Analytic_function"
+    }
+  },
+  "sem1_math2_2026_100202_q2_s2": {
+    "text": "Show that the function u(x, y) = e^(x)(x cos y − y sin y) is harmonic. Hence, find its harmonic conjugate v(x, y) and obtain the corresponding analytic function f(z).",
+    "body": "Given $u(x,y) = e^x(x\\cos y - y\\sin y)$.\n\n**1. Show $u$ is harmonic ($u_{xx} + u_{yy} = 0$):**\n- $u_x = e^x(x\\cos y - y\\sin y + \\cos y)$\n- $u_{xx} = e^x(x\\cos y - y\\sin y + 2\\cos y)$\n- $u_y = e^x(-x\\sin y - \\sin y - y\\cos y)$\n- $u_{yy} = e^x(-x\\cos y + y\\sin y - 2\\cos y)$\n\nAdding: $u_{xx} + u_{yy} = 0$. Hence $u(x,y)$ is **harmonic**.\n\n**2. Find harmonic conjugate $v(x,y)$ (Milne–Thomson method):**\n$$f'(z) = u_x(z,0) - i\\,u_y(z,0) = e^z(z + 1) - i(0) = (z+1)e^z$$\nIntegrating with respect to $z$:\n$$f(z) = \\int (z+1)e^z\\,dz = z e^z + iC \\quad (C \\in \\mathbb{R})$$\nExpanding $z e^z = (x+iy)e^x(\\cos y + i\\sin y)$:\n$$v(x,y) = e^x(x\\sin y + y\\cos y) + C$$\n\n**Final Answer:** $v(x,y) = e^x(x\\sin y + y\\cos y) + C$ and $f(z) = z e^z + iC$.",
+    "citation": {
+      "label": "Wikipedia — Cauchy–Riemann equations",
+      "url": "https://en.wikipedia.org/wiki/Cauchy%E2%80%93Riemann_equations"
+    }
+  },
+  "sem1_math2_2026_100202_q3_s1": {
+    "text": "Evaluate the contour integral ∮_(C) (2z+1)/[(z−1)(z−2)] dz, where C is the circle |z − 1| = 2, using the Cauchy Integral Formula.",
+    "body": "Evaluate $I = \\oint_C \\frac{2z+1}{(z-1)(z-2)}\\,dz$ where $C: |z-1| = 2$.\n\n**1. Check poles inside $C$:**\n- $z = 1$: $|1 - 1| = 0 < 2$ → **inside $C$**.\n- $z = 2$: $|2 - 1| = 1 < 2$ → **inside $C$**.\n\n**2. Partial fractions:**\n$$\\frac{2z+1}{(z-1)(z-2)} = \\frac{A}{z-1} + \\frac{B}{z-2}$$\n- $A = \\left.\\frac{2z+1}{z-2}\\right|_{z=1} = \\frac{3}{-1} = -3$\n- $B = \\left.\\frac{2z+1}{z-1}\\right|_{z=2} = \\frac{5}{1} = 5$\n\n**3. Apply Cauchy's Integral Formula:**\n$$I = -3\\oint_C \\frac{dz}{z-1} + 5\\oint_C \\frac{dz}{z-2} = -3(2\\pi i) + 5(2\\pi i) = 4\\pi i$$\n\n**Final Answer:** $\\displaystyle 4\\pi i$",
+    "citation": {
+      "label": "Wikipedia — Cauchy's integral formula",
+      "url": "https://en.wikipedia.org/wiki/Cauchy%27s_integral_formula"
+    }
+  },
+  "sem1_math2_2026_100202_q3_s2": {
+    "text": "Find the Laurent series expansion of the function f(z) = 1/[z(z−1)] valid in the region 0 < |z| < 1. Hence, determine the nature of the singularity at z = 0.",
+    "body": "Given $f(z) = \\frac{1}{z(z-1)} = -\\frac{1}{z} \\cdot \\frac{1}{1-z}$.\n\nIn the annulus $0 < |z| < 1$, we have $|z| < 1$, so the geometric series $\\frac{1}{1-z} = \\sum_{n=0}^{\\infty} z^n$ converges:\n$$f(z) = -\\frac{1}{z}\\left(1 + z + z^2 + z^3 + \\cdots\\right) = -\\frac{1}{z} - 1 - z - z^2 - \\cdots = -\\sum_{n=-1}^{\\infty} z^n$$\n\n**Singularity at $z = 0$:** The principal part contains exactly one negative-power term ($-\\frac{1}{z}$), so $z = 0$ is a **simple pole** (pole of order 1) with residue $\\operatorname{Res}(f, 0) = -1$.",
+    "citation": {
+      "label": "Wikipedia — Laurent series",
+      "url": "https://en.wikipedia.org/wiki/Laurent_series"
+    }
+  },
+  "sem1_math2_2026_100202_q4_s1": {
+    "text": "Evaluate the definite integral ∫_(0)^(2π) dθ/(5 + 4 cos θ), using the method of residues.",
+    "body": "Let $I = \\int_0^{2\\pi} \\frac{d\\theta}{5 + 4\\cos\\theta}$. Put $z = e^{i\\theta}$ on the unit circle $|z| = 1$, so $d\\theta = \\frac{dz}{iz}$ and $\\cos\\theta = \\frac{z + z^{-1}}{2}$:\n$$I = \\oint_{|z|=1} \\frac{1}{5 + 2(z + z^{-1})} \\frac{dz}{iz} = \\frac{1}{i}\\oint_{|z|=1} \\frac{dz}{2z^2 + 5z + 2} = \\frac{1}{2i}\\oint_{|z|=1} \\frac{dz}{(z + 2)(z + \\tfrac{1}{2})}$$\n\n**Poles:** $z = -2$ (outside $|z|=1$) and $z = -\\frac{1}{2}$ (simple pole **inside** $|z|=1$).\n\n**Residue at $z = -\\frac{1}{2}$:**\n$$\\operatorname{Res}\\!\\left(-\\tfrac{1}{2}\\right) = \\lim_{z \\to -1/2} \\frac{1}{2z+4} = \\frac{1}{-1+4} = \\frac{1}{3}$$\n\nBy the **Residue Theorem**:\n$$I = 2\\pi i \\cdot \\frac{1}{i} \\cdot \\frac{1}{3} = \\frac{2\\pi}{3}$$\n\n**Final Answer:** $\\displaystyle \\frac{2\\pi}{3} \\approx 2.0944$",
+    "citation": {
+      "label": "Wikipedia — Residue theorem",
+      "url": "https://en.wikipedia.org/wiki/Residue_theorem"
+    }
+  },
+  "sem1_math2_2026_100202_q4_s2": {
+    "text": "Solve the differential equation y'' − 4y' + 4y = xe^(2x).",
+    "body": "Solve $y'' - 4y' + 4y = xe^{2x}$, i.e., $(D - 2)^2 y = xe^{2x}$.\n\n**1. Complementary Function (CF):**\nAuxiliary equation: $(m - 2)^2 = 0 \\implies m = 2, 2$ (repeated root).\n$$y_c = (C_1 + C_2 x)e^{2x}$$\n\n**2. Particular Integral (PI):**\n$$y_p = \\frac{1}{(D-2)^2}\\left(x e^{2x}\\right) = e^{2x}\\frac{1}{D^2}(x) = e^{2x}\\frac{x^3}{6}$$\n\n**General Solution:**\n$$y = (C_1 + C_2 x)e^{2x} + \\frac{x^3}{6}e^{2x}$$",
+    "citation": {
+      "label": "Wikipedia — Method of undetermined coefficients",
+      "url": "https://en.wikipedia.org/wiki/Method_of_undetermined_coefficients"
+    }
+  },
+  "sem1_math2_2026_100202_q5_s1": {
+    "text": "Solve the Cauchy–Euler equation x²y'' + 5xy' + 4y = x³.",
+    "body": "Given Cauchy–Euler equation: $x^2 y'' + 5xy' + 4y = x^3$ ($x > 0$).\n\nSubstitute $x = e^t$ ($t = \\ln x$), and let $\\theta = \\frac{d}{dt}$. Then $xy' = \\theta y$ and $x^2 y'' = \\theta(\\theta - 1)y$:\n$$\\left[\\theta(\\theta - 1) + 5\\theta + 4\\right]y = e^{3t} \\implies (\\theta + 2)^2 y = e^{3t}$$\n\n**1. Complementary Function:** $(\\theta + 2)^2 = 0 \\implies m = -2, -2$:\n$$y_c = (C_1 + C_2 t)e^{-2t} = \\frac{C_1 + C_2 \\ln x}{x^2}$$\n\n**2. Particular Integral:**\n$$y_p = \\frac{1}{(\\theta+2)^2}e^{3t} = \\frac{e^{3t}}{(3+2)^2} = \\frac{e^{3t}}{25} = \\frac{x^3}{25}$$\n\n**General Solution:**\n$$y = \\frac{C_1 + C_2 \\ln x}{x^2} + \\frac{x^3}{25}$$",
+    "citation": {
+      "label": "Wikipedia — Cauchy–Euler equation",
+      "url": "https://en.wikipedia.org/wiki/Cauchy%E2%80%93Euler_equation"
+    }
+  },
+  "sem1_math2_2026_100202_q5_s2": {
+    "text": "Using the Method of Variation of Parameters, solve the differential equation y'' + y = sec x.",
+    "body": "Solve $y'' + y = \\sec x$ by Variation of Parameters.\n\n**1. Homogeneous solutions:** $m^2 + 1 = 0 \\implies m = \\pm i$, so $y_1 = \\cos x$, $y_2 = \\sin x$.\n\n**2. Wronskian:**\n$$W = y_1 y_2' - y_2 y_1' = \\cos^2 x + \\sin^2 x = 1$$\n\n**3. Particular solution $y_p = u_1 y_1 + u_2 y_2$ with $f(x) = \\sec x$:**\n- $u_1 = -\\int \\frac{y_2 f}{W}\\,dx = -\\int \\frac{\\sin x}{\\cos x}\\,dx = \\ln|\\cos x|$\n- $u_2 = \\int \\frac{y_1 f}{W}\\,dx = \\int \\cos x \\cdot \\sec x\\,dx = \\int 1\\,dx = x$\n\n**General Solution:**\n$$y = C_1 \\cos x + C_2 \\sin x + \\cos x \\ln|\\cos x| + x\\sin x$$",
+    "citation": {
+      "label": "Wikipedia — Variation of parameters",
+      "url": "https://en.wikipedia.org/wiki/Variation_of_parameters"
+    }
+  },
+  "sem1_math2_2026_100202_q6_s1": {
+    "text": "Test the convergence of Σ_(n=1)^(∞) 2^(n)/n! using D'Alembert's Ratio Test.",
+    "body": "Let $a_n = \\frac{2^n}{n!}$ (positive terms for all $n \\ge 1$).\n\n**Apply D'Alembert's Ratio Test:**\n$$L = \\lim_{n\\to\\infty} \\frac{a_{n+1}}{a_n} = \\lim_{n\\to\\infty} \\frac{2^{n+1}/(n+1)!}{2^n/n!} = \\lim_{n\\to\\infty} \\frac{2}{n+1} = 0$$\n\nSince $L = 0 < 1$, the series $\\displaystyle \\sum_{n=1}^{\\infty} \\frac{2^n}{n!}$ **converges** (in fact, its sum is $e^2 - 1$).",
+    "citation": {
+      "label": "Wikipedia — Analytic function",
+      "url": "https://en.wikipedia.org/wiki/Analytic_function"
+    }
+  },
+  "sem1_math2_2026_100202_q6_s2": {
+    "text": "Apply Raabe's Test to determine the nature of Σ_(n=1)^(∞) (2n)!/[4^(n)(n!)²].",
+    "body": "Let $a_n = \\frac{(2n)!}{4^n (n!)^2}$.\n\n**1. Ratio Test first:**\n$$\\frac{a_n}{a_{n+1}} = \\frac{(2n)!}{4^n(n!)^2} \\cdot \\frac{4^{n+1}((n+1)!)^2}{(2n+2)!} = \\frac{4(n+1)^2}{(2n+2)(2n+1)} = \\frac{2n+2}{2n+1}$$\nAs $n \\to \\infty$, $\\frac{a_n}{a_{n+1}} \\to 1$, so the Ratio Test is **inconclusive**.\n\n**2. Apply Raabe's Test:**\n$$R = \\lim_{n\\to\\infty} n\\left(\\frac{a_n}{a_{n+1}} - 1\\right) = \\lim_{n\\to\\infty} n\\left(\\frac{2n+2}{2n+1} - 1\\right) = \\lim_{n\\to\\infty} \\frac{n}{2n+1} = \\frac{1}{2}$$\n\nSince $R = \\frac{1}{2} < 1$, by Raabe's Test the series **diverges**.",
+    "citation": {
+      "label": "Wikipedia — Analytic function",
+      "url": "https://en.wikipedia.org/wiki/Analytic_function"
+    }
+  },
+  "sem1_math2_2026_100202_q7_s1": {
+    "text": "Find the inverse Laplace Transform of (s) = (2s+5)/[(s−1)(s²+4)].",
+    "body": "Find $\\mathcal{L}^{-1}\\!\\left\\{\\frac{2s+5}{(s-1)(s^2+4)}\\right\\}$.\n\n**1. Partial Fractions:**\n$$\\frac{2s+5}{(s-1)(s^2+4)} = \\frac{A}{s-1} + \\frac{Bs+C}{s^2+4}$$\nMultiply through: $2s + 5 = A(s^2+4) + (Bs+C)(s-1)$.\n- Put $s = 1$: $7 = 5A \\implies A = \\frac{7}{5}$.\n- Coefficient of $s^2$: $A + B = 0 \\implies B = -\\frac{7}{5}$.\n- Constant term: $4A - C = 5 \\implies C = \\frac{28}{5} - 5 = \\frac{3}{5}$.\n\n**2. Take Inverse Laplace Transform:**\n$$\\mathcal{L}^{-1}\\!\\left\\{\\frac{7/5}{s-1} - \\frac{7}{5}\\frac{s}{s^2+4} + \\frac{3}{10}\\frac{2}{s^2+4}\\right\\} = \\frac{7}{5}e^t - \\frac{7}{5}\\cos 2t + \\frac{3}{10}\\sin 2t$$",
+    "citation": {
+      "label": "Wikipedia — Laplace transform",
+      "url": "https://en.wikipedia.org/wiki/Laplace_transform"
+    }
+  },
+  "sem1_math2_2026_100202_q7_s2": {
+    "text": "Solve the initial value problem using the Laplace Transform y'' + 5y' + 6y = e^(−2t), where y(0) = 1, y'(0) = 1.",
+    "body": "Given $y'' + 5y' + 6y = e^{-2t}$ with $y(0) = 1$, $y'(0) = 1$.\n\n**1. Take Laplace Transform:**\n$$(s^2 Y - s - 1) + 5(sY - 1) + 6Y = \\frac{1}{s+2}$$\n$$(s+2)(s+3)Y = s + 6 + \\frac{1}{s+2} = \\frac{s^2 + 8s + 13}{s+2}$$\n$$Y(s) = \\frac{s^2 + 8s + 13}{(s+2)^2(s+3)}$$\n\n**2. Partial Fractions:**\n$$Y(s) = \\frac{A}{s+2} + \\frac{B}{(s+2)^2} + \\frac{C}{s+3}$$\n- $B = \\left.\\frac{s^2+8s+13}{s+3}\\right|_{s=-2} = \\frac{4-16+13}{1} = 1$\n- $C = \\left.\\frac{s^2+8s+13}{(s+2)^2}\\right|_{s=-3} = \\frac{9-24+13}{1} = -2$\n- From $s^2$ term: $A + C = 1 \\implies A = 3$.\n\n**3. Inverse Laplace Transform:**\n$$y(t) = 3e^{-2t} + te^{-2t} - 2e^{-3t} = (3 + t)e^{-2t} - 2e^{-3t}$$",
+    "citation": {
+      "label": "Wikipedia — Laplace transform",
+      "url": "https://en.wikipedia.org/wiki/Laplace_transform"
+    }
+  },
+  "sem1_math2_2026_100202_q8_s1": {
+    "text": "Find the Fourier series of the function f(x) = x, where −π < x < π. Hence, deduce the value of 1 − 1/3 + 1/5 − 1/7 + − ······",
+    "body": "Given $f(x) = x$ on $(-\\pi, \\pi)$. Since $f(-x) = -f(x)$, $f$ is an **odd function**, so $a_0 = 0$ and $a_n = 0$ for all $n$.\n\n**1. Compute $b_n$:**\n$$b_n = \\frac{2}{\\pi}\\int_0^{\\pi} x\\sin(nx)\\,dx = \\frac{2}{\\pi}\\left[-\\frac{x\\cos(nx)}{n} + \\frac{\\sin(nx)}{n^2}\\right]_0^{\\pi} = \\frac{2(-1)^{n+1}}{n}$$\n\n**2. Fourier Series:**\n$$f(x) = x = 2\\left(\\sin x - \\frac{\\sin 2x}{2} + \\frac{\\sin 3x}{3} - \\frac{\\sin 4x}{4} + \\cdots\\right)$$\n\n**3. Deduction:** Substitute $x = \\frac{\\pi}{2}$ (point of continuity):\n$$\\frac{\\pi}{2} = 2\\left(1 - \\frac{1}{3} + \\frac{1}{5} - \\frac{1}{7} + \\cdots\\right) \\implies 1 - \\frac{1}{3} + \\frac{1}{5} - \\frac{1}{7} + \\cdots = \\frac{\\pi}{4}$$",
+    "citation": {
+      "label": "Wikipedia — Fourier series",
+      "url": "https://en.wikipedia.org/wiki/Fourier_series"
+    }
+  },
+  "sem1_math2_2026_100202_q8_s2": {
+    "text": "Obtain the half-range sine series of f(x) = x(π − x), where 0 < x < π.",
+    "body": "Half-range sine series on $(0, \\pi)$: $f(x) = \\sum_{n=1}^{\\infty} b_n \\sin(nx)$, where:\n$$b_n = \\frac{2}{\\pi}\\int_0^{\\pi} x(\\pi - x)\\sin(nx)\\,dx$$\nIntegrating by parts (using $u = \\pi x - x^2$, $u' = \\pi - 2x$, $u'' = -2$):\n$$b_n = \\frac{2}{\\pi}\\left[ -(\\pi x - x^2)\\frac{\\cos nx}{n} + (\\pi - 2x)\\frac{\\sin nx}{n^2} + 2\\frac{\\cos nx}{n^3} \\right]_0^{\\pi}$$\nEvaluating limits ($\\sin n\\pi = 0$, $\\pi x - x^2 = 0$ at $0, \\pi$):\n$$b_n = \\frac{4}{\\pi n^3}\\left(1 - (-1)^n\\right) = \\begin{cases} \\dfrac{8}{\\pi n^3}, & n \\text{ odd} \\\\[6pt] 0, & n \\text{ even} \\end{cases}$$\n\n**Final Half-Range Sine Series:**\n$$x(\\pi - x) = \\frac{8}{\\pi}\\left(\\sin x + \\frac{\\sin 3x}{3^3} + \\frac{\\sin 5x}{5^3} + \\cdots\\right)$$",
+    "citation": {
+      "label": "Wikipedia — Fourier series",
+      "url": "https://en.wikipedia.org/wiki/Fourier_series"
+    }
+  },
+  "sem1_math2_2026_100202_q9_s1": {
+    "text": "Cauchy–Riemann Equation",
+    "body": "**Cauchy–Riemann (C–R) Equations:** For a complex function $f(z) = u(x,y) + iv(x,y)$ to be complex-differentiable (analytic) at $z = x + iy$, the partial derivatives of $u$ and $v$ must satisfy:\n$$\\frac{\\partial u}{\\partial x} = \\frac{\\partial v}{\\partial y} \\quad \\text{and} \\quad \\frac{\\partial u}{\\partial y} = -\\frac{\\partial v}{\\partial x}$$\n- **Necessary condition:** If $f$ is differentiable at $z_0$, the C–R equations hold there.\n- **Sufficient condition:** If the first-order partials exist, are **continuous** in a neighborhood of $z_0$, and satisfy the C–R equations at $z_0$, then $f$ is analytic at $z_0$.\n- In polar form ($z = re^{i\\theta}$): $u_r = \\frac{1}{r}v_\\theta$ and $v_r = -\\frac{1}{r}u_\\theta$.",
+    "citation": {
+      "label": "Wikipedia — Cauchy–Riemann equations",
+      "url": "https://en.wikipedia.org/wiki/Cauchy%E2%80%93Riemann_equations"
+    }
+  },
+  "sem1_math2_2026_100202_q9_s2": {
+    "text": "Laurent's Series",
+    "body": "**Laurent's Series:** Generalizes the Taylor series to represent a complex function $f(z)$ analytic in an **annulus** $r < |z - z_0| < R$:\n$$f(z) = \\sum_{n=0}^{\\infty} a_n (z - z_0)^n + \\sum_{n=1}^{\\infty} \\frac{b_n}{(z - z_0)^n}$$\n- The non-negative power part is the **analytic part**; the negative power part is the **principal part**.\n- Coefficients are given by $c_n = \\frac{1}{2\\pi i}\\oint_C \\frac{f(w)}{(w - z_0)^{n+1}}\\,dw$.\n- **Classification of isolated singularities:**\n  - No negative powers → removable singularity.\n  - Finite number ($m$) of negative powers → pole of order $m$.\n  - Infinitely many negative powers → essential singularity.\n- The coefficient $b_1$ (of $(z - z_0)^{-1}$) is the **residue** of $f$ at $z_0$.",
+    "citation": {
+      "label": "Wikipedia — Laurent series",
+      "url": "https://en.wikipedia.org/wiki/Laurent_series"
+    }
+  },
+  "sem1_math2_2026_100202_q9_s3": {
+    "text": "Convolution Theorem",
+    "body": "**Convolution Theorem (Laplace Transform):** If $\\mathcal{L}\\{f(t)\\} = F(s)$ and $\\mathcal{L}\\{g(t)\\} = G(s)$, then the convolution\n$$(f * g)(t) = \\int_0^t f(\\tau)\\,g(t - \\tau)\\,d\\tau$$\nsatisfies:\n$$\\mathcal{L}\\{(f * g)(t)\\} = F(s)\\,G(s) \\quad \\Longleftrightarrow \\quad \\mathcal{L}^{-1}\\{F(s)\\,G(s)\\} = \\int_0^t f(\\tau)\\,g(t - \\tau)\\,d\\tau$$\nIt is widely used to invert products of Laplace transforms and solve linear integral/differential equations.",
+    "citation": {
+      "label": "Wikipedia — Laplace transform",
+      "url": "https://en.wikipedia.org/wiki/Laplace_transform"
+    }
+  },
+  "sem1_math2_2026_100202_q9_s4": {
+    "text": "Parseval's theorem",
+    "body": "**Parseval's Theorem (Fourier Series):** Relates the average energy (mean square value) of a periodic function to the sum of squares of its Fourier coefficients. For a function $f(x)$ of period $2L$ with Fourier series $\\frac{a_0}{2} + \\sum_{n=1}^{\\infty}\\left(a_n\\cos\\frac{n\\pi x}{L} + b_n\\sin\\frac{n\\pi x}{L}\\right)$:\n$$\\frac{1}{L}\\int_{-L}^{L} [f(x)]^2\\,dx = \\frac{a_0^2}{2} + \\sum_{n=1}^{\\infty}(a_n^2 + b_n^2)$$\nIn engineering, it states that total signal power in the **time domain** equals total power summed across all harmonics in the **frequency domain**. It is also used to evaluate infinite numerical series such as $\\sum \\frac{1}{n^4} = \\frac{\\pi^4}{90}$.",
+    "citation": {
+      "label": "Wikipedia — Fourier series",
+      "url": "https://en.wikipedia.org/wiki/Fourier_series"
+    }
   }
 }
