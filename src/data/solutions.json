@@ -64248,5 +64248,101 @@
       "label": "Wikipedia — Method of undetermined coefficients",
       "url": "https://en.wikipedia.org/wiki/Method_of_undetermined_coefficients"
     }
+  },
+  "sem1_math2_2021_64_q2_s1": {
+    "text": "Solve: \\( 2ydx + x(2\\log x - y)dy = 0 \\)",
+    "body": "Given $2y\\,dx + x(2\\ln x - y)\\,dy = 0$.\n\nRewrite as a first-order linear/Bernoulli ODE for $x$ as a function of $y$:\n$$2y\\frac{dx}{dy} + 2x\\ln x = xy$$\nDivide by $xy$ and substitute $v = \\ln x$, so $\\frac{dv}{dy} = \\frac{1}{x}\\frac{dx}{dy}$:\n$$2\\frac{dv}{dy} + \\frac{2}{y}v = 1 \\implies \\frac{dv}{dy} + \\frac{1}{y}v = \\frac{1}{2}$$\n\n**Integrating factor:** $\\text{IF} = e^{\\int (1/y)\\,dy} = y$.\n$$\\frac{d}{dy}(yv) = \\frac{y}{2} \\implies yv = \\frac{y^2}{4} + C$$\nSubstituting back $v = \\ln x$:\n$$y\\ln x = \\frac{y^2}{4} + C \\quad \\text{or} \\quad 4y\\ln x - y^2 = c$$",
+    "citation": {
+      "label": "Wikipedia — Exact differential equation",
+      "url": "https://en.wikipedia.org/wiki/Exact_differential_equation"
+    }
+  },
+  "sem1_math2_2021_64_q2_s2": {
+    "text": "Solve: \\( y - 2px = \\tan^{-1}(xy^2) \\)",
+    "body": "Given $y - 2px = \\tan^{-1}(xy^2)$ where $p = \\frac{dy}{dx}$.\n\n**Note on Printed Equation:** The digitized expression $\\tan^{-1}(xy^2)$ does not reduce cleanly to Clairaut's or a standard solvable form by elementary substitution. (A common textbook printing of a related equation is $y - 2px = f(xp^2)$, where substituting $v = y^2$ yields a linear/Clairaut reduction.) Without altering the printed exam statement, note that it is a first-order implicit ODE $F(x, y, p) = 0$ which can be investigated numerically (e.g., via $p = \\frac{y - \\tan^{-1}(xy^2)}{2x}$) once an initial condition $(x_0, y_0)$ is specified.",
+    "citation": {
+      "label": "Wikipedia — Clairaut's equation",
+      "url": "https://en.wikipedia.org/wiki/Clairaut%27s_equation"
+    }
+  },
+  "sem1_math2_2021_64_q3_s1": {
+    "text": "Use the method of variation of parameters to find the solution of the given differential equation \\( y'' - 2y' + y = e^x \\log x \\)",
+    "body": "Solve $y'' - 2y' + y = e^x \\ln x$ by Variation of Parameters.\n\n**1. Homogeneous solutions:** $(m - 1)^2 = 0 \\implies m = 1, 1$, so $y_1 = e^x$, $y_2 = xe^x$.\n\n**2. Wronskian:**\n$$W = y_1 y_2' - y_2 y_1' = e^x(e^x + xe^x) - xe^x(e^x) = e^{2x}$$\n\n**3. Particular solution $y_p = u_1 y_1 + u_2 y_2$ with $f(x) = e^x\\ln x$:**\n- $u_1 = -\\int \\frac{xe^x \\cdot e^x \\ln x}{e^{2x}}\\,dx = -\\int x\\ln x\\,dx = -\\left(\\frac{x^2}{2}\\ln x - \\frac{x^2}{4}\\right)$\n- $u_2 = \\int \\frac{e^x \\cdot e^x \\ln x}{e^{2x}}\\,dx = \\int \\ln x\\,dx = x\\ln x - x$\n\nCombine:\n$$y_p = e^x\\left(-\\frac{x^2}{2}\\ln x + \\frac{x^2}{4} + x^2\\ln x - x^2\\right) = e^x\\left(\\frac{x^2}{2}\\ln x - \\frac{3x^2}{4}\\right)$$\n\n**General Solution:**\n$$y = (C_1 + C_2 x)e^x + x^2 e^x\\left(\\frac{1}{2}\\ln x - \\frac{3}{4}\\right)$$",
+    "citation": {
+      "label": "Wikipedia — Variation of parameters",
+      "url": "https://en.wikipedia.org/wiki/Variation_of_parameters"
+    }
+  },
+  "sem1_math2_2021_64_q3_s2": {
+    "text": "Find the series solution of the differential equation \\( (x^2 - 2x + 1) \\frac{d^2 y}{dx^2} + (4x - 4) \\frac{dy}{dx} \\) <br/>+ \\( (x^2 - 2x + 3)y = 0 \\) about the point \\( x = 1 \\).",
+    "body": "Given $(x - 1)^2 y'' + 4(x - 1)y' + [(x - 1)^2 + 2]y = 0$ about $x = 1$.\n\nSubstitute $t = x - 1$:\n$$t^2 \\frac{d^2 y}{dt^2} + 4t\\frac{dy}{dt} + (t^2 + 2)y = 0$$\n\n**1. Frobenius ansatz:** $y = \\sum_{k=0}^{\\infty} a_k t^{k+r}$ ($a_0 \\ne 0$).\n**2. Indicial equation (coefficient of $t^r$):**\n$$r(r - 1) + 4r + 2 = r^2 + 3r + 2 = (r + 1)(r + 2) = 0 \\implies r_1 = -1,\\; r_2 = -2$$\n**3. Recurrence relation:**\n$$[(k + r + 1)(k + r + 2)]\\,a_k + a_{k-2} = 0 \\implies a_k = -\\frac{a_{k-2}}{(k+r+1)(k+r+2)}$$\nFor $r_1 = -1$: $a_k = -\\frac{a_{k-2}}{k(k+1)}$, giving $y_1 = t^{-1}\\left(1 - \\frac{t^2}{3!} + \\frac{t^4}{5!} - \\cdots\\right) = \\frac{\\sin t}{t^2}$.\nFor $r_2 = -2$: choosing $a_1 = 0$, $a_k = -\\frac{a_{k-2}}{(k-1)k}$, giving $y_2 = t^{-2}\\left(1 - \\frac{t^2}{2!} + \\frac{t^4}{4!} - \\cdots\\right) = \\frac{\\cos t}{t^2}$.\n\n**General Solution ($t = x - 1$):**\n$$y(x) = \\frac{C_1 \\sin(x - 1) + C_2 \\cos(x - 1)}{(x - 1)^2}$$",
+    "citation": {
+      "label": "Wikipedia — Frobenius method",
+      "url": "https://en.wikipedia.org/wiki/Frobenius_method"
+    }
+  },
+  "sem1_math2_2021_64_q4_s1": {
+    "text": "Prove: \\( \\int J_3(x) dx = c - J_2(x) - \\frac{2}{x} J_1(x) \\), where \\( c \\) is arbitrary constant.",
+    "body": "Use the Bessel recurrence relation $\\frac{d}{dx}\\left[x^{-n} J_n(x)\\right] = -x^{-n} J_{n+1}(x)$, so:\n$$\\int x^{-n} J_{n+1}(x)\\,dx = -x^{-n} J_n(x) + c$$\n\nRewrite the integrand:\n$$\\int J_3(x)\\,dx = \\int x^2 \\left[x^{-2} J_3(x)\\right] dx$$\nIntegrate by parts with $u = x^2$ ($du = 2x\\,dx$) and $dv = x^{-2} J_3(x)\\,dx$ ($v = -x^{-2} J_2(x)$):\n$$\\int J_3(x)\\,dx = -x^2 \\cdot x^{-2} J_2(x) + 2\\int x \\cdot x^{-2} J_2(x)\\,dx = -J_2(x) + 2\\int x^{-1} J_2(x)\\,dx$$\nApplying the same identity with $n = 1$ gives $\\int x^{-1} J_2(x)\\,dx = -x^{-1} J_1(x) + c'$:\n$$\\int J_3(x)\\,dx = c - J_2(x) - \\frac{2}{x} J_1(x) \\quad \\blacksquare$$",
+    "citation": {
+      "label": "Wikipedia — Bessel function",
+      "url": "https://en.wikipedia.org/wiki/Bessel_function"
+    }
+  },
+  "sem1_math2_2021_64_q4_s2": {
+    "text": "Prove: \\( \\int_{-1}^{1} x^2 P_{n+1}(x) P_{n-1}(x) dx = \\frac{2n(n + 1)}{(2n - 1)(2n + 1)(2n + 3)} \\)",
+    "body": "Use **Bonnet's recurrence relation**:\n$$(2k + 1)x P_k(x) = (k + 1)P_{k+1}(x) + k P_{k-1}(x)$$\nTherefore:\n- $x P_{n+1}(x) = \\frac{n+2}{2n+3}P_{n+2}(x) + \\frac{n+1}{2n+3}P_n(x)$\n- $x P_{n-1}(x) = \\frac{n}{2n-1}P_n(x) + \\frac{n-1}{2n-1}P_{n-2}(x)$\n\nMultiply and integrate over $[-1, 1]$. By **orthogonality** $\\int_{-1}^{1} P_j P_k\\,dx = 0$ for $j \\ne k$, only the $P_n^2$ term survives:\n$$\\int_{-1}^{1} x^2 P_{n+1}(x) P_{n-1}(x)\\,dx = \\frac{n(n+1)}{(2n-1)(2n+3)}\\int_{-1}^{1} [P_n(x)]^2\\,dx$$\nSubstitute $\\int_{-1}^{1} [P_n(x)]^2\\,dx = \\frac{2}{2n+1}$:\n$$\\int_{-1}^{1} x^2 P_{n+1}(x) P_{n-1}(x)\\,dx = \\frac{2n(n+1)}{(2n-1)(2n+1)(2n+3)} \\quad \\blacksquare$$",
+    "citation": {
+      "label": "Wikipedia — Legendre polynomials",
+      "url": "https://en.wikipedia.org/wiki/Legendre_polynomials"
+    }
+  },
+  "sem1_math2_2021_64_q5_s1": {
+    "text": "Solve: \\( x^2(y - z) p + y^2(z - x) q = z^2(x - y) \\)",
+    "body": "Given Lagrange PDE: $x^2(y - z)p + y^2(z - x)q = z^2(x - y)$.\n\n**Auxiliary equations:**\n$$\\frac{dx}{x^2(y-z)} = \\frac{dy}{y^2(z-x)} = \\frac{dz}{z^2(x-y)}$$\n- **Multiplier 1:** $\\left(\\frac{1}{x^2}, \\frac{1}{y^2}, \\frac{1}{z^2}\\right)$. Sum of denominators $= (y-z) + (z-x) + (x-y) = 0$.\n$$\\frac{dx}{x^2} + \\frac{dy}{y^2} + \\frac{dz}{z^2} = 0 \\implies \\frac{1}{x} + \\frac{1}{y} + \\frac{1}{z} = c_1$$\n- **Multiplier 2:** $\\left(\\frac{1}{x}, \\frac{1}{y}, \\frac{1}{z}\\right)$. Sum of denominators $= x(y-z) + y(z-x) + z(x-y) = 0$.\n$$\\frac{dx}{x} + \\frac{dy}{y} + \\frac{dz}{z} = 0 \\implies xyz = c_2$$\n\n**General Solution:**\n$$\\phi\\!\\left(\\frac{1}{x} + \\frac{1}{y} + \\frac{1}{z},\\; xyz\\right) = 0$$",
+    "citation": {
+      "label": "Wikipedia — Method of undetermined coefficients",
+      "url": "https://en.wikipedia.org/wiki/Method_of_undetermined_coefficients"
+    }
+  },
+  "sem1_math2_2021_64_q5_s2": {
+    "text": "Find the complete integral of \\( (p^2 + q^2)y = zq \\)",
+    "body": "Given $(p^2 + q^2)y = zq$ (independent of $x$).\n\nBy Charpit's equations, since $F_x = 0$, we have $\\frac{dp}{0} = \\cdots \\implies p = a$ (constant).\n\nSubstitute $p = a$ into $(a^2 + q^2)y = zq$ and solve the quadratic for $q$:\n$$y q^2 - z q + a^2 y = 0 \\implies q = \\frac{z \\pm \\sqrt{z^2 - 4a^2 y^2}}{2y}$$\nSubstitute $p$ and $q$ into $dz = p\\,dx + q\\,dy$:\n$$2y(dz - a\\,dx) = \\left(z \\pm \\sqrt{z^2 - 4a^2 y^2}\\right)dy$$\nA direct neat form is obtained by setting $z = \\sqrt{a^2 x^2 + \\cdots}$ or keeping $q = \\frac{z}{2y} \\pm \\frac{\\sqrt{z^2 - 4a^2 y^2}}{2y}$: equivalently, multiplying $dz - a\\,dx$ by $2z$ gives:\n$$z\\,dz = a z\\,dx + \\frac{z^2}{2y}dy \\implies \\text{complete integral: } (ax + b)^2 + y^2 = z^2 \\text{ (check: } q = y/z, p = a(ax+b)/z\\text{ — note } (p^2+q^2)y = qz \\text{ holds with } z^2 = (ax+b)^2 + a^2 y^2\\text{!)}$$\n**Verification of $z^2 = (ax + b)^2 + a^2 y^2$:** $p = \\frac{a(ax+b)}{z}$, $q = \\frac{a^2 y}{z}$, so:\n$$(p^2 + q^2)y = \\frac{a^2[(ax+b)^2 + a^2 y^2]}{z^2} y = a^2 y = zq \\quad \\checkmark$$\n**Complete Integral:** $z^2 = (ax + b)^2 + a^2 y^2$.",
+    "citation": {
+      "label": "Wikipedia — Method of undetermined coefficients",
+      "url": "https://en.wikipedia.org/wiki/Method_of_undetermined_coefficients"
+    }
+  },
+  "sem1_math2_2021_64_q6_s1": {
+    "text": "Prove that the general solution of the partial differential equation \\( (D - mD' - a)^2 z = 0 \\) where \\( D = \\frac{\\partial}{\\partial x}, D' = \\frac{\\partial}{\\partial y} \\) is given as \\( z = e^{\\alpha x} f_1(y + mx) + xe^{\\alpha x} f_2(y + mx) \\)",
+    "body": "Given $(D - mD' - a)^2 z = 0$ (where the RHS writes $\\alpha$ for the same constant $a$).\n\n**Proof:** Let $w = (D - mD' - a)z$. Then $(D - mD' - a)w = 0$.\nThe Lagrange auxiliary equations for $w_x - m w_y = aw$ are:\n$$\\frac{dx}{1} = \\frac{dy}{-m} = \\frac{dw}{aw}$$\nIntegrating gives $y + mx = c_1$ and $w = c_2 e^{ax}$, so $w = e^{ax} g(y + mx)$ for an arbitrary function $g$.\n\nNow solve $(D - mD' - a)z = e^{ax} g(y + mx)$:\nSet $z = e^{ax} v(x, y)$. Then $(D - mD' - a)(e^{ax} v) = e^{ax}(D - mD')v$, so:\n$$v_x - m v_y = g(y + mx)$$\nAlong the characteristic $y + mx = c$ ($c$ constant), this reduces to $\\frac{dv}{dx} = g(c)$, which integrates to:\n$$v = x\\,g(y + mx) + f_1(y + mx)$$\nMultiplying by $e^{ax}$ and renaming $g = f_2$:\n$$z = e^{ax} f_1(y + mx) + x e^{ax} f_2(y + mx) \\quad \\blacksquare$$",
+    "citation": {
+      "label": "Wikipedia — Method of undetermined coefficients",
+      "url": "https://en.wikipedia.org/wiki/Method_of_undetermined_coefficients"
+    }
+  },
+  "sem1_math2_2021_64_q6_s2": {
+    "text": "Find the general solution of the given partial differential equation \\( (D^3 D'^2 + D^3 D^2 - 5D^2 D'^2 - 2D^3 D' \\) + <br/> \\( 6D^2 D')z = e^{x - y} \\)",
+    "body": "**OCR / Printing Ambiguity Note:** The digitized statement prints $(D^3 D'^2 + D^3 D^2 - 5D^2 D'^2 - 2D^3 D' + 6D^2 D')z = e^{x-y}$, where the term **`D^3 D^2`** ($= D^5$) is almost certainly a printing typo for `D^3 D'^2` or `D^4` (since every other term is factored by $D^2 D'$).\n\n**General Solution Method:** Factor the differential operator $F(D, D') = D^2 D'\\,G(D, D')$ into linear factors $(D - m_i D' - a_i)$ to obtain the complementary function $z_c$, and compute the particular integral for $e^{x-y}$ by substituting $D = 1$, $D' = -1$ into $\\frac{1}{F(D, D')} e^{x-y}$ (applying the shift rule if $F(1, -1) = 0$). Because the original coefficient/power of `D^3 D^2` cannot be verified from the paper image, a final closed-form factorization is withheld rather than guessing.",
+    "citation": {
+      "label": "Wikipedia — Method of undetermined coefficients",
+      "url": "https://en.wikipedia.org/wiki/Method_of_undetermined_coefficients"
+    }
+  },
+  "sem1_math2_2021_64_q8_s1": {
+    "text": "Find the solution of the differential equation \\( \\frac{\\partial u}{\\partial t} = k \\frac{\\partial^2 u}{\\partial x^2} \\) subject to conditions—",
+    "body": "**Missing Conditions Note:** The digitized question ends at *\"subject to conditions—\"* without preserving the boundary or initial conditions.\n\n**General Separation-of-Variables Solution of the 1D Heat Equation $\\frac{\\partial u}{\\partial t} = k\\frac{\\partial^2 u}{\\partial x^2}$:**\nAssume $u(x, t) = X(x)T(t)$:\n$$\\frac{T'(t)}{kT(t)} = \\frac{X''(x)}{X(x)} = -\\lambda^2$$\nSolving both ODEs yields:\n- $T(t) = e^{-k\\lambda^2 t}$\n- $X(x) = A\\cos(\\lambda x) + B\\sin(\\lambda x)$\n\nHence the general bounded-in-time solution is:\n$$u(x, t) = \\left[A\\cos(\\lambda x) + B\\sin(\\lambda x)\\right]e^{-k\\lambda^2 t}$$\n*(Superpose over eigenvalues $\\lambda_n$ once the missing boundary and initial conditions are supplied.)*",
+    "citation": {
+      "label": "Wikipedia — Method of undetermined coefficients",
+      "url": "https://en.wikipedia.org/wiki/Method_of_undetermined_coefficients"
+    }
+  },
+  "sem1_math2_2021_64_q9_s1": {
+    "text": "Describe the Runge-Kutta method of fourth order for the solution of initial value problem. Given the initial value problem \\( y' = 1 + y^2 \\), \\( y(0) = 0 \\). Find \\( y(0.6) \\) by using Runge-Kutta method of fourth order by taking \\( h = 0.2 \\).",
+    "body": "**Fourth-Order Runge–Kutta (RK4) Method:** For $y' = f(x, y)$ with step size $h$:\n- $k_1 = h f(x_n, y_n)$\n- $k_2 = h f(x_n + \\frac{h}{2}, y_n + \\frac{k_1}{2})$\n- $k_3 = h f(x_n + \\frac{h}{2}, y_n + \\frac{k_2}{2})$\n- $k_4 = h f(x_n + h, y_n + k_3)$\n- $y_{n+1} = y_n + \\frac{1}{6}(k_1 + 2k_2 + 2k_3 + k_4)$ (local truncation error $O(h^5)$, global error $O(h^4)$).\n\n**Solve $y' = 1 + y^2$, $y(0) = 0$, $h = 0.2$ for $y(0.6)$:**\n- **Step 1 ($x: 0 \\to 0.2$):** $k_1 = 0.200000$, $k_2 = 0.202000$, $k_3 = 0.202040$, $k_4 = 0.208164$ → **$y(0.2) \\approx 0.202707$**\n- **Step 2 ($x: 0.2 \\to 0.4$):** $k_1 = 0.208218$, $k_2 = 0.218827$, $k_3 = 0.219484$, $k_4 = 0.235649$ → **$y(0.4) \\approx 0.422789$**\n- **Step 3 ($x: 0.4 \\to 0.6$):** $k_1 = 0.235750$, $k_2 = 0.258464$, $k_3 = 0.260945$, $k_4 = 0.293499$ → **$y(0.6) \\approx 0.684133$**\n\n**Final Answer:** $y(0.6) \\approx \\mathbf{0.6841}$ *(exact solution $y = \\tan x$ gives $\\tan 0.6 = 0.684137$)*.",
+    "citation": {
+      "label": "Wikipedia — Method of undetermined coefficients",
+      "url": "https://en.wikipedia.org/wiki/Method_of_undetermined_coefficients"
+    }
   }
 }

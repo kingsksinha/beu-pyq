@@ -11,13 +11,13 @@ Run `npm test` (or `node scripts/audit_answers.mjs`) to reproduce:
 | Examination papers | 508 | 508 | 0 |
 | Subjects | 125 | 125 | 0 |
 | Total subquestions | 12,738 | 12,738 | 0 |
-| Total `src/data/solutions.json` entries | **4,617** | 4,602 | +15 |
+| Total `src/data/solutions.json` entries | **4,629** | 4,617 | +12 |
 | Referenced MCQ answers | **3,731** | 3,731 | 0 |
-| Referenced written answers | **679** | 664 | +15 |
+| Referenced written answers | **691** | 679 | +12 |
 | Referenced but ungraded MCQs | **207** | 207 | 0 |
 | Unverified study notes | **0** | 0 | 0 |
 | Missing question statements | 110 | 110 | 0 |
-| Missing solutions | **8,011** | 8,026 | -15 |
+| Missing solutions | **7,999** | 8,011 | -12 |
 
 Note: Solutions are academically referenced study solutions, not official BEU answer keys.
 
@@ -26,7 +26,10 @@ Note: Solutions are academically referenced study solutions, not official BEU an
 ### Lint Cleanup (`32c8426`) — 0 Warnings, 0 Errors
 - Fixed all 14 pre-existing `oxlint` warnings across `scripts/audit_math_formatting.cjs`, `scripts/extract_data.cjs`, `scripts/verify_app.cjs`, `src/utils/formatters.ts`, `src/context/ThemeContext.tsx`, `src/pages/BookmarksPage.tsx`, `src/pages/HistoryPage.tsx`, `src/pages/PracticeModePage.tsx`, and `src/components/search/SearchModal.tsx`.
 
-### Written Batch 85 (current) — 15 Engineering Mathematics-2 (2025) Solutions
+### Written Batch 86 (current) — 12 Engineering Mathematics-2 (2021) Solutions
+- **`sem1_math2_2021_64`** (12/12): Bernoulli reduction, variation of parameters ($y''-2y'+y=e^x\ln x$), Frobenius series around $x=1$, Bessel $\int J_3(x)\,dx$, Legendre integral $\int_{-1}^{1} x^2 P_{n+1}P_{n-1}\,dx$, Lagrange & Charpit PDEs, repeated-factor PDE proof, RK4 ($y(0.6) \approx 0.6841$, matching $\tan 0.6 = 0.684137$). Explicitly flagged OCR/missing-condition issues on `q2_s2`, `q6_s2`, and `q8_s1` without fabricating unverified expressions.
+
+### Written Batch 85 (`6a99f26`) — 15 Engineering Mathematics-2 (2025) Solutions
 - **`sem1_math2_2025_21`** (15/15): Clairaut-reducible ODEs, Cauchy–Euler IVP, Legendre orthogonality proof, Lagrange & Charpit PDEs, non-analyticity of $\sqrt{|xy|}$, Taylor series of $\sin z$, Cauchy Integral Formula double pole ($-2\pi i/9$), contour integration of $(\cos ax - \cos bx)/x^2$, bisection convergence rate, Newton forward interpolation ($-\frac{1}{2}x^3 + \frac{3}{2}x^2 - x + 1$), Simpson's 1/3 & 3/8 rules (evaluating both literal printed `[4, 5/2]` and textbook `[4, 5.2]`), and Modified Euler method ($y(0.6) \approx 1.8863$). All numericals verified in Node; all Wikipedia citation URLs verified HTTP 200.
 
 ### Written Batch 84 (`438775c`) — 18 Engineering Mathematics-2 (2026) Solutions
