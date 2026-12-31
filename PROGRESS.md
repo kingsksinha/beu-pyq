@@ -11,19 +11,25 @@ Run `npm test` (or `node scripts/audit_answers.mjs`) to reproduce:
 | Examination papers | 508 | 508 | 0 |
 | Subjects | 125 | 125 | 0 |
 | Total subquestions | 12,738 | 12,738 | 0 |
-| Total `src/data/solutions.json` entries | **6,124** | 6,008 | +116 |
+| Total `src/data/solutions.json` entries | **6,243** | 6,124 | +119 |
 | Referenced MCQ answers | **3,731** | 3,731 | 0 |
-| Referenced written answers | **2,186** | 2,070 | +116 |
+| Referenced written answers | **2,305** | 2,186 | +119 |
 | Referenced but ungraded MCQs | **207** | 207 | 0 |
 | Unverified study notes | **0** | 0 | 0 |
 | Missing question statements | 110 | 110 | 0 |
-| Missing solutions | **6,504** | 6,620 | -116 |
+| Missing solutions | **6,385** | 6,504 | -119 |
 
 Note: Solutions are academically referenced study solutions, not official BEU answer keys.
 
 ## Completed Batches
 
-### Written Batches 121–123 (current) — 116 Digital Electronics (`sem2_de`, 2020–2026) Solutions (100% of `sem2_de`!)
+### Written Batches 124–126 (current) — 119 Discrete Mathematics (`sem2_discrete`, 2015–2025) Solutions (100% of `sem2_discrete`!)
+- **Batch 124** (+34): **`sem2_discrete_2025_105304`** (18/18) & **`sem2_discrete_2024_77`** (16/16). Induction telescoping sum, recurrence (`-(5/3)2^n + (3/2)3^n + (1/6)5^n`, verified!), lattice LUB/GLB, Lagrange's theorem & `A4` counterexample, abelian group `(R*, ab/2)`, max edges `(n-k)(n-k+1)/2`, Euler graph iff, dual poset, `(gof)^-1`, quantifiers, relation inverse/complement, Euclidean GCD (`30, 2`), non-planarity of `K5`, and `(xy)^2 = x^2y^2` commutativity (unital). Flagged non-tautology typo on `2025_105304 q6_s2` with exact counterexample `(T,F,F)`.
+- **Batch 125** (+46): **`sem2_discrete_2023_78`** (11/11), **`sem2_discrete_2022_79`** (19/19), **`sem2_discrete_2019_80`** (16/16). Cantor diagonal argument, division algorithm, sum of cubes, pie-throwing induction, Bernoulli inequality, baseball & Erdős–Szekeres Pigeonhole proofs, minimax pseudocode, spanning-tree basis exchange, PDNF/PCNF (`Σm(0,7)` / `ΠM(1..6)`), 7 Boolean relation matrices (all verified in Node!), Hasse diagram of `P({a,b,c})`, order-3 cyclic groups, subgroup test, `Z[√2]` integral domain, and tree `n-1` edges. Flagged `2^n` typo (true count `n^2`) on `2019_80 q3_s2`!
+- **Batch 126** (+39): **`sem2_discrete_2018_81`** (14/14), **`sem2_discrete_2016_82`** (15/15), **`sem2_discrete_2015_83`** (10/10). Function commutativity, concentric-circle equivalence classes, logical equivalence tautology, non-standard ring `(Z, ∘, *)`, cyclic groups mod 5 & 7, relation compositions (verified in Node!), inclusion–exclusion (`34` no-fault cars, `106` none / `60` CS-only), Whitney inequality, radical ideal `√I` (flagged commutative ring & `rn→r^n`), Boolean ring `P(X)`, binary tree `n0 = n2 + 1`, and odd-degree connectivity. Missing graph figures flagged honestly.
+- **MILESTONE:** **100% completion of `sem2_discrete`** (`0` remaining across all 8 papers) — **3rd core Year-2 subject done (`sem2_cn`, `sem2_de`, `sem2_discrete`)!** **6,243 total solutions (2,305 written answers)!**
+
+### Written Batches 121–123 (`f1e5844`) — 116 Digital Electronics (`sem2_de`, 2020–2026) Solutions (100% of `sem2_de`!)
 - **Batch 121** (+36): **`sem2_de_2026_103401`** (18/18) & **`sem2_de_2025_100403`** (18/18). K-map & Quine–McCluskey (`B'C' + CD' + A'BD`), self-starting T-FF counters (`0→2→3→6→5→0` and `0→1→3→7→6→4→0`, all states verified in Node!), Hamming `1011011 → 1011010 (1010)`, dual-slope ADC proof, universal gates, PAL fuse map, CAM, 8-bit 1's/2's complement (`45-29 = 16`, `29-45 = -16`), 8:1/4:1 MUX, TTL Schottky NAND, race-around/master-slave, PLA, CMOS, 3×8 adder, BCD→Excess-3, and weighted-resistor DAC.
 - **Batch 122** (+42): **`sem2_de_2024_72`** (24/24) & **`sem2_de_2023_73`** (18/18). `2ABC + 98F2 = C3AE`, 255 2:1 MUXes, 2's comp `0100101`, XNOR via 5 NANDs, 8:3 encoder, PISO shift register, R–2R ladder DAC, 3-bit flash ADC, 5-variable K-map (`D'E' + C'E' + ABC' + B'CDE`, verified across all 32 rows!), 10-bit ADC `9.78 mV`, `F52F → F530`, BCD→7-segment, `f(P,Q,R,S) = P'R' + QR' + P'QS`, and Mod-6 counter.
 - **Batch 123** (+38): **`sem2_de_2023_74`** (22/22) & **`sem2_de_2020_75`** (16/16). `108.025 → 1101100.0000(0110)_2`, `F = A' + BC` (2-NAND), Mod-9 sync T-FF counter (`T3=Q3+Q2Q1Q0, T2=Q1Q0, T1=Q3'Q0, T0=Q3'`, verified!), `16×8` CAM from `8×2` chips (8 chips), 6-bit DAC step `158.7 mV`, static CMOS networks, and flagged invalid octal `(168.16)_8` plus missing waveform/diagram items honestly.

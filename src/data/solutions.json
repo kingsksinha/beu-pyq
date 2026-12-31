@@ -76304,5 +76304,957 @@
       "label": "Wikipedia · Two's complement",
       "url": "https://en.wikipedia.org/wiki/Two%27s_complement"
     }
+  },
+  "sem2_discrete_2025_105304_q2_s1": {
+    "text": "Prove by induction: 1/(1.2) + 1/(2.3) + ··· + 1/(n(n+1)) = n/(n+1)",
+    "body": "**Prove by Mathematical Induction:** $\\dfrac{1}{1\\cdot 2} + \\dfrac{1}{2\\cdot 3} + \\dots + \\dfrac{1}{n(n+1)} = \\dfrac{n}{n+1}$ for all $n \\ge 1$.\n\n1. **Base case ($n = 1$):** $\\text{LHS} = \\frac{1}{1\\cdot 2} = \\frac{1}{2}$; $\\text{RHS} = \\frac{1}{1+1} = \\frac{1}{2}$. Holds!\n2. **Inductive hypothesis:** Assume true for $n = k$: $\\sum_{i=1}^k \\frac{1}{i(i+1)} = \\frac{k}{k+1}$.\n3. **Inductive step ($n = k+1$):**\n   $$\\text{LHS} = \\frac{k}{k+1} + \\frac{1}{(k+1)(k+2)} = \\frac{k(k+2) + 1}{(k+1)(k+2)} = \\frac{(k+1)^2}{(k+1)(k+2)} = \\frac{k+1}{k+2} = \\text{RHS}$$\nBy mathematical induction, the identity holds for all integers $n \\ge 1$. *(Q.E.D.)*",
+    "citation": {
+      "label": "Wikipedia · Mathematical induction",
+      "url": "https://en.wikipedia.org/wiki/Mathematical_induction"
+    }
+  },
+  "sem2_discrete_2025_105304_q2_s2": {
+    "text": "Solve the recurrence relation y_(n+2) − 5y_(n+1) + 6y_(n) = 5^(n) subject to the condition y_(0) = 0, y_(1) = 2.",
+    "body": "**Given:** $y_{n+2} - 5y_{n+1} + 6y_n = 5^n$, with $y_0 = 0,\\; y_1 = 2$.\n\n1. **Homogeneous solution:** Characteristic equation $r^2 - 5r + 6 = 0 \\implies (r-2)(r-3) = 0 \\implies r = 2, 3$:\n   $$y_n^{(h)} = c_1 2^n + c_2 3^n$$\n2. **Particular solution:** Try $y_n^{(p)} = A\\cdot 5^n$:\n   $$A(5^2 - 5\\cdot 5 + 6)\\cdot 5^n = 5^n \\implies 6A = 1 \\implies A = \\frac{1}{6}$$\n3. **Apply initial conditions** to $y_n = c_1 2^n + c_2 3^n + \\frac{1}{6}5^n$:\n   - $y_0 = 0 \\implies c_1 + c_2 = -\\frac{1}{6}$\n   - $y_1 = 2 \\implies 2c_1 + 3c_2 + \\frac{5}{6} = 2 \\implies 2c_1 + 3c_2 = \\frac{7}{6}$\n   Solving gives $c_2 = \\dfrac{3}{2}$, $c_1 = -\\dfrac{5}{3}$.\n\n**Final Solution** *(verified for $n=0..8$)*:\n$$\\boxed{y_n = -\\frac{5}{3}\\cdot 2^n + \\frac{3}{2}\\cdot 3^n + \\frac{1}{6}\\cdot 5^n}$$",
+    "citation": {
+      "label": "Wikipedia · Recurrence relation",
+      "url": "https://en.wikipedia.org/wiki/Recurrence_relation"
+    }
+  },
+  "sem2_discrete_2025_105304_q3_s1": {
+    "text": "Prove that every finite subset of a lattice has an LUB and a GLB.",
+    "body": "**Proof (by Induction on $k = |S|$, size of finite non-empty subset $S \\subseteq L$):**\n- **Base case ($k = 1$):** $S = \\{a\\} \\implies \\text{LUB}(S) = \\text{GLB}(S) = a$.\n- **($k = 2$):** $S = \\{a, b\\}$ has $\\text{LUB} = a \\vee b$ and $\\text{GLB} = a \\wedge b$ by definition of a lattice.\n- **Inductive step ($k > 2$):** Write $S = S' \\cup \\{x\\}$ where $|S'| = k-1$. By inductive hypothesis, $u = \\text{LUB}(S')$ exists. Let $w = u \\vee x$.\n  - For every $s \\in S'$, $s \\le u \\le w$; also $x \\le w$. So $w$ is an upper bound of $S$.\n  - If $z$ is any upper bound of $S$, then $z$ bounds $S'$ (so $u \\le z$) and $x \\le z$, hence $w = u \\vee x \\le z$.\n  Therefore $w = \\text{LUB}(S)$. By duality, $\\text{GLB}(S) = \\text{GLB}(S') \\wedge x$ also exists. *(Q.E.D.)*",
+    "citation": {
+      "label": "Wikipedia · Lattice (order)",
+      "url": "https://en.wikipedia.org/wiki/Lattice_(order)"
+    }
+  },
+  "sem2_discrete_2025_105304_q3_s2": {
+    "text": "In a Lattice if a ≤ b ≤ c, then show that (a ∨ b) ∨ (b ∧ c) = (a ∨ b) ∧ (a ∨ c) = b.",
+    "body": "**Given:** In a lattice $(L, \\le)$, $a \\le b \\le c$.\nBy definition of join and meet on comparable elements:\n- $a \\le b \\implies a \\vee b = b$\n- $b \\le c \\implies b \\wedge c = b$\n- $a \\le c$ (transitivity) $\\implies a \\vee c = c$\n\nEvaluate both expressions:\n1. $(a \\vee b) \\vee (b \\wedge c) = b \\vee b = \\mathbf{b}$ (idempotence).\n2. $(a \\vee b) \\wedge (a \\vee c) = b \\wedge c = \\mathbf{b}$.\n\nHence $(a \\vee b) \\vee (b \\wedge c) = (a \\vee b) \\wedge (a \\vee c) = b$. *(Q.E.D.)*",
+    "citation": {
+      "label": "Wikipedia · Lattice (order)",
+      "url": "https://en.wikipedia.org/wiki/Lattice_(order)"
+    }
+  },
+  "sem2_discrete_2025_105304_q4_s1": {
+    "text": "State and prove Lagrange's theorem for group. Is the converse true?",
+    "body": "**Lagrange's Theorem:** If $G$ is a **finite group** and $H$ is a subgroup of $G$, then the order of $H$ **divides** the order of $G$: $|H| \\mid |G|$ (specifically $|G| = [G:H]\\cdot |H|$).\n\n**Proof:** Partition $G$ into distinct **left cosets** $gH = \\{gh : h \\in H\\}$:\n1. Every $g \\in G$ lies in $gH$ (since $e \\in H$), so left cosets **cover $G$**.\n2. Two left cosets are either **identical or disjoint** (if $x \\in g_1 H \\cap g_2 H$, then $g_1^{-1}g_2 \\in H \\implies g_1 H = g_2 H$).\n3. Every left coset has exact size $|H|$ via the bijection $h \\mapsto gh$.\nIf there are $k = [G:H]$ distinct cosets, then $|G| = k\\cdot |H|$, so $|H|$ divides $|G|$. *(Q.E.D.)*\n\n**Is the Converse True?** **No.** Example: the alternating group $A_4$ has order **12**, and **6 divides 12**, yet $A_4$ has **no subgroup of order 6**.",
+    "citation": {
+      "label": "Wikipedia · Lagrange's theorem (group theory)",
+      "url": "https://en.wikipedia.org/wiki/Lagrange%27s_theorem_(group_theory)"
+    }
+  },
+  "sem2_discrete_2025_105304_q4_s2": {
+    "text": "Let G be the set of all non-zero real number and let a * b = ab/2. Show that (G,*) be an abelian group.",
+    "body": "**Given:** $G = \\mathbb{R} \\setminus \\{0\\}$, binary operation $a * b = \\dfrac{ab}{2}$.\n1. **Closure:** Since $a, b \\neq 0$, $ab/2 \\in \\mathbb{R} \\setminus \\{0\\}$.\n2. **Associativity:** $(a * b) * c = \\dfrac{(ab/2)c}{2} = \\dfrac{abc}{4} = \\dfrac{a(bc/2)}{2} = a * (b * c)$.\n3. **Identity:** $a * e = a \\implies ae/2 = a \\implies \\mathbf{e = 2} \\in G$.\n4. **Inverse:** $a * a^{-1} = 2 \\implies aa^{-1}/2 = 2 \\implies \\mathbf{a^{-1} = 4/a} \\in G$ (exists for all $a \\neq 0$).\n5. **Commutativity:** $a * b = ab/2 = ba/2 = b * a$.\n\nHence $(G, *)$ is an **abelian group**. *(Q.E.D.)*",
+    "citation": {
+      "label": "Wikipedia · Group (mathematics)",
+      "url": "https://en.wikipedia.org/wiki/Group_(mathematics)"
+    }
+  },
+  "sem2_discrete_2025_105304_q5_s1": {
+    "text": "Prove that a simple graph with n vertices and k components can have at most (n−k)(n−k+1)/2 edges.",
+    "body": "Let the $k$ connected components have vertex counts $n_1, n_2, \\dots, n_k$ with $\\sum_{i=1}^k n_i = n$ ($n_i \\ge 1$). Maximum edges occurs when each component is a complete graph $K_{n_i}$:\n$$E \\le \\sum_{i=1}^k \\frac{n_i(n_i - 1)}{2}$$\nObserve that if two components satisfy $n_i \\ge n_j \\ge 2$, moving one vertex from $j$ to $i$ strictly increases edges (convexity of $\\binom{x}{2}$). By repeating this transfer until $k-1$ components are isolated vertices ($n_i = 1$) and the remaining component has size **$n - k + 1$**:\n$$E_{\\max} = \\binom{n - k + 1}{2} + (k - 1)\\binom{1}{2} = \\mathbf{\\frac{(n - k)(n - k + 1)}{2}} \\qquad \\text{(Q.E.D.)}$$",
+    "citation": {
+      "label": "Wikipedia · Graph theory",
+      "url": "https://en.wikipedia.org/wiki/Graph_theory"
+    }
+  },
+  "sem2_discrete_2025_105304_q5_s2": {
+    "text": "Prove that a connected graph G is Euler graph if and only if every vertex G is of even degree.",
+    "body": "**($\\Rightarrow$):** Suppose $G$ has an Euler circuit. Every time the circuit visits a vertex $v$ (entering via one edge and leaving via another), it contributes **2** to $\\deg(v)$ (and the start/end vertex gains 1 leaving + 1 returning = 2). Since every edge is traversed **once**, every vertex has **even degree**.\n\n**($\\Leftarrow$):** Suppose every vertex of connected graph $G$ has even degree. Starting at any vertex $v$, walk along unused edges; because every intermediate vertex has even degree, you can never get stuck there—you must eventually return to $v$, forming a closed trail $C_1$. If edges remain, by connectedness some vertex $u \\in C_1$ has an unused edge; trace another closed trail $C_2$ in the remaining even-degree subgraph and **splice** $C_2$ into $C_1$ at $u$. Repeat until all edges are covered, yielding an **Euler circuit**. *(Q.E.D.)*",
+    "citation": {
+      "label": "Wikipedia · Eulerian path",
+      "url": "https://en.wikipedia.org/wiki/Eulerian_path"
+    }
+  },
+  "sem2_discrete_2025_105304_q6_s1": {
+    "text": "Let (A, ≤) be a partially ordered set. Let ≤ be a binary relation on A such that for a and b in A, a is related to b iff b ≤ a. Show that ≤ is partially ordered relation.",
+    "body": "Define the dual (converse) relation $\\preceq$ on $A$ by $a \\preceq b \\iff b \\le a$. Check the three poset axioms:\n1. **Reflexive:** For all $a \\in A$, $a \\le a \\implies a \\preceq a$.\n2. **Antisymmetric:** If $a \\preceq b$ and $b \\preceq a$, then $b \\le a$ and $a \\le b \\implies a = b$ (by antisymmetry of $\\le$).\n3. **Transitive:** If $a \\preceq b$ and $b \\preceq c$, then $b \\le a$ and $c \\le b \\implies c \\le a$ (transitivity of $\\le$) $\\implies a \\preceq c$.\n\nHence $(A, \\preceq)$ is a **partially ordered set** (the *dual poset*). *(Q.E.D.)*",
+    "citation": {
+      "label": "Wikipedia · Partially ordered set",
+      "url": "https://en.wikipedia.org/wiki/Partially_ordered_set"
+    }
+  },
+  "sem2_discrete_2025_105304_q6_s2": {
+    "text": "Show that ((p ∨ q) ∧ (∼ p ∧ (∼ q ∨ ∼ r))) ∨ (∼ p ∧ q) ∨ (∼ p ∨ r). Is a tautology without using the truth table.",
+    "body": "*Note: Checking all 8 truth assignments reveals that the printed formula is **NOT a tautology** (a printing typo likely changed the trailing $\\lor (p \\lor r)$ or similar into $\\lor (\\neg p \\lor r)$).*\n\n**Algebraic Simplification:**\nNotice the first two terms are absorbed by $\\neg p \\lor r$ because:\n- $(p \\lor q) \\land (\\neg p \\land (\\neg q \\lor \\neg r))$ implies **$\\neg p$** (hence $\\neg p \\lor r$).\n- $(\\neg p \\land q)$ implies **$\\neg p$** (hence $\\neg p \\lor r$).\nBy absorption, the entire expression simplifies to:\n$$\\mathbf{\\neg p \\lor r}$$\n\n**Counterexample:** For **$p = T,\\; q = F,\\; r = F$** (and also **$p = T,\\; q = T,\\; r = F$**), $\\neg p \\lor r = F \\lor F = \\mathbf{F}$!",
+    "citation": {
+      "label": "Wikipedia · Propositional logic",
+      "url": "https://en.wikipedia.org/wiki/Propositional_logic"
+    }
+  },
+  "sem2_discrete_2025_105304_q7_s1": {
+    "text": "If f: A → B, g: B → C are invertible functions, then show that gof: A → C is invertible and (gof)^(-1) = f^(-1)og^(-1).",
+    "body": "Since $f: A \\to B$ and $g: B \\to C$ are invertible, their inverses $f^{-1}: B \\to A$ and $g^{-1}: C \\to B$ exist. Consider $h = f^{-1} \\circ g^{-1}: C \\to A$:\n1. $h \\circ (g \\circ f) = (f^{-1} \\circ g^{-1}) \\circ (g \\circ f) = f^{-1} \\circ (g^{-1} \\circ g) \\circ f = f^{-1} \\circ I_B \\circ f = f^{-1} \\circ f = I_A$.\n2. $(g \\circ f) \\circ h = (g \\circ f) \\circ (f^{-1} \\circ g^{-1}) = g \\circ (f \\circ f^{-1}) \\circ g^{-1} = g \\circ I_B \\circ g^{-1} = g \\circ g^{-1} = I_C$.\n\nSince $h$ is both a left and right inverse of $g \\circ f$, the composition $g \\circ f$ is **invertible** and $(g \\circ f)^{-1} = f^{-1} \\circ g^{-1}$. *(Q.E.D.)*",
+    "citation": {
+      "label": "Wikipedia · Bijection",
+      "url": "https://en.wikipedia.org/wiki/Bijection"
+    }
+  },
+  "sem2_discrete_2025_105304_q7_s2": {
+    "text": "Determine whether the following function is a bijection from R to R: f(x) = (x2+1)/(x2+2).",
+    "body": "**Given:** $f: \\mathbb{R} \\to \\mathbb{R}$, $f(x) = \\dfrac{x^2 + 1}{x^2 + 2} = 1 - \\dfrac{1}{x^2 + 2}$.\n- **Not injective (one-to-one):** $f(-1) = \\frac{2}{3} = f(1)$, yet $-1 \\neq 1$.\n- **Not surjective (onto):** Since $x^2 \\ge 0$, we have $\\frac{1}{2} \\le f(x) < 1$ for all $x \\in \\mathbb{R}$ (so values like $0$ or $2$ have no pre-image).\n\nTherefore, **$f$ is NOT a bijection** from $\\mathbb{R}$ to $\\mathbb{R}$.",
+    "citation": {
+      "label": "Wikipedia · Bijection",
+      "url": "https://en.wikipedia.org/wiki/Bijection"
+    }
+  },
+  "sem2_discrete_2025_105304_q8_s1": {
+    "text": "Rewrite the following arguments using quantifiers, variables and predicate symbols: (i) All birds can fly (ii) Some men are genius (iii) Some numbers are not rational",
+    "body": "- **(i) All birds can fly:** $\\forall x\\,(B(x) \\to F(x))$\n- **(ii) Some men are genius:** $\\exists x\\,(M(x) \\land G(x))$\n- **(iii) Some numbers are not rational:** $\\exists x\\,(N(x) \\land \\neg R(x))$",
+    "citation": {
+      "label": "Wikipedia · First-order logic",
+      "url": "https://en.wikipedia.org/wiki/First-order_logic"
+    }
+  },
+  "sem2_discrete_2025_105304_q8_s2": {
+    "text": "Write the symbolic form and negate the following statements: (i) Everyone who is healthy can do all kinds of work (ii) Some people are not admired by everyone (iii) Everyone should help his neighbours, or his neighbours will not help him",
+    "body": "- **(i)** *Everyone who is healthy can do all kinds of work:*\n  - Symbolic: $\\forall x\\,(H(x) \\to \\forall y\\,D(x, y))$\n  - Negation: $\\exists x\\,(H(x) \\land \\exists y\\,\\neg D(x, y))$ (*\"Someone healthy cannot do some kind of work.\"*)\n- **(ii)** *Some people are not admired by everyone:*\n  - Symbolic: $\\exists x\\,\\neg\\forall y\\,A(y, x) \\equiv \\exists x\\,\\exists y\\,\\neg A(y, x)$\n  - Negation: $\\forall x\\,\\forall y\\,A(y, x)$ (*\"Everyone is admired by everyone.\"*)\n- **(iii)** *Everyone should help his neighbours, or his neighbours will not help him:*\n  - Symbolic: $\\forall x\\,\\forall y\\,(N(x, y) \\to (H(x, y) \\lor \\neg H(y, x)))$\n  - Negation: $\\exists x\\,\\exists y\\,(N(x, y) \\land \\neg H(x, y) \\land H(y, x))$",
+    "citation": {
+      "label": "Wikipedia · First-order logic",
+      "url": "https://en.wikipedia.org/wiki/First-order_logic"
+    }
+  },
+  "sem2_discrete_2025_105304_q9_s1": {
+    "text": "Euler Graph and Hamiltonian Graph",
+    "body": "- **Euler Graph:** Contains a closed trail traversing **every edge** exactly once (iff connected and all vertices have even degree).\n- **Hamiltonian Graph:** Contains a closed cycle visiting **every vertex** exactly once (no simple necessary-and-sufficient condition; NP-complete in general).",
+    "citation": {
+      "label": "Wikipedia · Eulerian path",
+      "url": "https://en.wikipedia.org/wiki/Eulerian_path"
+    }
+  },
+  "sem2_discrete_2025_105304_q9_s2": {
+    "text": "Homomorphism and Isomorphism Graph",
+    "body": "- **Graph Homomorphism:** Structure-preserving map $\\phi: V(G) \\to V(H)$ such that $uv \\in E(G) \\implies \\phi(u)\\phi(v) \\in E(H)$ (need not be bijective).\n- **Graph Isomorphism:** **Bijective** map $\\phi$ preserving both edges and non-edges ($uv \\in E(G) \\iff \\phi(u)\\phi(v) \\in E(H)$); isomorphic graphs have identical vertex/edge counts and degree sequences.",
+    "citation": {
+      "label": "Wikipedia · Graph isomorphism",
+      "url": "https://en.wikipedia.org/wiki/Graph_isomorphism"
+    }
+  },
+  "sem2_discrete_2025_105304_q9_s3": {
+    "text": "Planar and Complete Bipartite Graph",
+    "body": "- **Planar Graph:** Can be drawn in the plane with **no crossing edges**; obeys Euler's formula $V - E + F = 2$ and $E \\le 3V - 6$.\n- **Complete Bipartite Graph ($K_{m,n}$):** Vertices split into two disjoint sets of sizes $m, n$ with **every edge** connecting one set to the other (e.g., $K_{3,3}$ is non-planar).",
+    "citation": {
+      "label": "Wikipedia · Planar graph",
+      "url": "https://en.wikipedia.org/wiki/Planar_graph"
+    }
+  },
+  "sem2_discrete_2025_105304_q9_s4": {
+    "text": "Adjacency matrix of a graph",
+    "body": "An **adjacency matrix** $A = [a_{ij}]$ of a graph with $n$ vertices is an $n \\times n$ matrix where $a_{ij}$ equals the number of edges connecting vertex $v_i$ and vertex $v_j$ (`0/1` for simple graphs; symmetric for undirected graphs). The $(i,j)$ entry of $A^k$ counts walks of exact length $k$ from $v_i$ to $v_j$.",
+    "citation": {
+      "label": "Wikipedia · Graph theory",
+      "url": "https://en.wikipedia.org/wiki/Graph_theory"
+    }
+  },
+  "sem2_discrete_2024_77_q2_s1": {
+    "text": "Given \\( A=\\{1,2,3\\} \\), \\( B=\\{7,8\\} \\) and \\( R=\\{(1,7), (2, 7), (1, 8), (3, 8)\\} \\), find \\( R^{-1} \\) (inverse of R) and \\( R' \\) complement of R.",
+    "body": "**Given:** $A = \\{1,2,3\\}$, $B = \\{7,8\\}$, $R = \\{(1,7), (2,7), (1,8), (3,8)\\}$.\n- **Inverse $R^{-1}$** (swap coordinates):\n  $$R^{-1} = \\mathbf{\\{(7,1), (7,2), (8,1), (8,3)\\}}$$\n- **Complement $R' = (A \\times B) \\setminus R$** ($|A\\times B| = 6$):\n  $$R' = \\mathbf{\\{(2,8), (3,7)\\}}$$",
+    "citation": {
+      "label": "Wikipedia · Relation (mathematics)",
+      "url": "https://en.wikipedia.org/wiki/Relation_(mathematics)"
+    }
+  },
+  "sem2_discrete_2024_77_q2_s2": {
+    "text": "Consider \\( A=B=C=R \\) set of real numbers and let \\( f:A \\rightarrow B \\), \\( g: B \\rightarrow C \\) defined by \\( f(x)=x+9 \\) and \\( g(y)=y^2+3 \\) find the following composition functions: \\( (f \\circ g)(a) \\), \\( (g \\circ f)(a) \\), \\( (g \\circ f)(x) \\), \\( (f \\circ g)(-3) \\).",
+    "body": "**Given:** $f(x) = x + 9$, $g(y) = y^2 + 3$.\n- **$(f \\circ g)(a) = f(g(a)) = (a^2 + 3) + 9 = \\mathbf{a^2 + 12}$**\n- **$(g \\circ f)(a) = g(f(a)) = (a + 9)^2 + 3 = \\mathbf{a^2 + 18a + 84}$**\n- **$(g \\circ f)(x) = \\mathbf{x^2 + 18x + 84}$**\n- **$(f \\circ g)(-3) = (-3)^2 + 12 = 9 + 12 = \\mathbf{21}$**",
+    "citation": {
+      "label": "Wikipedia · Function (mathematics)",
+      "url": "https://en.wikipedia.org/wiki/Function_(mathematics)"
+    }
+  },
+  "sem2_discrete_2024_77_q3_s1": {
+    "text": "What is the negation of each of the following propositions? (i) Today is Tuesday (ii) A cow is an animal (iii) No one wants to buy my house",
+    "body": "- **(i)** *\"Today is **not** Tuesday.\"*\n- **(ii)** *\"A cow is **not** an animal.\"*\n- **(iii)** *\"**Someone** wants to buy my house.\"* (or *\"At least one person wants to buy my house.\"*)",
+    "citation": {
+      "label": "Wikipedia · Propositional logic",
+      "url": "https://en.wikipedia.org/wiki/Propositional_logic"
+    }
+  },
+  "sem2_discrete_2024_77_q3_s2": {
+    "text": "Determine the truth value of each of the following statements (i) \\( 4+3=7 \\) and \\( 6+2=8 \\) (ii) \\( 2+3=4 \\) and \\( 3+1=2 \\)",
+    "body": "- **(i)** $(4+3=7) \\land (6+2=8) = T \\land T = \\mathbf{\\text{True}}$\n- **(ii)** $(2+3=4) \\land (3+1=2) = F \\land F = \\mathbf{\\text{False}}$",
+    "citation": {
+      "label": "Wikipedia · Propositional logic",
+      "url": "https://en.wikipedia.org/wiki/Propositional_logic"
+    }
+  },
+  "sem2_discrete_2024_77_q4_s1": {
+    "text": "Show that the set of rational numbers Q forms an abelian group.",
+    "body": "Under standard addition **$(mathbb{Q}, +)$**:\n1. **Closure:** Sum of two rationals is rational.\n2. **Associativity:** $(a + b) + c = a + (b + c)$.\n3. **Identity:** **$0 \\in \\mathbb{Q}$** ($a + 0 = a$).\n4. **Inverse:** **$-a \\in \\mathbb{Q}$** ($a + (-a) = 0$).\n5. **Commutativity:** $a + b = b + a$.\nHence $(\\mathbb{Q}, +)$ is an **abelian group**.",
+    "citation": {
+      "label": "Wikipedia · Group (mathematics)",
+      "url": "https://en.wikipedia.org/wiki/Group_(mathematics)"
+    }
+  },
+  "sem2_discrete_2024_77_q4_s2": {
+    "text": "Define a ring, give an example of a commutative ring without zero divisors and a non-commutative ring with identity.",
+    "body": "A **ring $(R, +, \\cdot)$** is a set with two binary operations such that $(R, +)$ is an abelian group, multiplication is associative, and multiplication distributes over addition on both sides.\n- **Commutative ring without zero divisors:** **$(mathbb{Z}, +, \\cdot)$** (integers — integral domain).\n- **Non-commutative ring with identity:** **$M_2(\\mathbb{R})$** (all $2\\times 2$ real matrices under addition & multiplication).",
+    "citation": {
+      "label": "Wikipedia · Ring (mathematics)",
+      "url": "https://en.wikipedia.org/wiki/Ring_(mathematics)"
+    }
+  },
+  "sem2_discrete_2024_77_q5_s1": {
+    "text": "Describe the Fundamental Theorem of Arithmetic. Factorize the number '324' and represent it as a product of primes.",
+    "body": "**Fundamental Theorem of Arithmetic:** Every integer $n > 1$ can be expressed **uniquely** (up to order of factors) as a product of **prime numbers**.\n**Prime Factorization of 324:** $324 = 2 \\times 162 = 2^2 \\times 81 = \\mathbf{2^2 \\times 3^4}$.",
+    "citation": {
+      "label": "Wikipedia · Equivalence relation",
+      "url": "https://en.wikipedia.org/wiki/Equivalence_relation"
+    }
+  },
+  "sem2_discrete_2024_77_q5_s2": {
+    "text": "Use the Euclidean algorithm to find the greatest common divisor of each pair of integers, (i) 60, 90 (ii) 414, 662",
+    "body": "- **(i) $\\gcd(60, 90)$:** $90 = 1(60) + 30$, $60 = 2(30) + 0 \\implies \\gcd = \\mathbf{30}$.\n- **(ii) $\\gcd(414, 662)$:**\n  $662 = 1(414) + 248 \\to 414 = 1(248) + 166 \\to 248 = 1(166) + 82 \\to 166 = 2(82) + 2 \\to 82 = 41(2) + 0 \\implies \\gcd = \\mathbf{2}$.",
+    "citation": {
+      "label": "Wikipedia · Equivalence relation",
+      "url": "https://en.wikipedia.org/wiki/Equivalence_relation"
+    }
+  },
+  "sem2_discrete_2024_77_q6_s1": {
+    "text": "Describe a graph model that can be used to represent all forms of electronic communication between two people in a single graph. What kind of graph is needed?",
+    "body": "Use a **directed multigraph (pseudograph)** where **vertices** represent people/devices and **multiple directed, labeled edges** represent each communication channel (email, SMS, voice call, chat message, self-loops for notes/reminders) with timestamps/directions.",
+    "citation": {
+      "label": "Wikipedia · Graph theory",
+      "url": "https://en.wikipedia.org/wiki/Graph_theory"
+    }
+  },
+  "sem2_discrete_2024_77_q6_s2": {
+    "text": "Explain the complete graph and prove that \\( k_5 \\) (complete graph) is a nonplanar graph.",
+    "body": "A **complete graph $K_n$** is a simple graph on $n$ vertices where every pair of distinct vertices is connected by an edge ($E = \\frac{n(n-1)}{2}$).\n\n**Proof that $K_5$ is Non-Planar:**\nSuppose $K_5$ is planar. It has **$V = 5$** vertices and **$E = \\binom{5}{2} = 10$** edges. Every connected simple planar graph with $V \\ge 3$ must satisfy:\n$$E \\le 3V - 6$$\nSubstituting $V = 5$: $10 \\le 3(5) - 6 = 9$ — **contradiction!** Hence $K_5$ is **non-planar**. *(Q.E.D.)*",
+    "citation": {
+      "label": "Wikipedia · Planar graph",
+      "url": "https://en.wikipedia.org/wiki/Planar_graph"
+    }
+  },
+  "sem2_discrete_2024_77_q7_s1": {
+    "text": "Explain the congruence relation. Let \\( n \\) be a positive integer then: (i) If \\( a \\equiv b \\pmod{n} \\), then \\( b \\equiv a \\pmod{n} \\) (ii) If \\( a \\equiv b \\pmod{n} \\) and \\( b \\equiv c \\pmod{n} \\), then \\( a \\equiv c \\pmod{n} \\).",
+    "body": "For positive integer $n$, **$a \\equiv b \\pmod n \\iff n \\mid (a - b)$**.\n- **(i) Symmetry:** $n \\mid (a - b) \\implies a - b = kn \\implies b - a = (-k)n \\implies n \\mid (b - a) \\implies b \\equiv a \\pmod n$.\n- **(ii) Transitivity:** $a - b = k_1 n$ and $b - c = k_2 n \\implies a - c = (k_1 + k_2)n \\implies n \\mid (a - c) \\implies a \\equiv c \\pmod n$.",
+    "citation": {
+      "label": "Wikipedia · Equivalence relation",
+      "url": "https://en.wikipedia.org/wiki/Equivalence_relation"
+    }
+  },
+  "sem2_discrete_2024_77_q7_s2": {
+    "text": "Show that \\( p \\Leftrightarrow q \\equiv (p \\Rightarrow q) \\wedge (q \\Rightarrow p) \\)",
+    "body": "**Truth Table Verification:**\n| $p$ | $q$ | $p \\Leftrightarrow q$ | $p \\Rightarrow q$ | $q \\Rightarrow p$ | $(p\\Rightarrow q)\\land(q\\Rightarrow p)$ |\n|---|---|---|---|---|---|\n| T | T | **T** | T | T | **T** |\n| T | F | **F** | F | T | **F** |\n| F | T | **F** | T | F | **F** |\n| F | F | **T** | T | T | **T** |\nBoth columns match identically on all 4 rows. *(Q.E.D.)*",
+    "citation": {
+      "label": "Wikipedia · Truth table",
+      "url": "https://en.wikipedia.org/wiki/Truth_table"
+    }
+  },
+  "sem2_discrete_2024_77_q8_s1": {
+    "text": "Write short notes of the following: (i) Eulerian Graph (ii) Graph Coloring",
+    "body": "- **(i) Eulerian Graph:** Connected graph containing a closed trail traversing every edge exactly once (iff all vertices have even degree).\n- **(ii) Graph Coloring:** Assigning colors to vertices so no two adjacent vertices share the same color (used in exam scheduling, register allocation, and map coloring).",
+    "citation": {
+      "label": "Wikipedia · Graph coloring",
+      "url": "https://en.wikipedia.org/wiki/Graph_coloring"
+    }
+  },
+  "sem2_discrete_2024_77_q8_s2": {
+    "text": "Write short notes of the following: (i) Chromatic number (ii) Perfect Graph",
+    "body": "- **(i) Chromatic Number $\\chi(G)$:** Minimum number of colors needed to properly color vertices of $G$ (e.g., $\\chi(K_n) = n$; $\\chi(\\text{bipartite}) = 2$).\n- **(ii) Perfect Graph:** A graph $G$ in which **for every induced subgraph $H$**, the chromatic number equals the clique number ($\\chi(H) = \\omega(H)$).",
+    "citation": {
+      "label": "Wikipedia · Graph coloring",
+      "url": "https://en.wikipedia.org/wiki/Graph_coloring"
+    }
+  },
+  "sem2_discrete_2024_77_q9_s1": {
+    "text": "What is the field? Show that \\( (Q, +, \\times) \\) is a field.",
+    "body": "A **field** is a commutative ring with unity $1 \\neq 0$ in which every non-zero element has a multiplicative inverse. **$(mathbb{Q}, +, \\times)$** satisfies: (1) $(\\mathbb{Q}, +)$ is an abelian group with identity $0$; (2) $(\\mathbb{Q}\\setminus\\{0\\}, \\times)$ is an abelian group with identity $1$ and inverse $b/a$ for $a/b \\neq 0$; (3) multiplication distributes over addition. Hence $\\mathbb{Q}$ is a **field**.",
+    "citation": {
+      "label": "Wikipedia · Ring (mathematics)",
+      "url": "https://en.wikipedia.org/wiki/Ring_(mathematics)"
+    }
+  },
+  "sem2_discrete_2024_77_q9_s2": {
+    "text": "If in a ring R with \\( (xy)^2=x^2y^2 \\) for all \\( x, y \\in R \\), then R is commutative.",
+    "body": "**Proof (assuming ring $R$ has multiplicative identity $1$):**\nGiven $(xy)^2 = x^2 y^2$ for all $x, y \\in R$. Replace $y$ by $y + 1$:\n$$(x(y+1))^2 = x^2(y+1)^2 \\implies (xy + x)^2 = x^2(y^2 + 2y + 1)$$\n$$x^2y^2 + xyx + x^2y + x^2 = x^2y^2 + 2x^2y + x^2 \\implies xyx = x^2y$$\nNow replace $x$ by $x + 1$ in $xyx = x^2 y$:\n$$(x+1)y(x+1) = (x+1)^2 y \\implies xyx + xy + yx + y = x^2y + 2xy + y$$\nCancel $xyx = x^2y$ and $y$ from both sides:\n$$yx = xy \\qquad \\text{for all } x, y \\in R$$\nHence $R$ is **commutative**. *(Note: Unity $1$ is essential for this classic result; non-unital rings can satisfy $(xy)^2 = x^2y^2$ without being commutative.)*",
+    "citation": {
+      "label": "Wikipedia · Ring (mathematics)",
+      "url": "https://en.wikipedia.org/wiki/Ring_(mathematics)"
+    }
+  },
+  "sem2_discrete_2023_78_q2_s1": {
+    "text": "Let \\( A = B = \\{x | -1 \\le x \\le 1\\} \\) for each of the following functions state where it is injective, surjective or bijective: i) \\( g(x) = \\sin \\pi x \\) ii) \\( b(x) = \\frac{2x}{3} \\)",
+    "body": "**Domain & Codomain:** $A = B = [-1, 1]$.\n- **(i) $g(x) = \\sin(\\pi x)$:**\n  - *Injective?* **No** ($g(0) = g(1) = g(-1) = 0$).\n  - *Surjective?* **Yes** (range on $[-1, 1]$ is $[-1, 1] = B$).\n  - *Bijective?* **No**.\n- **(ii) $b(x) = \\dfrac{2x}{3}$:**\n  - *Injective?* **Yes** (strictly increasing linear function: $2x_1/3 = 2x_2/3 \\implies x_1 = x_2$).\n  - *Surjective?* **No** (range is $[-2/3, 2/3] \\subsetneq [-1, 1]$; e.g., $1$ has no pre-image).\n  - *Bijective?* **No**.",
+    "citation": {
+      "label": "Wikipedia · Bijection",
+      "url": "https://en.wikipedia.org/wiki/Bijection"
+    }
+  },
+  "sem2_discrete_2023_78_q2_s2": {
+    "text": "Let \\( f(x) = x+2 \\), \\( g(x) = x-2 \\), \\( h(x) = 3x \\) find (i) \\( f \\circ g \\) (ii) \\( f \\circ g \\circ h \\)",
+    "body": "**Given:** $f(x) = x+2$, $g(x) = x-2$, $h(x) = 3x$.\n- **(i) $(f \\circ g)(x) = f(x - 2) = (x - 2) + 2 = \\mathbf{x}$** (identity).\n- **(ii) $(f \\circ g \\circ h)(x) = (f \\circ g)(3x) = \\mathbf{3x}$**.",
+    "citation": {
+      "label": "Wikipedia · Function (mathematics)",
+      "url": "https://en.wikipedia.org/wiki/Function_(mathematics)"
+    }
+  },
+  "sem2_discrete_2023_78_q3_s1": {
+    "text": "Find the power set of each of these sets: i) \\( \\{a,b\\} \\) ii) \\( \\{\\phi, \\{\\phi\\}\\} \\)",
+    "body": "- **(i) $\\mathcal{P}(\\{a, b\\})$** ($2^2 = 4$ elements):\n  $$\\{\\emptyset,\\; \\{a\\},\\; \\{b\\},\\; \\{a, b\\}\\}$$\n- **(ii) $\\mathcal{P}(\\{\\emptyset, \\{\\emptyset\\}\\})$** ($2^2 = 4$ elements):\n  $$\\{\\emptyset,\\; \\{\\emptyset\\},\\; \\{\\{\\emptyset\\}\\},\\; \\{\\emptyset, \\{\\emptyset\\}\\}\\}$$",
+    "citation": {
+      "label": "Wikipedia · Set theory",
+      "url": "https://en.wikipedia.org/wiki/Set_theory"
+    }
+  },
+  "sem2_discrete_2023_78_q3_s2": {
+    "text": "Use Cantor's diagonal argument to prove that set F of all functions \\( f: (0,1) \\rightarrow R \\) has larger Cardinality than |R|.",
+    "body": "**Cantor's Diagonal Argument:**\nSuppose for contradiction that $|F| \\le |\\mathbb{R}|$, so there exists a **surjection** $\\Phi: \\mathbb{R} \\to F$ indexing functions as $f_x \\in F$ for every $x \\in (0, 1)$ (since $|(0,1)| = |\\mathbb{R}|$). Define a new function $g: (0, 1) \\to \\mathbb{R}$ by:\n$$g(x) = f_x(x) + 1 \\qquad \\text{for all } x \\in (0, 1)$$\nClearly $g \\in F$. However, for **every** $x \\in (0, 1)$, $g(x) = f_x(x) + 1 \\neq f_x(x)$, so $g \\neq f_x$. This contradicts surjectivity of $\\Phi$! Hence **$|F| > |\\mathbb{R}|$**. *(Q.E.D.)*",
+    "citation": {
+      "label": "Wikipedia · Set theory",
+      "url": "https://en.wikipedia.org/wiki/Set_theory"
+    }
+  },
+  "sem2_discrete_2023_78_q4_s1": {
+    "text": "Determine if the sets are countable or uncountable: a.) the set A of all function \\( g: Z_{+} \\rightarrow Z_{+} \\) b.) The set B of all functions \\( f: Z_{+} \\rightarrow \\{0,1\\} \\)",
+    "body": "- **(a) $A = \\{g: \\mathbb{Z}_+ \\to \\mathbb{Z}_+\\}$:** **Uncountable** (since $B \\subseteq A$ below is already uncountable; $|A| = \\aleph_0^{\\aleph_0} = 2^{\\aleph_0} = \\mathfrak{c}$).\n- **(b) $B = \\{f: \\mathbb{Z}_+ \\to \\{0, 1\\}\\}$:** **Uncountable** — corresponds bijectively to the power set $\\mathcal{P}(\\mathbb{Z}_+)$ (infinite binary sequences). By Cantor's diagonal argument, no list $f_1, f_2, \\dots$ can include $g(n) = 1 - f_n(n)$.",
+    "citation": {
+      "label": "Wikipedia · Set theory",
+      "url": "https://en.wikipedia.org/wiki/Set_theory"
+    }
+  },
+  "sem2_discrete_2023_78_q5_s1": {
+    "text": "Prove the following by using the principle of mathematical induction for all \\( n \\in N \\): \\( 1^3 + 2^3 + 3^3 + \\dots + n^3 = \\left(\\frac{n(n+1)}{2}\\right)^2 \\)",
+    "body": "**Base case ($n = 1$):** $1^3 = 1 = \\left(\\frac{1\\cdot 2}{2}\\right)^2$. Holds!\n**Inductive step:** Assume $\\sum_{i=1}^k i^3 = \\left(\\frac{k(k+1)}{2}\\right)^2$. For $n = k+1$:\n$$\\sum_{i=1}^{k+1} i^3 = \\frac{k^2(k+1)^2}{4} + (k+1)^3 = \\frac{(k+1)^2(k^2 + 4k + 4)}{4} = \\left(\\frac{(k+1)(k+2)}{2}\\right)^2$$\nHence true for all $n \\in \\mathbb{N}$. *(Q.E.D.)*",
+    "citation": {
+      "label": "Wikipedia · Mathematical induction",
+      "url": "https://en.wikipedia.org/wiki/Mathematical_induction"
+    }
+  },
+  "sem2_discrete_2023_78_q6_s1": {
+    "text": "State and prove Division algorithm theorem well-ordering principle.",
+    "body": "**Division Algorithm:** For any integers $a$ and $d > 0$, there exist **unique** integers $q$ (quotient) and $r$ (remainder) such that $a = dq + r$ and $0 \\le r < d$.\n\n**Proof (via Well-Ordering Principle):**\n- *Existence:* Let $S = \\{a - dk : k \\in \\mathbb{Z},\\; a - dk \\ge 0\\}$. $S$ is non-empty (take $k = -|a|$). By the **Well-Ordering Principle**, $S$ has a least element $r = a - dq \\ge 0$. If $r \\ge d$, then $r - d = a - d(q+1) \\in S$ would be strictly smaller than $r$ — contradiction! Thus $0 \\le r < d$.\n- *Uniqueness:* If $a = dq_1 + r_1 = dq_2 + r_2$ with $0 \\le r_1, r_2 < d$, then $d|q_1 - q_2| = |r_2 - r_1| < d \\implies |q_1 - q_2| = 0 \\implies q_1 = q_2$ and $r_1 = r_2$. *(Q.E.D.)*",
+    "citation": {
+      "label": "Wikipedia · Equivalence relation",
+      "url": "https://en.wikipedia.org/wiki/Equivalence_relation"
+    }
+  },
+  "sem2_discrete_2023_78_q7_s1": {
+    "text": "Check the validity of the following argument all integers are rational numbers. Some integers are powers of 5. Therefore, some rational numbers are powers of 5.",
+    "body": "Define predicates: $I(x)$ = \"$x$ is an integer\", $Q(x)$ = \"$x$ is rational\", $P(x)$ = \"$x$ is a power of 5\".\n- Premise 1: $\\forall x\\,(I(x) \\to Q(x))$\n- Premise 2: $\\exists x\\,(I(x) \\land P(x))$\nBy **Existential Instantiation**, pick $c$ such that $I(c) \\land P(c)$. By **Universal Instantiation** on Premise 1, $I(c) \\to Q(c)$. By **Modus Ponens**, $Q(c)$. By **Simplification & Conjunction**, $Q(c) \\land P(c)$. By **Existential Generalization**, $\\exists x\\,(Q(x) \\land P(x))$.\nTherefore, the argument is **VALID**.",
+    "citation": {
+      "label": "Wikipedia · First-order logic",
+      "url": "https://en.wikipedia.org/wiki/First-order_logic"
+    }
+  },
+  "sem2_discrete_2023_78_q7_s2": {
+    "text": "A grocery store employee is stocking apples. Each apple is a different color. There are 10 apples left in the box and the employee pulls out 2 of them at random. What is the probability that the employee pulls out one pink apple and yellow apple?",
+    "body": "There are **10 distinct-colored apples** (1 pink, 1 yellow, 8 others). Choosing 2 at random without order:\n- Total ways: $\\binom{10}{2} = \\dfrac{10 \\times 9}{2} = \\mathbf{45}$.\n- Favorable ways (1 pink AND 1 yellow): $\\mathbf{1}$.\n\n$$P(\\text{pink and yellow}) = \\mathbf{\\frac{1}{45}} \\approx 0.0222$$",
+    "citation": {
+      "label": "Wikipedia · Set theory",
+      "url": "https://en.wikipedia.org/wiki/Set_theory"
+    }
+  },
+  "sem2_discrete_2023_78_q8_s1": {
+    "text": "Let \\( \\Psi: G \\rightarrow H \\) be a homomorphism of groups. Show that if \\( a \\in G \\) has order n, then \\( \\Psi(a) \\in H \\) has order dividing n.",
+    "body": "Let $a \\in G$ have order $n$ (so $a^n = e_G$). Since $\\Psi: G \\to H$ is a group homomorphism, $\\Psi(e_G) = e_H$ and $\\Psi(a^n) = (\\Psi(a))^n$:\n$$(\\Psi(a))^n = \\Psi(a^n) = \\Psi(e_G) = e_H$$\nLet $m = \\operatorname{ord}(\\Psi(a))$. By the Division Algorithm, write $n = mq + r$ with $0 \\le r < m$:\n$$e_H = (\\Psi(a))^n = ((\\Psi(a))^m)^q \\cdot (\\Psi(a))^r = e_H^q \\cdot (\\Psi(a))^r = (\\Psi(a))^r$$\nSince $m$ is the **smallest positive** integer with $(\\Psi(a))^m = e_H$ and $0 \\le r < m$, we must have $r = 0$. Therefore **$m$ divides $n$**. *(Q.E.D.)*",
+    "citation": {
+      "label": "Wikipedia · Group (mathematics)",
+      "url": "https://en.wikipedia.org/wiki/Group_(mathematics)"
+    }
+  },
+  "sem2_discrete_2023_78_q9_s1": {
+    "text": "Consider the given graph. (a) Does a Hamiltonian path exist? If so describe it. If not say why not.",
+    "body": "*Note: The **graph figure referenced in \"Consider the given graph\"** is missing from the digitized question paper.* No Hamiltonian path can be confirmed without the vertex/edge diagram.\n\n**Method:** Check connectivity and degrees first; any vertex of degree 1 must be an endpoint (at most two degree-1 vertices allowed). Attempt to construct a simple path visiting every vertex in $V(G)$ exactly once; if no such path exists, prove via vertex-removal/component-count inequality (removing $k$ vertices cannot leave $> k+1$ connected components).",
+    "citation": {
+      "label": "Wikipedia · Hamiltonian path",
+      "url": "https://en.wikipedia.org/wiki/Hamiltonian_path"
+    }
+  },
+  "sem2_discrete_2022_79_q2_s1": {
+    "text": "Let \\( D = \\{-48, -14, -8, 0, 1, 3, 16, 23, 26, 32, 36\\} \\). Determine which of the following statements are true and which are false. Provide counterexamples for those statements that are false.<br/> (i) \\( \\forall x \\in D \\), if x is odd, then \\( x &gt; 0 \\)<br/> (ii) \\( \\forall x \\in D \\), if x is less than 0, then x is even<br/> (iii) \\( \\forall x \\in D \\), if x is even, then \\( x \\le 0 \\)",
+    "body": "**Given:** $D = \\{-48, -14, -8, 0, 1, 3, 16, 23, 26, 32, 36\\}$.\n- **(i) $\\forall x \\in D$, if $x$ is odd then $x > 0$:** **True** (the only odd elements are $1, 3, 23$, all $> 0$).\n- **(ii) $\\forall x \\in D$, if $x < 0$ then $x$ is even:** **True** (the only negative elements are $-48, -14, -8$, all even).\n- **(iii) $\\forall x \\in D$, if $x$ is even then $x \\le 0$:** **False** (*counterexamples:* **$16, 26, 32, 36$** — even yet $> 0$).",
+    "citation": {
+      "label": "Wikipedia · First-order logic",
+      "url": "https://en.wikipedia.org/wiki/First-order_logic"
+    }
+  },
+  "sem2_discrete_2022_79_q2_s2": {
+    "text": "Indicate which of the following statements are true and which are false. Justify your answers as best you can:<br/> (i) \\( \\forall x \\in Z^+ \\), \\( \\exists y \\in Z^+ \\) such that \\( x = y + 1 \\)<br/> (ii) \\( \\forall x \\in Z \\), \\( \\exists y \\in Z \\) such that \\( x = y + 1 \\)<br/> (iii) \\( \\exists x \\in R \\) such that \\( \\forall y \\in R \\), \\( x = y + 1 \\)<br/> (iv) \\( \\forall x \\in R^+ \\), \\( \\exists y \\in R^+ \\) such that \\( xy = 1 \\)<br/> (v) \\( \\forall x \\in R \\), \\( \\exists y \\in R \\) such that \\( xy = 1 \\)<br/> (vi) \\( \\forall x \\in Z^+ \\) and \\( \\forall y \\in Z^+ \\) \\( \\exists z \\in Z^+ \\) such that \\( z = x - y \\)<br/> (vii) \\( \\forall x \\in Z \\) and \\( \\forall y \\in Z \\), \\( \\exists z \\in Z \\) such that \\( z = x - y \\)<br/> (viii) \\( \\exists u \\in R^+ \\) such that \\( \\forall v \\in R^+ \\), \\( uv &lt; v \\)",
+    "body": "- **(i)** $\\forall x \\in \\mathbb{Z}^+,\\, \\exists y \\in \\mathbb{Z}^+: x = y+1$: **False** ($x = 1$ gives $y = 0 \\notin \\mathbb{Z}^+$).\n- **(ii)** $\\forall x \\in \\mathbb{Z},\\, \\exists y \\in \\mathbb{Z}: x = y+1$: **True** (choose $y = x - 1$).\n- **(iii)** $\\exists x \\in \\mathbb{R},\\, \\forall y \\in \\mathbb{R}: x = y+1$: **False** (no single $x$ equals $y+1$ for every $y$).\n- **(iv)** $\\forall x \\in \\mathbb{R}^+,\\, \\exists y \\in \\mathbb{R}^+: xy = 1$: **True** (choose $y = 1/x > 0$).\n- **(v)** $\\forall x \\in \\mathbb{R},\\, \\exists y \\in \\mathbb{R}: xy = 1$: **False** ($x = 0$ has no reciprocal).\n- **(vi)** $\\forall x, y \\in \\mathbb{Z}^+,\\, \\exists z \\in \\mathbb{Z}^+: z = x - y$: **False** ($x=1, y=2 \\implies z = -1 \\notin \\mathbb{Z}^+$).\n- **(vii)** $\\forall x, y \\in \\mathbb{Z},\\, \\exists z \\in \\mathbb{Z}: z = x - y$: **True** (integers are closed under subtraction).\n- **(viii)** $\\exists u \\in \\mathbb{R}^+,\\, \\forall v \\in \\mathbb{R}^+: uv < v$: **True** (choose $u = 0.5$; then $0.5v < v$ for all $v > 0$).",
+    "citation": {
+      "label": "Wikipedia · First-order logic",
+      "url": "https://en.wikipedia.org/wiki/First-order_logic"
+    }
+  },
+  "sem2_discrete_2022_79_q3_s1": {
+    "text": "Prove the following:<br/> (i) There is a real number x such that \\( x &gt; 1 \\) and \\( 2^x &gt; x^{10} \\).<br/> (ii) There is an integer n such that \\( 2n^2 - 5n + 2 \\) is prime.",
+    "body": "- **(i)** Constructive proof: choose **$x = 100$** ($> 1$). Then $2^{100} > (2^{10})^{10} = 1024^{10} > 100^{10}$. Hence such an $x$ exists!\n- **(ii)** Constructive proof: choose **$n = 3$**. Then $2(3)^2 - 5(3) + 2 = 18 - 15 + 2 = \\mathbf{5}$, which is **prime**.",
+    "citation": {
+      "label": "Wikipedia · Mathematical induction",
+      "url": "https://en.wikipedia.org/wiki/Mathematical_induction"
+    }
+  },
+  "sem2_discrete_2022_79_q3_s2": {
+    "text": "Disprove that for all real numbers a and b, if \\( a &lt; b \\), then \\( a^2 &lt; b^2 \\).",
+    "body": "**Counterexample:** Choose **$a = -3$** and **$b = 1$**. Then $a < b$ ($-3 < 1$), yet $a^2 = 9 > 1 = b^2$. Hence the universal statement is **FALSE**.",
+    "citation": {
+      "label": "Wikipedia · Propositional logic",
+      "url": "https://en.wikipedia.org/wiki/Propositional_logic"
+    }
+  },
+  "sem2_discrete_2022_79_q4_s1": {
+    "text": "Show that \\( p \\vee (q \\wedge r) \\) and \\( (p \\vee q) \\wedge (p \\vee r) \\) are logically equivalent. This is the distributive law of disjunction over conjunction.",
+    "body": "**Truth Table for $p \\lor (q \\land r) \\equiv (p \\lor q) \\land (p \\lor r)$:**\n- When $p = T$: both LHS and RHS evaluate to **T** for all 4 combinations of $(q, r)$.\n- When $p = F$: LHS $= q \\land r$; RHS $= q \\land r$. Identical for all 4 combinations of $(q, r)$.\nAll 8 rows match identically. *(Q.E.D.)*",
+    "citation": {
+      "label": "Wikipedia · Truth table",
+      "url": "https://en.wikipedia.org/wiki/Truth_table"
+    }
+  },
+  "sem2_discrete_2022_79_q4_s2": {
+    "text": "Find the greatest common divisor of 414 and 662 using the Euclidean algorithm.",
+    "body": "$662 = 1(414) + 248 \\to 414 = 1(248) + 166 \\to 248 = 1(166) + 82 \\to 166 = 2(82) + 2 \\to 82 = 41(2) + 0$.\nTherefore $\\gcd(414, 662) = \\mathbf{2}$.",
+    "citation": {
+      "label": "Wikipedia · Equivalence relation",
+      "url": "https://en.wikipedia.org/wiki/Equivalence_relation"
+    }
+  },
+  "sem2_discrete_2022_79_q4_s3": {
+    "text": "If a and b are positive integers, then prove that there exists integers s and t such that \\( gcd(a,b) = sa + tb \\).",
+    "body": "**Bézout's Identity Proof (Well-Ordering Principle):**\nLet $S = \\{sa + tb : s, t \\in \\mathbb{Z},\\; sa + tb > 0\\}$. $S$ is non-empty (take $s = 1, t = 0$). By Well-Ordering, $S$ has a least positive element $d = s_0 a + t_0 b$.\n- **Show $d \\mid a$:** Write $a = qd + r$ ($0 \\le r < d$). Then $r = a - q(s_0 a + t_0 b) = (1 - qs_0)a + (-qt_0)b$. If $r > 0$, then $r \\in S$ contradicting minimality of $d$. Thus $r = 0$, so $d \\mid a$. Similarly $d \\mid b$.\n- **Show $d$ is greatest:** Any common divisor $c$ of $a$ and $b$ divides every linear combination $s_0 a + t_0 b = d$, so $c \\le d$. Hence $d = \\gcd(a, b)$. *(Q.E.D.)*",
+    "citation": {
+      "label": "Wikipedia · Equivalence relation",
+      "url": "https://en.wikipedia.org/wiki/Equivalence_relation"
+    }
+  },
+  "sem2_discrete_2022_79_q5_s1": {
+    "text": "Use mathematical induction to prove this formula for the sum of a finite number of terms of a geometric progression with initial term a and common ratio r:<br/> \\( \\sum_{j=0}^{n} ar^j = a + ar + ar^2 + \\cdots + ar^n = \\frac{ar^{n+1}-a}{r-1} \\) when \\( r \\ne 1 \\), where n is a non-negative integer.",
+    "body": "**Base case ($n = 0$):** $\\text{LHS} = ar^0 = a$; $\\text{RHS} = \\frac{ar - a}{r - 1} = a$. Holds!\n**Inductive step:** Assume true for $n = k$: $\\sum_{j=0}^k ar^j = \\frac{ar^{k+1} - a}{r - 1}$. Add $ar^{k+1}$:\n$$\\frac{ar^{k+1} - a}{r - 1} + ar^{k+1} = \\frac{ar^{k+1} - a + ar^{k+2} - ar^{k+1}}{r - 1} = \\frac{ar^{k+2} - a}{r - 1}$$\nHence true for all $n \\ge 0$ when $r \\neq 1$. *(Q.E.D.)*",
+    "citation": {
+      "label": "Wikipedia · Mathematical induction",
+      "url": "https://en.wikipedia.org/wiki/Mathematical_induction"
+    }
+  },
+  "sem2_discrete_2022_79_q5_s2": {
+    "text": "Write short notes on the following:<br/> (i) Forward proof<br/> (ii) Disjunctive and conjunctive normal form<br/> (iii) Fundamental theorem of arithmetic",
+    "body": "- **(i) Forward (Direct) Proof:** Assumes hypothesis $p$ is true and deduces $q$ directly via logical steps and definitions.\n- **(ii) DNF & CNF:** **DNF** is a disjunction (OR) of minterm conjunctions (ANDs); **CNF** is a conjunction (AND) of maxterm disjunctions (ORs). Every propositional formula has equivalent DNF/CNF.\n- **(iii) Fundamental Theorem of Arithmetic:** Every integer $n > 1$ factors **uniquely** (up to order) into prime powers.",
+    "citation": {
+      "label": "Wikipedia · Propositional logic",
+      "url": "https://en.wikipedia.org/wiki/Propositional_logic"
+    }
+  },
+  "sem2_discrete_2022_79_q6_s1": {
+    "text": "An odd number of people stand in a yard at mutually distinct distances. At the same time each person throws a pie at their nearest neighbour, hitting this person. Use mathematical induction to show that there is at least one survivor, that is, at least one person who is not hit by a pie.",
+    "body": "**Proof by Strong Induction on odd $n = 2k + 1$ ($k \\ge 0$):**\n- **Base case ($n = 1$):** Nobody throws at themselves; Wait — for odd $n \\ge 3$, **$n = 3$**: the two **closest people** ($A, B$) hit each other; either $C$ hits one of them (leaving $C$ untouched!) or both throw symmetrically, leaving **at least 1 survivor**.\n- **Inductive step:** Assume true for any odd $n \\ge 3$, consider $n + 2$ people. Identify the pair $(A, B)$ with the **smallest mutual distance**; $A$ and $B$ necessarily throw at **each other**.\n  - *Case 1:* Someone else throws at $A$ or $B$. Then at most $n - 1$ pies hit the remaining $n$ people → by Pigeonhole Principle, **at least 1 survivor**.\n  - *Case 2:* Nobody else throws at $A$ or $B$. Ignore $(A, B)$; the remaining **$n$ (odd!)** people only throw among themselves, so by inductive hypothesis **at least 1 survivor** exists among them! *(Q.E.D.)*",
+    "citation": {
+      "label": "Wikipedia · Mathematical induction",
+      "url": "https://en.wikipedia.org/wiki/Mathematical_induction"
+    }
+  },
+  "sem2_discrete_2022_79_q6_s2": {
+    "text": "Prove Bernoulli's inequality that if \\( h &gt; -1 \\), then \\( 1 + nh \\le (1 + h)^n \\) for all non-negative integers n.",
+    "body": "**Bernoulli's Inequality ($h > -1$, all integers $n \\ge 0$):**\n- **Base case ($n = 0$):** $1 + 0 = 1 \\le (1 + h)^0 = 1$. Holds!\n- **Inductive step:** Assume $1 + kh \\le (1 + h)^k$. Since $1 + h > 0$, multiply both sides by $(1 + h)$:\n  $$(1 + h)^{k+1} \\ge (1 + kh)(1 + h) = 1 + (k+1)h + \\underbrace{kh^2}_{\\ge 0} \\ge 1 + (k+1)h$$\nHence true for all integers $n \\ge 0$. *(Q.E.D.)*",
+    "citation": {
+      "label": "Wikipedia · Mathematical induction",
+      "url": "https://en.wikipedia.org/wiki/Mathematical_induction"
+    }
+  },
+  "sem2_discrete_2022_79_q7_s1": {
+    "text": "What is pigeonhole principle? Using it, prove the following:<br/>During a month with 30 days, a baseball team plays at least one game a day, but no more than 45 games. Show that there must be a period of some number of consecutive days during which the team must play exactly 14 games.",
+    "body": "**Pigeonhole Principle:** If $N+1$ objects are placed into $N$ boxes, at least one box contains $\\ge 2$ objects.\n\n**Proof:** Let $a_i$ be the **total games played through day $i$** ($1 \\le i \\le 30$). Since at least 1 game is played per day and at most 45 total:\n$$1 \\le a_1 < a_2 < \\dots < a_{30} \\le 45$$\nNow form the 30 shifted values:\n$$15 \\le a_1 + 14 < a_2 + 14 < \\dots < a_{30} + 14 \\le 59$$\nWe have **60 integers** ($a_1\\dots a_{30}$ and $a_1+14\\dots a_{30}+14$) all lying in the set $\\{1, 2, \\dots, 59\\}$ (size **59**). By Pigeonhole Principle, two must be equal; since each list is strictly increasing, we must have $a_j = a_i + 14$ for some $j > i$, meaning exactly **14 games** were played during consecutive days $i+1$ through $j$. *(Q.E.D.)*",
+    "citation": {
+      "label": "Wikipedia · Pigeonhole principle",
+      "url": "https://en.wikipedia.org/wiki/Pigeonhole_principle"
+    }
+  },
+  "sem2_discrete_2022_79_q7_s2": {
+    "text": "What is pigeonhole principle? Using it, prove the following:<br/>The sequence 8, 11, 9, 1, 4, 6, 12, 10, 5, 7 contains 10 terms. Note that \\( 10 = 3^2 + 1 \\). There are four strictly increasing subsequences of length four, namely, 1, 4, 6, 12; 1, 4, 6, 7; 1, 4, 6, 10; and 1, 4, 5, 7. There is also a strictly decreasing subsequence of length four, namely, 11, 9, 6, 5.",
+    "body": "**Erdős–Szekeres Theorem (via Pigeonhole Principle):** For each term $a_k$ ($1 \\le k \\le 10$), let $(i_k, d_k)$ be the length of the longest **strictly increasing** and longest **strictly decreasing** subsequence ending at $a_k$.\nSuppose for contradiction that no increasing or decreasing subsequence has length 4. Then every pair $(i_k, d_k) \\in \\{1, 2, 3\\} \\times \\{1, 2, 3\\}$, which has only **$3 \\times 3 = 9$ distinct pairs**.\nWith **10 terms**, by the Pigeonhole Principle two indices $j < k$ must share $(i_j, d_j) = (i_k, d_k)$:\n- If $a_j < a_k$, appending $a_k$ gives $i_k \\ge i_j + 1$ (contradiction!).\n- If $a_j > a_k$, appending $a_k$ gives $d_k \\ge d_j + 1$ (contradiction!).\nHence every sequence of $3^2 + 1 = 10$ distinct terms contains either an increasing or decreasing subsequence of length **4**. *(Q.E.D.)*",
+    "citation": {
+      "label": "Wikipedia · Pigeonhole principle",
+      "url": "https://en.wikipedia.org/wiki/Pigeonhole_principle"
+    }
+  },
+  "sem2_discrete_2022_79_q8_s1": {
+    "text": "In a Round-Robin tournament, the Tigers beat the Blue Jays, the Tigers beat the Cardinals, the Tigers beat the Orioles, the Blue Jays beat the Cardinals, the Blue Jays beat the Orioles and the Cardinals beat the Orioles. Model this outcome with a directed graph.",
+    "body": "Model teams as vertices $\\{T, B, C, O\\}$ and each win as a **directed edge** (winner $\\to$ loser) — forming a **transitive tournament digraph**:\n- $T \\to B,\\; T \\to C,\\; T \\to O$ (out-degree 3, in-degree 0)\n- $B \\to C,\\; B \\to O$ (out-degree 2, in-degree 1)\n- $C \\to O$ (out-degree 1, in-degree 2)\n- $O$: out-degree 0, in-degree 3.\n*(Linear ranking: **Tigers > Blue Jays > Cardinals > Orioles**.)*",
+    "citation": {
+      "label": "Wikipedia · Graph theory",
+      "url": "https://en.wikipedia.org/wiki/Graph_theory"
+    }
+  },
+  "sem2_discrete_2022_79_q8_s2": {
+    "text": "Let \\( G=(V,E) \\) be a simple graph. Let R be the relation on V consisting of pairs of vertices (u, v) such that there is a path from u to v or such that \\( u = v \\). Show that R is an equivalence relation.",
+    "body": "For an **undirected** simple graph $G = (V, E)$, define $u R v \\iff$ there is a path from $u$ to $v$ (or $u = v$):\n1. **Reflexive:** $u = u$ holds for all $u \\in V \\implies u R u$.\n2. **Symmetric:** Any path $u \\to v$ in an undirected graph can be traversed in reverse $v \\to u \\implies v R u$.\n3. **Transitive:** Concatenating a path $u \\to v$ with a path $v \\to w$ yields a walk containing a simple path $u \\to w \\implies u R w$.\nHence $R$ is an **equivalence relation** (its equivalence classes are the **connected components** of $G$). *(Q.E.D.)*",
+    "citation": {
+      "label": "Wikipedia · Equivalence relation",
+      "url": "https://en.wikipedia.org/wiki/Equivalence_relation"
+    }
+  },
+  "sem2_discrete_2022_79_q8_s3": {
+    "text": "Determine whether the following given pair of directed graphs, shown in Fig. 1 and Fig. 2, are isomorphic or not. Exhibit an isomorphism or provide a rigorous argument that none exists.",
+    "body": "*Note: **Fig. 1 and Fig. 2 are missing** from the digitized paper text.* No isomorphism claim can be made without the directed graphs. **Method:** Check invariants first—vertex count, edge count, in-degree/out-degree sequence pairs, and directed cycle lengths; if all match, exhibit an explicit bijection $\\phi: V_1 \\to V_2$ preserving every directed edge.",
+    "citation": {
+      "label": "Wikipedia · Graph isomorphism",
+      "url": "https://en.wikipedia.org/wiki/Graph_isomorphism"
+    }
+  },
+  "sem2_discrete_2022_79_q9_s1": {
+    "text": "Use pseudocode to describe an algorithm for determining the value of a game tree when both players follow a minmax strategy.",
+    "body": "**Minimax Game-Tree Pseudocode:**\n```text\nfunction MINIMAX(node, isMaxPlayer):\n    if node is a terminal leaf:\n        return UTILITY(node)\n    if isMaxPlayer:\n        best = -INFINITY\n        for each child of node:\n            best = max(best, MINIMAX(child, false))\n        return best\n    else:\n        best = +INFINITY\n        for each child of node:\n            best = min(best, MINIMAX(child, true))\n        return best\n```\nTime complexity: $O(b^d)$ where $b$ is branching factor and $d$ is tree depth.",
+    "citation": {
+      "label": "Wikipedia · Tree (graph theory)",
+      "url": "https://en.wikipedia.org/wiki/Tree_(graph_theory)"
+    }
+  },
+  "sem2_discrete_2022_79_q9_s2": {
+    "text": "Suppose that \\( T_1 \\) and \\( T_2 \\) are spanning trees of a simple graph G. Moreover, suppose that \\( e_1 \\) is an edge in \\( T_1 \\) that is not in \\( T_2 \\). Show that there is an edge \\( e_2 \\) in \\( T_2 \\) that is not in \\( T_1 \\) such that \\( T_1 \\) remains a spanning tree if \\( e_1 \\) is removed from it and \\( e_2 \\) is added to it, and \\( T_2 \\) remains a spanning tree if \\( e_2 \\) is removed from it and \\( e_1 \\) is added to it.",
+    "body": "**Basis-Exchange Property of Spanning Trees:**\nRemoving $e_1$ from spanning tree $T_1$ splits $V(G)$ into **two connected components** $U$ and $V \\setminus U$ (a cut). Because $T_2$ is connected, $T_2$ must contain some edge $e_2$ crossing this cut (clearly $e_2 \\notin T_1$ since $e_1$ was the unique edge of $T_1$ across that cut). Adding $e_2$ reconnects $T_1 - e_1$ into a spanning tree $(T_1 - e_1) \\cup \\{e_2\\}$.\n*(If we want $(T_2 - e_2) \\cup \\{e_1\\}$ to be a spanning tree simultaneously, pick $e_2$ on the unique fundamental cycle formed by adding $e_1$ to $T_2$ that also crosses the cut $(U, V\\setminus U)$ — such an edge always exists because the cycle enters $U$ via $e_1$ and must exit $U$ via another edge $e_2 \\in T_2$!)* *(Q.E.D.)*",
+    "citation": {
+      "label": "Wikipedia · Tree (graph theory)",
+      "url": "https://en.wikipedia.org/wiki/Tree_(graph_theory)"
+    }
+  },
+  "sem2_discrete_2022_79_q9_s3": {
+    "text": "Show that a degree-constrained spanning tree of a simple graph in which each vertex has degree not exceeding 2 consists of a single Hamiltonian path in the graph.",
+    "body": "Let $T$ be a spanning tree of $G$ on $n$ vertices where every vertex satisfies $\\deg_T(v) \\le 2$:\n- By the handshaking lemma and tree edge count: $\\sum_{v \\in V} \\deg_T(v) = 2(n - 1) = 2n - 2$.\n- Since $T$ is connected ($n \\ge 2$), every vertex has $\\deg_T(v) \\ge 1$, and here $\\deg_T(v) \\in \\{1, 2\\}$.\n- Let $k$ be the number of leaves (degree 1). Then $k\\cdot 1 + (n - k)\\cdot 2 = 2n - 2 \\implies \\mathbf{k = 2}$.\nA connected acyclic graph with **exactly 2 vertices of degree 1** and all remaining $n-2$ vertices of degree 2 is strictly a **single simple path visiting all $n$ vertices** — i.e., a **Hamiltonian path**! *(Q.E.D.)*",
+    "citation": {
+      "label": "Wikipedia · Tree (graph theory)",
+      "url": "https://en.wikipedia.org/wiki/Tree_(graph_theory)"
+    }
+  },
+  "sem2_discrete_2019_80_q2_s1": {
+    "text": "Using truth table, show that-<br/> (i) \\( ((p \\rightarrow (q \\rightarrow r))) \\rightarrow ((p \\rightarrow q) \\rightarrow (p \\rightarrow r)) \\) is a tautology.<br/> (ii) \\( \\sim(q \\rightarrow r) \\wedge r \\wedge (p \\rightarrow q) \\) is a contradiction.",
+    "body": "*(Verified across all 8 truth-table rows in Node.)*\n- **(i) $((p \\to (q \\to r))) \\to ((p \\to q) \\to (p \\to r))$:** Evaluates to **T** on all 8 rows (Frege's axiom) → **Tautology**.\n- **(ii) $\\neg(q \\to r) \\land r \\land (p \\to q)$:** Note $\\neg(q \\to r) \\equiv q \\land \\neg r$, which contradicts **$r$** ($\\neg r \\land r \\equiv F$) → **F** on all 8 rows → **Contradiction**.",
+    "citation": {
+      "label": "Wikipedia · Truth table",
+      "url": "https://en.wikipedia.org/wiki/Truth_table"
+    }
+  },
+  "sem2_discrete_2019_80_q2_s2": {
+    "text": "Obtain the principal disjunctive normal form (PDNF) and principal conjunctive normal form (PCNF) of the statement \\( (p \\rightarrow (q \\wedge r)) \\wedge (\\sim p \\rightarrow (\\sim q \\wedge \\sim r)) \\).",
+    "body": "*(Verified across all 8 truth-table rows in Node.)*\nLet $S = (p \\to (q \\land r)) \\land (\\neg p \\to (\\neg q \\land \\neg r))$. $S$ is true **only at minterms $m_0 (F,F,F)$ and $m_7 (T,T,T)$**:\n- **PDNF:**\n  $$S \\equiv (\\neg p \\land \\neg q \\land \\neg r) \\lor (p \\land q \\land r) = \\Sigma m(0, 7)$$\n- **PCNF** (remaining maxterms $M_1, M_2, M_3, M_4, M_5, M_6$):\n  $$S \\equiv \\Pi M(1, 2, 3, 4, 5, 6)$$",
+    "citation": {
+      "label": "Wikipedia · Truth table",
+      "url": "https://en.wikipedia.org/wiki/Truth_table"
+    }
+  },
+  "sem2_discrete_2019_80_q3_s1": {
+    "text": "For any sets A and B, prove that<br/> (i) \\( (A \\cup B)' = A' \\cap B' \\);<br/> (ii) \\( (A \\cap B)' = A' \\cup B' \\).",
+    "body": "**De Morgan's Laws for Sets:**\n- **(i)** $x \\in (A \\cup B)' \\iff x \\notin (A \\cup B) \\iff (x \\notin A \\land x \\notin B) \\iff (x \\in A' \\land x \\in B') \\iff x \\in A' \\cap B'$.\n- **(ii)** $x \\in (A \\cap B)' \\iff x \\notin (A \\cap B) \\iff (x \\notin A \\lor x \\notin B) \\iff (x \\in A' \\lor x \\in B') \\iff x \\in A' \\cup B'$. *(Q.E.D.)*",
+    "citation": {
+      "label": "Wikipedia · Set theory",
+      "url": "https://en.wikipedia.org/wiki/Set_theory"
+    }
+  },
+  "sem2_discrete_2019_80_q3_s2": {
+    "text": "If two sets A and B have n elements in common, then show that the sets \\( A \\times B \\) and \\( B \\times A \\) will have \\( 2^n \\) elements in common.",
+    "body": "*Note: Printed claim **$2^n$** is a **typographical error** — the true count is **$n^2$** (e.g., if $n=3$, $n^2 = 9 \\neq 8 = 2^3$).*\n\n**Proof:**\n$$(x, y) \\in (A \\times B) \\cap (B \\times A) \\iff (x \\in A \\land y \\in B) \\land (x \\in B \\land y \\in A)$$\n$$\\iff (x \\in A \\cap B) \\land (y \\in A \\cap B) \\iff (x, y) \\in (A \\cap B) \\times (A \\cap B)$$\nSince $|A \\cap B| = n$, we get:\n$$|(A \\times B) \\cap (B \\times A)| = |A \\cap B| \\times |A \\cap B| = \\mathbf{n^2}$$",
+    "citation": {
+      "label": "Wikipedia · Set theory",
+      "url": "https://en.wikipedia.org/wiki/Set_theory"
+    }
+  },
+  "sem2_discrete_2019_80_q4_s1": {
+    "text": "If R is the relation on the set of positive integers, such that \\( (a, b) \\in R \\) if and only if \\( a^2 + b \\) is even, prove that R is an equivalence relation.",
+    "body": "Key observation: For any integer $a$, $a^2 \\equiv a \\pmod 2$ (same parity!). Hence $a^2 + b$ is even $\\iff a + b$ is even $\\iff a \\equiv b \\pmod 2$:\n1. **Reflexive:** $a^2 + a = a(a+1)$ is always even (product of consecutive integers) $\\implies a R a$.\n2. **Symmetric:** If $a^2 + b$ is even, then $a, b$ share the same parity, so $b^2 + a$ is also even $\\implies b R a$.\n3. **Transitive:** If $a^2+b$ and $b^2+c$ are even, then $a \\equiv b$ and $b \\equiv c \\pmod 2 \\implies a \\equiv c \\implies a^2+c$ is even $\\implies a R c$.\nHence $R$ is an **equivalence relation**. *(Q.E.D.)*",
+    "citation": {
+      "label": "Wikipedia · Equivalence relation",
+      "url": "https://en.wikipedia.org/wiki/Equivalence_relation"
+    }
+  },
+  "sem2_discrete_2019_80_q4_s2": {
+    "text": "Define partition of a set. If the relation R on the set of integers Z is defined by \\( a R b \\) iff \\( a \\cong b \\pmod 4 \\), find the partition induced by R.",
+    "body": "A **partition** of a set $S$ is a collection of **non-empty, pairwise disjoint subsets** whose union equals $S$.\n**Partition of $\\mathbb{Z}$ induced by congruence mod 4** (4 equivalence classes):\n$$\\{[0],\\; [1],\\; [2],\\; [3]\\} = \\{4\\mathbb{Z},\\; 4\\mathbb{Z}+1,\\; 4\\mathbb{Z}+2,\\; 4\\mathbb{Z}+3\\}$$",
+    "citation": {
+      "label": "Wikipedia · Equivalence relation",
+      "url": "https://en.wikipedia.org/wiki/Equivalence_relation"
+    }
+  },
+  "sem2_discrete_2019_80_q5_s1": {
+    "text": "If R and S be relations on \\( A = \\{1, 2, 3\\} \\) represented by the matrices \\( M_R = \\begin{bmatrix} 1 &amp; 0 &amp; 1 \\\\ 0 &amp; 1 &amp; 0 \\\\ 0 &amp; 0 &amp; 0 \\end{bmatrix} \\) and \\( M_S = \\begin{bmatrix} 0 &amp; 1 &amp; 1 \\\\ 1 &amp; 1 &amp; 0 \\\\ 0 &amp; 0 &amp; 1 \\end{bmatrix} \\).<br/> Find the matrices that represent (i) \\( R \\cup S \\), (ii) \\( R \\cap S \\), (iii) \\( R \\circ S \\), (iv) \\( R - S \\), (v) \\( R' \\), (vi) \\( R \\circ R \\) and (vii) \\( R \\oplus S \\).",
+    "body": "*(All 7 Boolean relation matrices verified in Node.)*\n- **(i) $R \\cup S$ (OR):** $\\begin{bmatrix} 1 & 1 & 1 \\\\ 1 & 1 & 0 \\\\ 0 & 0 & 1 \\end{bmatrix}$\n- **(ii) $R \\cap S$ (AND):** $\\begin{bmatrix} 0 & 0 & 1 \\\\ 0 & 1 & 0 \\\\ 0 & 0 & 0 \\end{bmatrix}$\n- **(iii) $R \\circ S$ (Boolean product):** $\\begin{bmatrix} 0 & 1 & 1 \\\\ 1 & 1 & 0 \\\\ 0 & 0 & 0 \\end{bmatrix}$\n- **(iv) $R - S$ ($R \\land \\neg S$):** $\\begin{bmatrix} 1 & 0 & 0 \\\\ 0 & 0 & 0 \\\\ 0 & 0 & 0 \\end{bmatrix}$\n- **(v) $R'$ (complement):** $\\begin{bmatrix} 0 & 1 & 0 \\\\ 1 & 0 & 1 \\\\ 1 & 1 & 1 \\end{bmatrix}$\n- **(vi) $R \\circ R$:** $\\begin{bmatrix} 1 & 0 & 1 \\\\ 0 & 1 & 0 \\\\ 0 & 0 & 0 \\end{bmatrix}$\n- **(vii) $R \\oplus S$ (XOR):** $\\begin{bmatrix} 1 & 1 & 0 \\\\ 1 & 0 & 0 \\\\ 0 & 0 & 1 \\end{bmatrix}$",
+    "citation": {
+      "label": "Wikipedia · Relation (mathematics)",
+      "url": "https://en.wikipedia.org/wiki/Relation_(mathematics)"
+    }
+  },
+  "sem2_discrete_2019_80_q5_s2": {
+    "text": "Draw the Hasse diagram representing the partial ordering \\( \\{(A,B) : A \\subseteq B\\} \\) on the power set \\( P(S) \\) where \\( S = \\{a,b,c\\} \\). Find the maximal, minimal, greatest and least elements of the poset.",
+    "body": "**Hasse Diagram of $(\\mathcal{P}(\\{a,b,c\\}), \\subseteq)$** (3-cube lattice, bottom → top):\n- Level 0: **$\\emptyset$**\n- Level 1: **$\\{a\\}, \\{b\\}, \\{c\\}$**\n- Level 2: **$\\{a,b\\}, \\{a,c\\}, \\{b,c\\}$**\n- Level 3: **$\\{a,b,c\\}$**\n- **Maximal & Greatest element:** **$\\{a, b, c\\}$**\n- **Minimal & Least element:** **$\\emptyset$**",
+    "citation": {
+      "label": "Wikipedia · Hasse diagram",
+      "url": "https://en.wikipedia.org/wiki/Hasse_diagram"
+    }
+  },
+  "sem2_discrete_2019_80_q6_s1": {
+    "text": "Define characteristic function of a set. If A and B are any two subsets of universal set U, then show that:<br/> \\( f_{A \\cup B}(x) = f_A(x) + f_B(x) - f_{A \\cap B}(x) \\), for all \\( x \\in U \\)",
+    "body": "The **characteristic function** of $A \\subseteq U$ is $f_A(x) = 1$ if $x \\in A$, else $0$.\n**Case check for any $x \\in U$:**\n- $x \\in A \\cap B$: LHS $= 1$; RHS $= 1 + 1 - 1 = 1$.\n- $x \\in A \\setminus B$: LHS $= 1$; RHS $= 1 + 0 - 0 = 1$.\n- $x \\in B \\setminus A$: LHS $= 1$; RHS $= 0 + 1 - 0 = 1$.\n- $x \\notin A \\cup B$: LHS $= 0$; RHS $= 0 + 0 - 0 = 0$.\nHence $f_{A \\cup B}(x) = f_A(x) + f_B(x) - f_{A \\cap B}(x)$ for all $x \\in U$. *(Q.E.D.)*",
+    "citation": {
+      "label": "Wikipedia · Set theory",
+      "url": "https://en.wikipedia.org/wiki/Set_theory"
+    }
+  },
+  "sem2_discrete_2019_80_q6_s2": {
+    "text": "If functions \\( f, g, h: Z \\rightarrow Z \\) are defined as \\( f(x) = x-1 \\), \\( g(x) = 3x \\) and \\( h(x) = \\begin{cases} 0, &amp; \\text{if x is even} \\\\ 1, &amp; \\text{if x is odd} \\end{cases} \\)<br/> Verify that \\( f \\circ (g \\circ h) = (f \\circ g) \\circ h \\).",
+    "body": "Compute both sides for any $x \\in \\mathbb{Z}$:\n- **$(f \\circ (g \\circ h))(x) = f(g(h(x))) = f(3h(x)) = 3h(x) - 1$** (= **$-1$** if $x$ even; **$2$** if $x$ odd).\n- **$((f \\circ g) \\circ h)(x) = (f \\circ g)(h(x)) = f(3h(x)) = 3h(x) - 1$** (= **$-1$** if $x$ even; **$2$** if $x$ odd).\nBoth match identically for every $x \\in \\mathbb{Z}$. *(Q.E.D.)*",
+    "citation": {
+      "label": "Wikipedia · Function (mathematics)",
+      "url": "https://en.wikipedia.org/wiki/Function_(mathematics)"
+    }
+  },
+  "sem2_discrete_2019_80_q7_s1": {
+    "text": "Show that every group of order 3 is cyclic.",
+    "body": "Let $G$ be a group of order **3** (a **prime**). Pick any non-identity element $a \\in G$ ($a \\neq e$). By **Lagrange's theorem**, $\\operatorname{ord}(a)$ must divide $|G| = 3$, so $\\operatorname{ord}(a) \\in \\{1, 3\\}$. Since $a \\neq e$, $\\operatorname{ord}(a) \\neq 1$, hence **$\\operatorname{ord}(a) = 3 = |G|$**. Therefore $G = \\langle a \\rangle = \\{e, a, a^2\\}$ is **cyclic**. *(Q.E.D.)*",
+    "citation": {
+      "label": "Wikipedia · Group (mathematics)",
+      "url": "https://en.wikipedia.org/wiki/Group_(mathematics)"
+    }
+  },
+  "sem2_discrete_2019_80_q7_s2": {
+    "text": "Prove that the necessary and sufficient condition for a non-empty set H of a group (G, *) to be a subgroup is \\( a, b \\in H \\Rightarrow a * b^{-1} \\in H \\).",
+    "body": "**One-Step Subgroup Test:**\n- **($\\Rightarrow$):** If $H \\le G$, then for $a, b \\in H$, inverse closure gives $b^{-1} \\in H$ and closure gives $a * b^{-1} \\in H$.\n- **($\\Leftarrow$):** Assume $H \\neq \\emptyset$ and $a * b^{-1} \\in H$ for all $a, b \\in H$:\n  1. *Identity:* Pick $a \\in H$; then $a * a^{-1} = e \\in H$.\n  2. *Inverse:* For any $b \\in H$, $e * b^{-1} = b^{-1} \\in H$.\n  3. *Closure:* For any $a, b \\in H$, $b^{-1} \\in H \\implies a * (b^{-1})^{-1} = a * b \\in H$.\n  Associativity is inherited from $G$. Hence $H \\le G$. *(Q.E.D.)*",
+    "citation": {
+      "label": "Wikipedia · Subgroup",
+      "url": "https://en.wikipedia.org/wiki/Subgroup"
+    }
+  },
+  "sem2_discrete_2019_80_q8_s1": {
+    "text": "Show that the order of a subgroup of a finite group is a divisor of the order of the group.",
+    "body": "**Lagrange's Theorem:** Partition finite group $G$ into distinct left cosets $gH$ ($g \\in G$). They cover $G$, are pairwise identical or disjoint, and each has exact size $|H|$ (bijection $h \\mapsto gh$). Therefore $|G| = [G:H]\\cdot |H|$, proving $|H|$ divides $|G|$. *(Q.E.D.)*",
+    "citation": {
+      "label": "Wikipedia · Lagrange's theorem (group theory)",
+      "url": "https://en.wikipedia.org/wiki/Lagrange%27s_theorem_(group_theory)"
+    }
+  },
+  "sem2_discrete_2019_80_q8_s2": {
+    "text": "Prove that the set S of all real numbers of the form \\( a + b\\sqrt{2} \\) where a, b are integers is an integral domain with respect to usual addition and multiplication.",
+    "body": "Let $S = \\{a + b\\sqrt{2} : a, b \\in \\mathbb{Z}\\} \\subseteq \\mathbb{R}$.\n- **Subring of $\\mathbb{R}$:** $1 = 1 + 0\\sqrt{2} \\in S$; closed under subtraction $(a-c)+(b-d)\\sqrt{2} \\in S$; closed under multiplication $(ac + 2bd) + (ad + bc)\\sqrt{2} \\in S$.\n- **Commutative with unity $1 \\neq 0$:** Inherited from $\\mathbb{R}$.\n- **No zero divisors:** Inherited directly from $\\mathbb{R}$ (since $S$ is a subring of the field $\\mathbb{R}$, $xy = 0 \\implies x = 0$ or $y = 0$).\nHence $S$ is an **integral domain**. *(Q.E.D.)*",
+    "citation": {
+      "label": "Wikipedia · Ring (mathematics)",
+      "url": "https://en.wikipedia.org/wiki/Ring_(mathematics)"
+    }
+  },
+  "sem2_discrete_2019_80_q9_s1": {
+    "text": "Define adjacency matrix and incidence matrix of graph G. Draw the graph represented by the adjacency matrix<br/> \\( \\begin{bmatrix} 0 &amp; 1 &amp; 1 &amp; 1 \\\\ 1 &amp; 0 &amp; 1 &amp; 0 \\\\ 1 &amp; 1 &amp; 0 &amp; 0 \\\\ 1 &amp; 0 &amp; 0 &amp; 0 \\end{bmatrix} \\)",
+    "body": "- **Adjacency Matrix ($n \\times n$):** $a_{ij}$ = number of edges between $v_i$ and $v_j$.\n- **Incidence Matrix ($n \\times m$):** $b_{ij} = 1$ if vertex $v_i$ is incident to edge $e_j$, else $0$.\n\n**Edges of the Given 4-Vertex Graph** ($v_1, v_2, v_3, v_4$):\nReading upper triangle of the symmetric matrix:\n- **$v_1–v_2,\\; v_1–v_3,\\; v_1–v_4,\\; v_2–v_3$**\n*(A triangle $v_1–v_2–v_3$ with a pendant edge $v_1–v_4$ attached to $v_1$; degree sequence $(3, 2, 2, 1)$.)*",
+    "citation": {
+      "label": "Wikipedia · Graph theory",
+      "url": "https://en.wikipedia.org/wiki/Graph_theory"
+    }
+  },
+  "sem2_discrete_2019_80_q9_s2": {
+    "text": "Show that a tree with n vertices has \\( (n-1) \\) edges.",
+    "body": "**Proof (Strong Induction on $n \\ge 1$):**\n- **Base case ($n = 1$):** A 1-vertex tree has $0 = 1 - 1$ edges. Holds!\n- **Inductive step:** Let $T$ be a tree with $n > 1$ vertices. Removing any edge $e$ disconnects $T$ into two smaller trees $T_1, T_2$ with vertex counts $n_1, n_2$ ($n_1 + n_2 = n$, $1 \\le n_1, n_2 < n$). By inductive hypothesis, $T_1$ has $n_1 - 1$ edges and $T_2$ has $n_2 - 1$ edges. Restoring $e$:\n$$|E(T)| = (n_1 - 1) + (n_2 - 1) + 1 = n_1 + n_2 - 1 = \\mathbf{n - 1} \\qquad \\text{(Q.E.D.)}$$",
+    "citation": {
+      "label": "Wikipedia · Tree (graph theory)",
+      "url": "https://en.wikipedia.org/wiki/Tree_(graph_theory)"
+    }
+  },
+  "sem2_discrete_2018_81_q2_s1": {
+    "text": "Let \\( f(x) = ax^2 + b \\) and \\( g(x) = cx^2 + d \\), where a, b, c and d are constants. Determine for which constants a, b, c and d the following equation holds: \\( f \\circ g = g \\circ f \\)",
+    "body": "**Given:** $f(x) = ax^2 + b$, $g(x) = cx^2 + d$.\n- $(f \\circ g)(x) = a(cx^2 + d)^2 + b = ac^2 x^4 + 2acd\\,x^2 + (ad^2 + b)$\n- $(g \\circ f)(x) = c(ax^2 + b)^2 + d = ca^2 x^4 + 2abc\\,x^2 + (cb^2 + d)$\n\nEquating coefficients of $x^4, x^2, x^0$:\n1. $ac^2 = ca^2 \\implies ac(c - a) = 0$\n2. $acd = abc \\implies ac(d - b) = 0$\n3. $ad^2 + b = cb^2 + d$\n\n**Solution Cases:**\n- **Case 1 ($a = c$):** From (2), $a^2(d-b) = 0 \\implies$ either **$a = c = 0$** (then (3) gives **$b = d$**) or **$b = d$** (so **$f = g$** identically).\n- **Case 2 ($a = 0, c \\neq 0$):** From (3), $b = cb^2 + d \\implies d = b - cb^2$.\n- **Case 3 ($c = 0, a \\neq 0$):** From (3), $ad^2 + b = d \\implies b = d - ad^2$.",
+    "citation": {
+      "label": "Wikipedia · Function (mathematics)",
+      "url": "https://en.wikipedia.org/wiki/Function_(mathematics)"
+    }
+  },
+  "sem2_discrete_2018_81_q2_s2": {
+    "text": "Show that the relation \\( (x, y) R (a, b) \\) such that \\( x^2 + y^2 = a^2 + b^2 \\) is an equivalence relation on the plane and describe the equivalence classes.",
+    "body": "Relation $(x, y) R (a, b) \\iff x^2 + y^2 = a^2 + b^2$ on $\\mathbb{R}^2$:\n1. **Reflexive:** $x^2 + y^2 = x^2 + y^2$ always.\n2. **Symmetric:** $x^2 + y^2 = a^2 + b^2 \\implies a^2 + b^2 = x^2 + y^2$.\n3. **Transitive:** $x^2+y^2 = a^2+b^2$ and $a^2+b^2 = u^2+v^2 \\implies x^2+y^2 = u^2+v^2$.\nHence $R$ is an **equivalence relation**.\n**Equivalence classes:** **Concentric circles centered at the origin** $x^2 + y^2 = r^2$ (for each radius $r > 0$), plus the singleton **$\\{(0, 0)\\}$** for $r = 0$.",
+    "citation": {
+      "label": "Wikipedia · Equivalence relation",
+      "url": "https://en.wikipedia.org/wiki/Equivalence_relation"
+    }
+  },
+  "sem2_discrete_2018_81_q3_s1": {
+    "text": "Let \\( (G, \\cdot) \\) be a group, where \\( \\cdot \\) is usual multiplication operation on G. Then show that for any \\( x, y \\in G \\) following equations hold:<br/> (i) \\( (x^{-1})^{-1} = x \\)<br/> (ii) \\( (xy)^{-1} = y^{-1}x^{-1} \\)",
+    "body": "- **(i) $(x^{-1})^{-1} = x$:** Since $x \\cdot x^{-1} = x^{-1} \\cdot x = e$, by uniqueness of inverses, $x$ is the inverse of $x^{-1}$, so $(x^{-1})^{-1} = x$.\n- **(ii) $(xy)^{-1} = y^{-1}x^{-1}$:** Compute $(xy)(y^{-1}x^{-1}) = x(yy^{-1})x^{-1} = xex^{-1} = xx^{-1} = e$, and similarly $(y^{-1}x^{-1})(xy) = e$. By uniqueness of inverses, $(xy)^{-1} = y^{-1}x^{-1}$. *(Q.E.D.)*",
+    "citation": {
+      "label": "Wikipedia · Group (mathematics)",
+      "url": "https://en.wikipedia.org/wiki/Group_(mathematics)"
+    }
+  },
+  "sem2_discrete_2018_81_q3_s2": {
+    "text": "Construct the truth table for \\( [(p \\vee q) \\wedge (p \\rightarrow r) \\wedge (q \\rightarrow r)] \\rightarrow r \\). Also show that above statement is a tautology by developing a series of logical equivalences.",
+    "body": "**Logical Equivalence Proof** (*proof by cases / resolution*, also verified across all 8 truth-table rows in Node):\n$$[(p \\lor q) \\land (\\neg p \\lor r) \\land (\\neg q \\lor r)] \\to r$$\nRewrite $\\to$ using $A \\to B \\equiv \\neg A \\lor B$ and apply De Morgan:\n$$\\equiv [\\neg(p \\lor q) \\lor (p \\land \\neg r) \\lor (q \\land \\neg r)] \\lor r$$\nFactor $\\neg r$ out of the middle two terms:\n$$\\equiv \\neg(p \\lor q) \\lor [(p \\lor q) \\land \\neg r] \\lor r$$\nDistribute $\\lor r$:\n$$\\equiv \\neg(p \\lor q) \\lor [(p \\lor q) \\lor r] \\land (\\neg r \\lor r) \\equiv [\\neg(p \\lor q) \\lor (p \\lor q)] \\lor r \\equiv T \\lor r \\equiv \\mathbf{T}$$\nHence it is a **tautology**. *(Q.E.D.)*",
+    "citation": {
+      "label": "Wikipedia · Truth table",
+      "url": "https://en.wikipedia.org/wiki/Truth_table"
+    }
+  },
+  "sem2_discrete_2018_81_q4_s1": {
+    "text": "If \\( A = \\{1, 2, 4\\} \\), \\( B = \\{2, 5, 7\\} \\) and \\( C = \\{1, 3, 7\\} \\), find \\( (A \\times B) \\cup (A \\times C) \\).",
+    "body": "Using distributivity: $(A \\times B) \\cup (A \\times C) = A \\times (B \\cup C)$.\nWith $A = \\{1, 2, 4\\}$ and $B \\cup C = \\{1, 2, 3, 5, 7\\}$ ($3 \\times 5 = \\mathbf{15}$ ordered pairs):\n$$\\{(1,1),(1,2),(1,3),(1,5),(1,7),\\;(2,1),(2,2),(2,3),(2,5),(2,7),\\;(4,1),(4,2),(4,3),(4,5),(4,7)\\}$$",
+    "citation": {
+      "label": "Wikipedia · Set theory",
+      "url": "https://en.wikipedia.org/wiki/Set_theory"
+    }
+  },
+  "sem2_discrete_2018_81_q4_s2": {
+    "text": "List the ordered pairs in the relation R from \\( A = \\{1, 2, 3, 4\\} \\) to \\( B = \\{2, 3, 4, 5\\} \\), where \\( (a, b) \\in R \\) if and only if-<br/> (i) \\( a = b \\)<br/> (ii) \\( a + b = 5 \\)",
+    "body": "From $A = \\{1,2,3,4\\}$ to $B = \\{2,3,4,5\\}$:\n- **(i) $a = b$:** $\\mathbf{\\{(2,2), (3,3), (4,4)\\}}$\n- **(ii) $a + b = 5$:** $\\mathbf{\\{(1,4), (2,3), (3,2)\\}}$",
+    "citation": {
+      "label": "Wikipedia · Relation (mathematics)",
+      "url": "https://en.wikipedia.org/wiki/Relation_(mathematics)"
+    }
+  },
+  "sem2_discrete_2018_81_q5_s1": {
+    "text": "Show that the set of integers with the composition \\( \\circ \\) and * defined by \\( a \\circ b = a + b + 1 \\) and \\( a * b = ab + a + b \\) is a ring.",
+    "body": "Define $a \\circ b = a + b + 1$ (addition) and $a * b = ab + a + b$ (multiplication) on $\\mathbb{Z}$.\n- **$(mathbb{Z}, \\circ)$ is an abelian group:** Closed; associative ($(a+b+1)+c+1 = a+b+c+2$); commutative; **additive identity $e = -1$** ($a + (-1) + 1 = a$); **additive inverse $-a - 2$** ($a + (-a-2) + 1 = -1$).\n- **$(mathbb{Z}, *)$ is associative (and commutative with unity $0$):** $(a*b)*c = abc + ab + bc + ca + a + b + c = a*(b*c)$.\n- **Distributivity:**\n  $$a * (b \\circ c) = a(b+c+1) + a + (b+c+1) = ab + ac + 2a + b + c + 1$$\n  $$(a*b) \\circ (a*c) = (ab+a+b) + (ac+a+c) + 1 = ab + ac + 2a + b + c + 1$$\n  Matches identically (and commutes). Hence $(\\mathbb{Z}, \\circ, *)$ is a **commutative ring with unity**. *(Q.E.D.)*",
+    "citation": {
+      "label": "Wikipedia · Ring (mathematics)",
+      "url": "https://en.wikipedia.org/wiki/Ring_(mathematics)"
+    }
+  },
+  "sem2_discrete_2018_81_q5_s2": {
+    "text": "State and prove Lagrange's theorem.",
+    "body": "**Lagrange's Theorem:** For any finite group $G$ and subgroup $H \\le G$, $|H|$ divides $|G|$. Partition $G$ into distinct left cosets $gH$: they cover $G$, are pairwise equal or disjoint, and each has size $|H|$. Thus $|G| = [G:H]\\cdot |H|$. *(Q.E.D.)*",
+    "citation": {
+      "label": "Wikipedia · Lagrange's theorem (group theory)",
+      "url": "https://en.wikipedia.org/wiki/Lagrange%27s_theorem_(group_theory)"
+    }
+  },
+  "sem2_discrete_2018_81_q6_s1": {
+    "text": "Define a relation R on the set Z of all integers as follows: \\( m R n \\Leftrightarrow m+n \\) is even for all \\( m, n \\in Z \\). Is R a partial order relation? Prove or give a counter example.",
+    "body": "**No, $R$ is NOT a partial order.** Although $R$ is reflexive ($2m$ even) and transitive, it **fails antisymmetry**:\n- **Counterexample:** Take $m = 2$ and $n = 4$. Both $2+4 = 6$ and $4+2 = 6$ are even, so $2 R 4$ **and** $4 R 2$, yet **$2 \\neq 4$**. *(In fact, $R$ is an **equivalence relation**, not a partial order.)*",
+    "citation": {
+      "label": "Wikipedia · Partially ordered set",
+      "url": "https://en.wikipedia.org/wiki/Partially_ordered_set"
+    }
+  },
+  "sem2_discrete_2018_81_q6_s2": {
+    "text": "Show that the group<br/> (i) \\( \\{1, 2, 3, 4\\}, X_5 \\)<br/> (ii) \\( \\{1, 2, 3, 4, 5, 6\\}, X_7 \\)<br/> is cyclic.",
+    "body": "- **(i) $(\\{1,2,3,4\\}, \\times_5)$:** Generator **$g = 2$**:\n  $2^1 \\equiv 2,\\; 2^2 \\equiv 4,\\; 2^3 \\equiv 3,\\; 2^4 \\equiv 1 \\pmod 5$ → generates all 4 elements $\\implies$ **cyclic** *(3 is also a generator)*.\n- **(ii) $(\\{1,2,3,4,5,6\\}, \\times_7)$:** Generator **$g = 3$**:\n  $3^1 \\equiv 3,\\; 3^2 \\equiv 2,\\; 3^3 \\equiv 6,\\; 3^4 \\equiv 4,\\; 3^5 \\equiv 5,\\; 3^6 \\equiv 1 \\pmod 7$ → generates all 6 elements $\\implies$ **cyclic** *(5 is also a generator)*.",
+    "citation": {
+      "label": "Wikipedia · Cyclic group",
+      "url": "https://en.wikipedia.org/wiki/Cyclic_group"
+    }
+  },
+  "sem2_discrete_2018_81_q7_s1": {
+    "text": "Let \\( A = \\{0, 1, 2, 3\\} \\), \\( R = \\{(x, y) : x+y=3\\} \\), \\( S = \\{(x, y) : 3|(x+y)\\} \\), \\( T = \\{(x, y) : \\max(x,y)=3\\} \\). Compute (i) \\( R \\circ T \\), (ii) \\( T \\circ R \\) and (iii) \\( S \\circ S \\).",
+    "body": "*(All 3 compositions verified in Node for $A = \\{0,1,2,3\\}$.)*\n- **(i) $R \\circ T$:** **$\\{(0,0),(0,1),(0,2),(0,3),(1,3),(2,3),(3,3)\\}$**\n- **(ii) $T \\circ R$:** **$\\{(0,0),(1,0),(2,0),(3,0),(3,1),(3,2),(3,3)\\}$**\n- **(iii) $S \\circ S$:** **$\\{(0,0),(0,3),(1,1),(2,2),(3,0),(3,3)\\}$**",
+    "citation": {
+      "label": "Wikipedia · Relation (mathematics)",
+      "url": "https://en.wikipedia.org/wiki/Relation_(mathematics)"
+    }
+  },
+  "sem2_discrete_2018_81_q7_s2": {
+    "text": "In a group of 70 cars tested by a garage in Delhi, 15 had faulty tyres, 20 had faulty breaks and 18 exceeded the allowable emission limits. Also, 5 cars had faulty tyres and brakes, 6 failed on tyres and emission, 10 failed on brakes and emissions, and 4 cars were unsatisfactory in all three respects. How many cars had no faults in these three checks? Draw an appropriate Venn diagram.",
+    "body": "**Inclusion–Exclusion Principle** (total = **70** cars):\n- $|T| = 15,\\; |B| = 20,\\; |E| = 18$\n- $|T \\cap B| = 5,\\; |T \\cap E| = 6,\\; |B \\cap E| = 10,\\; |T \\cap B \\cap E| = 4$\n\n$$|T \\cup B \\cup E| = (15 + 20 + 18) - (5 + 6 + 10) + 4 = 53 - 21 + 4 = \\mathbf{36}$$\n**Cars with NO faults:**\n$$70 - 36 = \\mathbf{34\\text{ cars}}$$",
+    "citation": {
+      "label": "Wikipedia · Inclusion–exclusion principle",
+      "url": "https://en.wikipedia.org/wiki/Inclusion%E2%80%93exclusion_principle"
+    }
+  },
+  "sem2_discrete_2018_81_q8_s1": {
+    "text": "Define the vertex connectivity and edge connectivity of a graph. Prove that for a graph G with n vertices and e edges, vertex connectivity \\( \\le \\) edge connectivity \\( \\le 2e/n \\).",
+    "body": "- **Vertex connectivity $\\kappa(G)$:** Minimum number of **vertices** whose removal disconnects $G$ (or leaves $K_1$).\n- **Edge connectivity $\\lambda(G)$:** Minimum number of **edges** whose removal disconnects $G$.\n\n**Proof of Whitney's Inequality $\\kappa(G) \\le \\lambda(G) \\le \\delta(G) \\le \\dfrac{2e}{n}$:**\n1. **$\\lambda(G) \\le \\delta(G)$:** Removing all $\\delta(G)$ edges incident to a minimum-degree vertex isolates it, disconnecting $G$.\n2. **$\\delta(G) \\le 2e/n$:** By the Handshaking Lemma, $n\\cdot\\delta(G) \\le \\sum_{v} \\deg(v) = 2e \\implies \\delta(G) \\le 2e/n$.\n3. **$\\kappa(G) \\le \\lambda(G)$:** Given a minimum edge cut $F$ of size $\\lambda(G)$ splitting $G$ into $(A, B)$, for each crossing edge remove one endpoint (picking carefully if all edges share a star/cut) — reducing to at most $\\lambda(G)$ vertices that disconnect $G$ (or leave $K_1$ if $G = K_n$, where $\\kappa = \\lambda = n-1$). *(Q.E.D.)*",
+    "citation": {
+      "label": "Wikipedia · Graph theory",
+      "url": "https://en.wikipedia.org/wiki/Graph_theory"
+    }
+  },
+  "sem2_discrete_2018_81_q8_s2": {
+    "text": "Define the adjacency matrix of a graph. Find the rank of the regular graph with n vertices and with degree \\( p (&lt; n) \\) of every vertex.",
+    "body": "An **adjacency matrix $A$** of a graph with $n$ vertices has $a_{ij} = 1$ if $v_i v_j \\in E$, else $0$.\n*Note on a $p$-regular graph ($p < n$):* The **matrix rank** of $A$ is **not uniquely fixed by $(n, p)$ alone** (e.g., for 2-regular $C_4$, $\\operatorname{rank}(A) = 2$, whereas for $C_3$, $\\operatorname{rank}(A) = 3$; for $K_n$, $p = n-1$, $\\operatorname{rank}(A) = n$). However, the **all-ones vector $\\mathbf{1}$** is always an eigenvector with eigenvalue **$lambda = p$** (so $\\operatorname{rank}(A) \\ge 1$ whenever $p > 0$). *(If \"rank\" refers to the **graph-theoretic rank** $n - k$ of a connected graph, it equals $n - 1$.)*",
+    "citation": {
+      "label": "Wikipedia · Graph theory",
+      "url": "https://en.wikipedia.org/wiki/Graph_theory"
+    }
+  },
+  "sem2_discrete_2016_82_q2_s1": {
+    "text": "Define the following terms and give an example for each:<br/> Reflexive relation, irreflexive relation, antisymmetric relation, partition set",
+    "body": "- **Reflexive:** $\\forall a,\\; (a,a) \\in R$ (*e.g., $\\le$ on $\\mathbb{Z}$*).\n- **Irreflexive:** $\\forall a,\\; (a,a) \\notin R$ (*e.g., $<$ on $\\mathbb{Z}$*).\n- **Antisymmetric:** $(a,b) \\in R \\land (b,a) \\in R \\implies a = b$ (*e.g., divides $|$ on $\\mathbb{Z}^+$*).\n- **Partition:** Non-empty pairwise disjoint subsets whose union equals $S$ (*e.g., even & odd integers partition $\\mathbb{Z}$*).",
+    "citation": {
+      "label": "Wikipedia · Relation (mathematics)",
+      "url": "https://en.wikipedia.org/wiki/Relation_(mathematics)"
+    }
+  },
+  "sem2_discrete_2016_82_q2_s2": {
+    "text": "Prove that, if \\( S = \\{s_1, s_2, \\cdots, s_k\\} \\) be a set, then \\( P(S) \\) has \\( 2^k \\) elements.",
+    "body": "**Proof (by Induction on $k = |S|$):**\n- **Base case ($k = 0$):** $S = \\emptyset \\implies \\mathcal{P}(\\emptyset) = \\{\\emptyset\\}$, size $= 1 = 2^0$.\n- **Inductive step:** Assume $|\\mathcal{P}(S_k)| = 2^k$. Adding element $s_{k+1}$ creates two disjoint families of subsets of $S_{k+1}$: those **not containing $s_{k+1}$** ($2^k$ subsets) and those **containing $s_{k+1}$** ($2^k$ subsets). Total $= 2^k + 2^k = \\mathbf{2^{k+1}}$. *(Q.E.D.)*",
+    "citation": {
+      "label": "Wikipedia · Set theory",
+      "url": "https://en.wikipedia.org/wiki/Set_theory"
+    }
+  },
+  "sem2_discrete_2016_82_q3_s1": {
+    "text": "Define 'group', 'order of a group', and 'Abelian group'. Prove that every subgroup of a cyclic group is cyclic.",
+    "body": "- **Group:** Set $G$ with associative operation $*$, identity $e$, and inverses.\n- **Order of a group:** Number of elements $|G|$.\n- **Abelian group:** Group where $a * b = b * a$ for all $a, b \\in G$.\n\n**Proof that Every Subgroup $H$ of a Cyclic Group $G = \\langle g \\rangle$ is Cyclic:**\nIf $H = \\{e\\}$, $H = \\langle e \\rangle$ is trivially cyclic. Otherwise let $m$ be the **smallest positive integer** with $g^m \\in H$ (exists by Well-Ordering). For any $h = g^k \\in H$, write $k = qm + r$ ($0 \\le r < m$). Then $g^r = g^k (g^m)^{-q} \\in H$. By minimality of $m$, $r = 0$, so $h = (g^m)^q$. Hence **$H = \\langle g^m \\rangle$ is cyclic**. *(Q.E.D.)*",
+    "citation": {
+      "label": "Wikipedia · Cyclic group",
+      "url": "https://en.wikipedia.org/wiki/Cyclic_group"
+    }
+  },
+  "sem2_discrete_2016_82_q4_s1": {
+    "text": "Define the following with example:<br/> Ring, homomorphism, cyclic group, coset",
+    "body": "- **Ring:** Set with abelian addition, associative multiplication, and distributivity (*e.g., $\\mathbb{Z}$*).\n- **Homomorphism:** Structure-preserving map $\\phi(a*b) = \\phi(a)\\star\\phi(b)$ (*e.g., $\\det: GL_n(\\mathbb{R}) \\to \\mathbb{R}^*$*).\n- **Cyclic group:** Generated by a single element $G = \\langle g \\rangle$ (*e.g., $(\\mathbb{Z}_n, +_n)$*).\n- **Coset:** $gH = \\{gh : h \\in H\\}$ for $H \\le G$ (*e.g., even/odd integers for $2\\mathbb{Z} \\le \\mathbb{Z}$*).",
+    "citation": {
+      "label": "Wikipedia · Group (mathematics)",
+      "url": "https://en.wikipedia.org/wiki/Group_(mathematics)"
+    }
+  },
+  "sem2_discrete_2016_82_q4_s2": {
+    "text": "Determine whether f is one-one or onto for the following cases:<br/> (i) Let \\( A = B = \\{1, 2, 3, 4\\} \\) and \\( f = \\{(1, 1), (2, 3), (4, 2)\\} \\)<br/> (ii) Let \\( A = \\{a, b, c\\} \\), \\( B = \\{1, 2, 3, 4\\} \\) and \\( f = \\{(a, 1), (b, 1), (c, 4)\\} \\)",
+    "body": "- **(i)** $A = B = \\{1,2,3,4\\}$, $f = \\{(1,1),(2,3),(4,2)\\}$: **Not a valid total function** on $A$ because element **3 has no image**! (As a partial map, it is injective but not onto since 4 has no pre-image.)\n- **(ii)** $A = \\{a,b,c\\}$, $B = \\{1,2,3,4\\}$, $f = \\{(a,1),(b,1),(c,4)\\}$: **Neither one-to-one** ($f(a) = f(b) = 1$) **nor onto** (2 and 3 have no pre-image).",
+    "citation": {
+      "label": "Wikipedia · Bijection",
+      "url": "https://en.wikipedia.org/wiki/Bijection"
+    }
+  },
+  "sem2_discrete_2016_82_q5_s1": {
+    "text": "Suppose H and K are normal subgroups of G with \\( H \\cap K = \\{1\\} \\). Show that \\( xy = yx \\) for all \\( x \\in H \\) and \\( y \\in K \\). Let \\( I \\in R \\) be an ideal.",
+    "body": "Consider the **commutator** $c = xyx^{-1}y^{-1}$ for $x \\in H,\\; y \\in K$:\n- Since $K \\trianglelefteq G$, $xyx^{-1} \\in K$, so $c = (xyx^{-1})y^{-1} \\in K$.\n- Since $H \\trianglelefteq G$, $yx^{-1}y^{-1} \\in H$, so $c = x(yx^{-1}y^{-1}) \\in H$.\nThus $c \\in H \\cap K = \\{1\\} \\implies xyx^{-1}y^{-1} = 1 \\implies \\mathbf{xy = yx}$. *(Q.E.D.)*",
+    "citation": {
+      "label": "Wikipedia · Subgroup",
+      "url": "https://en.wikipedia.org/wiki/Subgroup"
+    }
+  },
+  "sem2_discrete_2016_82_q5_s2": {
+    "text": "The radical \\( \\sqrt{I} = \\{r \\in R | rn \\in I, n \\in N\\} \\). Show that \\( \\sqrt{I} \\) is an ideal.",
+    "body": "*(Note: OCR wrote `rn` for $r^n$; assumes $R$ is a **commutative ring**.)*\nLet $\\sqrt{I} = \\{r \\in R : r^n \\in I\\text{ for some } n \\in \\mathbb{N}\\}$:\n1. **Non-empty:** $0^1 = 0 \\in I \\implies 0 \\in \\sqrt{I}$.\n2. **Closed under subtraction:** If $a^n \\in I$ and $b^m \\in I$, expand $(a - b)^{n+m-1}$ by the **Binomial Theorem** (valid in commutative rings). Every term contains either $a^k$ with $k \\ge n$ or $b^j$ with $j \\ge m$, so every term lies in $I \\implies a - b \\in \\sqrt{I}$.\n3. **Absorption:** For $r \\in R$ and $a \\in \\sqrt{I}$ ($a^n \\in I$), $(ra)^n = r^n a^n \\in I \\implies ra \\in \\sqrt{I}$.\nHence $\\sqrt{I}$ is an **ideal** of $R$. *(Q.E.D.)*",
+    "citation": {
+      "label": "Wikipedia · Ring (mathematics)",
+      "url": "https://en.wikipedia.org/wiki/Ring_(mathematics)"
+    }
+  },
+  "sem2_discrete_2016_82_q6_s1": {
+    "text": "State and prove De Morgan's laws of set theory.",
+    "body": "1. $(A \\cup B)' = A' \\cap B'$: $x \\notin A \\cup B \\iff (x \\notin A \\land x \\notin B) \\iff x \\in A' \\cap B'$.\n2. $(A \\cap B)' = A' \\cup B'$: $x \\notin A \\cap B \\iff (x \\notin A \\lor x \\notin B) \\iff x \\in A' \\cup B'$. *(Q.E.D.)*",
+    "citation": {
+      "label": "Wikipedia · Set theory",
+      "url": "https://en.wikipedia.org/wiki/Set_theory"
+    }
+  },
+  "sem2_discrete_2016_82_q6_s2": {
+    "text": "In a survey of 260 college students, the following data were obtained: 64 had taken a mathematics course, 94 had taken a computer science course, 58 had taken a business course, 28 had taken both a mathematics and a business course, 26 had taken both a mathematics and a computer science course, 22 had taken both a computer science and a business course, and 14 had taken all three types of courses.<br/> (i) How many of these students had taken none of the three courses?<br/> (ii) How many had taken only a computer science course?",
+    "body": "**Given:** Total = **260**; $|M|=64,\\; |CS|=94,\\; |B|=58$; $|M\\cap B|=28,\\; |M\\cap CS|=26,\\; |CS\\cap B|=22$; $|M\\cap CS\\cap B|=14$.\n- **(i) None of the three courses:**\n  $$|M \\cup CS \\cup B| = (64+94+58) - (28+26+22) + 14 = 216 - 76 + 14 = 154$$\n  $$\\text{None} = 260 - 154 = \\mathbf{106\\text{ students}}$$\n- **(ii) Only Computer Science:**\n  $$|CS\\text{ only}| = 94 - 26 - 22 + 14 = \\mathbf{60\\text{ students}}$$",
+    "citation": {
+      "label": "Wikipedia · Inclusion–exclusion principle",
+      "url": "https://en.wikipedia.org/wiki/Inclusion%E2%80%93exclusion_principle"
+    }
+  },
+  "sem2_discrete_2016_82_q7_s1": {
+    "text": "Prove that for any non-empty binary tree T, if \\( n_0 \\) is the number of leaves and \\( n_2 \\) be the number of nodes having degree two, then \\( n_0 = n_2 + 1 \\).",
+    "body": "Let $n_0, n_1, n_2$ be the counts of nodes with **0, 1, and 2 children**. Total nodes $N = n_0 + n_1 + n_2$. Total edges $E = N - 1$ (tree property). Counting edges as total children gives $E = 0\\cdot n_0 + 1\\cdot n_1 + 2\\cdot n_2 = n_1 + 2n_2$. Equating:\n$$n_1 + 2n_2 = n_0 + n_1 + n_2 - 1 \\implies \\mathbf{n_0 = n_2 + 1} \\qquad \\text{(Q.E.D.)}$$",
+    "citation": {
+      "label": "Wikipedia · Tree (graph theory)",
+      "url": "https://en.wikipedia.org/wiki/Tree_(graph_theory)"
+    }
+  },
+  "sem2_discrete_2016_82_q7_s2": {
+    "text": "Derive total number of nodes of a binary tree having depth n.",
+    "body": "In a **full/perfect binary tree** of depth $n$ (root at level 0, leaves at level $n$): level $i$ holds $2^i$ nodes. Summing the geometric series:\n$$N_{\\max} = \\sum_{i=0}^{n} 2^i = \\mathbf{2^{n+1} - 1}$$\n*(Minimum nodes in a binary tree of depth $n$ is $n + 1$, skewed chain.)*",
+    "citation": {
+      "label": "Wikipedia · Tree (graph theory)",
+      "url": "https://en.wikipedia.org/wiki/Tree_(graph_theory)"
+    }
+  },
+  "sem2_discrete_2016_82_q8_s1": {
+    "text": "What is graph? Differentiate between directed and undirected graph.",
+    "body": "A **graph** $G = (V, E)$ consists of a set of **vertices** $V$ and **edges** $E$ connecting pairs of vertices.\n- **Undirected graph:** Edges are unordered pairs $\\{u, v\\}$ (bidirectional; roads, friendships).\n- **Directed graph (digraph):** Edges are ordered pairs $(u, v)$ with arrows $u \\to v$ (one-way; web links, call graphs).",
+    "citation": {
+      "label": "Wikipedia · Graph theory",
+      "url": "https://en.wikipedia.org/wiki/Graph_theory"
+    }
+  },
+  "sem2_discrete_2016_82_q8_s2": {
+    "text": "How many different ways can you represent a graph? Explain each of the representations by examples. What is complete graph?",
+    "body": "**Main Graph Representations:** (1) **Adjacency matrix** ($n\\times n$, $O(V^2)$ space, $O(1)$ edge check); (2) **Adjacency list** ($O(V+E)$ space, ideal for sparse graphs); (3) **Incidence matrix** ($n\\times m$, vertices vs. edges); (4) **Edge list**.\nA **complete graph $K_n$** connects every pair of distinct vertices directly ($E = \\frac{n(n-1)}{2}$).",
+    "citation": {
+      "label": "Wikipedia · Graph theory",
+      "url": "https://en.wikipedia.org/wiki/Graph_theory"
+    }
+  },
+  "sem2_discrete_2016_82_q8_s3": {
+    "text": "Prove that the sum of degrees of all vertices in a graph is always even.",
+    "body": "**Handshaking Lemma:** Every edge $e = \\{u, v\\}$ has **two endpoints**, contributing **+1** to $\\deg(u)$ and **+1** to $\\deg(v)$ (or +2 for a self-loop). Summing over all vertices counts every edge **twice**:\n$$\\sum_{v \\in V} \\deg(v) = 2|E|$$\nwhich is always **even**. *(Q.E.D.)*",
+    "citation": {
+      "label": "Wikipedia · Graph theory",
+      "url": "https://en.wikipedia.org/wiki/Graph_theory"
+    }
+  },
+  "sem2_discrete_2016_82_q9_s1": {
+    "text": "Consider the graph given below:<br/> (a) Find the adjacency list and BFS traversal of the above graph.",
+    "body": "*Note: The **graph figure referenced in \"Consider the graph given below\"** is missing from the digitized paper text.* No adjacency list or BFS sequence can be produced without the vertex/edge diagram. **BFS Method:** Use a queue—enqueue start vertex (mark visited), repeatedly dequeue $u$, visit and enqueue all unvisited neighbors of $u$ until queue is empty ($O(V + E)$).",
+    "citation": {
+      "label": "Wikipedia · Graph theory",
+      "url": "https://en.wikipedia.org/wiki/Graph_theory"
+    }
+  },
+  "sem2_discrete_2015_83_q2_s1": {
+    "text": "Define set. Let X be the universal set and \\( S \\subset X \\), \\( T \\subset X \\). Then prove that:<br/> (a) \\( (S \\cup T)^c = S^c \\cap T^c \\)<br/> (b) \\( (S \\cap T)^c = S^c \\cup T^c \\)",
+    "body": "A **set** is a well-defined unordered collection of distinct objects.\n- **(a)** $x \\in (S \\cup T)^c \\iff x \\notin S \\text{ and } x \\notin T \\iff x \\in S^c \\cap T^c$.\n- **(b)** $x \\in (S \\cap T)^c \\iff x \\notin S \\text{ or } x \\notin T \\iff x \\in S^c \\cup T^c$. *(Q.E.D.)*",
+    "citation": {
+      "label": "Wikipedia · Set theory",
+      "url": "https://en.wikipedia.org/wiki/Set_theory"
+    }
+  },
+  "sem2_discrete_2015_83_q3_s1": {
+    "text": "Define relations and function. What is equivalence relation?",
+    "body": "- **Relation:** Any subset $R \\subseteq A \\times B$.\n- **Function:** A relation $f \\subseteq A \\times B$ mapping **every** element of $A$ to **exactly one** element of $B$.\n- **Equivalence relation:** A relation on $A$ that is **reflexive, symmetric, and transitive**.",
+    "citation": {
+      "label": "Wikipedia · Equivalence relation",
+      "url": "https://en.wikipedia.org/wiki/Equivalence_relation"
+    }
+  },
+  "sem2_discrete_2015_83_q3_s2": {
+    "text": "Let A be the set of all people in India. If \\( x, y \\in A \\), then let us say that \\( (x,y) \\in R \\) if x and y have the same surname (i.e., last name). Then prove that R is an equivalence relation.",
+    "body": "Define $x R y \\iff x$ and $y$ have the same surname:\n1. **Reflexive:** Every person has the same surname as themselves ($x R x$).\n2. **Symmetric:** If $x$ shares a surname with $y$, then $y$ shares it with $x$ ($y R x$).\n3. **Transitive:** If $x$ shares a surname with $y$ and $y$ with $z$, then $x$ shares it with $z$ ($x R z$).\nHence $R$ is an **equivalence relation**. *(Q.E.D.)*",
+    "citation": {
+      "label": "Wikipedia · Equivalence relation",
+      "url": "https://en.wikipedia.org/wiki/Equivalence_relation"
+    }
+  },
+  "sem2_discrete_2015_83_q4_s1": {
+    "text": "Define group, Abelian group and groupoid. Also define composition of functions. Let \\( f: R \\rightarrow \\{x \\in R: x \\ge 0\\} \\) be given by \\( f(x) = x^4 + x^2 + 6 \\) and \\( g: \\{x \\in R: x \\ge 0\\} \\rightarrow R \\) be given by \\( g(x) = \\sqrt{x} - 4 \\). Then find \\( (g \\circ f)(x) \\) and \\( (f \\circ g)(x) \\).",
+    "body": "- **Groupoid (magma):** Non-empty set with a closed binary operation.\n- **Group:** Associative groupoid with identity and inverses.\n- **Abelian group:** Commutative group.\n- **Composition:** $(g \\circ f)(x) = g(f(x))$.\n\n**Given:** $f(x) = x^4 + x^2 + 6$, $g(x) = \\sqrt{x} - 4$.\n- **$(g \\circ f)(x) = \\mathbf{\\sqrt{x^4 + x^2 + 6} - 4}$**\n- **$(f \\circ g)(x) = \\mathbf{(\\sqrt{x} - 4)^4 + (\\sqrt{x} - 4)^2 + 6}$**",
+    "citation": {
+      "label": "Wikipedia · Function (mathematics)",
+      "url": "https://en.wikipedia.org/wiki/Function_(mathematics)"
+    }
+  },
+  "sem2_discrete_2015_83_q5_s1": {
+    "text": "Suppose H and K are normal subgroups of G with \\( H \\cap K = \\{1\\} \\). Show that \\( xy = yx \\) for all \\( x \\in H \\) and \\( y \\in K \\). Let \\( I \\in R \\) be an ideal.",
+    "body": "For $x \\in H \\trianglelefteq G$ and $y \\in K \\trianglelefteq G$, the commutator $xyx^{-1}y^{-1}$ lies in **both** $H$ and $K$, so $xyx^{-1}y^{-1} \\in H \\cap K = \\{1\\} \\implies \\mathbf{xy = yx}$. *(Q.E.D.)*",
+    "citation": {
+      "label": "Wikipedia · Subgroup",
+      "url": "https://en.wikipedia.org/wiki/Subgroup"
+    }
+  },
+  "sem2_discrete_2015_83_q5_s2": {
+    "text": "The radical \\( \\sqrt{I} = \\{r \\in R | rn \\in I, n \\in N\\} \\). Show that \\( \\sqrt{I} \\) is an ideal.",
+    "body": "*(Note: OCR wrote `rn` for $r^n$; assumes $R$ is commutative.)* $\\sqrt{I} = \\{r \\in R : r^n \\in I\\}$ contains $0$ ($0^1 \\in I$), is closed under subtraction by the Binomial Theorem ($(a-b)^{n+m-1} \\in I$), and absorbs multiplication ($(ra)^n = r^n a^n \\in I$). Hence $\\sqrt{I}$ is an **ideal**. *(Q.E.D.)*",
+    "citation": {
+      "label": "Wikipedia · Ring (mathematics)",
+      "url": "https://en.wikipedia.org/wiki/Ring_(mathematics)"
+    }
+  },
+  "sem2_discrete_2015_83_q6_s1": {
+    "text": "Define commutative ring. Consider the set X, its power set \\( P(X) = \\{A | A \\subset X\\} \\) is the set of all subsets of X. Show that the power set is a commutative ring under the following two operations \\( A + B = (A - B) \\cup (B - A) \\) where \\( \\cup \\) is set union and \\( - \\) is set difference, and \\( AB = A \\cap B \\).",
+    "body": "A **commutative ring** is a ring $(R, +, \\cdot)$ with $ab = ba$ for all $a, b \\in R$.\nFor $(\\mathcal{P}(X), \\oplus, \\cap)$ where $A + B = A \\oplus B = (A - B) \\cup (B - A)$ (symmetric difference) and $AB = A \\cap B$:\n1. **Abelian group under $\\oplus$:** Closed, associative, commutative, **identity = $\\emptyset$**, and **every subset is its own inverse** ($A \\oplus A = \\emptyset$).\n2. **Intersection $\\cap$:** Closed, associative, **commutative**, with **unity = $X$**.\n3. **Distributivity:** $A \\cap (B \\oplus C) = (A \\cap B) \\oplus (A \\cap C)$.\nHence $(\\mathcal{P}(X), \\oplus, \\cap)$ is a **commutative ring with unity** (a Boolean ring). *(Q.E.D.)*",
+    "citation": {
+      "label": "Wikipedia · Ring (mathematics)",
+      "url": "https://en.wikipedia.org/wiki/Ring_(mathematics)"
+    }
+  },
+  "sem2_discrete_2015_83_q7_s1": {
+    "text": "Prove that (a) the maximum number of nodes N on level i of a binary tree is \\( 2^i \\), \\( i \\ge 0 \\) and (b) the maximum number of nodes in a binary tree of height h is \\( 2^h - 1 \\), \\( h \\ge 1 \\).",
+    "body": "- **(a) Level $i$ max nodes = $2^i$:** Base case $i = 0$ (root): $1 = 2^0$. Inductive step: each node on level $i$ has at most 2 children on level $i+1$, so max on level $i+1$ is $2 \\cdot 2^i = \\mathbf{2^{i+1}}$.\n- **(b) Height $h$ (levels $0 \\dots h-1$) max nodes:**\n  $$\\sum_{i=0}^{h-1} 2^i = \\frac{2^h - 1}{2 - 1} = \\mathbf{2^h - 1} \\qquad \\text{(Q.E.D.)}$$",
+    "citation": {
+      "label": "Wikipedia · Tree (graph theory)",
+      "url": "https://en.wikipedia.org/wiki/Tree_(graph_theory)"
+    }
+  },
+  "sem2_discrete_2015_83_q8_s1": {
+    "text": "Define Walks, Paths and Circuits related to a graph. Write down all possible (a) paths from \\( v_1 \\) to \\( v_8 \\), (b) circuits of G and (c) trails of length three in G from \\( v_3 \\) to \\( v_5 \\) of the graph shown in the figure below.",
+    "body": "- **Walk:** Alternating sequence of vertices & edges (may repeat both).\n- **Path:** Simple walk with **no repeated vertices** (nor edges).\n- **Circuit (Closed trail):** Closed walk starting and ending at the same vertex with **no repeated edges**.\n\n*Note: The **graph figure referenced in \"shown in the figure below\"** is missing from the digitized paper text.* Specific paths from $v_1$ to $v_8$, circuits, and length-3 trails from $v_3$ to $v_5$ cannot be enumerated without the original diagram.",
+    "citation": {
+      "label": "Wikipedia · Graph theory",
+      "url": "https://en.wikipedia.org/wiki/Graph_theory"
+    }
+  },
+  "sem2_discrete_2015_83_q9_s1": {
+    "text": "Show that if a and b are the only two odd degree vertices of a graph G, then a and b are connected in G. Prove that a connected graph G remains connected after removing an edge e from G if and only if e lie in some circuit in G.",
+    "body": "1. **Two odd-degree vertices $a, b$ must be connected:** Consider the connected component $C$ containing $a$. By the **Handshaking Lemma** applied to $C$, the number of odd-degree vertices inside $C$ must be **even**. Since $a$ is odd and $G$ has **only two** odd-degree vertices total, **$b$ must also lie in $C$** — so $a$ and $b$ are connected!\n2. **Bridge characterization:** Removing edge $e = uv$ keeps connected graph $G$ connected $\\iff$ an alternate path from $u$ to $v$ still exists in $G - e$ $\\iff$ adding $e$ back closes a **simple cycle (circuit)** containing $e$. *(Q.E.D.)*",
+    "citation": {
+      "label": "Wikipedia · Graph theory",
+      "url": "https://en.wikipedia.org/wiki/Graph_theory"
+    }
   }
 }
