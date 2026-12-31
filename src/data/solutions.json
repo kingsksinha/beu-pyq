@@ -67720,5 +67720,341 @@
       "label": "Wikipedia — Logic gate",
       "url": "https://en.wikipedia.org/wiki/Logic_gate"
     }
+  },
+  "sem1_electronics_2020_55_q1_s1": {
+    "text": "Why is filter required to be added after rectifier circuit?",
+    "body": "A rectifier outputs **pulsating DC** (containing both a DC component and large AC ripple). A **filter** (capacitor, inductor, or $\\pi$-filter) smooths out the AC ripple components to deliver a steady DC voltage to electronic loads.",
+    "citation": {
+      "label": "Wikipedia — Rectifier",
+      "url": "https://en.wikipedia.org/wiki/Rectifier"
+    }
+  },
+  "sem1_electronics_2020_55_q1_s2": {
+    "text": "What is the application of voltage regulator?",
+    "body": "**Voltage Regulator:** Maintains a constant, stable DC output voltage despite fluctuations in **input line voltage**, **load current**, or **temperature**. Used in DC power supplies, battery chargers, microcontrollers, and precision analog circuits.",
+    "citation": {
+      "label": "Wikipedia — Voltage regulator",
+      "url": "https://en.wikipedia.org/wiki/Voltage_regulator"
+    }
+  },
+  "sem1_electronics_2020_55_q1_s3": {
+    "text": "DC value of pure AC waveform is ______.",
+    "body": "**Answer: Zero ($0$)**.\n\nOver a full cycle, the positive and negative half-cycles of a pure symmetrical AC waveform cancel completely.",
+    "citation": {
+      "label": "Wikipedia — Rectifier",
+      "url": "https://en.wikipedia.org/wiki/Rectifier"
+    }
+  },
+  "sem1_electronics_2020_55_q1_s4": {
+    "text": "Which of the transistor currents is always the largest?",
+    "body": "**Answer: Emitter current ($I_E$)**.\n\nBy KCL on a BJT, $I_E = I_B + I_C$, so $I_E$ is always the largest of the three terminal currents.",
+    "citation": {
+      "label": "Wikipedia — Bipolar junction transistor",
+      "url": "https://en.wikipedia.org/wiki/Bipolar_junction_transistor"
+    }
+  },
+  "sem1_electronics_2020_55_q1_s5": {
+    "text": "What is the source of leakage current in a transistor?",
+    "body": "Leakage current ($I_{CBO}$ / $I_{CEO}$) originates from thermally generated **minority charge carriers** crossing the reverse-biased collector–base junction. It increases roughly exponentially with temperature.",
+    "citation": {
+      "label": "Wikipedia — Bipolar junction transistor",
+      "url": "https://en.wikipedia.org/wiki/Bipolar_junction_transistor"
+    }
+  },
+  "sem1_electronics_2020_55_q1_s6": {
+    "text": "What is the major difference between a bipolar and a unipolar device?",
+    "body": "- **Bipolar device (BJT):** Conduction involves **both** majority and minority carriers (electrons and holes); current-controlled.\n- **Unipolar device (FET/MOSFET):** Conduction involves only **one** type of majority carrier (electrons in n-channel or holes in p-channel); voltage-controlled.",
+    "citation": {
+      "label": "Wikipedia — MOSFET",
+      "url": "https://en.wikipedia.org/wiki/MOSFET"
+    }
+  },
+  "sem1_electronics_2020_55_q1_s7": {
+    "text": "Give the advantage of negative feedback in amplifier.",
+    "body": "**Advantages of Negative Feedback:** Stabilizes voltage gain, reduces nonlinear distortion and noise, **widens bandwidth**, and allows tailoring input/output impedances—at the trade-off of reduced closed-loop gain.",
+    "citation": {
+      "label": "Wikipedia — Negative feedback amplifier",
+      "url": "https://en.wikipedia.org/wiki/Negative_feedback_amplifier"
+    }
+  },
+  "sem1_electronics_2020_55_q1_s8": {
+    "text": "BUT amplifier changes the frequency and shape of the signal.",
+    "body": "**OCR Note (`BUT` = `BJT`):** **False.** An ideal linear **BJT** amplifier increases signal amplitude/power **without** changing its frequency or shape (preserving waveform fidelity; distortion occurs only under nonlinear operation or clipping).",
+    "citation": {
+      "label": "Wikipedia — Bipolar junction transistor",
+      "url": "https://en.wikipedia.org/wiki/Bipolar_junction_transistor"
+    }
+  },
+  "sem1_electronics_2020_55_q1_s9": {
+    "text": "CMMR for ideal operational amplifier is ______.",
+    "body": "**Answer: Infinite ($\\infty$)** *(note: standard acronym is **CMRR** — Common-Mode Rejection Ratio)*.",
+    "citation": {
+      "label": "Wikipedia — Operational amplifier",
+      "url": "https://en.wikipedia.org/wiki/Operational_amplifier"
+    }
+  },
+  "sem1_electronics_2020_55_q1_s10": {
+    "text": "Slew rate for ideal operational amplifier is ______.",
+    "body": "**Answer: Infinite ($\\infty$ V/µs)**.\n\nAn ideal op-amp output can change instantaneously without slope limiting.",
+    "citation": {
+      "label": "Wikipedia — Operational amplifier",
+      "url": "https://en.wikipedia.org/wiki/Operational_amplifier"
+    }
+  },
+  "sem1_electronics_2020_55_q2_s1": {
+    "text": "Draw volt-ampere characteristics of a Zener diode. What is meant by the knee voltage in the curve?",
+    "body": "**Zener Diode V–I Characteristics:** In **forward bias**, behaves like an ordinary silicon diode ($V_\\gamma \\approx 0.7\\text{ V}$). In **reverse bias**, only tiny leakage current flows until reverse voltage reaches the **Zener breakdown voltage ($V_Z$)**, where current rises sharply at nearly constant voltage.\n- **Knee Voltage ($V_{ZK}$):** The point on the reverse-bias curve where the sharp downward bend into breakdown begins (minimum current $I_{ZK}$ needed to maintain regulation).",
+    "citation": {
+      "label": "Wikipedia — Zener diode",
+      "url": "https://en.wikipedia.org/wiki/Zener_diode"
+    }
+  },
+  "sem1_electronics_2020_55_q2_s2": {
+    "text": "Describe in detail the avalanche breakdown mechanism in a diode.",
+    "body": "**Avalanche Breakdown:** Occurs in **lightly doped** p–n junctions with a wide depletion region under high reverse voltage ($> 6\\text{ V}$). Thermally generated minority carriers accelerate in the strong electric field, gaining enough kinetic energy to collide with lattice atoms and knock free new electron–hole pairs (**impact ionization**). These secondary carriers multiply in a chain reaction (avalanche), causing a rapid surge in reverse current. Has a **positive temperature coefficient**.",
+    "citation": {
+      "label": "Wikipedia — Zener diode",
+      "url": "https://en.wikipedia.org/wiki/Zener_diode"
+    }
+  },
+  "sem1_electronics_2020_55_q3_s1": {
+    "text": "Explain the principle of operation of LED with the help of diagram.",
+    "body": "**LED (Light-Emitting Diode):** Forward-biased **direct-bandgap** p–n junction (e.g., GaAsP, GaN). Forward bias lowers the barrier, injecting electrons across to the p-side and holes to the n-side. Radiative recombination releases photons of energy $h\\nu \\approx E_g$, giving wavelength $\\lambda \\approx \\dfrac{1240}{E_g\\text{ (eV)}}\\text{ nm}$.",
+    "citation": {
+      "label": "Wikipedia — Diode",
+      "url": "https://en.wikipedia.org/wiki/Diode"
+    }
+  },
+  "sem1_electronics_2020_55_q3_s2": {
+    "text": "Derive the expression for \\( I_C \\) in terms of \\( I_E \\) and \\( \\alpha_{dc} \\) for a common-base BUT configuration. For a given \\( \\alpha_{dc} \\) of 0.998, determine \\( I_C \\), if \\( I_E = 4 \\, \\text{mA} \\).",
+    "body": "*(Reading `BUT` as `BJT`.)* For a common-base BJT, the DC current gain is $\\alpha_{dc} = \\dfrac{I_C}{I_E}$ (neglecting tiny leakage $I_{CBO}$), so **$I_C = \\alpha_{dc} I_E$**.\nGiven $\\alpha_{dc} = 0.998$ and $I_E = 4\\text{ mA}$:\n$$I_C = 0.998 \\times 4 = \\mathbf{3.992\\text{ mA}}$$",
+    "citation": {
+      "label": "Wikipedia — Bipolar junction transistor",
+      "url": "https://en.wikipedia.org/wiki/Bipolar_junction_transistor"
+    }
+  },
+  "sem1_electronics_2020_55_q4_s1": {
+    "text": "Define the stability factor. What does smaller stability factor indicate?",
+    "body": "**Stability Factor ($S$):** Rate of change of collector current with respect to reverse saturation current $I_{CO}$ (keeping $\\beta$ and $V_{BE}$ constant): $S = \\dfrac{\\partial I_C}{\\partial I_{CO}}$.\n- A **smaller stability factor** (ideally $S \\to 1$) indicates **better thermal stability**—the Q-point drifts less when temperature rises.",
+    "citation": {
+      "label": "Wikipedia — Bipolar junction transistor",
+      "url": "https://en.wikipedia.org/wiki/Bipolar_junction_transistor"
+    }
+  },
+  "sem1_electronics_2020_55_q4_s2": {
+    "text": "Derive the expression for stability factor for voltage divider bias (self-bias) circuit.",
+    "body": "For **voltage-divider (self-bias)** with Thévenin base resistance $R_{TH} = R_1 \\parallel R_2$ and emitter resistor $R_E$:\nFrom base-emitter KVL: $V_{TH} = I_B R_{TH} + V_{BE} + (I_B + I_C)R_E$.\nDifferentiating with respect to $I_C$ gives $\\dfrac{\\partial I_B}{\\partial I_C} = -\\dfrac{R_E}{R_{TH} + R_E}$.\nSubstitute into the general formula $S = \\dfrac{1 + \\beta}{1 - \\beta(\\partial I_B/\\partial I_C)}$:\n$$\\mathbf{S = \\frac{1 + \\beta}{1 + \\beta\\dfrac{R_E}{R_{TH} + R_E}} = (1 + \\beta)\\frac{1 + R_{TH}/R_E}{1 + \\beta + R_{TH}/R_E}}$$",
+    "citation": {
+      "label": "Wikipedia — Bipolar junction transistor",
+      "url": "https://en.wikipedia.org/wiki/Bipolar_junction_transistor"
+    }
+  },
+  "sem1_electronics_2020_55_q5_s1": {
+    "text": "Explain the construction and characteristics of FET.",
+    "body": "**Field-Effect Transistor (FET):** Unipolar, voltage-controlled three-terminal device (Gate, Drain, Source) whose channel conductivity is modulated by an electric field.\n- **High input impedance** (gate draws negligible current).\n- **Types:** JFET (junction-isolated, depletion mode) and MOSFET (oxide-insulated gate, depletion and enhancement modes).\n- **Characteristics:** Drain curves ($I_D$ vs. $V_{DS}$) show Ohmic, Saturation (pinch-off), and Breakdown regions; transfer curve obeys Shockley's square law $I_D = I_{DSS}(1 - V_{GS}/V_P)^2$ (JFET).",
+    "citation": {
+      "label": "Wikipedia — MOSFET",
+      "url": "https://en.wikipedia.org/wiki/MOSFET"
+    }
+  },
+  "sem1_electronics_2020_55_q5_s2": {
+    "text": "Draw and explain h-parameter small signal model for BJT.",
+    "body": "**h-Parameter Small-Signal Model (Two-Port):** Relates small-signal input/output quantities as $v_1 = h_i i_1 + h_r v_2$ and $i_2 = h_f i_1 + h_o v_2$.\n- **$h_{ie}$:** Input impedance ($\\Omega$), **$h_{re}$:** Reverse voltage feedback ratio (unitless), **$h_{fe}$:** Forward current gain ($\\beta_{ac}$), **$h_{oe}$:** Output admittance (S).\n- Enables direct calculation of voltage gain $A_v$, current gain $A_i$, input impedance $Z_{\\text{in}}$, and output impedance $Z_{\\text{out}}$.",
+    "citation": {
+      "label": "Wikipedia — Bipolar junction transistor",
+      "url": "https://en.wikipedia.org/wiki/Bipolar_junction_transistor"
+    }
+  },
+  "sem1_electronics_2020_55_q6_s1": {
+    "text": "Explain the working of common emitter amplifier with the help of circuit diagram.",
+    "body": "**Common-Emitter (CE) Amplifier:** Voltage-divider bias ($R_1, R_2, R_C, R_E$) sets the Q-point in the active region. Input signal couples through $C_1$ to the base, varying $i_b$, which produces an amplified collector current $i_c = \\beta i_b$ and output voltage $v_{\\text{out}} = -i_c R_C$ (**180° phase inversion**). Provides high voltage, current, and power gain.",
+    "citation": {
+      "label": "Wikipedia — Common emitter",
+      "url": "https://en.wikipedia.org/wiki/Common_emitter"
+    }
+  },
+  "sem1_electronics_2020_55_q6_s2": {
+    "text": "What are the roles of coupling and bypass capacitors? Explain in detail.",
+    "body": "- **Coupling Capacitors ($C_1, C_2$):** Block DC bias voltages from leaking to the source or load while passing AC signals cleanly (open at DC, short at mid-band AC).\n- **Emitter Bypass Capacitor ($C_E$):** Placed in parallel with emitter resistor $R_E$. At signal frequencies it shorts $R_E$ to ground, eliminating AC degenerative feedback and maximizing **voltage gain**, while preserving DC stability through $R_E$.",
+    "citation": {
+      "label": "Wikipedia — Common emitter",
+      "url": "https://en.wikipedia.org/wiki/Common_emitter"
+    }
+  },
+  "sem1_electronics_2020_55_q7_s1": {
+    "text": "Describe the RC phase-shift oscillator with circuit diagram.",
+    "body": "**RC Phase-Shift Oscillator:** Uses an inverting amplifier (providing $180^\\circ$ phase shift) and a 3-stage RC ladder network (each stage adds $60^\\circ$, totaling $180^\\circ$) so total loop shift is $360^\\circ$ (Barkhausen criterion).\n- **Frequency of oscillation:** $\\mathbf{f_0 = \\dfrac{1}{2\\pi R C \\sqrt{6}}}$.\n- **Minimum amplifier gain required:** $|A_v| \\ge \\mathbf{29}$ (to overcome the $1/29$ attenuation of the RC network).",
+    "citation": {
+      "label": "Wikipedia — Electronic oscillator",
+      "url": "https://en.wikipedia.org/wiki/Electronic_oscillator"
+    }
+  },
+  "sem1_electronics_2020_55_q7_s2": {
+    "text": "Explain the working of high-frequency LC oscillator with the help of circuit diagram.",
+    "body": "**High-Frequency LC Oscillators (Hartley & Colpitts):** Use an LC resonant tank circuit in the feedback path to sustain sinusoidal oscillations at $f_0 = \\dfrac{1}{2\\pi\\sqrt{L_{\\text{eq}} C_{\\text{eq}}}}$.\n- **Hartley Oscillator:** Tapped/split **inductor** ($L_1 + L_2 + 2M$) with single capacitor $C$.\n- **Colpitts Oscillator:** Split **capacitor** ($C_{\\text{eq}} = \\frac{C_1 C_2}{C_1 + C_2}$) with single inductor $L$. Widely used for RF/VHF signal generation.",
+    "citation": {
+      "label": "Wikipedia — Electronic oscillator",
+      "url": "https://en.wikipedia.org/wiki/Electronic_oscillator"
+    }
+  },
+  "sem1_electronics_2020_55_q8_s1": {
+    "text": "Explain the working of voltage series feedback amplifier with the help of block diagram.",
+    "body": "**Voltage-Series Negative Feedback (Series-Shunt):** Samples output **voltage** in parallel and mixes feedback voltage in **series** with input voltage ($v_i = v_s - \\beta v_o$).\n- Closed-loop gain: $A_{vf} = \\dfrac{A_v}{1 + \\beta A_v}$.\n- **Input impedance increases:** $R_{if} = R_i(1 + \\beta A_v)$.\n- **Output impedance decreases:** $R_{of} = \\dfrac{R_o}{1 + \\beta A_v}$.\n- Behaves as an ideal **voltage amplifier** (high $Z_{\\text{in}}$, low $Z_{\\text{out}}$).",
+    "citation": {
+      "label": "Wikipedia — Negative feedback amplifier",
+      "url": "https://en.wikipedia.org/wiki/Negative_feedback_amplifier"
+    }
+  },
+  "sem1_electronics_2020_55_q8_s2": {
+    "text": "Design an integrator using op-amp and explain its working.",
+    "body": "**Op-Amp Integrator:** Inverting op-amp with input resistor $R$ and feedback capacitor $C$. By virtual ground ($v_- = 0$), $\\frac{v_{\\text{in}}}{R} = -C\\frac{dv_{\\text{out}}}{dt}$, yielding:\n$$v_{\\text{out}}(t) = -\\frac{1}{RC}\\int_0^t v_{\\text{in}}(\\tau)\\,d\\tau + v_{\\text{out}}(0)$$",
+    "citation": {
+      "label": "Wikipedia — Operational amplifier",
+      "url": "https://en.wikipedia.org/wiki/Operational_amplifier"
+    }
+  },
+  "sem1_electronics_2020_55_q9_s1": {
+    "text": "Write the circuit diagram of differential amplifier configurations and explain its working.",
+    "body": "**Differential Amplifier:** Two matched transistors with emitters tied to a common tail resistor/current source ($R_E$).\n- **Differential mode ($v_d = v_1 - v_2$):** Amplifies the difference strongly ($A_d$).\n- **Common mode ($v_c = \\frac{v_1 + v_2}{2}$):** Rejects identical noise/interference signals ($A_c \\approx 0$).\n- **Four configurations:** Dual-input balanced-output, dual-input unbalanced-output, single-input balanced-output, single-input unbalanced-output. Forms the input stage of every op-amp.",
+    "citation": {
+      "label": "Wikipedia — Differential amplifier",
+      "url": "https://en.wikipedia.org/wiki/Differential_amplifier"
+    }
+  },
+  "sem1_electronics_2020_55_q9_s2": {
+    "text": "Explain about CMRR, slew rate and concept of virtual ground.",
+    "body": "- **CMRR (Common-Mode Rejection Ratio):** $\\text{CMRR} = \\left|\\dfrac{A_d}{A_c}\\right|$ (or $20\\log_{10}|A_d/A_c|$ dB); measures ability to reject common-mode noise (ideal: $\\infty$).\n- **Slew Rate (SR):** Maximum rate of change of output voltage: $\\text{SR} = \\left.\\dfrac{dV_o}{dt}\\right|_{\\max}$ (units: V/µs; ideal: $\\infty$).\n- **Virtual Ground:** With negative feedback and grounded non-inverting input ($v_+ = 0$), huge open-loop gain forces $v_- \\approx v_+ = 0\\text{ V}$ without physically shorting `-` to ground.",
+    "citation": {
+      "label": "Wikipedia — Operational amplifier",
+      "url": "https://en.wikipedia.org/wiki/Operational_amplifier"
+    }
+  },
+  "sem1_electronics_2020_56_q2_s1": {
+    "text": "Draw potential energy diagrams for a forward as well as a reverse-biased p-n junction and explain the flow of currents in both the cases.",
+    "body": "**p–n Junction Energy Band Diagrams:**\n- **Forward Bias ($V_F > 0$):** Applied voltage opposes the built-in potential ($V_0 - V_F$), narrowing the depletion layer and **lowering** the energy barrier. Majority carriers easily diffuse across the junction, producing large exponential current $I = I_s(e^{V/(\\eta V_T)} - 1)$.\n- **Reverse Bias ($V_R > 0$):** Applied voltage adds to the barrier ($V_0 + V_R$), widening the depletion layer and **raising** the energy barrier. Majority carrier flow stops; only tiny constant minority-carrier drift (saturation) current $I_s$ flows until breakdown.",
+    "citation": {
+      "label": "Wikipedia — p–n junction",
+      "url": "https://en.wikipedia.org/wiki/P%E2%80%93n_junction"
+    }
+  },
+  "sem1_electronics_2020_56_q2_s2": {
+    "text": "The p-silicon has resistivity of \\(100 \\Omega\\) cm. The other parameters for silicon are: Intrinsic carrier density, \\(n_{i}=10^{10}~cm^{-3}\\), Hole mobility, \\(\\mu_p=500~cm^{2}/v.s\\) and Electron mobility, \\(\\mu_n=1200~cm^{2}/v.s\\). Calculate the number of electrons for every 5000 million holes in the semiconductor.",
+    "body": "**Given:** p-Si, $\\rho = 100\\,\\Omega\\cdot\\text{cm}$, $n_i = 10^{10}\\text{ cm}^{-3}$, $\\mu_p = 500\\text{ cm}^2/(\\text{V}\\cdot\\text{s})$, $q = 1.6 \\times 10^{-19}\\text{ C}$.\n- Majority hole density: $p \\approx \\dfrac{1}{q \\mu_p \\rho} = \\dfrac{1}{1.6\\times 10^{-19} \\times 500 \\times 100} = 1.25 \\times 10^{14}\\text{ cm}^{-3}$.\n- Minority electron density (mass-action law): $n = \\dfrac{n_i^2}{p} = \\dfrac{(10^{10})^2}{1.25 \\times 10^{14}} = 8.0 \\times 10^5\\text{ cm}^{-3}$.\n- **Electrons per $5 \\times 10^9$ holes:** $\\dfrac{n}{p} \\times 5 \\times 10^9 = \\dfrac{8\\times 10^5}{1.25\\times 10^{14}} \\times 5\\times 10^9 = \\mathbf{32\\text{ electrons}}$.",
+    "citation": {
+      "label": "Wikipedia — p–n junction",
+      "url": "https://en.wikipedia.org/wiki/P%E2%80%93n_junction"
+    }
+  },
+  "sem1_electronics_2020_56_q3_s1": {
+    "text": "Determine \\(v_{0}\\) and the required PIV rating of each diode for the configuration of a full-wave bridge rectifier with 100V sinusoidal input and 2.2 k\\(\\Omega\\) load. In addition, determine the maximum current through each diode.",
+    "body": "**Given (ideal bridge rectifier, $R_L = 2.2\\text{ k}\\Omega$, $V_m = 100\\text{ V}$ peak):**\n- Average DC output voltage: $V_{dc} = \\dfrac{2V_m}{\\pi} = \\dfrac{200}{\\pi} = \\mathbf{63.66\\text{ V}}$.\n- Maximum diode current: $I_m = \\dfrac{V_m}{R_L} = \\dfrac{100}{2200} = \\mathbf{45.45\\text{ mA}}$.\n- **PIV per diode:** $\\mathbf{100\\text{ V}}$ ($= V_m$).\n*(Note: if `100 V` is taken as RMS, then $V_m = 141.42\\text{ V}$, $V_{dc} = 90.03\\text{ V}$, $I_m = 64.28\\text{ mA}$, and $\\text{PIV} = 141.42\\text{ V}$.)*",
+    "citation": {
+      "label": "Wikipedia — Rectifier",
+      "url": "https://en.wikipedia.org/wiki/Rectifier"
+    }
+  },
+  "sem1_electronics_2020_56_q3_s2": {
+    "text": "The circuit uses a 9V Zener diode. If the load resistance \\(R_{L}\\) is equal to 1.5 k\\(\\Omega\\) and the d.c. source equals 24 V, find the maximum value of resistor \\(R\\) required to maintain constant voltage of 9 V across the load.",
+    "body": "**Given:** $V_Z = 9\\text{ V}$, $R_L = 1.5\\text{ k}\\Omega$, $V_s = 24\\text{ V}$.\n- Load current: $I_L = \\dfrac{V_Z}{R_L} = \\dfrac{9}{1.5\\text{ k}\\Omega} = 6\\text{ mA}$.\n- At the onset of Zener regulation ($I_Z \\to 0$): $I_s = I_L = 6\\text{ mA}$.\n- **Maximum series resistor:** $R_{\\max} = \\dfrac{V_s - V_Z}{I_L} = \\dfrac{24 - 9}{6\\text{ mA}} = \\mathbf{2.5\\text{ k}\\Omega}$.",
+    "citation": {
+      "label": "Wikipedia — Zener diode",
+      "url": "https://en.wikipedia.org/wiki/Zener_diode"
+    }
+  },
+  "sem1_electronics_2020_56_q4_s1": {
+    "text": "Draw the cross-sectional view of an n-p-n transistor and explain its operation in active region of operation. What are the different current components of the transistor? How can one use a transistor as amplifier?",
+    "body": "**n–p–n BJT Active Region:** Emitter–base (EB) junction is **forward-biased** and collector–base (CB) junction is **reverse-biased**. Heavily doped emitter injects electrons into the thin, lightly doped base; ~98–99% diffuse across without recombining and are swept into the collector by the CB field.\n- **Current components:** $I_E = I_{nE} + I_{pE}$, $I_C = \\alpha I_E + I_{CBO}$, $I_B = I_E - I_C$.\n- **As an amplifier:** Small changes in input base current $\\Delta I_B$ control much larger collector current swings $\\Delta I_C = \\beta\\Delta I_B$ across a load resistor $R_C$, generating large voltage gain.",
+    "citation": {
+      "label": "Wikipedia — Bipolar junction transistor",
+      "url": "https://en.wikipedia.org/wiki/Bipolar_junction_transistor"
+    }
+  },
+  "sem1_electronics_2020_56_q4_s2": {
+    "text": "Define \\(\\alpha_{dc}\\) and \\(\\beta_{dc}\\). Derive the relationship between \\(\\alpha_{dc}\\) and \\(\\beta_{dc}\\). If the base current in a transistor is 30 \\(\\mu\\)A, when the emitter current is 7.2 mA, what are the values of \\(\\alpha_{dc}\\) and \\(\\beta_{dc}\\)? Also, calculate the collector current.",
+    "body": "- $\\alpha_{dc} = \\dfrac{I_C}{I_E}$, $\\; \\beta_{dc} = \\dfrac{I_C}{I_B}$. From $I_E = I_B + I_C$: $\\mathbf{\\beta_{dc} = \\dfrac{\\alpha_{dc}}{1 - \\alpha_{dc}}}$ and $\\mathbf{\\alpha_{dc} = \\dfrac{\\beta_{dc}}{1 + \\beta_{dc}}}$.\n- **Given:** $I_B = 30\\,\\mu\\text{A} = 0.03\\text{ mA}$, $I_E = 7.2\\text{ mA}$.\n  - **$I_C$:** $7.2 - 0.03 = \\mathbf{7.17\\text{ mA}}$.\n  - **$\\alpha_{dc}$:** $\\dfrac{7.17}{7.2} = \\mathbf{0.9958}$.\n  - **$\\beta_{dc}$:** $\\dfrac{7.17}{0.03} = \\mathbf{239}$.",
+    "citation": {
+      "label": "Wikipedia — Bipolar junction transistor",
+      "url": "https://en.wikipedia.org/wiki/Bipolar_junction_transistor"
+    }
+  },
+  "sem1_electronics_2020_56_q5_s1": {
+    "text": "Draw and explain the input and output characteristics of CB configuration. Where can we use the CB configuration in a transistor circuit? Explain with proper justification.",
+    "body": "**CB Characteristics:** Input curve ($I_E$ vs. $V_{BE}$ at constant $V_{CB}$) resembles a forward-biased diode (low input impedance). Output curve ($I_C$ vs. $V_{CB}$ at constant $I_E$) shows nearly flat active-region lines where $I_C \\approx I_E$ (very high output impedance).\n- **Application:** **High-frequency / RF amplifiers** and **impedance matching** (low-to-high impedance) because CB has no Miller-effect capacitance multiplication.",
+    "citation": {
+      "label": "Wikipedia — Bipolar junction transistor",
+      "url": "https://en.wikipedia.org/wiki/Bipolar_junction_transistor"
+    }
+  },
+  "sem1_electronics_2020_56_q5_s2": {
+    "text": "For the voltage-divider configuration of a MOSFET circuit with \\(V_{DD} = 24V\\), \\(R_{D} = 2.2k\\Omega\\), \\(R_{S} = 0.75k\\Omega\\), \\(R_{G1} = 10M\\Omega\\), \\(R_{G2} = 6.8M\\Omega\\), \\(V_{GS(Th)} = 3V\\), \\(I_{D(on)} = 5mA\\), \\(V_{GS(on)} = 6V\\), determine: (i) \\(I_{DQ}\\) and \\(V_{GSQ}\\) (ii) \\(V_{D}\\) and \\(V_{S}\\)",
+    "body": "**Given (e-MOSFET voltage divider):** $V_{DD}=24\\text{ V}$, $R_D=2.2\\text{ k}\\Omega$, $R_S=0.75\\text{ k}\\Omega$, $R_{G1}=10\\text{ M}\\Omega$, $R_{G2}=6.8\\text{ M}\\Omega$, $V_T=3\\text{ V}$, $I_{D(\\text{on})}=5\\text{ mA}$ at $V_{GS(\\text{on})}=6\\text{ V}$.\n- $V_G = 24 \\times \\dfrac{6.8}{10 + 6.8} = 9.714\\text{ V}$.\n- $k = \\dfrac{I_{D(\\text{on})}}{(V_{GS(\\text{on})} - V_T)^2} = \\dfrac{5}{(6-3)^2} = 0.5556\\text{ mA/V}^2$.\n- Solving $I_D = k(V_G - I_D R_S - V_T)^2$ (physical root $V_{GS} > V_T$):\n  - **(i) $I_{DQ} \\approx \\mathbf{4.97\\text{ mA}}$, $\\; V_{GSQ} \\approx \\mathbf{5.99\\text{ V}}$.**\n  - **(ii) $V_S = I_{DQ} R_S \\approx \\mathbf{3.73\\text{ V}}$, $\\; V_D = V_{DD} - I_{DQ} R_D \\approx \\mathbf{13.08\\text{ V}}$.**",
+    "citation": {
+      "label": "Wikipedia — MOSFET",
+      "url": "https://en.wikipedia.org/wiki/MOSFET"
+    }
+  },
+  "sem1_electronics_2020_56_q6_s1": {
+    "text": "Draw the structure of JFET and discuss its working. What is pinch-off voltage? How to get its value experimentally?",
+    "body": "**JFET:** Semiconductor channel (n- or p-type) with Ohmic Source/Drain ends and reverse-biased Gate p–n junctions controlling channel width.\n- **Pinch-off Voltage ($V_P$):** The gate-to-source reverse voltage $|V_{GS}|$ at which the two depletion regions meet and completely pinch off the channel ($I_D \\to 0$).\n- **Experimental measurement:** Set $V_{DS}$ in the saturation region and increase reverse $|V_{GS}|$ until $I_D$ drops essentially to zero (or plot $\\sqrt{I_D}$ vs. $V_{GS}$ and extrapolate to the $V_{GS}$-axis).",
+    "citation": {
+      "label": "Wikipedia — MOSFET",
+      "url": "https://en.wikipedia.org/wiki/MOSFET"
+    }
+  },
+  "sem1_electronics_2020_56_q6_s2": {
+    "text": "Design a collector to base bias circuit for the specified conditions: \\(V_{CC}=15V\\), \\(V_{CE}=5V\\), \\(I_{C}=5~mA\\), \\(\\beta=150\\).",
+    "body": "**Collector-to-Base Bias Design ($V_{CC}=15\\text{ V}$, $V_{CE}=5\\text{ V}$, $I_C=5\\text{ mA}$, $\\beta=150$, $V_{BE}=0.7\\text{ V}$):**\n- $I_B = \\dfrac{I_C}{\\beta} = \\dfrac{5\\text{ mA}}{150} = 33.33\\,\\mu\\text{A}$, $\\; I_E = I_C + I_B = 5.033\\text{ mA}$.\n- **Collector resistor:** $R_C = \\dfrac{V_{CC} - V_{CE}}{I_C + I_B} = \\dfrac{15 - 5}{5.033\\text{ mA}} = \\mathbf{1.99\\text{ k}\\Omega}$ (approx. $2\\text{ k}\\Omega$).\n- **Feedback base resistor:** $R_B = \\dfrac{V_{CE} - V_{BE}}{I_B} = \\dfrac{5 - 0.7}{33.33\\,\\mu\\text{A}} = \\mathbf{129\\text{ k}\\Omega}$.",
+    "citation": {
+      "label": "Wikipedia — Bipolar junction transistor",
+      "url": "https://en.wikipedia.org/wiki/Bipolar_junction_transistor"
+    }
+  },
+  "sem1_electronics_2020_56_q7_s1": {
+    "text": "Define an ideal operational amplifier. Draw the approximate block diagram of an OPAMP giving various stages of the amplifier.",
+    "body": "**Ideal Op-Amp:** Infinite open-loop gain ($A_{OL} = \\infty$), infinite input impedance ($R_{\\text{in}} = \\infty$), zero output impedance ($R_{\\text{out}} = 0$), infinite bandwidth, infinite CMRR, and infinite slew rate.\n**Internal Block Diagram:** `[Dual-Input Differential Amp] → [Intermediate Gain Stage] → [Level Shifter] → [Push–Pull Output Stage]`.",
+    "citation": {
+      "label": "Wikipedia — Operational amplifier",
+      "url": "https://en.wikipedia.org/wiki/Operational_amplifier"
+    }
+  },
+  "sem1_electronics_2020_56_q7_s2": {
+    "text": "Find the output voltage of a non-inverting amplifier with Input 12V through 2k\\(\\Omega\\) resistor to non-inverting terminal grounded via 2k\\(\\Omega\\). Inverting path has 10k\\(\\Omega\\) feedback.",
+    "body": "**Voltage divider at non-inverting (`+`) terminal:** $v_+ = 12 \\times \\dfrac{2}{2 + 2} = 6\\text{ V}$.\n*(Note: the input resistor $R_1$ from `-` to ground is not specified in the text—if $R_1 = 2\\text{ k}\\Omega$, $V_o = 6(1 + 10/2) = 36\\text{ V}$; if there is no $R_1$ [voltage follower], $V_o = 6\\text{ V}$.)*",
+    "citation": {
+      "label": "Wikipedia — Operational amplifier",
+      "url": "https://en.wikipedia.org/wiki/Operational_amplifier"
+    }
+  },
+  "sem1_electronics_2020_56_q8_s1": {
+    "text": "Draw the gain-frequency response of an RC coupled amplifier. Discuss fall in gain at very low and at very high frequencies.",
+    "body": "**RC-Coupled Amplifier Frequency Response:** Flat constant-gain **mid-band** region flanked by roll-offs at both ends:\n- **Low-frequency fall:** Reactance of **coupling capacitors ($C_1, C_2$)** and **bypass capacitor ($C_E$)** rises ($X_C = \\frac{1}{2\\pi f C}$), dropping signal voltage and introducing AC emitter degeneration.\n- **High-frequency fall:** Internal transistor **junction capacitances ($C_{be}, C_{bc}$ Miller effect)** and stray wiring capacitance short the AC signal to ground.",
+    "citation": {
+      "label": "Wikipedia — Common emitter",
+      "url": "https://en.wikipedia.org/wiki/Common_emitter"
+    }
+  },
+  "sem1_electronics_2020_56_q8_s2": {
+    "text": "Common emitter (CE) amplifier shown has voltage gain of 150 when \\(R_{B}=0\\). Stability is brought through negative feedback by adding resistor \\(R_{B}\\). Calculate the value of resistor \\(R_{B}\\) using feedback concepts so that final voltage gain \\((A_{FB})\\) is equal to 100.",
+    "body": "Given $A = 150$, $A_{FB} = 100$. From $A_{FB} = \\dfrac{A}{1 + \\beta A}$:\n$$100 = \\frac{150}{1 + 150\\beta} \\implies \\beta = \\frac{1}{100} - \\frac{1}{150} = \\frac{1}{300} \\approx 0.00333$$\n*(Note: to convert feedback factor $\\beta$ into an ohmic resistor value $R_B$, the collector/emitter resistor $R_C$ or $R_L$ must also be known from the missing circuit diagram, e.g., $R_B \\approx \\beta R_C$ for series current feedback.)*",
+    "citation": {
+      "label": "Wikipedia — Negative feedback amplifier",
+      "url": "https://en.wikipedia.org/wiki/Negative_feedback_amplifier"
+    }
+  },
+  "sem1_electronics_2020_56_q9_s1": {
+    "text": "Explain the construction and working principle of a photo diode (PD).",
+    "body": "**Photodiode:** A **reverse-biased** p–n junction packaged with a transparent optical window. Incident photons with energy $h\\nu \\ge E_g$ create electron–hole pairs inside the depletion region, which are swept apart by the built-in/reverse field to produce a **reverse photocurrent** linearly proportional to light intensity.",
+    "citation": {
+      "label": "Wikipedia — Diode",
+      "url": "https://en.wikipedia.org/wiki/Diode"
+    }
+  },
+  "sem1_electronics_2020_56_q9_s2": {
+    "text": "Explain the construction and working principle of an SCR. Write the applications utilizing SCR.",
+    "body": "**SCR (Silicon Controlled Rectifier):** Four-layer, three-junction (`p–n–p–n`) unidirectional thyristor with Anode (A), Cathode (K), and Gate (G).\n- **Working:** Remains OFF in forward blocking until a positive **gate pulse** triggers regenerative latching between its equivalent `pnp`–`npn` transistor pair, switching it ON into low-resistance conduction. Turns OFF only when anode current falls below the **holding current $I_H$** (commutation).\n- **Applications:** AC light dimmers, DC/AC motor speed control, controlled rectifiers, battery chargers, and crowbar overvoltage protection.",
+    "citation": {
+      "label": "Wikipedia — Silicon controlled rectifier",
+      "url": "https://en.wikipedia.org/wiki/Silicon_controlled_rectifier"
+    }
   }
 }
