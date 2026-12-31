@@ -11,13 +11,13 @@ Run `npm test` (or `node scripts/audit_answers.mjs`) to reproduce:
 | Examination papers | 508 | 508 | 0 |
 | Subjects | 125 | 125 | 0 |
 | Total subquestions | 12,738 | 12,738 | 0 |
-| Total `src/data/solutions.json` entries | **3,787** | 3,668 | +119 |
-| Referenced MCQ answers | **3,018** | 2,902 | +116 |
+| Total `src/data/solutions.json` entries | **3,884** | 3,787 | +97 |
+| Referenced MCQ answers | **3,110** | 3,018 | +92 |
 | Referenced written answers | **585** | 585 | 0 |
-| Referenced but ungraded MCQs | **184** | 181 | +3 |
+| Referenced but ungraded MCQs | **189** | 184 | +5 |
 | Unverified study notes | **0** | 0 | 0 |
 | Missing question statements | 110 | 110 | 0 |
-| Missing solutions | **8,841** | 8,960 | -119 |
+| Missing solutions | **8,744** | 8,841 | -97 |
 
 Note: Solutions are academically referenced study solutions, not official BEU answer keys.
 
@@ -205,13 +205,21 @@ Downloaded and visually read 7 original PDFs from `Beuconnect/beu-pyq-pdfs` (`10
 - Verified all numericals in Node (`144 mm`, `1125 mm`, `13.33`, `9.77 mV`, `19.53 mV`, `31.36 mA`, `193.4 mS`, `52.9 mA`, `1.125 mA`, `36.87°`, `k=5`, `-0.465`).
 - All 91 Wikipedia/MDN citation URLs verified HTTP 200 before writing.
 
-### Batch 52–55 (current) — 119 Humanities, Estimation, Materials Science & ML MCQs (**Crossed 3,000+ Referenced MCQs!**)
+### Batch 52–55 (`12d54c1`) — 119 Humanities, Estimation, Materials Science & ML MCQs (**Crossed 3,000+ Referenced MCQs!**)
 - **Humanities / OB & HRM (`human`)**: Completed all **30/30** remaining MCQs (**29 graded**, **1 ungraded**: `2024_70_q1_s9` duplicate options).
 - **Estimation & Engineering Economics (`estimation`)**: Completed all **30/30** remaining MCQs (**all 30 graded**).
 - **Materials Science (`mats`)**: Completed all **30/30** remaining MCQs (**29 graded**, **1 ungraded**: `2017_13_q1_s10` fiber/matrix failure order depends on relative strains).
 - **Machine Learning (`ml`)**: Completed all **29/29** remaining MCQs (**28 graded**, **1 ungraded**: `2022_105602_q1_s10` missing dataset).
 - Verified numericals in Node (`6.51 m³` sand, `6.34` ≈ `6 bags` cement).
 - All 88 Wikipedia citation URLs verified HTTP 200 before writing.
+
+### Batch 56–59 (current) — 97 EMFT, Surveying, Analog Comm & Applied Thermo MCQs (**Crossed 3,880+ Total Solutions!**)
+- **Electromagnetic Field Theory (`emft`)**: Completed all **29/29** remaining MCQs (**28 graded**, **1 ungraded**: `2020_29_q1_s5` two identical flux-density options).
+- **Surveying (`survey`)**: Completed all **28/28** remaining MCQs (**27 graded**, **1 ungraded**: `2023_74_q1_s1` Bowditch `√L` vs `L`).
+- **Analog Communication (`anacom`)**: Completed all **20/20** remaining MCQs (**18 graded**, **2 ungraded**: `2023_2_q1_s1` NBFM `β << 1`, `s2` AM max efficiency `33.33%` missing).
+- **Applied Thermodynamics (`ath`)**: Completed all **20/20** remaining MCQs (**19 graded**, **1 ungraded**: `2022_5_q1_s9` regenerator both (a) & (b) true).
+- Verified numericals in Node (`2`, `3.645 W`, `205°`, `335°`, `4.33×10⁻⁴`, `17.24`, `COP=5`).
+- All 62 Wikipedia citation URLs verified HTTP 200 before writing.
 
 ## Unresolved Diagram & Stem Issues
 - **Missing `100212` (BEE 2026) diagrams**: `Q2(a)` partial (supply voltage missing), `Q4(a)` missing, `Q5(b)` missing, `Q7(b)` missing. No alternate source found online; no values fabricated.

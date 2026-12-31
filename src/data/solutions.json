@@ -52481,5 +52481,1451 @@
       "url": "https://en.wikipedia.org/wiki/Expectation%E2%80%93maximization_algorithm"
     },
     "index": 2
+  },
+  "sem2_emft_2024_100308_q1_s1": {
+    "text": "The dot product of two vectors is zero when:",
+    "options": [
+      "They are parallel",
+      "One is a scalar",
+      "They are perpendicular",
+      "Their magnitudes are equal"
+    ],
+    "body": "The dot product \\(\\mathbf{A}\\cdot\\mathbf{B} = |\\mathbf{A}||\\mathbf{B}|\\cos\\theta\\) equals zero for nonzero vectors when \\(\\theta = 90^\\circ\\), i.e., when they are perpendicular.",
+    "citation": {
+      "label": "Wikipedia — Dot product",
+      "url": "https://en.wikipedia.org/wiki/Dot_product"
+    },
+    "index": 2
+  },
+  "sem2_emft_2024_100308_q1_s2": {
+    "text": "Coulomb's law describes the force between:",
+    "options": [
+      "Two magnetic poles",
+      "Two stationary point charges",
+      "Two current-carrying wires",
+      "A moving charge and a magnetic field"
+    ],
+    "body": "Coulomb's law describes the electrostatic force between two stationary point charges: \\(F = \\frac{1}{4\\pi\\varepsilon_0}\\frac{q_1 q_2}{r^2}\\).",
+    "citation": {
+      "label": "Wikipedia — Coulomb's law",
+      "url": "https://en.wikipedia.org/wiki/Coulomb%27s_law"
+    },
+    "index": 1
+  },
+  "sem2_emft_2024_100308_q1_s3": {
+    "text": "Current density J is related to current I by:",
+    "options": [
+      "I = J · A",
+      "J = I^(2)A",
+      "I = E · A",
+      "J = I / A^(2)"
+    ],
+    "body": "Total electric current passing through a surface is the surface integral (or for uniform density, dot product) of current density and area: \\(I = \\mathbf{J}\\cdot\\mathbf{A}\\).",
+    "citation": {
+      "label": "Wikipedia — Current density",
+      "url": "https://en.wikipedia.org/wiki/Current_density"
+    },
+    "index": 0
+  },
+  "sem2_emft_2024_100308_q1_s4": {
+    "text": "The unit of magnetic flux is:",
+    "options": [
+      "Tesla",
+      "Farad",
+      "Henry",
+      "Weber"
+    ],
+    "body": "The SI unit of magnetic flux (\\(\\Phi\\)) is the Weber (Wb). Tesla is magnetic flux density (\\(\\text{Wb/m}^2\\)).",
+    "citation": {
+      "label": "Wikipedia — Weber (unit)",
+      "url": "https://en.wikipedia.org/wiki/Weber_(unit)"
+    },
+    "index": 3
+  },
+  "sem2_emft_2024_100308_q1_s5": {
+    "text": "The force on a moving charge in a magnetic field is given by:",
+    "options": [
+      "F = qE",
+      "F = qB",
+      "F = qv × B",
+      "F = v × E"
+    ],
+    "body": "The magnetic part of the Lorentz force on a charge \\(q\\) moving with velocity \\(\\mathbf{v}\\) in a magnetic field \\(\\mathbf{B}\\) is \\(\\mathbf{F} = q(\\mathbf{v} \\times \\mathbf{B})\\).",
+    "citation": {
+      "label": "Wikipedia — Lorentz force",
+      "url": "https://en.wikipedia.org/wiki/Lorentz_force"
+    },
+    "index": 2
+  },
+  "sem2_emft_2024_100308_q1_s6": {
+    "text": "Faraday's law of electromagnetic induction states that:",
+    "options": [
+      "Magnetic field induces electric current",
+      "Changing electric field induces magnetic field",
+      "Changing magnetic flux induces electromotive force",
+      "Magnetic field is proportional to current"
+    ],
+    "body": "Faraday's law of electromagnetic induction states that a time-varying magnetic flux linkage induces an electromotive force (EMF): \\(\\mathcal{E} = -\\frac{d\\Phi}{dt}\\).",
+    "citation": {
+      "label": "Wikipedia — Faraday's law of induction",
+      "url": "https://en.wikipedia.org/wiki/Faraday%27s_law_of_induction"
+    },
+    "index": 2
+  },
+  "sem2_emft_2024_100308_q1_s7": {
+    "text": "The wave equation in free space is derived from:",
+    "options": [
+      "Ohm's law",
+      "Faraday's law only",
+      "Biot–Savart Law",
+      "Maxwell's equations"
+    ],
+    "body": "The electromagnetic wave equation in free space is derived by combining Maxwell's curl equations (Faraday's law and Ampère–Maxwell law) with the zero-charge/zero-current divergence equations.",
+    "citation": {
+      "label": "Wikipedia — Maxwell's equations",
+      "url": "https://en.wikipedia.org/wiki/Maxwell%27s_equations"
+    },
+    "index": 3
+  },
+  "sem2_emft_2024_100308_q1_s8": {
+    "text": "The cross product of two vectors is a:",
+    "options": [
+      "Vector",
+      "Scalar",
+      "Tensor",
+      "Matrix"
+    ],
+    "body": "The cross product (vector product) of two vectors in three-dimensional space is a vector perpendicular to both original vectors.",
+    "citation": {
+      "label": "Wikipedia — Cross product",
+      "url": "https://en.wikipedia.org/wiki/Cross_product"
+    },
+    "index": 0
+  },
+  "sem2_emft_2024_100308_q1_s9": {
+    "text": "The relative permittivity ε_(r) of a material affects:",
+    "options": [
+      "Current in a conductor",
+      "Capacitance of a capacitor",
+      "Magnetic field strength",
+      "Resistance of a wire"
+    ],
+    "body": "For a parallel-plate capacitor, \\(C = \\frac{\\varepsilon_0 \\varepsilon_r A}{d}\\), so increasing the relative permittivity (dielectric constant) \\(\\varepsilon_r\\) increases capacitance directly.",
+    "citation": {
+      "label": "Wikipedia — Permittivity",
+      "url": "https://en.wikipedia.org/wiki/Permittivity"
+    },
+    "index": 1
+  },
+  "sem2_emft_2024_100308_q1_s10": {
+    "text": "The displacement current was introduced by Maxwell to:",
+    "options": [
+      "Account for magnetic field in conductors",
+      "Explain magnetic flux in insulators",
+      "Ensure continuity of current in a capacitor",
+      "Explain dielectric heating"
+    ],
+    "body": "Maxwell introduced the displacement current density \\(\\mathbf{J}_d = \\frac{\\partial \\mathbf{D}}{\\partial t}\\) to satisfy the continuity equation across a charging capacitor gap.",
+    "citation": {
+      "label": "Wikipedia — Displacement current",
+      "url": "https://en.wikipedia.org/wiki/Displacement_current"
+    },
+    "index": 2
+  },
+  "sem2_emft_2026_103404_q1_s1": {
+    "text": "The component of 6a_(x) + 2a_(y) − 3a_(z) along 3a_(x) − 4a_(y) is",
+    "options": [
+      "−12a_(x) − 9a_(y) − 3a_(z)",
+      "30a_(x) − 40a_(y)",
+      "2",
+      "10"
+    ],
+    "body": "The scalar component of \\(\\mathbf{A} = 6\\mathbf{a}_x + 2\\mathbf{a}_y - 3\\mathbf{a}_z\\) along \\(\\mathbf{B} = 3\\mathbf{a}_x - 4\\mathbf{a}_y\\) is \\(\\frac{\\mathbf{A}\\cdot\\mathbf{B}}{|\\mathbf{B}|} = \\frac{18 - 8}{\\sqrt{9 + 16}} = \\frac{10}{5} = 2\\).",
+    "citation": {
+      "label": "Wikipedia — Dot product",
+      "url": "https://en.wikipedia.org/wiki/Dot_product"
+    },
+    "index": 2
+  },
+  "sem2_emft_2026_103404_q1_s2": {
+    "text": "Where surfaces ρ=2 and z=1 intersect is",
+    "options": [
+      "An infinite plane",
+      "A circle",
+      "Semi-infinite plane",
+      "A cylinder"
+    ],
+    "body": "In cylindrical coordinates, \\(\\rho = 2\\) is an infinite cylinder of radius 2 centered on the z-axis and \\(z = 1\\) is a horizontal plane. Their intersection is a circle of radius 2 in the plane \\(z = 1\\).",
+    "citation": {
+      "label": "Wikipedia — Cylindrical coordinate system",
+      "url": "https://en.wikipedia.org/wiki/Cylindrical_coordinate_system"
+    },
+    "index": 1
+  },
+  "sem2_emft_2026_103404_q1_s3": {
+    "text": "Which of the following is zero?",
+    "options": [
+      "grad div",
+      "div grad",
+      "curl grad",
+      "curl curl"
+    ],
+    "body": "For any twice continuously differentiable scalar field \\(f\\), the vector calculus identity states that the curl of a gradient is identically zero: \\(\\nabla \\times (\\nabla f) = \\mathbf{0}\\).",
+    "citation": {
+      "label": "Wikipedia — Vector calculus identities",
+      "url": "https://en.wikipedia.org/wiki/Vector_calculus_identities"
+    },
+    "index": 2
+  },
+  "sem2_emft_2026_103404_q1_s4": {
+    "text": "The divergence of a vector field is a",
+    "options": [
+      "Scalar",
+      "Unit vector",
+      "Vector",
+      "None of above"
+    ],
+    "body": "The divergence operator (\\(\\nabla \\cdot \\mathbf{A}\\)) maps a vector field to a scalar field representing net outward flux density per unit volume.",
+    "citation": {
+      "label": "Wikipedia — Divergence",
+      "url": "https://en.wikipedia.org/wiki/Divergence"
+    },
+    "index": 0
+  },
+  "sem2_emft_2026_103404_q1_s5": {
+    "text": "The electric field and electric potential are related by",
+    "options": [
+      "E = ∇V",
+      "E = ∇ × V",
+      "E = −∇V",
+      "E = ∇.V"
+    ],
+    "body": "In electrostatics, the electric field intensity is the negative gradient of the electric scalar potential: \\(\\mathbf{E} = -\\nabla V\\).",
+    "citation": {
+      "label": "Wikipedia — Electric potential",
+      "url": "https://en.wikipedia.org/wiki/Electric_potential"
+    },
+    "index": 2
+  },
+  "sem2_emft_2026_103404_q1_s6": {
+    "text": "The magnetic field intensity inside an ideal long solenoid is approximately",
+    "options": [
+      "NI/l",
+      "l/(NI)",
+      "NI/A",
+      "NIl"
+    ],
+    "body": "By Ampère's law, the uniform magnetic field intensity inside an ideal long solenoid of \\(N\\) turns and length \\(l\\) carrying current \\(I\\) is \\(H = \\frac{NI}{l}\\).",
+    "citation": {
+      "label": "Wikipedia — Solenoid",
+      "url": "https://en.wikipedia.org/wiki/Solenoid"
+    },
+    "index": 0
+  },
+  "sem2_emft_2026_103404_q1_s7": {
+    "text": "The force per unit length between two long parallel conductors carrying currents in the same direction is",
+    "options": [
+      "Repulsive",
+      "Always perpendicular to the conductor",
+      "Zero",
+      "Attractive"
+    ],
+    "body": "Two long parallel conductors carrying electric currents in the same direction experience an attractive magnetic force toward each other.",
+    "citation": {
+      "label": "Wikipedia — Ampère's force law",
+      "url": "https://en.wikipedia.org/wiki/Amp%C3%A8re%27s_force_law"
+    },
+    "index": 3
+  },
+  "sem2_emft_2026_103404_q1_s8": {
+    "text": "At the boundary between two dielectric media, the tangential component of the electric field is",
+    "options": [
+      "Always zero",
+      "Discontinuous in every case",
+      "Continuous",
+      "Always infinite"
+    ],
+    "body": "From Faraday's law at the interface between two dielectric media, the tangential component of the electric field intensity is always continuous: \\(E_{1t} = E_{2t}\\).",
+    "citation": {
+      "label": "Wikipedia — Interface conditions for electromagnetic fields",
+      "url": "https://en.wikipedia.org/wiki/Interface_conditions_for_electromagnetic_fields"
+    },
+    "index": 2
+  },
+  "sem2_emft_2026_103404_q1_s9": {
+    "text": "The intrinsic impedance of free space is approximately",
+    "options": [
+      "120π Ω",
+      "75 Ω",
+      "50 Ω",
+      "377π Ω"
+    ],
+    "body": "The intrinsic (wave) impedance of free space is \\(\\eta_0 = \\sqrt{\\mu_0 / \\varepsilon_0} \\approx 120\\pi\\,\\Omega \\approx 377\\,\\Omega\\).",
+    "citation": {
+      "label": "Wikipedia — Impedance of free space",
+      "url": "https://en.wikipedia.org/wiki/Impedance_of_free_space"
+    },
+    "index": 0
+  },
+  "sem2_emft_2026_103404_q1_s10": {
+    "text": "When a transmission line is terminated with its characteristic impedance, the reflection coefficient is:",
+    "options": [
+      "+1",
+      "j",
+      "−1",
+      "0"
+    ],
+    "body": "The voltage reflection coefficient is \\(\\Gamma = \\frac{Z_L - Z_0}{Z_L + Z_0}\\). When matched (\\(Z_L = Z_0\\)), \\(\\Gamma = 0\\) (no reflection).",
+    "citation": {
+      "label": "Wikipedia — Reflection coefficient",
+      "url": "https://en.wikipedia.org/wiki/Reflection_coefficient"
+    },
+    "index": 3
+  },
+  "sem3_emft_2020_29_q1_s1": {
+    "text": "In free space, the Poisson equation becomes",
+    "options": [
+      "Maxwell equation",
+      "Ampere equation",
+      "Laplace equation",
+      "steady-state equation"
+    ],
+    "body": "In a charge-free region (\\(\\rho_v = 0\\)), Poisson's equation \\(\\nabla^2 V = -\\rho_v/\\varepsilon\\) reduces to Laplace's equation \\(\\nabla^2 V = 0\\).",
+    "citation": {
+      "label": "Wikipedia — Poisson's equation",
+      "url": "https://en.wikipedia.org/wiki/Poisson%27s_equation"
+    },
+    "index": 2
+  },
+  "sem3_emft_2020_29_q1_s2": {
+    "text": "Poisson equation can be derived from which of the following equations?",
+    "options": [
+      "Point form of Gauss law",
+      "Integral form of Gauss law",
+      "Point form of Ampere law",
+      "Integral form of Ampere law"
+    ],
+    "body": "Substituting \\(\\mathbf{D} = \\varepsilon \\mathbf{E} = -\\varepsilon \\nabla V\\) into the point (differential) form of Gauss's law (\\(\\nabla \\cdot \\mathbf{D} = \\rho_v\\)) yields Poisson's equation.",
+    "citation": {
+      "label": "Wikipedia — Poisson's equation",
+      "url": "https://en.wikipedia.org/wiki/Poisson%27s_equation"
+    },
+    "index": 0
+  },
+  "sem3_emft_2020_29_q1_s3": {
+    "text": "Poynting vector gives the",
+    "options": [
+      "rate of energy flow",
+      "direction of polarization",
+      "intensity of electric field",
+      "intensity of magnetic field"
+    ],
+    "body": "The Poynting vector \\(\\mathbf{S} = \\mathbf{E} \\times \\mathbf{H}\\) gives both the direction and the rate of electromagnetic energy flow per unit area (power density in \\(\\text{W/m}^2\\)).",
+    "citation": {
+      "label": "Wikipedia — Poynting vector",
+      "url": "https://en.wikipedia.org/wiki/Poynting_vector"
+    },
+    "index": 0
+  },
+  "sem3_emft_2020_29_q1_s4": {
+    "text": "Using volume integral, which quantity can be calculated?",
+    "options": [
+      "Area of cube",
+      "Area of cuboid",
+      "Volume of cube",
+      "Distance of vector"
+    ],
+    "body": "Integrating the unit integrand over a 3D region (\\(\\iiint_V dV\\)) yields the volume of that region (such as the volume of a cube).",
+    "citation": {
+      "label": "Wikipedia — Divergence",
+      "url": "https://en.wikipedia.org/wiki/Divergence"
+    },
+    "index": 2
+  },
+  "sem3_emft_2020_29_q1_s5": {
+    "text": "Electric flux density in electric field is referred to as",
+    "options": [
+      "number of flux lines",
+      "ratio of flux lines crossing a surface and the surface area",
+      "direction of flux at a point",
+      "flux lines per unit area"
+    ],
+    "body": "Ungraded: Options (b) \"ratio of flux lines crossing a surface and the surface area\" and (d) \"flux lines per unit area\" both express the same definition of electric flux density \\(D = d\\Psi/dS\\).",
+    "citation": {
+      "label": "Wikipedia — Gauss's law",
+      "url": "https://en.wikipedia.org/wiki/Gauss%27s_law"
+    }
+  },
+  "sem3_emft_2020_29_q1_s6": {
+    "text": "Which of the following correctly states Gauss law?",
+    "options": [
+      "Electric flux is equal to charge",
+      "Electric flux per unit volume is equal to charge",
+      "Electric field is equal to charge density",
+      "Electric flux per unit volume is equal to volume charge density"
+    ],
+    "body": "The differential (point) form of Gauss's law (\\(\\nabla \\cdot \\mathbf{D} = \\rho_v\\)) states that the net outward electric flux per unit volume equals the volume charge density.",
+    "citation": {
+      "label": "Wikipedia — Gauss's law",
+      "url": "https://en.wikipedia.org/wiki/Gauss%27s_law"
+    },
+    "index": 3
+  },
+  "sem3_emft_2020_29_q1_s7": {
+    "text": "Find the power reflected in a transmission line, when the reflection coefficient and input power are 0.45 and 18 W respectively.",
+    "options": [
+      "3.645",
+      "6.453",
+      "4.563",
+      "5.463"
+    ],
+    "body": "The reflected power is \\(P_{\\text{ref}} = |\\Gamma|^2 P_{\\text{in}} = (0.45)^2 \\times 18 = 0.2025 \\times 18 = 3.645\\text{ W}\\).",
+    "citation": {
+      "label": "Wikipedia — Reflection coefficient",
+      "url": "https://en.wikipedia.org/wiki/Reflection_coefficient"
+    },
+    "index": 0
+  },
+  "sem3_emft_2020_29_q1_s8": {
+    "text": "In a waveguide, which of the following conditions is true always?",
+    "options": [
+      "Phase velocity = c",
+      "Group velocity = c",
+      "Phase velocity &gt; c",
+      "Phase velocity &lt; c"
+    ],
+    "body": "Inside a hollow metallic waveguide above cutoff, the phase velocity always exceeds the speed of light in vacuum (\\(v_p > c\\)), while the group velocity satisfies \\(v_g < c\\) with \\(v_p v_g = c^2\\).",
+    "citation": {
+      "label": "Wikipedia — Waveguide (electromagnetism)",
+      "url": "https://en.wikipedia.org/wiki/Waveguide_(electromagnetism)"
+    },
+    "index": 2
+  },
+  "sem3_emft_2020_29_q1_s9": {
+    "text": "The phase and group velocities do not depend on which of the following?",
+    "options": [
+      "Frequency",
+      "Wavelength",
+      "Phase constant",
+      "Attenuation constant"
+    ],
+    "body": "Phase velocity (\\(v_p = \\omega/\\beta\\)) and group velocity (\\(v_g = d\\omega/d\\beta\\)) depend on frequency, wavelength, and phase constant \\(\\beta\\), not on the attenuation constant \\(\\alpha\\).",
+    "citation": {
+      "label": "Wikipedia — Group velocity",
+      "url": "https://en.wikipedia.org/wiki/Group_velocity"
+    },
+    "index": 3
+  },
+  "sem4_survey_2019_76_q1_s1": {
+    "text": "On a turning point in levelling operation",
+    "options": [
+      "only a backsight is taken",
+      "only a foresight is taken",
+      "Both (i) and (ii)",
+      "an intersight is taken"
+    ],
+    "body": "A turning point (change point) connects two successive instrument setups: a foresight (FS) is taken to it from the first setup, and a backsight (BS) is taken on it from the new setup.",
+    "citation": {
+      "label": "Wikipedia — Levelling",
+      "url": "https://en.wikipedia.org/wiki/Levelling"
+    },
+    "index": 2
+  },
+  "sem4_survey_2019_76_q1_s2": {
+    "text": "Method of repetition for angle measurement can be used in measurement of",
+    "options": [
+      "vertical angle",
+      "horizontal angle",
+      "Both (i) and (ii)",
+      "None of the above"
+    ],
+    "body": "The method of repetition is used with a transit theodolite to measure horizontal angles with high precision by accumulating multiple readings.",
+    "citation": {
+      "label": "Wikipedia — Theodolite",
+      "url": "https://en.wikipedia.org/wiki/Theodolite"
+    },
+    "index": 1
+  },
+  "sem4_survey_2019_76_q1_s3": {
+    "text": "Cross-staff is used to set",
+    "options": [
+      "acute angle",
+      "obtuse angle",
+      "staff reading",
+      "right angle"
+    ],
+    "body": "A cross-staff is a simple surveying instrument used in chain surveying to set out perpendicular offsets (right angles, \\(90^\\circ\\)) to a survey line.",
+    "citation": {
+      "label": "Wikipedia — Surveying",
+      "url": "https://en.wikipedia.org/wiki/Surveying"
+    },
+    "index": 3
+  },
+  "sem4_survey_2019_76_q1_s4": {
+    "text": "A negative declination shows that the magnetic meridian is to the",
+    "options": [
+      "West of true meridian",
+      "East of true meridian",
+      "South of true meridian",
+      "North of true meridian"
+    ],
+    "body": "By convention, magnetic declination is negative (west) when magnetic north lies to the west of true north.",
+    "citation": {
+      "label": "Wikipedia — Magnetic declination",
+      "url": "https://en.wikipedia.org/wiki/Magnetic_declination"
+    },
+    "index": 0
+  },
+  "sem4_survey_2019_76_q1_s5": {
+    "text": "The curvature error and atmospheric refractions are eliminated by",
+    "options": [
+      "simple levelling",
+      "differential levelling",
+      "stadia levelling",
+      "reciprocal levelling"
+    ],
+    "body": "Reciprocal levelling takes observations from both sides of an obstacle (such as a river), completely eliminating errors due to earth curvature, atmospheric refraction, and collimation.",
+    "citation": {
+      "label": "Wikipedia — Levelling",
+      "url": "https://en.wikipedia.org/wiki/Levelling"
+    },
+    "index": 3
+  },
+  "sem4_survey_2019_76_q1_s6": {
+    "text": "To compute area of a figure bounded by straight lines, the figure is generally converted into a network of",
+    "options": [
+      "squares",
+      "triangles",
+      "rectangles",
+      "trapezium"
+    ],
+    "body": "Any polygon bounded by straight lines is partitioned into a network of triangles (triangulation) to compute its area accurately using base-height or Heron's formula.",
+    "citation": {
+      "label": "Wikipedia — Surveying",
+      "url": "https://en.wikipedia.org/wiki/Surveying"
+    },
+    "index": 1
+  },
+  "sem4_survey_2019_76_q1_s7": {
+    "text": "Which one of the following factors does not affect the relief displacement of an object in aerial photographs?",
+    "options": [
+      "Focal length",
+      "Flying height",
+      "Height of the object",
+      "Type of aerial camera"
+    ],
+    "body": "Relief displacement on a vertical aerial photograph (\\(d = r h / H\\)) depends on radial distance \\(r\\) (related to focal length), object height \\(h\\), and flying height \\(H\\), not on the brand/type of aerial camera.",
+    "citation": {
+      "label": "Wikipedia — Photogrammetry",
+      "url": "https://en.wikipedia.org/wiki/Photogrammetry"
+    },
+    "index": 3
+  },
+  "sem4_survey_2019_76_q1_s8": {
+    "text": "The altitudinal distance of the GPS satellites from the earth is about",
+    "options": [
+      "20200 km",
+      "30000 km",
+      "36000 km",
+      "44000 km"
+    ],
+    "body": "GPS satellites orbit the Earth in Medium Earth Orbit (MEO) at an altitude of approximately 20,200 km.",
+    "citation": {
+      "label": "Wikipedia — Global Positioning System",
+      "url": "https://en.wikipedia.org/wiki/Global_Positioning_System"
+    },
+    "index": 0
+  },
+  "sem4_survey_2019_76_q1_s9": {
+    "text": "Which of the following statements is not correct concerning refraction of the GPS signal in the troposphere?",
+    "options": [
+      "L1 and L2 carrier waves are refracted equally.",
+      "When a GPS satellite is near the horizon, its signal is most affected by the atmosphere.",
+      "The density of the troposphere governs the severity of its effect on a GPS signal.",
+      "The wet component of refraction in the troposphere contributes the larger portion of the range error."
+    ],
+    "body": "In the troposphere, the dry (hydrostatic) component accounts for roughly 90% of the total range delay, not the wet component. (L1 and L2 are refracted equally because the troposphere is non-dispersive.)",
+    "citation": {
+      "label": "Wikipedia — Global Positioning System",
+      "url": "https://en.wikipedia.org/wiki/Global_Positioning_System"
+    },
+    "index": 3
+  },
+  "sem4_survey_2020_75_q1_s1": {
+    "text": "The bearing \\( S25^{\\circ}W \\) is following whole circle bearing",
+    "options": [
+      "\\( 155^{\\circ} \\)",
+      "\\( 205^{\\circ} \\)",
+      "\\( 115^{\\circ} \\)",
+      "\\( 335^{\\circ} \\)"
+    ],
+    "body": "In the third quadrant (SW), whole circle bearing equals \\(180^\\circ + \\theta = 180^\\circ + 25^\\circ = 205^\\circ\\).",
+    "citation": {
+      "label": "Wikipedia — Prismatic compass",
+      "url": "https://en.wikipedia.org/wiki/Compass"
+    },
+    "index": 1
+  },
+  "sem4_survey_2020_75_q1_s2": {
+    "text": "The horizontal angle between the true meridian and magnetic meridian is known as",
+    "options": [
+      "magnetic dip",
+      "declination",
+      "local attraction",
+      "magnetic bearing"
+    ],
+    "body": "Magnetic declination is the horizontal angle between the true (geographic) meridian and the magnetic meridian at a given location.",
+    "citation": {
+      "label": "Wikipedia — Magnetic declination",
+      "url": "https://en.wikipedia.org/wiki/Magnetic_declination"
+    },
+    "index": 1
+  },
+  "sem4_survey_2020_75_q1_s3": {
+    "text": "Which one of the following is not a method of plane tabling?",
+    "options": [
+      "Orientation",
+      "Radiation",
+      "Resection",
+      "Intersection"
+    ],
+    "body": "Radiation, intersection, resection, and traversing are methods of plane-table surveying; orientation is a preliminary setup operation used to align the table.",
+    "citation": {
+      "label": "Wikipedia — Plane table",
+      "url": "https://en.wikipedia.org/wiki/Plane_table"
+    },
+    "index": 0
+  },
+  "sem4_survey_2020_75_q1_s4": {
+    "text": "After setting up a levelling instrument, the first site to be taken as",
+    "options": [
+      "foresight",
+      "backsight",
+      "intermediate sight",
+      "Any of the above"
+    ],
+    "body": "The very first staff reading taken on a benchmark or known point after setting up a levelling instrument is always a backsight (BS).",
+    "citation": {
+      "label": "Wikipedia — Levelling",
+      "url": "https://en.wikipedia.org/wiki/Levelling"
+    },
+    "index": 1
+  },
+  "sem4_survey_2020_75_q1_s5": {
+    "text": "For a well-conditioned triangle, no angle should be less than",
+    "options": [
+      "\\( 30^{\\circ} \\)",
+      "\\( 45^{\\circ} \\)",
+      "\\( 60^{\\circ} \\)",
+      "\\( 120^{\\circ} \\)"
+    ],
+    "body": "A well-conditioned triangle in surveying has no angle smaller than \\(30^\\circ\\) and no angle larger than \\(120^\\circ\\) to minimize plotting errors.",
+    "citation": {
+      "label": "Wikipedia — Surveying",
+      "url": "https://en.wikipedia.org/wiki/Surveying"
+    },
+    "index": 0
+  },
+  "sem4_survey_2020_75_q1_s6": {
+    "text": "Local attraction in compass surveying may exist due to",
+    "options": [
+      "incorrect levelling of the magnetic needle",
+      "loss of magnetism of the needle",
+      "friction of the needle at the pivot",
+      "presence of magnetic substances near the instrument"
+    ],
+    "body": "Local attraction occurs when the magnetic compass needle is deflected from magnetic north by nearby magnetic materials (such as iron rails, steel structures, or electric cables).",
+    "citation": {
+      "label": "Wikipedia — Prismatic compass",
+      "url": "https://en.wikipedia.org/wiki/Compass"
+    },
+    "index": 3
+  },
+  "sem4_survey_2020_75_q1_s7": {
+    "text": "Which one of the following factors does not affect the scale of the aerial photographs?",
+    "options": [
+      "Focal length",
+      "Flying height",
+      "Ground elevation",
+      "None of the above"
+    ],
+    "body": "The scale of a vertical aerial photograph is \\(S = \\frac{f}{H - h}\\), which depends on focal length (\\(f\\)), flying height (\\(H\\)), and ground elevation (\\(h\\)). Thus none of the listed factors is independent.",
+    "citation": {
+      "label": "Wikipedia — Photogrammetry",
+      "url": "https://en.wikipedia.org/wiki/Photogrammetry"
+    },
+    "index": 3
+  },
+  "sem4_survey_2020_75_q1_s8": {
+    "text": "The altitudinal distance of a geostationary satellite from the earth is about",
+    "options": [
+      "26000 km",
+      "30000 km",
+      "36000 km",
+      "44000 km"
+    ],
+    "body": "A geostationary satellite orbits approximately 35,786 km (about 36,000 km) above the Earth's equator.",
+    "citation": {
+      "label": "Wikipedia — Geostationary orbit",
+      "url": "https://en.wikipedia.org/wiki/Geostationary_orbit"
+    },
+    "index": 2
+  },
+  "sem4_survey_2020_75_q1_s9": {
+    "text": "Which comparison of EDM and GPS processes is correct?",
+    "options": [
+      "EDM and GPS signals are both reflected back to their sources",
+      "EDM measurements require atmospheric correction; GPS ranges do not",
+      "EDMs and GPS satellites both transmit modulated carriers",
+      "Phase differencing is used in EDM measurement but not in GPS"
+    ],
+    "body": "Both Electronic Distance Measurement (EDM) instruments and GPS satellites transmit modulated electromagnetic carrier signals to measure distances.",
+    "citation": {
+      "label": "Wikipedia — Total station",
+      "url": "https://en.wikipedia.org/wiki/Total_station"
+    },
+    "index": 2
+  },
+  "sem4_survey_2023_74_q1_s1": {
+    "text": "The Bowditch method of adjusting a traverse is based on the assumptions that",
+    "options": [
+      "Errors in linear measurements is proportional to its length",
+      "Errors in angular measurements is inversely proportional to its length",
+      "Both of above",
+      "None of above"
+    ],
+    "body": "Ungraded: The Bowditch (compass) rule strictly assumes that linear measurement errors are proportional to \\(\\sqrt{L}\\) (not \\(L\\)) and angular errors are inversely proportional to \\(\\sqrt{L}\\) (not \\(L\\)).",
+    "citation": {
+      "label": "Wikipedia — Traverse (surveying)",
+      "url": "https://en.wikipedia.org/wiki/Traverse_(surveying)"
+    }
+  },
+  "sem4_survey_2023_74_q1_s2": {
+    "text": "The temporary adjustments of a prismatic compass are<br/> 1. Centering<br/> 2. Levelling<br/> 3. Focusing the prism<br/> The correct order is",
+    "options": [
+      "1, 3 and 2",
+      "1, 2 and 3",
+      "2, 3 and 1",
+      "2, 1 and 3"
+    ],
+    "body": "The correct sequence of temporary adjustments for a prismatic compass is: (1) centering, (2) levelling, and (3) focusing the prism.",
+    "citation": {
+      "label": "Wikipedia — Prismatic compass",
+      "url": "https://en.wikipedia.org/wiki/Compass"
+    },
+    "index": 1
+  },
+  "sem4_survey_2023_74_q1_s3": {
+    "text": "The correction for sag is",
+    "options": [
+      "Always additive",
+      "Always subtractive",
+      "Always zero",
+      "Sometimes additive and sometimes subtractive"
+    ],
+    "body": "A sagging tape measures a longer curve than the true horizontal chord distance, so the sag correction is always subtractive (negative).",
+    "citation": {
+      "label": "Wikipedia — Surveying",
+      "url": "https://en.wikipedia.org/wiki/Surveying"
+    },
+    "index": 1
+  },
+  "sem4_survey_2023_74_q1_s4": {
+    "text": "Local attraction in compass surveying may exit due to",
+    "options": [
+      "Incorrect levelling of the magnetic needle",
+      "Loss of magnetism of the needle",
+      "Friction of the needle at the pivot",
+      "Presence of magnetic substance near the instruments."
+    ],
+    "body": "Local attraction is caused by nearby magnetic substances (iron objects, power lines, steel structures) deflecting the compass needle.",
+    "citation": {
+      "label": "Wikipedia — Prismatic compass",
+      "url": "https://en.wikipedia.org/wiki/Compass"
+    },
+    "index": 3
+  },
+  "sem4_survey_2023_74_q1_s5": {
+    "text": "If the quadrantal bearing of line is \\( N25^{\\circ}W \\) then whole circle bearing of the line is",
+    "options": [
+      "\\( 355^{\\circ} \\)",
+      "\\( 205^{\\circ} \\)",
+      "\\( 335^{\\circ} \\)",
+      "\\( 295^{\\circ} \\)"
+    ],
+    "body": "In the fourth quadrant (NW), whole circle bearing equals \\(360^\\circ - \\theta = 360^\\circ - 25^\\circ = 335^\\circ\\).",
+    "citation": {
+      "label": "Wikipedia — Prismatic compass",
+      "url": "https://en.wikipedia.org/wiki/Compass"
+    },
+    "index": 2
+  },
+  "sem4_survey_2023_74_q1_s6": {
+    "text": "In a well-conditioned triangle, no angle should be less than \\( 30^{\\circ} \\) and greater than \\( 120^{\\circ} \\)",
+    "options": [
+      "True",
+      "False"
+    ],
+    "body": "True. A well-conditioned triangle has every angle between \\(30^\\circ\\) and \\(120^\\circ\\) so intersections remain sharp and well-defined.",
+    "citation": {
+      "label": "Wikipedia — Surveying",
+      "url": "https://en.wikipedia.org/wiki/Surveying"
+    },
+    "index": 0
+  },
+  "sem4_survey_2023_74_q1_s7": {
+    "text": "In closed traverse surveying the sum of deflection angle will not be equal to \\( 360^{\\circ} \\)",
+    "options": [
+      "True",
+      "False"
+    ],
+    "body": "False. In a closed traverse (without crossing lines), the algebraic sum of all deflection angles equals \\(360^\\circ\\).",
+    "citation": {
+      "label": "Wikipedia — Traverse (surveying)",
+      "url": "https://en.wikipedia.org/wiki/Traverse_(surveying)"
+    },
+    "index": 1
+  },
+  "sem4_survey_2023_74_q1_s8": {
+    "text": "In ___ of remote sensing, the Sun is primary source of energy.",
+    "options": [
+      "Active",
+      "Passive",
+      "Both A and B",
+      "Cannot say"
+    ],
+    "body": "In passive remote sensing, sensors detect naturally reflected or emitted solar energy from the Earth's surface (the Sun is the primary energy source).",
+    "citation": {
+      "label": "Wikipedia — Remote sensing",
+      "url": "https://en.wikipedia.org/wiki/Remote_sensing"
+    },
+    "index": 1
+  },
+  "sem4_survey_2023_74_q1_s9": {
+    "text": "Which of the following is/are elements of visual interpretation?",
+    "options": [
+      "Contrast stretch",
+      "Texture",
+      "Density slicing",
+      "None of the above"
+    ],
+    "body": "Elements of visual image interpretation include tone, shape, size, pattern, texture, shadow, site, and association. Contrast stretch and density slicing are digital image processing techniques.",
+    "citation": {
+      "label": "Wikipedia — Remote sensing",
+      "url": "https://en.wikipedia.org/wiki/Remote_sensing"
+    },
+    "index": 1
+  },
+  "sem4_survey_2023_74_q1_s10": {
+    "text": "The lines joining points of equal dip are called",
+    "options": [
+      "Aclinic lines",
+      "Isogonic lines",
+      "Agonic lines",
+      "Isoclinic lines"
+    ],
+    "body": "Lines joining points on the Earth's surface with equal magnetic dip (inclination) are called isoclinic lines. (Isogonic lines connect points of equal declination.)",
+    "citation": {
+      "label": "Wikipedia — Magnetic dip",
+      "url": "https://en.wikipedia.org/wiki/Magnetic_dip"
+    },
+    "index": 3
+  },
+  "sem2_anacom_2023_2_q1_s1": {
+    "text": "In NBFM, the modulation index is close to",
+    "options": [
+      "1",
+      "10",
+      "greater than 1",
+      "infinite"
+    ],
+    "body": "Ungraded: Narrowband FM (NBFM) is defined by a small modulation index \\(\\beta \\ll 1\\) (typically \\(\\beta < 0.3\\)), not close to 1 or greater than 1.",
+    "citation": {
+      "label": "Wikipedia — Frequency modulation",
+      "url": "https://en.wikipedia.org/wiki/Frequency_modulation"
+    }
+  },
+  "sem2_anacom_2023_2_q1_s2": {
+    "text": "The maximum power efficiency of an AM modulator is",
+    "options": [
+      "50%",
+      "25%",
+      "75%",
+      "100%"
+    ],
+    "body": "Ungraded: For standard full-carrier amplitude modulation (DSB-FC AM) with sinusoidal modulation at \\(\\mu = 1\\), the maximum power efficiency is \\(\\frac{\\mu^2}{2 + \\mu^2} = \\frac{1}{3} \\approx 33.33\\%\\), which is not listed among the options.",
+    "citation": {
+      "label": "Wikipedia — Amplitude modulation",
+      "url": "https://en.wikipedia.org/wiki/Amplitude_modulation"
+    }
+  },
+  "sem2_anacom_2023_2_q1_s3": {
+    "text": "Spectral density of white noise is",
+    "options": [
+      "Varies with frequency",
+      "Constant",
+      "Varies with bandwidth",
+      "Varies with amplitude"
+    ],
+    "body": "Ideal white noise has a flat (constant) power spectral density across all frequencies (\\(S_n(f) = N_0/2\\)).",
+    "citation": {
+      "label": "Wikipedia — White noise",
+      "url": "https://en.wikipedia.org/wiki/White_noise"
+    },
+    "index": 1
+  },
+  "sem2_anacom_2023_2_q1_s4": {
+    "text": "If the step size of a system is 0.0721, find its quantization power?",
+    "options": [
+      "\\( 3.25 \\times 10^{-3} \\)",
+      "\\( 4.33 \\times 10^{-3} \\)",
+      "\\( 4.33 \\times 10^{-4} \\)",
+      "\\( 3.25 \\times 10^{-2} \\)"
+    ],
+    "body": "For a uniform quantizer with step size \\(\\Delta = 0.0721\\), the quantization noise power is \\(\\sigma_q^2 = \\frac{\\Delta^2}{12} = \\frac{(0.0721)^2}{12} \\approx 4.33 \\times 10^{-4}\\).",
+    "citation": {
+      "label": "Wikipedia — Quantization (signal processing)",
+      "url": "https://en.wikipedia.org/wiki/Quantization_(signal_processing)"
+    },
+    "index": 2
+  },
+  "sem2_anacom_2023_2_q1_s5": {
+    "text": "Which of the following frequency is not transmitted in AM transmission?",
+    "options": [
+      "Upper side band frequency",
+      "Carrier frequency",
+      "Lower side band frequency",
+      "Audio frequency"
+    ],
+    "body": "An AM transmitted signal contains the carrier (\\(f_c\\)), the upper sideband (\\(f_c + f_m\\)), and the lower sideband (\\(f_c - f_m\\)). The raw baseband audio frequency (\\(f_m\\)) is not transmitted directly.",
+    "citation": {
+      "label": "Wikipedia — Amplitude modulation",
+      "url": "https://en.wikipedia.org/wiki/Amplitude_modulation"
+    },
+    "index": 3
+  },
+  "sem2_anacom_2023_2_q1_s6": {
+    "text": "What is the use of Companding?",
+    "options": [
+      "in PCM transmitters to allow amplitude limiting in the receivers",
+      "in PCM receiver to overcome impulse noise",
+      "to overcome quantizing noise in PCM",
+      "to protect small signals in PCM from quantizing distortion"
+    ],
+    "body": "Companding (compressing at the transmitter and expanding at the receiver) allocates finer quantization steps to weak/small signals, protecting them from quantization distortion and improving dynamic range in PCM.",
+    "citation": {
+      "label": "Wikipedia — Companding",
+      "url": "https://en.wikipedia.org/wiki/Companding"
+    },
+    "index": 3
+  },
+  "sem2_anacom_2023_2_q1_s7": {
+    "text": "Envelope Detector is a/an",
+    "options": [
+      "Coherent detector",
+      "Asynchronous Detector",
+      "Synchronous Detector",
+      "Product Demodulator"
+    ],
+    "body": "An envelope detector demodulates AM signals without regenerating a local carrier in phase with the transmitter, making it a non-coherent (asynchronous) detector.",
+    "citation": {
+      "label": "Wikipedia — Envelope detector",
+      "url": "https://en.wikipedia.org/wiki/Envelope_detector"
+    },
+    "index": 1
+  },
+  "sem2_anacom_2023_2_q1_s8": {
+    "text": "A 1000KHz carrier is modulated by 100Hz and 200Hz waves, then which of the following frequencies cannot be present at the output?",
+    "options": [
+      "1000.1 KHz",
+      "999.9 KHz",
+      "1000.2 KHz",
+      "999.7 KHz"
+    ],
+    "body": "Modulating a 1000 kHz carrier with 0.1 kHz and 0.2 kHz tones produces sidebands at 999.8, 999.9, 1000.1, and 1000.2 kHz. Thus 999.7 kHz cannot be present.",
+    "citation": {
+      "label": "Wikipedia — Amplitude modulation",
+      "url": "https://en.wikipedia.org/wiki/Amplitude_modulation"
+    },
+    "index": 3
+  },
+  "sem2_anacom_2023_2_q1_s9": {
+    "text": "For 100% modulation, power in each sideband is _____ of that of carrier.",
+    "options": [
+      "50%",
+      "60%",
+      "25%",
+      "33.33%"
+    ],
+    "body": "In AM, the power in each sideband is \\(P_{\\text{USB}} = P_{\\text{LSB}} = \\frac{\\mu^2}{4} P_c\\). At 100% modulation (\\(\\mu = 1\\)), each sideband contains 25% of the carrier power.",
+    "citation": {
+      "label": "Wikipedia — Amplitude modulation",
+      "url": "https://en.wikipedia.org/wiki/Amplitude_modulation"
+    },
+    "index": 2
+  },
+  "sem2_anacom_2023_2_q1_s10": {
+    "text": "The frequency of local oscillator",
+    "options": [
+      "can be either below or above the RF frequency",
+      "is below the RF frequency",
+      "is above the RF frequency",
+      "is fixed typically at 450KHz"
+    ],
+    "body": "A superheterodyne receiver produces the intermediate frequency \\(f_{\\text{IF}} = |f_{\\text{LO}} - f_{\\text{RF}}|\\), so mathematically the local oscillator can be tuned either above (high-side injection, most common) or below the RF frequency.",
+    "citation": {
+      "label": "Wikipedia — Superheterodyne receiver",
+      "url": "https://en.wikipedia.org/wiki/Superheterodyne_receiver"
+    },
+    "index": 0
+  },
+  "sem2_anacom_2024_1_q1_s1": {
+    "text": "If the carrier of a 100% modulated A.M. wave is suppressed, the power saving will be in percent-",
+    "options": [
+      "50",
+      "67",
+      "80",
+      "100"
+    ],
+    "body": "At 100% modulation (\\(\\mu = 1\\)), total AM power is \\(P_t = P_c(1 + \\mu^2/2) = 1.5 P_c\\). Suppressing the carrier saves \\(\\frac{P_c}{1.5 P_c} = \\frac{2}{3} \\approx 66.7\\% \\approx 67\\%\\) of the transmitted power.",
+    "citation": {
+      "label": "Wikipedia — Double-sideband suppressed-carrier transmission",
+      "url": "https://en.wikipedia.org/wiki/Double-sideband_suppressed-carrier_transmission"
+    },
+    "index": 1
+  },
+  "sem2_anacom_2024_1_q1_s2": {
+    "text": "Modulation is the process of-",
+    "options": [
+      "combining audio and radio frequency waves",
+      "reducing distortion in RF amplifiers",
+      "generating constant-frequency radio waves",
+      "improving thermal stability of a system"
+    ],
+    "body": "Modulation is the process of varying a property (amplitude, frequency, or phase) of a high-frequency radio-frequency carrier wave in accordance with a low-frequency message (e.g., audio) signal.",
+    "citation": {
+      "label": "Wikipedia — Modulation",
+      "url": "https://en.wikipedia.org/wiki/Modulation"
+    },
+    "index": 0
+  },
+  "sem2_anacom_2024_1_q1_s3": {
+    "text": "The FM broadcast band is from-",
+    "options": [
+      "88 to 108 MHz",
+      "88 to 108 kHz",
+      "1600 kHz to 59.75 MHz",
+      "88 to 108 GHz"
+    ],
+    "body": "The standard commercial VHF FM radio broadcast band spans 88 MHz to 108 MHz.",
+    "citation": {
+      "label": "Wikipedia — Frequency modulation",
+      "url": "https://en.wikipedia.org/wiki/Frequency_modulation"
+    },
+    "index": 0
+  },
+  "sem2_anacom_2024_1_q1_s4": {
+    "text": "The standard intermediate frequency for FM is-",
+    "options": [
+      "10.7 MHz",
+      "10.7 kHz",
+      "4.5 MHz",
+      "4.5 kHz"
+    ],
+    "body": "The standard intermediate frequency (IF) used in commercial FM broadcast receivers is 10.7 MHz.",
+    "citation": {
+      "label": "Wikipedia — Superheterodyne receiver",
+      "url": "https://en.wikipedia.org/wiki/Superheterodyne_receiver"
+    },
+    "index": 0
+  },
+  "sem2_anacom_2024_1_q1_s5": {
+    "text": "With 100% modulation. ratio of sideband power to total power transmitted in an amplitude-modulated wave is-",
+    "options": [
+      "2/3",
+      "4/3",
+      "1/2",
+      "1/3"
+    ],
+    "body": "For 100% AM (\\(\\mu = 1\\)), total sideband power is \\(0.5 P_c\\) and total transmitted power is \\(1.5 P_c\\), giving a ratio of \\(\\frac{0.5}{1.5} = \\frac{1}{3}\\).",
+    "citation": {
+      "label": "Wikipedia — Amplitude modulation",
+      "url": "https://en.wikipedia.org/wiki/Amplitude_modulation"
+    },
+    "index": 3
+  },
+  "sem2_anacom_2024_1_q1_s6": {
+    "text": "In an FM signal. as the modulation index increases. the power-",
+    "options": [
+      "increases",
+      "remains constant",
+      "decreases",
+      "None of above"
+    ],
+    "body": "In frequency modulation (FM), the envelope amplitude remains constant, so the total average transmitted power remains constant regardless of the modulation index.",
+    "citation": {
+      "label": "Wikipedia — Frequency modulation",
+      "url": "https://en.wikipedia.org/wiki/Frequency_modulation"
+    },
+    "index": 1
+  },
+  "sem2_anacom_2024_1_q1_s7": {
+    "text": "The simplex system is a",
+    "options": [
+      "bidirectional communication system",
+      "multidirectional communication",
+      "unidirectional communication",
+      "None of the above"
+    ],
+    "body": "A simplex communication system supports only unidirectional (one-way) data transmission, such as traditional radio or television broadcasting.",
+    "citation": {
+      "label": "Wikipedia — Simplex communication",
+      "url": "https://en.wikipedia.org/wiki/Simplex_communication"
+    },
+    "index": 2
+  },
+  "sem2_anacom_2024_1_q1_s8": {
+    "text": "In ________ modulation the phase of the carrier signal is modulated by the message signal.",
+    "options": [
+      "pulse",
+      "amplitude",
+      "phase",
+      "frequency"
+    ],
+    "body": "In phase modulation (PM), the instantaneous phase angle of the carrier wave is varied directly in proportion to the message signal.",
+    "citation": {
+      "label": "Wikipedia — Phase modulation",
+      "url": "https://en.wikipedia.org/wiki/Phase_modulation"
+    },
+    "index": 2
+  },
+  "sem2_anacom_2024_1_q1_s9": {
+    "text": "In baseband signal the audio frequency signal range is around",
+    "options": [
+      "10-20 kHz",
+      "5-10 kHz",
+      "0-20 kHz",
+      "0-20 MHz"
+    ],
+    "body": "Human-audible baseband audio signals generally occupy frequencies from approximately 20 Hz to 20 kHz (0–20 kHz).",
+    "citation": {
+      "label": "Wikipedia — Audio frequency",
+      "url": "https://en.wikipedia.org/wiki/Audio_frequency"
+    },
+    "index": 2
+  },
+  "sem2_anacom_2024_1_q1_s10": {
+    "text": "In super heterodyne receiver. at high frequency the",
+    "options": [
+      "signal processing should be done",
+      "signal transmission should be done",
+      "bandwidth is low",
+      "Both (i) and (ii)"
+    ],
+    "body": "High frequencies are used for efficient wireless signal transmission, whereas signal processing (amplification, filtering, detection) in a superheterodyne receiver is shifted down to a lower, fixed intermediate frequency.",
+    "citation": {
+      "label": "Wikipedia — Superheterodyne receiver",
+      "url": "https://en.wikipedia.org/wiki/Superheterodyne_receiver"
+    },
+    "index": 1
+  },
+  "sem2_ath_2022_5_q1_s1": {
+    "text": "Considering the same compression ratio and same conditions of air at the start of compression, the peak pressure generated in the cycle will be maximum for",
+    "options": [
+      "Otto cycle",
+      "Diesel cycle",
+      "dual cycle",
+      "Cannot be determined"
+    ],
+    "body": "For the same compression ratio, initial state, and heat addition, the Otto cycle adds all heat at constant volume and therefore attains the highest peak pressure (compared with dual and Diesel cycles).",
+    "citation": {
+      "label": "Wikipedia — Otto cycle",
+      "url": "https://en.wikipedia.org/wiki/Otto_cycle"
+    },
+    "index": 0
+  },
+  "sem2_ath_2022_5_q1_s2": {
+    "text": "The stoichiometric air-fuel ratio of methane \\( (CH_4) \\) is",
+    "options": [
+      "17.23",
+      "14.67",
+      "15.14",
+      "16.34"
+    ],
+    "body": "From \\(\\text{CH}_4 + 2\\text{O}_2 \\to \\text{CO}_2 + 2\\text{H}_2\\text{O}\\), the stoichiometric oxygen-to-fuel mass ratio is \\(\\frac{64}{16} = 4\\). Taking air as 23.2% oxygen by mass gives \\(\\text{A/F} = \\frac{4}{0.232} \\approx 17.24\\) (printed 17.23).",
+    "citation": {
+      "label": "Wikipedia — Air–fuel ratio",
+      "url": "https://en.wikipedia.org/wiki/Air%E2%80%93fuel_ratio"
+    },
+    "index": 0
+  },
+  "sem2_ath_2022_5_q1_s3": {
+    "text": "With an increase in compression ratio, the indicated fuel conversion efficiency of Otto cycle",
+    "options": [
+      "increases",
+      "decreases",
+      "first increases then decreases",
+      "first decreases then increases"
+    ],
+    "body": "The air-standard thermal efficiency of the Otto cycle is \\(\\eta = 1 - \\frac{1}{r^{\\gamma - 1}}\\), which increases monotonically with compression ratio \\(r\\).",
+    "citation": {
+      "label": "Wikipedia — Otto cycle",
+      "url": "https://en.wikipedia.org/wiki/Otto_cycle"
+    },
+    "index": 0
+  },
+  "sem2_ath_2022_5_q1_s4": {
+    "text": "In an impulse turbine",
+    "options": [
+      "the steam is expanded in nozzles only and there is a pressure drop and heat drop",
+      "the steam is expanded both in fixed and moving blades continuously",
+      "the steam is expanded in moving blades only",
+      "the pressure and temperature of steam remains constant"
+    ],
+    "body": "In an impulse steam turbine, all pressure drop and heat drop (enthalpy conversion to kinetic energy) occurs inside the stationary nozzles; pressure remains constant across the moving blades.",
+    "citation": {
+      "label": "Wikipedia — Steam turbine",
+      "url": "https://en.wikipedia.org/wiki/Steam_turbine"
+    },
+    "index": 0
+  },
+  "sem2_ath_2022_5_q1_s5": {
+    "text": "The reheating of steam in a turbine",
+    "options": [
+      "increases the work done through the turbine",
+      "increases the efficiency of the turbine",
+      "reduces wear on the blades",
+      "All of the above"
+    ],
+    "body": "Reheating steam between turbine stages increases net turbine work output, can improve cycle efficiency at high boiler pressures, and reduces moisture content at the LP exhaust, thereby reducing blade erosion/wear.",
+    "citation": {
+      "label": "Wikipedia — Rankine cycle",
+      "url": "https://en.wikipedia.org/wiki/Rankine_cycle"
+    },
+    "index": 3
+  },
+  "sem2_ath_2022_5_q1_s6": {
+    "text": "In system A vapours are superheated by 10°C in the evaporator while in system B vapours are superheated by 10°C in a liquid vapour regenerative heat exchanger, other conditions being the same. Then",
+    "options": [
+      "COP of A = COP of B",
+      "COP of both A and B &gt; COP of reversed Carnot cycle",
+      "COP of A &gt; COP of B",
+      "COP of A &lt; COP of B"
+    ],
+    "body": "In System A, superheating occurs inside the evaporator and directly increases the refrigeration effect, whereas in System B it occurs inside an internal heat exchanger. Standard textbooks key COP of A > COP of B (in practice, the net effect depends on the specific refrigerant).",
+    "citation": {
+      "label": "Wikipedia — Vapor-compression refrigeration",
+      "url": "https://en.wikipedia.org/wiki/Vapor-compression_refrigeration"
+    },
+    "index": 2
+  },
+  "sem2_ath_2022_5_q1_s7": {
+    "text": "In an ideal vapour compression refrigeration cycle, the enthalpy of the refrigerant at exit from the condenser, compressor and evaporator is 80 kJ/kg, 200 kJ/kg and 180 kJ/kg respectively. The coefficient of performance of the cycle is",
+    "options": [
+      "6",
+      "5",
+      "3.5",
+      "2.5"
+    ],
+    "body": "With \\(h_1 = 180\\text{ kJ/kg}\\), \\(h_2 = 200\\text{ kJ/kg}\\), and \\(h_3 = h_4 = 80\\text{ kJ/kg}\\): \\(\\text{COP} = \\frac{h_1 - h_4}{h_2 - h_1} = \\frac{180 - 80}{200 - 180} = \\frac{100}{20} = 5\\).",
+    "citation": {
+      "label": "Wikipedia — Vapor-compression refrigeration",
+      "url": "https://en.wikipedia.org/wiki/Vapor-compression_refrigeration"
+    },
+    "index": 1
+  },
+  "sem2_ath_2022_5_q1_s8": {
+    "text": "The actual thermal efficiency of a modern gas turbine ranges from",
+    "options": [
+      "20% to 25%",
+      "25% to 30%",
+      "30% to 35%",
+      "35% to 40%"
+    ],
+    "body": "Typical actual thermal efficiency of a modern simple-cycle gas turbine falls in the range of about 30% to 35% (large modern units can approach 40% in simple cycle, and ~60% in combined cycle).",
+    "citation": {
+      "label": "Wikipedia — Gas turbine",
+      "url": "https://en.wikipedia.org/wiki/Gas_turbine"
+    },
+    "index": 2
+  },
+  "sem2_ath_2022_5_q1_s9": {
+    "text": "The regenerator in a gas turbine",
+    "options": [
+      "increases thermal efficiency",
+      "decreases heat lost to exhaust",
+      "permits to use higher compression ratio",
+      "increases fuel consumption"
+    ],
+    "body": "Ungraded: Both (a) \"increases thermal efficiency\" and (b) \"decreases heat lost to exhaust\" are directly true functions of a gas-turbine regenerator.",
+    "citation": {
+      "label": "Wikipedia — Regenerative heat exchanger",
+      "url": "https://en.wikipedia.org/wiki/Regenerative_heat_exchanger"
+    }
+  },
+  "sem2_ath_2022_5_q1_s10": {
+    "text": "The intercooling in multistage compressors is done",
+    "options": [
+      "to cool the air during compression",
+      "to cool the air at delivery",
+      "to enable compression in two stages",
+      "to minimize the work of compression"
+    ],
+    "body": "Intercooling between stages of a multistage air compressor cools the gas back toward ambient temperature, bringing compression closer to isothermal and minimizing total compression work.",
+    "citation": {
+      "label": "Wikipedia — Intercooler",
+      "url": "https://en.wikipedia.org/wiki/Intercooler"
+    },
+    "index": 3
+  },
+  "sem2_ath_2026_102401_q1_s1": {
+    "text": "In the Orsat apparatus, KOH solution is used to absorb",
+    "options": [
+      "carbon monoxide",
+      "nitrogen",
+      "oxygen",
+      "carbon dioxide"
+    ],
+    "body": "In an Orsat flue-gas analyser, aqueous potassium hydroxide (KOH) solution is used first to absorb carbon dioxide (\\(\\text{CO}_2\\)).",
+    "citation": {
+      "label": "Wikipedia — Orsat gas analyser",
+      "url": "https://en.wikipedia.org/wiki/Orsat_gas_analyser"
+    },
+    "index": 3
+  },
+  "sem2_ath_2026_102401_q1_s2": {
+    "text": "The stoichiometric air–fuel ratio of methane (CH_(4)) is",
+    "options": [
+      "14.67",
+      "17.23",
+      "15.14",
+      "16.34"
+    ],
+    "body": "The stoichiometric air–fuel mass ratio for complete combustion of methane (\\(\\text{CH}_4\\)) is approximately 17.23 kg air per kg fuel.",
+    "citation": {
+      "label": "Wikipedia — Air–fuel ratio",
+      "url": "https://en.wikipedia.org/wiki/Air%E2%80%93fuel_ratio"
+    },
+    "index": 1
+  },
+  "sem2_ath_2026_102401_q1_s3": {
+    "text": "Considering the same compression ratio, the same heat input and the same conditions of air at the start of compression, the peak pressure generated in the cycle will be maximum for the",
+    "options": [
+      "Dual cycle",
+      "Diesel cycle",
+      "Otto cycle",
+      "cannot be determined"
+    ],
+    "body": "For identical compression ratio, initial state, and heat input, the constant-volume heat addition of the Otto cycle yields the highest peak pressure.",
+    "citation": {
+      "label": "Wikipedia — Otto cycle",
+      "url": "https://en.wikipedia.org/wiki/Otto_cycle"
+    },
+    "index": 2
+  },
+  "sem2_ath_2026_102401_q1_s4": {
+    "text": "The Rankine cycle comprises",
+    "options": [
+      "two isentropic processes and two constant volume processes",
+      "two isothermal processes and two constant pressure processes",
+      "two isentropic processes and two constant pressure processes",
+      "two isothermal processes and two constant volume processes"
+    ],
+    "body": "An ideal Rankine cycle consists of two reversible adiabatic (isentropic) processes (pump compression and turbine expansion) and two constant-pressure (isobaric) processes (boiler heat addition and condenser heat rejection).",
+    "citation": {
+      "label": "Wikipedia — Rankine cycle",
+      "url": "https://en.wikipedia.org/wiki/Rankine_cycle"
+    },
+    "index": 2
+  },
+  "sem2_ath_2026_102401_q1_s5": {
+    "text": "There is no work transfer involved in",
+    "options": [
+      "adiabatic expansion",
+      "isothermal expansion",
+      "polytropic expansion",
+      "free expansion"
+    ],
+    "body": "In a free (Joule) expansion into a vacuum, the gas expands against zero external pressure, so no boundary work transfer occurs (\\(W = 0\\)).",
+    "citation": {
+      "label": "Wikipedia — Joule expansion",
+      "url": "https://en.wikipedia.org/wiki/Joule_expansion"
+    },
+    "index": 3
+  },
+  "sem2_ath_2026_102401_q1_s6": {
+    "text": "In an ideal vapour compression refrigeration cycle, the enthalpy of the refrigerant at exit from the condenser, compressor and evaporator is 80 kJ/kg, 200 kJ/kg and 180 kJ/kg respectively. The coefficient of performance of the cycle is",
+    "options": [
+      "5",
+      "6",
+      "3.5",
+      "2.5"
+    ],
+    "body": "\\(\\text{COP} = \\frac{h_1 - h_4}{h_2 - h_1} = \\frac{180 - 80}{200 - 180} = \\frac{100}{20} = 5\\).",
+    "citation": {
+      "label": "Wikipedia — Vapor-compression refrigeration",
+      "url": "https://en.wikipedia.org/wiki/Vapor-compression_refrigeration"
+    },
+    "index": 0
+  },
+  "sem2_ath_2026_102401_q1_s7": {
+    "text": "Intercooling in multistage compressors is done",
+    "options": [
+      "to cool the air during compression",
+      "to minimize the work of compression",
+      "to enable compression in two stages",
+      "to cool the air at delivery"
+    ],
+    "body": "Intercooling between compressor stages reduces the specific volume of the gas entering the next stage, minimizing the total work required for compression.",
+    "citation": {
+      "label": "Wikipedia — Intercooler",
+      "url": "https://en.wikipedia.org/wiki/Intercooler"
+    },
+    "index": 1
+  },
+  "sem2_ath_2026_102401_q1_s8": {
+    "text": "The flow through a convergent nozzle is said to be choked when the Mach number at the throat is",
+    "options": [
+      "0.5",
+      "1.0",
+      "2.0",
+      "zero"
+    ],
+    "body": "Flow through a convergent nozzle becomes choked (reaches maximum mass flow rate) when the Mach number at the throat (minimum area) reaches \\(M = 1.0\\) (sonic velocity).",
+    "citation": {
+      "label": "Wikipedia — Choked flow",
+      "url": "https://en.wikipedia.org/wiki/Choked_flow"
+    },
+    "index": 1
+  },
+  "sem2_ath_2026_102401_q1_s9": {
+    "text": "Across a normal shock wave in a perfect gas, the stagnation temperature",
+    "options": [
+      "remains constant",
+      "decreases",
+      "increases",
+      "becomes zero"
+    ],
+    "body": "A normal shock wave is adiabatic with no shaft work, so stagnation enthalpy (and therefore stagnation temperature for a perfect gas) remains constant across the shock.",
+    "citation": {
+      "label": "Wikipedia — Shock wave",
+      "url": "https://en.wikipedia.org/wiki/Shock_wave"
+    },
+    "index": 0
+  },
+  "sem2_ath_2026_102401_q1_s10": {
+    "text": "For a reacting mixture at constant temperature and pressure, chemical equilibrium is reached when the Gibbs free energy is",
+    "options": [
+      "maximum",
+      "equal to the enthalpy",
+      "zero",
+      "minimum"
+    ],
+    "body": "For a reacting chemical system held at constant temperature and pressure, equilibrium corresponds to a minimum of the Gibbs free energy (\\(dG_{T,P} = 0\\)).",
+    "citation": {
+      "label": "Wikipedia — Gibbs free energy",
+      "url": "https://en.wikipedia.org/wiki/Gibbs_free_energy"
+    },
+    "index": 3
   }
 }
