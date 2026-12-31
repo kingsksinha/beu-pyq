@@ -65912,5 +65912,317 @@
       "label": "Wikipedia — RLC circuit",
       "url": "https://en.wikipedia.org/wiki/RLC_circuit"
     }
+  },
+  "sem1_bee_2023_85_q1_s1": {
+    "text": "State Kirchoff's Current law and Kirchoff's Voltage Law.",
+    "body": "- **Kirchhoff's Current Law (KCL):** At any node (junction), the algebraic sum of currents entering equals the algebraic sum leaving: $\\sum I_{\\text{in}} = \\sum I_{\\text{out}}$ (conservation of charge).\n- **Kirchhoff's Voltage Law (KVL):** Around any closed loop, the algebraic sum of all branch voltages is zero: $\\sum V = 0$ (conservation of energy).",
+    "citation": {
+      "label": "Wikipedia — Kirchhoff's circuit laws",
+      "url": "https://en.wikipedia.org/wiki/Kirchhoff%27s_circuit_laws"
+    }
+  },
+  "sem1_bee_2023_85_q1_s2": {
+    "text": "Define Network and Circuit.",
+    "body": "- **Network:** Any interconnection of electrical elements (sources, resistors, inductors, capacitors), whether or not it contains a closed path.\n- **Circuit:** A network that contains **at least one closed path** allowing continuous current flow.",
+    "citation": {
+      "label": "Wikipedia — Kirchhoff's circuit laws",
+      "url": "https://en.wikipedia.org/wiki/Kirchhoff%27s_circuit_laws"
+    }
+  },
+  "sem1_bee_2023_85_q1_s4": {
+    "text": "State the steps to solve the super position theorem.",
+    "body": "**Steps for Superposition Theorem (linear bilateral networks):**\n1. Retain **one independent source** at a time; deactivate all others (voltage sources → short circuit, current sources → open circuit; keep dependent sources active).\n2. Calculate the branch current or voltage contribution due to that single source.\n3. Repeat for every independent source.\n4. Algebraically sum all individual contributions (respecting polarities/directions) for the total response.",
+    "citation": {
+      "label": "Wikipedia — Superposition theorem",
+      "url": "https://en.wikipedia.org/wiki/Superposition_theorem"
+    }
+  },
+  "sem1_bee_2023_85_q1_s5": {
+    "text": "Write two differences between Real Power and Reactive Power.",
+    "body": "1. **Real Power ($P = VI\\cos\\phi$, W):** Net power permanently converted into useful work/heat.\n2. **Reactive Power ($Q = VI\\sin\\phi$, VAR):** Power continuously oscillating between source and inductive/capacitive elements with zero net average energy consumption.",
+    "citation": {
+      "label": "Wikipedia — Power factor",
+      "url": "https://en.wikipedia.org/wiki/Power_factor"
+    }
+  },
+  "sem1_bee_2023_85_q1_s6": {
+    "text": "Define Resonance.",
+    "body": "**Electrical Resonance:** Condition in an RLC circuit where inductive and capacitive reactances cancel ($X_L = X_C$), making the total impedance purely resistive at resonant frequency $f_0 = \\dfrac{1}{2\\pi\\sqrt{LC}}$.",
+    "citation": {
+      "label": "Wikipedia — RLC circuit",
+      "url": "https://en.wikipedia.org/wiki/RLC_circuit"
+    }
+  },
+  "sem1_bee_2023_85_q1_s7": {
+    "text": "Draw BH Characteristic of ferromagnetic material.",
+    "body": "**B–H Hysteresis Loop (Ferromagnetic Material):**\n```text\n    B\n    |      ____\n    |    /    /  <- saturation (+Bsat)\n    |   /    /\n ---+--/----/---> H\n    | /    /\n    |/____/      <- saturation (-Bsat)\n```\nShows nonlinear saturation, **retentivity / remanence** ($B_r$ at $H = 0$), and **coercivity** ($H_c$ required to demagnetize to $B = 0$). Area of the loop equals hysteresis energy loss per cycle per unit volume.",
+    "citation": {
+      "label": "Wikipedia — Magnetic circuit",
+      "url": "https://en.wikipedia.org/wiki/Magnetic_circuit"
+    }
+  },
+  "sem1_bee_2023_85_q1_s8": {
+    "text": "Write the types of DC Motor and Generator.",
+    "body": "**Types of DC Motors & Generators (by excitation):** (1) **Separately excited**, (2) **Self-excited — Shunt**, (3) **Self-excited — Series**, and (4) **Self-excited — Compound** (cumulative/differential; short-shunt/long-shunt).",
+    "citation": {
+      "label": "Wikipedia — DC motor",
+      "url": "https://en.wikipedia.org/wiki/DC_motor"
+    }
+  },
+  "sem1_bee_2023_85_q1_s9": {
+    "text": "Why Earthing is important for an electrical Circuit?",
+    "body": "**Importance of Earthing:** Provides a low-resistance fault-current path to ground so protective devices (MCB/fuse/RCCB) trip immediately, preventing **fatal electric shock** on metallic enclosures, stabilizing system neutral voltage, and diverting lightning/surge currents safely.",
+    "citation": {
+      "label": "Wikipedia — Electrical earthing",
+      "url": "https://en.wikipedia.org/wiki/Electrical_earthing"
+    }
+  },
+  "sem1_bee_2023_85_q1_s10": {
+    "text": "What are the basic differences between generator and motor?",
+    "body": "- **Generator:** Converts **mechanical energy → electrical energy** (Fleming's **Right-Hand** rule; supplies current).\n- **Motor:** Converts **electrical energy → mechanical energy** (Fleming's **Left-Hand** rule; draws current).",
+    "citation": {
+      "label": "Wikipedia — DC motor",
+      "url": "https://en.wikipedia.org/wiki/DC_motor"
+    }
+  },
+  "sem1_bee_2023_85_q2_s1": {
+    "text": "Derive an expression for the current and impedance for a series RL and RC circuit excited by a Sinusoidally alternating voltage. Draw the Phasor diagrams.",
+    "body": "**Series RL Circuit** ($v = V_m\\sin\\omega t$): $Z = R + j\\omega L$, $|Z| = \\sqrt{R^2 + X_L^2}$, phase $\\phi = +\\tan^{-1}(X_L/R)$ (**current lags voltage** by $\\phi$), $i(t) = \\frac{V_m}{|Z|}\\sin(\\omega t - \\phi)$.\n**Series RC Circuit:** $Z = R - j\\frac{1}{\\omega C}$, $|Z| = \\sqrt{R^2 + X_C^2}$, phase $\\phi = -\\tan^{-1}(X_C/R)$ (**current leads voltage** by $|\\phi|$), $i(t) = \\frac{V_m}{|Z|}\\sin(\\omega t + |\\phi|)$.\nIn phasor diagrams, take $I$ as horizontal reference: $V_R$ is in phase with $I$, $V_L$ leads $I$ by $90^\\circ$, and $V_C$ lags $I$ by $90^\\circ$.",
+    "citation": {
+      "label": "Wikipedia — RLC circuit",
+      "url": "https://en.wikipedia.org/wiki/RLC_circuit"
+    }
+  },
+  "sem1_bee_2023_85_q2_s2": {
+    "text": "A series circuit consisting of a \\(10\\,\\Omega\\) resistor, a \\(100\\,\\mu\\mathrm{F}\\) capacitor and a \\(10\\,\\mathrm{mH}\\) inductor is driven by a 50 Hz a.c. voltage source of maximum value 100 volts. Calculate the equivalent impedance, Current in the circuit and the phase angle.",
+    "body": "**Given:** $R = 10\\,\\Omega$, $C = 100\\,\\mu\\text{F}$, $L = 10\\text{ mH}$, $f = 50\\text{ Hz}$, $V_m = 100\\text{ V}$ ($V_{\\text{rms}} = 70.71\\text{ V}$).\n- $X_L = 2\\pi f L = 2\\pi(50)(0.01) = 3.142\\,\\Omega$\n- $X_C = \\frac{1}{2\\pi f C} = \\frac{1}{2\\pi(50)(100\\times 10^{-6})} = 31.831\\,\\Omega$\n- Net reactance: $X = X_L - X_C = -28.689\\,\\Omega$ (capacitive).\n- **Equivalent Impedance:** $Z = \\sqrt{10^2 + (-28.689)^2} = \\mathbf{30.38\\,\\Omega}$.\n- **Current:** $I_m = \\frac{100}{30.382} = \\mathbf{3.29\\text{ A}}$ (peak), $I_{\\text{rms}} = \\frac{70.71}{30.382} = \\mathbf{2.33\\text{ A}}$ (RMS).\n- **Phase Angle:** $\\phi = \\tan^{-1}\\!\\left(\\frac{-28.689}{10}\\right) = \\mathbf{-70.78^\\circ}$ (current **leads** voltage by $70.78^\\circ$).",
+    "citation": {
+      "label": "Wikipedia — RLC circuit",
+      "url": "https://en.wikipedia.org/wiki/RLC_circuit"
+    }
+  },
+  "sem1_bee_2023_85_q3_s1": {
+    "text": "A load resistance \\(R_L\\,\\Omega\\) is connected across the source \\(V_s\\) with internal resistance \\(R_{\\text{int}}\\) in series with source. Obtain the condition that the power transferred to load from source is maximum.",
+    "body": "Power delivered to load $R_L$: $P_L = I^2 R_L = \\dfrac{V_s^2 R_L}{(R_{\\text{int}} + R_L)^2}$.\nSet $\\dfrac{dP_L}{dR_L} = 0$:\n$$\\frac{(R_{\\text{int}} + R_L)^2 - 2R_L(R_{\\text{int}} + R_L)}{(R_{\\text{int}} + R_L)^4} = 0 \\implies R_{\\text{int}} - R_L = 0 \\implies \\mathbf{R_L = R_{\\text{int}}}$$\nMaximum power transferred: $P_{\\max} = \\dfrac{V_s^2}{4 R_{\\text{int}}}$.",
+    "citation": {
+      "label": "Wikipedia — Maximum power transfer theorem",
+      "url": "https://en.wikipedia.org/wiki/Maximum_power_transfer_theorem"
+    }
+  },
+  "sem1_bee_2023_85_q3_s2": {
+    "text": "A resistance \\(R\\) is connected in series with a parallel circuit comprising two resistances of \\(12\\,\\Omega\\) and \\(8\\,\\Omega\\) respectively. The total power dissipated in the circuit is 70 W when the applied voltage is 20V. Calculate \\(R\\).",
+    "body": "**Given:** $R$ in series with $(12\\,\\Omega \\parallel 8\\,\\Omega)$, $P = 70\\text{ W}$, $V = 20\\text{ V}$.\n- Parallel branch: $R_p = \\dfrac{12 \\times 8}{12 + 8} = \\dfrac{96}{20} = 4.8\\,\\Omega$.\n- Total equivalent resistance from power: $R_{\\text{eq}} = \\dfrac{V^2}{P} = \\dfrac{400}{70} = 5.7143\\,\\Omega$.\n- **Series Resistance:** $R = R_{\\text{eq}} - R_p = 5.7143 - 4.8 = \\mathbf{0.914\\,\\Omega}$ (exact: $\\frac{32}{35}\\,\\Omega$).",
+    "citation": {
+      "label": "Wikipedia — Kirchhoff's circuit laws",
+      "url": "https://en.wikipedia.org/wiki/Kirchhoff%27s_circuit_laws"
+    }
+  },
+  "sem1_bee_2023_85_q4_s1": {
+    "text": "With neat diagram explain the construction and principle of a single-phase transformer. What are the characteristics of an ideal transformer?",
+    "body": "**Single-Phase Transformer:** Laminated silicon-steel core (core/shell type) carrying insulated primary ($N_1$) and secondary ($N_2$) windings. Works by mutual induction at constant frequency ($E = 4.44 f N \\Phi_m$).\n**Ideal Transformer Characteristics:** (1) Zero winding resistance ($R_1 = R_2 = 0$), (2) Zero core loss, (3) Zero leakage flux ($k = 1$), (4) Infinite core permeability (zero magnetizing current), (5) **100% efficiency**.",
+    "citation": {
+      "label": "Wikipedia — Transformer",
+      "url": "https://en.wikipedia.org/wiki/Transformer"
+    }
+  },
+  "sem1_bee_2023_85_q5_s1": {
+    "text": "Draw a neat sketch of a DC generator and label the component parts. Name the material used for each component part.",
+    "body": "**DC Generator Parts & Materials:**\n- **Yoke (Frame):** Cast iron (small) or cast/rolled steel (large).\n- **Pole Core & Shoes:** Laminated silicon steel.\n- **Field Winding:** Insulated copper wire.\n- **Armature Core:** Thin laminated silicon-steel stampings.\n- **Armature Winding:** Enameled copper conductors.\n- **Commutator:** Hard-drawn copper segments separated by **mica** insulation.\n- **Brushes:** Carbon or graphite.",
+    "citation": {
+      "label": "Wikipedia — DC motor",
+      "url": "https://en.wikipedia.org/wiki/DC_motor"
+    }
+  },
+  "sem1_bee_2023_85_q6_s1": {
+    "text": "With neat diagrams, explain various types of fuses used in electrical wiring systems.",
+    "body": "**Types of Fuses in Electrical Wiring:**\n1. **Rewirable (Kit-Kat) Fuse:** Porcelain carrier with replaceable tinned-copper/lead-tin wire; cheap but imprecise and hazardous arc.\n2. **Cartridge Fuse:** Sealed glass/ceramic tube enclosing fuse element with metal end caps.\n3. **HRC (High Rupturing Capacity) Fuse:** Ceramic body filled with quartz sand to safely quench high-energy fault arcs.\n4. **Blade / Strip Fuse:** Plug-in automotive and distribution-box fuses.",
+    "citation": {
+      "label": "Wikipedia — Circuit breaker",
+      "url": "https://en.wikipedia.org/wiki/Circuit_breaker"
+    }
+  },
+  "sem1_bee_2023_85_q6_s2": {
+    "text": "Write a detailed note on Fuse and circuit breaker.",
+    "body": "| Feature | Fuse | Circuit Breaker (MCB/MCCB) |\n|---|---|---|\n| Operation | Melts once and must be replaced | Trips mechanically and is **resettable** |\n| Speed | Very fast on high short-circuit currents | Slightly slower (~ms) |\n| Cost | Very low initial cost | Higher initial cost, reusable |\n| Indication & safety | No trip indicator, manual replacement | Clear ON/OFF trip lever, safer |",
+    "citation": {
+      "label": "Wikipedia — Circuit breaker",
+      "url": "https://en.wikipedia.org/wiki/Circuit_breaker"
+    }
+  },
+  "sem1_bee_2022_86_q2_s1": {
+    "text": "Define Q-factor. What is the Q-factor (quality factor) of a series circuit that resonates at 6 kHz, has equal reactance of 4 kilo-ohms each and a resistor value of 50 ohms?",
+    "body": "**Q-factor (Quality Factor):** Measure of selectivity/sharpness of resonance: $Q = \\dfrac{X_L}{R} = \\dfrac{X_C}{R} = \\dfrac{1}{R}\\sqrt{\\dfrac{L}{C}}$.\nGiven $X_L = X_C = 4\\text{ k}\\Omega = 4000\\,\\Omega$, $R = 50\\,\\Omega$:\n$$Q = \\frac{4000}{50} = \\mathbf{80}$$",
+    "citation": {
+      "label": "Wikipedia — RLC circuit",
+      "url": "https://en.wikipedia.org/wiki/RLC_circuit"
+    }
+  },
+  "sem1_bee_2022_86_q2_s2": {
+    "text": "A series R-L-C circuit containing a resistance of \\(10\\,\\Omega\\), an inductance of 0.45 H and a capacitor of \\(400\\,\\mu\\mathrm{F}\\) is connected in series across a 120 V, 50 Hz supply. Calculate the total circuit impedance, the circuit current, power factor and draw the voltage phasor diagram.",
+    "body": "**Given:** $R = 10\\,\\Omega$, $L = 0.45\\text{ H}$, $C = 400\\,\\mu\\text{F}$, $V = 120\\text{ V}$, $f = 50\\text{ Hz}$.\n- $X_L = 2\\pi(50)(0.45) = 141.37\\,\\Omega$, $\\; X_C = \\frac{1}{2\\pi(50)(400\\times 10^{-6})} = 7.96\\,\\Omega$.\n- $X = X_L - X_C = 133.41\\,\\Omega$ (inductive).\n- **Total Impedance:** $Z = \\sqrt{10^2 + 133.41^2} = \\mathbf{133.79\\,\\Omega}$.\n- **Circuit Current:** $I = \\frac{120}{133.79} = \\mathbf{0.897\\text{ A}}$.\n- **Power Factor:** $\\cos\\phi = \\frac{R}{Z} = \\frac{10}{133.79} = \\mathbf{0.0747\\text{ (lagging)}}$ ($\\phi = 85.71^\\circ$).",
+    "citation": {
+      "label": "Wikipedia — RLC circuit",
+      "url": "https://en.wikipedia.org/wiki/RLC_circuit"
+    }
+  },
+  "sem1_bee_2022_86_q3_s2": {
+    "text": "Explain with proper examples:-",
+    "body": "**Missing Sub-Parts Note:** The digitized statement ends at *\"Explain with proper examples:-\"* without listing the terms to explain. No topics are invented.",
+    "citation": {
+      "label": "Wikipedia — Kirchhoff's circuit laws",
+      "url": "https://en.wikipedia.org/wiki/Kirchhoff%27s_circuit_laws"
+    }
+  },
+  "sem1_bee_2022_86_q4_s2": {
+    "text": "A 3-Phase, 400 V, 50 Hz, 4-Pole induction motor runs at slip of 0.05. Determine:",
+    "body": "**Missing Sub-Parts Note:** The digitized statement ends at *\"runs at slip of 0.05. Determine:\"* without listing the requested quantities. From the given data ($f = 50\\text{ Hz}$, $P = 4$, $s = 0.05$), the standard quantities are:\n- **Synchronous speed:** $N_s = \\dfrac{120f}{P} = \\dfrac{120 \\times 50}{4} = \\mathbf{1500\\text{ rpm}}$.\n- **Rotor speed:** $N = N_s(1 - s) = 1500(0.95) = \\mathbf{1425\\text{ rpm}}$.\n- **Rotor frequency:** $f_r = s f = 0.05 \\times 50 = \\mathbf{2.5\\text{ Hz}}$.",
+    "citation": {
+      "label": "Wikipedia — Induction motor",
+      "url": "https://en.wikipedia.org/wiki/Induction_motor"
+    }
+  },
+  "sem1_bee_2022_86_q5_s1": {
+    "text": "Explain the working of single-phase transformer on no-load condition and draw its phasor diagram.",
+    "body": "**Single-Phase Transformer on No-Load:** Secondary is open ($I_2 = 0$). Primary draws a small **no-load current $I_0$** (typically 2–5% of full-load current) lagging $V_1$ by a large angle $\\phi_0 \\approx 75^\\circ$–$85^\\circ$.\n- **Magnetizing component ($I_\\mu = I_0\\sin\\phi_0$):** In phase with core flux $\\Phi$, establishes the alternating flux.\n- **Core-loss / working component ($I_w = I_0\\cos\\phi_0$):** In phase with $V_1$, supplies hysteresis and eddy-current losses ($P_0 = V_1 I_0\\cos\\phi_0$).",
+    "citation": {
+      "label": "Wikipedia — Transformer",
+      "url": "https://en.wikipedia.org/wiki/Transformer"
+    }
+  },
+  "sem1_bee_2022_86_q5_s2": {
+    "text": "A 100 kVA transformer is rated 11 kW/230V, 50 Hz. It requires 310V to be applied to the primary to circulate full-load current with short on the secondary side absorbing 5.21 kW. Determine its per cent voltage regulation and the primary voltage for power factors of (i) unity (ii) 0.8 lagging and (iii) 0.8 leading.",
+    "body": "**Physically Inconsistent Printed Data Note:** From the nameplate ($S = 100\\text{ kVA}$, $V_1 = 11\\text{ kV}$), rated primary current is $I_{\\text{FL}} = \\frac{100\\,000}{11\\,000} = 9.091\\text{ A}$. Under short-circuit test with $V_{\\text{sc}} = 310\\text{ V}$:\n- Apparent SC power: $S_{\\text{sc}} = V_{\\text{sc}} I_{\\text{FL}} = 310 \\times 9.091 = \\mathbf{2.818\\text{ kVA}}$.\n- Printed SC power loss: **$P_{\\text{sc}} = 5.21\\text{ kW} > S_{\\text{sc}}$** (equivalently $R_{01} = 63.04\\,\\Omega > Z_{01} = 34.10\\,\\Omega$, giving imaginary reactance $X_{01} = \\sqrt{Z_{01}^2 - R_{01}^2}$).\nBecause real power cannot exceed apparent power, the printed `5.21 kW` (or `310 V`) contains an exam misprint; lagging/leading regulation values are withheld rather than fabricated.",
+    "citation": {
+      "label": "Wikipedia — Transformer",
+      "url": "https://en.wikipedia.org/wiki/Transformer"
+    }
+  },
+  "sem1_bee_2022_86_q6_s1": {
+    "text": "A \\(4\\,\\Omega\\) resistor is connected to a 10 mH inductor across a 100 V, 50 Hz voltage source. Find the (i) impedance of the circuit (ii) input current (iii) voltage drop across the resistor and inductor (iv) power factor of the circuit (v) real power consumed in the circuit and (vi) total power supplied.",
+    "body": "**Given:** $R = 4\\,\\Omega$, $L = 10\\text{ mH}$, $V = 100\\text{ V}$, $f = 50\\text{ Hz}$.\n- $X_L = 2\\pi(50)(0.01) = 3.142\\,\\Omega$.\n- **(i) Impedance:** $Z = \\sqrt{4^2 + 3.142^2} = \\mathbf{5.086\\,\\Omega}$.\n- **(ii) Input current:** $I = \\frac{100}{5.086} = \\mathbf{19.66\\text{ A}}$.\n- **(iii) Voltage drops:** $V_R = IR = \\mathbf{78.64\\text{ V}}$, $\\; V_L = IX_L = \\mathbf{61.77\\text{ V}}$.\n- **(iv) Power factor:** $\\cos\\phi = \\frac{R}{Z} = \\mathbf{0.7864\\text{ (lagging)}}$.\n- **(v) Real power:** $P = VI\\cos\\phi = \\mathbf{1546.22\\text{ W}}$.\n- **(vi) Apparent power:** $S = VI = \\mathbf{1966.10\\text{ VA}}$.",
+    "citation": {
+      "label": "Wikipedia — RLC circuit",
+      "url": "https://en.wikipedia.org/wiki/RLC_circuit"
+    }
+  },
+  "sem1_bee_2022_86_q6_s2": {
+    "text": "A series RL-C circuit has inductance of 10 mH and resistance of \\(2\\,\\Omega\\). What is the value of capacitance that will produce resonance? Also find the current at resonance frequency and maximum instantaneous energy stored in the inductance at resonance. Assume the supply as 230 V, 10000 Hz sinusoidal.",
+    "body": "**Given:** $L = 10\\text{ mH} = 0.01\\text{ H}$, $R = 2\\,\\Omega$, $V = 230\\text{ V}$ (RMS), $f_0 = 10\\,000\\text{ Hz}$.\n- **Capacitance for resonance:** $C = \\dfrac{1}{4\\pi^2 f_0^2 L} = \\dfrac{1}{4\\pi^2(10^4)^2(0.01)} = \\mathbf{25.33\\text{ nF}}$.\n- **Current at resonance:** $I_{\\text{rms}} = \\dfrac{V}{R} = \\dfrac{230}{2} = \\mathbf{115\\text{ A}}$ (peak $I_m = 115\\sqrt{2} = 162.63\\text{ A}$).\n- **Max instantaneous energy stored in $L$:** $E_{\\max} = \\frac{1}{2} L I_m^2 = \\frac{1}{2}(0.01)(162.635)^2 = \\mathbf{132.25\\text{ J}}$.",
+    "citation": {
+      "label": "Wikipedia — RLC circuit",
+      "url": "https://en.wikipedia.org/wiki/RLC_circuit"
+    }
+  },
+  "sem1_bee_2022_86_q8_s1": {
+    "text": "Compare electric and magnetic circuits, clearly stating similarities and dissimilarities between them. State five applications of magnetic circuit in engineering field.",
+    "body": "**Electric vs. Magnetic Circuits:**\n- **Analogies:** EMF ($V$) ↔ MMF ($NI$), Current ($I$) ↔ Flux ($\\Phi$), Resistance ($R = \\rho l/A$) ↔ Reluctance ($\\mathcal{S} = l/\\mu A$), Conductivity ↔ Permeability.\n- **Dissimilarities:** (1) Current truly *flows* while flux is *established* without particle flow; (2) Resistance dissipates continuous $I^2 R$ heat while reluctance does not dissipate energy; (3) Magnetic circuits exhibit saturation and fringing/leakage.\n- **5 Applications:** Transformers, electric motors/generators, relays/contactors, loudspeakers, and MRI/electromagnets.",
+    "citation": {
+      "label": "Wikipedia — Magnetic circuit",
+      "url": "https://en.wikipedia.org/wiki/Magnetic_circuit"
+    }
+  },
+  "sem1_bee_2022_86_q8_s2": {
+    "text": "Draw and explain the B-H curves for air and a magnetic material. What are different types of magnetic losses? How can they be minimized?",
+    "body": "**B–H Curves:** For **air**, $B = \\mu_0 H$ is a straight line with tiny slope (no saturation or hysteresis). For **ferromagnetic material**, $B$ rises sharply, bends at the *knee*, and **saturates** as domains align fully.\n**Magnetic Losses & Minimization:**\n- **Hysteresis loss ($P_h$):** Minimized by soft magnetic steel with narrow B–H loop (CRGO silicon steel).\n- **Eddy-current loss ($P_e$):** Minimized by thin insulated **laminations** and higher resistivity (silicon steel).",
+    "citation": {
+      "label": "Wikipedia — Magnetic circuit",
+      "url": "https://en.wikipedia.org/wiki/Magnetic_circuit"
+    }
+  },
+  "sem1_bee_2022_87_q1_s1": {
+    "text": "State and explain Kirchhoff's laws with an example.",
+    "body": "- **KCL:** $\\sum I_{\\text{in}} = \\sum I_{\\text{out}}$ at any node (e.g., if 5 A enters a node and 2 A leaves one branch, 3 A leaves the other).\n- **KVL:** $\\sum V = 0$ around any closed loop (e.g., a 10 V battery across two series resistors drops 4 V + 6 V = 10 V).",
+    "citation": {
+      "label": "Wikipedia — Kirchhoff's circuit laws",
+      "url": "https://en.wikipedia.org/wiki/Kirchhoff%27s_circuit_laws"
+    }
+  },
+  "sem1_bee_2022_87_q1_s2": {
+    "text": "Which winding (LV or HV) should be kept open while conducting OC test? Justify your answer.",
+    "body": "During the **Open-Circuit (OC) test**, the **HV winding is kept open** and rated voltage is applied to the **LV winding**. This allows using safer, lower-voltage supply equipment and standard meters while measuring rated-voltage core losses.",
+    "citation": {
+      "label": "Wikipedia — Transformer",
+      "url": "https://en.wikipedia.org/wiki/Transformer"
+    }
+  },
+  "sem1_bee_2022_87_q1_s3": {
+    "text": "Assume that the given transformer has the following name plate ratings: 40 kVA, 440 V/11 kV, 50 Hz. What do these numbers imply?",
+    "body": "**Nameplate `40 kVA, 440 V / 11 kV, 50 Hz` implies:**\n- Rated apparent power capacity = **40 kVA**.\n- Rated no-load primary/LV voltage = **440 V**; secondary/HV voltage = **11 kV** (turns ratio $11000/440 = 25$).\n- Rated operating frequency = **50 Hz**.",
+    "citation": {
+      "label": "Wikipedia — Transformer",
+      "url": "https://en.wikipedia.org/wiki/Transformer"
+    }
+  },
+  "sem1_bee_2022_87_q1_s4": {
+    "text": "What is a commutator in d.c. machine?",
+    "body": "**Commutator:** A segmented cylinder of hard-drawn copper bars insulated with mica mounted on the armature shaft. It acts as a **mechanical rectifier** (in DC generators) converting AC induced in the armature to DC at the brushes, and as a **mechanical inverter** (in DC motors) reversing coil current to keep torque unidirectional.",
+    "citation": {
+      "label": "Wikipedia — DC motor",
+      "url": "https://en.wikipedia.org/wiki/DC_motor"
+    }
+  },
+  "sem1_bee_2022_87_q1_s5": {
+    "text": "What is meant by linear network? Explain \\(R\\), \\(L\\) and \\(C\\) as linear elements.",
+    "body": "**Linear Network:** A circuit obeying **homogeneity and additivity (superposition)** because its parameters remain constant independent of voltage/current magnitude. $R$ ($v = Ri$), $L$ ($v = L\\frac{di}{dt}$), and $C$ ($i = C\\frac{dv}{dt}$) are linear elements when $R, L, C$ are constant.",
+    "citation": {
+      "label": "Wikipedia — Kirchhoff's circuit laws",
+      "url": "https://en.wikipedia.org/wiki/Kirchhoff%27s_circuit_laws"
+    }
+  },
+  "sem1_bee_2022_87_q1_s6": {
+    "text": "Differentiate among real, reactive and apparent powers.",
+    "body": "- **Real Power ($P = VI\\cos\\phi$, W):** Useful power actually consumed.\n- **Reactive Power ($Q = VI\\sin\\phi$, VAR):** Power oscillating between source and reactive fields.\n- **Apparent Power ($S = VI = \\sqrt{P^2 + Q^2}$, VA):** Product of RMS voltage and current governing equipment ratings.",
+    "citation": {
+      "label": "Wikipedia — Power factor",
+      "url": "https://en.wikipedia.org/wiki/Power_factor"
+    }
+  },
+  "sem1_bee_2022_87_q1_s7": {
+    "text": "Calculate maximum value and r.m.s. value of \\(v = 10 \\sin \\omega t - 17.3 \\cos \\omega t\\).",
+    "body": "Given $v(t) = 10\\sin\\omega t - 17.3\\cos\\omega t$:\n- **Maximum value:** $V_m = \\sqrt{10^2 + (-17.3)^2} = \\sqrt{399.29} \\approx \\mathbf{19.98\\text{ V}}$ (~20 V).\n- **RMS value:** $V_{\\text{rms}} = \\dfrac{V_m}{\\sqrt{2}} = \\dfrac{19.982}{\\sqrt{2}} \\approx \\mathbf{14.13\\text{ V}}$.",
+    "citation": {
+      "label": "Wikipedia — RLC circuit",
+      "url": "https://en.wikipedia.org/wiki/RLC_circuit"
+    }
+  },
+  "sem1_bee_2022_87_q1_s8": {
+    "text": "A 250 V bulb passes a current of 0.3 A. Calculate the power in the lamp.",
+    "body": "For a resistive lamp: $P = V I = 250 \\times 0.3 = \\mathbf{75\\text{ W}}$.",
+    "citation": {
+      "label": "Wikipedia — Kirchhoff's circuit laws",
+      "url": "https://en.wikipedia.org/wiki/Kirchhoff%27s_circuit_laws"
+    }
+  },
+  "sem1_bee_2022_87_q1_s9": {
+    "text": "Define unilateral and bilateral elements.",
+    "body": "- **Bilateral Element:** Same $V$–$I$ characteristic for either direction of current (e.g., resistor, inductor, capacitor).\n- **Unilateral Element:** Different $V$–$I$ characteristic when current reverses (e.g., p–n diode, BJT, thyristor).",
+    "citation": {
+      "label": "Wikipedia — Kirchhoff's circuit laws",
+      "url": "https://en.wikipedia.org/wiki/Kirchhoff%27s_circuit_laws"
+    }
+  },
+  "sem1_bee_2022_87_q1_s10": {
+    "text": "Give some applications of three-phase induction motor.",
+    "body": "**Applications of 3-Phase Induction Motors:** Industrial pumps, compressors, fans/blowers, conveyors, lifts/elevators, lathes/machine tools, textile looms, and flour/rice mills.",
+    "citation": {
+      "label": "Wikipedia — Induction motor",
+      "url": "https://en.wikipedia.org/wiki/Induction_motor"
+    }
+  },
+  "sem1_bee_2022_87_q8_s1": {
+    "text": "A 6-pole alternator runs at 1000 r.p.m., and supplies power to a 4-pole, 3-phase induction motor. The frequency of rotor of induction motor is 2 Hz. Determine the slip and speed of the motor.",
+    "body": "**Given:** 6-pole alternator at $N_a = 1000\\text{ rpm}$; 4-pole IM with rotor frequency $f_r = 2\\text{ Hz}$.\n- Supply frequency: $f = \\dfrac{P_a N_a}{120} = \\dfrac{6 \\times 1000}{120} = \\mathbf{50\\text{ Hz}}$.\n- Motor synchronous speed: $N_s = \\dfrac{120 f}{P_m} = \\dfrac{120 \\times 50}{4} = \\mathbf{1500\\text{ rpm}}$.\n- **Slip:** $s = \\dfrac{f_r}{f} = \\dfrac{2}{50} = \\mathbf{0.04\\text{ (4\\%)}}$.\n- **Motor Speed:** $N = N_s(1 - s) = 1500(1 - 0.04) = \\mathbf{1440\\text{ rpm}}$.",
+    "citation": {
+      "label": "Wikipedia — Induction motor",
+      "url": "https://en.wikipedia.org/wiki/Induction_motor"
+    }
+  },
+  "sem1_bee_2022_87_q9_s1": {
+    "text": "Two coils, X of 12000 turns and Y of 15000 turns, lie in parallel planes so that 45% of the flux produced by coil X links coil Y. A current of 5 A in X produces 0.05 Wb while the same current in Y produces 0.075 Wb. Calculate (a) the mutual inductance, (b) the coupling coefficient and (c) the percentage of flux produced by coil Y and linking with coil X.",
+    "body": "**Given:** $N_x = 12000$, $N_y = 15000$, $I = 5\\text{ A}$, $\\Phi_x = 0.05\\text{ Wb}$, $\\Phi_y = 0.075\\text{ Wb}$, $k_1 = 0.45$.\n- Self inductances: $L_x = \\frac{N_x \\Phi_x}{I} = \\frac{12000(0.05)}{5} = 120\\text{ H}$, $\\; L_y = \\frac{N_y \\Phi_y}{I} = \\frac{15000(0.075)}{5} = 225\\text{ H}$.\n- **(a) Mutual inductance:** $M = \\dfrac{N_y (0.45\\Phi_x)}{I} = \\dfrac{15000(0.0225)}{5} = \\mathbf{67.5\\text{ H}}$.\n- **(b) Coupling coefficient:** $k = \\dfrac{M}{\\sqrt{L_x L_y}} = \\dfrac{67.5}{\\sqrt{120 \\times 225}} = \\mathbf{0.4108}$.\n- **(c) % of coil Y flux linking coil X:** $k_2 = \\dfrac{MI}{N_x \\Phi_y} = \\dfrac{67.5 \\times 5}{12000 \\times 0.075} = 0.375 = \\mathbf{37.5\\%}$.",
+    "citation": {
+      "label": "Wikipedia — Magnetic circuit",
+      "url": "https://en.wikipedia.org/wiki/Magnetic_circuit"
+    }
   }
 }

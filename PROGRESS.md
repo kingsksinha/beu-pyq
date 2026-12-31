@@ -11,13 +11,13 @@ Run `npm test` (or `node scripts/audit_answers.mjs`) to reproduce:
 | Examination papers | 508 | 508 | 0 |
 | Subjects | 125 | 125 | 0 |
 | Total subquestions | 12,738 | 12,738 | 0 |
-| Total `src/data/solutions.json` entries | **4,825** | 4,791 | +34 |
+| Total `src/data/solutions.json` entries | **4,864** | 4,825 | +39 |
 | Referenced MCQ answers | **3,731** | 3,731 | 0 |
-| Referenced written answers | **887** | 853 | +34 |
+| Referenced written answers | **926** | 887 | +39 |
 | Referenced but ungraded MCQs | **207** | 207 | 0 |
 | Unverified study notes | **0** | 0 | 0 |
 | Missing question statements | 110 | 110 | 0 |
-| Missing solutions | **7,803** | 7,837 | -34 |
+| Missing solutions | **7,764** | 7,803 | -39 |
 
 Note: Solutions are academically referenced study solutions, not official BEU answer keys.
 
@@ -26,7 +26,10 @@ Note: Solutions are academically referenced study solutions, not official BEU an
 ### Lint Cleanup (`32c8426`) — 0 Warnings, 0 Errors
 - Fixed all 14 pre-existing `oxlint` warnings across `scripts/audit_math_formatting.cjs`, `scripts/extract_data.cjs`, `scripts/verify_app.cjs`, `src/utils/formatters.ts`, `src/context/ThemeContext.tsx`, `src/pages/BookmarksPage.tsx`, `src/pages/HistoryPage.tsx`, `src/pages/PracticeModePage.tsx`, and `src/components/search/SearchModal.tsx`.
 
-### Written Batch 92 (current) — 34 Basic Electrical Engineering (2024–2026) Solutions
+### Written Batch 93 (current) — 39 Basic Electrical Engineering (2022–2023) Solutions
+- **`sem1_bee_2023_85`** (17/17), **`sem1_bee_2022_86`** (10/10), **`sem1_bee_2022_87`** (12/12): KCL/KVL, superposition, MPT derivation, series RLC numericals, Q-factor (`80`), RL circuit, resonance (`C=25.33 nF`, `E_max=132.25 J`), transformer OC/nameplate/no-load, electric vs magnetic circuits, DC machine parts/commutator, fuses vs circuit breakers, sinusoidal RMS/max (`19.98 / 14.13 V`), bulb power (`75 W`), 6-pole/4-pole IM slip & speed (`0.04`, `1440 rpm`), and mutually coupled coils (`M=67.5 H`, `k=0.4108`, `37.5%`). Flagged physically inconsistent printed SC-test data on `sem1_bee_2022_86_q5_s2` (`P_sc = 5.21 kW > S_sc = 2.82 kVA`) honestly without fabricating. All numericals verified in Node.
+
+### Written Batch 92 (`0baf946`) — 34 Basic Electrical Engineering (2024–2026) Solutions
 - **`sem1_bee_2024_27`** (1/1), **`sem1_bee_2024_31`** (2/2), **`sem1_bee_2025_14`** (6/6), **`sem1_bee_2025_8`** (7/7), **`sem1_bee_2026_100212`** (18/18): Plate/pipe earthing, residential/commercial wiring & safety rules, cable sizing, ELCB/RCCB, soldering/desoldering, hysteresis & eddy current losses, PF improvement, power triangle, DC generator EMF & motor torque derivations, 3-phase star load (`I_L = 2.25 A`, `pf = 0.4686 lag`, `P = 756.52 W`), 8-pole lap generator speed (`1250 rpm`), 3-phase induction motor RMF, single-phase transformer, MPT, Norton's theorem, and sinusoidal average/RMS. All missing-diagram circuit questions (including `2026_100212` Q2a, Q4a, Q5b, Q7b) explicitly explain the missing figure and give the exact method without fabricating values. All 19 Wikipedia citation URLs verified HTTP 200.
 
 ### Written Batch 91 (`2093ec2`) — 38 Engineering Physics (2022) Solutions (100% of `phy`!)
