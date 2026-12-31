@@ -11,13 +11,13 @@ Run `npm test` (or `node scripts/audit_answers.mjs`) to reproduce:
 | Examination papers | 508 | 508 | 0 |
 | Subjects | 125 | 125 | 0 |
 | Total subquestions | 12,738 | 12,738 | 0 |
-| Total `src/data/solutions.json` entries | **4,702** | 4,672 | +30 |
+| Total `src/data/solutions.json` entries | **4,753** | 4,702 | +51 |
 | Referenced MCQ answers | **3,731** | 3,731 | 0 |
-| Referenced written answers | **764** | 734 | +30 |
+| Referenced written answers | **815** | 764 | +51 |
 | Referenced but ungraded MCQs | **207** | 207 | 0 |
 | Unverified study notes | **0** | 0 | 0 |
 | Missing question statements | 110 | 110 | 0 |
-| Missing solutions | **7,926** | 7,956 | -30 |
+| Missing solutions | **7,875** | 7,926 | -51 |
 
 Note: Solutions are academically referenced study solutions, not official BEU answer keys.
 
@@ -26,7 +26,10 @@ Note: Solutions are academically referenced study solutions, not official BEU an
 ### Lint Cleanup (`32c8426`) — 0 Warnings, 0 Errors
 - Fixed all 14 pre-existing `oxlint` warnings across `scripts/audit_math_formatting.cjs`, `scripts/extract_data.cjs`, `scripts/verify_app.cjs`, `src/utils/formatters.ts`, `src/context/ThemeContext.tsx`, `src/pages/BookmarksPage.tsx`, `src/pages/HistoryPage.tsx`, `src/pages/PracticeModePage.tsx`, and `src/components/search/SearchModal.tsx`.
 
-### Written Batch 89 (current) — 30 Engineering Physics (2025) Solutions
+### Written Batch 90 (current) — 51 Engineering Physics (2023–2024) Solutions
+- **`sem1_phy_2024_43`** (13/13), **`sem1_phy_2023_44`** (18/18), **`sem1_phy_2023_45`** (20/20): Fermi energy, Fraunhofer single-slit & grating, SHM ellipse, Ampère's law & displacement current, damped oscillator, Coriolis effect, 1D box normalization & $\langle x \rangle = a/2$, Biot–Savart circular coil, dia/para/ferro, Poynting theorem, Faraday/Lenz laws, electrostatics & conductor boundary conditions, dipole field/potential, vector potential curl $\vec{B}(-1,2,3)=3\hat{i}+6\hat{j}+3\hat{k}$, magnetic energy density, plane wave relations, method of images, string wave frequency ($4.77\text{ Hz}$), Newton's rings wavelength ($5880\text{ Å}$), Einstein A & B coefficients, Fresnel equations, Bloch's theorem, and Kronig–Penney model. All numericals verified in Node; all 9 new Wikipedia citation URLs verified HTTP 200.
+
+### Written Batch 89 (`4838e99`) — 30 Engineering Physics (2025) Solutions
 - **`sem1_phy_2025_20`** (15/15) & **`sem1_phy_2025_22`** (15/15): Phonons, indirect bandgap semiconductors, Potassium Fermi velocity ($8.59 \times 10^5\text{ m/s}$), wave function conditions, mobility, Sodium $f(E)=0.50 \Rightarrow E=E_F=3.13\text{ eV}$ (flagged printed `k_B` vs "Planck's constant" typo), effective mass derivation & negative effective mass, solar cells, photodetectors, conduction-band electron density $n_0 = N_c e^{-(E_c-E_F)/k_BT}$, LEDs, PIN & APD photodiodes, metastable state, Bragg's law, string wave speed ($89.44\text{ m/s}$), interference ratio ($9:4$), damped oscillator, SHM elliptical phase portrait, Newton's rings & liquid factor $1/\sqrt{\mu}$, single-slit & grating Fraunhofer diffraction, quantum tunneling & alpha decay, Michelson interferometer, Bloch's theorem, and Fermi energy concentration dependence. All numericals verified in Node; all 14 new Wikipedia citation URLs verified HTTP 200.
 
 ### Written Batch 88 (`b75f8fa`) — 18 Engineering Physics (2026) Solutions

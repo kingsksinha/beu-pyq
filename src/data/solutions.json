@@ -64928,5 +64928,413 @@
       "label": "Wikipedia — Fermi–Dirac statistics",
       "url": "https://en.wikipedia.org/wiki/Fermi%E2%80%93Dirac_statistics"
     }
+  },
+  "sem1_phy_2024_43_q1_s5": {
+    "text": "Define Fermi Energy.",
+    "body": "**Fermi Energy ($E_F$):** The highest occupied electron energy level in a solid at absolute zero ($T = 0\\text{ K}$). At any temperature $T > 0$, it is the energy level at which the Fermi–Dirac occupation probability equals $f(E_F) = \\frac{1}{2}$.",
+    "citation": {
+      "label": "Wikipedia — Fermi–Dirac statistics",
+      "url": "https://en.wikipedia.org/wiki/Fermi%E2%80%93Dirac_statistics"
+    }
+  },
+  "sem1_phy_2024_43_q1_s7": {
+    "text": "Show graphically the intensity distribution in Fraunhoffer diffraction due to a single slit.",
+    "body": "**Single-Slit Fraunhofer Diffraction Intensity:** $I(\\theta) = I_0\\left(\\frac{\\sin\\alpha}{\\alpha}\\right)^2$, where $\\alpha = \\frac{\\pi a\\sin\\theta}{\\lambda}$.\n```text\nI\n|          /\\\n|         /  \\\n|   /\\   /    \\   /\\\n+__/  \\_/      \\_/  \\__> sin(theta)\n  -2l/a  -l/a  0  +l/a +2l/a\n```\nCentral maximum is twice as wide as each secondary maximum, and intensities fall sharply ($I_1 \\approx 0.045 I_0$).",
+    "citation": {
+      "label": "Wikipedia — Fraunhofer diffraction",
+      "url": "https://en.wikipedia.org/wiki/Fraunhofer_diffraction"
+    }
+  },
+  "sem1_phy_2024_43_q1_s9": {
+    "text": "Show that displacement vs. velocity graph of SHM is elliptical.",
+    "body": "For SHM: $x = A\\sin(\\omega t + \\phi)$ and $v = A\\omega\\cos(\\omega t + \\phi)$. Squaring and adding $\\frac{x}{A}$ and $\\frac{v}{A\\omega}$ yields $\\mathbf{\\frac{x^2}{A^2} + \\frac{v^2}{(A\\omega)^2} = 1}$, which is the equation of an **ellipse** in the $(x, v)$ plane.",
+    "citation": {
+      "label": "Wikipedia — Damped harmonic oscillator",
+      "url": "https://en.wikipedia.org/wiki/Harmonic_oscillator#Damped_harmonic_oscillator"
+    }
+  },
+  "sem1_phy_2024_43_q1_s10": {
+    "text": "Write down condition for the validity of ampere’s circuital law?",
+    "body": "**Validity Condition for Ampère's Circuital Law ($\\oint \\vec{B}\\cdot d\\vec{l} = \\mu_0 I_{\\text{enc}}$):** Holds strictly for **magnetostatics (steady, time-independent currents)** where charge density is constant ($\\nabla\\cdot\\vec{J} = 0$). For time-varying fields, Maxwell's displacement-current term $\\mu_0\\varepsilon_0\\frac{\\partial\\vec{E}}{\\partial t}$ must be added.",
+    "citation": {
+      "label": "Wikipedia — Ampère's circuital law",
+      "url": "https://en.wikipedia.org/wiki/Amp%C3%A8re%27s_circuital_law"
+    }
+  },
+  "sem1_phy_2024_43_q2_s1": {
+    "text": "Derive the differential equation for Damped Harmonic Oscillator. Give its solution. Differentiate between under damped, over damped and critically damped harmonic oscillation including graphical representation.",
+    "body": "From $m\\ddot{x} + b\\dot{x} + kx = 0$, set $2\\gamma = b/m$ and $\\omega_0^2 = k/m$:\n$$\\ddot{x} + 2\\gamma\\dot{x} + \\omega_0^2 x = 0 \\implies \\alpha = -\\gamma \\pm \\sqrt{\\gamma^2 - \\omega_0^2}$$\n- **Underdamped ($\\gamma < \\omega_0$):** $x(t) = A_0 e^{-\\gamma t}\\cos(\\omega_d t + \\phi)$, decays while oscillating.\n- **Critically damped ($\\gamma = \\omega_0$):** $x(t) = (A+Bt)e^{-\\gamma t}$, fastest non-oscillatory return to zero.\n- **Overdamped ($\\gamma > \\omega_0$):** $x(t) = Ae^{\\alpha_1 t} + Be^{\\alpha_2 t}$, slow non-oscillatory decay.",
+    "citation": {
+      "label": "Wikipedia — Damped harmonic oscillator",
+      "url": "https://en.wikipedia.org/wiki/Harmonic_oscillator#Damped_harmonic_oscillator"
+    }
+  },
+  "sem1_phy_2024_43_q2_s2": {
+    "text": "Explain Coriolis effect and its applications in weather system.",
+    "body": "**Coriolis Effect:** Apparent force $\\vec{F}_c = -2m(\\vec{\\omega}\\times\\vec{v})$ in a rotating frame. On Earth, it deflects winds to the right in the Northern Hemisphere and left in the Southern Hemisphere, shaping cyclones, anticyclones, trade winds, westerlies, and ocean gyres.",
+    "citation": {
+      "label": "Wikipedia — Coriolis force",
+      "url": "https://en.wikipedia.org/wiki/Coriolis_force"
+    }
+  },
+  "sem1_phy_2024_43_q4_s1": {
+    "text": "What is diffraction grating? Discuss the diffraction pattern due to a grating with intensities distribution curve.",
+    "body": "**Diffraction Grating:** Array of $N$ equidistant parallel slits of width $a$ and opaque spacing $b$ ($d = a+b$). Resultant intensity: $I(\\theta) = I_0\\left(\\frac{\\sin\\alpha}{\\alpha}\\right)^2\\left(\\frac{\\sin N\\beta}{\\sin\\beta}\\right)^2$, with sharp principal maxima at $(a+b)\\sin\\theta = m\\lambda$ and $(N-1)$ minima between consecutive principal maxima.",
+    "citation": {
+      "label": "Wikipedia — Diffraction grating",
+      "url": "https://en.wikipedia.org/wiki/Diffraction_grating"
+    }
+  },
+  "sem1_phy_2024_43_q5_s1": {
+    "text": "Write down Schrondiger equation for a particle in 1-D box given by \\( V(x) = 0, \\quad 0 &lt; x &lt; L \\) and \\( V(x)=\\infty, \\quad x &lt; 0 \\text{ and } x&gt; L \\). Solve it to obtain energy eigen values. Show that energy eigen values are discrete.",
+    "body": "Inside $0 < x < L$, $-\\frac{\\hbar^2}{2m}\\psi'' = E\\psi \\implies \\psi(x) = A\\sin(kx) + B\\cos(kx)$. Boundary conditions $\\psi(0) = 0 \\implies B = 0$ and $\\psi(L) = 0 \\implies kL = n\\pi$ ($n = 1, 2, 3, \\dots$) give quantized **discrete** energy eigenvalues $\\mathbf{E_n = \\frac{n^2 h^2}{8mL^2}}$, because only integer $n \\ge 1$ are allowed.",
+    "citation": {
+      "label": "Wikipedia — Particle in a box",
+      "url": "https://en.wikipedia.org/wiki/Particle_in_a_box"
+    }
+  },
+  "sem1_phy_2024_43_q6_s2": {
+    "text": "Draw the total energy (E) vs. wave number (k) curve for an electron in a solid.",
+    "body": "**$E$ vs. $k$ Curve for an Electron in a Solid (Extended Zone Scheme):** Follows the free-electron parabola $E = \\frac{\\hbar^2 k^2}{2m}$ everywhere **except** near Brillouin-zone boundaries $k = \\pm\\frac{n\\pi}{a}$, where Bragg reflection opens **forbidden band gaps** and flattens the slope ($dE/dk = 0$) at zone edges.",
+    "citation": {
+      "label": "Wikipedia — Kronig–Penney model",
+      "url": "https://en.wikipedia.org/wiki/Particle_in_a_one-dimensional_lattice"
+    }
+  },
+  "sem1_phy_2024_43_q7_s1": {
+    "text": "State Biot-Savart’s law. Apply it to derive an expression for magnetic flux density at the centre of a circular coil carrying current.",
+    "body": "**Biot–Savart Law:** $d\\vec{B} = \\frac{\\mu_0 I}{4\\pi}\\frac{d\\vec{l}\\times\\hat{r}}{r^2}$. At the center of a circular coil of radius $R$ with $N$ turns, $d\\vec{l} \\perp \\hat{r}$ and $r = R$ everywhere, so:\n$$B = N\\oint \\frac{\\mu_0 I\\,dl}{4\\pi R^2} = \\frac{\\mu_0 N I}{4\\pi R^2}(2\\pi R) = \\mathbf{\\frac{\\mu_0 N I}{2R}}$$",
+    "citation": {
+      "label": "Wikipedia — Biot–Savart law",
+      "url": "https://en.wikipedia.org/wiki/Biot%E2%80%93Savart_law"
+    }
+  },
+  "sem1_phy_2024_43_q7_s2": {
+    "text": "Distinguish among dia, para and ferro magnetic materials on the basis of orientation of atomic magnetic moments under the external magnetic fields.",
+    "body": "| Property | Diamagnetic | Paramagnetic | Ferromagnetic |\n|---|---|---|---|\n| Atomic dipoles | None (paired) | Permanent, random | Permanent, aligned in domains |\n| Under field $\\vec{B}$ | Weakly opposes $\\vec{B}$ | Weakly aligns with $\\vec{B}$ | Strongly aligns with $\\vec{B}$ |\n| Susceptibility $\\chi_m$ | Small, negative | Small, positive | Very large, positive |\n| Examples | Bi, Cu, $\\text{H}_2\\text{O}$ | Al, Pt, $\\text{O}_2$ | Fe, Co, Ni |",
+    "citation": {
+      "label": "Wikipedia — Paramagnetism",
+      "url": "https://en.wikipedia.org/wiki/Paramagnetism"
+    }
+  },
+  "sem1_phy_2024_43_q8_s1": {
+    "text": "Define Poynting vector. Use Maxwell’s equations to derive Poynting theorem.",
+    "body": "**Poynting Vector:** $\\vec{S} = \\vec{E} \\times \\vec{H}$ (units: $\\text{W/m}^2$).\nFrom $\\nabla\\cdot(\\vec{E}\\times\\vec{H}) = \\vec{H}\\cdot(\\nabla\\times\\vec{E}) - \\vec{E}\\cdot(\\nabla\\times\\vec{H})$ and Maxwell's curl equations ($\\nabla\\times\\vec{E}=-\\partial_t\\vec{B}$, $\\nabla\\times\\vec{H}=\\vec{J}+\\partial_t\\vec{D}$):\n$$-\\oint_A \\vec{S}\\cdot d\\vec{A} = \\frac{d}{dt}\\int_V \\frac{1}{2}(\\vec{E}\\cdot\\vec{D}+\\vec{B}\\cdot\\vec{H})\\,dV + \\int_V \\vec{E}\\cdot\\vec{J}\\,dV$$",
+    "citation": {
+      "label": "Wikipedia — Poynting's theorem",
+      "url": "https://en.wikipedia.org/wiki/Poynting%27s_theorem"
+    }
+  },
+  "sem1_phy_2024_43_q8_s2": {
+    "text": "State Faraday’s laws and Lenz’s law of electromagnetic induction. Write down the corresponding Maxwell’s equation.",
+    "body": "**Faraday's Law:** Induced emf equals the negative rate of change of magnetic flux: $\\mathcal{E} = -\\frac{d\\Phi_B}{dt}$.\n**Lenz's Law:** The induced current flows in the direction that opposes the change in flux producing it (the minus sign).\n**Differential Maxwell Form:** $\\mathbf{\\nabla \\times \\vec{E} = -\\dfrac{\\partial \\vec{B}}{\\partial t}}$.",
+    "citation": {
+      "label": "Wikipedia — Faraday's law of induction",
+      "url": "https://en.wikipedia.org/wiki/Faraday%27s_law_of_induction"
+    }
+  },
+  "sem1_phy_2023_44_q2_s1": {
+    "text": "Show that (i) electrostatic field is always normal to the surface of a conductor and (ii) electrostatic potential is always constant inside conductor.",
+    "body": "**(i) Field Normal to Conductor Surface:** In electrostatic equilibrium, free charges do not move along the surface, so the tangential component $E_t = 0$. Hence $\\vec{E}$ is strictly perpendicular (normal) to the surface.\n**(ii) Constant Potential Inside:** Inside a conductor $\\vec{E} = -\\nabla V = 0$, so integrating between any two interior points gives $V_B - V_A = -\\int_A^B \\vec{E}\\cdot d\\vec{l} = 0 \\implies V = \\text{constant}$.",
+    "citation": {
+      "label": "Wikipedia — Gauss's law",
+      "url": "https://en.wikipedia.org/wiki/Gauss%27s_law"
+    }
+  },
+  "sem1_phy_2023_44_q2_s2": {
+    "text": "If \\( \\vec{E} = a (y\\hat{\\mathbf{i}} - x\\hat{\\mathbf{j}}) \\) show if this electrostatic field can exist or not.",
+    "body": "An electrostatic field must be conservative, i.e., $\\nabla \\times \\vec{E} = 0$. For $\\vec{E} = a(y\\hat{i} - x\\hat{j})$:\n$$\\nabla \\times \\vec{E} = \\left(\\frac{\\partial E_y}{\\partial x} - \\frac{\\partial E_x}{\\partial y}\\right)\\hat{k} = (-a - a)\\hat{k} = -2a\\hat{k} \\ne 0$$\nSince the curl is nonzero (for $a \\ne 0$), **this electrostatic field cannot exist**.",
+    "citation": {
+      "label": "Wikipedia — Gauss's law",
+      "url": "https://en.wikipedia.org/wiki/Gauss%27s_law"
+    }
+  },
+  "sem1_phy_2023_44_q2_s3": {
+    "text": "The electric field E in the x-y plane is given by \\( \\vec{E} = 2cx\\hat{\\mathbf{i}} + ay\\hat{\\mathbf{j}} \\), where c and a are constant, what is the charge density responsible for this field?",
+    "body": "By Gauss's law in differential form: $\\rho = \\varepsilon_0(\\nabla\\cdot\\vec{E})$.\n$$\\nabla\\cdot\\vec{E} = \\frac{\\partial(2cx)}{\\partial x} + \\frac{\\partial(ay)}{\\partial y} = 2c + a$$\n**Final Answer:** $\\mathbf{\\rho = \\varepsilon_0(2c + a)}$ (uniform volume charge density).",
+    "citation": {
+      "label": "Wikipedia — Gauss's law",
+      "url": "https://en.wikipedia.org/wiki/Gauss%27s_law"
+    }
+  },
+  "sem1_phy_2023_44_q3_s1": {
+    "text": "A spherical conductor contain a uniform surface charge density \\(\\sigma\\) determine the field and potential due to charge distribution.",
+    "body": "For a conducting sphere of radius $R$ with uniform surface charge density $\\sigma$ (total charge $Q = 4\\pi R^2 \\sigma$):\n- **Inside ($r < R$):** $E = 0$, and $V = \\dfrac{\\sigma R}{\\varepsilon_0} = \\dfrac{Q}{4\\pi\\varepsilon_0 R}$ (constant).\n- **Outside ($r \\ge R$):** $E = \\dfrac{\\sigma R^2}{\\varepsilon_0 r^2} = \\dfrac{Q}{4\\pi\\varepsilon_0 r^2}$, and $V = \\dfrac{\\sigma R^2}{\\varepsilon_0 r} = \\dfrac{Q}{4\\pi\\varepsilon_0 r}$.",
+    "citation": {
+      "label": "Wikipedia — Gauss's law",
+      "url": "https://en.wikipedia.org/wiki/Gauss%27s_law"
+    }
+  },
+  "sem1_phy_2023_44_q3_s2": {
+    "text": "State Gauss’s law of electrostatics. Derive differential form of Gauss’s law.",
+    "body": "**Gauss's Law:** Total electric flux through any closed surface $S$ equals $\\frac{Q_{\\text{enc}}}{\\varepsilon_0}$: $\\oint_S \\vec{E}\\cdot d\\vec{A} = \\frac{1}{\\varepsilon_0}\\int_V \\rho\\,dV$.\nApplying the **Divergence Theorem** to the LHS gives $\\int_V (\\nabla\\cdot\\vec{E})\\,dV = \\int_V \\frac{\\rho}{\\varepsilon_0}\\,dV$. Since $V$ is arbitrary: $\\mathbf{\\nabla\\cdot\\vec{E} = \\dfrac{\\rho}{\\varepsilon_0}}$.",
+    "citation": {
+      "label": "Wikipedia — Gauss's law",
+      "url": "https://en.wikipedia.org/wiki/Gauss%27s_law"
+    }
+  },
+  "sem1_phy_2023_44_q4_s1": {
+    "text": "Obtain detailed boundary conditions on the electric field and electric displacement.",
+    "body": "**Electrostatic Boundary Conditions across an interface between media 1 and 2:**\n1. **Tangential $\\vec{E}$ (from $\\oint \\vec{E}\\cdot d\\vec{l} = 0$):** $\\mathbf{E_{1t} = E_{2t}}$ (continuous).\n2. **Normal $\\vec{D}$ (from Gaussian pillbox):** $\\mathbf{D_{1n} - D_{2n} = \\sigma_f}$ (where $\\sigma_f$ is free surface charge density; if $\\sigma_f = 0$, $D_{1n} = D_{2n}$).",
+    "citation": {
+      "label": "Wikipedia — Gauss's law",
+      "url": "https://en.wikipedia.org/wiki/Gauss%27s_law"
+    }
+  },
+  "sem1_phy_2023_44_q4_s2": {
+    "text": "What is electric dipole? Define its dipole moment.",
+    "body": "**Electric Dipole:** Two equal and opposite point charges $+q$ and $-q$ separated by a small displacement vector $\\vec{d}$ (pointing from $-q$ to $+q$).\n**Electric Dipole Moment:** $\\mathbf{\\vec{p} = q\\vec{d}}$ (SI unit: $\\text{C}\\cdot\\text{m}$).",
+    "citation": {
+      "label": "Wikipedia — Gauss's law",
+      "url": "https://en.wikipedia.org/wiki/Gauss%27s_law"
+    }
+  },
+  "sem1_phy_2023_44_q4_s3": {
+    "text": "Find expression for the field and potential due to electric dipole.",
+    "body": "In the far-field limit ($r \\gg d$) for a dipole $\\vec{p}$ along the $z$-axis:\n- **Potential:** $V(r,\\theta) = \\dfrac{1}{4\\pi\\varepsilon_0}\\dfrac{p\\cos\\theta}{r^2}$.\n- **Electric Field ($\\vec{E} = -\\nabla V$):**\n$$\\vec{E}(r,\\theta) = \\frac{p}{4\\pi\\varepsilon_0 r^3}\\left(2\\cos\\theta\\,\\hat{r} + \\sin\\theta\\,\\hat{\\theta}\\right)$$",
+    "citation": {
+      "label": "Wikipedia — Gauss's law",
+      "url": "https://en.wikipedia.org/wiki/Gauss%27s_law"
+    }
+  },
+  "sem1_phy_2023_44_q5_s1": {
+    "text": "Write brief technical notes on ferromagnetic, paramagnetic and diamagnetic material.",
+    "body": "| Property | Diamagnetic | Paramagnetic | Ferromagnetic |\n|---|---|---|---|\n| Atomic dipoles | None (paired) | Permanent, random | Permanent, aligned in domains |\n| Under field $\\vec{B}$ | Weakly opposes $\\vec{B}$ | Weakly aligns with $\\vec{B}$ | Strongly aligns with $\\vec{B}$ |\n| Susceptibility $\\chi_m$ | Small, negative | Small, positive | Very large, positive |\n| Examples | Bi, Cu, $\\text{H}_2\\text{O}$ | Al, Pt, $\\text{O}_2$ | Fe, Co, Ni |",
+    "citation": {
+      "label": "Wikipedia — Paramagnetism",
+      "url": "https://en.wikipedia.org/wiki/Paramagnetism"
+    }
+  },
+  "sem1_phy_2023_44_q5_s2": {
+    "text": "What is magnetic vector potential? A current distribution gives rise to magnetic vector potential, \\(\\vec{A}(x,y,z) = x^2y\\hat{\\mathbf{i}} + y^2x\\hat{\\mathbf{j}} - xyz\\hat{k}\\), find the magnetic field at \\((-1,2,3)\\).",
+    "body": "**Magnetic Vector Potential ($\\vec{A}$):** Auxiliary vector field defined such that $\\vec{B} = \\nabla \\times \\vec{A}$ (guarantees $\\nabla\\cdot\\vec{B} = 0$).\nGiven $\\vec{A} = x^2 y\\hat{i} + y^2 x\\hat{j} - xyz\\hat{k}$:\n- $B_x = \\partial_y A_z - \\partial_z A_y = -xz - 0 = -xz$\n- $B_y = \\partial_z A_x - \\partial_x A_z = 0 - (-yz) = yz$\n- $B_z = \\partial_x A_y - \\partial_y A_x = y^2 - x^2$\nEvaluate at $(-1, 2, 3)$:\n$$\\vec{B}(-1,2,3) = \\mathbf{3\\hat{i} + 6\\hat{j} + 3\\hat{k}} \\qquad (|\\vec{B}| = \\sqrt{54} \\approx 7.35)$$",
+    "citation": {
+      "label": "Wikipedia — Maxwell's equations",
+      "url": "https://en.wikipedia.org/wiki/Maxwell%27s_equations"
+    }
+  },
+  "sem1_phy_2023_44_q6_s1": {
+    "text": "Derive the expression for the energy stored in a magnetic field.",
+    "body": "**Energy Stored in a Magnetic Field:** Establishing current $I$ in an inductor $L$ requires work $W = \\int_0^I L i\\,di = \\frac{1}{2}LI^2$. Expressing $L = \\mu n^2 A l$ and $B = \\mu n I$ for a long solenoid gives magnetic energy density:\n$$u_B = \\frac{B^2}{2\\mu_0} = \\frac{1}{2}\\vec{B}\\cdot\\vec{H}, \\qquad U_B = \\int_V \\frac{B^2}{2\\mu_0}\\,dV$$",
+    "citation": {
+      "label": "Wikipedia — Poynting's theorem",
+      "url": "https://en.wikipedia.org/wiki/Poynting%27s_theorem"
+    }
+  },
+  "sem1_phy_2023_44_q6_s2": {
+    "text": "Starting from the Faraday’s law obtain its differential form. Establish the equivalence of Faraday’s law and motional emf.",
+    "body": "From $\\oint_C \\vec{E}\\cdot d\\vec{l} = -\\frac{d}{dt}\\int_S \\vec{B}\\cdot d\\vec{A}$, applying **Stokes' theorem** yields $\\int_S (\\nabla\\times\\vec{E})\\cdot d\\vec{A} = -\\int_S \\frac{\\partial\\vec{B}}{\\partial t}\\cdot d\\vec{A} \\implies \\mathbf{\\nabla\\times\\vec{E} = -\\frac{\\partial\\vec{B}}{\\partial t}}$.\nFor a conductor moving with velocity $\\vec{v}$ through a static $\\vec{B}$, the Lorentz force gives motional emf $\\mathcal{E} = \\oint (\\vec{v}\\times\\vec{B})\\cdot d\\vec{l} = -\\frac{d\\Phi_B}{dt}$, matching Faraday's flux rule.",
+    "citation": {
+      "label": "Wikipedia — Faraday's law of induction",
+      "url": "https://en.wikipedia.org/wiki/Faraday%27s_law_of_induction"
+    }
+  },
+  "sem1_phy_2023_44_q6_s3": {
+    "text": "State and discuss Lenz’s law.",
+    "body": "**Lenz's Law:** The direction of any induced current is always such that the magnetic field it creates **opposes the change in magnetic flux** that induced it. It is a direct consequence of **conservation of energy** (otherwise an induced current would reinforce the flux change and grow without bound).",
+    "citation": {
+      "label": "Wikipedia — Faraday's law of induction",
+      "url": "https://en.wikipedia.org/wiki/Faraday%27s_law_of_induction"
+    }
+  },
+  "sem1_phy_2023_44_q7_s1": {
+    "text": "Obtain the continuity equation for charge and use it to modify Ampere’s law to include displacement current.",
+    "body": "From charge conservation $\\frac{dQ}{dt} = -\\oint_S \\vec{J}\\cdot d\\vec{A}$, the divergence theorem gives the **continuity equation**: $\\nabla\\cdot\\vec{J} + \\frac{\\partial\\rho}{\\partial t} = 0$.\nTaking the divergence of static Ampère's law gives $0 = \\nabla\\cdot(\\nabla\\times\\vec{B}) = \\mu_0\\nabla\\cdot\\vec{J}$, violating continuity whenever $\\partial_t\\rho \\ne 0$. Using $\\rho = \\varepsilon_0\\nabla\\cdot\\vec{E}$, Maxwell added **displacement current** $\\vec{J}_d = \\varepsilon_0\\frac{\\partial\\vec{E}}{\\partial t}$:\n$$\\nabla\\times\\vec{B} = \\mu_0\\vec{J} + \\mu_0\\varepsilon_0\\frac{\\partial\\vec{E}}{\\partial t}$$",
+    "citation": {
+      "label": "Wikipedia — Ampère's circuital law",
+      "url": "https://en.wikipedia.org/wiki/Amp%C3%A8re%27s_circuital_law"
+    }
+  },
+  "sem1_phy_2023_44_q7_s2": {
+    "text": "State and derive Poynting’s theorem.",
+    "body": "**Poynting Vector:** $\\vec{S} = \\vec{E} \\times \\vec{H}$ (units: $\\text{W/m}^2$).\nFrom $\\nabla\\cdot(\\vec{E}\\times\\vec{H}) = \\vec{H}\\cdot(\\nabla\\times\\vec{E}) - \\vec{E}\\cdot(\\nabla\\times\\vec{H})$ and Maxwell's curl equations ($\\nabla\\times\\vec{E}=-\\partial_t\\vec{B}$, $\\nabla\\times\\vec{H}=\\vec{J}+\\partial_t\\vec{D}$):\n$$-\\oint_A \\vec{S}\\cdot d\\vec{A} = \\frac{d}{dt}\\int_V \\frac{1}{2}(\\vec{E}\\cdot\\vec{D}+\\vec{B}\\cdot\\vec{H})\\,dV + \\int_V \\vec{E}\\cdot\\vec{J}\\,dV$$",
+    "citation": {
+      "label": "Wikipedia — Poynting's theorem",
+      "url": "https://en.wikipedia.org/wiki/Poynting%27s_theorem"
+    }
+  },
+  "sem1_phy_2023_44_q8_s2": {
+    "text": "For a plane wave given as \\( \\vec{E}(\\vec{x},t) = A \\sin(\\vec{k}.\\vec{\\mathbf{x}} - \\omega t)\\) find (i) the magnetic field (ii) direction of propagation (iii) Poynting vector and (iv) the energy density.",
+    "body": "For plane wave $\\vec{E}(\\vec{x},t) = \\vec{A}\\sin(\\vec{k}\\cdot\\vec{x} - \\omega t)$ in free space ($\\omega = ck$, $\\vec{k}\\cdot\\vec{A} = 0$):\n- **(i) Magnetic field:** $\\vec{B} = \\frac{1}{\\omega}(\\vec{k}\\times\\vec{E}) = \\frac{1}{c}(\\hat{k}\\times\\vec{A})\\sin(\\vec{k}\\cdot\\vec{x} - \\omega t)$.\n- **(ii) Direction of propagation:** Along unit vector $\\hat{k} = \\vec{k}/|\\vec{k}|$.\n- **(iii) Poynting vector:** $\\vec{S} = \\frac{1}{\\mu_0}(\\vec{E}\\times\\vec{B}) = c\\varepsilon_0 A^2 \\sin^2(\\vec{k}\\cdot\\vec{x} - \\omega t)\\,\\hat{k}$.\n- **(iv) Energy density:** $u = \\frac{1}{2}\\varepsilon_0 E^2 + \\frac{1}{2\\mu_0}B^2 = \\varepsilon_0 A^2 \\sin^2(\\vec{k}\\cdot\\vec{x} - \\omega t)$ (time average $\\langle u\\rangle = \\frac{1}{2}\\varepsilon_0 A^2$).",
+    "citation": {
+      "label": "Wikipedia — Maxwell's equations",
+      "url": "https://en.wikipedia.org/wiki/Maxwell%27s_equations"
+    }
+  },
+  "sem1_phy_2023_44_q9_s1": {
+    "text": "Starting with general Maxwell’s equation derive Maxwell’s equation in a linear medium with permittivity \\(\\epsilon\\) and permeability \\(\\mu\\).",
+    "body": "In a linear isotropic medium with $\\vec{D} = \\varepsilon\\vec{E}$ and $\\vec{B} = \\mu\\vec{H}$ (free charge $\\rho_f$, free current $\\vec{J}_f$):\n1. $\\nabla\\cdot\\vec{D} = \\rho_f$\n2. $\\nabla\\cdot\\vec{B} = 0$\n3. $\\nabla\\times\\vec{E} = -\\dfrac{\\partial\\vec{B}}{\\partial t}$\n4. $\\nabla\\times\\vec{H} = \\vec{J}_f + \\dfrac{\\partial\\vec{D}}{\\partial t}$\nIn a source-free region, waves propagate at speed $v = \\frac{1}{\\sqrt{\\mu\\varepsilon}}$.",
+    "citation": {
+      "label": "Wikipedia — Maxwell's equations",
+      "url": "https://en.wikipedia.org/wiki/Maxwell%27s_equations"
+    }
+  },
+  "sem1_phy_2023_44_q9_s2": {
+    "text": "Write a technical note on the Method of Images. Mention the significance of uniqueness theorem as a basis for the method.",
+    "body": "**Method of Images:** Replaces an electrostatic boundary-value problem (e.g., a point charge $+q$ near a grounded conducting plane) with a simpler system of fictitious **image charges** placed outside the region of interest (e.g., $-q$ at the mirror position) that produce the exact same boundary potentials.\n**Role of the Uniqueness Theorem:** Because Poisson's equation with specified boundary conditions has a **unique** solution, the field produced by the real + image charges in the physical region is guaranteed to be the **only exact solution**.",
+    "citation": {
+      "label": "Wikipedia — Method of images",
+      "url": "https://en.wikipedia.org/wiki/Method_of_images"
+    }
+  },
+  "sem1_phy_2023_45_q1_s1": {
+    "text": "Define impedance.",
+    "body": "**Impedance ($Z$):** The total opposition offered by a circuit or mechanical/acoustic medium to an alternating sinusoidal driving force or voltage. In AC circuits, $Z = R + j(X_L - X_C)$ (SI unit: ohm, $\\Omega$).",
+    "citation": {
+      "label": "Wikipedia — Damped harmonic oscillator",
+      "url": "https://en.wikipedia.org/wiki/Harmonic_oscillator#Damped_harmonic_oscillator"
+    }
+  },
+  "sem1_phy_2023_45_q1_s2": {
+    "text": "Define acoustic waves.",
+    "body": "**Acoustic Waves:** Longitudinal mechanical pressure waves that propagate through a compressible medium (gas, liquid, or solid) via alternating compressions and rarefactions. Human audible range: $20\\text{ Hz}$–$20\\text{ kHz}$.",
+    "citation": {
+      "label": "Wikipedia — Standing wave",
+      "url": "https://en.wikipedia.org/wiki/Standing_wave"
+    }
+  },
+  "sem1_phy_2023_45_q1_s3": {
+    "text": "Define Fermi level.",
+    "body": "**Fermi Level ($E_F$):** The energy level at which the probability of occupation by an electron is exactly $0.50$ at any temperature $T > 0$, equal to the highest occupied state at $T = 0\\text{ K}$.",
+    "citation": {
+      "label": "Wikipedia — Fermi–Dirac statistics",
+      "url": "https://en.wikipedia.org/wiki/Fermi%E2%80%93Dirac_statistics"
+    }
+  },
+  "sem1_phy_2023_45_q1_s4": {
+    "text": "Define wave particle duality.",
+    "body": "**Wave–Particle Duality:** Quantum entities such as photons and electrons exhibit both wave properties (interference, diffraction) and particle properties (discrete energy/momentum exchange), linked by de Broglie's relation $\\lambda = h/p$.",
+    "citation": {
+      "label": "Wikipedia — Wave function",
+      "url": "https://en.wikipedia.org/wiki/Wave_function"
+    }
+  },
+  "sem1_phy_2023_45_q1_s5": {
+    "text": "What are intrinsic semiconductors?",
+    "body": "**Intrinsic Semiconductors:** Chemically pure, undoped semiconductors (such as pure Si or Ge) where electrons and holes are generated solely by thermal excitation across the bandgap, so $n = p = n_i$.",
+    "citation": {
+      "label": "Wikipedia — Fermi–Dirac statistics",
+      "url": "https://en.wikipedia.org/wiki/Fermi%E2%80%93Dirac_statistics"
+    }
+  },
+  "sem1_phy_2023_45_q1_s6": {
+    "text": "Define Huygens' Principle.",
+    "body": "**Huygens' Principle:** Every point on a primary wavefront acts as a source of secondary spherical wavelets spreading forward at the wave speed; the new wavefront is the forward envelope (common tangent) to these secondary wavelets.",
+    "citation": {
+      "label": "Wikipedia — Huygens–Fresnel principle",
+      "url": "https://en.wikipedia.org/wiki/Huygens%E2%80%93Fresnel_principle"
+    }
+  },
+  "sem1_phy_2023_45_q1_s8": {
+    "text": "What do you mean by standing waves?",
+    "body": "**Standing (Stationary) Waves:** Formed by the superposition of two coherent waves of equal frequency and amplitude traveling in opposite directions, producing fixed **nodes** (zero amplitude) and **antinodes** (maximum amplitude) with no net energy transfer.",
+    "citation": {
+      "label": "Wikipedia — Standing wave",
+      "url": "https://en.wikipedia.org/wiki/Standing_wave"
+    }
+  },
+  "sem1_phy_2023_45_q1_s9": {
+    "text": "Two objects absolutely identical by their physical appearance, i.e., shape, size and colour. One of them is made up of metal and other one is of semi-conducting material. Suggest a suitable way to differentiate between them.",
+    "body": "**Test:** Measure **electrical resistance (resistivity) as temperature increases**:\n- **Metal:** Resistance **increases** with temperature (positive temperature coefficient, $\\alpha > 0$) due to increased lattice phonon scattering.\n- **Semiconductor:** Resistance **decreases** rapidly with temperature (negative temperature coefficient, $\\alpha < 0$) because carrier concentration rises exponentially across the bandgap.",
+    "citation": {
+      "label": "Wikipedia — Fermi–Dirac statistics",
+      "url": "https://en.wikipedia.org/wiki/Fermi%E2%80%93Dirac_statistics"
+    }
+  },
+  "sem1_phy_2023_45_q1_s10": {
+    "text": "A wave along a string is represented by \\( y = 0.02 \\sin(30t - 4.0x) \\) meter Where \\( x \\) is in meter and \\( t \\) is in second. What is the frequency of the wave?",
+    "body": "Compare $y = 0.02\\sin(30t - 4.0x)$ with $y = A\\sin(\\omega t - kx)$: $\\omega = 30\\text{ rad/s}$.\n$$f = \\frac{\\omega}{2\\pi} = \\frac{30}{2\\pi} \\approx \\mathbf{4.77\\text{ Hz}}$$",
+    "citation": {
+      "label": "Wikipedia — Standing wave",
+      "url": "https://en.wikipedia.org/wiki/Standing_wave"
+    }
+  },
+  "sem1_phy_2023_45_q2_s1": {
+    "text": "Derive the equation of motion of a damped harmonic oscillator. Discuss cases of heavy and critical damping.",
+    "body": "From $m\\ddot{x} + b\\dot{x} + kx = 0$, set $2\\gamma = b/m$ and $\\omega_0^2 = k/m$:\n$$\\ddot{x} + 2\\gamma\\dot{x} + \\omega_0^2 x = 0 \\implies \\alpha = -\\gamma \\pm \\sqrt{\\gamma^2 - \\omega_0^2}$$\n- **Underdamped ($\\gamma < \\omega_0$):** $x(t) = A_0 e^{-\\gamma t}\\cos(\\omega_d t + \\phi)$, decays while oscillating.\n- **Critically damped ($\\gamma = \\omega_0$):** $x(t) = (A+Bt)e^{-\\gamma t}$, fastest non-oscillatory return to zero.\n- **Overdamped ($\\gamma > \\omega_0$):** $x(t) = Ae^{\\alpha_1 t} + Be^{\\alpha_2 t}$, slow non-oscillatory decay.",
+    "citation": {
+      "label": "Wikipedia — Damped harmonic oscillator",
+      "url": "https://en.wikipedia.org/wiki/Harmonic_oscillator#Damped_harmonic_oscillator"
+    }
+  },
+  "sem1_phy_2023_45_q3_s1": {
+    "text": "Show that diameter (\\( D_n \\)) of \\( n \\)th dark ring in Newton's ring is related by the relation \\( D_n = 2\\sqrt{n\\lambda R} \\) Where \\( n = 1, 2, 3, \\ldots \\), \\( \\lambda = \\) wavelength of the incident light and \\( R = \\) radius of planoconvex lens.",
+    "body": "For air film thickness $t = \\frac{r^2}{2R} = \\frac{D^2}{8R}$ between a plano-convex lens (radius $R$) and flat glass plate, reflected light picks up a $\\lambda/2$ phase shift at the lower surface. Dark rings occur for $2t = n\\lambda$:\n$$\\frac{D_n^2}{4R} = n\\lambda \\implies \\mathbf{D_n = 2\\sqrt{n\\lambda R}}, \\qquad n = 0, 1, 2, \\dots$$",
+    "citation": {
+      "label": "Wikipedia — Newton's rings",
+      "url": "https://en.wikipedia.org/wiki/Newton%27s_rings"
+    }
+  },
+  "sem1_phy_2023_45_q3_s2": {
+    "text": "In Newton's ring experiment, the diameter of the 15th ring was found to be 0.59 cm and that of the 5th ring was 0.336 cm. If the radius of the planoconvex lens is 100cm, calculate the wavelength of light used.",
+    "body": "**Given:** $D_{15} = 0.59\\text{ cm}$, $D_5 = 0.336\\text{ cm}$, $p = 15 - 5 = 10$, $R = 100\\text{ cm}$.\n$$\\lambda = \\frac{D_{15}^2 - D_5^2}{4pR} = \\frac{0.59^2 - 0.336^2}{4 \\times 10 \\times 100} = \\frac{0.3481 - 0.112896}{4000} = 5.88 \\times 10^{-5}\\text{ cm} = \\mathbf{5880\\text{ Å} = 588\\text{ nm}}$$",
+    "citation": {
+      "label": "Wikipedia — Newton's rings",
+      "url": "https://en.wikipedia.org/wiki/Newton%27s_rings"
+    }
+  },
+  "sem1_phy_2023_45_q4_s1": {
+    "text": "Establish the relation between Einstein's A and B coefficients.",
+    "body": "Consider a two-level atomic system ($E_1 < E_2$, $E_2 - E_1 = h\\nu$) in thermal equilibrium at temperature $T$ with radiation density $u(\\nu)$. Equating upward and downward transition rates:\n$$N_1 B_{12} u(\\nu) = N_2\\left[A_{21} + B_{21} u(\\nu)\\right] \\implies u(\\nu) = \\frac{A_{21}/B_{21}}{\\frac{N_1}{N_2}\\frac{B_{12}}{B_{21}} - 1}$$\nBy Boltzmann statistics $\\frac{N_1}{N_2} = e^{h\\nu/(k_B T)}$. Comparing with **Planck's radiation law** $u(\\nu) = \\frac{8\\pi h\\nu^3}{c^3}\\frac{1}{e^{h\\nu/(k_B T)} - 1}$:\n1. **$B_{12} = B_{21}$** (absorption and stimulated emission probabilities are equal).\n2. **$\\dfrac{A_{21}}{B_{21}} = \\dfrac{8\\pi h\\nu^3}{c^3}$** (spontaneous-to-stimulated ratio grows as $\\nu^3$).",
+    "citation": {
+      "label": "Wikipedia — Einstein coefficients",
+      "url": "https://en.wikipedia.org/wiki/Einstein_coefficients"
+    }
+  },
+  "sem1_phy_2023_45_q5_s1": {
+    "text": "Derive Fresnel equations.",
+    "body": "**Fresnel Equations:** Give amplitude reflection ($r$) and transmission ($t$) coefficients at a planar boundary between media of refractive indices $n_1, n_2$ (incident angle $\\theta_i$, refracted angle $\\theta_t$) from tangential $\\vec{E}$ and $\\vec{H}$ continuity:\n- **TE (s-polarized):** $r_s = \\dfrac{n_1\\cos\\theta_i - n_2\\cos\\theta_t}{n_1\\cos\\theta_i + n_2\\cos\\theta_t}$, $\\; t_s = \\dfrac{2n_1\\cos\\theta_i}{n_1\\cos\\theta_i + n_2\\cos\\theta_t}$.\n- **TM (p-polarized):** $r_p = \\dfrac{n_2\\cos\\theta_i - n_1\\cos\\theta_t}{n_2\\cos\\theta_i + n_1\\cos\\theta_t}$, $\\; t_p = \\dfrac{2n_1\\cos\\theta_i}{n_2\\cos\\theta_i + n_1\\cos\\theta_t}$.",
+    "citation": {
+      "label": "Wikipedia — Fresnel equations",
+      "url": "https://en.wikipedia.org/wiki/Fresnel_equations"
+    }
+  },
+  "sem1_phy_2023_45_q5_s2": {
+    "text": "Define reflectance and transmittance.",
+    "body": "**Reflectance ($R$):** Fraction of incident optical power reflected at an interface: $R = |r|^2 = \\frac{I_r}{I_i}$.\n**Transmittance ($T$):** Fraction of incident optical power transmitted: $T = \\frac{n_2\\cos\\theta_t}{n_1\\cos\\theta_i}|t|^2 = \\frac{I_t}{I_i}$. For a lossless interface, energy conservation requires $R + T = 1$.",
+    "citation": {
+      "label": "Wikipedia — Fresnel equations",
+      "url": "https://en.wikipedia.org/wiki/Fresnel_equations"
+    }
+  },
+  "sem1_phy_2023_45_q6_s1": {
+    "text": "Define Bloch's theorem for particles in a periodic potential.",
+    "body": "**Bloch's Theorem:** For an electron in a periodic potential $V(x+a)=V(x)$, the eigenfunctions are $\\psi_k(x) = u_k(x)e^{ikx}$ where $u_k(x+a) = u_k(x)$ shares the lattice periodicity.",
+    "citation": {
+      "label": "Wikipedia — Bloch's theorem",
+      "url": "https://en.wikipedia.org/wiki/Bloch%27s_theorem"
+    }
+  },
+  "sem1_phy_2023_45_q6_s2": {
+    "text": "Discuss Kronig-Penney model in detail.",
+    "body": "**Kronig–Penney Model:** Solves the 1D Schrödinger equation in a periodic array of square potential barriers ($V_0$, width $b$, well width $a$). In the delta-barrier limit ($P = maV_0b/\\hbar^2$), allowed energies obey $P\\frac{\\sin(\\alpha a)}{\\alpha a} + \\cos(\\alpha a) = \\cos(ka)$, producing **allowed energy bands** where $|\\text{LHS}| \\le 1$ and **forbidden band gaps** where $|\\text{LHS}| > 1$.",
+    "citation": {
+      "label": "Wikipedia — Kronig–Penney model",
+      "url": "https://en.wikipedia.org/wiki/Particle_in_a_one-dimensional_lattice"
+    }
+  },
+  "sem1_phy_2023_45_q7_s1": {
+    "text": "Showing neat ray diagram, discuss Newton's rings experiment.",
+    "body": "**Newton's Rings Experiment:** Monochromatic sodium light reflects off a 45° glass plate vertically onto a plano-convex lens resting on a flat glass plate. Interference between light reflected from the bottom of the lens and the top of the glass plate creates concentric circular rings observed through a travelling microscope. Measuring diameters $D_{n+p}$ and $D_n$ yields $\\lambda = \\frac{D_{n+p}^2 - D_n^2}{4pR}$.",
+    "citation": {
+      "label": "Wikipedia — Newton's rings",
+      "url": "https://en.wikipedia.org/wiki/Newton%27s_rings"
+    }
+  },
+  "sem1_phy_2023_45_q7_s2": {
+    "text": "Derive the expression for diameter of dark rings in Newton's ring.",
+    "body": "For air film thickness $t = \\frac{r^2}{2R} = \\frac{D^2}{8R}$ between a plano-convex lens (radius $R$) and flat glass plate, reflected light picks up a $\\lambda/2$ phase shift at the lower surface. Dark rings occur for $2t = n\\lambda$:\n$$\\frac{D_n^2}{4R} = n\\lambda \\implies \\mathbf{D_n = 2\\sqrt{n\\lambda R}}, \\qquad n = 0, 1, 2, \\dots$$",
+    "citation": {
+      "label": "Wikipedia — Newton's rings",
+      "url": "https://en.wikipedia.org/wiki/Newton%27s_rings"
+    }
+  },
+  "sem1_phy_2023_45_q9_s1": {
+    "text": "Suppose a particle is trapped in the given potential \\( V(x) = \\begin{cases} 0; &amp; \\text{if } 0 \\le x \\le a \\\\ \\infty; &amp; \\text{if otherwise} \\end{cases} \\) <br/>Derive an expression for normalized wave function for this particle. What is the expectation value \\( &lt; x&gt; \\) of the position of this particle?",
+    "body": "Inside $0 \\le x \\le a$, $\\psi_n(x) = A\\sin\\!\\left(\\frac{n\\pi x}{a}\\right)$ ($n = 1, 2, 3, \\dots$).\n**1. Normalize:** $\\int_0^a A^2 \\sin^2\\!\\left(\\frac{n\\pi x}{a}\\right)dx = A^2 \\cdot \\frac{a}{2} = 1 \\implies A = \\sqrt{\\frac{2}{a}}$.\n$$\\psi_n(x) = \\sqrt{\\frac{2}{a}}\\sin\\!\\left(\\frac{n\\pi x}{a}\\right)$$\n**2. Expectation Value $\\langle x \\rangle$:**\n$$\\langle x \\rangle = \\frac{2}{a}\\int_0^a x\\sin^2\\!\\left(\\frac{n\\pi x}{a}\\right)dx = \\frac{1}{a}\\int_0^a x\\left[1 - \\cos\\!\\left(\\frac{2n\\pi x}{a}\\right)\\right]dx = \\mathbf{\\frac{a}{2}}$$\n*(Follows immediately from symmetry of $|\\psi_n(x)|^2$ about the midpoint $x = a/2$.)*",
+    "citation": {
+      "label": "Wikipedia — Particle in a box",
+      "url": "https://en.wikipedia.org/wiki/Particle_in_a_box"
+    }
   }
 }
