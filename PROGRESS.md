@@ -11,13 +11,13 @@ Run `npm test` (or `node scripts/audit_answers.mjs`) to reproduce:
 | Examination papers | 508 | 508 | 0 |
 | Subjects | 125 | 125 | 0 |
 | Total subquestions | 12,738 | 12,738 | 0 |
-| Total `src/data/solutions.json` entries | **5,172** | 5,140 | +32 |
+| Total `src/data/solutions.json` entries | **5,223** | 5,172 | +51 |
 | Referenced MCQ answers | **3,731** | 3,731 | 0 |
-| Referenced written answers | **1,234** | 1,202 | +32 |
+| Referenced written answers | **1,285** | 1,234 | +51 |
 | Referenced but ungraded MCQs | **207** | 207 | 0 |
 | Unverified study notes | **0** | 0 | 0 |
 | Missing question statements | 110 | 110 | 0 |
-| Missing solutions | **7,456** | 7,488 | -32 |
+| Missing solutions | **7,405** | 7,456 | -51 |
 
 Note: Solutions are academically referenced study solutions, not official BEU answer keys.
 
@@ -26,7 +26,11 @@ Note: Solutions are academically referenced study solutions, not official BEU an
 ### Lint Cleanup (`32c8426`) — 0 Warnings, 0 Errors
 - Fixed all 14 pre-existing `oxlint` warnings across `scripts/audit_math_formatting.cjs`, `scripts/extract_data.cjs`, `scripts/verify_app.cjs`, `src/utils/formatters.ts`, `src/context/ThemeContext.tsx`, `src/pages/BookmarksPage.tsx`, `src/pages/HistoryPage.tsx`, `src/pages/PracticeModePage.tsx`, and `src/components/search/SearchModal.tsx`.
 
-### Written Batch 102 (current) — 32 Engineering Graphics & Design (2024–2026) Solutions
+### Written Batch 103 (current) — 51 Engineering Graphics & Design (2019–2022) Solutions (100% of `egd`!)
+- **`sem1_egd_2019_75`** (8/8), **`sem1_egd_2020_74`** (18/18), **`sem1_egd_2021_73`** (8/8), **`sem1_egd_2022_71`** (9/9), **`sem1_egd_2022_72`** (8/8): Point/line projections (`d=50 mm`, `x=y=z=34.64 mm`, `TL=84.85 mm`), rhombus square tilt (`53.13°`), cube diagonal, hexagonal prism cross hole, sectioned cone, Catmull–Rom surface of revolution (`(3.0625, 1.0313, 1.7862)`), ISI sheet sizes, lettering/dimensioning, comparative miles/km scale (`16 cm / 14.92 cm`), ellipse directrix-focus & arcs-of-circles, tilted cycloids, square pyramid frustum (`154.11 / 77.06 mm`), transition piece triangulation, and isometric cones/frusta. Missing-figure items explicitly noted without fabricating dimensions.
+- **MILESTONE:** **100%** of all non-empty questions across **9 first-year subjects: `iwd`, `pp`, `pps`, `math1`, `math2`, `phy`, `bee`, `electronics`, and `egd`!** **5,223 total solutions (1,285 written answers)!**
+
+### Written Batch 102 (`387f272`) — 32 Engineering Graphics & Design (2024–2026) Solutions
 - **`sem1_egd_2026_100217`** (9/9), **`sem1_egd_2025_15`** (4/4), **`sem1_egd_2025_11`** (2/2), **`sem1_egd_2024_33`** (7/7), **`sem1_egd_2024_25`** (10/10): Diagonal scales (`127 mm` for 5 yd, `125 mm` for 500 m), ellipse foci (`42.43 mm`), hypocycloids (`72°`, `102.86°`), line projections (`TL = 76.16 mm`, `θ = 38.0°`, `φ = 31.4°`), profile-plane line, hexagonal/pentagonal planes & solids, cone development (`141.81°`), regular heptagon (`s = 52.07 mm`), AutoCAD command sequence, CAD layers, and planar projection theory. Missing-figure items explicitly note the missing reference figure and provide exact construction steps without fabricating dimensions. All 12 Wikipedia URLs verified HTTP 200.
 
 ### Written Batch 101 (`463222d`) — 47 Basic Electronics (`2020_57` & `2020_58`) Solutions (100% of `electronics`!)
