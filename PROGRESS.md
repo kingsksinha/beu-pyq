@@ -11,13 +11,13 @@ Run `npm test` (or `node scripts/audit_answers.mjs`) to reproduce:
 | Examination papers | 508 | 508 | 0 |
 | Subjects | 125 | 125 | 0 |
 | Total subquestions | 12,738 | 12,738 | 0 |
-| Total `src/data/solutions.json` entries | **4,930** | 4,902 | +28 |
+| Total `src/data/solutions.json` entries | **4,958** | 4,930 | +28 |
 | Referenced MCQ answers | **3,731** | 3,731 | 0 |
-| Referenced written answers | **992** | 964 | +28 |
+| Referenced written answers | **1,020** | 992 | +28 |
 | Referenced but ungraded MCQs | **207** | 207 | 0 |
 | Unverified study notes | **0** | 0 | 0 |
 | Missing question statements | 110 | 110 | 0 |
-| Missing solutions | **7,698** | 7,726 | -28 |
+| Missing solutions | **7,670** | 7,698 | -28 |
 
 Note: Solutions are academically referenced study solutions, not official BEU answer keys.
 
@@ -26,7 +26,11 @@ Note: Solutions are academically referenced study solutions, not official BEU an
 ### Lint Cleanup (`32c8426`) — 0 Warnings, 0 Errors
 - Fixed all 14 pre-existing `oxlint` warnings across `scripts/audit_math_formatting.cjs`, `scripts/extract_data.cjs`, `scripts/verify_app.cjs`, `src/utils/formatters.ts`, `src/context/ThemeContext.tsx`, `src/pages/BookmarksPage.tsx`, `src/pages/HistoryPage.tsx`, `src/pages/PracticeModePage.tsx`, and `src/components/search/SearchModal.tsx`.
 
-### Written Batch 95 (current) — 28 Engineering Mathematics-1 (2024) Solutions
+### Written Batch 96 (current) — 28 Engineering Mathematics-1 (`2024_32`) Solutions (Crossed 1,000 Written!)
+- **`sem1_math1_2024_32`** (28/28): Continuity of $\sin^2 x$, Rolle's theorem cusp check (`q1_s2`), comparison test, $\Gamma(-5/2)=-8\sqrt{\pi}/15$, period $2L/|n|$, linear independence (`det = 2`, verified), spectral radius (`1`), orthogonal $\det=\pm 1$, MVT (`2 ± 2/√3`), extrema (`-26, -8, -10`), parabola evolute (`27ay^2 = 4(x-2a)^3`), $\int_0^{\pi/2}\sqrt{\tan\theta}\,d\theta = \pi/\sqrt{2}$, radius of convergence (`1`), Taylor expansion about `x=2`, half-range sine series of $\pi-x$, Cramer's rule (`1, -1, 2`), singular matrix check (`R3 = R1 + R2`, `det = 0`, no inverse!), subspace dimension/basis, nullity (`1`), eigenvectors, and 3×3 diagonalization (`5, -3, -3`). All matrix calculations verified in Node.
+- **Milestone:** **1,020 referenced written answers** (up from 547)!
+
+### Written Batch 95 (`98f7b14`) — 28 Engineering Mathematics-1 (2024) Solutions
 - **`sem1_math1_2024_29`** (14/14) & **`sem1_math1_2024_30`** (14/14): Vector space vs subspace, rank/row/column space, Cayley–Hamilton, Jacobian, Gauss–Jordan inverse, Hermitian/Skew-Hermitian/Unitary, Rank–Nullity proof, eigenvalues/eigenvectors, Rolle's theorem, Beta–Gamma relation, two-variable Taylor series, double/polar integrals, $\Gamma(n+1)=n!$, solid of revolution, $\int_0^\infty e^{-ax}\sin bx\,dx = b/(a^2+b^2)$, L'Hôpital limit (`1/3`), absolute extrema (`25` / `5`), Alternating Series Test (conditional convergence), Maclaurin series, Fourier sine series, 3×3 matrix inverse (`det = 1`, verified in Node), symmetric diagonalization, saddle point `(0,0)`, Lagrange constraint note (literal `x^2 - 9 = 0` unbounded vs circular `±3√5`), and Integral Test (`p > 1`). All 17 new Wikipedia citation URLs verified HTTP 200.
 
 ### Written Batch 94 (`9c2df9d`) — 38 Basic Electrical Engineering (2021) Solutions (100% of `bee`!)
