@@ -11,13 +11,13 @@ Run `npm test` (or `node scripts/audit_answers.mjs`) to reproduce:
 | Examination papers | 508 | 508 | 0 |
 | Subjects | 125 | 125 | 0 |
 | Total subquestions | 12,738 | 12,738 | 0 |
-| Total `src/data/solutions.json` entries | **4,753** | 4,702 | +51 |
+| Total `src/data/solutions.json` entries | **4,791** | 4,753 | +38 |
 | Referenced MCQ answers | **3,731** | 3,731 | 0 |
-| Referenced written answers | **815** | 764 | +51 |
+| Referenced written answers | **853** | 815 | +38 |
 | Referenced but ungraded MCQs | **207** | 207 | 0 |
 | Unverified study notes | **0** | 0 | 0 |
 | Missing question statements | 110 | 110 | 0 |
-| Missing solutions | **7,875** | 7,926 | -51 |
+| Missing solutions | **7,837** | 7,875 | -38 |
 
 Note: Solutions are academically referenced study solutions, not official BEU answer keys.
 
@@ -26,7 +26,11 @@ Note: Solutions are academically referenced study solutions, not official BEU an
 ### Lint Cleanup (`32c8426`) — 0 Warnings, 0 Errors
 - Fixed all 14 pre-existing `oxlint` warnings across `scripts/audit_math_formatting.cjs`, `scripts/extract_data.cjs`, `scripts/verify_app.cjs`, `src/utils/formatters.ts`, `src/context/ThemeContext.tsx`, `src/pages/BookmarksPage.tsx`, `src/pages/HistoryPage.tsx`, `src/pages/PracticeModePage.tsx`, and `src/components/search/SearchModal.tsx`.
 
-### Written Batch 90 (current) — 51 Engineering Physics (2023–2024) Solutions
+### Written Batch 91 (current) — 38 Engineering Physics (2022) Solutions (100% of `phy`!)
+- **`sem1_phy_2022_46`** (23/23) & **`sem1_phy_2022_47`** (15/15): Electric polarization, Laplace's equation, displacement current, bound charges, diamagnetism, VSWR, skin effect, motional/transformer emf, conduction vs convection current, retarded potential, charged ring axial field, normal-incidence EM transmission coefficient, grounded sphere image charge, Faraday cage, continuity equation, Poynting theorem, dielectric/conductor boundary conditions, spherical cloud field/potential, finite solenoid $|H|$ ($69.64$ / $36.77\text{ A/m}$), Laplace tests, hollow cylinder $H(r)$, mobility units, direct bandgap examples, expectation value, uncertainty principle ($5.27 \times 10^{-31}\text{ kg}\cdot\text{m/s}$), carrier diffusion, Si equilibrium $n_0$ ($1.80 \times 10^{15}\text{ cm}^{-3}$), Kronig–Penney, PIN/APD, non-radiative recombination (SRH, Auger, surface), effective mass, and LEDs. All numericals verified in Node; all 8 new Wikipedia citation URLs verified HTTP 200.
+- **Milestone:** **100%** of all non-empty questions across **`iwd`, `pp`, `pps`, `math2`, and `phy`** are now solved!
+
+### Written Batch 90 (`121de90`) — 51 Engineering Physics (2023–2024) Solutions
 - **`sem1_phy_2024_43`** (13/13), **`sem1_phy_2023_44`** (18/18), **`sem1_phy_2023_45`** (20/20): Fermi energy, Fraunhofer single-slit & grating, SHM ellipse, Ampère's law & displacement current, damped oscillator, Coriolis effect, 1D box normalization & $\langle x \rangle = a/2$, Biot–Savart circular coil, dia/para/ferro, Poynting theorem, Faraday/Lenz laws, electrostatics & conductor boundary conditions, dipole field/potential, vector potential curl $\vec{B}(-1,2,3)=3\hat{i}+6\hat{j}+3\hat{k}$, magnetic energy density, plane wave relations, method of images, string wave frequency ($4.77\text{ Hz}$), Newton's rings wavelength ($5880\text{ Å}$), Einstein A & B coefficients, Fresnel equations, Bloch's theorem, and Kronig–Penney model. All numericals verified in Node; all 9 new Wikipedia citation URLs verified HTTP 200.
 
 ### Written Batch 89 (`4838e99`) — 30 Engineering Physics (2025) Solutions

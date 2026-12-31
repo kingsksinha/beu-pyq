@@ -65336,5 +65336,309 @@
       "label": "Wikipedia — Particle in a box",
       "url": "https://en.wikipedia.org/wiki/Particle_in_a_box"
     }
+  },
+  "sem1_phy_2022_46_q1_s1": {
+    "text": "Define electric polarization.",
+    "body": "**Electric Polarization ($\\vec{P}$):** The net electric dipole moment per unit volume induced in a dielectric medium by an applied electric field: $\\vec{P} = \\lim_{\\Delta V \\to 0}\\frac{\\sum \\vec{p}_i}{\\Delta V} = \\varepsilon_0 \\chi_e \\vec{E}$ (SI unit: $\\text{C/m}^2$).",
+    "citation": {
+      "label": "Wikipedia — Dielectric polarization",
+      "url": "https://en.wikipedia.org/wiki/Dielectric#Electric_polarization"
+    }
+  },
+  "sem1_phy_2022_46_q1_s2": {
+    "text": "Write down Laplace’s equation.",
+    "body": "**Laplace's Equation:** $\\displaystyle \\nabla^2 V = \\frac{\\partial^2 V}{\\partial x^2} + \\frac{\\partial^2 V}{\\partial y^2} + \\frac{\\partial^2 V}{\\partial z^2} = 0$, governing electrostatic potential $V$ in a charge-free region ($\\rho = 0$).",
+    "citation": {
+      "label": "Wikipedia — Laplace's equation",
+      "url": "https://en.wikipedia.org/wiki/Laplace%27s_equation"
+    }
+  },
+  "sem1_phy_2022_46_q1_s3": {
+    "text": "Define displacement current.",
+    "body": "**Displacement Current ($I_d$):** Introduced by Maxwell to satisfy charge continuity in time-varying fields: $I_d = \\varepsilon_0 \\frac{d\\Phi_E}{dt}$ (current density $\\vec{J}_d = \\frac{\\partial \\vec{D}}{\\partial t}$). It represents the magnetic effect of a changing electric flux (e.g., between capacitor plates).",
+    "citation": {
+      "label": "Wikipedia — Displacement current",
+      "url": "https://en.wikipedia.org/wiki/Displacement_current"
+    }
+  },
+  "sem1_phy_2022_46_q1_s4": {
+    "text": "What is the physical interpretation of bound charges?",
+    "body": "**Bound Charges:** Macroscopic effective charge densities appearing inside or on the surface of a polarized dielectric due to slight displacement of bound molecular charges: volume bound charge $\\rho_b = -\\nabla\\cdot\\vec{P}$ and surface bound charge $\\sigma_b = \\vec{P}\\cdot\\hat{n}$. Unlike free charges, they cannot leave the dielectric.",
+    "citation": {
+      "label": "Wikipedia — Dielectric polarization",
+      "url": "https://en.wikipedia.org/wiki/Dielectric#Electric_polarization"
+    }
+  },
+  "sem1_phy_2022_46_q1_s5": {
+    "text": "Define diamagnetism. Give two examples of diamagnetic materials.",
+    "body": "**Diamagnetism:** A weak magnetic property present in all matter (dominant when atoms have no permanent magnetic dipole moment) in which an applied field induces a small opposing magnetization ($\\chi_m < 0$, $\\mu_r < 1$). **Examples:** Bismuth (Bi), Copper (Cu), Water ($\\text{H}_2\\text{O}$).",
+    "citation": {
+      "label": "Wikipedia — Paramagnetism",
+      "url": "https://en.wikipedia.org/wiki/Paramagnetism"
+    }
+  },
+  "sem1_phy_2022_46_q1_s6": {
+    "text": "With necessary expression, explain standing wave ratio.",
+    "body": "**Standing Wave Ratio (VSWR):** Ratio of maximum to minimum voltage amplitude along a transmission line carrying forward and reflected waves: $\\text{VSWR} = \\frac{|V_{\\max}|}{|V_{\\min}|} = \\frac{1 + |\\Gamma|}{1 - |\\Gamma|}$, where $\\Gamma$ is the reflection coefficient. A perfectly matched load has $\\Gamma = 0 \\implies \\text{VSWR} = 1$.",
+    "citation": {
+      "label": "Wikipedia — Standing wave ratio",
+      "url": "https://en.wikipedia.org/wiki/Standing_wave_ratio"
+    }
+  },
+  "sem1_phy_2022_46_q1_s7": {
+    "text": "What do you mean by skin effect?",
+    "body": "**Skin Effect:** Tendency of high-frequency AC current to concentrate near the outer surface of a conductor, decaying exponentially inward as $e^{-z/\\delta}$, where skin depth is $\\delta = \\sqrt{\\frac{2}{\\omega\\mu\\sigma}}$. It increases effective AC resistance at high frequencies.",
+    "citation": {
+      "label": "Wikipedia — Skin effect",
+      "url": "https://en.wikipedia.org/wiki/Skin_effect"
+    }
+  },
+  "sem1_phy_2022_46_q1_s8": {
+    "text": "Explain the terms motional e.m.f. and transformer e.m.f.",
+    "body": "- **Motional EMF:** Induced in a conductor moving with velocity $\\vec{v}$ through a static magnetic field: $\\mathcal{E}_m = \\oint (\\vec{v}\\times\\vec{B})\\cdot d\\vec{l}$.\n- **Transformer EMF:** Induced in a stationary closed loop by a time-varying magnetic field: $\\mathcal{E}_t = -\\int_S \\frac{\\partial\\vec{B}}{\\partial t}\\cdot d\\vec{A}$.",
+    "citation": {
+      "label": "Wikipedia — Faraday's law of induction",
+      "url": "https://en.wikipedia.org/wiki/Faraday%27s_law_of_induction"
+    }
+  },
+  "sem1_phy_2022_46_q1_s9": {
+    "text": "Differentiate between conduction and convection current.",
+    "body": "- **Conduction Current ($\\vec{J}_c = \\sigma\\vec{E}$):** Flow of free electrons/charges through a conductor obeying Ohm's law.\n- **Convection Current ($\\vec{J} = \\rho_v \\vec{v}$):** Bulk transport of charged particles through vacuum or a fluid medium (e.g., electron beam in a CRT) without obeying Ohm's law.",
+    "citation": {
+      "label": "Wikipedia — Displacement current",
+      "url": "https://en.wikipedia.org/wiki/Displacement_current"
+    }
+  },
+  "sem1_phy_2022_46_q1_s10": {
+    "text": "What is meant by retarded potential?",
+    "body": "**Retarded Potential:** Electromagnetic potentials evaluated at the **retarded time** $t_r = t - \\frac{|\\vec{r} - \\vec{r}'|}{c}$ to account for the finite speed of light $c$:\n$$V(\\vec{r}, t) = \\frac{1}{4\\pi\\varepsilon_0}\\int \\frac{\\rho(\\vec{r}', t_r)}{|\\vec{r} - \\vec{r}'|}\\,d\\tau'$$",
+    "citation": {
+      "label": "Wikipedia — Retarded potential",
+      "url": "https://en.wikipedia.org/wiki/Retarded_potential"
+    }
+  },
+  "sem1_phy_2022_46_q2_s1": {
+    "text": "Find the electric field at a distance \\( z \\) above the centre of a circular loop (radius R) carrying uniform linear charge \\( \\lambda \\).",
+    "body": "A circular loop of radius $R$ carries uniform linear charge $\\lambda$ (total charge $Q = 2\\pi R\\lambda$). At axial height $z$ above the center, each element $dq = \\lambda\\,dl$ lies at distance $r = \\sqrt{R^2 + z^2}$.\nHorizontal components cancel by symmetry; only the axial ($\\hat{z}$) component adds:\n$$E_z = \\oint \\frac{1}{4\\pi\\varepsilon_0}\\frac{\\lambda\\,dl}{R^2 + z^2}\\cdot\\frac{z}{\\sqrt{R^2 + z^2}} = \\mathbf{\\frac{\\lambda R z}{2\\varepsilon_0(R^2 + z^2)^{3/2}}\\,\\hat{z}}$$",
+    "citation": {
+      "label": "Wikipedia — Gauss's law",
+      "url": "https://en.wikipedia.org/wiki/Gauss%27s_law"
+    }
+  },
+  "sem1_phy_2022_46_q2_s2": {
+    "text": "Write down the expression for electric field due to surface charge distribution of volume charge density \\( \\rho \\).",
+    "body": "**Electric Field Expressions:**\n- **Volume charge density $\\rho(\\vec{r}')$:** $\\displaystyle \\vec{E}(\\vec{r}) = \\frac{1}{4\\pi\\varepsilon_0}\\int_V \\frac{\\rho(\\vec{r}')(\\vec{r} - \\vec{r}')}{|\\vec{r} - \\vec{r}'|^3}\\,d\\tau'$.\n- **Surface charge density $\\sigma(\\vec{r}')$:** $\\displaystyle \\vec{E}(\\vec{r}) = \\frac{1}{4\\pi\\varepsilon_0}\\int_S \\frac{\\sigma(\\vec{r}')(\\vec{r} - \\vec{r}')}{|\\vec{r} - \\vec{r}'|^3}\\,dA'$.\n*(Note: the printed phrase \"surface charge distribution of volume charge density $\\rho$\" mixes both terms; both exact Coulomb integrals are shown above.)*",
+    "citation": {
+      "label": "Wikipedia — Gauss's law",
+      "url": "https://en.wikipedia.org/wiki/Gauss%27s_law"
+    }
+  },
+  "sem1_phy_2022_46_q3_s1": {
+    "text": "Derive the expression for Transmission coefficient of electromagnetic waves from a non-conducting medium–vacuum interface for normal incidence.",
+    "body": "For **normal incidence** ($\\theta_i = \\theta_t = 0$) from a non-conducting medium (refractive index $n_1$, impedance $\\eta_1 = \\sqrt{\\mu_0/\\varepsilon_1}$) into vacuum ($n_2 = 1$, impedance $\\eta_2 = \\eta_0$), continuity of tangential $\\vec{E}$ and $\\vec{H}$ gives:\n- $E_i + E_r = E_t$\n- $\\frac{E_i - E_r}{\\eta_1} = \\frac{E_t}{\\eta_2}$\nEliminating $E_r$ gives the **amplitude transmission coefficient**:\n$$t = \\frac{E_t}{E_i} = \\frac{2\\eta_2}{\\eta_1 + \\eta_2} = \\mathbf{\\frac{2n_1}{n_1 + n_2}} = \\frac{2n_1}{n_1 + 1}$$\n**Power transmittance:** $T = \\frac{\\eta_1}{\\eta_2}|t|^2 = \\dfrac{4n_1}{(n_1 + 1)^2}$.",
+    "citation": {
+      "label": "Wikipedia — Fresnel equations",
+      "url": "https://en.wikipedia.org/wiki/Fresnel_equations"
+    }
+  },
+  "sem1_phy_2022_46_q4_s1": {
+    "text": "A point charge \\( q \\) is situated at a distance a from the centre of a grounded conduction sphere of radius R. Using the method of images, find the potential outside the sphere.",
+    "body": "Point charge $q$ at distance $a > R$ from the center of a grounded conducting sphere of radius $R$. Place an **image charge** $q' = -q\\frac{R}{a}$ inside the sphere on the same radial line at distance $b = \\frac{R^2}{a}$ from the center. The potential outside ($r \\ge R$) is:\n$$V(r, \\theta) = \\frac{1}{4\\pi\\varepsilon_0}\\left(\\frac{q}{\\sqrt{r^2 + a^2 - 2ra\\cos\\theta}} - \\frac{qR/a}{\\sqrt{r^2 + (R^2/a)^2 - 2r(R^2/a)\\cos\\theta}}\\right)$$",
+    "citation": {
+      "label": "Wikipedia — Method of images",
+      "url": "https://en.wikipedia.org/wiki/Method_of_images"
+    }
+  },
+  "sem1_phy_2022_46_q4_s2": {
+    "text": "Explain Faraday cage? What is the electrical force inside a Faraday cage when it is struck by lightning?",
+    "body": "**Faraday Cage:** A closed enclosure made of conducting material that shields its interior from external static and low-frequency electric fields by redistributing free surface charges to cancel the internal field.\n- **Force Inside When Struck by Lightning:** Inside the conducting enclosure, $\\vec{E} = 0$, so the net **electrostatic force on a charge inside is zero** (real-world lightning protection relies on continuous conductive shielding and avoiding contact with walls).",
+    "citation": {
+      "label": "Wikipedia — Faraday cage",
+      "url": "https://en.wikipedia.org/wiki/Faraday_cage"
+    }
+  },
+  "sem1_phy_2022_46_q5_s1": {
+    "text": "Derive continuity equation for current densities.",
+    "body": "Total current leaving closed surface $S$ equals the rate of decrease of enclosed charge $Q = \\int_V \\rho\\,dV$:\n$$\\oint_S \\vec{J}\\cdot d\\vec{A} = -\\frac{d}{dt}\\int_V \\rho\\,dV = -\\int_V \\frac{\\partial\\rho}{\\partial t}\\,dV$$\nBy the **Divergence Theorem**, $\\int_V (\\nabla\\cdot\\vec{J})\\,dV = -\\int_V \\frac{\\partial\\rho}{\\partial t}\\,dV$. Since $V$ is arbitrary:\n$$\\mathbf{\\nabla\\cdot\\vec{J} + \\frac{\\partial\\rho}{\\partial t} = 0}$$",
+    "citation": {
+      "label": "Wikipedia — Displacement current",
+      "url": "https://en.wikipedia.org/wiki/Displacement_current"
+    }
+  },
+  "sem1_phy_2022_46_q5_s2": {
+    "text": "State and derive Poynting theorem.",
+    "body": "**Poynting Vector:** $\\vec{S} = \\vec{E}\\times\\vec{H}$. From $\\nabla\\cdot(\\vec{E}\\times\\vec{H}) = \\vec{H}\\cdot(\\nabla\\times\\vec{E}) - \\vec{E}\\cdot(\\nabla\\times\\vec{H})$ and Maxwell's curl equations:\n$$-\\oint_A \\vec{S}\\cdot d\\vec{A} = \\frac{d}{dt}\\int_V \\frac{1}{2}(\\vec{E}\\cdot\\vec{D} + \\vec{B}\\cdot\\vec{H})\\,dV + \\int_V \\vec{E}\\cdot\\vec{J}\\,dV$$",
+    "citation": {
+      "label": "Wikipedia — Poynting's theorem",
+      "url": "https://en.wikipedia.org/wiki/Poynting%27s_theorem"
+    }
+  },
+  "sem1_phy_2022_46_q6_s1": {
+    "text": "Derive the boundary conditions for electrostatic field intensity and electric flux density at (i) the interface between two dielectrics and (ii) the interface between a perfect conductor and a dielectric.",
+    "body": "**(i) Dielectric–Dielectric Interface (no free charge $\\sigma_f = 0$):**\n- Tangential $\\vec{E}$ continuous: $E_{1t} = E_{2t}$.\n- Normal $\\vec{D}$ continuous: $D_{1n} = D_{2n}$ (or $D_{1n} - D_{2n} = \\sigma_f$ if free charge exists).\n\n**(ii) Perfect Conductor–Dielectric Interface ($\\vec{E}_c = 0$ inside conductor):**\n- Tangential field vanishes: $E_t = 0$.\n- Normal displacement equals surface charge: $D_n = \\varepsilon E_n = \\sigma_f$.",
+    "citation": {
+      "label": "Wikipedia — Gauss's law",
+      "url": "https://en.wikipedia.org/wiki/Gauss%27s_law"
+    }
+  },
+  "sem1_phy_2022_46_q6_s2": {
+    "text": "A long spherical cloud of radius \\( r \\) has a uniform volume charge distribution of \\( \\rho_v \\). Calculate the potential distribution and the electric field at any point in space using Poisson’s and Laplace’s equations.",
+    "body": "For a sphere of radius $R$ (denoted $r$ in stem; let $r_0$ be sphere radius) with uniform charge density $\\rho_v$:\n- **Inside ($r < r_0$):** Poisson's eq. $\\frac{1}{r^2}\\frac{d}{dr}\\left(r^2\\frac{dV}{dr}\\right) = -\\frac{\\rho_v}{\\varepsilon_0} \\implies \\mathbf{E = \\frac{\\rho_v r}{3\\varepsilon_0}}$, $\\; V = \\frac{\\rho_v}{6\\varepsilon_0}(3r_0^2 - r^2)$.\n- **Outside ($r \\ge r_0$):** Laplace's eq. $\\nabla^2 V = 0 \\implies \\mathbf{E = \\frac{\\rho_v r_0^3}{3\\varepsilon_0 r^2}}$, $\\; V = \\frac{\\rho_v r_0^3}{3\\varepsilon_0 r}$.",
+    "citation": {
+      "label": "Wikipedia — Laplace's equation",
+      "url": "https://en.wikipedia.org/wiki/Laplace%27s_equation"
+    }
+  },
+  "sem1_phy_2022_46_q7_s1": {
+    "text": "A solenoid of radius 4 mm and length 2 cm has 150 turns/m and carries current 500 mA. Find- (i) \\( |H| \\) at the centre (ii) \\( |H| \\) at the ends of the solenoid.",
+    "body": "**Given:** Finite solenoid radius $a = 4\\text{ mm} = 0.004\\text{ m}$, length $L = 2\\text{ cm} = 0.02\\text{ m}$, $n = 150\\text{ turns/m}$, $I = 0.5\\text{ A}$.\n- **(i) At the centre:** $|H| = nI \\dfrac{L/2}{\\sqrt{(L/2)^2 + a^2}} = 75 \\times \\dfrac{0.01}{\\sqrt{0.01^2 + 0.004^2}} \\approx \\mathbf{69.64\\text{ A/m}}$ *(infinite-solenoid approx: $nI = 75\\text{ A/m}$)*.\n- **(ii) At the ends:** $|H| = \\frac{1}{2}nI \\dfrac{L}{\\sqrt{L^2 + a^2}} = 37.5 \\times \\dfrac{0.02}{\\sqrt{0.02^2 + 0.004^2}} \\approx \\mathbf{36.77\\text{ A/m}}$ *(approx: $37.5\\text{ A/m}$)*. ",
+    "citation": {
+      "label": "Wikipedia — Ampère's circuital law",
+      "url": "https://en.wikipedia.org/wiki/Amp%C3%A8re%27s_circuital_law"
+    }
+  },
+  "sem1_phy_2022_46_q7_s2": {
+    "text": "Determine whether the following potential equations satisfy Laplace's equation or not: (i) \\( V = 2x^2 - 4y^2 + z^2 \\) (ii) \\( V = r^2 \\cos \\phi + \\theta \\).",
+    "body": "**(i) $V = 2x^2 - 4y^2 + z^2$:** $\\nabla^2 V = V_{xx} + V_{yy} + V_{zz} = 4 - 8 + 2 = -2 \\ne 0$ → **does NOT satisfy** Laplace's equation.\n**(ii) $V = r^2\\cos\\phi + \\theta$:** In spherical coordinates, $\\nabla^2 V = \\frac{1}{r^2}\\partial_r(r^2\\partial_r V) + \\frac{1}{r^2\\sin\\theta}\\partial_\\theta(\\sin\\theta\\,\\partial_\\theta V) + \\frac{1}{r^2\\sin^2\\theta}\\partial_\\phi^2 V = 6\\cos\\phi + \\frac{\\cot\\theta}{r^2} - \\frac{\\cos\\phi}{\\sin^2\\theta} \\ne 0$ → **does NOT satisfy** Laplace's equation.",
+    "citation": {
+      "label": "Wikipedia — Laplace's equation",
+      "url": "https://en.wikipedia.org/wiki/Laplace%27s_equation"
+    }
+  },
+  "sem1_phy_2022_46_q8_s1": {
+    "text": "State Ampere's circuit law. Write its application.",
+    "body": "**Ampère's Circuital Law:** The line integral of $\\vec{H}$ around any closed path equals the net free current enclosed: $\\oint \\vec{H}\\cdot d\\vec{l} = I_{\\text{enc}}$.\n**Applications:** Finding magnetic fields of (1) a long straight wire ($H = I/2\\pi r$), (2) an ideal solenoid ($H = nI$), (3) a toroid ($H = NI/2\\pi r$), and (4) a coaxial cable / hollow cylinder.",
+    "citation": {
+      "label": "Wikipedia — Ampère's circuital law",
+      "url": "https://en.wikipedia.org/wiki/Amp%C3%A8re%27s_circuital_law"
+    }
+  },
+  "sem1_phy_2022_46_q8_s2": {
+    "text": "A hollow conducting cylinder has inner radius a and outer radius b and carries current I along the positive z-direction. Find H everywhere.",
+    "body": "Hollow cylinder carrying uniform current $I$ along $+\\hat{z}$ in $a \\le r \\le b$ (cross-section area $\\pi(b^2 - a^2)$). By circular symmetry, $H_\\phi(2\\pi r) = I_{\\text{enc}}$:\n- **$r < a$:** $I_{\\text{enc}} = 0 \\implies \\mathbf{\\vec{H} = 0}$.\n- **$a \\le r \\le b$:** $I_{\\text{enc}} = I\\frac{r^2 - a^2}{b^2 - a^2} \\implies \\mathbf{\\vec{H} = \\frac{I(r^2 - a^2)}{2\\pi r(b^2 - a^2)}\\,\\hat{\\phi}}$.\n- **$r > b$:** $I_{\\text{enc}} = I \\implies \\mathbf{\\vec{H} = \\frac{I}{2\\pi r}\\,\\hat{\\phi}}$.",
+    "citation": {
+      "label": "Wikipedia — Ampère's circuital law",
+      "url": "https://en.wikipedia.org/wiki/Amp%C3%A8re%27s_circuital_law"
+    }
+  },
+  "sem1_phy_2022_47_q1_s1": {
+    "text": "What is the unit of mobility of charge carriers?",
+    "body": "**SI Unit of Carrier Mobility ($\\mu = v_d / E$):** **$\\text{m}^2\\,\\text{V}^{-1}\\,\\text{s}^{-1}$** (commonly expressed in $\\text{cm}^2/(\\text{V}\\cdot\\text{s})$).",
+    "citation": {
+      "label": "Wikipedia — Electron mobility",
+      "url": "https://en.wikipedia.org/wiki/Electron_mobility"
+    }
+  },
+  "sem1_phy_2022_47_q1_s2": {
+    "text": "Give examples of direct band semiconductor.",
+    "body": "**Examples of Direct-Bandgap Semiconductors:** **Gallium Arsenide (GaAs)** ($E_g \\approx 1.42\\text{ eV}$), **Indium Phosphide (InP)**, **Gallium Nitride (GaN)**, and **Cadmium Sulfide (CdS)**.",
+    "citation": {
+      "label": "Wikipedia — Light-emitting diode",
+      "url": "https://en.wikipedia.org/wiki/Light-emitting_diode"
+    }
+  },
+  "sem1_phy_2022_47_q1_s4": {
+    "text": "Define Fermi level.",
+    "body": "**Fermi Level ($E_F$):** The energy level at which the Fermi–Dirac occupation probability equals $f(E_F) = 0.50$ at any temperature $T > 0$ (highest occupied state at $T = 0\\text{ K}$).",
+    "citation": {
+      "label": "Wikipedia — Fermi–Dirac statistics",
+      "url": "https://en.wikipedia.org/wiki/Fermi%E2%80%93Dirac_statistics"
+    }
+  },
+  "sem1_phy_2022_47_q1_s5": {
+    "text": "Define expectation value.",
+    "body": "**Expectation Value ($\\langle A \\rangle$):** The probabilistic average value of a physical observable $\\hat{A}$ measured on an ensemble of identical systems in normalized state $\\psi(x)$:\n$$\\langle A \\rangle = \\int_{-\\infty}^{\\infty} \\psi^*(x)\\,\\hat{A}\\,\\psi(x)\\,dx$$",
+    "citation": {
+      "label": "Wikipedia — Wave function",
+      "url": "https://en.wikipedia.org/wiki/Wave_function"
+    }
+  },
+  "sem1_phy_2022_47_q1_s6": {
+    "text": "What are the types of photodetectors?",
+    "body": "**Types of Photodetectors:** (1) p–n Photodiode, (2) PIN Photodiode, (3) Avalanche Photodiode (APD), (4) Phototransistor, (5) Photoresistor / LDR, and (6) Photomultiplier Tube (PMT).",
+    "citation": {
+      "label": "Wikipedia — Photodetector",
+      "url": "https://en.wikipedia.org/wiki/Photodetector"
+    }
+  },
+  "sem1_phy_2022_47_q1_s7": {
+    "text": "Find uncertainty in the momentum of a particle when its position is determined within 0·01 cm.",
+    "body": "**Given:** $\\Delta x = 0.01\\text{ cm} = 1 \\times 10^{-4}\\text{ m}$, $\\hbar = 1.055 \\times 10^{-34}\\text{ J}\\cdot\\text{s}$.\nBy Heisenberg's uncertainty principle ($\\Delta x\\,\\Delta p \\ge \\hbar/2$):\n$$\\Delta p_{\\min} = \\frac{\\hbar}{2\\Delta x} = \\frac{1.055 \\times 10^{-34}}{2 \\times 10^{-4}} \\approx \\mathbf{5.27 \\times 10^{-31}\\text{ kg}\\cdot\\text{m/s}}$$",
+    "citation": {
+      "label": "Wikipedia — Uncertainty principle",
+      "url": "https://en.wikipedia.org/wiki/Uncertainty_principle"
+    }
+  },
+  "sem1_phy_2022_47_q1_s9": {
+    "text": "What do you mean by diffusion in carrier transport?",
+    "body": "**Carrier Diffusion:** Net spontaneous transport of charge carriers (electrons or holes) from a region of **higher concentration** to a region of **lower concentration** driven by random thermal motion. Described by Fick's law: $J_{n,\\text{diff}} = q D_n \\frac{dn}{dx}$ and $J_{p,\\text{diff}} = -q D_p \\frac{dp}{dx}$.",
+    "citation": {
+      "label": "Wikipedia — Carrier generation and recombination",
+      "url": "https://en.wikipedia.org/wiki/Carrier_generation_and_recombination"
+    }
+  },
+  "sem1_phy_2022_47_q1_s10": {
+    "text": "Write two advantages of LED over ordinary incandescent lamp.",
+    "body": "**Two Advantages of LED over Incandescent Lamp:**\n1. **Much higher energy efficiency** (produces far more light per watt with minimal wasted heat).\n2. **Far longer operational lifetime** (typically 25,000–50,000 h vs. ~1,000 h) and faster switching.",
+    "citation": {
+      "label": "Wikipedia — Light-emitting diode",
+      "url": "https://en.wikipedia.org/wiki/Light-emitting_diode"
+    }
+  },
+  "sem1_phy_2022_47_q2_s1": {
+    "text": "Derive the expression for equilibrium concentration of electrons in conduction band.",
+    "body": "Integrating $n_0 = \\int_{E_c}^{\\infty} g_c(E) f(E)\\,dE$ using $g_c(E) = \\frac{1}{2\\pi^2}\\left(\\frac{2m_e^*}{\\hbar^2}\\right)^{3/2}(E - E_c)^{1/2}$ and the Boltzmann approximation $f(E) \\approx e^{-(E - E_F)/(k_B T)}$ yields:\n$$n_0 = N_c\\,e^{-(E_c - E_F)/(k_B T)}, \\qquad N_c = 2\\left(\\frac{2\\pi m_e^* k_B T}{h^2}\\right)^{3/2}$$",
+    "citation": {
+      "label": "Wikipedia — Fermi–Dirac statistics",
+      "url": "https://en.wikipedia.org/wiki/Fermi%E2%80%93Dirac_statistics"
+    }
+  },
+  "sem1_phy_2022_47_q2_s2": {
+    "text": "Calculate the equilibrium concentration of electrons in silicon at \\( T = 300 \\, \\text{K} \\). Assume, the Fermi energy is 0.25 eV below the conduction band. The value of effective density of state function in conduction (\\( N_c \\)) for silicon at 300 K = \\( 2 \\cdot 8 \\times 10^{19} \\, \\text{cm}^{-3} \\), value of \\( kT \\) at 300 K = \\( 0 \\cdot 0259 \\, \\text{eV} \\).",
+    "body": "**Given:** $N_c = 2.8 \\times 10^{19}\\text{ cm}^{-3}$, $E_c - E_F = 0.25\\text{ eV}$, $k_B T = 0.0259\\text{ eV}$.\n$$n_0 = N_c\\,e^{-(E_c - E_F)/(k_B T)} = 2.8 \\times 10^{19} \\times e^{-0.25 / 0.0259} = \\mathbf{1.80 \\times 10^{15}\\text{ cm}^{-3}}$$",
+    "citation": {
+      "label": "Wikipedia — Fermi–Dirac statistics",
+      "url": "https://en.wikipedia.org/wiki/Fermi%E2%80%93Dirac_statistics"
+    }
+  },
+  "sem1_phy_2022_47_q3_s1": {
+    "text": "Discuss the Kronig-Penney model for the motion of an electron in a periodic potential. Plot total energy of an electron in a periodic potential versus wave number, i.e., \\( \\varepsilon - k \\) graph.",
+    "body": "**Kronig–Penney Model:** Models a 1D crystal as a periodic array of square potential barriers ($V_0$, width $b$, well width $a$). In the limit $V_0 \\to \\infty, b \\to 0$ with $P = maV_0b/\\hbar^2$ fixed, allowed states satisfy $P\\frac{\\sin(\\alpha a)}{\\alpha a} + \\cos(\\alpha a) = \\cos(ka)$. Ranges where $|\\text{LHS}| \\le 1$ form **allowed energy bands**; ranges where $|\\text{LHS}| > 1$ form **forbidden energy gaps**. The $E$–$k$ curve follows the free-electron parabola with vertical band-gap discontinuities at $k = \\pm n\\pi/a$.",
+    "citation": {
+      "label": "Wikipedia — Kronig–Penney model",
+      "url": "https://en.wikipedia.org/wiki/Particle_in_a_one-dimensional_lattice"
+    }
+  },
+  "sem1_phy_2022_47_q5_s1": {
+    "text": "Discuss the structure, working principle and characteristics of PIN and Avalanche photodiodes.",
+    "body": "**PIN Photodiode:** Reverse-biased `p+-i-n+` diode where the wide intrinsic (`i`) layer maximizes photon absorption and reduces capacitance for high-speed response (unity gain).\n**Avalanche Photodiode (APD):** Operated near reverse breakdown voltage so impact ionization multiplies photogenerated carriers, delivering high internal gain ($M = 10$–$100+$) for weak optical links.",
+    "citation": {
+      "label": "Wikipedia — PIN diode",
+      "url": "https://en.wikipedia.org/wiki/PIN_diode"
+    }
+  },
+  "sem1_phy_2022_47_q6_s1": {
+    "text": "What is non-radiative recombination mechanism? Discuss the processes involved in non-radiative recombination in detail.",
+    "body": "**Non-Radiative Recombination:** Electron–hole recombination that releases excess energy as **heat (phonons)** or **kinetic energy of another carrier** instead of emitting a photon.\n- **1. Shockley–Read–Hall (SRH / Trap-Assisted):** Mediated by defect/impurity levels deep inside the bandgap (dominant in indirect semiconductors like Si).\n- **2. Auger Recombination:** Three-particle process in which recombination energy is transferred to a third electron/hole, exciting it higher into its band (dominant at very high carrier densities).\n- **3. Surface Recombination:** Mediated by dangling bonds and surface defect states.",
+    "citation": {
+      "label": "Wikipedia — Carrier generation and recombination",
+      "url": "https://en.wikipedia.org/wiki/Carrier_generation_and_recombination"
+    }
+  },
+  "sem1_phy_2022_47_q7_s1": {
+    "text": "(a) Derive an expression for effective mass of an electron. <br/>(b) What is the significance of negative effective mass?",
+    "body": "**(a) Effective Mass Derivation:** From $v_g = \\frac{1}{\\hbar}\\frac{dE}{dk}$ and $\\hbar\\frac{dk}{dt} = F_{\\text{ext}}$, differentiating gives $a = \\frac{1}{\\hbar^2}\\frac{d^2 E}{dk^2}F_{\\text{ext}} \\implies \\mathbf{m^* = \\dfrac{\\hbar^2}{d^2 E / dk^2}}$.\n**(b) Negative Effective Mass:** Near the top of an energy band, $\\frac{d^2 E}{dk^2} < 0$, so Bragg reflection causes electrons to accelerate opposite to the free-electron direction. Their absence behaves as a positively charged **hole** with $m_h^* = -m_e^* > 0$.",
+    "citation": {
+      "label": "Wikipedia — Effective mass (solid-state physics)",
+      "url": "https://en.wikipedia.org/wiki/Effective_mass_(solid-state_physics)"
+    }
+  },
+  "sem1_phy_2022_47_q8_s1": {
+    "text": "What are LEDs? Sketch the relative eye response as a function of wavelength. Describe device structure and materials used for LED with its characteristics.",
+    "body": "**LED (Light-Emitting Diode):** Forward-biased direct-bandgap p–n junction emitting incoherent light of wavelength $\\lambda \\approx 1240 / E_g\\text{ (eV) nm}$. Common materials: GaAs (IR), GaAsP/AlGaAs (red), GaP (green/yellow), InGaN/GaN (blue/white). Human photopic eye response peaks near **555 nm (yellow-green)**. Characteristics: low voltage, high efficiency, fast switching, unidirectional diode $I$–$V$ curve.",
+    "citation": {
+      "label": "Wikipedia — Light-emitting diode",
+      "url": "https://en.wikipedia.org/wiki/Light-emitting_diode"
+    }
   }
 }
