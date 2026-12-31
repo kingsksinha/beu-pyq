@@ -11,13 +11,13 @@ Run `npm test` (or `node scripts/audit_answers.mjs`) to reproduce:
 | Examination papers | 508 | 508 | 0 |
 | Subjects | 125 | 125 | 0 |
 | Total subquestions | 12,738 | 12,738 | 0 |
-| Total `src/data/solutions.json` entries | **4,864** | 4,825 | +39 |
+| Total `src/data/solutions.json` entries | **4,902** | 4,864 | +38 |
 | Referenced MCQ answers | **3,731** | 3,731 | 0 |
-| Referenced written answers | **926** | 887 | +39 |
+| Referenced written answers | **964** | 926 | +38 |
 | Referenced but ungraded MCQs | **207** | 207 | 0 |
 | Unverified study notes | **0** | 0 | 0 |
 | Missing question statements | 110 | 110 | 0 |
-| Missing solutions | **7,764** | 7,803 | -39 |
+| Missing solutions | **7,726** | 7,764 | -38 |
 
 Note: Solutions are academically referenced study solutions, not official BEU answer keys.
 
@@ -26,7 +26,11 @@ Note: Solutions are academically referenced study solutions, not official BEU an
 ### Lint Cleanup (`32c8426`) — 0 Warnings, 0 Errors
 - Fixed all 14 pre-existing `oxlint` warnings across `scripts/audit_math_formatting.cjs`, `scripts/extract_data.cjs`, `scripts/verify_app.cjs`, `src/utils/formatters.ts`, `src/context/ThemeContext.tsx`, `src/pages/BookmarksPage.tsx`, `src/pages/HistoryPage.tsx`, `src/pages/PracticeModePage.tsx`, and `src/components/search/SearchModal.tsx`.
 
-### Written Batch 93 (current) — 39 Basic Electrical Engineering (2022–2023) Solutions
+### Written Batch 94 (current) — 38 Basic Electrical Engineering (2021) Solutions (100% of `bee`!)
+- **`sem1_bee_2021_88`** (23/23) & **`sem1_bee_2021_89`** (15/15): Self-inductance (`55.13 mH`), complex impedance/power (`13.70-j3.20 Ω`, `2250 W`), Q-factor, 3-phase star/delta (`1.458 A / 127.62 W` and `4.375 A / 382.87 W`), admittance conversion (`12+j16 Ω` series, `33.33 / 25 Ω` parallel), transformer core loss scaling (`1300 / 1400 / 2700 W`), primary induced emf (`965.21 V`), 6-pole IM efficiency (`83.76%`), magnetic ring flux (`0.314 mWb`), force on conductor (`0.625 N`), shunt resistor (`6 Ω`), 4-pole lap DC motor torque/power (`1909.86 N·m`, `116.23 kW`), 4-pole IM output & rotor loss (`30.16 kW`, `1350.88 W`), synchronous vs induction comparison, CCA, earthing, and DC series motor no-load runaway. Flagged inconsistent printed data on `88_q3_s1`, missing stator loss on `89_q7_s1`, and missing circuit figures on `89_q2_s1/s3`.
+- **Milestone:** **100%** of all non-empty questions across **`iwd`, `pp`, `pps`, `math2`, `phy`, and `bee`** are now solved! **4,902 total solutions!**
+
+### Written Batch 93 (`7fd1e3e`) — 39 Basic Electrical Engineering (2022–2023) Solutions
 - **`sem1_bee_2023_85`** (17/17), **`sem1_bee_2022_86`** (10/10), **`sem1_bee_2022_87`** (12/12): KCL/KVL, superposition, MPT derivation, series RLC numericals, Q-factor (`80`), RL circuit, resonance (`C=25.33 nF`, `E_max=132.25 J`), transformer OC/nameplate/no-load, electric vs magnetic circuits, DC machine parts/commutator, fuses vs circuit breakers, sinusoidal RMS/max (`19.98 / 14.13 V`), bulb power (`75 W`), 6-pole/4-pole IM slip & speed (`0.04`, `1440 rpm`), and mutually coupled coils (`M=67.5 H`, `k=0.4108`, `37.5%`). Flagged physically inconsistent printed SC-test data on `sem1_bee_2022_86_q5_s2` (`P_sc = 5.21 kW > S_sc = 2.82 kVA`) honestly without fabricating. All numericals verified in Node.
 
 ### Written Batch 92 (`0baf946`) — 34 Basic Electrical Engineering (2024–2026) Solutions

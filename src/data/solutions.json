@@ -66224,5 +66224,309 @@
       "label": "Wikipedia — Magnetic circuit",
       "url": "https://en.wikipedia.org/wiki/Magnetic_circuit"
     }
+  },
+  "sem1_bee_2021_88_q2_s1": {
+    "text": "A coil wire when connected to a DC supply of 100V takes a current of 10A. When it connected to an AC supply of 100V at a frequency of 50Hz, the current is 5A. Explain the difference and calculate the coefficient of self-inductance of the coil.",
+    "body": "**Why current drops on AC:** On DC ($f = 0$), inductive reactance $X_L = 0$, so only resistance $R$ limits current. On AC ($f = 50\\text{ Hz}$), inductive reactance $X_L = 2\\pi f L$ adds in quadrature, increasing total impedance $Z = \\sqrt{R^2 + X_L^2}$ and lowering current.\n- $R = \\dfrac{V_{\\text{DC}}}{I_{\\text{DC}}} = \\dfrac{100}{10} = 10\\,\\Omega$.\n- $Z = \\dfrac{V_{\\text{AC}}}{I_{\\text{AC}}} = \\dfrac{100}{5} = 20\\,\\Omega$.\n- $X_L = \\sqrt{Z^2 - R^2} = \\sqrt{400 - 100} = 17.321\\,\\Omega$.\n- **Self-inductance:** $L = \\dfrac{X_L}{2\\pi f} = \\dfrac{17.321}{2\\pi(50)} = \\mathbf{55.13\\text{ mH}}$ ($0.0551\\text{ H}$).",
+    "citation": {
+      "label": "Wikipedia — RLC circuit",
+      "url": "https://en.wikipedia.org/wiki/RLC_circuit"
+    }
+  },
+  "sem1_bee_2021_88_q2_s2": {
+    "text": "The current in a circuit is given by \\((4.5+j12)\\,\\mathrm{A}\\) when the applied voltage is \\((100+j150)\\,\\mathrm{V}\\). Determine (i) the complex expression for the impedance stating whether it is inductive or capacitive, (ii) the power and (iii) the phase angle between the current and voltage.",
+    "body": "**Given:** $\\vec{V} = 100 + j150\\text{ V}$, $\\vec{I} = 4.5 + j12\\text{ A}$.\n- **(i) Impedance:** $\\vec{Z} = \\dfrac{100 + j150}{4.5 + j12} = \\dfrac{(100+j150)(4.5-j12)}{4.5^2 + 12^2} = \\dfrac{2250 - j525}{164.25} = \\mathbf{13.70 - j3.20\\,\\Omega}$ (**capacitive**, since imaginary part is negative).\n- **(ii) Complex power:** $\\vec{S} = \\vec{V}\\vec{I}^* = (100+j150)(4.5-j12) = 2250 - j525$ → **Active power $P = 2250\\text{ W}$**, reactive power $Q = -525\\text{ VAR}$ (leading).\n- **(iii) Phase angle:** $\\phi = \\tan^{-1}\\!\\left(\\frac{-3.196}{13.699}\\right) = \\mathbf{-13.13^\\circ}$ (current **leads** voltage by $13.13^\\circ$).",
+    "citation": {
+      "label": "Wikipedia — RLC circuit",
+      "url": "https://en.wikipedia.org/wiki/RLC_circuit"
+    }
+  },
+  "sem1_bee_2021_88_q2_s3": {
+    "text": "What is meant by the Q-factor of a series coil and what is the significance?",
+    "body": "**Q-factor of a Coil:** Ratio of inductive reactance to internal winding resistance at frequency $\\omega$: $Q = \\dfrac{\\omega L}{R} = \\dfrac{2\\pi \\times \\text{max energy stored}}{\\text{energy dissipated per cycle}}$.\n**Significance:** Higher $Q$ means lower losses, sharper resonance peak (higher selectivity in tuned/filter circuits), and larger voltage magnification across $L$ and $C$ at resonance.",
+    "citation": {
+      "label": "Wikipedia — RLC circuit",
+      "url": "https://en.wikipedia.org/wiki/RLC_circuit"
+    }
+  },
+  "sem1_bee_2021_88_q3_s1": {
+    "text": "If a coil of unknown resistance and reactance is connected in series with a 100 V, 50 Hz supply, the current locus diagram is found to have a diameter of 5 A and when the value of series resistor is 15 Ω, the power dissipated is maximum. Calculate the reactance and resistance of the coil and the value of maximum power in the circuit and the maximum current.",
+    "body": "**Inconsistent Printed Data Note:** For a series variable-$R$ circuit fed at $V = 100\\text{ V}$ with fixed reactance $X_L$, the diameter of the current locus semicircle is $D = \\frac{V}{X_L} = 5\\text{ A} \\implies X_L = 20\\,\\Omega$. Maximum power in the variable resistor requires $R_{\\text{ext}} = |Z_{\\text{coil}}| = \\sqrt{R_c^2 + X_L^2} \\ge 20\\,\\Omega$. However, the stem states maximum power occurs at $R_{\\text{ext}} = 15\\,\\Omega < 20\\,\\Omega$, yielding imaginary coil resistance $R_c$. Because of this exam misprint, no numerical values for $R_c$ or $P_{\\max}$ are fabricated.",
+    "citation": {
+      "label": "Wikipedia — Maximum power transfer theorem",
+      "url": "https://en.wikipedia.org/wiki/Maximum_power_transfer_theorem"
+    }
+  },
+  "sem1_bee_2021_88_q3_s2": {
+    "text": "Three similar coils, each of resistance 20 Ω and inductance 0.5 H are connected in (i) star and (ii) delta to a 3-φ, 50 Hz, 400 V supply. Calculate the line current and the total power consumed.",
+    "body": "**Given:** $R = 20\\,\\Omega$, $L = 0.5\\text{ H}$, $f = 50\\text{ Hz}$, $V_L = 400\\text{ V}$.\n- $X_L = 2\\pi(50)(0.5) = 157.08\\,\\Omega$, $\\; Z_{\\text{ph}} = \\sqrt{20^2 + 157.08^2} = 158.35\\,\\Omega$, $\\; \\cos\\phi = \\frac{20}{158.35} = 0.1263$ (lag).\n- **(i) Star:** $V_{\\text{ph}} = 400/\\sqrt{3} = 230.94\\text{ V}$, **$I_L = I_{\\text{ph}} = 1.458\\text{ A}$**, **$P = \\sqrt{3}V_L I_L\\cos\\phi = 127.62\\text{ W}$**.\n- **(ii) Delta:** $V_{\\text{ph}} = 400\\text{ V}$, $I_{\\text{ph}} = 2.526\\text{ A}$, **$I_L = \\sqrt{3}I_{\\text{ph}} = 4.375\\text{ A}$**, **$P = 382.87\\text{ W}$** ($3 \\times P_{\\text{star}}$).",
+    "citation": {
+      "label": "Wikipedia — Three-phase electric power",
+      "url": "https://en.wikipedia.org/wiki/Three-phase_electric_power"
+    }
+  },
+  "sem1_bee_2021_88_q3_s3": {
+    "text": "The admittance of a circuit is 0.03 - j0.04 mho. Find the values of the resistance and inductive reactance of the circuit, if they are joined (i) in series and (ii) in parallel.",
+    "body": "**Given admittance:** $Y = 0.03 - j0.04\\text{ S (mho)}$.\n- **(i) Series equivalent ($Z = 1/Y$):** $Z = \\dfrac{0.03 + j0.04}{0.03^2 + 0.04^2} = \\dfrac{0.03 + j0.04}{0.0025} = 12 + j16\\,\\Omega \\implies \\mathbf{R_s = 12\\,\\Omega,\\; X_{L,s} = 16\\,\\Omega}$.\n- **(ii) Parallel equivalent ($Y = \\frac{1}{R_p} - j\\frac{1}{X_{L,p}}$):** $\\mathbf{R_p = \\frac{1}{0.03} = 33.33\\,\\Omega,\\; X_{L,p} = \\frac{1}{0.04} = 25.00\\,\\Omega}$.",
+    "citation": {
+      "label": "Wikipedia — RLC circuit",
+      "url": "https://en.wikipedia.org/wiki/RLC_circuit"
+    }
+  },
+  "sem1_bee_2021_88_q4_s1": {
+    "text": "Describe the properties of zinc chloride and mercury battery cell types.",
+    "body": "- **Zinc–Chloride Cell (Heavy-Duty Primary):** Uses zinc anode, $\\text{MnO}_2$ cathode, and $\\text{ZnCl}_2$ electrolyte. Higher capacity, flatter discharge, and better leak resistance than standard zinc–carbon cells; nominal 1.5 V.\n- **Mercury Cell (Mercuric Oxide):** Uses zinc anode, HgO cathode, and alkaline electrolyte (KOH/NaOH). Very stable voltage (~1.35 V), flat discharge curve, high energy density, long shelf life; largely phased out due to **mercury toxicity**.",
+    "citation": {
+      "label": "Wikipedia — Battery (electricity)",
+      "url": "https://en.wikipedia.org/wiki/Battery_(electricity)"
+    }
+  },
+  "sem1_bee_2021_88_q4_s2": {
+    "text": "Describe the properties of fuse and its limitations.",
+    "body": "**Properties of a Fuse:** Low melting point, high conductivity, free from oxidation, fast clearing of short circuits, simple and economical.\n**Limitations:** Single-use (must be replaced after every fault), replacement downtime, risk of improper rewiring with oversized wire, imprecise time–current characteristic (rewirable types), and no earth-leakage protection.",
+    "citation": {
+      "label": "Wikipedia — Circuit breaker",
+      "url": "https://en.wikipedia.org/wiki/Circuit_breaker"
+    }
+  },
+  "sem1_bee_2021_88_q4_s3": {
+    "text": "What are various factors to be considered for the calculations of energy consumption?",
+    "body": "**Factors for Calculating Electrical Energy Consumption ($E = P \\times t$):**\n1. Connected load power ratings (watts / kW) and quantity of each appliance.\n2. Daily operating hours and usage/diversity factor.\n3. Power factor (for commercial kVAh billing) and appliance efficiency.\n4. Seasonal variations (AC/heater vs. winter) and tariff slabs/demand charges.",
+    "citation": {
+      "label": "Wikipedia — Power factor",
+      "url": "https://en.wikipedia.org/wiki/Power_factor"
+    }
+  },
+  "sem1_bee_2021_88_q5_s1": {
+    "text": "When a transformer is connected to a 1000 V, 50 Hz supply, the core loss is 1000 W of which 650 is hysteresis and 350 is eddy current loss. If the applied voltage is raised to 2000 V and frequency to 100 Hz, what could be the new core losses?",
+    "body": "**Given:** At $1000\\text{ V}, 50\\text{ Hz}$: $P_h = 650\\text{ W}$, $P_e = 350\\text{ W}$. Raised to $2000\\text{ V}, 100\\text{ Hz}$.\nCheck $V/f$ ratio: $\\frac{1000}{50} = 20 = \\frac{2000}{100} \\implies$ **maximum flux density $B_{\\max}$ stays constant!**\n- Hysteresis loss ($P_h \\propto f$): $P_{h,\\text{new}} = 650 \\times \\frac{100}{50} = \\mathbf{1300\\text{ W}}$.\n- Eddy-current loss ($P_e \\propto f^2$): $P_{e,\\text{new}} = 350 \\times \\left(\\frac{100}{50}\\right)^2 = \\mathbf{1400\\text{ W}}$.\n- **Total New Core Loss:** $1300 + 1400 = \\mathbf{2700\\text{ W}}$.",
+    "citation": {
+      "label": "Wikipedia — Transformer",
+      "url": "https://en.wikipedia.org/wiki/Transformer"
+    }
+  },
+  "sem1_bee_2021_88_q5_s2": {
+    "text": "Explain the star-delta connection of three-phase transformer by assuming step-down mode. Draw the phasor diagram of line and phase voltages.",
+    "body": "**Star–Delta ($Y\\text{–}\\Delta$) Step-Down 3-Phase Transformer:** Primary is star-connected ($V_{L1} = \\sqrt{3}V_{\\text{ph}1}$, neutral available for earthing/insulation savings at HV); secondary is delta-connected ($V_{L2} = V_{\\text{ph}2}$, provides circulating path for 3rd-harmonic currents). For turns ratio $K = N_2/N_1$, line-voltage ratio is $V_{L2}/V_{L1} = K/\\sqrt{3}$ with a **±30° phase shift** (commonly Yd11 or Yd1 vector group).",
+    "citation": {
+      "label": "Wikipedia — Three-phase electric power",
+      "url": "https://en.wikipedia.org/wiki/Three-phase_electric_power"
+    }
+  },
+  "sem1_bee_2021_88_q5_s3": {
+    "text": "The primary resistance of a transformer is 0.1 Ω and its leakage reactance is 0.8 Ω. When the applied voltage is 1000 V, the primary current is 50 A at a lagging power factor of 0.6. Find the primary induced e.m.f.",
+    "body": "**Given:** $R_1 = 0.1\\,\\Omega$, $X_1 = 0.8\\,\\Omega$, $V_1 = 1000\\angle 0^\\circ\\text{ V}$, $I_1 = 50\\text{ A}$ at $\\cos\\phi = 0.6$ lag ($\\sin\\phi = 0.8$).\n- $\\vec{I}_1 = 50(0.6 - j0.8) = 30 - j40\\text{ A}$.\n- Drop: $\\vec{I}_1(R_1 + jX_1) = (30 - j40)(0.1 + j0.8) = 35 + j20\\text{ V}$.\n- $\\vec{E}_1 = \\vec{V}_1 - \\vec{I}_1 Z_1 = 1000 - (35 + j20) = 965 - j20\\text{ V}$.\n- **Magnitude:** $|\\vec{E}_1| = \\sqrt{965^2 + 20^2} = \\mathbf{965.21\\text{ V}}$.",
+    "citation": {
+      "label": "Wikipedia — Transformer",
+      "url": "https://en.wikipedia.org/wiki/Transformer"
+    }
+  },
+  "sem1_bee_2021_88_q6_s1": {
+    "text": "Derive the e.m.f. equation of a DC generator.",
+    "body": "In one revolution ($\\frac{60}{N}$ s), each conductor cuts total flux $P\\Phi$, inducing average emf $\\frac{P\\Phi N}{60}$ V. With $Z/A$ conductors in series per parallel path:\n$$\\mathbf{E_g = \\frac{P \\Phi Z N}{60 A}\\text{ volts}}$$\n($A = P$ for lap winding; $A = 2$ for wave winding.)",
+    "citation": {
+      "label": "Wikipedia — DC motor",
+      "url": "https://en.wikipedia.org/wiki/DC_motor"
+    }
+  },
+  "sem1_bee_2021_88_q6_s2": {
+    "text": "A 6 pole, 40 Hz, three-phase induction motor running on full-load with 4% slip develops a torque of 149.3 N·m at its shaft. The friction and windage losses are 200 W and the stator core and copper losses are 1620 W. Calculate— (i) the total output power; (ii) the rotor copper losses; (iii) the efficiency at full load.",
+    "body": "**Given:** $P = 6$, $f = 40\\text{ Hz}$, $s = 0.04$, $T_{\\text{sh}} = 149.3\\text{ N}\\cdot\\text{m}$, $P_{f\\&w} = 200\\text{ W}$, $P_{\\text{stator}} = 1620\\text{ W}$.\n- $N_s = \\frac{120 \\times 40}{6} = 800\\text{ rpm}$, $\\; N = 800(1 - 0.04) = 768\\text{ rpm}$.\n- **(i) Output power:** $P_{\\text{out}} = \\frac{2\\pi N T_{\\text{sh}}}{60} = \\frac{2\\pi(768)(149.3)}{60} = \\mathbf{12\\,007.42\\text{ W}}$ (~12.01 kW).\n- Mechanical power developed: $P_m = P_{\\text{out}} + 200 = 12\\,207.42\\text{ W}$.\n- **(ii) Rotor copper loss:** $P_{\\text{cu},r} = \\frac{s}{1-s}P_m = \\frac{0.04}{0.96}(12\\,207.42) = \\mathbf{508.64\\text{ W}}$.\n- Input power: $P_{\\text{in}} = P_m + P_{\\text{cu},r} + P_{\\text{stator}} = 14\\,336.06\\text{ W}$.\n- **(iii) Efficiency:** $\\eta = \\frac{12\\,007.42}{14\\,336.06} \\times 100\\% = \\mathbf{83.76\\%}$.",
+    "citation": {
+      "label": "Wikipedia — Induction motor",
+      "url": "https://en.wikipedia.org/wiki/Induction_motor"
+    }
+  },
+  "sem1_bee_2021_88_q6_s3": {
+    "text": "Explain the speed control of separately excited DC motor above and below its rated speed.",
+    "body": "From DC motor speed equation $N \\propto \\dfrac{V - I_a R_a}{\\Phi}$:\n- **Below rated speed (Armature Voltage Control / Ward–Leonard):** Keep field flux $\\Phi$ constant and reduce armature voltage $V$ → constant-torque region.\n- **Above rated speed (Field Weakening Control):** Keep armature voltage $V$ at rated value and increase field-circuit resistance to reduce flux $\\Phi$ → constant-power region.",
+    "citation": {
+      "label": "Wikipedia — DC motor",
+      "url": "https://en.wikipedia.org/wiki/DC_motor"
+    }
+  },
+  "sem1_bee_2021_88_q7_s1": {
+    "text": "What is the necessity of damper winding in an alternator? Describe the constructional details of the damper winding.",
+    "body": "**Damper Winding (Amortisseur Winding):** Short-circuited copper/brass bars embedded in the pole faces of salient-pole synchronous machines and joined by end rings (like a partial squirrel cage).\n**Necessity:** (1) Suppresses **hunting** (rotor speed oscillations) during sudden load changes by generating damping torque; (2) Provides **starting torque** in synchronous motors; (3) Balances voltages under unbalanced single-phase/fault conditions.",
+    "citation": {
+      "label": "Wikipedia — Synchronous motor",
+      "url": "https://en.wikipedia.org/wiki/Synchronous_motor"
+    }
+  },
+  "sem1_bee_2021_88_q7_s2": {
+    "text": "Is it possible for the rotor to run at synchronous speed? Explain your answer.",
+    "body": "**No — an induction motor rotor can never run at exact synchronous speed ($N = N_s$).** At $N = N_s$, relative speed between the rotating stator field and rotor conductors becomes zero, so no emf, no rotor current, and **zero electromagnetic torque** are produced. Friction and windage immediately slow the rotor slightly below $N_s$ so slip $s > 0$ is maintained.",
+    "citation": {
+      "label": "Wikipedia — Induction motor",
+      "url": "https://en.wikipedia.org/wiki/Induction_motor"
+    }
+  },
+  "sem1_bee_2021_88_q7_s3": {
+    "text": "Compare the lap winding and wave winding of a DC motor.",
+    "body": "| Feature | Lap Winding | Wave Winding |\n|---|---|---|\n| Parallel paths ($A$) | $A = P$ | $A = 2$ (always) |\n| Brushes required | $P$ | $2$ (minimum) |\n| Current / Voltage | **High current, low voltage** | **High voltage, low current** |\n| Equalizer rings | Required | Not required |",
+    "citation": {
+      "label": "Wikipedia — DC motor",
+      "url": "https://en.wikipedia.org/wiki/DC_motor"
+    }
+  },
+  "sem1_bee_2021_88_q7_s4": {
+    "text": "Derive an expression for the torque developed by DC motor.",
+    "body": "Equating mechanical power $\\frac{2\\pi N}{60} T_a = E_b I_a = \\frac{P\\Phi Z N}{60 A} I_a$ gives:\n$$\\mathbf{T_a = \\frac{1}{2\\pi}\\frac{P Z}{A}\\Phi I_a = 0.159\\frac{P Z}{A}\\Phi I_a\\text{ N}\\cdot\\text{m}}$$",
+    "citation": {
+      "label": "Wikipedia — DC motor",
+      "url": "https://en.wikipedia.org/wiki/DC_motor"
+    }
+  },
+  "sem1_bee_2021_88_q8_s1": {
+    "text": "An iron ring, cross-sectional area of 5 \\(\\mathrm{cm^2}\\) and mean length of 100 cm, has an air gap of 2 mm cut in it. Three separate coils having 100, 200 and 300 turns are wound on the ring and carry currents of 1 A, 2.5 A and 3 A, respectively such that they produce additive fluxes in the ring. Relative permeability of the ring material is 1000. Calculate the flux in the air gap.",
+    "body": "**Given:** $A = 5\\text{ cm}^2 = 5 \\times 10^{-4}\\text{ m}^2$, $l_i = 1.0\\text{ m}$, $l_g = 2\\text{ mm} = 2 \\times 10^{-3}\\text{ m}$, $\\mu_r = 1000$, additive MMF $= (100\\times 1) + (200\\times 2.5) + (300\\times 3) = 1500\\text{ AT}$.\n- Iron reluctance: $\\mathcal{S}_i = \\frac{l_i}{\\mu_0 \\mu_r A} = \\frac{1.0}{4\\pi\\times 10^{-7}\\times 1000\\times 5\\times 10^{-4}} = 1.592 \\times 10^6\\text{ AT/Wb}$.\n- Air-gap reluctance: $\\mathcal{S}_g = \\frac{l_g}{\\mu_0 A} = 3.183 \\times 10^6\\text{ AT/Wb}$.\n- Total reluctance: $\\mathcal{S}_T = 4.775 \\times 10^6\\text{ AT/Wb}$.\n- **Air-gap flux:** $\\Phi = \\dfrac{\\text{MMF}}{\\mathcal{S}_T} = \\dfrac{1500}{4.775 \\times 10^6} = \\mathbf{0.314\\text{ mWb}}$.",
+    "citation": {
+      "label": "Wikipedia — Magnetic circuit",
+      "url": "https://en.wikipedia.org/wiki/Magnetic_circuit"
+    }
+  },
+  "sem1_bee_2021_88_q8_s2": {
+    "text": "Explain the nature and direction of force between two parallel current-carrying conductors.",
+    "body": "Two parallel conductors carrying currents $I_1, I_2$ separated by distance $d$ experience force per unit length $F/l = \\dfrac{\\mu_0 I_1 I_2}{2\\pi d}$:\n- Currents in the **same direction** **attract** each other.\n- Currents in **opposite directions** **repel** each other.",
+    "citation": {
+      "label": "Wikipedia — Magnetic circuit",
+      "url": "https://en.wikipedia.org/wiki/Magnetic_circuit"
+    }
+  },
+  "sem1_bee_2021_88_q8_s3": {
+    "text": "A conductor of length 10 cm carrying 5 A is placed in a uniform magnetic field of flux density 1.25 tesla. Find the force acting on the conductor, if it is placed (i) along the lines of magnetic flux and (ii) perpendicular to the lines of flux.",
+    "body": "Given $l = 0.1\\text{ m}$, $I = 5\\text{ A}$, $B = 1.25\\text{ T}$. Force $F = B I l \\sin\\theta$:\n- **(i) Along flux lines ($\\theta = 0^\\circ$):** $F = \\mathbf{0\\text{ N}}$.\n- **(ii) Perpendicular ($\\theta = 90^\\circ$):** $F = 1.25 \\times 5 \\times 0.1 = \\mathbf{0.625\\text{ N}}$.",
+    "citation": {
+      "label": "Wikipedia — Magnetic circuit",
+      "url": "https://en.wikipedia.org/wiki/Magnetic_circuit"
+    }
+  },
+  "sem1_bee_2021_88_q9_s1": {
+    "text": "A resistance of 10 Ω is connected in series with the two resistances each of 15 Ω arranged in parallel. What resistance must be shunted across this parallel combination so that the total current taken will be 1.5 A from 20 V applied?",
+    "body": "**Given:** $V = 20\\text{ V}$, $I = 1.5\\text{ A}$, $10\\,\\Omega$ in series with $(15\\,\\Omega \\parallel 15\\,\\Omega \\parallel R_x)$.\n- Required total resistance: $R_{\\text{eq}} = \\frac{20}{1.5} = 13.333\\,\\Omega$.\n- Required parallel bank resistance: $R_p = 13.333 - 10 = 3.333\\,\\Omega = \\frac{10}{3}\\,\\Omega$.\n- $\\frac{1}{R_x} = \\frac{3}{10} - \\frac{1}{15} - \\frac{1}{15} = \\frac{9 - 2 - 2}{30} = \\frac{5}{30} = \\frac{1}{6} \\implies \\mathbf{R_x = 6\\,\\Omega}$.",
+    "citation": {
+      "label": "Wikipedia — Kirchhoff's circuit laws",
+      "url": "https://en.wikipedia.org/wiki/Kirchhoff%27s_circuit_laws"
+    }
+  },
+  "sem1_bee_2021_89_q2_s1": {
+    "text": "Find the current through each resistor of the following circuit using nodal analysis:",
+    "body": "**Missing Circuit Diagram Note:** The circuit diagram for nodal analysis is missing from the digitized paper. No resistor or source values are fabricated. **Method:** Choose a reference node ($0\\text{ V}$), write KCL at every non-reference node ($\\sum \\frac{V_k - V_j}{R_{kj}} = I_k$), solve for node voltages, and compute branch currents.",
+    "citation": {
+      "label": "Wikipedia — Kirchhoff's circuit laws",
+      "url": "https://en.wikipedia.org/wiki/Kirchhoff%27s_circuit_laws"
+    }
+  },
+  "sem1_bee_2021_89_q2_s3": {
+    "text": "Find the equivalent resistance between points A and B in the following circuit:",
+    "body": "**Missing Circuit Diagram Note:** The resistor network diagram between points A and B is missing from the digitized paper. No values are fabricated. **Method:** Combine series/parallel groups and apply $\\Delta$–Y transformation where bridges occur.",
+    "citation": {
+      "label": "Wikipedia — Kirchhoff's circuit laws",
+      "url": "https://en.wikipedia.org/wiki/Kirchhoff%27s_circuit_laws"
+    }
+  },
+  "sem1_bee_2021_89_q4_s3": {
+    "text": "Explain the experimental method of obtaining hysteresis loop of magnetic circuit.",
+    "body": "**Experimental Method to Obtain a Hysteresis Loop:** Wind a known magnetizing coil ($N_1$) and a search coil ($N_2$) around a closed ferromagnetic ring (Rowland ring). Vary magnetizing current $I$ step by step from $+I_{\\max} \\to 0 \\to -I_{\\max} \\to 0 \\to +I_{\\max}$ using a reversing switch and rheostat, computing $H = \\frac{N_1 I}{l}$ and measuring corresponding flux density $B$ with a **ballistic galvanometer / fluxmeter** (or oscilloscope $X$–$Y$ integrator). Plot $B$ vs. $H$.",
+    "citation": {
+      "label": "Wikipedia — Magnetic circuit",
+      "url": "https://en.wikipedia.org/wiki/Magnetic_circuit"
+    }
+  },
+  "sem1_bee_2021_89_q5_s2": {
+    "text": "Explain the various three-phase transformer connections with neat circuit and phasor diagrams.",
+    "body": "**Common 3-Phase Transformer Connections:**\n1. **Star–Star ($Y\\text{–}Y$):** Economical for HV low-current transmission; requires tertiary delta winding if neutral is unstable.\n2. **Delta–Delta ($\\Delta\\text{–}\\Delta$):** Good for large LV currents; tolerates 3rd harmonics and can operate in **open-delta (V–V)** at 57.7% capacity if one unit fails.\n3. **Star–Delta ($Y\\text{–}\\Delta$):** Standard for **step-down** substations ($\\pm 30^\\circ$ phase shift).\n4. **Delta–Star ($\\Delta\\text{–}Y$):** Standard for **step-up** generator transformers and distribution feeders providing a neutral for 1-phase loads.",
+    "citation": {
+      "label": "Wikipedia — Three-phase electric power",
+      "url": "https://en.wikipedia.org/wiki/Three-phase_electric_power"
+    }
+  },
+  "sem1_bee_2021_89_q6_s2": {
+    "text": "Explain the constructional details of alternators.",
+    "body": "**Construction of an Alternator (Synchronous Generator):**\n- **Stator (stationary armature):** Laminated silicon-steel frame housing a 3-phase distributed copper winding.\n- **Rotor (rotating field):** Either **salient-pole** (large diameter, short axial length, low-speed hydro turbines) or **cylindrical / non-salient** (small diameter, long length, high-speed steam/gas turbo-alternators), excited with DC via **slip rings and brushes** (or brushless exciter).",
+    "citation": {
+      "label": "Wikipedia — Synchronous motor",
+      "url": "https://en.wikipedia.org/wiki/Synchronous_motor"
+    }
+  },
+  "sem1_bee_2021_89_q6_s3": {
+    "text": "The lap wound armature of a 4-pole DC shunt motor has 600 armature turns and it takes 100 Amps when running at 600 r.p.m. The flux per pole is 100 mWb. Calculate the gross mechanical torque developed and the net power output if the torque lost in friction, windage and core losses is 60 N-m.",
+    "body": "**Given:** 4-pole lap ($P = A = 4$), 600 turns $\\implies Z = 1200$ conductors, $I_a = 100\\text{ A}$, $N = 600\\text{ rpm}$, $\\Phi = 0.1\\text{ Wb}$, $T_{\\text{loss}} = 60\\text{ N}\\cdot\\text{m}$.\n- **Gross torque:** $T_g = \\dfrac{P Z \\Phi I_a}{2\\pi A} = \\dfrac{1200 \\times 0.1 \\times 100}{2\\pi} = \\mathbf{1909.86\\text{ N}\\cdot\\text{m}}$.\n- Useful shaft torque: $T_{\\text{sh}} = 1909.86 - 60 = 1849.86\\text{ N}\\cdot\\text{m}$.\n- **Net output power:** $P_{\\text{out}} = \\dfrac{2\\pi N T_{\\text{sh}}}{60} = \\mathbf{116.23\\text{ kW}}$.",
+    "citation": {
+      "label": "Wikipedia — DC motor",
+      "url": "https://en.wikipedia.org/wiki/DC_motor"
+    }
+  },
+  "sem1_bee_2021_89_q7_s1": {
+    "text": "A 4-pole, 50 Hz, 3-phase induction motor running on full load develops a useful torque of 200 N-m when the rotor e.m.f. makes 120 complete cycles per minute. If the mechanical torque lost in friction and rotor core loss is 15 N-m, calculate the— (i) shaft power output; (ii) rotor copper losses; (iii) stator input; (iv) motor efficiency.",
+    "body": "**Given:** $P = 4$, $f = 50\\text{ Hz}$, $T_{\\text{sh}} = 200\\text{ N}\\cdot\\text{m}$, $f_r = 120/60 = 2\\text{ Hz}$, $T_{\\text{loss}} = 15\\text{ N}\\cdot\\text{m}$.\n- $N_s = \\frac{120\\times 50}{4} = 1500\\text{ rpm}$, $s = \\frac{2}{50} = 0.04$, $N = 1500(0.96) = 1440\\text{ rpm}$.\n- **(i) Shaft power output:** $P_{\\text{out}} = \\frac{2\\pi(1440)(200)}{60} = \\mathbf{30.16\\text{ kW}}$.\n- Gross mechanical power: $P_m = \\frac{2\\pi(1440)(215)}{60} = 32.42\\text{ kW}$.\n- **(ii) Rotor copper loss:** $P_{\\text{cu},r} = \\frac{s}{1-s}P_m = \\frac{0.04}{0.96}(32\\,421) = \\mathbf{1350.88\\text{ W}}$.\n- **(iii) Rotor input (air-gap power):** $P_{\\text{ag}} = P_m + P_{\\text{cu},r} = \\mathbf{33.77\\text{ kW}}$. *(Stator losses are not given in the question; exact stator input and overall efficiency require stator loss. Neglecting stator losses gives upper-bound $\\eta \\approx 89.3\\%$.)*",
+    "citation": {
+      "label": "Wikipedia — Induction motor",
+      "url": "https://en.wikipedia.org/wiki/Induction_motor"
+    }
+  },
+  "sem1_bee_2021_89_q7_s2": {
+    "text": "Differentiate the principle of operation of induction and synchronous motors.",
+    "body": "| Feature | Induction Motor | Synchronous Motor |\n|---|---|---|\n| Speed | Runs **below** $N_s$ ($s > 0$) | Runs at exact **constant $N_s$** |\n| Excitation | Singly excited (AC stator only) | Doubly excited (AC stator + DC rotor) |\n| Self-starting | **Yes** | No (needs damper/auxiliary start) |\n| Power factor | Always lagging | Adjustable (lag, unity, or leading) |",
+    "citation": {
+      "label": "Wikipedia — Synchronous motor",
+      "url": "https://en.wikipedia.org/wiki/Synchronous_motor"
+    }
+  },
+  "sem1_bee_2021_89_q7_s3": {
+    "text": "Draw the speed-torque characteristics of an induction motor.",
+    "body": "**Torque–Slip / Speed–Torque Curve of a 3-Phase Induction Motor:**\n- At standstill ($s = 1, N = 0$): develops finite **starting torque $T_{\\text{st}}$**.\n- As speed rises, torque climbs to **breakdown / maximum torque $T_{\\max}$** at $s_m = R_2/X_{20}$.\n- Normal **stable operating region** lies between $N = N_s$ ($s = 0, T = 0$) and $T_{\\max}$, where torque drops almost linearly as speed approaches $N_s$.",
+    "citation": {
+      "label": "Wikipedia — Induction motor",
+      "url": "https://en.wikipedia.org/wiki/Induction_motor"
+    }
+  },
+  "sem1_bee_2021_89_q7_s4": {
+    "text": "List the various types of DC generators and draw their electrical circuits.",
+    "body": "**Types of DC Generators:** (1) **Separately Excited**, (2) **Shunt** (field across armature), (3) **Series** (field in series with armature), (4) **Short-Shunt Compound** (shunt field across armature only), and (5) **Long-Shunt Compound** (shunt field across armature + series field).",
+    "citation": {
+      "label": "Wikipedia — DC motor",
+      "url": "https://en.wikipedia.org/wiki/DC_motor"
+    }
+  },
+  "sem1_bee_2021_89_q8_s1": {
+    "text": "Define cold ranking ampere and specific power in batteries.",
+    "body": "- **Cold Cranking Amps (CCA):** Maximum discharge current a 12 V automotive battery can deliver for **30 seconds at 0 °F (−17.8 °C)** without terminal voltage dropping below **7.2 V**.\n- **Specific Power (W/kg):** Maximum electrical power a battery can deliver per unit mass.",
+    "citation": {
+      "label": "Wikipedia — Battery (electricity)",
+      "url": "https://en.wikipedia.org/wiki/Battery_(electricity)"
+    }
+  },
+  "sem1_bee_2021_89_q8_s2": {
+    "text": "Describe the various devices used to improve the system power factor.",
+    "body": "**Power Factor Improvement Devices:** (1) **Shunt Capacitor Banks** (most widely used in industry/substations), (2) **Synchronous Condensers** (over-excited unloaded synchronous motors), and (3) **Phase Advancers** (used on large wound-rotor induction motors).",
+    "citation": {
+      "label": "Wikipedia — Power factor",
+      "url": "https://en.wikipedia.org/wiki/Power_factor"
+    }
+  },
+  "sem1_bee_2021_89_q8_s3": {
+    "text": "Explain the various types of earthing systems.",
+    "body": "**Types of Earthing Systems:** (1) **Plate Earthing** (buried copper/GI plate with salt/charcoal), (2) **Pipe Earthing** (perforated GI pipe in salt/charcoal pit), (3) **Rod Earthing** (driven copper-clad steel rods for rocky/deep soils), and (4) **Strip / Wire Earthing** (buried flat conductors for shallow rocky terrain).",
+    "citation": {
+      "label": "Wikipedia — Electrical earthing",
+      "url": "https://en.wikipedia.org/wiki/Electrical_earthing"
+    }
+  },
+  "sem1_bee_2021_89_q9_s1": {
+    "text": "Explain maximum power transfer theorem applied in a DC network.",
+    "body": "**Maximum Power Transfer Theorem (DC):** A linear DC source with Thévenin voltage $V_{\\text{th}}$ and resistance $R_{\\text{th}}$ delivers maximum power to a variable resistive load $R_L$ when $\\mathbf{R_L = R_{\\text{th}}}$, yielding $P_{\\max} = \\dfrac{V_{\\text{th}}^2}{4R_{\\text{th}}}$ at **50% efficiency**.",
+    "citation": {
+      "label": "Wikipedia — Maximum power transfer theorem",
+      "url": "https://en.wikipedia.org/wiki/Maximum_power_transfer_theorem"
+    }
+  },
+  "sem1_bee_2021_89_q9_s2": {
+    "text": "Why a DC series motor cannot be started on no load? Explain your answer with the help of basic speed-torque equation and necessary diagrams.",
+    "body": "For a **DC series motor**, field flux is proportional to armature current ($\\Phi \\propto I_a$ before saturation). From the speed equation:\n$$N \\propto \\frac{V - I_a(R_a + R_{\\text{se}})}{\\Phi} \\propto \\frac{V}{I_a}$$\nOn **no load**, $I_a$ is extremely small, making flux $\\Phi$ nearly zero. Consequently speed $N$ rises dangerously toward infinity (**runaway condition**), generating destructive centrifugal forces that can shatter the armature. Therefore a DC series motor must **never** be started on no load.",
+    "citation": {
+      "label": "Wikipedia — DC motor",
+      "url": "https://en.wikipedia.org/wiki/DC_motor"
+    }
   }
 }
