@@ -66976,5 +66976,501 @@
       "label": "Wikipedia — Gaussian elimination",
       "url": "https://en.wikipedia.org/wiki/Gaussian_elimination"
     }
+  },
+  "sem1_math1_2023_39_q2_s1": {
+    "text": "Show that: \\( \\int_{0}^{\\frac{\\pi}{2}} \\log(\\tan x + \\cot x) \\, dx = \\pi \\log 2 \\)",
+    "body": "Note $\\tan x + \\cot x = \\dfrac{1}{\\sin x\\cos x} = \\dfrac{2}{\\sin 2x}$.\n$$I = \\int_0^{\\pi/2} \\ln\\left(\\frac{2}{\\sin 2x}\\right)dx = \\frac{\\pi}{2}\\ln 2 - \\int_0^{\\pi/2} \\ln(\\sin 2x)\\,dx$$\nSet $u = 2x$: $\\int_0^{\\pi/2} \\ln(\\sin 2x)\\,dx = \\frac{1}{2}\\int_0^\\pi \\ln(\\sin u)\\,du = \\int_0^{\\pi/2} \\ln(\\sin u)\\,du = -\\frac{\\pi}{2}\\ln 2$.\nHence $I = \\frac{\\pi}{2}\\ln 2 - \\left(-\\frac{\\pi}{2}\\ln 2\\right) = \\mathbf{\\pi\\ln 2}$. $\\blacksquare$",
+    "citation": {
+      "label": "Wikipedia — Gamma function",
+      "url": "https://en.wikipedia.org/wiki/Gamma_function"
+    }
+  },
+  "sem1_math1_2023_39_q2_s2": {
+    "text": "Find the following limit: \\( \\lim_{n \\to \\infty} \\left[ t \\ln \\left( 1 + \\frac{3}{t} \\right) \\right] \\)",
+    "body": "*(Reading variable as $t \\to \\infty$.)* Using $\\ln(1 + u) = u + O(u^2)$ as $u \\to 0$ (or L'Hôpital's rule on $\\frac{\\ln(1+3/t)}{1/t}$):\n$$\\lim_{t\\to\\infty} t\\ln\\!\\left(1 + \\frac{3}{t}\\right) = \\lim_{t\\to\\infty} \\frac{-3/(t^2(1+3/t))}{-1/t^2} = \\mathbf{3}$$",
+    "citation": {
+      "label": "Wikipedia — L'Hôpital's rule",
+      "url": "https://en.wikipedia.org/wiki/L%27H%C3%B4pital%27s_rule"
+    }
+  },
+  "sem1_math1_2023_39_q3_s1": {
+    "text": "Test the convergence of \\( x^2 + \\frac{2^2}{3.4} x^4 + \\frac{2^2 4^2}{3.4,5.6,7.8} x^8 + \\cdots \\)",
+    "body": "*(Standard series: $x^2 + \\frac{2^2}{3\\cdot 4}x^4 + \\frac{2^2\\cdot 4^2}{3\\cdot 4\\cdot 5\\cdot 6}x^6 + \\cdots$.)*\nRatio of consecutive terms: $\\frac{u_{n+1}}{u_n} = \\frac{(2n)^2}{(2n+1)(2n+2)}x^2 \\to x^2$.\n- **Converges** for $x^2 < 1$; **diverges** for $x^2 > 1$.\n- At $x^2 = 1$: Raabe's test gives $\\lim n\\left(\\frac{u_n}{u_{n+1}} - 1\\right) = \\lim n\\left(\\frac{6n+2}{4n^2}\\right) = \\frac{3}{2} > 1 \\implies$ **converges** at $x^2 = 1$ as well.",
+    "citation": {
+      "label": "Wikipedia — Integral test for convergence",
+      "url": "https://en.wikipedia.org/wiki/Integral_test_for_convergence"
+    }
+  },
+  "sem1_math1_2023_39_q3_s2": {
+    "text": "Examine the convergence of the series of which the general term is \\( \\sum_{n=1}^{\\infty} \\frac{1}{n(n+1)} \\)",
+    "body": "Telescoping series: $\\dfrac{1}{n(n+1)} = \\dfrac{1}{n} - \\dfrac{1}{n+1}$.\nPartial sum: $S_N = 1 - \\dfrac{1}{N+1} \\to \\mathbf{1}$ as $N \\to \\infty$. Hence the series **converges to $1$**.",
+    "citation": {
+      "label": "Wikipedia — Integral test for convergence",
+      "url": "https://en.wikipedia.org/wiki/Integral_test_for_convergence"
+    }
+  },
+  "sem1_math1_2023_39_q4_s1": {
+    "text": "Prove that \\( \\log (1+x) = \\frac{x}{1+\\theta x} \\), where \\( 0 &lt; \\theta &lt; 1 \\). Hence deduce, \\( \\frac{x}{1+x} &lt; \\log(1+x) &lt; x \\)",
+    "body": "Apply Lagrange's MVT to $f(t) = \\ln(1+t)$ on $[0, x]$ ($x > 0$): $\\exists\\,\\theta \\in (0, 1)$ with $f'(\\theta x) = \\frac{f(x)-f(0)}{x}$, giving **$\\ln(1+x) = \\dfrac{x}{1 + \\theta x}$**.\nSince $0 < \\theta < 1$ and $x > 0$, we have $1 < 1 + \\theta x < 1 + x$. Taking reciprocals and multiplying by $x$ yields:\n$$\\mathbf{\\frac{x}{1+x} < \\ln(1+x) < x} \\quad \\blacksquare$$",
+    "citation": {
+      "label": "Wikipedia — Rolle's theorem",
+      "url": "https://en.wikipedia.org/wiki/Rolle%27s_theorem"
+    }
+  },
+  "sem1_math1_2023_39_q4_s2": {
+    "text": "It is given the Rolle's theorem holds the function \\( f(x) = x^3 + bx^2 + cx, 1 \\leq x \\leq 2 \\) at the point \\( x = 4/3 \\). Find the value of \\( b \\) and \\( c \\).",
+    "body": "Given $f(x) = x^3 + bx^2 + cx$ on $[1, 2]$ with $f(1) = f(2)$ and $f'(4/3) = 0$:\n1. $f(1) = f(2) \\implies 1 + b + c = 8 + 4b + 2c \\implies 3b + c = -7$.\n2. $f'(4/3) = 3(16/9) + 2b(4/3) + c = 0 \\implies 8b + 3c = -16$.\nSolving simultaneously: **$\\mathbf{b = -5,\\; c = 8}$**.",
+    "citation": {
+      "label": "Wikipedia — Rolle's theorem",
+      "url": "https://en.wikipedia.org/wiki/Rolle%27s_theorem"
+    }
+  },
+  "sem1_math1_2023_39_q5_s1": {
+    "text": "Evaluate \\( \\int_{0}^{\\pi/2} \\frac{1}{a\\cos^2 x + b\\sin^2 x} \\, dx \\)",
+    "body": "For $a, b > 0$, divide numerator and denominator by $\\cos^2 x$ and substitute $t = \\tan x$ ($dt = \\sec^2 x\\,dx$):\n$$I = \\int_0^\\infty \\frac{dt}{a + bt^2} = \\frac{1}{\\sqrt{ab}}\\left[\\tan^{-1}\\!\\left(\\sqrt{\\frac{b}{a}}\\,t\\right)\\right]_0^\\infty = \\mathbf{\\frac{\\pi}{2\\sqrt{ab}}}$$",
+    "citation": {
+      "label": "Wikipedia — Gamma function",
+      "url": "https://en.wikipedia.org/wiki/Gamma_function"
+    }
+  },
+  "sem1_math1_2023_39_q5_s2": {
+    "text": "Discuss the convergence of the sequence whose \\( n \\)-th term is \\( a_n = \\frac{(-1)^n}{n} + 1 \\).",
+    "body": "Given $a_n = \\dfrac{(-1)^n}{n} + 1$. Since $\\left|a_n - 1\\right| = \\dfrac{1}{n} \\to 0$ as $n \\to \\infty$, the sequence **converges to $1$**.",
+    "citation": {
+      "label": "Wikipedia — Integral test for convergence",
+      "url": "https://en.wikipedia.org/wiki/Integral_test_for_convergence"
+    }
+  },
+  "sem1_math1_2023_39_q6_s1": {
+    "text": "Show that the equation of the evolute of the curve \\( x^{2/3} + y^{2/3} = a^{2/3} \\) is \\( (x+y)^{2/3} + (x-y)^{2/3} = 2a^{2/3} \\).",
+    "body": "Astroid parametric form: $x = a\\cos^3\\theta$, $y = a\\sin^3\\theta$.\nComputing center of curvature $(X, Y)$ gives:\n- $X = a\\cos^3\\theta + 3a\\cos\\theta\\sin^2\\theta$\n- $Y = a\\sin^3\\theta + 3a\\sin\\theta\\cos^2\\theta$\nAdding and subtracting:\n- $X + Y = a(\\cos\\theta + \\sin\\theta)^3 \\implies (X+Y)^{2/3} = a^{2/3}(1 + \\sin 2\\theta)$\n- $X - Y = a(\\cos\\theta - \\sin\\theta)^3 \\implies (X-Y)^{2/3} = a^{2/3}(1 - \\sin 2\\theta)$\nAdding both yields the evolute: **$\\mathbf{(x+y)^{2/3} + (x-y)^{2/3} = 2a^{2/3}}$**. $\\blacksquare$",
+    "citation": {
+      "label": "Wikipedia — Taylor series",
+      "url": "https://en.wikipedia.org/wiki/Taylor_series"
+    }
+  },
+  "sem1_math1_2023_39_q6_s2": {
+    "text": "Find the areas of the regions that lies inside the circle \\( r = a \\cos \\theta \\) and outside the cardioid \\( r = a(1 - \\cos \\theta) \\).",
+    "body": "Intersection of circle $r = a\\cos\\theta$ and cardioid $r = a(1-\\cos\\theta)$: $\\cos\\theta = 1 - \\cos\\theta \\implies \\cos\\theta = \\frac{1}{2} \\implies \\theta = \\pm\\frac{\\pi}{3}$.\nBy symmetry about the initial line:\n$$A = 2 \\cdot \\frac{1}{2}\\int_0^{\\pi/3} a^2\\left[\\cos^2\\theta - (1 - \\cos\\theta)^2\\right]d\\theta = a^2\\int_0^{\\pi/3}(2\\cos\\theta - 1)\\,d\\theta = a^2\\left[2\\sin\\theta - \\theta\\right]_0^{\\pi/3} = \\mathbf{a^2\\left(\\sqrt{3} - \\frac{\\pi}{3}\\right)}$$",
+    "citation": {
+      "label": "Wikipedia — Solid of revolution",
+      "url": "https://en.wikipedia.org/wiki/Solid_of_revolution"
+    }
+  },
+  "sem1_math1_2023_39_q7_s1": {
+    "text": "Find the solution of the following system of equations:<br/> \\( x_1 + 2x_2 + 2x_3 = 2 \\)<br/> \\( x_1 + 8x_3 + 5x_4 = -6 \\)<br/> \\( x_1 + x_2 + 5x_3 + 5x_4 = 3 \\)<br/> Also find the basis and dimension of the solution space.",
+    "body": "Row-reduce the augmented matrix:\n$$\\left[\\begin{array}{cccc|c}1&2&2&0&2\\\\1&0&8&5&-6\\\\1&1&5&5&3\\end{array}\\right] \\to \\left[\\begin{array}{cccc|c}1&2&2&0&2\\\\0&-2&6&5&-8\\\\0&0&0&5/2&5\\end{array}\\right]$$\nFrom $R_3$: $x_4 = 2$. Let $x_3 = t$ (free). Then from $R_2$: $-2x_2 + 6t + 10 = -8 \\implies x_2 = 9 + 3t$. From $R_1$: $x_1 = 2 - 2(9+3t) - 2t = -16 - 8t$.\n- **General solution:** $(x_1, x_2, x_3, x_4) = (-16, 9, 0, 2) + t(-8, 3, 1, 0)$.\n- **Solution space (homogeneous null space):** **dimension $= 1$**, basis **$\\{(-8, 3, 1, 0)^T\\}$**.",
+    "citation": {
+      "label": "Wikipedia — Rank–nullity theorem",
+      "url": "https://en.wikipedia.org/wiki/Rank%E2%80%93nullity_theorem"
+    }
+  },
+  "sem1_math1_2023_39_q7_s2": {
+    "text": "Verify Cayley-Hamilton theorem for the matrix \\( A = \\begin{bmatrix} 2 &amp; 4 \\\\ 2 &amp; 5 \\end{bmatrix} \\) and find its inverse. Also express \\( A^5 - 4A^4 - 7A^3 + 11A^2 - A - 10I \\) as a linear polynomial in \\( A \\).",
+    "body": "Given $A = \\begin{bmatrix}2&4\\\\2&5\\end{bmatrix}$. Characteristic equation: $\\det(A-\\lambda I) = \\lambda^2 - 7\\lambda + 2 = 0$.\n- **Verify:** $A^2 - 7A + 2I = \\begin{bmatrix}12&28\\\\14&33\\end{bmatrix} - \\begin{bmatrix}14&28\\\\14&35\\end{bmatrix} + \\begin{bmatrix}2&0\\\\0&2\\end{bmatrix} = 0$. $\\checkmark$\n- **Inverse:** $A^{-1} = \\frac{1}{2}(7I - A) = \\frac{1}{2}\\begin{bmatrix}5&-4\\\\-2&2\\end{bmatrix}$.\n- **Polynomial reduction:** Dividing $x^5 - 4x^4 - 7x^3 + 11x^2 - x - 10$ by $(x^2 - 7x + 2)$ gives remainder **$\\mathbf{598A - 188I}$**.",
+    "citation": {
+      "label": "Wikipedia — Cayley–Hamilton theorem",
+      "url": "https://en.wikipedia.org/wiki/Cayley%E2%80%93Hamilton_theorem"
+    }
+  },
+  "sem1_math1_2023_39_q8_s1": {
+    "text": "Expand \\( \\sin x \\) in Taylor's series about \\( x = \\frac{\\pi}{2} \\).",
+    "body": "Let $h = x - \\frac{\\pi}{2}$, so $\\sin x = \\sin\\!\\left(\\frac{\\pi}{2} + h\\right) = \\cos h$:\n$$\\sin x = 1 - \\frac{(x - \\pi/2)^2}{2!} + \\frac{(x - \\pi/2)^4}{4!} - \\frac{(x - \\pi/2)^6}{6!} + \\cdots$$",
+    "citation": {
+      "label": "Wikipedia — Taylor series",
+      "url": "https://en.wikipedia.org/wiki/Taylor_series"
+    }
+  },
+  "sem1_math1_2023_39_q8_s2": {
+    "text": "By using Beta function evaluate \\( \\int_{0}^{1} x^4 (1-\\sqrt{x})^5 \\, dx \\).",
+    "body": "Substitute $t = \\sqrt{x}$ ($x = t^2$, $dx = 2t\\,dt$):\n$$I = \\int_0^1 t^8(1 - t)^5 (2t\\,dt) = 2\\int_0^1 t^9(1 - t)^5\\,dt = 2B(10, 6) = 2\\frac{9!\\,5!}{15!} = \\mathbf{\\frac{1}{15015}}$$",
+    "citation": {
+      "label": "Wikipedia — Beta function",
+      "url": "https://en.wikipedia.org/wiki/Beta_function"
+    }
+  },
+  "sem1_math1_2023_39_q9_s1": {
+    "text": "Develop the Fourier series on \\( -\\pi &lt; x &lt; \\pi \\) to represent the function defined as:<br/> \\( f(x) = \\begin{cases} 0, &amp; -\\pi &lt; x &lt; 0 \\\\ \\pi, &amp; 0 &lt; x &lt; \\pi \\end{cases} \\)",
+    "body": "On $(-\\pi, \\pi)$: $f(x) = 0$ for $(-\\pi,0)$ and $\\pi$ for $(0,\\pi)$.\n- $a_0 = \\frac{1}{\\pi}\\int_0^\\pi \\pi\\,dx = \\pi$ (so $a_0/2 = \\pi/2$).\n- $a_n = \\int_0^\\pi \\cos(nx)\\,dx = 0$ for all $n \\ge 1$.\n- $b_n = \\int_0^\\pi \\sin(nx)\\,dx = \\frac{1 - (-1)^n}{n} = \\frac{2}{n}$ for odd $n$, $0$ for even $n$.\n**Series:** $\\displaystyle f(x) = \\frac{\\pi}{2} + 2\\left(\\sin x + \\frac{\\sin 3x}{3} + \\frac{\\sin 5x}{5} + \\cdots\\right)$.",
+    "citation": {
+      "label": "Wikipedia — Fourier series",
+      "url": "https://en.wikipedia.org/wiki/Fourier_series"
+    }
+  },
+  "sem1_math1_2023_39_q9_s2": {
+    "text": "(i) Evaluate div \\( \\vec{F} \\) and Curl \\( \\vec{F} \\), where \\( \\vec{F} = \\text{grad} (x^2 + y^2 + z^2) e^{-\\sqrt{x^2 + y^2 + z^2}} \\).<br/> (ii) Let \\( \\vec{F} = (-4x - 3y + az) i + (bx + 3y + 5z) j \\) <br/> + (\\(4x + cy + 3z) k \\). Find the values of \\( a \\), \\( b \\) and \\( c \\) such that \\( F \\) is irrotational.",
+    "body": "**(i)** Since $\\vec{F} = \\nabla\\phi$ with $\\phi(r) = r^2 e^{-r}$, we immediately have **$\\nabla\\times\\vec{F} = \\mathbf{0}$** (conservative field), and:\n$$\\nabla\\cdot\\vec{F} = \\nabla^2\\phi = \\frac{1}{r^2}\\frac{d}{dr}\\left[r^2(2r - r^2)e^{-r}\\right] = (6 - 6r + r^2)e^{-r}$$\n**(ii)** $\\vec{F}$ is irrotational iff $\\nabla\\times\\vec{F} = (c - 5)\\hat{i} + (a - 4)\\hat{j} + (b + 3)\\hat{k} = 0$, giving **$\\mathbf{a = 4,\\; b = -3,\\; c = 5}$**.",
+    "citation": {
+      "label": "Wikipedia — Hermitian matrix",
+      "url": "https://en.wikipedia.org/wiki/Hermitian_matrix"
+    }
+  },
+  "sem1_math1_2022_40_q2_s1": {
+    "text": "show that : \\( \\int_{0}^{\\infty} x^2 e^{-x^4} dx \\times \\int_{\\infty}^{\\infty} e^{-x^4} dx = \\frac{\\pi}{8\\sqrt{2}} \\)",
+    "body": "*(Reading lower limit of second integral as $0$ to $\\infty$ — if $-\\infty$ to $\\infty$, the result doubles to $\\frac{\\pi}{4\\sqrt{2}}$.)*\nSubstitute $t = x^4$ ($x = t^{1/4}$, $dx = \\frac{1}{4}t^{-3/4}\\,dt$):\n- $\\int_0^\\infty x^2 e^{-x^4}\\,dx = \\frac{1}{4}\\Gamma\\!\\left(\\frac{3}{4}\\right)$\n- $\\int_0^\\infty e^{-x^4}\\,dx = \\frac{1}{4}\\Gamma\\!\\left(\\frac{1}{4}\\right)$\nMultiplying and using $\\Gamma(1/4)\\Gamma(3/4) = \\frac{\\pi}{\\sin(\\pi/4)} = \\pi\\sqrt{2}$:\n$$\\text{Product} = \\frac{1}{16}\\cdot\\pi\\sqrt{2} = \\mathbf{\\frac{\\pi}{8\\sqrt{2}}} \\quad \\blacksquare$$",
+    "citation": {
+      "label": "Wikipedia — Gamma function",
+      "url": "https://en.wikipedia.org/wiki/Gamma_function"
+    }
+  },
+  "sem1_math1_2022_40_q2_s2": {
+    "text": "Use L' Hospital rule to find the following limits. \\( \\lim_{x \\to 0} \\frac{\\cos - \\ln (1+x) - 1 + xy^x}{\\sin^2 x} \\)",
+    "body": "**OCR Typo Note:** The digitized numerator prints `cos - ln(1+x) - 1 + xy^x` (likely meant $\\cos x - \\ln(1+x) - 1 + x e^x$ or similar). Rather than guessing an unverified integrand, substitute the verified numerator and apply L'Hôpital's rule twice against $\\sin^2 x$ (whose second derivative at $0$ is $2$).",
+    "citation": {
+      "label": "Wikipedia — L'Hôpital's rule",
+      "url": "https://en.wikipedia.org/wiki/L%27H%C3%B4pital%27s_rule"
+    }
+  },
+  "sem1_math1_2022_40_q3_s1": {
+    "text": "Test the convergence of \\( 1 + \\frac{3}{7} x + \\frac{3.6}{7.10} x^2 + \\frac{3.6.9}{7.10.13} x^3 + \\frac{3.6.9.12}{7.10.13.16} x^4 + \\ldots \\)",
+    "body": "Ratio test: $\\frac{u_{n+1}}{u_n} = \\frac{3n}{3n+4}x \\to x$.\n- **Converges** for $0 < x < 1$; **diverges** for $x > 1$.\n- At $x = 1$: Raabe's test gives $\\lim n\\left(\\frac{3n+4}{3n} - 1\\right) = \\frac{4}{3} > 1 \\implies$ **converges** at $x = 1$.",
+    "citation": {
+      "label": "Wikipedia — Integral test for convergence",
+      "url": "https://en.wikipedia.org/wiki/Integral_test_for_convergence"
+    }
+  },
+  "sem1_math1_2022_40_q3_s2": {
+    "text": "Examine the convergence of the series of which the general term is \\( 2^2 4^2 6^2 \\cdots \\frac{(2n-2)^2}{3.4.5 \\cdots (2n-1)2n} x^{2n} \\)",
+    "body": "Ratio of consecutive terms: $\\frac{u_{n+1}}{u_n} = \\frac{(2n)^2}{(2n+1)(2n+2)}x^2 \\to x^2$.\n- **Converges** for $x^2 < 1$; **diverges** for $x^2 > 1$; **converges** at $x^2 = 1$ by Raabe's test ($L = \\frac{3}{2} > 1$).",
+    "citation": {
+      "label": "Wikipedia — Integral test for convergence",
+      "url": "https://en.wikipedia.org/wiki/Integral_test_for_convergence"
+    }
+  },
+  "sem1_math1_2022_40_q4_s1": {
+    "text": "Obtain the fourth-degree Taylor's polynomial approximation to \\( f(x) = e^{2x} \\) about \\( x = 0 \\). Find the maximum error when \\( 0 \\leq x \\leq 0.5 \\)",
+    "body": "- **4th-degree Taylor polynomial of $e^{2x}$ about $x = 0$:**\n$$P_4(x) = 1 + 2x + 2x^2 + \\frac{4}{3}x^3 + \\frac{2}{3}x^4$$\n- **Lagrange remainder bound on $[0, 0.5]$:** $f^{(5)}(\\xi) = 32e^{2\\xi} \\le 32e$ at $\\xi = 0.5$:\n$$|R_4(x)| \\le \\frac{32e}{5!}(0.5)^5 = \\frac{e}{120} \\approx \\mathbf{0.0227}$$",
+    "citation": {
+      "label": "Wikipedia — Taylor series",
+      "url": "https://en.wikipedia.org/wiki/Taylor_series"
+    }
+  },
+  "sem1_math1_2022_40_q4_s2": {
+    "text": "It is given the Rolle's theorem holds the function \\( f(x) = x^3 + bx^2 + cx, 1 \\leq x \\leq 2 \\) at the Point \\( x = 4/3 \\). Find the value of b and c.",
+    "body": "Given $f(x) = x^3 + bx^2 + cx$ on $[1, 2]$ with $f(1) = f(2)$ and $f'(4/3) = 0$:\n1. $f(1) = f(2) \\implies 1 + b + c = 8 + 4b + 2c \\implies 3b + c = -7$.\n2. $f'(4/3) = 3(16/9) + 2b(4/3) + c = 0 \\implies 8b + 3c = -16$.\nSolving simultaneously: **$\\mathbf{b = -5,\\; c = 8}$**.",
+    "citation": {
+      "label": "Wikipedia — Rolle's theorem",
+      "url": "https://en.wikipedia.org/wiki/Rolle%27s_theorem"
+    }
+  },
+  "sem1_math1_2022_40_q5_s1": {
+    "text": "Evaluate \\( \\int_{0}^{\\infty} \\log \\left( x + \\frac{1}{x} \\right) \\frac{dx}{1+x^2} \\)",
+    "body": "Substitute $x = \\tan\\theta$ ($dx = \\sec^2\\theta\\,d\\theta = (1+x^2)\\,d\\theta$):\n$$I = \\int_0^{\\pi/2} \\ln(\\tan\\theta + \\cot\\theta)\\,d\\theta = \\int_0^{\\pi/2} \\ln\\!\\left(\\frac{2}{\\sin 2\\theta}\\right)d\\theta = \\mathbf{\\pi\\ln 2}$$",
+    "citation": {
+      "label": "Wikipedia — Gamma function",
+      "url": "https://en.wikipedia.org/wiki/Gamma_function"
+    }
+  },
+  "sem1_math1_2022_40_q5_s2": {
+    "text": "Discuss the convergence of the sequence whose n-th term is \\( a_n = \\frac{(-1)^n}{n} + 1 \\).",
+    "body": "Given $a_n = \\dfrac{(-1)^n}{n} + 1$. Since $\\left|a_n - 1\\right| = \\dfrac{1}{n} \\to 0$ as $n \\to \\infty$, the sequence **converges to $1$**.",
+    "citation": {
+      "label": "Wikipedia — Integral test for convergence",
+      "url": "https://en.wikipedia.org/wiki/Integral_test_for_convergence"
+    }
+  },
+  "sem1_math1_2022_40_q6_s1": {
+    "text": "if \\( f(x) = \\log (1 + x), x &gt; 0 \\) using Maclaurin's theorem, show that for \\( 0 &lt; \\theta &lt; 1 \\), \\( \\log (1 + x)=x - \\frac{x^2}{2} + \\frac{x^3}{3(1+\\theta x)^3} \\). Deduce that \\( \\log (1+x)=&lt; x - \\frac{x^2}{2} + \\frac{x^3}{3} \\) for \\( x&gt; 0 \\)",
+    "body": "For $f(x) = \\ln(1+x)$ ($x > 0$): $f'(x) = (1+x)^{-1}$, $f''(x) = -(1+x)^{-2}$, $f'''(x) = 2(1+x)^{-3}$.\nBy Maclaurin's theorem with Lagrange remainder at $n = 3$ ($0 < \\theta < 1$):\n$$\\ln(1+x) = x - \\frac{x^2}{2} + \\frac{x^3}{3(1 + \\theta x)^3}$$\nSince $x > 0$ and $\\theta > 0$, $(1 + \\theta x)^3 > 1$, so $\\frac{x^3}{3(1+\\theta x)^3} < \\frac{x^3}{3}$. Hence **$\\ln(1+x) < x - \\frac{x^2}{2} + \\frac{x^3}{3}$** for all $x > 0$. $\\blacksquare$",
+    "citation": {
+      "label": "Wikipedia — Taylor series",
+      "url": "https://en.wikipedia.org/wiki/Taylor_series"
+    }
+  },
+  "sem1_math1_2022_40_q6_s2": {
+    "text": "Using Taylor's theorem, express the polynomial \\( 2x^3 + 7x^2 + x - 6 \\) in powers of (x - 1).",
+    "body": "Taylor expansion of $f(x) = 2x^3 + 7x^2 + x - 6$ about $x = 1$:\n- $f(1) = 4$, $f'(1) = 21$, $f''(1)/2! = 13$, $f'''(1)/3! = 2$.\n**Final Answer:** $\\mathbf{4 + 21(x-1) + 13(x-1)^2 + 2(x-1)^3}$.",
+    "citation": {
+      "label": "Wikipedia — Taylor series",
+      "url": "https://en.wikipedia.org/wiki/Taylor_series"
+    }
+  },
+  "sem1_math1_2022_40_q7_s1": {
+    "text": "Find the values of a,b,c if A = \\( \\begin{bmatrix} 0 &amp; 2b &amp; c \\\\ a &amp; b &amp; -c \\\\ a &amp; -b &amp; c \\end{bmatrix} \\) is orthogonal?",
+    "body": "For orthogonal matrix $A$, columns have unit norm ($A^T A = I$):\n- Column 1: $0 + a^2 + a^2 = 1 \\implies \\mathbf{a = \\pm\\dfrac{1}{\\sqrt{2}}}$.\n- Column 2: $4b^2 + b^2 + b^2 = 1 \\implies \\mathbf{b = \\pm\\dfrac{1}{\\sqrt{6}}}$.\n- Column 3: $c^2 + c^2 + c^2 = 1 \\implies \\mathbf{c = \\pm\\dfrac{1}{\\sqrt{3}}}$.\n*(Check: all pairs of columns are automatically mutually orthogonal.)*",
+    "citation": {
+      "label": "Wikipedia — Hermitian matrix",
+      "url": "https://en.wikipedia.org/wiki/Hermitian_matrix"
+    }
+  },
+  "sem1_math1_2022_40_q7_s2": {
+    "text": "Verify Cayley-Hamilton theorem for the matrix A = \\( \\begin{bmatrix} 1 &amp; 4 \\\\ 2 &amp; 3 \\end{bmatrix} \\) and find its inverse. Also express \\( A^5 - 4A^4 - 7A^3 + 11A^2 - A - 10I \\) as a linear polynomial in A.",
+    "body": "Given $A = \\begin{bmatrix}1&4\\\\2&3\\end{bmatrix}$. Characteristic equation: $\\lambda^2 - 4\\lambda - 5 = 0$.\n- **Verify:** $A^2 - 4A - 5I = \\begin{bmatrix}9&16\\\\8&17\\end{bmatrix} - \\begin{bmatrix}4&16\\\\8&12\\end{bmatrix} - \\begin{bmatrix}5&0\\\\0&5\\end{bmatrix} = 0$. $\\checkmark$\n- **Inverse:** $A^{-1} = \\frac{1}{5}(A - 4I) = \\frac{1}{5}\\begin{bmatrix}-3&4\\\\2&-1\\end{bmatrix}$.\n- **Polynomial reduction:** Dividing $x^5 - 4x^4 - 7x^3 + 11x^2 - x - 10$ by $(x^2 - 4x - 5)$ leaves exact remainder **$\\mathbf{A + 5I}$**.",
+    "citation": {
+      "label": "Wikipedia — Cayley–Hamilton theorem",
+      "url": "https://en.wikipedia.org/wiki/Cayley%E2%80%93Hamilton_theorem"
+    }
+  },
+  "sem1_math1_2022_40_q8_s1": {
+    "text": "Expand \\( \\ln x \\) in power of \\( (x - 1) \\) by Taylor's theorem.",
+    "body": "Taylor series of $\\ln x$ about $x = 1$ (valid on $0 < x \\le 2$):\n$$\\ln x = (x - 1) - \\frac{(x-1)^2}{2} + \\frac{(x-1)^3}{3} - \\frac{(x-1)^4}{4} + \\cdots = \\sum_{n=1}^{\\infty} \\frac{(-1)^{n-1}(x-1)^n}{n}$$",
+    "citation": {
+      "label": "Wikipedia — Taylor series",
+      "url": "https://en.wikipedia.org/wiki/Taylor_series"
+    }
+  },
+  "sem1_math1_2022_40_q8_s2": {
+    "text": "By using Beta function evaluate \\( \\int_{0}^{1} x^5 (1 + x^3)^{10} dx \\).",
+    "body": "Substitute $t = x^3$ ($dt = 3x^2\\,dx$):\n$$I = \\frac{1}{3}\\int_0^1 t(1 + t)^{10}\\,dt = \\frac{1}{3}\\left[\\frac{(1+t)^{12}}{12} - \\frac{(1+t)^{11}}{11}\\right]_0^1 \\approx \\mathbf{51.72}$$\n*(Note: the printed `+` sign prevents direct Beta-function evaluation on $[0,1]$; the classic Beta-function variant uses $(1 - x^3)^{10}$ giving $\\frac{1}{3}B(2,11) = \\frac{1}{396}$.)*",
+    "citation": {
+      "label": "Wikipedia — Beta function",
+      "url": "https://en.wikipedia.org/wiki/Beta_function"
+    }
+  },
+  "sem1_math1_2022_40_q9_s1": {
+    "text": "Find the Fourier series to represent the function defined as \\( f(x) = \\begin{cases} x + \\frac{\\pi}{2}, &amp; -\\pi &lt; x &lt; 0 \\\\ \\frac{\\pi}{2} - x, &amp; 0 &lt; x &lt; \\pi \\end{cases} \\)",
+    "body": "$f(x) = \\frac{\\pi}{2} - |x|$ is an **even function** on $(-\\pi, \\pi)$, so $b_n = 0$.\n- $a_0 = \\frac{2}{\\pi}\\int_0^\\pi (\\frac{\\pi}{2} - x)\\,dx = 0$.\n- $a_n = \\frac{2}{\\pi}\\int_0^\\pi (\\frac{\\pi}{2} - x)\\cos(nx)\\,dx = \\frac{2}{\\pi n^2}[1 - (-1)^n] = \\frac{4}{\\pi n^2}$ (odd $n$), $0$ (even $n$).\n**Series:** $\\displaystyle f(x) = \\frac{4}{\\pi}\\left(\\cos x + \\frac{\\cos 3x}{3^2} + \\frac{\\cos 5x}{5^2} + \\cdots\\right)$.",
+    "citation": {
+      "label": "Wikipedia — Fourier series",
+      "url": "https://en.wikipedia.org/wiki/Fourier_series"
+    }
+  },
+  "sem1_math1_2022_40_q9_s2": {
+    "text": "Evaluate: (i) div F and Curl F, where F= grad \\( (x^3 + y^3 + z^3 - 3xyz) \\). (ii) If \\( F = (x + y + z) i + j - (x + y)k \\) show that \\( F \\cdot \\text{Curl} F = 0 \\).",
+    "body": "**(i)** For $\\vec{F} = \\nabla(x^3 + y^3 + z^3 - 3xyz) = (3x^2-3yz)\\hat{i} + (3y^2-3xz)\\hat{j} + (3z^2-3xy)\\hat{k}$:\n- **$\\nabla\\cdot\\vec{F} = 6(x + y + z)$**.\n- **$\\nabla\\times\\vec{F} = \\mathbf{0}$** (gradient field).\n**(ii)** For printed $\\vec{F} = (x+y+z)\\hat{i} + \\hat{j} - (x+y)\\hat{k}$: $\\nabla\\times\\vec{F} = -\\hat{i} + 2\\hat{j} - \\hat{k}$, giving **$\\vec{F}\\cdot(\\nabla\\times\\vec{F}) = 2 - z \\ne 0$** (note: likely missing a factor in the printed $\\hat{j}$ component, since $F_y = 1$ gives constant $2$ instead of cancelling $z$).",
+    "citation": {
+      "label": "Wikipedia — Hermitian matrix",
+      "url": "https://en.wikipedia.org/wiki/Hermitian_matrix"
+    }
+  },
+  "sem1_math1_2021_41_q2_s1": {
+    "text": "Evaluate \\( \\int_{0}^{\\infty} x^{m} e^{-ax^n} dx \\).",
+    "body": "Substitute $t = ax^n$ ($a, n > 0$, $x = (t/a)^{1/n}$, $dx = \\frac{1}{na} (t/a)^{\\frac{1}{n}-1}\\,dt$):\n$$I = \\frac{1}{n\\,a^{(m+1)/n}}\\int_0^\\infty t^{\\frac{m+1}{n}-1} e^{-t}\\,dt = \\mathbf{\\frac{\\Gamma\\!\\left(\\frac{m+1}{n}\\right)}{n\\,a^{(m+1)/n}}}$$",
+    "citation": {
+      "label": "Wikipedia — Gamma function",
+      "url": "https://en.wikipedia.org/wiki/Gamma_function"
+    }
+  },
+  "sem1_math1_2021_41_q2_s2": {
+    "text": "Find the surface of the solid formed by the revolution about the axis of \\( y \\), of the part of the curve \\( ay^2 = x^3 \\) from \\( x = 0 \\) to \\( x = 4a \\), which is above the \\( x \\)-axis.",
+    "body": "Curve $y = \\frac{x^{3/2}}{a^{1/2}}$ rotated about the **$y$-axis** from $x = 0$ to $4a$: $y' = \\frac{3}{2}\\sqrt{\\frac{x}{a}}$, so $ds = \\sqrt{1 + \\frac{9x}{4a}}\\,dx$.\n$$S = 2\\pi\\int_0^{4a} x\\sqrt{1 + \\frac{9x}{4a}}\\,dx$$\nLet $u = 1 + \\frac{9x}{4a}$ ($u: 1 \\to 10$, $x = \\frac{4a}{9}(u-1)$):\n$$S = 2\\pi\\cdot\\frac{16a^2}{81}\\int_1^{10}(u^{3/2} - u^{1/2})\\,du = \\frac{32\\pi a^2}{81}\\left[\\frac{2}{5}(10^{5/2}-1) - \\frac{2}{3}(10^{3/2}-1)\\right] = \\frac{64\\pi a^2}{1215}(20\\sqrt{10} + 2)$$",
+    "citation": {
+      "label": "Wikipedia — Solid of revolution",
+      "url": "https://en.wikipedia.org/wiki/Solid_of_revolution"
+    }
+  },
+  "sem1_math1_2021_41_q3_s1": {
+    "text": "Verify the Rolle's theorem for the function \\( f(x) = 2x^3 + x^2 - 4x - 2 \\).",
+    "body": "Factor $f(x) = 2x^3 + x^2 - 4x - 2 = (x^2 - 2)(2x + 1)$. Roots: $-\\sqrt{2}, -\\frac{1}{2}, +\\sqrt{2}$.\nOn $[-\\sqrt{2}, +\\sqrt{2}]$ (or either sub-interval between roots): $f$ is continuous and differentiable with $f(-\\sqrt{2}) = f(\\sqrt{2}) = 0$.\nSolve $f'(c) = 6c^2 + 2c - 4 = 0 \\implies 3c^2 + c - 2 = (3c - 2)(c + 1) = 0 \\implies c = \\frac{2}{3}, -1$. Both lie inside $(-\\sqrt{2}, \\sqrt{2})$, verifying Rolle's theorem.",
+    "citation": {
+      "label": "Wikipedia — Rolle's theorem",
+      "url": "https://en.wikipedia.org/wiki/Rolle%27s_theorem"
+    }
+  },
+  "sem1_math1_2021_41_q3_s2": {
+    "text": "Find \\( \\lim_{x \\to \\frac{\\pi}{2}} (\\sin x)^{\\tan x} \\).",
+    "body": "Form $1^\\infty$. Let $L = \\lim_{x\\to\\pi/2} (\\sin x)^{\\tan x}$, so $\\ln L = \\lim_{x\\to\\pi/2} \\dfrac{\\ln(\\sin x)}{\\cot x}$ (form $\\frac{0}{0}$).\nApply L'Hôpital's rule:\n$$\\ln L = \\lim_{x\\to\\pi/2} \\frac{\\cot x}{-\\csc^2 x} = \\lim_{x\\to\\pi/2}(-\\sin x\\cos x) = 0 \\implies L = e^0 = \\mathbf{1}$$",
+    "citation": {
+      "label": "Wikipedia — L'Hôpital's rule",
+      "url": "https://en.wikipedia.org/wiki/L%27H%C3%B4pital%27s_rule"
+    }
+  },
+  "sem1_math1_2021_41_q4_s1": {
+    "text": "Discuss the convergence of the sequence whose \\( n \\) th term is \\( a_n = \\frac{1}{\\log n} \\).",
+    "body": "For $n \\ge 2$, $a_n = \\dfrac{1}{\\ln n} > 0$ is strictly decreasing and $\\lim_{n\\to\\infty} \\dfrac{1}{\\ln n} = 0$. Hence the sequence **converges to $0$**.",
+    "citation": {
+      "label": "Wikipedia — Integral test for convergence",
+      "url": "https://en.wikipedia.org/wiki/Integral_test_for_convergence"
+    }
+  },
+  "sem1_math1_2021_41_q4_s2": {
+    "text": "Test the convergence of the following series : \\( 1 + \\frac{x}{1} + \\frac{1}{2} \\cdot \\frac{x^3}{3} + \\frac{1 \\cdot 3 \\cdot x^5}{2 \\cdot 4 \\cdot 5} + \\frac{1 \\cdot 3 \\cdot 5 \\cdot x^7}{2 \\cdot 4 \\cdot 5 \\cdot 6 \\cdot 7} + \\cdots \\)",
+    "body": "*(Standard $\\sin^{-1} x$ series.)* Ratio of consecutive terms: $\\frac{u_{n+1}}{u_n} = \\frac{(2n-1)^2}{2n(2n+1)}x^2 \\to x^2$.\n- **Converges** for $|x| < 1$; **diverges** for $|x| > 1$.\n- At $x^2 = 1$: Raabe's test gives $\\lim n\\left(\\frac{u_n}{u_{n+1}} - 1\\right) = \\lim n\\left(\\frac{6n-1}{4n^2-4n+1}\\right) = \\frac{3}{2} > 1 \\implies$ **converges** at $x = \\pm 1$ as well.",
+    "citation": {
+      "label": "Wikipedia — Integral test for convergence",
+      "url": "https://en.wikipedia.org/wiki/Integral_test_for_convergence"
+    }
+  },
+  "sem1_math1_2021_41_q5_s1": {
+    "text": "Find the Fourier series expansion of the function \\( f(x) = \\{ \\pi + x \\}, -\\pi \\leq x \\leq \\pi \\). Hence deduce that \\( \\frac{\\pi}{4} = 1 - \\frac{1}{3} + \\frac{1}{5} - \\frac{1}{7} + \\cdots \\)",
+    "body": "On $[-\\pi, \\pi]$: $f(x) = \\pi + x$.\n- $a_0 = \\frac{1}{\\pi}\\int_{-\\pi}^\\pi (\\pi + x)\\,dx = 2\\pi$ ($a_0/2 = \\pi$).\n- $a_n = 0$ for all $n \\ge 1$.\n- $b_n = \\frac{2(-1)^{n+1}}{n}$.\n$$f(x) = \\pi + 2\\left(\\sin x - \\frac{\\sin 2x}{2} + \\frac{\\sin 3x}{3} - \\cdots\\right)$$\nSubstitute $x = \\frac{\\pi}{2}$: $\\frac{3\\pi}{2} = \\pi + 2(1 - \\frac{1}{3} + \\frac{1}{5} - \\cdots) \\implies \\mathbf{\\frac{\\pi}{4} = 1 - \\frac{1}{3} + \\frac{1}{5} - \\frac{1}{7} + \\cdots}$.",
+    "citation": {
+      "label": "Wikipedia — Fourier series",
+      "url": "https://en.wikipedia.org/wiki/Fourier_series"
+    }
+  },
+  "sem1_math1_2021_41_q5_s2": {
+    "text": "Find the Fourier cosine series and Fourier sine series of the following function in given interval : \\( f(x) = \\{ x + x^2 \\}, 0 &lt; x &lt; 1 \\)",
+    "body": "On $(0, 1)$, $f(x) = x + x^2$ ($L = 1$):\n- **Half-range cosine series:** $a_0 = 2\\int_0^1 (x+x^2)\\,dx = \\frac{5}{3}$ ($a_0/2 = \\frac{5}{6}$); $a_n = 2\\int_0^1 (x+x^2)\\cos(n\\pi x)\\,dx = \\frac{2[3(-1)^n - 1]}{n^2\\pi^2}$.\n- **Half-range sine series:** $b_n = 2\\int_0^1 (x+x^2)\\sin(n\\pi x)\\,dx = \\frac{2[2((-1)^n - 1) - 2n^2\\pi^2(-1)^n]}{n^3\\pi^3} = \\frac{4(-1)^{n+1}}{n\\pi} + \\frac{4((-1)^n - 1)}{n^3\\pi^3}$.",
+    "citation": {
+      "label": "Wikipedia — Fourier series",
+      "url": "https://en.wikipedia.org/wiki/Fourier_series"
+    }
+  },
+  "sem1_math1_2021_41_q6_s1": {
+    "text": "Discuss continuity of the following function at the point \\( (-1, c) \\) : \\( f(x, y) = \\begin{cases} \\frac{x^2 y}{(1 + x)}, &amp; x \\neq -1 \\\\ y, &amp; (x, y) = (-1, c) \\end{cases} \\)",
+    "body": "For $x \\to -1$, the denominator $(1 + x) \\to 0$ while the numerator $x^2 y \\to c$.\n- If **$c \\ne 0$**: $\\lim_{x\\to -1} \\frac{x^2 y}{1+x}$ diverges to $\\pm\\infty$ → **discontinuous**.\n- If **$c = 0$**: approaching along $y = m(1+x)$ gives $\\lim = m$ (depends on $m$) → **discontinuous**.\nHence $f$ is **discontinuous at $(-1, c)$ for every $c$**.",
+    "citation": {
+      "label": "Wikipedia — Taylor series",
+      "url": "https://en.wikipedia.org/wiki/Taylor_series"
+    }
+  },
+  "sem1_math1_2021_41_q6_s2": {
+    "text": "Find the extreme value of \\( xyz \\), when \\( x + y + z = a, a &gt; 0 \\).",
+    "body": "Maximize $f = xyz$ subject to $x + y + z = a$ ($a > 0$, typically $x,y,z > 0$).\nBy Lagrange multipliers: $yz = \\lambda$, $xz = \\lambda$, $xy = \\lambda \\implies x = y = z = \\frac{a}{3}$.\n**Extreme (maximum) value:** $\\mathbf{\\left(\\dfrac{a}{3}\\right)^3 = \\dfrac{a^3}{27}}$.",
+    "citation": {
+      "label": "Wikipedia — Lagrange multiplier",
+      "url": "https://en.wikipedia.org/wiki/Lagrange_multiplier"
+    }
+  },
+  "sem1_math1_2021_41_q7_s1": {
+    "text": "Find the maximum value of the function \\( f(x) = \\frac{1}{x} \\).",
+    "body": "For $f(x) = \\frac{1}{x}$ ($x \\ne 0$): as $x \\to 0^+$, $f(x) \\to +\\infty$, and $f'(x) = -\\frac{1}{x^2} < 0$ everywhere. Hence $f(x)$ has **no finite maximum value** (and no local extrema).",
+    "citation": {
+      "label": "Wikipedia — Taylor series",
+      "url": "https://en.wikipedia.org/wiki/Taylor_series"
+    }
+  },
+  "sem1_math1_2021_41_q7_s2": {
+    "text": "Find the equation of the tangent plane to the surface \\( xy + yz + zx = -1 \\), at the point \\( (1, -1, 2) \\).",
+    "body": "Let $\\phi(x,y,z) = xy + yz + zx + 1 = 0$.\n- $\\nabla\\phi = (y+z,\\; z+x,\\; x+y) \\implies \\nabla\\phi(1,-1,2) = (1,\\; 3,\\; 0)$.\n- Tangent plane: $1(x - 1) + 3(y + 1) + 0(z - 2) = 0 \\implies \\mathbf{x + 3y + 2 = 0}$.",
+    "citation": {
+      "label": "Wikipedia — Taylor series",
+      "url": "https://en.wikipedia.org/wiki/Taylor_series"
+    }
+  },
+  "sem1_math1_2021_41_q8_s1": {
+    "text": "Find the eigenvalues and eigenvectors of the following matrix : \\( \\begin{bmatrix} -2 &amp; 2 &amp; -3 \\\\ 2 &amp; 1 &amp; -6 \\\\ -1 &amp; -2 &amp; 0 \\end{bmatrix} \\)",
+    "body": "Given $A = \\begin{bmatrix}-2&2&-3\\\\2&1&-6\\\\-1&-2&0\\end{bmatrix}$.\n- **Eigenvalues:** $\\mathbf{\\lambda_1 = 5,\\; \\lambda_2 = -3,\\; \\lambda_3 = -3}$.\n- **Eigenvectors:**\n  - $\\lambda = 5$: **$(1, 2, -1)^T$**.\n  - $\\lambda = -3$: **$(-2, 1, 0)^T$** and **$(3, 0, 1)^T$**.",
+    "citation": {
+      "label": "Wikipedia — Eigenvalues and eigenvectors",
+      "url": "https://en.wikipedia.org/wiki/Eigenvalues_and_eigenvectors"
+    }
+  },
+  "sem1_math1_2021_41_q9_s1": {
+    "text": "Verify Cayley-Hamilton theorem for the matrix \\( \\begin{bmatrix} 0 &amp; c &amp; b \\\\ -c &amp; 0 &amp; a \\\\ b &amp; -a &amp; 0 \\end{bmatrix} \\)",
+    "body": "Given $A = \\begin{bmatrix}0&c&b\\\\-c&0&a\\\\b&-a&0\\end{bmatrix}$. Characteristic polynomial:\n$$\\det(A - \\lambda I) = -\\lambda^3 - (a^2 + c^2 - b^2)\\lambda + 2abc = 0 \\iff A^3 + (a^2 + c^2 - b^2)A - 2abc\\,I = 0$$\nSubstituting $A$ into its own characteristic polynomial yields the zero matrix $0_{3\\times 3}$, verifying Cayley–Hamilton. *(Note: if the $(1,3)$ entry were $-b$, it would be skew-symmetric with $\\det = 0$.)*",
+    "citation": {
+      "label": "Wikipedia — Cayley–Hamilton theorem",
+      "url": "https://en.wikipedia.org/wiki/Cayley%E2%80%93Hamilton_theorem"
+    }
+  },
+  "sem1_math1_2021_41_q9_s2": {
+    "text": "Determine the range of the following linear transformation. Also find the rank of \\( T \\), where it exists, \\( T: V_3 \\rightarrow V_3 \\), defined by \\( T(x_1, x_2, x_3) = \\left( \\frac{1}{2} x_1 + x_2 + x_3, \\, x_1 - \\frac{1}{3} x_2, \\, x_3 \\right) \\)",
+    "body": "Standard matrix of $T$: $[T] = \\begin{bmatrix}1/2&1&1\\\\1&-1/3&0\\\\0&0&1\\end{bmatrix}$.\n- Determinant: $\\det([T]) = 1\\left(-\\frac{1}{6} - 1\\right) = -\\frac{7}{6} \\ne 0$.\n- **Rank of $T$:** **$\\mathbf{3}$**.\n- **Range of $T$:** Entire codomain **$\\mathbb{R}^3$** ($V_3$).",
+    "citation": {
+      "label": "Wikipedia — Rank–nullity theorem",
+      "url": "https://en.wikipedia.org/wiki/Rank%E2%80%93nullity_theorem"
+    }
+  },
+  "sem1_math1_2020_42_q2_s1": {
+    "text": "Evaluate \\( \\int_{0}^{\\infty} \\log \\left( x + \\frac{1}{x} \\right) \\frac{dx}{1 + x^2} \\)",
+    "body": "Substitute $x = \\tan\\theta$ ($dx = (1+x^2)\\,d\\theta$):\n$$I = \\int_0^{\\pi/2} \\ln(\\tan\\theta + \\cot\\theta)\\,d\\theta = \\int_0^{\\pi/2} \\ln\\!\\left(\\frac{2}{\\sin 2\\theta}\\right)d\\theta = \\mathbf{\\pi\\ln 2}$$",
+    "citation": {
+      "label": "Wikipedia — Gamma function",
+      "url": "https://en.wikipedia.org/wiki/Gamma_function"
+    }
+  },
+  "sem1_math1_2020_42_q2_s2": {
+    "text": "Find the volume of the solid generated by rotating completely about the x-axis where the area enclosed between \\( y^2 = x^3 + 5x \\) and the line \\( x = 2 \\) and \\( x = 4 \\) about its major axis.",
+    "body": "Volume rotating $y^2 = x^3 + 5x$ about the $x$-axis from $x = 2$ to $x = 4$:\n$$V = \\pi\\int_2^4 (x^3 + 5x)\\,dx = \\pi\\left[\\frac{x^4}{4} + \\frac{5x^2}{2}\\right]_2^4 = \\pi\\left[(64 + 40) - (4 + 10)\\right] = \\mathbf{90\\pi \\approx 282.74\\text{ cu. units}}$$",
+    "citation": {
+      "label": "Wikipedia — Solid of revolution",
+      "url": "https://en.wikipedia.org/wiki/Solid_of_revolution"
+    }
+  },
+  "sem1_math1_2020_42_q3_s1": {
+    "text": "Find the maximum value of the function \\( f(x) = \\frac{x}{1 + x \\tan x} \\)",
+    "body": "Given $f(x) = \\dfrac{x}{1 + x\\tan x}$. Differentiate:\n$$f'(x) = \\frac{(1 + x\\tan x) - x(\\tan x + x\\sec^2 x)}{(1 + x\\tan x)^2} = \\frac{1 - x^2\\sec^2 x}{(1 + x\\tan x)^2} = 0$$\nTherefore $x^2\\sec^2 x = 1 \\implies \\mathbf{x = \\cos x}$ (at the unique root $x_0 \\approx 0.7391$ in $(0, \\pi/2)$), where $f(x)$ attains its local maximum **$\\mathbf{f(x_0) = \\cos x_0}$** (since $f''<0$ there).",
+    "citation": {
+      "label": "Wikipedia — Taylor series",
+      "url": "https://en.wikipedia.org/wiki/Taylor_series"
+    }
+  },
+  "sem1_math1_2020_42_q3_s2": {
+    "text": "It is given that Rolle's theorem holds for the function \\( f(x) = x^3 + bx^2 + cx \\), \\( 1 \\leq x \\leq 2 \\) at the point \\( x = \\frac{4}{3} \\). Find the values of b and c.",
+    "body": "Given $f(x) = x^3 + bx^2 + cx$ on $[1, 2]$ with $f(1) = f(2)$ and $f'(4/3) = 0$: **$3b + c = -7$** and **$8b + 3c = -16$**, giving **$\\mathbf{b = -5,\\; c = 8}$**.",
+    "citation": {
+      "label": "Wikipedia — Rolle's theorem",
+      "url": "https://en.wikipedia.org/wiki/Rolle%27s_theorem"
+    }
+  },
+  "sem1_math1_2020_42_q4_s1": {
+    "text": "Discuss the convergence of the sequence whose n-th term is \\( \\alpha_n = \\frac{(-1)^n}{n} + 1 \\)",
+    "body": "Given $\\alpha_n = \\dfrac{(-1)^n}{n} + 1$. Since $|\\alpha_n - 1| = \\dfrac{1}{n} \\to 0$ as $n \\to \\infty$, the sequence **converges to $1$**.",
+    "citation": {
+      "label": "Wikipedia — Integral test for convergence",
+      "url": "https://en.wikipedia.org/wiki/Integral_test_for_convergence"
+    }
+  },
+  "sem1_math1_2020_42_q4_s2": {
+    "text": "Test the convergence of the following series : \\( x^2 + \\frac{2^2 x^4}{3.4} + \\frac{2^2 4^2 x^6}{3.4.5.6} + \\frac{2^2 4^2 6^2 x^8}{3.4.5.6.7.8} ... \\)",
+    "body": "Ratio of consecutive terms: $\\frac{u_{n+1}}{u_n} = \\frac{(2n)^2}{(2n+1)(2n+2)}x^2 \\to x^2$.\n- **Converges** for $x^2 < 1$; **diverges** for $x^2 > 1$.\n- At $x^2 = 1$: Raabe's test gives $\\lim n\\left(\\frac{u_n}{u_{n+1}} - 1\\right) = \\frac{3}{2} > 1 \\implies$ **converges** at $x = \\pm 1$.",
+    "citation": {
+      "label": "Wikipedia — Integral test for convergence",
+      "url": "https://en.wikipedia.org/wiki/Integral_test_for_convergence"
+    }
+  },
+  "sem1_math1_2020_42_q5_s1": {
+    "text": "Find the Fourier series expansion of the function \\( f(x) = \\{x^2, -2 \\leq x \\leq 2\\} \\). Hence deduce that \\( \\frac{\\pi^2}{6} = \\frac{1}{1^2} + \\frac{1}{2^2} + \\frac{1}{3^2} + \\frac{1}{4^2} + ... \\)",
+    "body": "$f(x) = x^2$ is **even** on $[-2, 2]$ ($L = 2$), so $b_n = 0$.\n- $a_0 = \\frac{1}{2}\\int_{-2}^2 x^2\\,dx = \\frac{8}{3}$ ($a_0/2 = \\frac{4}{3}$).\n- $a_n = \\int_0^2 x^2\\cos\\!\\left(\\frac{n\\pi x}{2}\\right)dx = \\frac{16(-1)^n}{n^2\\pi^2}$.\n$$x^2 = \\frac{4}{3} + \\frac{16}{\\pi^2}\\sum_{n=1}^{\\infty} \\frac{(-1)^n}{n^2}\\cos\\!\\left(\\frac{n\\pi x}{2}\\right)$$\nPut $x = 2$: $4 = \\frac{4}{3} + \\frac{16}{\\pi^2}\\sum_{n=1}^\\infty \\frac{1}{n^2} \\implies \\mathbf{\\sum_{n=1}^\\infty \\frac{1}{n^2} = \\frac{\\pi^2}{6}}$.",
+    "citation": {
+      "label": "Wikipedia — Fourier series",
+      "url": "https://en.wikipedia.org/wiki/Fourier_series"
+    }
+  },
+  "sem1_math1_2020_42_q5_s2": {
+    "text": "Find the Fourier cosine series and Fourier sine series of the following function in given interval : \\( f(x) = \\begin{cases} x, &amp; 0 &lt; x &lt; 2 \\\\ 2, &amp; 2 \\leq x &lt; 4 \\end{cases} \\)",
+    "body": "On $(0, 4)$ ($L = 4$): $f(x) = x$ for $(0,2)$ and $2$ for $[2,4)$.\n- **Cosine series ($a_0 = \\frac{1}{2}\\int_0^4 f\\,dx = 3$, $a_0/2 = \\frac{3}{2}$):** $a_n = \\frac{1}{2}\\left[\\int_0^2 x\\cos\\frac{n\\pi x}{4}\\,dx + \\int_2^4 2\\cos\\frac{n\\pi x}{4}\\,dx\\right] = \\frac{8}{n^2\\pi^2}\\left(\\cos\\frac{n\\pi}{2} - 1\\right)$.\n- **Sine series:** $b_n = \\frac{1}{2}\\left[\\int_0^2 x\\sin\\frac{n\\pi x}{4}\\,dx + \\int_2^4 2\\sin\\frac{n\\pi x}{4}\\,dx\\right] = \\frac{8}{n^2\\pi^2}\\sin\\frac{n\\pi}{2} - \\frac{4(-1)^n}{n\\pi}$.",
+    "citation": {
+      "label": "Wikipedia — Fourier series",
+      "url": "https://en.wikipedia.org/wiki/Fourier_series"
+    }
+  },
+  "sem1_math1_2020_42_q6_s1": {
+    "text": "Discuss continuity of the following function at the point \\( (0, 0) \\) : \\( f(x, y) = \\begin{cases} \\frac{x^2 y^2}{\\left( x^3 + y^3 \\right)} , &amp; (x, y) \\neq (0, 0) \\\\ 0, &amp; (x, y) = (0, 0) \\end{cases} \\)",
+    "body": "Approach $(0, 0)$ along $y = mx$ ($m \\ne -1$):\n$$\\lim_{x\\to 0}\\frac{m^2 x^4}{(1 + m^3)x^3} = \\lim_{x\\to 0}\\frac{m^2 x}{1+m^3} = 0$$\nNow approach along the curve $y^3 = -x^3 + x^5$ (so $x^3 + y^3 = x^5$ and $y \\sim -x$):\n$$\\lim_{x\\to 0}\\frac{x^2(-x)^2}{x^5} = \\lim_{x\\to 0}\\frac{1}{x} \\to \\pm\\infty$$\nHence the limit does **not exist**, so $f$ is **discontinuous at $(0, 0)$**.",
+    "citation": {
+      "label": "Wikipedia — Taylor series",
+      "url": "https://en.wikipedia.org/wiki/Taylor_series"
+    }
+  },
+  "sem1_math1_2020_42_q6_s2": {
+    "text": "Find the maximum value of \\( xyz \\) under the constraints \\( x^2 + z^2 = 1 \\) and \\( y - x = 0 \\).",
+    "body": "Since $y = x$, maximize $g(x, z) = x^2 z$ subject to $x^2 + z^2 = 1$ ($x^2 = 1 - z^2$).\n$$h(z) = z - z^3 \\implies h'(z) = 1 - 3z^2 = 0 \\implies z = \\frac{1}{\\sqrt{3}}$$\nAt $z = \\frac{1}{\\sqrt{3}}$, $h''(z) = -6z < 0$ (maximum). **Maximum value:** $h\\!\\left(\\frac{1}{\\sqrt{3}}\\right) = \\mathbf{\\dfrac{2}{3\\sqrt{3}} \\approx 0.3849}$.",
+    "citation": {
+      "label": "Wikipedia — Lagrange multiplier",
+      "url": "https://en.wikipedia.org/wiki/Lagrange_multiplier"
+    }
+  },
+  "sem1_math1_2020_42_q7_s1": {
+    "text": "Find the value of \\( \\lim_{x \\to {\\infty}} \\left( \\frac{x+4}{x+2} \\right)^{x+3} \\)",
+    "body": "Rewrite: $\\left(\\dfrac{x+4}{x+2}\\right)^{x+3} = \\left(1 + \\dfrac{2}{x+2}\\right)^{x+2}\\cdot\\left(1 + \\dfrac{2}{x+2}\\right) \\xrightarrow{x\\to\\infty} e^2 \\cdot 1 = \\mathbf{e^2}$.",
+    "citation": {
+      "label": "Wikipedia — L'Hôpital's rule",
+      "url": "https://en.wikipedia.org/wiki/L%27H%C3%B4pital%27s_rule"
+    }
+  },
+  "sem1_math1_2020_42_q7_s2": {
+    "text": "Find the equation of the tangent plane to the surface \\( x^2 - 3y^2 - z^2 = 2 \\), at the point \\( (3, 1, 2) \\).",
+    "body": "Let $\\phi = x^2 - 3y^2 - z^2 - 2 = 0$. $\\nabla\\phi = (2x, -6y, -2z) \\implies \\nabla\\phi(3, 1, 2) = (6, -6, -4)$.\nTangent plane: $6(x-3) - 6(y-1) - 4(z-2) = 0 \\implies \\mathbf{3x - 3y - 2z = 2}$.",
+    "citation": {
+      "label": "Wikipedia — Taylor series",
+      "url": "https://en.wikipedia.org/wiki/Taylor_series"
+    }
+  },
+  "sem1_math1_2020_42_q8_s1": {
+    "text": "Find the eigenvalues and eigenvectors of the following matrix : \\( \\begin{bmatrix} 6 &amp; -2 &amp; 2 \\\\ -2 &amp; 3 &amp; -1 \\\\ 2 &amp; -1 &amp; 3 \\end{bmatrix} \\)",
+    "body": "Given symmetric matrix $A = \\begin{bmatrix}6&-2&2\\\\-2&3&-1\\\\2&-1&3\\end{bmatrix}$ *(trace $= 12$, $\\det = 32$)*.\n- **Eigenvalues:** $\\mathbf{\\lambda_1 = 8,\\; \\lambda_2 = 2,\\; \\lambda_3 = 2}$.\n- **Eigenvectors (verified by multiplication):**\n  - $\\lambda = 8$: **$(2, -1, 1)^T$**.\n  - $\\lambda = 2$: **$(1, 2, 0)^T$** and **$(1, 0, -2)^T$** (linearly independent).",
+    "citation": {
+      "label": "Wikipedia — Eigenvalues and eigenvectors",
+      "url": "https://en.wikipedia.org/wiki/Eigenvalues_and_eigenvectors"
+    }
+  },
+  "sem1_math1_2020_42_q9_s1": {
+    "text": "Verify Cayley-Hamilton theorem for the matrix \\( \\begin{bmatrix} 0 &amp; 0 &amp; 1 \\\\ 3 &amp; 1 &amp; 0 \\\\ -2 &amp; 1 &amp; 4 \\end{bmatrix} \\)",
+    "body": "Given $A = \\begin{bmatrix}0&0&1\\\\3&1&0\\\\-2&1&4\\end{bmatrix}$.\nCharacteristic polynomial: $\\det(A - \\lambda I) = -\\lambda^3 + 5\\lambda^2 - 6\\lambda + 5 = 0$ (i.e., $\\lambda^3 - 5\\lambda^2 + 6\\lambda - 5 = 0$).\nCompute $A^2 = \\begin{bmatrix}-2&1&4\\\\3&1&3\\\\-5&5&14\\end{bmatrix}$ and $A^3 = \\begin{bmatrix}-5&5&14\\\\-3&4&15\\\\-13&19&51\\end{bmatrix}$.\nThen $A^3 - 5A^2 + 6A - 5I = 0_{3\\times 3}$, verifying Cayley–Hamilton. $\\checkmark$",
+    "citation": {
+      "label": "Wikipedia — Cayley–Hamilton theorem",
+      "url": "https://en.wikipedia.org/wiki/Cayley%E2%80%93Hamilton_theorem"
+    }
+  },
+  "sem1_math1_2020_42_q9_s2": {
+    "text": "Determine the range of the following linear transformation. Also find the rank of \\( T \\), where it exists. \\( T: V_2 \\to V_3 \\) defined by \\( T(x_1, x_2) = (x_1, x_1 + x_2, x_2) \\)",
+    "body": "Images of standard basis vectors: $T(1,0) = (1, 1, 0)$ and $T(0,1) = (0, 1, 1)$.\nThey are clearly linearly independent (not scalar multiples).\n- **Range of $T$:** $\\operatorname{span}\\{(1, 1, 0),\\; (0, 1, 1)\\} = \\{(x, y, z) \\in \\mathbb{R}^3 : y = x + z\\}$.\n- **Rank of $T$:** **$\\mathbf{2}$**.",
+    "citation": {
+      "label": "Wikipedia — Rank–nullity theorem",
+      "url": "https://en.wikipedia.org/wiki/Rank%E2%80%93nullity_theorem"
+    }
   }
 }

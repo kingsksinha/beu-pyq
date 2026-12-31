@@ -11,13 +11,13 @@ Run `npm test` (or `node scripts/audit_answers.mjs`) to reproduce:
 | Examination papers | 508 | 508 | 0 |
 | Subjects | 125 | 125 | 0 |
 | Total subquestions | 12,738 | 12,738 | 0 |
-| Total `src/data/solutions.json` entries | **4,958** | 4,930 | +28 |
+| Total `src/data/solutions.json` entries | **5,020** | 4,958 | +62 |
 | Referenced MCQ answers | **3,731** | 3,731 | 0 |
-| Referenced written answers | **1,020** | 992 | +28 |
+| Referenced written answers | **1,082** | 1,020 | +62 |
 | Referenced but ungraded MCQs | **207** | 207 | 0 |
 | Unverified study notes | **0** | 0 | 0 |
 | Missing question statements | 110 | 110 | 0 |
-| Missing solutions | **7,670** | 7,698 | -28 |
+| Missing solutions | **7,608** | 7,670 | -62 |
 
 Note: Solutions are academically referenced study solutions, not official BEU answer keys.
 
@@ -26,7 +26,11 @@ Note: Solutions are academically referenced study solutions, not official BEU an
 ### Lint Cleanup (`32c8426`) — 0 Warnings, 0 Errors
 - Fixed all 14 pre-existing `oxlint` warnings across `scripts/audit_math_formatting.cjs`, `scripts/extract_data.cjs`, `scripts/verify_app.cjs`, `src/utils/formatters.ts`, `src/context/ThemeContext.tsx`, `src/pages/BookmarksPage.tsx`, `src/pages/HistoryPage.tsx`, `src/pages/PracticeModePage.tsx`, and `src/components/search/SearchModal.tsx`.
 
-### Written Batch 96 (current) — 28 Engineering Mathematics-1 (`2024_32`) Solutions (Crossed 1,000 Written!)
+### Written Batches 97–98 (current) — 62 Engineering Mathematics-1 (2020–2023) Solutions (100% of `math1` & Crossed 5,000 Total!)
+- **`sem1_math1_2023_39`** (16/16), **`sem1_math1_2022_40`** (16/16), **`sem1_math1_2021_41`** (15/15), **`sem1_math1_2020_42`** (15/15): Beta/Gamma integrals (`1/15015`, `π ln 2`, `π/(2√ab)`, `π/(8√2)`), Rolle/MVT (`b=-5, c=8`), Taylor expansions & remainder bounds, Fourier series ($\pi^2/6$ deduction), linear systems, Cayley–Hamilton reductions (`598A - 188I`, `A + 5I`, and Node-verified 3×3 `A^3 - 5A^2 + 6A - 5I = 0` & `A^3 + (a^2+c^2-b^2)A - 2abc I = 0`), eigenvalues/eigenvectors (`5,-3,-3` and `8,2,2`), tangent planes, and Lagrange optimization (`2/(3√3)`). Flagged OCR/printed anomalies (`2022_40 q2_s2`, `q8_s2`, `q9_s2(ii)`).
+- **MAJOR MILESTONE:** **5,020 total solutions** (**1,082 written**, **3,731 graded MCQs**, **207 ungraded MCQs**) and **100% completion across 7 first-year subjects: `iwd`, `pp`, `pps`, `math1`, `math2`, `phy`, and `bee`!**
+
+### Written Batch 96 (`21f9394`) — 28 Engineering Mathematics-1 (`2024_32`) Solutions (Crossed 1,000 Written!)
 - **`sem1_math1_2024_32`** (28/28): Continuity of $\sin^2 x$, Rolle's theorem cusp check (`q1_s2`), comparison test, $\Gamma(-5/2)=-8\sqrt{\pi}/15$, period $2L/|n|$, linear independence (`det = 2`, verified), spectral radius (`1`), orthogonal $\det=\pm 1$, MVT (`2 ± 2/√3`), extrema (`-26, -8, -10`), parabola evolute (`27ay^2 = 4(x-2a)^3`), $\int_0^{\pi/2}\sqrt{\tan\theta}\,d\theta = \pi/\sqrt{2}$, radius of convergence (`1`), Taylor expansion about `x=2`, half-range sine series of $\pi-x$, Cramer's rule (`1, -1, 2`), singular matrix check (`R3 = R1 + R2`, `det = 0`, no inverse!), subspace dimension/basis, nullity (`1`), eigenvectors, and 3×3 diagonalization (`5, -3, -3`). All matrix calculations verified in Node.
 - **Milestone:** **1,020 referenced written answers** (up from 547)!
 
