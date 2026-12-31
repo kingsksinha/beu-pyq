@@ -83256,5 +83256,13 @@
       "label": "Wikipedia · Bayes' theorem",
       "url": "https://en.wikipedia.org/wiki/Bayes%27_theorem"
     }
+  },
+  "sem2_anacom_2024_1_q9_s2": {
+    "text": "Find the overall noise factor for the cascaded noise networks as shown in given figure. [Stage 1: \\( N_F = 4dB \\), \\( G = 15dB \\); Stage 2: \\( N_F = 6dB \\), \\( G = 15dB \\)]",
+    "body": "From the recovered exam diagram (`ECE_104402_2024_9B.jpeg`), two cascaded networks are given:\n- **Stage 1:** $N_{F1} = 4\\text{ dB}$, $G_1 = 15\\text{ dB}$\n- **Stage 2:** $N_{F2} = 6\\text{ dB}$, $G_2 = 15\\text{ dB}$\n\n### 1. Convert dB values to linear ratios\n- $F_1 = 10^{4/10} = 10^{0.4} \\approx 2.5119$\n- $G_1 = 10^{15/10} = 10^{1.5} \\approx 31.6228$\n- $F_2 = 10^{6/10} = 10^{0.6} \\approx 3.9811$\n\n### 2. Apply Friis' formula for cascaded noise factor\n$$F = F_1 + \\frac{F_2 - 1}{G_1} = 2.5119 + \\frac{3.9811 - 1}{31.6228} = 2.5119 + 0.0943 = \\mathbf{2.6062}$$\n\n### 3. Convert overall noise factor to dB (Noise Figure)\n$$N_F = 10\\log_{10}(2.6062) = \\mathbf{4.16\\text{ dB}}$$\n\n**Final Answer:** Overall noise factor **$F = 2.61$** (noise figure **$N_F = 4.16\\text{ dB}$**). *(Note: $G_2$ does not affect the total noise factor of a two-stage cascade.)*",
+    "citation": {
+      "label": "Wikipedia · Friis formulas for noise",
+      "url": "https://en.wikipedia.org/wiki/Friis_formulas_for_noise"
+    }
   }
 }

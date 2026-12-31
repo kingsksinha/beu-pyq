@@ -11,19 +11,24 @@ Run `npm test` (or `node scripts/audit_answers.mjs`) to reproduce:
 | Examination papers | 508 | 508 | 0 |
 | Subjects | 125 | 125 | 0 |
 | Total subquestions | 12,738 | 12,738 | 0 |
-| Total `src/data/solutions.json` entries | **6,993** | 6,658 | +335 |
+| Total `src/data/solutions.json` entries | **6,994** | 6,658 | +336 |
 | Referenced MCQ answers | **3,731** | 3,731 | 0 |
-| Referenced written answers | **3,055** | 2,720 | +335 |
+| Referenced written answers | **3,056** | 2,720 | +336 |
 | Referenced but ungraded MCQs | **207** | 207 | 0 |
 | Unverified study notes | **0** | 0 | 0 |
 | Missing question statements | 110 | 110 | 0 |
-| Missing solutions | **5,635** | 5,970 | -335 |
+| Missing solutions | **5,634** | 5,970 | -336 |
 
 Note: Solutions are academically referenced study solutions, not official BEU answer keys.
 
 ## Completed Batches
 
-### Parallel Batches 138–141 (current) — +335 Verified Year-2 Solutions Across 4 Complete Subjects!
+### Diagram Recovery & UI Polish (current)
+- **Recovered `ECE_104402_2024_9B.jpeg`** from `Beuconnect/Beu-pyq-image` for **`sem2_anacom_2024_1_q9_s2`** (Analog Communication, code `104402`, 2024 — cascaded noise networks `NF1=4 dB, G1=15 dB, NF2=6 dB, G2=15 dB`), visually verified pixels, updated `public/data/papers/sem2_anacom_2024_1.json`, and added Node-verified Friis solution (`F = 2.61`, `NF = 4.16 dB`, HTTP-200 Wikipedia citation).
+- **`QuestionItem.tsx` (`bfc8e81`):** Replaced blank empty lines for the 110 missing question stems with an honest italic fallback note (zero fabricated text).
+- **Verified code collisions NOT wrongly linked:** `CE_101503_2024_7A.jpeg` / `CE_101503_2025_6A.jpeg` (Estimation drawings, not Geotech `101503`), and 4 PDF code collisions in `Beuconnect/beu-pyq-pdfs` (`100201`, `100104`, `100102`, `100105`). `CE_101604_2023_4A.jpeg` was already present locally.
+
+### Parallel Batches 138–141 (`0f36657`) — +335 Verified Year-2 Solutions Across 4 Complete Subjects!
 - **Batch 138** (+114): **`sem2_be`** (5/5 papers: `2020_17`, `2020_18`, `2020_19`, `2020_20`, `2021_16`). 48 HTTP-200 citations; Node-verified Gray code, K-map (`F = B' + AC' + A'CD`), RC phase-shift oscillators, carrier densities, Zener `Rmax = 2.5 kΩ`, BJT biasing, cascaded amp, and 3-bit inc/dec XNOR logic. 22 missing-figure prompts (`img/beu/diagram/2nd3rd/*.jpg`) flagged honestly with general methods; 5 source typos noted.
 - **Batch 139** (+80): **`sem2_dbms`** (5/5 papers: `2017_67`, `2019_66`, `2020_65`, `2022_64`, `2026_105404`). 44 HTTP-200 citations; Node-verified FD closures, minimal covers, candidate keys, normal forms, conflict-serializability precedence graphs, and B+ tree insertions (`n = 4, 6, 8`). Source typos/schema notes documented cleanly.
 - **Batch 140** (+75): **`sem2_cd`** (5/5 papers: `2017_29`, `2018_28`, `2019_27`, `2022_26`, `2023_25`). 36 HTTP-200 citations; left recursion elimination, FIRST/FOLLOW, LL(1)/LR(1) parsing, syntax-directed translation, TAC, and code optimization. 2 missing-content prompts (`2017_29_q8_s1`, `2019_27_q9_s2`) flagged honestly.
