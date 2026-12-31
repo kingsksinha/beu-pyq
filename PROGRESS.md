@@ -11,13 +11,13 @@ Run `npm test` (or `node scripts/audit_answers.mjs`) to reproduce:
 | Examination papers | 508 | 508 | 0 |
 | Subjects | 125 | 125 | 0 |
 | Total subquestions | 12,738 | 12,738 | 0 |
-| Total `src/data/solutions.json` entries | **2,699** | 2,579 | +120 |
-| Referenced MCQ answers | **1,971** | 1,857 | +114 |
+| Total `src/data/solutions.json` entries | **2,819** | 2,699 | +120 |
+| Referenced MCQ answers | **2,085** | 1,971 | +114 |
 | Referenced written answers | **585** | 585 | 0 |
-| Referenced but ungraded MCQs | **143** | 137 | +6 |
+| Referenced but ungraded MCQs | **149** | 143 | +6 |
 | Unverified study notes | **0** | 0 | 0 |
 | Missing question statements | 110 | 110 | 0 |
-| Missing solutions | **9,929** | 10,049 | -120 |
+| Missing solutions | **9,809** | 9,929 | -120 |
 
 Note: Solutions are academically referenced study solutions, not official BEU answer keys.
 
@@ -146,11 +146,17 @@ Downloaded and visually read 7 original PDFs from `Beuconnect/beu-pyq-pdfs` (`10
 - Verified all numericals in Node (`10.83 m³/s`, `1.66 m`, `0.8 m`, `1.087 m`, `1.65 m`, `2.32 m`, `2.95 m`, `100 cm`, `56 cm`, `50 h`, `46.86%`).
 - All 53 Wikipedia citation URLs verified HTTP 200 before writing.
 
-### Batch 27 & 28 (current) — 120 Engineering Mechanics & Geotechnical Eng-1 MCQs (**Missing < 10,000!**)
+### Batch 27 & 28 (`ff24e1a`) — 120 Engineering Mechanics & Geotechnical Eng-1 MCQs (**Missing < 10,000!**)
 - **Engineering Mechanics (`em`)**: Completed all **60/60** remaining MCQs (**58 graded**, **2 ungraded**: `2024_100310_q1_s3` identical options mid-span / point of load application, `2021_24_q1_s3` missing Lami's theorem figure).
 - **Geotechnical Engineering-1 (`geotech1`)**: Completed all **60/60** remaining MCQs (**56 graded**, **4 ungraded**: `2026_101403_q1_s3/s9/s10` truncated options, `2021_68_q1_s7` missing `15×10⁻⁶ m/s`).
 - Verified all numericals in Node (`62.5 m`, `s=9 m / a=2`, `η=62.5%`, `5 m`, `S=55.67%`, `ρ_d=2.0`, `i_c=1.0`, `47.83 kPa`, `1.5 m`, `n=21.26%`).
 - All 62 Wikipedia citation URLs verified HTTP 200 before writing.
+
+### Batch 29 & 30 (current) — 120 Structural Analysis & Env-1 MCQs + Leak Cleanup (**Crossed 2,000+ Referenced MCQs!**)
+- **Bug fix in `public/data/papers/sem3_env1_2025_101502.json`**: stripped leaked `\nCorrect answer:...`, `\nAnswer:...`, and `✓` checkmarks across all 28 subquestions, and restored truncated fluoride option `5 mg/l` → `1.5 mg/l` on `q1_s5`.
+- **Structural Analysis (`structure`)**: Completed all **60/60** remaining MCQs (**58 graded**, **2 ungraded**: `2025_70_q1_s3` missing end condition & `-M2` typo, `2025_70_q1_s7` false premise on Maxwell's theorem).
+- **Environmental Engineering-1 (`env1`)**: Completed all **60/60** remaining MCQs (**56 graded**, **4 ungraded**: `2023_101502_q1_s2` missing units/rate, `q1_s5` duplicate alum formula options, `q1_s6` corrupted ranges, `2024_101502_q1_s8` exact `1.4 kg` CO not listed).
+- All 57 Wikipedia citation URLs verified HTTP 200 before writing.
 
 ## Unresolved Diagram & Stem Issues
 - **Missing `100212` (BEE 2026) diagrams**: `Q2(a)` partial (supply voltage missing), `Q4(a)` missing, `Q5(b)` missing, `Q7(b)` missing. No alternate source found online; no values fabricated.
@@ -158,7 +164,7 @@ Downloaded and visually read 7 original PDFs from `Beuconnect/beu-pyq-pdfs` (`10
 - **Missing question statements**: **110** empty-text rows, mostly `q9_s1` / `q8_s1` short-note extractor artifacts.
 
 ## Recommended Next Steps
-1. **Phase 3 (Core Engineering MCQs)**: `structure` (60), `env1` (60), `dome` (52), `solid` (50), `doss` (50).
+1. **Phase 3 (Core Engineering MCQs)**: `dome` (52), `solid` (50), `doss` (50), `env2` (50), `flmach` (50).
 2. **Phase 2**: Audit remaining BEU Connect PDFs for truncated options & recover the **110 empty `q9_s1`/`q8_s1` short-note stems**.
 2. Audit/clean/restore the 110 empty `q9_s1`/`q8_s1` short-note stems.
 3. Continue recovering or annotating the 305 missing legacy diagram files under `public/img/beu/diagram/`.

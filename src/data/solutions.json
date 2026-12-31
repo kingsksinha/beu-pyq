@@ -36208,5 +36208,1793 @@
       "url": "https://en.wikipedia.org/wiki/Newmark%27s_influence_chart"
     },
     "index": 2
+  },
+  "sem2_structure_2025_101408_q1_s1": {
+    "text": "In the force method, the unknowns are primarily",
+    "options": [
+      "Redundant forces",
+      "Rotations only",
+      "Member stiffness",
+      "Joint displacements"
+    ],
+    "body": "In the force (flexibility) method, the primary unknowns are the redundant forces and moments selected to make the structure statically determinate.",
+    "citation": {
+      "label": "Wikipedia — Flexibility method",
+      "url": "https://en.wikipedia.org/wiki/Flexibility_method"
+    },
+    "index": 0
+  },
+  "sem2_structure_2025_101408_q1_s2": {
+    "text": "Flexibility coefficient represents",
+    "options": [
+      "Moment caused by unit load",
+      "Displacement caused by unit force",
+      "Stress per unit strain",
+      "Force required for unit displacement"
+    ],
+    "body": "A flexibility coefficient \\(f_{ij}\\) represents the displacement at coordinate \\(i\\) produced by a unit force applied at coordinate \\(j\\).",
+    "citation": {
+      "label": "Wikipedia — Flexibility method",
+      "url": "https://en.wikipedia.org/wiki/Flexibility_method"
+    },
+    "index": 1
+  },
+  "sem2_structure_2025_101408_q1_s3": {
+    "text": "Castigliano’s theorem is commonly used in force method to compute",
+    "options": [
+      "Redundant forces",
+      "Strains",
+      "Displacements",
+      "Reactions"
+    ],
+    "body": "Castigliano's second theorem computes displacements (and rotations) by differentiating strain energy with respect to the corresponding load.",
+    "citation": {
+      "label": "Wikipedia — Castigliano's method",
+      "url": "https://en.wikipedia.org/wiki/Castigliano%27s_method"
+    },
+    "index": 2
+  },
+  "sem2_structure_2025_101408_q1_s4": {
+    "text": "The point of contraflexure is the point where",
+    "options": [
+      "Shear force is zero",
+      "Bending moment is maximum",
+      "Bending moment changes sign",
+      "Deflection is maximum"
+    ],
+    "body": "A point of contraflexure (inflection) occurs where the bending moment equals zero and changes sign.",
+    "citation": {
+      "label": "Wikipedia — Inflection point",
+      "url": "https://en.wikipedia.org/wiki/Inflection_point"
+    },
+    "index": 2
+  },
+  "sem2_structure_2025_101408_q1_s5": {
+    "text": "A Castigliano’s Second Theorem is applicable when",
+    "options": [
+      "Material is nonlinear",
+      "Structure behaves elastically",
+      "Loads are dynamic",
+      "Temperature effects dominate"
+    ],
+    "body": "Castigliano's second theorem applies to linearly elastic structures undergoing small deflections at constant temperature.",
+    "citation": {
+      "label": "Wikipedia — Castigliano's method",
+      "url": "https://en.wikipedia.org/wiki/Castigliano%27s_method"
+    },
+    "index": 1
+  },
+  "sem2_structure_2025_101408_q1_s6": {
+    "text": "In moment distribution method, the distribution factor at a joint depends on",
+    "options": [
+      "Load on the member",
+      "Flexural rigidity of connected members",
+      "Length of member",
+      "Support conditions only"
+    ],
+    "body": "At a rigid joint, the distribution factor \\(DF_i = K_i / \\sum K\\) depends on the relative flexural stiffness (\\(EI/L\\)) of the connected members.",
+    "citation": {
+      "label": "Wikipedia — Moment distribution method",
+      "url": "https://en.wikipedia.org/wiki/Moment_distribution_method"
+    },
+    "index": 1
+  },
+  "sem2_structure_2025_101408_q1_s7": {
+    "text": "For a linearly elastic structure, the strain energy is equal to",
+    "options": [
+      "Total potential energy",
+      "Plastic work",
+      "Kinetic energy",
+      "External work done"
+    ],
+    "body": "For a linearly elastic structure loaded quasi-statically, stored internal strain energy equals the external work done by the applied loads (\\(U = \\frac{1}{2} P \\Delta\\)).",
+    "citation": {
+      "label": "Wikipedia — Strain energy",
+      "url": "https://en.wikipedia.org/wiki/Strain_energy"
+    },
+    "index": 3
+  },
+  "sem2_structure_2025_101408_q1_s8": {
+    "text": "The carry-over factor in moment distribution method for a prismatic member is",
+    "options": [
+      "1",
+      "1/2",
+      "1/3",
+      "2/3"
+    ],
+    "body": "For a prismatic member with the far end fixed, the carry-over factor in the moment distribution method is \\(1/2\\).",
+    "citation": {
+      "label": "Wikipedia — Moment distribution method",
+      "url": "https://en.wikipedia.org/wiki/Moment_distribution_method"
+    },
+    "index": 1
+  },
+  "sem2_structure_2025_101408_q1_s9": {
+    "text": "Cantilever method is best suited for analysis of",
+    "options": [
+      "Single-storey frames",
+      "Low-rise frames",
+      "Tall multi-storey frames",
+      "Simply supported beams"
+    ],
+    "body": "The cantilever method assumes axial stress in columns varies linearly with distance from the centroid of column areas, making it best suited for tall multi-storey frames.",
+    "citation": {
+      "label": "Wikipedia — Moment-resisting frame",
+      "url": "https://en.wikipedia.org/wiki/Moment-resisting_frame"
+    },
+    "index": 2
+  },
+  "sem2_structure_2025_101408_q1_s10": {
+    "text": "The portal method generally neglects the effect of",
+    "options": [
+      "Axial forces in columns",
+      "Bending moments in beams",
+      "Shear forces",
+      "Storey shear distribution"
+    ],
+    "body": "The portal method assumes inflection points at mid-height of columns and mid-span of girders and neglects axial deformations/forces in interior columns for lateral shear distribution.",
+    "citation": {
+      "label": "Wikipedia — Moment-resisting frame",
+      "url": "https://en.wikipedia.org/wiki/Moment-resisting_frame"
+    },
+    "index": 0
+  },
+  "sem2_structure_2026_101405_q1_s1": {
+    "text": "The degree of static indeterminacy of a propped cantilever beam subjected to vertical loads is",
+    "options": [
+      "0",
+      "1",
+      "2",
+      "3"
+    ],
+    "body": "A propped cantilever under vertical loads has 3 unknown reactions (vertical force & moment at fixed end, vertical force at roller) and 2 equilibrium equations, giving degree of static indeterminacy \\(3 - 2 = 1\\).",
+    "citation": {
+      "label": "Wikipedia — Statically indeterminate",
+      "url": "https://en.wikipedia.org/wiki/Statically_indeterminate"
+    },
+    "index": 1
+  },
+  "sem2_structure_2026_101405_q1_s2": {
+    "text": "The unit load method is primarily used to determine",
+    "options": [
+      "The degree of static indeterminacy",
+      "Support reactions only",
+      "Displacements and rotations in structures",
+      "The yield strength of structural materials"
+    ],
+    "body": "The unit load method (based on virtual work) is primarily used to calculate deflections and rotations at specified points in structures.",
+    "citation": {
+      "label": "Wikipedia — Virtual work",
+      "url": "https://en.wikipedia.org/wiki/Virtual_work"
+    },
+    "index": 2
+  },
+  "sem2_structure_2026_101405_q1_s3": {
+    "text": "The principle of virtual work states that a system is in equilibrium when the total virtual work done by external and internal forces is",
+    "options": [
+      "Maximum",
+      "Minimum",
+      "Zero",
+      "Equal to the total strain energy in every case"
+    ],
+    "body": "The principle of virtual work states that a system is in equilibrium iff the total virtual work done by all external and internal forces vanishes (equals zero) for any admissible virtual displacement.",
+    "citation": {
+      "label": "Wikipedia — Virtual work",
+      "url": "https://en.wikipedia.org/wiki/Virtual_work"
+    },
+    "index": 2
+  },
+  "sem2_structure_2026_101405_q1_s4": {
+    "text": "The Müller-Breslau principle can be applied to determine qualitative influence lines for",
+    "options": [
+      "Only statically determinate beams",
+      "Only statically indeterminate frames",
+      "Both statically determinate and indeterminate structures",
+      "Only simply supported beams"
+    ],
+    "body": "The Müller–Breslau principle yields qualitative influence lines for both statically determinate and statically indeterminate linear elastic structures.",
+    "citation": {
+      "label": "Wikipedia — Müller-Breslau's principle",
+      "url": "https://en.wikipedia.org/wiki/M%C3%BCller-Breslau%27s_principle"
+    },
+    "index": 2
+  },
+  "sem2_structure_2026_101405_q1_s5": {
+    "text": "To obtain the qualitative influence line for the bending moment at an intermediate section of a beam, one should",
+    "options": [
+      "Release the vertical support at that section",
+      "Release the rotational restraint at that section and impose a unit rotation",
+      "Apply a unit axial displacement at the section",
+      "Remove the entire beam section without imposing any displacement"
+    ],
+    "body": "By the Müller–Breslau principle, the qualitative influence line for bending moment at a section is obtained by inserting an internal hinge (releasing rotational restraint) and applying a unit relative rotation.",
+    "citation": {
+      "label": "Wikipedia — Müller-Breslau's principle",
+      "url": "https://en.wikipedia.org/wiki/M%C3%BCller-Breslau%27s_principle"
+    },
+    "index": 1
+  },
+  "sem2_structure_2026_101405_q1_s6": {
+    "text": "The moment-area method is based primarily on the relationship between the",
+    "options": [
+      "Shear force and bending moment diagrams",
+      "Bending moment and curvature of the elastic curve",
+      "Axial force and shear force",
+      "Load intensity and cross-sectional area"
+    ],
+    "body": "The moment-area theorems relate slopes and tangential deviations directly to the area and first moment of the curvature (\\(M/EI\\)) diagram.",
+    "citation": {
+      "label": "Wikipedia — Moment-area theorem",
+      "url": "https://en.wikipedia.org/wiki/Moment-area_theorem"
+    },
+    "index": 1
+  },
+  "sem2_structure_2026_101405_q1_s7": {
+    "text": "For a prismatic member with the far end fixed, the carry-over factor is",
+    "options": [
+      "0",
+      "1/4",
+      "1/2",
+      "1"
+    ],
+    "body": "For a prismatic member with fixed far end, the carry-over factor is \\(1/2\\).",
+    "citation": {
+      "label": "Wikipedia — Moment distribution method",
+      "url": "https://en.wikipedia.org/wiki/Moment_distribution_method"
+    },
+    "index": 2
+  },
+  "sem2_structure_2026_101405_q1_s8": {
+    "text": "In the moment distribution method, sway correction is required when",
+    "options": [
+      "The frame undergoes lateral joint translation",
+      "All joints are prevented from translating laterally",
+      "The beam carries only a uniformly distributed load",
+      "The structure has no rotational degrees of freedom"
+    ],
+    "body": "Sway correction is required in the moment distribution method whenever joints can undergo lateral translation (sidesway).",
+    "citation": {
+      "label": "Wikipedia — Moment distribution method",
+      "url": "https://en.wikipedia.org/wiki/Moment_distribution_method"
+    },
+    "index": 0
+  },
+  "sem2_structure_2026_101405_q1_s9": {
+    "text": "The fundamental matrix equation used in the direct stiffness method of structural analysis is",
+    "options": [
+      "[F]{P} = {Δ}",
+      "[K]{Δ} = {P}",
+      "[P]{K} = {Δ}",
+      "[K]{P} = {Δ}"
+    ],
+    "body": "The direct stiffness method solves the global linear system \\([K]\\{\\Delta\\} = \\{P\\}\\), where \\([K]\\) is the stiffness matrix, \\(\\{\\Delta\\}\\) are nodal displacements, and \\(\\{P\\}\\) are nodal loads.",
+    "citation": {
+      "label": "Wikipedia — Direct stiffness method",
+      "url": "https://en.wikipedia.org/wiki/Direct_stiffness_method"
+    },
+    "index": 1
+  },
+  "sem2_structure_2026_101405_q1_s10": {
+    "text": "In the displacement method of structural analysis, the primary unknowns are",
+    "options": [
+      "Member forces only",
+      "Joint displacements and rotations",
+      "Support reactions only",
+      "Material densities and unit weights"
+    ],
+    "body": "In the displacement (stiffness) method, the primary unknowns are the unknown joint displacements and rotations (kinematic degrees of freedom).",
+    "citation": {
+      "label": "Wikipedia — Direct stiffness method",
+      "url": "https://en.wikipedia.org/wiki/Direct_stiffness_method"
+    },
+    "index": 1
+  },
+  "sem4_structure_2018_73_q1_s1": {
+    "text": "In case of conjugate beam the internal hinged is converted into which support?",
+    "options": [
+      "Fixed",
+      "Hinged",
+      "Free",
+      "Roller"
+    ],
+    "body": "In the conjugate beam method, an internal hinge in the real beam transforms into an internal roller (support) in the conjugate beam.",
+    "citation": {
+      "label": "Wikipedia — Conjugate beam method",
+      "url": "https://en.wikipedia.org/wiki/Conjugate_beam_method"
+    },
+    "index": 3
+  },
+  "sem4_structure_2018_73_q1_s2": {
+    "text": "The ordinates of influence line diagram for bending moment always have dimension of",
+    "options": [
+      "force",
+      "force \\(\\times\\) length",
+      "length",
+      "None of the above"
+    ],
+    "body": "Since an influence line for bending moment gives the bending moment caused by a unit load, its ordinates have units of moment (or length if normalized by unit load). Among the printed options, force × length represents bending moment.",
+    "citation": {
+      "label": "Wikipedia — Influence line",
+      "url": "https://en.wikipedia.org/wiki/Influence_line"
+    },
+    "index": 1
+  },
+  "sem4_structure_2018_73_q1_s3": {
+    "text": "A three‑hinged parabolic arch of span 20 and rise 5 carries UDL of intensity 15 kN/m over whole span, the value of bending moment at a section 5 m from left end is",
+    "options": [
+      "\\(\\frac{wL^2}{8h}\\)",
+      "\\(\\frac{wL^2}{4}\\)",
+      "\\(\\frac{wL^2}{8}\\)",
+      "zero"
+    ],
+    "body": "A three-hinged parabolic arch subjected to a uniform distributed load across its entire span experiences pure axial compression—the bending moment is zero at every section.",
+    "citation": {
+      "label": "Wikipedia — Parabolic arch",
+      "url": "https://en.wikipedia.org/wiki/Parabolic_arch"
+    },
+    "index": 3
+  },
+  "sem4_structure_2018_73_q1_s4": {
+    "text": "Flexibility matrix method is based on the",
+    "options": [
+      "static indeterminacy",
+      "kinematic indeterminacy",
+      "Both (i) and (ii)",
+      "None of the above"
+    ],
+    "body": "The flexibility (force) matrix method uses static indeterminacy (number of redundant forces) as its primary measure of unknowns.",
+    "citation": {
+      "label": "Wikipedia — Flexibility method",
+      "url": "https://en.wikipedia.org/wiki/Flexibility_method"
+    },
+    "index": 0
+  },
+  "sem4_structure_2018_73_q1_s5": {
+    "text": "In a simply supported beam, a load \\(20 \\mathrm{kN}\\) is placed at \\(A\\) which is at a distance of \\(6 \\mathrm{m}\\) from the left caused the deflection at \\(B\\) of \\(10 \\mathrm{mm}\\). When the load is \\(10 \\mathrm{kN}\\) at \\(B\\) which is same distance from the right end, then find the deflection at point \\(A\\).",
+    "options": [
+      "\\(10 \\mathrm{mm}\\)",
+      "\\(5 \\mathrm{mm}\\)",
+      "\\(2 \\cdot 5 \\mathrm{mm}\\)",
+      "\\(1 \\mathrm{mm}\\)"
+    ],
+    "body": "By Maxwell–Betti's reciprocal theorem and linearity: a 20 kN load at A gives 10 mm at B (so 10 kN at A gives 5 mm at B). Therefore 10 kN at B causes a deflection of 5 mm at A.",
+    "citation": {
+      "label": "Wikipedia — Betti's theorem",
+      "url": "https://en.wikipedia.org/wiki/Betti%27s_theorem"
+    },
+    "index": 1
+  },
+  "sem4_structure_2018_73_q1_s6": {
+    "text": "The Castigliano's theorem is applicable for the structures",
+    "options": [
+      "determinate",
+      "indeterminate",
+      "Both (i) and (ii)",
+      "None of the above"
+    ],
+    "body": "Castigliano's theorems apply to both statically determinate and statically indeterminate linearly elastic structures.",
+    "citation": {
+      "label": "Wikipedia — Castigliano's method",
+      "url": "https://en.wikipedia.org/wiki/Castigliano%27s_method"
+    },
+    "index": 2
+  },
+  "sem4_structure_2018_73_q1_s7": {
+    "text": "The degree of kinematic indeterminacy of a pin‑jointed space frame is given by",
+    "options": [
+      "2j- r",
+      "3j- r",
+      "6j- r",
+      "j- 6r"
+    ],
+    "body": "Each joint in a pin-jointed space (3D) truss has 3 translational DOFs, so kinematic indeterminacy is \\(D_k = 3j - r\\).",
+    "citation": {
+      "label": "Wikipedia — Degrees of freedom",
+      "url": "https://en.wikipedia.org/wiki/Degrees_of_freedom_(mechanics)"
+    },
+    "index": 1
+  },
+  "sem4_structure_2018_73_q1_s8": {
+    "text": "The rate of change of bending moment in any structure is equal to the",
+    "options": [
+      "bending moment",
+      "stress",
+      "weight",
+      "shear force"
+    ],
+    "body": "By equilibrium of a beam element, \\(dM/dx = V\\)—the rate of change of bending moment equals the shear force.",
+    "citation": {
+      "label": "Wikipedia — Shear and moment diagram",
+      "url": "https://en.wikipedia.org/wiki/Shear_and_moment_diagram"
+    },
+    "index": 3
+  },
+  "sem4_structure_2018_73_q1_s9": {
+    "text": "A cantilever beam of span \\(L\\) carries point load of intensity \\(W \\mathrm{kN}\\) at the free end and another beam which is simply supported at both ends of length \\(L\\) carries point load \\(W \\mathrm{kN}\\) at the center. What is the ratio of maximum deflection of cantilever beam to simply supported beam?",
+    "options": [
+      "16",
+      "8",
+      "6",
+      "24"
+    ],
+    "body": "Cantilever max deflection \\(= WL^3/(3EI)\\); simply supported central-load max deflection \\(= WL^3/(48EI)\\). Ratio \\(= 48/3 = 16\\).",
+    "citation": {
+      "label": "Wikipedia — Euler–Bernoulli beam theory",
+      "url": "https://en.wikipedia.org/wiki/Euler%E2%80%93Bernoulli_beam_theory"
+    },
+    "index": 0
+  },
+  "sem4_structure_2018_73_q1_s10": {
+    "text": "The strain energy stored in the member due to bending per unit volume is given by",
+    "options": [
+      "\\(\\frac{f^2}{2E}\\)",
+      "\\(\\frac{f^2}{4E}\\)",
+      "\\(\\frac{f^2}{6E}\\)",
+      "\\(\\frac{f^2}{3E}\\)"
+    ],
+    "body": "For a rectangular cross-section under bending with extreme fibre stress \\(f\\), the average strain energy stored per unit volume is \\(f^2/(6E)\\).",
+    "citation": {
+      "label": "Wikipedia — Strain energy",
+      "url": "https://en.wikipedia.org/wiki/Strain_energy"
+    },
+    "index": 2
+  },
+  "sem4_structure_2019_72_q1_s1": {
+    "text": "Principle of superposition is applicable when",
+    "options": [
+      "the action of applied forces will be affected by small deformations of the structure",
+      "material obeys Hooke's law",
+      "deflections are linear functions of applied forces",
+      "All of the above"
+    ],
+    "body": "The principle of superposition requires linear elastic material behavior (Hooke's law), small deformations, and displacements proportional to applied loads.",
+    "citation": {
+      "label": "Wikipedia — Superposition principle",
+      "url": "https://en.wikipedia.org/wiki/Superposition_principle"
+    },
+    "index": 3
+  },
+  "sem4_structure_2019_72_q1_s2": {
+    "text": "The Castigliano's second theorem can be used to compute deflections",
+    "options": [
+      "in statically determinate structures only",
+      "for any type of structure",
+      "for beams and frames only",
+      "at the point under the load only."
+    ],
+    "body": "Castigliano's second theorem can be used to compute deflections/rotations in any linearly elastic structure (determinate or indeterminate).",
+    "citation": {
+      "label": "Wikipedia — Castigliano's method",
+      "url": "https://en.wikipedia.org/wiki/Castigliano%27s_method"
+    },
+    "index": 1
+  },
+  "sem4_structure_2019_72_q1_s3": {
+    "text": "When a load crosses a through‑type Pratt truss in the direction left to right, the nature of force in any diagonal member in the left half of the span would",
+    "options": [
+      "change from compression to tension",
+      "always be compression",
+      "always be tension",
+      "change from tension to compression"
+    ],
+    "body": "As a moving load travels left to right across a through-type Pratt truss, shear in a left-half panel changes sign from negative to positive, reversing the diagonal member force from tension to compression (hence counters may be required).",
+    "citation": {
+      "label": "Wikipedia — Truss",
+      "url": "https://en.wikipedia.org/wiki/Truss"
+    },
+    "index": 3
+  },
+  "sem4_structure_2019_72_q1_s4": {
+    "text": "For a three‑hinged arch, if one of the supports settles down vertically, then the horizontal thrust",
+    "options": [
+      "is decreased",
+      "remains unchanged",
+      "becomes zero",
+      "is increased"
+    ],
+    "body": "Because a three-hinged arch is statically determinate, small vertical settlement of a support does not alter equilibrium equations—horizontal thrust remains unchanged.",
+    "citation": {
+      "label": "Wikipedia — Arch",
+      "url": "https://en.wikipedia.org/wiki/Arch"
+    },
+    "index": 1
+  },
+  "sem4_structure_2019_72_q1_s5": {
+    "text": "A number of forces acting at a point will be in equilibrium, if",
+    "options": [
+      "sum of resolved parts in any two perpendicular directions are both zero",
+      "their total sum is zero",
+      "two resolved parts in two directions are at right angles",
+      "All of them are inclined equally"
+    ],
+    "body": "A concurrent coplanar force system is in equilibrium iff the sums of resolved force components along any two perpendicular axes are both zero.",
+    "citation": {
+      "label": "Wikipedia — Superposition principle",
+      "url": "https://en.wikipedia.org/wiki/Superposition_principle"
+    },
+    "index": 0
+  },
+  "sem4_structure_2019_72_q1_s6": {
+    "text": "A beam is said to be of uniform strength, if",
+    "options": [
+      "BM is same throughout the beam",
+      "bending stress is same throughout the beam",
+      "deflection is same throughout the beam",
+      "shear stress is same throughout the beam"
+    ],
+    "body": "A beam of uniform strength is proportioned so that the maximum bending stress remains constant along its span.",
+    "citation": {
+      "label": "Wikipedia — Bending",
+      "url": "https://en.wikipedia.org/wiki/Bending"
+    },
+    "index": 1
+  },
+  "sem4_structure_2019_72_q1_s7": {
+    "text": "A load 'W' is moving from left to right supported on simply supported beam of span 'L'. The maximum bending moment at 0·4 L from the left support is",
+    "options": [
+      "·16 WL",
+      "·24 WL",
+      "·20 WL",
+      "·25 WL"
+    ],
+    "body": "For a single rolling load \\(W\\), maximum bending moment at section \\(x = 0.4L\\) occurs when \\(W\\) is directly over the section: \\(M_{\\max} = W \\cdot \\frac{(0.4L)(0.6L)}{L} = 0.24WL\\).",
+    "citation": {
+      "label": "Wikipedia — Influence line",
+      "url": "https://en.wikipedia.org/wiki/Influence_line"
+    },
+    "index": 1
+  },
+  "sem4_structure_2019_72_q1_s8": {
+    "text": "The deformation of a spring produced by a unit load is called",
+    "options": [
+      "stiffness",
+      "flexibility",
+      "influence coefficient",
+      "unit strain"
+    ],
+    "body": "Flexibility is the deformation (displacement) produced by a unit applied load (the reciprocal of stiffness).",
+    "citation": {
+      "label": "Wikipedia — Flexibility method",
+      "url": "https://en.wikipedia.org/wiki/Flexibility_method"
+    },
+    "index": 1
+  },
+  "sem4_structure_2019_72_q1_s9": {
+    "text": "For stable structures, one of the important properties of flexibility and stiffness matrices is that the elements on the main diagonal<br/>1. of a stiffness matrix must be positive<br/>2. of a stiffness matrix must be negative<br/>3. of a flexibility matrix must be positive<br/>4. of a flexibility matrix must be negative<br/>The correct answer is",
+    "options": [
+      "1 and 3",
+      "2 and 3",
+      "1 and 4",
+      "2 and 4"
+    ],
+    "body": "For any stable linear elastic structure, both the stiffness matrix and the flexibility matrix are symmetric positive definite, so all main diagonal elements of both matrices must be strictly positive (1 and 3).",
+    "citation": {
+      "label": "Wikipedia — Stiffness matrix",
+      "url": "https://en.wikipedia.org/wiki/Stiffness_matrix"
+    },
+    "index": 0
+  },
+  "sem4_structure_2019_72_q1_s10": {
+    "text": "If kinematic indeterminacy is more than the static indeterminacy, then the method used for solving the structures is",
+    "options": [
+      "force",
+      "displacement",
+      "Both (i) and (ii)",
+      "None of the above"
+    ],
+    "body": "When kinematic indeterminacy exceeds static indeterminacy, the force (flexibility) method requires fewer simultaneous equations.",
+    "citation": {
+      "label": "Wikipedia — Flexibility method",
+      "url": "https://en.wikipedia.org/wiki/Flexibility_method"
+    },
+    "index": 0
+  },
+  "sem4_structure_2022_71_q1_s1": {
+    "text": "Stiffness matrix method is known as",
+    "options": [
+      "equilibrium method",
+      "force method",
+      "displacement method",
+      "None of the above"
+    ],
+    "body": "The stiffness matrix method is also known as the displacement method (or equilibrium method), with joint displacements as primary unknowns.",
+    "citation": {
+      "label": "Wikipedia — Direct stiffness method",
+      "url": "https://en.wikipedia.org/wiki/Direct_stiffness_method"
+    },
+    "index": 2
+  },
+  "sem4_structure_2022_71_q1_s2": {
+    "text": "The degree of kinematic indeterminacy of a two‑bay, three‑storey portal frame fixed at the base is",
+    "options": [
+      "6",
+      "15",
+      "18",
+      "27"
+    ],
+    "body": "A 2-bay, 3-storey plane frame fixed at the base has \\(3 \\times 3 = 9\\) free rigid joints. Counting 3 DOFs per joint (horizontal, vertical, rotation) gives \\(9 \\times 3 = 27\\).",
+    "citation": {
+      "label": "Wikipedia — Degrees of freedom",
+      "url": "https://en.wikipedia.org/wiki/Degrees_of_freedom_(mechanics)"
+    },
+    "index": 3
+  },
+  "sem4_structure_2022_71_q1_s3": {
+    "text": "If three members meet at a joint and the stiffness of the members are \\(k_{1} = 2EI\\), \\(k_{2} = EI\\), \\(k_{3} = 1.5EI\\), then the distribution factor for member 3 is",
+    "options": [
+      "1/3",
+      "1/3-5",
+      "1/4-5",
+      "None of the above"
+    ],
+    "body": "Total joint stiffness \\(\\sum k = 2 + 1 + 1.5 = 4.5EI\\). Distribution factor for member 3 is \\(DF_3 = \\frac{1.5}{4.5} = \\frac{1}{3}\\).",
+    "citation": {
+      "label": "Wikipedia — Moment distribution method",
+      "url": "https://en.wikipedia.org/wiki/Moment_distribution_method"
+    },
+    "index": 0
+  },
+  "sem4_structure_2022_71_q1_s4": {
+    "text": "If the area of \\((M / EI)\\) diagram between points \\(A\\) and \\(B\\) is -ve, then angle from tangent \\(A\\) to tangent \\(B\\) will be measured",
+    "options": [
+      "counterclockwise",
+      "clockwise",
+      "Can be, anything",
+      "Angle will be 0"
+    ],
+    "body": "A negative \\((M/EI)\\) area indicates a clockwise change in tangent slope moving from A to B under standard sign convention.",
+    "citation": {
+      "label": "Wikipedia — Moment-area theorem",
+      "url": "https://en.wikipedia.org/wiki/Moment-area_theorem"
+    },
+    "index": 1
+  },
+  "sem4_structure_2022_71_q1_s5": {
+    "text": "For drawing ILD, what value of test load is assumed?",
+    "options": [
+      "Arbitrary",
+      "1 unit",
+      "Depends upon structure",
+      "0"
+    ],
+    "body": "Influence line diagrams (ILDs) are drawn for a moving unit (1-unit) point load.",
+    "citation": {
+      "label": "Wikipedia — Influence line",
+      "url": "https://en.wikipedia.org/wiki/Influence_line"
+    },
+    "index": 1
+  },
+  "sem4_structure_2022_71_q1_s6": {
+    "text": "If all the reactions acting on a planar system are concurrent in nature, then the system is",
+    "options": [
+      "Cannot say",
+      "essentially stable",
+      "essentially unstable",
+      "None of the above"
+    ],
+    "body": "If all support reactions on a planar rigid body are concurrent at one point, any load not passing through that point produces an unbalanced moment—so the system is essentially unstable.",
+    "citation": {
+      "label": "Wikipedia — Statically indeterminate",
+      "url": "https://en.wikipedia.org/wiki/Statically_indeterminate"
+    },
+    "index": 2
+  },
+  "sem4_structure_2022_71_q1_s7": {
+    "text": "For stable structures, one of the important properties of stiffness matrix is that the elements on the main diagonal",
+    "options": [
+      "must be positive",
+      "must be negative",
+      "may be positive or negative",
+      "Cannot say"
+    ],
+    "body": "The stiffness matrix of a stable elastic structure is positive definite, so every main diagonal element must be positive.",
+    "citation": {
+      "label": "Wikipedia — Stiffness matrix",
+      "url": "https://en.wikipedia.org/wiki/Stiffness_matrix"
+    },
+    "index": 0
+  },
+  "sem4_structure_2022_71_q1_s8": {
+    "text": "Which of the following is not the displacement method?",
+    "options": [
+      "Moment distribution method",
+      "Equilibrium method",
+      "Column analogy method",
+      "Kani's method"
+    ],
+    "body": "Column analogy is a force (flexibility) method, whereas moment distribution, Kani's method, and equilibrium/stiffness methods are displacement methods.",
+    "citation": {
+      "label": "Wikipedia — Flexibility method",
+      "url": "https://en.wikipedia.org/wiki/Flexibility_method"
+    },
+    "index": 2
+  },
+  "sem4_structure_2022_71_q1_s9": {
+    "text": "The principle of virtual work can be applied to elastic system by considering the virtual work of",
+    "options": [
+      "internal forces only",
+      "external forces only",
+      "internal as well as external forces",
+      "None of the above"
+    ],
+    "body": "For a deformable elastic system, the principle of virtual work equates/balances the virtual work of both internal and external forces.",
+    "citation": {
+      "label": "Wikipedia — Virtual work",
+      "url": "https://en.wikipedia.org/wiki/Virtual_work"
+    },
+    "index": 2
+  },
+  "sem4_structure_2022_71_q1_s10": {
+    "text": "If in ILD analysis peak force comes out to be \\(2\\mathrm{kN}\\), then what will be the peak force if loading is \\(2\\mathrm{kN}\\) ?",
+    "options": [
+      "1 kN",
+      "2 kN",
+      "3 kN",
+      "4 kN"
+    ],
+    "body": "By linearity, multiplying the unit-load ILD peak ordinate (2 kN per unit load) by an actual load of 2 kN yields a peak force of \\(2 \\times 2 = 4\\text{ kN}\\).",
+    "citation": {
+      "label": "Wikipedia — Influence line",
+      "url": "https://en.wikipedia.org/wiki/Influence_line"
+    },
+    "index": 3
+  },
+  "sem4_structure_2025_70_q1_s1": {
+    "text": "Which of the following is carried by truss members?",
+    "options": [
+      "flexural load",
+      "axial load",
+      "bending load",
+      "shear load"
+    ],
+    "body": "Ideal pin-jointed truss members carry only axial forces (tension or compression).",
+    "citation": {
+      "label": "Wikipedia — Truss",
+      "url": "https://en.wikipedia.org/wiki/Truss"
+    },
+    "index": 1
+  },
+  "sem4_structure_2025_70_q1_s2": {
+    "text": "When a structural member of the uniform section is subjected to a moment at one end only, then the moment required so as to rotate that end to produce a unit slope, is called",
+    "options": [
+      "Stiffness of member",
+      "Capacity of member",
+      "Potential of member",
+      "Resistance of member"
+    ],
+    "body": "The moment required at one end of a member to produce a unit rotation at that end is defined as the member's flexural stiffness.",
+    "citation": {
+      "label": "Wikipedia — Stiffness",
+      "url": "https://en.wikipedia.org/wiki/Stiffness"
+    },
+    "index": 0
+  },
+  "sem4_structure_2025_70_q1_s3": {
+    "text": "Carry over Moment at end B due to moment M applied at end A for the given beam is",
+    "options": [
+      "-M",
+      "-M2",
+      "+M",
+      "0"
+    ],
+    "body": "Ungraded due to missing beam end-condition figure and typo `-M2` in option (b). For a prismatic beam with a fixed far end, carry-over moment is \\(+M/2\\); for a pinned/hinged far end, it is 0.",
+    "citation": {
+      "label": "Wikipedia — Moment distribution method",
+      "url": "https://en.wikipedia.org/wiki/Moment_distribution_method"
+    }
+  },
+  "sem4_structure_2025_70_q1_s4": {
+    "text": "Which of the following methods of structural analysis is a force method?",
+    "options": [
+      "three moment equation",
+      "slope deflection method",
+      "column analogy method",
+      "moment distribution method"
+    ],
+    "body": "Among the listed methods, the three-moment equation (and column analogy) are force methods, while slope deflection and moment distribution are displacement methods.",
+    "citation": {
+      "label": "Wikipedia — Flexibility method",
+      "url": "https://en.wikipedia.org/wiki/Flexibility_method"
+    },
+    "index": 0
+  },
+  "sem4_structure_2025_70_q1_s5": {
+    "text": "Force-displacement requirement of statically indeterminate structures depend upon which factor?",
+    "options": [
+      "supports",
+      "material's response"
+    ],
+    "body": "Unlike determinate structures, force–displacement (compatibility) relations in statically indeterminate structures depend directly on the material's constitutive response (e.g., \\(E, G\\)).",
+    "citation": {
+      "label": "Wikipedia — Statically indeterminate",
+      "url": "https://en.wikipedia.org/wiki/Statically_indeterminate"
+    },
+    "index": 1
+  },
+  "sem4_structure_2025_70_q1_s6": {
+    "text": "In influence line diagrams (ILD)",
+    "options": [
+      "Points remain fixed, position of load changes",
+      "Points change, position of loads remain fixed",
+      "Both of them changes",
+      "Neither of them changes"
+    ],
+    "body": "An influence line diagram plots the response at a fixed structural point as a unit load changes position across the span.",
+    "citation": {
+      "label": "Wikipedia — Influence line",
+      "url": "https://en.wikipedia.org/wiki/Influence_line"
+    },
+    "index": 0
+  },
+  "sem4_structure_2025_70_q1_s7": {
+    "text": "Maxwell's reciprocal theorem is applicable for only prismatic members.",
+    "options": [
+      "Prismatic",
+      "Non prismatic"
+    ],
+    "body": "Ungraded because the statement is false: Maxwell's reciprocal theorem applies to *both* prismatic and non-prismatic linearly elastic structures.",
+    "citation": {
+      "label": "Wikipedia — Betti's theorem",
+      "url": "https://en.wikipedia.org/wiki/Betti%27s_theorem"
+    }
+  },
+  "sem4_structure_2025_70_q1_s8": {
+    "text": "If a structure has total 10 joints, then what should be the minimum no. of joints in which equilibrium equations should be concurrently satisfied for stability?",
+    "options": [
+      "9",
+      "10"
+    ],
+    "body": "For global static equilibrium and stability, equilibrium equations must be simultaneously satisfied at all 10 joints.",
+    "citation": {
+      "label": "Wikipedia — Slope deflection method",
+      "url": "https://en.wikipedia.org/wiki/Slope_deflection_method"
+    },
+    "index": 1
+  },
+  "sem4_structure_2025_70_q1_s9": {
+    "text": "Betti's Theorem is based on",
+    "options": [
+      "Balancing of external and internal forces",
+      "Balancing of work done produced by external and internal loadings",
+      "Balancing of external and internal moments",
+      "Balancing of strain energy produced by external and internal loadings"
+    ],
+    "body": "Betti's reciprocal theorem states that the virtual work done by external forces in system 1 acting through displacements caused by system 2 equals the work of forces in system 2 acting through displacements of system 1.",
+    "citation": {
+      "label": "Wikipedia — Betti's theorem",
+      "url": "https://en.wikipedia.org/wiki/Betti%27s_theorem"
+    },
+    "index": 1
+  },
+  "sem4_structure_2025_70_q1_s10": {
+    "text": "Flexibility matrix is always:",
+    "options": [
+      "symmetric",
+      "non‑symmetric",
+      "anti‑symmetric",
+      "depends upon loads applied"
+    ],
+    "body": "By Maxwell–Betti's reciprocal theorem, the flexibility matrix of any linearly elastic structure is always symmetric (\\(f_{ij} = f_{ji}\\)).",
+    "citation": {
+      "label": "Wikipedia — Flexibility method",
+      "url": "https://en.wikipedia.org/wiki/Flexibility_method"
+    },
+    "index": 0
+  },
+  "sem3_env1_2020_37_q1_s1": {
+    "text": "Normally designed period for a water supply scheme is",
+    "options": [
+      "up to 20 years",
+      "20-40 years",
+      "40-60 years",
+      "60-80 years"
+    ],
+    "body": "Conventional municipal water supply schemes are typically designed for a design period of 20–40 years (commonly ~30 years).",
+    "citation": {
+      "label": "Wikipedia — Water supply",
+      "url": "https://en.wikipedia.org/wiki/Water_supply"
+    },
+    "index": 1
+  },
+  "sem3_env1_2020_37_q1_s2": {
+    "text": "According to Indian Standards, water requirement per head per day in an office building is",
+    "options": [
+      "15 litres",
+      "30 litres",
+      "45 litres",
+      "60 litres"
+    ],
+    "body": "Under IS 1172 (Code of Basic Requirements for Water Supply), the water requirement for office buildings is 45 litres per head per day.",
+    "citation": {
+      "label": "Wikipedia — Water supply",
+      "url": "https://en.wikipedia.org/wiki/Water_supply"
+    },
+    "index": 2
+  },
+  "sem3_env1_2020_37_q1_s3": {
+    "text": "Methemoglobinemia, the blue baby syndrome is caused by consuming water containing excess of",
+    "options": [
+      "fluoride",
+      "phosphate",
+      "nitrite",
+      "nitrate"
+    ],
+    "body": "Excess nitrate in drinking water (> 45 mg/L as NO₃⁻) is reduced to nitrite in infants' digestive tracts and causes methemoglobinemia (blue baby syndrome).",
+    "citation": {
+      "label": "Wikipedia — Methemoglobinemia",
+      "url": "https://en.wikipedia.org/wiki/Methemoglobinemia"
+    },
+    "index": 3
+  },
+  "sem3_env1_2020_37_q1_s4": {
+    "text": "Colour of water is expressed in number of a",
+    "options": [
+      "po value",
+      "silica scale",
+      "platinum-cobalt scale",
+      "None of the above"
+    ],
+    "body": "The color of drinking water is conventionally measured on the Platinum–Cobalt (Hazen) scale.",
+    "citation": {
+      "label": "Wikipedia — Drinking water",
+      "url": "https://en.wikipedia.org/wiki/Drinking_water"
+    },
+    "index": 2
+  },
+  "sem3_env1_2020_37_q1_s5": {
+    "text": "The maximum permissible chloride in water for domestic purpose should not exceed",
+    "options": [
+      "250 mg/l",
+      "500 mg/l",
+      "750 mg/l",
+      "1000 mg/l"
+    ],
+    "body": "Under IS 10500, the acceptable chloride limit is 250 mg/L and the maximum permissible limit (in the absence of an alternate source) is 1000 mg/L.",
+    "citation": {
+      "label": "Wikipedia — Drinking water",
+      "url": "https://en.wikipedia.org/wiki/Drinking_water"
+    },
+    "index": 3
+  },
+  "sem3_env1_2020_37_q1_s6": {
+    "text": "Suitable layout of water distribution system for a well-planned city is",
+    "options": [
+      "dead end system",
+      "grid-iron system",
+      "ring system",
+      "radial system"
+    ],
+    "body": "A grid-iron distribution system interconnects mains, sub-mains, and branches with no dead ends, making it ideal for well-planned rectangular cities.",
+    "citation": {
+      "label": "Wikipedia — Water supply network",
+      "url": "https://en.wikipedia.org/wiki/Water_supply_network"
+    },
+    "index": 1
+  },
+  "sem3_env1_2020_37_q1_s7": {
+    "text": "Reflux valve is also known as",
+    "options": [
+      "sluice valve",
+      "air valve",
+      "check valve",
+      "drain valve"
+    ],
+    "body": "A reflux valve is also called a check valve (or non-return valve); it allows flow in only one direction.",
+    "citation": {
+      "label": "Wikipedia — Check valve",
+      "url": "https://en.wikipedia.org/wiki/Check_valve"
+    },
+    "index": 2
+  },
+  "sem3_env1_2020_37_q1_s8": {
+    "text": "Which of the following factors is primarily responsible for causing air pollution in modern days?",
+    "options": [
+      "Dust storms",
+      "Industries and automobiles",
+      "Forest fires",
+      "None of the above"
+    ],
+    "body": "Modern anthropogenic air pollution is driven primarily by industrial emissions and motor vehicle (automobile) exhaust.",
+    "citation": {
+      "label": "Wikipedia — Air pollution",
+      "url": "https://en.wikipedia.org/wiki/Air_pollution"
+    },
+    "index": 1
+  },
+  "sem3_env1_2020_37_q1_s9": {
+    "text": "During temperature inversion in atmosphere, air pollutants tend to",
+    "options": [
+      "accumulate above inversion layer",
+      "accumulate below inversion layer",
+      "disperse laterally",
+      "disperse vertically"
+    ],
+    "body": "During a temperature inversion, warm air aloft acts as a stable lid, trapping air pollutants below the inversion layer.",
+    "citation": {
+      "label": "Wikipedia — Inversion (meteorology)",
+      "url": "https://en.wikipedia.org/wiki/Inversion_(meteorology)"
+    },
+    "index": 1
+  },
+  "sem3_env1_2020_37_q1_s10": {
+    "text": "As per IS: 4954-1964 an acceptable noise level for residential and business urban areas is",
+    "options": [
+      "40-50 dB",
+      "30-40 dB",
+      "15-25 dB",
+      "50-60 dB"
+    ],
+    "body": "As per IS 4954-1964, acceptable outdoor noise levels for urban residential and business areas are around 40–50 dB.",
+    "citation": {
+      "label": "Wikipedia — Noise pollution",
+      "url": "https://en.wikipedia.org/wiki/Noise_pollution"
+    },
+    "index": 0
+  },
+  "sem3_env1_2021_36_q1_s1": {
+    "text": "The suitable layout of a distribution system for irregularly growing town is",
+    "options": [
+      "dead-end system",
+      "grid-iron system",
+      "radial system",
+      "ring system"
+    ],
+    "body": "The dead-end (tree) distribution layout is economical and commonly used for older or irregularly growing towns.",
+    "citation": {
+      "label": "Wikipedia — Water supply network",
+      "url": "https://en.wikipedia.org/wiki/Water_supply_network"
+    },
+    "index": 0
+  },
+  "sem3_env1_2021_36_q1_s2": {
+    "text": "Average rate of water consumption per head per day as per Indian Standard is",
+    "options": [
+      "100 litres",
+      "135 litres",
+      "165 litres",
+      "200 litres"
+    ],
+    "body": "Per IS 1172, average domestic water consumption in India is 135 litres per capita per day (lpcd).",
+    "citation": {
+      "label": "Wikipedia — Water supply",
+      "url": "https://en.wikipedia.org/wiki/Water_supply"
+    },
+    "index": 1
+  },
+  "sem3_env1_2021_36_q1_s3": {
+    "text": "Orthotolidine test is used for the determination of",
+    "options": [
+      "dissolved oxygen",
+      "residual chlorine",
+      "biochemical oxygen demand",
+      "dose of coagulant"
+    ],
+    "body": "The orthotolidine test measures residual chlorine (free and combined) in disinfected water.",
+    "citation": {
+      "label": "Wikipedia — Orthotolidine",
+      "url": "https://en.wikipedia.org/wiki/Orthotolidine"
+    },
+    "index": 1
+  },
+  "sem3_env1_2021_36_q1_s4": {
+    "text": "Colour of water is expressed in number of a",
+    "options": [
+      "po value",
+      "silica scale",
+      "platinum cobalt scale",
+      "None of the above"
+    ],
+    "body": "Color of water is measured on the Platinum–Cobalt (Hazen) scale.",
+    "citation": {
+      "label": "Wikipedia — Drinking water",
+      "url": "https://en.wikipedia.org/wiki/Drinking_water"
+    },
+    "index": 2
+  },
+  "sem3_env1_2021_36_q1_s5": {
+    "text": "MPN index is a measure of which one of the following?",
+    "options": [
+      "Coliform bacteria",
+      "\\( BOD_{5} \\)",
+      "Dissolved oxygen content",
+      "Hardness"
+    ],
+    "body": "The Most Probable Number (MPN) index estimates the concentration of coliform indicator bacteria in water.",
+    "citation": {
+      "label": "Wikipedia — Most probable number",
+      "url": "https://en.wikipedia.org/wiki/Most_probable_number"
+    },
+    "index": 0
+  },
+  "sem3_env1_2021_36_q1_s6": {
+    "text": "When environmental lapse rate is more than adiabatic lapse rate, then the environment is said to be",
+    "options": [
+      "stable",
+      "unstable",
+      "neutral",
+      "None of the above"
+    ],
+    "body": "When the environmental lapse rate (ELR) exceeds the adiabatic lapse rate (super-adiabatic condition), vertical air parcels keep accelerating and the atmosphere is unstable.",
+    "citation": {
+      "label": "Wikipedia — Lapse rate",
+      "url": "https://en.wikipedia.org/wiki/Lapse_rate"
+    },
+    "index": 1
+  },
+  "sem3_env1_2021_36_q1_s7": {
+    "text": "The reference pressure used in determination of sound pressure level is",
+    "options": [
+      "20 dB",
+      "10 μPa",
+      "20 μPa",
+      "10 dB"
+    ],
+    "body": "The standard reference sound pressure in air for calculating sound pressure level (SPL in dB) is \\(20\\ \\mu\\text{Pa}\\).",
+    "citation": {
+      "label": "Wikipedia — Sound pressure",
+      "url": "https://en.wikipedia.org/wiki/Sound_pressure"
+    },
+    "index": 2
+  },
+  "sem3_env1_2021_36_q1_s8": {
+    "text": "The frequency of sound is measured in",
+    "options": [
+      "hertz",
+      "Dobson unit (DU)",
+      "decibel (dB)",
+      "None of the above"
+    ],
+    "body": "Sound frequency is measured in hertz (Hz), equal to cycles per second.",
+    "citation": {
+      "label": "Wikipedia — Hertz",
+      "url": "https://en.wikipedia.org/wiki/Hertz"
+    },
+    "index": 0
+  },
+  "sem3_env1_2021_36_q1_s9": {
+    "text": "The most hazardous gaseous air pollutant for human health is",
+    "options": [
+      "nitrogen",
+      "carbon dioxide",
+      "oxygen",
+      "sulphur dioxide"
+    ],
+    "body": "Among the listed gases (nitrogen, CO₂, oxygen, SO₂), sulfur dioxide (SO₂) is the most hazardous gaseous air pollutant to human respiratory health.",
+    "citation": {
+      "label": "Wikipedia — Sulfur dioxide",
+      "url": "https://en.wikipedia.org/wiki/Sulfur_dioxide"
+    },
+    "index": 3
+  },
+  "sem3_env1_2021_36_q1_s10": {
+    "text": "Among the given choices below, which of the following is not a primary air pollutant?",
+    "options": [
+      "PAN",
+      "Volatile organic compounds like hydrocarbon",
+      "Suspended particulate matter",
+      "Oxides of nitrogen"
+    ],
+    "body": "PAN (peroxyacetyl nitrate) is a *secondary* air pollutant formed photochemically in the atmosphere—not emitted directly as a primary pollutant.",
+    "citation": {
+      "label": "Wikipedia — Peroxyacetyl nitrate",
+      "url": "https://en.wikipedia.org/wiki/Peroxyacetyl_nitrate"
+    },
+    "index": 0
+  },
+  "sem3_env1_2022_35_q1_s1": {
+    "text": "Which of the following are the common problems associated with operation of rapid sand filter? (I) Air binding (II) Mud ball formation (III) Zoogleal layer development (IV) Cracking of sand beds",
+    "options": [
+      "(I) and (II)",
+      "(II) and (III)",
+      "(I), (II) and (IV)",
+      "(I), (II), (III) and (IV)"
+    ],
+    "body": "Common operational troubles in rapid sand filters are air binding (I), mud ball formation (II), and sand-bed cracking (IV). Zoogleal (schmutzdecke) layer development (III) is a feature of slow sand filters.",
+    "citation": {
+      "label": "Wikipedia — Rapid sand filter",
+      "url": "https://en.wikipedia.org/wiki/Rapid_sand_filter"
+    },
+    "index": 2
+  },
+  "sem3_env1_2022_35_q1_s2": {
+    "text": "Modern turbidity meters working on the principle of 'scattering of light' are known as",
+    "options": [
+      "Jackson's turbidity meter",
+      "Turbidity rod or tape",
+      "Nephelometric turbidity meter",
+      "None of the above"
+    ],
+    "body": "Modern turbidity meters measure light scattered at 90° by suspended particles and are called nephelometric turbidity meters (nephelometers).",
+    "citation": {
+      "label": "Wikipedia — Nephelometer",
+      "url": "https://en.wikipedia.org/wiki/Nephelometer"
+    },
+    "index": 2
+  },
+  "sem3_env1_2022_35_q1_s3": {
+    "text": "The valve which allows the flow only in one direction is",
+    "options": [
+      "reflux valve",
+      "sluice valve",
+      "relief valve",
+      "gate valve"
+    ],
+    "body": "A reflux (check/non-return) valve allows water flow in one direction only and prevents backflow.",
+    "citation": {
+      "label": "Wikipedia — Check valve",
+      "url": "https://en.wikipedia.org/wiki/Check_valve"
+    },
+    "index": 0
+  },
+  "sem3_env1_2022_35_q1_s4": {
+    "text": "As per IS: 4954 - 1964 an acceptable noise level for residential and business urban areas is",
+    "options": [
+      "40-50 dB",
+      "30-40 dB",
+      "15-25 dB",
+      "50-60 dB"
+    ],
+    "body": "As per IS 4954-1964, acceptable noise levels for urban residential and business areas are 40–50 dB.",
+    "citation": {
+      "label": "Wikipedia — Noise pollution",
+      "url": "https://en.wikipedia.org/wiki/Noise_pollution"
+    },
+    "index": 0
+  },
+  "sem3_env1_2022_35_q1_s5": {
+    "text": "The correct sequence of treatment processes in water treatment plant is",
+    "options": [
+      "Filtration-chlorination-sedimentation-coagulation",
+      "Chlorination-coagulation-sedimentation-Filtration",
+      "Coagulation-sedimentation-Filtration-Chlorination",
+      "Coagulation-sedimentation-Chlorination-Filtration"
+    ],
+    "body": "Conventional water treatment sequence: Coagulation → Sedimentation → Filtration → Chlorination (disinfection).",
+    "citation": {
+      "label": "Wikipedia — Water treatment",
+      "url": "https://en.wikipedia.org/wiki/Water_treatment"
+    },
+    "index": 2
+  },
+  "sem3_env1_2022_35_q1_s6": {
+    "text": "Suitable layout of water distribution system for a well-planned city is",
+    "options": [
+      "Dead end system",
+      "Grid iron system",
+      "Ring system",
+      "Radial system"
+    ],
+    "body": "A grid-iron layout is most suitable for a well-planned city with rectangular road networks.",
+    "citation": {
+      "label": "Wikipedia — Water supply network",
+      "url": "https://en.wikipedia.org/wiki/Water_supply_network"
+    },
+    "index": 1
+  },
+  "sem3_env1_2022_35_q1_s7": {
+    "text": "Two primary air pollutants are",
+    "options": [
+      "Sulphur oxide and ozone",
+      "Nitrogen oxide and peroxyacetylnitrate",
+      "Sulphur oxide and hydrocarbon",
+      "Ozone and peroxyacetylnitrate"
+    ],
+    "body": "Both sulfur oxides (SOₓ) and hydrocarbons (VOCs) are emitted directly from sources, making them primary air pollutants. Ozone and PAN are secondary pollutants.",
+    "citation": {
+      "label": "Wikipedia — Air pollution",
+      "url": "https://en.wikipedia.org/wiki/Air_pollution"
+    },
+    "index": 2
+  },
+  "sem3_env1_2022_35_q1_s8": {
+    "text": "The minimum dissolved oxygen which should always be present in water order to save the aquatic life is",
+    "options": [
+      "4 ppm",
+      "1 ppm",
+      "10 ppm",
+      "40 ppm"
+    ],
+    "body": "A minimum dissolved oxygen (DO) level of about 4 ppm (4 mg/L) is generally required in surface waters to sustain healthy aquatic life.",
+    "citation": {
+      "label": "Wikipedia — Dissolved oxygen",
+      "url": "https://en.wikipedia.org/wiki/Dissolved_oxygen"
+    },
+    "index": 0
+  },
+  "sem3_env1_2022_35_q1_s9": {
+    "text": "BOD value of potable water should be",
+    "options": [
+      "0 mg/L",
+      "20 mg/L",
+      "5 mg/L",
+      "30 mg/L"
+    ],
+    "body": "Potable (drinking) water must be free of biodegradable organic pollution, with a BOD of 0 mg/L.",
+    "citation": {
+      "label": "Wikipedia — Biochemical oxygen demand",
+      "url": "https://en.wikipedia.org/wiki/Biochemical_oxygen_demand"
+    },
+    "index": 0
+  },
+  "sem3_env1_2022_35_q1_s10": {
+    "text": "Tow pipe system contains:",
+    "options": [
+      "A single pipe system without any separate ventilation pipe",
+      "One vertical pipe which collects wastewater and separate vent pipe",
+      "Two sets of vertical pipes (two for collection of wastewater &amp; two vent pipes)",
+      "None of the above."
+    ],
+    "body": "The two-pipe plumbing system uses two separate vertical stacks (soil pipe and waste pipe), each accompanied by its own ventilation pipe.",
+    "citation": {
+      "label": "Wikipedia — Water supply network",
+      "url": "https://en.wikipedia.org/wiki/Water_supply_network"
+    },
+    "index": 2
+  },
+  "sem3_env1_2023_101502_q1_s1": {
+    "text": "__________ is an operation designed to force agitation in the fluid and induce coagulation.",
+    "options": [
+      "Sedimentation",
+      "Flocculation",
+      "Disinfection",
+      "Aeration"
+    ],
+    "body": "Flocculation applies gentle agitation to destabilized particles so they collide and aggregate into larger, settleable flocs.",
+    "citation": {
+      "label": "Wikipedia — Flocculation",
+      "url": "https://en.wikipedia.org/wiki/Flocculation"
+    },
+    "index": 1
+  },
+  "sem3_env1_2023_101502_q1_s2": {
+    "text": "The area of the filter is 1500. What is the number of beds to be provided?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "6"
+    ],
+    "body": "Ungraded because the problem omits the unit of filter area and the standard individual bed size/filtration rate needed to determine the number of filter beds uniquely.",
+    "citation": {
+      "label": "Wikipedia — Rapid sand filter",
+      "url": "https://en.wikipedia.org/wiki/Rapid_sand_filter"
+    }
+  },
+  "sem3_env1_2023_101502_q1_s3": {
+    "text": "Which of the following is the correct expression of the aeration period in hours?",
+    "options": [
+      "V/Q",
+      "24V/Q",
+      "V/24Q",
+      "Q/V"
+    ],
+    "body": "If tank volume \\(V\\) is in m³ and daily flow \\(Q\\) is in m³/day, detention/aeration period in hours is \\(t = \\frac{24V}{Q}\\).",
+    "citation": {
+      "label": "Wikipedia — Activated sludge",
+      "url": "https://en.wikipedia.org/wiki/Activated_sludge"
+    },
+    "index": 1
+  },
+  "sem3_env1_2023_101502_q1_s4": {
+    "text": "The filter material used in contact bed is __________",
+    "options": [
+      "Sand",
+      "Stone ballast",
+      "Gravel",
+      "Fine sand"
+    ],
+    "body": "Contact beds used in biological wastewater treatment are typically filled with coarse stone ballast/broken stone.",
+    "citation": {
+      "label": "Wikipedia — Water treatment",
+      "url": "https://en.wikipedia.org/wiki/Water_treatment"
+    },
+    "index": 1
+  },
+  "sem3_env1_2023_101502_q1_s5": {
+    "text": "The chemical composition of Alum is __________",
+    "options": [
+      "Al_(2)(SO_(4))_(3).18H_(2)O",
+      "Al_(2)(SO_(4))_(3).18H_(2)O",
+      "Al_(2)(SO_(4))_(2).18H_(2)O",
+      "Al_(4)(SO_(4))_(3).18H_(2)O"
+    ],
+    "body": "Ungraded because options (a) and (b) are identical duplicates (`Al_(2)(SO_(4))_(3).18H_(2)O`). The formula of filter alum is \\(\\text{Al}_2(\\text{SO}_4)_3 \\cdot 18\\text{H}_2\\text{O}\\).",
+    "citation": {
+      "label": "Wikipedia — Aluminium sulfate",
+      "url": "https://en.wikipedia.org/wiki/Aluminium_sulfate"
+    }
+  },
+  "sem3_env1_2023_101502_q1_s6": {
+    "text": "The depth of an enclosed tank of a slow sand filter lies in the range of __________",
+    "options": [
+      "1-2m",
+      "5-4m",
+      "2-5m",
+      "3-5m"
+    ],
+    "body": "Ungraded due to corrupted option ranges (`5-4m`, `2-5m`, `3-5m` missing decimal points). Typical slow sand filter tank depth is about 2.5–3.5 m (or 2.5–4.0 m).",
+    "citation": {
+      "label": "Wikipedia — Slow sand filter",
+      "url": "https://en.wikipedia.org/wiki/Slow_sand_filter"
+    }
+  },
+  "sem3_env1_2023_101502_q1_s7": {
+    "text": "Which of the following is known as Shut off valve?",
+    "options": [
+      "Air relief valve",
+      "Sluice valve",
+      "Pressure relief valve",
+      "Altitude valve"
+    ],
+    "body": "A sluice (gate) valve is used to regulate or completely shut off flow in pipelines.",
+    "citation": {
+      "label": "Wikipedia — Gate valve",
+      "url": "https://en.wikipedia.org/wiki/Gate_valve"
+    },
+    "index": 1
+  },
+  "sem3_env1_2023_101502_q1_s8": {
+    "text": "The maximum permissible limit for suspended solids is __________",
+    "options": [
+      "10 mg/l",
+      "20 mg/l",
+      "30 mg/l",
+      "40 mg/l"
+    ],
+    "body": "In standard Indian municipal effluent discharge norms (BOD/TSS benchmark), 30 mg/L is the commonly cited permissible limit for suspended solids.",
+    "citation": {
+      "label": "Wikipedia — Water treatment",
+      "url": "https://en.wikipedia.org/wiki/Water_treatment"
+    },
+    "index": 2
+  },
+  "sem3_env1_2023_101502_q1_s9": {
+    "text": "The chemical compound which is insoluble in water, formed when alum is added to water is __________",
+    "options": [
+      "Al(OH)_(3)",
+      "CaSO_(4)",
+      "CO_(2)",
+      "Ca(OH)_(2)"
+    ],
+    "body": "When alum reacts with natural bicarbonate alkalinity in water, it forms an insoluble gelatinous precipitate of aluminium hydroxide, \\(\\text{Al(OH)}_3\\).",
+    "citation": {
+      "label": "Wikipedia — Aluminium sulfate",
+      "url": "https://en.wikipedia.org/wiki/Aluminium_sulfate"
+    },
+    "index": 0
+  },
+  "sem3_env1_2023_101502_q1_s10": {
+    "text": "The most hazardous gaseous air pollutant for human health is",
+    "options": [
+      "nitrogen",
+      "carbon dioxide",
+      "oxygen",
+      "sulphur dioxide"
+    ],
+    "body": "Sulfur dioxide (SO₂) is the most hazardous gaseous air pollutant among the listed options.",
+    "citation": {
+      "label": "Wikipedia — Sulfur dioxide",
+      "url": "https://en.wikipedia.org/wiki/Sulfur_dioxide"
+    },
+    "index": 3
+  },
+  "sem3_env1_2024_101502_q1_s1": {
+    "text": "As per IS:1172-1963, water required per head per day for average domestic purposes is approximately equal to",
+    "options": [
+      "125 liters",
+      "135 liters",
+      "75 liters",
+      "350 liters"
+    ],
+    "body": "As per IS 1172, average domestic water requirement is 135 litres per head per day.",
+    "citation": {
+      "label": "Wikipedia — Water supply",
+      "url": "https://en.wikipedia.org/wiki/Water_supply"
+    },
+    "index": 1
+  },
+  "sem3_env1_2024_101502_q1_s2": {
+    "text": "A water sample with a high biochemical oxygen demand (BOD) and low dissolved oxygen (DO) indicates:",
+    "options": [
+      "High organic pollution",
+      "Highly chlorinated water",
+      "Good water quality",
+      "Hard water"
+    ],
+    "body": "High BOD paired with depleted dissolved oxygen (DO) indicates heavy organic pollution being decomposed by aerobic microbes.",
+    "citation": {
+      "label": "Wikipedia — Biochemical oxygen demand",
+      "url": "https://en.wikipedia.org/wiki/Biochemical_oxygen_demand"
+    },
+    "index": 0
+  },
+  "sem3_env1_2024_101502_q1_s3": {
+    "text": "When source of pervious strata, the surface of water surrounding the well is at atmospheric pressure, the well is known as",
+    "options": [
+      "Gravity well",
+      "Open well",
+      "Artesian Well",
+      "Deep well"
+    ],
+    "body": "A gravity (unconfined/water-table) well taps an unconfined pervious stratum where the surrounding water surface is at atmospheric pressure.",
+    "citation": {
+      "label": "Wikipedia — Water supply",
+      "url": "https://en.wikipedia.org/wiki/Water_supply"
+    },
+    "index": 0
+  },
+  "sem3_env1_2024_101502_q1_s4": {
+    "text": "The critical settling velocity in a sedimentation tank is calculated based on:",
+    "options": [
+      "Flow rate and tank width",
+      "Volume and detention time",
+      "Surface area and flow rate",
+      "Water temperature"
+    ],
+    "body": "In an ideal horizontal-flow sedimentation tank, critical settling velocity equals the surface overflow rate: \\(v_s = Q / A_s\\) (flow rate divided by plan surface area).",
+    "citation": {
+      "label": "Wikipedia — Sedimentation (water treatment)",
+      "url": "https://en.wikipedia.org/wiki/Sedimentation_(water_treatment)"
+    },
+    "index": 2
+  },
+  "sem3_env1_2024_101502_q1_s5": {
+    "text": "The effectiveness of UV disinfection decreases significantly when:",
+    "options": [
+      "pH increases above 8",
+      "Temperature drops below 20°C",
+      "Turbidity exceeds 5 NTU",
+      "Alkalinity is too high"
+    ],
+    "body": "Suspended particles shield microorganisms from UV light, so UV disinfection efficiency drops sharply when turbidity exceeds ~5 NTU.",
+    "citation": {
+      "label": "Wikipedia — UV germicidal irradiation",
+      "url": "https://en.wikipedia.org/wiki/Ultraviolet_germicidal_irradiation"
+    },
+    "index": 2
+  },
+  "sem3_env1_2024_101502_q1_s6": {
+    "text": "According to WHO, what is the permissible chloride content in drinking water?",
+    "options": [
+      ".001 mg/l",
+      "200 mg/l",
+      "1 mg/l",
+      "350 mg/l"
+    ],
+    "body": "Standard WHO/guideline threshold for chloride taste acceptability in drinking water is 200–250 mg/L (closest option: 200 mg/L).",
+    "citation": {
+      "label": "Wikipedia — Drinking water",
+      "url": "https://en.wikipedia.org/wiki/Drinking_water"
+    },
+    "index": 1
+  },
+  "sem3_env1_2024_101502_q1_s7": {
+    "text": "As per IS: 4954-1968, the acceptable outdoor noise level for residential and business urban area is",
+    "options": [
+      "30-40 dB",
+      "35-45 dB",
+      "40-50 dB",
+      "50-60 dB"
+    ],
+    "body": "As per IS 4954, acceptable outdoor noise level for residential/business urban areas is 40–50 dB.",
+    "citation": {
+      "label": "Wikipedia — Noise pollution",
+      "url": "https://en.wikipedia.org/wiki/Noise_pollution"
+    },
+    "index": 2
+  },
+  "sem3_env1_2024_101502_q1_s8": {
+    "text": "An automobile emits CO = 2.5 g/km. If a car runs for 80 km/day, calculate total CO emitted in a week.",
+    "options": [
+      "2 kg",
+      "4 kg",
+      "6 kg",
+      "8 kg"
+    ],
+    "body": "Ungraded because the exact computed answer is missing from the options: \\(2.5\\text{ g/km} \\times 80\\text{ km/day} \\times 7\\text{ days} = 1400\\text{ g} = 1.4\\text{ kg}\\) of CO per week.",
+    "citation": {
+      "label": "Wikipedia — Carbon monoxide",
+      "url": "https://en.wikipedia.org/wiki/Carbon_monoxide"
+    }
+  },
+  "sem3_env1_2024_101502_q1_s9": {
+    "text": "What is the most common secondary pollutant in automobile emissions?",
+    "options": [
+      "CO",
+      "PAN",
+      "NO",
+      "SO_(2)"
+    ],
+    "body": "PAN (peroxyacetyl nitrate) is a major secondary photochemical pollutant formed from automobile NOₓ and hydrocarbon emissions. CO, NO, and SO₂ are primary pollutants.",
+    "citation": {
+      "label": "Wikipedia — Peroxyacetyl nitrate",
+      "url": "https://en.wikipedia.org/wiki/Peroxyacetyl_nitrate"
+    },
+    "index": 1
+  },
+  "sem3_env1_2024_101502_q1_s10": {
+    "text": "A dBA scale is:",
+    "options": [
+      "Logarithmic weighted scale for human hearing",
+      "Scale used only for machines",
+      "Absolute sound level",
+      "Digital acoustic balance"
+    ],
+    "body": "dBA is the A-weighted logarithmic decibel scale tailored to approximate the frequency sensitivity of the human ear.",
+    "citation": {
+      "label": "Wikipedia — A-weighting",
+      "url": "https://en.wikipedia.org/wiki/A-weighting"
+    },
+    "index": 0
+  },
+  "sem3_env1_2025_101502_q1_s1": {
+    "text": "The distribution mains are designed for",
+    "options": [
+      "maximum daily demand",
+      "maximum hourly demand",
+      "average daily demand",
+      "maximum hourly demand on maximum day"
+    ],
+    "body": "Water distribution mains are designed to meet the maximum hourly demand on the maximum day (or maximum daily demand plus fire demand, whichever is greater).",
+    "citation": {
+      "label": "Wikipedia — Water supply network",
+      "url": "https://en.wikipedia.org/wiki/Water_supply_network"
+    },
+    "index": 3
+  },
+  "sem3_env1_2025_101502_q1_s2": {
+    "text": "Orthotolidine test is used for determination of",
+    "options": [
+      "dissolved oxygen",
+      "residual chlorine",
+      "biochemical oxygen demand",
+      "dose of coagulant"
+    ],
+    "body": "The orthotolidine test determines residual chlorine concentration in treated water.",
+    "citation": {
+      "label": "Wikipedia — Orthotolidine",
+      "url": "https://en.wikipedia.org/wiki/Orthotolidine"
+    },
+    "index": 1
+  },
+  "sem3_env1_2025_101502_q1_s3": {
+    "text": "Period of cleaning of slow sand filters is about",
+    "options": [
+      "24 to 48 hours",
+      "10 to 12 days",
+      "2 to 3 months",
+      "1 to 2 years"
+    ],
+    "body": "Slow sand filters are typically cleaned by scraping the top sand layer roughly once every 2 to 3 months.",
+    "citation": {
+      "label": "Wikipedia — Slow sand filter",
+      "url": "https://en.wikipedia.org/wiki/Slow_sand_filter"
+    },
+    "index": 2
+  },
+  "sem3_env1_2025_101502_q1_s4": {
+    "text": "Which of the following air pollution control device has maximum efficiency?",
+    "options": [
+      "Spray tower",
+      "Wet cyclonic scrubber",
+      "Dynamic precipitator",
+      "Electrostatic precipitator"
+    ],
+    "body": "Electrostatic precipitators (ESPs) achieve the highest fine-particulate removal efficiency (often 99%+) among the listed air pollution control devices.",
+    "citation": {
+      "label": "Wikipedia — Electrostatic precipitator",
+      "url": "https://en.wikipedia.org/wiki/Electrostatic_precipitator"
+    },
+    "index": 3
+  },
+  "sem3_env1_2025_101502_q1_s5": {
+    "text": "The maximum permissible limit of fluoride in drinking water is",
+    "options": [
+      "1 mg/l",
+      "1.5 mg/l",
+      "5 mg/l",
+      "10 mg/l"
+    ],
+    "body": "Under IS 10500, the maximum permissible limit of fluoride in drinking water (in the absence of an alternate source) is 1.5 mg/L (acceptable limit: 1.0 mg/L).",
+    "citation": {
+      "label": "Wikipedia — Fluoride",
+      "url": "https://en.wikipedia.org/wiki/Fluoride"
+    },
+    "index": 1
+  },
+  "sem3_env1_2025_101502_q1_s6": {
+    "text": "The dissolved oxygen level in natural unpolluted water at normal temperature is found to be of the order of",
+    "options": [
+      "1 mg/l",
+      "10 mg/l",
+      "100 mg/l",
+      "1000 mg/l"
+    ],
+    "body": "At normal ambient temperatures (~15–20 °C), clean natural surface water holds roughly 9–10 mg/L of dissolved oxygen.",
+    "citation": {
+      "label": "Wikipedia — Dissolved oxygen",
+      "url": "https://en.wikipedia.org/wiki/Dissolved_oxygen"
+    },
+    "index": 1
+  },
+  "sem3_env1_2025_101502_q1_s7": {
+    "text": "As compared to geometric increase method of forecasting population, arithmetical increase method gives",
+    "options": [
+      "lesser value",
+      "higher value",
+      "same value",
+      "accurate value"
+    ],
+    "body": "Because the arithmetical increase method assumes constant additive growth rather than compounding percentage growth, it predicts lower future population values than the geometric increase method.",
+    "citation": {
+      "label": "Wikipedia — Water supply",
+      "url": "https://en.wikipedia.org/wiki/Water_supply"
+    },
+    "index": 0
+  },
+  "sem3_env1_2025_101502_q1_s8": {
+    "text": "The pipe which is installed in the house drainage to preserve the water seal of traps is called",
+    "options": [
+      "vent pipe",
+      "Anti-siphonage pipe",
+      "waste pipe",
+      "soil pipe"
+    ],
+    "body": "An anti-siphonage pipe maintains atmospheric pressure on the downstream side of fixture traps to preserve the water seal against siphonage.",
+    "citation": {
+      "label": "Wikipedia — Water supply network",
+      "url": "https://en.wikipedia.org/wiki/Water_supply_network"
+    },
+    "index": 1
+  },
+  "sem3_env1_2025_101502_q1_s9": {
+    "text": "The velocity of flow of water in sedimentation tank is about",
+    "options": [
+      "5 to 10 cm/s",
+      "15 to 30 cm/min",
+      "15 to 30 cm/s",
+      "15 to 30 cm/hr"
+    ],
+    "body": "In horizontal-flow sedimentation tanks, the typical design flow velocity is kept low—about 15 to 30 cm/min—so flocs can settle without scouring.",
+    "citation": {
+      "label": "Wikipedia — Sedimentation (water treatment)",
+      "url": "https://en.wikipedia.org/wiki/Sedimentation_(water_treatment)"
+    },
+    "index": 1
+  },
+  "sem3_env1_2025_101502_q1_s10": {
+    "text": "What type of plume behaviour occurs during super-adiabatic (unstable) atmospheric conditions?",
+    "options": [
+      "Looping plume",
+      "Fanning plume",
+      "Coning plume",
+      "Lofting plume"
+    ],
+    "body": "Under super-adiabatic (strongly unstable) atmospheric lapse rates, thermal eddies oscillate plumes sharply up and down, producing a looping plume.",
+    "citation": {
+      "label": "Wikipedia — Atmospheric dispersion modeling",
+      "url": "https://en.wikipedia.org/wiki/Atmospheric_dispersion_modeling"
+    },
+    "index": 0
   }
 }
