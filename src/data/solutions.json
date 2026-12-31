@@ -66528,5 +66528,229 @@
       "label": "Wikipedia — DC motor",
       "url": "https://en.wikipedia.org/wiki/DC_motor"
     }
+  },
+  "sem1_math1_2024_29_q2_s1": {
+    "text": "What is the difference between a vector space and a subspace? Illustrate with examples.",
+    "body": "**Vector Space:** A non-empty set $V$ over a field $F$ equipped with vector addition and scalar multiplication satisfying all 10 axioms (closure, associativity, commutativity, identity, inverse, distributivity, etc.). Example: $\\mathbb{R}^3$.\n**Subspace:** A non-empty subset $W \\subseteq V$ that is itself a vector space under the same operations. It suffices to check: (1) $\\vec{0} \\in W$, (2) closed under addition ($u + v \\in W$), and (3) closed under scalar multiplication ($cu \\in W$). Example: the $xy$-plane $\\{(x,y,0)\\}$ is a subspace of $\\mathbb{R}^3$, whereas the plane $x = 1$ is **not** (missing $\\vec{0}$).",
+    "citation": {
+      "label": "Wikipedia — Linear subspace",
+      "url": "https://en.wikipedia.org/wiki/Linear_subspace"
+    }
+  },
+  "sem1_math1_2024_29_q2_s2": {
+    "text": "Define and explain rank, row space, and column space of a matrix with examples.",
+    "body": "- **Row Space:** Span of the rows of $A$ (dimension = row rank).\n- **Column Space:** Span of the columns of $A$, equal to the image/range of $T(x)=Ax$ (dimension = column rank).\n- **Rank of $A$:** Common dimension of row space and column space, equal to the number of non-zero rows (pivots) in row-echelon form.\n- **Example:** $A = \\begin{bmatrix}1&2\\\\2&4\\end{bmatrix}$ has $\\operatorname{rank}(A) = 1$; row space = $\\operatorname{span}\\{(1,2)\\}$, column space = $\\operatorname{span}\\{(1,2)^T\\}$.",
+    "citation": {
+      "label": "Wikipedia — Rank–nullity theorem",
+      "url": "https://en.wikipedia.org/wiki/Rank%E2%80%93nullity_theorem"
+    }
+  },
+  "sem1_math1_2024_29_q3_s1": {
+    "text": "Explain the Cayley-Hamilton Theorem and verify it for a 2x2 matrix.",
+    "body": "**Cayley–Hamilton Theorem:** Every square matrix $A$ satisfies its own characteristic equation $p(\\lambda) = \\det(A - \\lambda I) = 0$.\n**Verification for $A = \\begin{bmatrix}2&1\\\\1&2\\end{bmatrix}$:**\n- Characteristic polynomial: $\\det\\begin{bmatrix}2-\\lambda&1\\\\1&2-\\lambda\\end{bmatrix} = \\lambda^2 - 4\\lambda + 3$.\n- Compute $A^2 - 4A + 3I = \\begin{bmatrix}5&4\\\\4&5\\end{bmatrix} - \\begin{bmatrix}8&4\\\\4&8\\end{bmatrix} + \\begin{bmatrix}3&0\\\\0&3\\end{bmatrix} = \\begin{bmatrix}0&0\\\\0&0\\end{bmatrix}$. $\\checkmark$",
+    "citation": {
+      "label": "Wikipedia — Cayley–Hamilton theorem",
+      "url": "https://en.wikipedia.org/wiki/Cayley%E2%80%93Hamilton_theorem"
+    }
+  },
+  "sem1_math1_2024_29_q3_s2": {
+    "text": "Define and compute the Jacobian for transformation \\( x = u + v \\) of \\( u - v \\).",
+    "body": "**Jacobian:** For $x(u,v), y(u,v)$, the Jacobian determinant is $J = \\dfrac{\\partial(x,y)}{\\partial(u,v)} = \\begin{vmatrix}x_u & x_v\\\\y_u & y_v\\end{vmatrix}$.\nFor the transformation $x = u + v$, $y = u - v$ *(reading \"of $u - v$\" as $y = u - v$)*:\n$$J = \\begin{vmatrix}1 & 1\\\\1 & -1\\end{vmatrix} = -1 - 1 = \\mathbf{-2}$$",
+    "citation": {
+      "label": "Wikipedia — Jacobian matrix and determinant",
+      "url": "https://en.wikipedia.org/wiki/Jacobian_matrix_and_determinant"
+    }
+  },
+  "sem1_math1_2024_29_q4_s1": {
+    "text": "Explain the Gauss-Jordan method for finding the inverse of a matrix with an example.",
+    "body": "**Gauss–Jordan Method:** Augment $[A \\mid I]$ and apply elementary row operations until the left block becomes $I$; the right block becomes $A^{-1}$.\n**Example:** $A = \\begin{bmatrix}2&1\\\\1&1\\end{bmatrix}$:\n$$\\left[\\begin{array}{cc|cc}2&1&1&0\\\\1&1&0&1\\end{array}\\right] \\xrightarrow{R_1\\leftrightarrow R_2} \\left[\\begin{array}{cc|cc}1&1&0&1\\\\2&1&1&0\\end{array}\\right] \\xrightarrow{R_2\\leftarrow R_2-2R_1} \\left[\\begin{array}{cc|cc}1&1&0&1\\\\0&-1&1&-2\\end{array}\\right] \\to \\left[\\begin{array}{cc|cc}1&0&1&-1\\\\0&1&-1&2\\end{array}\\right]$$\nHence $A^{-1} = \\begin{bmatrix}1&-1\\\\-1&2\\end{bmatrix}$.",
+    "citation": {
+      "label": "Wikipedia — Gaussian elimination",
+      "url": "https://en.wikipedia.org/wiki/Gaussian_elimination"
+    }
+  },
+  "sem1_math1_2024_29_q4_s2": {
+    "text": "Define Hermitian, Skew-Hermitian, and Unitary matrices. Provide examples for each.",
+    "body": "Let $A^\\dagger = (\\overline{A})^T$ denote the conjugate transpose of complex square matrix $A$:\n- **Hermitian:** $A^\\dagger = A$ (real eigenvalues, orthogonal eigenvectors). Example: $\\begin{bmatrix}2 & 1+i\\\\1-i & 3\\end{bmatrix}$.\n- **Skew-Hermitian:** $A^\\dagger = -A$ (purely imaginary or zero eigenvalues). Example: $\\begin{bmatrix}i & 2\\\\-2 & 0\\end{bmatrix}$.\n- **Unitary:** $A^\\dagger A = A A^\\dagger = I$ ($|\\lambda| = 1$, preserves inner product). Example: $\\frac{1}{\\sqrt{2}}\\begin{bmatrix}1 & i\\\\i & 1\\end{bmatrix}$.",
+    "citation": {
+      "label": "Wikipedia — Hermitian matrix",
+      "url": "https://en.wikipedia.org/wiki/Hermitian_matrix"
+    }
+  },
+  "sem1_math1_2024_29_q5_s1": {
+    "text": "Explain and prove the Rank-Nullity theorem.",
+    "body": "**Rank–Nullity Theorem:** For a linear map $T: V \\to W$ where $\\dim V = n < \\infty$:\n$$\\mathbf{\\operatorname{rank}(T) + \\operatorname{nullity}(T) = \\dim V}$$\n**Proof:** Let $\\{v_1,\\dots,v_k\\}$ be a basis for $\\ker(T)$ ($\\operatorname{nullity} = k$). Extend it to a basis $\\{v_1,\\dots,v_k, u_1,\\dots,u_r\\}$ of $V$ ($k + r = n$). Then $\\{T(u_1),\\dots,T(u_r)\\}$ spans $\\operatorname{im}(T)$ (since $T(v_i)=0$) and is linearly independent (if $\\sum c_j T(u_j) = 0$, then $\\sum c_j u_j \\in \\ker T$, forcing all $c_j = 0$). Thus $\\operatorname{rank}(T) = r$, so $r + k = n$. $\\blacksquare$",
+    "citation": {
+      "label": "Wikipedia — Rank–nullity theorem",
+      "url": "https://en.wikipedia.org/wiki/Rank%E2%80%93nullity_theorem"
+    }
+  },
+  "sem1_math1_2024_29_q5_s2": {
+    "text": "Describe the method of finding eigenvalues and eigenvectors of a matrix.",
+    "body": "**Method to Find Eigenvalues & Eigenvectors of $n \\times n$ Matrix $A$:**\n1. Form the characteristic equation $\\det(A - \\lambda I) = 0$.\n2. Solve the degree-$n$ polynomial for all eigenvalues $\\lambda_i$.\n3. For each $\\lambda_i$, solve the homogeneous system $(A - \\lambda_i I)\\mathbf{v} = \\mathbf{0}$ for non-zero eigenvectors $\\mathbf{v}$ (basis of the null space).",
+    "citation": {
+      "label": "Wikipedia — Eigenvalues and eigenvectors",
+      "url": "https://en.wikipedia.org/wiki/Eigenvalues_and_eigenvectors"
+    }
+  },
+  "sem1_math1_2024_29_q6_s1": {
+    "text": "State and prove Rolle's Theorem with a graphical example.",
+    "body": "**Rolle's Theorem:** If $f$ is continuous on $[a,b]$, differentiable on $(a,b)$, and $f(a)=f(b)$, then there exists at least one $c \\in (a,b)$ with $f'(c) = 0$.\n**Proof:** By the Extreme Value Theorem, $f$ attains its max $M$ and min $m$ on $[a,b]$. If $M = m$, $f$ is constant so $f'(c) = 0$ everywhere. Otherwise at least one extremum occurs at an interior point $c \\in (a,b)$; by Fermat's theorem, $f'(c) = 0$.\n**Example:** $f(x) = x(x-2)$ on $[0,2]$ has $f(0)=f(2)=0$ and horizontal tangent at $c = 1$.",
+    "citation": {
+      "label": "Wikipedia — Rolle's theorem",
+      "url": "https://en.wikipedia.org/wiki/Rolle%27s_theorem"
+    }
+  },
+  "sem1_math1_2024_29_q6_s2": {
+    "text": "Define Beta and Gamma functions. Derive the relation between them.",
+    "body": "- **Gamma Function:** $\\Gamma(n) = \\int_0^\\infty x^{n-1} e^{-x}\\,dx$ ($n > 0$).\n- **Beta Function:** $B(m,n) = \\int_0^1 x^{m-1}(1-x)^{n-1}\\,dx$ ($m,n > 0$).\n**Relation:** Write $\\Gamma(m)\\Gamma(n) = 4\\int_0^\\infty\\int_0^\\infty u^{2m-1}v^{2n-1}e^{-(u^2+v^2)}\\,du\\,dv$. Switch to polar coordinates ($u = r\\cos\\theta, v = r\\sin\\theta$):\n$$\\Gamma(m)\\Gamma(n) = \\left(2\\int_0^\\infty r^{2(m+n)-1}e^{-r^2}\\,dr\\right)\\left(2\\int_0^{\\pi/2}\\cos^{2m-1}\\theta\\sin^{2n-1}\\theta\\,d\\theta\\right) = \\Gamma(m+n)\\,B(m,n)$$\nHence $\\mathbf{B(m,n) = \\dfrac{\\Gamma(m)\\Gamma(n)}{\\Gamma(m+n)}}$.",
+    "citation": {
+      "label": "Wikipedia — Beta function",
+      "url": "https://en.wikipedia.org/wiki/Beta_function"
+    }
+  },
+  "sem1_math1_2024_29_q7_s1": {
+    "text": "Derive the Taylor series for a function of two variables.",
+    "body": "**Taylor Series of $f(x, y)$ about $(a, b)$:** Set $h = x - a$, $k = y - b$, and define $g(t) = f(a + th, b + tk)$. Expand $g(t)$ in a 1D Maclaurin series and evaluate at $t = 1$ using the chain rule $g'(t) = (h\\partial_x + k\\partial_y)f$:\n$$f(a+h, b+k) = f(a,b) + (h f_x + k f_y) + \\frac{1}{2!}(h^2 f_{xx} + 2hk f_{xy} + k^2 f_{yy}) + \\cdots$$",
+    "citation": {
+      "label": "Wikipedia — Taylor series",
+      "url": "https://en.wikipedia.org/wiki/Taylor_series"
+    }
+  },
+  "sem1_math1_2024_29_q7_s2": {
+    "text": "Solve a maxima-ratum problem using second derivative test.",
+    "body": "**Second Derivative Test Example (maxima/minima):** Find extrema of $f(x,y) = x^2 + y^2 - 4x - 2y + 5$.\n- Critical point: $f_x = 2x - 4 = 0$, $f_y = 2y - 2 = 0 \\implies (2, 1)$.\n- Discriminant: $D = f_{xx} f_{yy} - f_{xy}^2 = (2)(2) - 0 = 4 > 0$ and $f_{xx} = 2 > 0$.\n- Conclusion: **Local (and global) minimum** at $(2, 1)$ with $f(2,1) = 0$. *(Reading \"maxima-ratum\" as maxima–minima.)*",
+    "citation": {
+      "label": "Wikipedia — Taylor series",
+      "url": "https://en.wikipedia.org/wiki/Taylor_series"
+    }
+  },
+  "sem1_math1_2024_29_q8_s1": {
+    "text": "Evaluate a double integral to find area under a curve.",
+    "body": "**Area Under a Curve by Double Integral (Illustrative Example):** Area bounded by $y = x^2$, the $x$-axis, and $x = 2$:\n$$A = \\int_0^2 \\int_0^{x^2} 1\\,dy\\,dx = \\int_0^2 x^2\\,dx = \\left[\\frac{x^3}{3}\\right]_0^2 = \\mathbf{\\frac{8}{3}\\text{ sq. units}}$$",
+    "citation": {
+      "label": "Wikipedia — Solid of revolution",
+      "url": "https://en.wikipedia.org/wiki/Solid_of_revolution"
+    }
+  },
+  "sem1_math1_2024_29_q8_s2": {
+    "text": "Convert a double integral into polar coordinates and evaluate.",
+    "body": "**Converting a Double Integral to Polar Coordinates (Illustrative Example):** Evaluate $I = \\iint_D e^{-(x^2+y^2)}\\,dx\\,dy$ over the unit disk $x^2 + y^2 \\le 1$.\nSubstitute $x = r\\cos\\theta$, $y = r\\sin\\theta$, $dx\\,dy = r\\,dr\\,d\\theta$:\n$$I = \\int_0^{2\\pi}\\int_0^1 e^{-r^2} r\\,dr\\,d\\theta = 2\\pi\\left[-\\frac{1}{2}e^{-r^2}\\right]_0^1 = \\mathbf{\\pi(1 - e^{-1})}$$",
+    "citation": {
+      "label": "Wikipedia — Jacobian matrix and determinant",
+      "url": "https://en.wikipedia.org/wiki/Jacobian_matrix_and_determinant"
+    }
+  },
+  "sem1_math1_2024_30_q2_s1": {
+    "text": "Show that the Gamma function satisfies \\( \\Gamma(n+1)=n! \\) For positive integers n.",
+    "body": "Integrate by parts: $\\Gamma(n+1) = \\int_0^\\infty x^n e^{-x}\\,dx = \\left[-x^n e^{-x}\\right]_0^\\infty + n\\int_0^\\infty x^{n-1} e^{-x}\\,dx = n\\Gamma(n)$.\nBase case: $\\Gamma(1) = \\int_0^\\infty e^{-x}\\,dx = 1 = 0!$.\nBy mathematical induction, $\\mathbf{\\Gamma(n+1) = n!}$ for all positive integers $n$. $\\blacksquare$",
+    "citation": {
+      "label": "Wikipedia — Gamma function",
+      "url": "https://en.wikipedia.org/wiki/Gamma_function"
+    }
+  },
+  "sem1_math1_2024_30_q2_s2": {
+    "text": "Find the volume of the solid obtained by rotating the curve \\( y=x^{2} \\) about the x-axis from \\( x=0 \\) to \\( x=a \\).",
+    "body": "Volume by disk method rotating $y = x^2$ about the $x$-axis on $[0, a]$:\n$$V = \\pi\\int_0^a y^2\\,dx = \\pi\\int_0^a x^4\\,dx = \\mathbf{\\frac{\\pi a^5}{5}\\text{ cubic units}}$$",
+    "citation": {
+      "label": "Wikipedia — Solid of revolution",
+      "url": "https://en.wikipedia.org/wiki/Solid_of_revolution"
+    }
+  },
+  "sem1_math1_2024_30_q3_s1": {
+    "text": "Evaluate the improper integral \\( \\int_{0}^{\\infty}e^{-ax}\\sin bx~dx \\) where \\( a&gt;0 \\) and \\( b&gt;0 \\).",
+    "body": "Evaluate $I = \\int_0^\\infty e^{-ax}\\sin(bx)\\,dx$ ($a > 0, b > 0$). Using the imaginary part of $\\int_0^\\infty e^{-(a-ib)x}\\,dx = \\frac{1}{a - ib} = \\frac{a + ib}{a^2 + b^2}$:\n$$I = \\mathbf{\\frac{b}{a^2 + b^2}}$$",
+    "citation": {
+      "label": "Wikipedia — Gamma function",
+      "url": "https://en.wikipedia.org/wiki/Gamma_function"
+    }
+  },
+  "sem1_math1_2024_30_q3_s2": {
+    "text": "Let \\( f(x)=x(x-3)^{2}, x\\in\\mathbb{R} \\).<br/> i. Show that f is continuous on [0,3] and differentiable on (0,3).<br/> ii. Verify that \\( f(0)=f(3) \\).<br/> iii. Use Rolle's Theorem to show that there exists at least one c in (0,3) such that \\( f^{\\prime}(c)=0 \\). Find the value of c.",
+    "body": "Given $f(x) = x(x-3)^2$:\n- **(i)** $f$ is a polynomial, so it is continuous on $[0, 3]$ and differentiable on $(0, 3)$.\n- **(ii)** $f(0) = 0$ and $f(3) = 0 \\implies f(0) = f(3)$.\n- **(iii)** By Rolle's Theorem, $\\exists c \\in (0,3)$ with $f'(c) = 0$. Differentiating: $f'(x) = (x-3)^2 + 2x(x-3) = 3(x-1)(x-3) = 0$. Inside $(0, 3)$, **$\\mathbf{c = 1}$**.",
+    "citation": {
+      "label": "Wikipedia — Rolle's theorem",
+      "url": "https://en.wikipedia.org/wiki/Rolle%27s_theorem"
+    }
+  },
+  "sem1_math1_2024_30_q4_s1": {
+    "text": "Evaluate the limit \\( \\lim_{x\\rightarrow0}\\frac{\\tan x-x}{x^{3}} \\). Provide a detailed step-by-step application of L'Hôpital's rule.",
+    "body": "Form is $\\frac{0}{0}$. Apply L'Hôpital's rule repeatedly:\n$$\\lim_{x\\to 0}\\frac{\\tan x - x}{x^3} = \\lim_{x\\to 0}\\frac{\\sec^2 x - 1}{3x^2} = \\lim_{x\\to 0}\\frac{2\\sec^2 x\\tan x}{6x} = \\lim_{x\\to 0}\\frac{2\\sec^2 x\\tan^2 x + 2\\sec^4 x}{6} = \\frac{2}{6} = \\mathbf{\\frac{1}{3}}$$",
+    "citation": {
+      "label": "Wikipedia — L'Hôpital's rule",
+      "url": "https://en.wikipedia.org/wiki/L%27H%C3%B4pital%27s_rule"
+    }
+  },
+  "sem1_math1_2024_30_q4_s2": {
+    "text": "Consider the function \\( f(x)=x^{3}-6x^{2}+9x+5 \\).<br/> 1. Find the critical points of f by solving \\( f^{\\prime}(x)=0 \\).<br/> 2. Determine the nature (local maximum or minimum) of each critical point using the second derivative test.<br/> 3. Find the absolute maximum and minimum of f on the closed interval [0, 5].",
+    "body": "Given $f(x) = x^3 - 6x^2 + 9x + 5$ on $[0, 5]$:\n1. **Critical points:** $f'(x) = 3x^2 - 12x + 9 = 3(x-1)(x-3) = 0 \\implies \\mathbf{x = 1,\\; x = 3}$.\n2. **Second derivative test ($f''(x) = 6x - 12$):**\n   - $f''(1) = -6 < 0 \\implies$ **local maximum** at $x = 1$ ($f(1) = 9$).\n   - $f''(3) = +6 > 0 \\implies$ **local minimum** at $x = 3$ ($f(3) = 5$).\n3. **Absolute extrema on $[0, 5]$:** $f(0) = 5$, $f(1) = 9$, $f(3) = 5$, $f(5) = 25$.\n   - **Absolute maximum:** **$25$** at $x = 5$.\n   - **Absolute minimum:** **$5$** at $x = 0$ and $x = 3$.",
+    "citation": {
+      "label": "Wikipedia — Taylor series",
+      "url": "https://en.wikipedia.org/wiki/Taylor_series"
+    }
+  },
+  "sem1_math1_2024_30_q5_s1": {
+    "text": "Consider the series \\( \\Sigma_{n=1}^{\\infty}\\frac{(-1)^{n}\\sqrt{n}}{n+1} \\).<br/> (i) Use the Alternating Series Test to show that the series converges.<br/> (ii) Determine whether the series converges absolutely or only conditionally.",
+    "body": "Series: $\\sum_{n=1}^{\\infty} \\frac{(-1)^n \\sqrt{n}}{n+1}$, with $b_n = \\frac{\\sqrt{n}}{n+1} > 0$.\n- **(i) Alternating Series Test:** (1) $\\lim_{n\\to\\infty} b_n = 0$; (2) For $g(x) = \\frac{x^{1/2}}{x+1}$, $g'(x) = \\frac{1 - x}{2x^{1/2}(x+1)^2} < 0$ for all $x > 1$, so $b_n$ is strictly decreasing for $n \\ge 1$. Hence the series **converges**.\n- **(ii) Absolute vs. Conditional:** Compare $|a_n| = \\frac{\\sqrt{n}}{n+1}$ with $\\frac{1}{\\sqrt{n}}$: $\\lim_{n\\to\\infty}\\frac{|a_n|}{1/\\sqrt{n}} = 1$. Since $\\sum n^{-1/2}$ diverges ($p = \\frac{1}{2} \\le 1$), the series diverges absolutely → **conditionally convergent**.",
+    "citation": {
+      "label": "Wikipedia — Alternating series test",
+      "url": "https://en.wikipedia.org/wiki/Alternating_series_test"
+    }
+  },
+  "sem1_math1_2024_30_q5_s2": {
+    "text": "Write the Maclaurin series for \\( \\sin x \\) up to (and including) the \\( x^{5} \\) term. Derive the Maclaurin series for \\( \\ln(1+x) \\) and state its interval of convergence.",
+    "body": "- **Maclaurin series for $\\sin x$ up to $x^5$:** $\\mathbf{\\sin x = x - \\dfrac{x^3}{6} + \\dfrac{x^5}{120} + O(x^7)}$.\n- **Derivation for $\\ln(1+x)$:** Integrate $\\frac{1}{1+t} = 1 - t + t^2 - t^3 + \\cdots$ ($|t|<1$) from $0$ to $x$:\n$$\\ln(1+x) = x - \\frac{x^2}{2} + \\frac{x^3}{3} - \\frac{x^4}{4} + \\cdots = \\sum_{n=1}^{\\infty} \\frac{(-1)^{n-1} x^n}{n}$$\n- **Interval of convergence:** **$(-1, 1]$** (converges conditionally at $x = 1$, diverges at $x = -1$).",
+    "citation": {
+      "label": "Wikipedia — Taylor series",
+      "url": "https://en.wikipedia.org/wiki/Taylor_series"
+    }
+  },
+  "sem1_math1_2024_30_q6_s1": {
+    "text": "Consider the function \\( f(x)=x \\), \\( 0<x< (that=\"\" [-\\pi,\\pi]=\"\" \\(=\"\" \\)=\"\" \\)).=\"\" \\).<=\"\" \\pi=\"\" a=\"\" are=\"\" as=\"\" b_{n}=\"\\frac{2(-1)^{n+1}}{n}\" be=\"\" by=\"\" coefficients=\"\" expanded=\"\" extension=\"\" f(x)=\"\" fourier=\"\" given=\"\" is=\"\" is,=\"\" odd=\"\" of=\"\" onto=\"\" p=\"\" series=\"\" show=\"\" sine=\"\" that=\"\" the=\"\" to=\"\" which=\"\"> </x<>",
+    "body": "For the odd extension of $f(x) = x$ from $(0, \\pi)$ onto $[-\\pi, \\pi]$: $a_0 = 0$ and $a_n = 0$ for all $n$.\n$$b_n = \\frac{2}{\\pi}\\int_0^{\\pi} x\\sin(nx)\\,dx = \\frac{2}{\\pi}\\left[-\\frac{x\\cos nx}{n} + \\frac{\\sin nx}{n^2}\\right]_0^{\\pi} = \\frac{2(-1)^{n+1}}{n}$$\nHence the Fourier sine series is $\\displaystyle x = 2\\sum_{n=1}^{\\infty} \\frac{(-1)^{n+1}}{n}\\sin(nx)$. *(Note: digitized stem had malformed HTML around `<x<`.)*",
+    "citation": {
+      "label": "Wikipedia — Fourier series",
+      "url": "https://en.wikipedia.org/wiki/Fourier_series"
+    }
+  },
+  "sem1_math1_2024_30_q6_s2": {
+    "text": "Let \\( A=\\begin{bmatrix}1&amp;2&amp;3\\\\ 0&amp;1&amp;4\\\\ 5&amp;6&amp;0\\end{bmatrix} \\).<br/> i. Compute the determinant of A to verify whether A is invertible.<br/> ii. Find the inverse of A.<br/> iii. Determine the rank of A and use the Rank-Nullity theorem to find the nullity of the associated linear transformation \\( T:\\mathbb{R}^{3}\\rightarrow\\mathbb{R}^{3} \\) defined by \\( T(x)=Ax \\).",
+    "body": "Given $A = \\begin{bmatrix}1&2&3\\\\0&1&4\\\\5&6&0\\end{bmatrix}$.\n- **(i) Determinant:** $\\det(A) = 1(0 - 24) - 2(0 - 20) + 3(0 - 5) = -24 + 40 - 15 = \\mathbf{1 \\ne 0}$ → **invertible**.\n- **(ii) Inverse (adjugate / Gauss–Jordan):**\n$$A^{-1} = \\begin{bmatrix}-24 & 18 & 5\\\\20 & -15 & -4\\\\-5 & 4 & 1\\end{bmatrix}$$\n- **(iii) Rank & Nullity:** Since $A$ is invertible, $\\mathbf{\\operatorname{rank}(A) = 3}$, and by Rank–Nullity: $\\operatorname{nullity}(T) = 3 - 3 = \\mathbf{0}$.",
+    "citation": {
+      "label": "Wikipedia — Rank–nullity theorem",
+      "url": "https://en.wikipedia.org/wiki/Rank%E2%80%93nullity_theorem"
+    }
+  },
+  "sem1_math1_2024_30_q7_s1": {
+    "text": "Let \\( M=\\begin{bmatrix}2&amp;1\\\\ 1&amp;2\\end{bmatrix} \\).<br/> i. Show that M is symmetric.<br/> ii. Find the eigenvalues and corresponding eigenvectors of M.<br/> iii. Diagonalize M: that is, express it in the form \\( M=PDP^{-1} \\) where D is diagonal.",
+    "body": "Given $M = \\begin{bmatrix}2&1\\\\1&2\\end{bmatrix}$.\n- **(i) Symmetric:** $M^T = \\begin{bmatrix}2&1\\\\1&2\\end{bmatrix} = M$. $\\checkmark$\n- **(ii) Eigenvalues & Eigenvectors:** $\\det(M-\\lambda I) = (2-\\lambda)^2 - 1 = (\\lambda-3)(\\lambda-1) = 0 \\implies \\mathbf{\\lambda_1 = 3,\\; \\lambda_2 = 1}$.\n  - For $\\lambda_1 = 3$: $\\mathbf{v}_1 = \\begin{bmatrix}1\\\\1\\end{bmatrix}$.\n  - For $\\lambda_2 = 1$: $\\mathbf{v}_2 = \\begin{bmatrix}1\\\\-1\\end{bmatrix}$.\n- **(iii) Diagonalization:** $P = \\begin{bmatrix}1&1\\\\1&-1\\end{bmatrix}$, $D = \\begin{bmatrix}3&0\\\\0&1\\end{bmatrix}$, $P^{-1} = \\frac{1}{2}\\begin{bmatrix}1&1\\\\1&-1\\end{bmatrix}$, so $M = PDP^{-1}$.",
+    "citation": {
+      "label": "Wikipedia — Diagonalizable matrix",
+      "url": "https://en.wikipedia.org/wiki/Diagonalizable_matrix"
+    }
+  },
+  "sem1_math1_2024_30_q7_s2": {
+    "text": "Find and classify the critical points of the function \\( f(x,y)=x^{3}-3xy \\).",
+    "body": "Given $f(x,y) = x^3 - 3xy$.\n- First partials: $f_x = 3x^2 - 3y = 0$, $f_y = -3x = 0 \\implies x = 0, y = 0$. Only critical point: **$(0, 0)$**.\n- Second partials at $(0, 0)$: $f_{xx} = 0$, $f_{yy} = 0$, $f_{xy} = -3$.\n- Discriminant: $D = f_{xx}f_{yy} - f_{xy}^2 = 0 - 9 = -9 < 0 \\implies$ **saddle point** at $(0, 0)$.",
+    "citation": {
+      "label": "Wikipedia — Taylor series",
+      "url": "https://en.wikipedia.org/wiki/Taylor_series"
+    }
+  },
+  "sem1_math1_2024_30_q8_s1": {
+    "text": "Find the maximum and minimum values of \\( f(x,y)=x+2y \\) subject to the constraint \\( g(x,y)=x^{2}-9=0 \\).",
+    "body": "**Constraint Note:** Under the **literal printed constraint** $g(x,y) = x^2 - 9 = 0$, we have $x = \\pm 3$ while $y \\in \\mathbb{R}$ is completely free. Thus $f(\\pm 3, y) = \\pm 3 + 2y$ is **unbounded above and below** (no finite maximum or minimum exists).\n*(If the constraint was intended as the circle $x^2 + y^2 - 9 = 0$, Lagrange multipliers give $\\nabla f = (1, 2) = \\lambda(2x, 2y)$, yielding **max $= 3\\sqrt{5}$** and **min $= -3\\sqrt{5}$**.)*",
+    "citation": {
+      "label": "Wikipedia — Lagrange multiplier",
+      "url": "https://en.wikipedia.org/wiki/Lagrange_multiplier"
+    }
+  },
+  "sem1_math1_2024_30_q8_s2": {
+    "text": "Consider the series \\( \\sum_{n=2}^{\\infty}\\frac{1}{n(\\ln n)^{p}}, p&gt;0 \\).<br/> (i) Show that the function \\( f(x)=\\frac{1}{x(\\ln x)^{p}}, x\\ge2 \\) is positive, continuous, and decreasing.<br/> (ii) Use the Integral Test to determine for which values of p the series converges.",
+    "body": "Given $f(x) = \\dfrac{1}{x(\\ln x)^p}$ for $x \\ge 2$, $p > 0$.\n- **(i)** On $[2, \\infty)$: $x > 0$ and $\\ln x > 0$, so $f(x)$ is **positive** and **continuous**. Since both $x$ and $(\\ln x)^p$ strictly increase, their product increases and $f(x)$ is strictly **decreasing**.\n- **(ii) Integral Test:** Substitute $u = \\ln x$, $du = dx/x$:\n$$\\int_2^\\infty \\frac{dx}{x(\\ln x)^p} = \\int_{\\ln 2}^\\infty \\frac{du}{u^p}$$\nThis converges if and only if **$\\mathbf{p > 1}$** (diverges for $0 < p \\le 1$).",
+    "citation": {
+      "label": "Wikipedia — Integral test for convergence",
+      "url": "https://en.wikipedia.org/wiki/Integral_test_for_convergence"
+    }
   }
 }

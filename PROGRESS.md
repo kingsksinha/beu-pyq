@@ -11,13 +11,13 @@ Run `npm test` (or `node scripts/audit_answers.mjs`) to reproduce:
 | Examination papers | 508 | 508 | 0 |
 | Subjects | 125 | 125 | 0 |
 | Total subquestions | 12,738 | 12,738 | 0 |
-| Total `src/data/solutions.json` entries | **4,902** | 4,864 | +38 |
+| Total `src/data/solutions.json` entries | **4,930** | 4,902 | +28 |
 | Referenced MCQ answers | **3,731** | 3,731 | 0 |
-| Referenced written answers | **964** | 926 | +38 |
+| Referenced written answers | **992** | 964 | +28 |
 | Referenced but ungraded MCQs | **207** | 207 | 0 |
 | Unverified study notes | **0** | 0 | 0 |
 | Missing question statements | 110 | 110 | 0 |
-| Missing solutions | **7,726** | 7,764 | -38 |
+| Missing solutions | **7,698** | 7,726 | -28 |
 
 Note: Solutions are academically referenced study solutions, not official BEU answer keys.
 
@@ -26,7 +26,10 @@ Note: Solutions are academically referenced study solutions, not official BEU an
 ### Lint Cleanup (`32c8426`) — 0 Warnings, 0 Errors
 - Fixed all 14 pre-existing `oxlint` warnings across `scripts/audit_math_formatting.cjs`, `scripts/extract_data.cjs`, `scripts/verify_app.cjs`, `src/utils/formatters.ts`, `src/context/ThemeContext.tsx`, `src/pages/BookmarksPage.tsx`, `src/pages/HistoryPage.tsx`, `src/pages/PracticeModePage.tsx`, and `src/components/search/SearchModal.tsx`.
 
-### Written Batch 94 (current) — 38 Basic Electrical Engineering (2021) Solutions (100% of `bee`!)
+### Written Batch 95 (current) — 28 Engineering Mathematics-1 (2024) Solutions
+- **`sem1_math1_2024_29`** (14/14) & **`sem1_math1_2024_30`** (14/14): Vector space vs subspace, rank/row/column space, Cayley–Hamilton, Jacobian, Gauss–Jordan inverse, Hermitian/Skew-Hermitian/Unitary, Rank–Nullity proof, eigenvalues/eigenvectors, Rolle's theorem, Beta–Gamma relation, two-variable Taylor series, double/polar integrals, $\Gamma(n+1)=n!$, solid of revolution, $\int_0^\infty e^{-ax}\sin bx\,dx = b/(a^2+b^2)$, L'Hôpital limit (`1/3`), absolute extrema (`25` / `5`), Alternating Series Test (conditional convergence), Maclaurin series, Fourier sine series, 3×3 matrix inverse (`det = 1`, verified in Node), symmetric diagonalization, saddle point `(0,0)`, Lagrange constraint note (literal `x^2 - 9 = 0` unbounded vs circular `±3√5`), and Integral Test (`p > 1`). All 17 new Wikipedia citation URLs verified HTTP 200.
+
+### Written Batch 94 (`9c2df9d`) — 38 Basic Electrical Engineering (2021) Solutions (100% of `bee`!)
 - **`sem1_bee_2021_88`** (23/23) & **`sem1_bee_2021_89`** (15/15): Self-inductance (`55.13 mH`), complex impedance/power (`13.70-j3.20 Ω`, `2250 W`), Q-factor, 3-phase star/delta (`1.458 A / 127.62 W` and `4.375 A / 382.87 W`), admittance conversion (`12+j16 Ω` series, `33.33 / 25 Ω` parallel), transformer core loss scaling (`1300 / 1400 / 2700 W`), primary induced emf (`965.21 V`), 6-pole IM efficiency (`83.76%`), magnetic ring flux (`0.314 mWb`), force on conductor (`0.625 N`), shunt resistor (`6 Ω`), 4-pole lap DC motor torque/power (`1909.86 N·m`, `116.23 kW`), 4-pole IM output & rotor loss (`30.16 kW`, `1350.88 W`), synchronous vs induction comparison, CCA, earthing, and DC series motor no-load runaway. Flagged inconsistent printed data on `88_q3_s1`, missing stator loss on `89_q7_s1`, and missing circuit figures on `89_q2_s1/s3`.
 - **Milestone:** **100%** of all non-empty questions across **`iwd`, `pp`, `pps`, `math2`, `phy`, and `bee`** are now solved! **4,902 total solutions!**
 
