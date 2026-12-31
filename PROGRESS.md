@@ -11,13 +11,13 @@ Run `npm test` (or `node scripts/audit_answers.mjs`) to reproduce:
 | Examination papers | 508 | 508 | 0 |
 | Subjects | 125 | 125 | 0 |
 | Total subquestions | 12,738 | 12,738 | 0 |
-| Total `src/data/solutions.json` entries | **5,262** | 5,223 | +39 |
+| Total `src/data/solutions.json` entries | **5,316** | 5,262 | +54 |
 | Referenced MCQ answers | **3,731** | 3,731 | 0 |
-| Referenced written answers | **1,324** | 1,285 | +39 |
+| Referenced written answers | **1,378** | 1,324 | +54 |
 | Referenced but ungraded MCQs | **207** | 207 | 0 |
 | Unverified study notes | **0** | 0 | 0 |
 | Missing question statements | 110 | 110 | 0 |
-| Missing solutions | **7,366** | 7,405 | -39 |
+| Missing solutions | **7,312** | 7,366 | -54 |
 
 Note: Solutions are academically referenced study solutions, not official BEU answer keys.
 
@@ -26,7 +26,11 @@ Note: Solutions are academically referenced study solutions, not official BEU an
 ### Lint Cleanup (`32c8426`) — 0 Warnings, 0 Errors
 - Fixed all 14 pre-existing `oxlint` warnings across `scripts/audit_math_formatting.cjs`, `scripts/extract_data.cjs`, `scripts/verify_app.cjs`, `src/utils/formatters.ts`, `src/context/ThemeContext.tsx`, `src/pages/BookmarksPage.tsx`, `src/pages/HistoryPage.tsx`, `src/pages/PracticeModePage.tsx`, and `src/components/search/SearchModal.tsx`.
 
-### Written Batch 104 (current) — 39 Elements of Mechanical Engineering (2016, 2025, 2026) Solutions
+### Written Batch 105 (current) — 54 Elements of Mechanical Engineering (2014–2015) Solutions (100% of `eme`!)
+- **`sem1_eme_2014_93`** (18/18), **`sem1_eme_2015_91`** (18/18), **`sem1_eme_2015_92`** (18/18): Polytropic compression (`n = 1.337`, `W = -11.88 kJ`), 4-cyl 2-stroke engine bore/stroke (`62.04 mm / 93.05 mm`; flagged missing CV), constant-volume air heating (`Q = 323.55 kJ`, `P2 = 428.84 kPa`), steam heating (~`120 kJ/kg`), Janata biogas plant, wind turbines, impulse & compounded steam turbines, Bell–Coleman & VAR cycles, economiser, blast furnace vs cupola, Fe–Fe₃C diagram, hydel surge tank & draft tube, moderator & control rods, and TR/COP. Flagged missing `v2` on `2015_91 q3_s1` honestly without fabricating.
+- **MILESTONE:** **100%** of all non-empty questions across **10 first-year subjects: `iwd`, `pp`, `pps`, `math1`, `math2`, `phy`, `bee`, `electronics`, `egd`, and `eme`!** **5,316 total solutions (1,378 written answers)!**
+
+### Written Batch 104 (`359e255`) — 39 Elements of Mechanical Engineering (2016, 2025, 2026) Solutions
 - **`sem1_eme_2026_100204`** (17/17), **`sem1_eme_2025_4`** (2/2), **`sem1_eme_2016_90`** (20/20): Renewable/non-renewable & biomass, thermodynamic system/equilibrium, isothermal + isobaric compression work (`-6.24 - 4.50 = -10.74 kJ`), boilers (fire/water tube, mountings vs accessories, IBR, circulation, water-level indicator), VCR vs VAR, air-conditioning, closed-cycle gas turbine, Otto cycle efficiency derivation, 2-stroke vs 4-stroke, nuclear/thermal/hydro power plants, ferrous vs non-ferrous, carbon steels, hardness/strength/toughness/resilience, annealing/quenching/tempering, and case-hardening. All 28 Wikipedia citation URLs verified HTTP 200.
 
 ### Written Batch 103 (`aac9b9a`) — 51 Engineering Graphics & Design (2019–2022) Solutions (100% of `egd`!)

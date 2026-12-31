@@ -69408,5 +69408,437 @@
       "label": "Wikipedia — Carbon steel",
       "url": "https://en.wikipedia.org/wiki/Carbon_steel"
     }
+  },
+  "sem1_eme_2014_93_q1_s1": {
+    "text": "Give two examples of primary sources of energy.",
+    "body": "**Two Examples of Primary Energy Sources:** **Coal** (or crude oil/natural gas) and **solar radiation** (or wind/hydro).",
+    "citation": {
+      "label": "Wikipedia — Renewable energy",
+      "url": "https://en.wikipedia.org/wiki/Renewable_energy"
+    }
+  },
+  "sem1_eme_2014_93_q1_s7": {
+    "text": "How many degrees a crankshaft rotates in completing the cycle of two-stroke engine?",
+    "body": "**Answer: $360^\\circ$ (one complete revolution)** of the crankshaft completes one full cycle of a two-stroke engine.",
+    "citation": {
+      "label": "Wikipedia — Internal combustion engine",
+      "url": "https://en.wikipedia.org/wiki/Internal_combustion_engine"
+    }
+  },
+  "sem1_eme_2014_93_q2_s1": {
+    "text": "Explain the merits and demerits of renewable and non-renewable sources of energy.",
+    "body": "- **Renewable Energy:** Merits — inexhaustible, minimal operational carbon/pollution, low fuel cost. Demerits — intermittent output, higher upfront capital/storage cost, site-dependent.\n- **Non-Renewable Energy:** Merits — high energy density, dispatchable 24/7, mature infrastructure. Demerits — finite reserves, heavy greenhouse emissions, air pollution, volatile fuel prices.",
+    "citation": {
+      "label": "Wikipedia — Renewable energy",
+      "url": "https://en.wikipedia.org/wiki/Renewable_energy"
+    }
+  },
+  "sem1_eme_2014_93_q2_s2": {
+    "text": "What is the origin of biomass energy? Give the main advantages and disadvantages of biomass energy.",
+    "body": "**Origin of Biomass:** Solar energy stored chemically in plants and organic waste via **photosynthesis**.\n- **Advantages:** Renewable, locally available, utilizes agricultural/animal waste, near carbon-neutral over short cycles.\n- **Disadvantages:** Lower energy density than fossil fuels, seasonal supply, storage/transport bulk, potential indoor smoke if burned inefficiently.",
+    "citation": {
+      "label": "Wikipedia — Biomass",
+      "url": "https://en.wikipedia.org/wiki/Biomass"
+    }
+  },
+  "sem1_eme_2014_93_q3_s1": {
+    "text": "Differentiate between the following:<br/>(i) Intensive and Extensive property<br/>(ii) Point and Path function",
+    "body": "- **(i) Intensive vs. Extensive:** Intensive properties are **independent of mass** ($P, T, \\rho$); extensive properties **scale with mass** ($V, U, H, S$).\n- **(ii) Point vs. Path Function:** Point functions depend only on the **end states** ($U, H, S, P, T$ — exact differentials); path functions depend on the **process path** taken ($Q, W$ — inexact differentials).",
+    "citation": {
+      "label": "Wikipedia — Thermodynamics",
+      "url": "https://en.wikipedia.org/wiki/Thermodynamics"
+    }
+  },
+  "sem1_eme_2014_93_q3_s2": {
+    "text": "A mass of gas is compressed in a quasi-static process from 80 kPa, 0.1 m\\(^3\\) to 0.4 MPa, 0.03 m\\(^3\\). Assuming that the pressure and volume are related by \\(pv^n = \\) constant, find the work done by the gas system.",
+    "body": "**Given:** $p_1 = 80\\text{ kPa}$, $v_1 = 0.1\\text{ m}^3$, $p_2 = 400\\text{ kPa}$ ($0.4\\text{ MPa}$), $v_2 = 0.03\\text{ m}^3$.\n- **Polytropic index $n$:** $n = \\dfrac{\\ln(p_2/p_1)}{\\ln(v_1/v_2)} = \\dfrac{\\ln(400/80)}{\\ln(0.1/0.03)} = \\dfrac{\\ln 5}{\\ln 3.333} = \\mathbf{1.337}$.\n- **Work done by the gas:** $W = \\dfrac{p_1 v_1 - p_2 v_2}{n - 1} = \\dfrac{(80)(0.1) - (400)(0.03)}{1.3368 - 1} = \\dfrac{-4}{0.3368} = \\mathbf{-11.88\\text{ kJ}}$ (**11.88 kJ done ON the gas**).",
+    "citation": {
+      "label": "Wikipedia — First law of thermodynamics",
+      "url": "https://en.wikipedia.org/wiki/First_law_of_thermodynamics"
+    }
+  },
+  "sem1_eme_2014_93_q4_s1": {
+    "text": "Classify the different types of boilers. Differentiate between fire-tube and water-tube boilers.",
+    "body": "**Classification:** By tube contents (fire-tube vs. water-tube), furnace position (internally vs. externally fired), circulation (natural vs. forced), pressure (low/medium/high), and axis (vertical/horizontal).\n- **Fire-tube:** Flue gas inside tubes, low–medium pressure, slow steam raising (Cochran, Lancashire).\n- **Water-tube:** Water inside tubes, high/supercritical pressure, rapid large-scale output (Babcock–Wilcox, Stirling).",
+    "citation": {
+      "label": "Wikipedia — Boiler",
+      "url": "https://en.wikipedia.org/wiki/Boiler"
+    }
+  },
+  "sem1_eme_2014_93_q4_s2": {
+    "text": "Classify mountings into safety fittings and control fittings. Explain with neat sketch any one of each.",
+    "body": "- **Safety Fittings:** Safety valve (spring-loaded/dead-weight — vents excess steam above MAWP), fusible plug (melts if water drops dangerously low), water-level indicator.\n- **Control Fittings:** Pressure gauge (Bourdon tube — reads drum pressure), steam stop valve (controls steam flow to turbine/header), feed check valve (one-way water inlet), blow-off cock (drains sludge).",
+    "citation": {
+      "label": "Wikipedia — Boiler",
+      "url": "https://en.wikipedia.org/wiki/Boiler"
+    }
+  },
+  "sem1_eme_2014_93_q5_s1": {
+    "text": "Derive an expression for air standard efficiency of Otto cycle.",
+    "body": "For Otto cycle with compression ratio $r = V_1/V_2$: $Q_s = mc_v(T_3 - T_2)$, $Q_r = mc_v(T_4 - T_1)$, and $T_2/T_1 = T_3/T_4 = r^{\\gamma-1}$. Hence:\n$$\\mathbf{\\eta_{\\text{Otto}} = 1 - \\frac{1}{r^{\\gamma - 1}}}$$",
+    "citation": {
+      "label": "Wikipedia — Otto cycle",
+      "url": "https://en.wikipedia.org/wiki/Otto_cycle"
+    }
+  },
+  "sem1_eme_2014_93_q5_s2": {
+    "text": "Differentiate between two-stroke and four-stroke engines.",
+    "body": "- **2-stroke:** 1 power stroke per crankshaft rev, ports instead of valves, higher power-to-weight, lower thermal efficiency.\n- **4-stroke:** 1 power stroke per 2 revs, poppet valves, heavier, **higher efficiency and cleaner exhaust**.",
+    "citation": {
+      "label": "Wikipedia — Internal combustion engine",
+      "url": "https://en.wikipedia.org/wiki/Internal_combustion_engine"
+    }
+  },
+  "sem1_eme_2014_93_q6_s1": {
+    "text": "With neat sketch, explain briefly the working principle of an impulse turbine.",
+    "body": "**Impulse Steam Turbine (De Laval):** **Entire pressure drop occurs in fixed stationary nozzles**, converting enthalpy into high-velocity steam jets. The jet strikes curved **moving rotor blades** at constant pressure, changing momentum direction to generate pure **impulse torque**.",
+    "citation": {
+      "label": "Wikipedia — Steam turbine",
+      "url": "https://en.wikipedia.org/wiki/Steam_turbine"
+    }
+  },
+  "sem1_eme_2014_93_q6_s2": {
+    "text": "Write the application of gas turbine. What are the advantages and disadvantages of gas turbine over IC engine?",
+    "body": "**Applications:** Aircraft jet propulsion, combined-cycle & peak-load power plants, marine propulsion, pipeline compressors.\n- **Advantages over IC engine:** Continuous rotation (minimal vibration), much higher power-to-weight, fewer moving parts, multi-fuel flexibility.\n- **Disadvantages:** Lower part-load efficiency, higher exhaust temperatures, expensive heat-resistant turbine alloys.",
+    "citation": {
+      "label": "Wikipedia — Brayton cycle",
+      "url": "https://en.wikipedia.org/wiki/Brayton_cycle"
+    }
+  },
+  "sem1_eme_2014_93_q7_s1": {
+    "text": "Why is steam condenser used in thermal power plant?",
+    "body": "**Why a Steam Condenser is Used in Thermal Power Plants:**\n1. Creates a **low-pressure vacuum** at the turbine exhaust, increasing the enthalpy drop and net turbine work/efficiency.\n2. Recovers condensed **pure treated feedwater** to recirculate directly to the boiler, reducing makeup water and scaling costs.",
+    "citation": {
+      "label": "Wikipedia — Rankine cycle",
+      "url": "https://en.wikipedia.org/wiki/Rankine_cycle"
+    }
+  },
+  "sem1_eme_2014_93_q7_s2": {
+    "text": "Describe with neat sketch the construction and working of a nuclear power plant.",
+    "body": "**Nuclear Power Plant:** Fission of $^{235}\\text{U}$ inside the reactor core (controlled by boron/cadmium **control rods** and slowed by **moderator** water/graphite) heats primary coolant → steam generator produces steam → drives steam turbine + generator → condenser/cooling tower returns feedwater. Concrete containment dome shields radiation.",
+    "citation": {
+      "label": "Wikipedia — Nuclear power plant",
+      "url": "https://en.wikipedia.org/wiki/Nuclear_power_plant"
+    }
+  },
+  "sem1_eme_2014_93_q8_s1": {
+    "text": "Explain Bell-Coleman air refrigeration cycle.",
+    "body": "**Bell–Coleman (Reversed Brayton) Air Refrigeration Cycle:** Uses air as working fluid in 4 steps:\n1. **Isentropic compression** (raises $P, T$).\n2. **Isobaric cooling** (rejects heat to surroundings).\n3. **Isentropic expansion** (drops $T$ sharply below room temp).\n4. **Isobaric heat absorption** (cools the refrigerated space). Widely used in **aircraft cabin cooling**.",
+    "citation": {
+      "label": "Wikipedia — Heat pump and refrigeration cycle",
+      "url": "https://en.wikipedia.org/wiki/Heat_pump_and_refrigeration_cycle"
+    }
+  },
+  "sem1_eme_2014_93_q8_s2": {
+    "text": "Explain with neat sketch, the working of vapour compression refrigeration system.",
+    "body": "**VCR System:** Four stages in closed loop: **Evaporator** (liquid boils, absorbs $Q_L$) → **Compressor** (adds work $W$, raises $P, T$) → **Condenser** (rejects $Q_H$, condenses to liquid) → **Expansion valve** (throttles pressure/temperature down).",
+    "citation": {
+      "label": "Wikipedia — Vapor-compression refrigeration",
+      "url": "https://en.wikipedia.org/wiki/Vapor-compression_refrigeration"
+    }
+  },
+  "sem1_eme_2014_93_q9_s1": {
+    "text": "What is plain carbon steel? Give classification of plain carbon steels with their important properties.",
+    "body": "**Plain Carbon Steel:** Iron–carbon alloy with negligible other alloying elements.\n1. **Low-carbon / Mild (<0.25% C):** Ductile, weldable (structural steel, sheets).\n2. **Medium-carbon (0.25–0.60% C):** Balanced strength/toughness (shafts, gears, rails).\n3. **High-carbon (0.60–1.50% C):** Very hard, wear-resistant (cutting tools, springs, dies).",
+    "citation": {
+      "label": "Wikipedia — Carbon steel",
+      "url": "https://en.wikipedia.org/wiki/Carbon_steel"
+    }
+  },
+  "sem1_eme_2014_93_q9_s2": {
+    "text": "What are the objectives of heat treatment? Explain the heat treatment process by tempering.",
+    "body": "**Objectives:** Improve hardness/wear resistance, strength, toughness, relieve internal stresses, refine grains, and enhance machinability.\n**Tempering:** Reheating quenched (martensitic, brittle) steel **below the lower critical temperature ($150\\text{–}650^\\circ\\text{C}$)** followed by cooling—relieves brittleness and internal stresses while restoring toughness.",
+    "citation": {
+      "label": "Wikipedia — Heat treating",
+      "url": "https://en.wikipedia.org/wiki/Heat_treating"
+    }
+  },
+  "sem1_eme_2015_91_q1_s4": {
+    "text": "Mach number is defined as ______",
+    "body": "**Answer:** The **ratio of flow (or object) speed to the local speed of sound** in the medium: $M = \\dfrac{v}{a}$.",
+    "citation": {
+      "label": "Wikipedia — Thermodynamics",
+      "url": "https://en.wikipedia.org/wiki/Thermodynamics"
+    }
+  },
+  "sem1_eme_2015_91_q1_s5": {
+    "text": "Equivalent evaporation of a boiler is defined as ______",
+    "body": "**Answer:** The equivalent mass of dry saturated steam evaporated **from and at $100^\\circ\\text{C}$** per kg of fuel (at standard latent heat $h_{fg} = 2257\\text{ kJ/kg}$): $E_e = \\dfrac{m_s(h - h_f)}{2257}$.",
+    "citation": {
+      "label": "Wikipedia — Boiler",
+      "url": "https://en.wikipedia.org/wiki/Boiler"
+    }
+  },
+  "sem1_eme_2015_91_q2_s1": {
+    "text": "What is wind power plant? Define the types of windmill.",
+    "body": "**Wind Power Plant:** Converts kinetic energy of moving air into electricity via rotor blades, gearbox, and generator ($P = \\frac{1}{2}\\rho A v^3 C_p$).\n**Types of Windmills:** (1) **Horizontal-Axis Wind Turbine (HAWT)** — dominant for utility power; (2) **Vertical-Axis Wind Turbine (VAWT)** — Darrieus (eggbeater) and Savonius (drag-type), omnidirectional.",
+    "citation": {
+      "label": "Wikipedia — Renewable energy",
+      "url": "https://en.wikipedia.org/wiki/Renewable_energy"
+    }
+  },
+  "sem1_eme_2015_91_q2_s2": {
+    "text": "Explain the construction and working of a Janata Model Gobar Gas Plant.",
+    "body": "**Janata Model Gobar Gas (Biogas) Plant:** Fixed-dome underground brick/masonry **digester** with an **inlet mixing tank** (cow dung + water slurry), an **outlet displacement tank**, and a gas valve at the dome crown. Anaerobic bacteria ferment slurry into methane-rich biogas ($sim 55\\text{–}65\\%\\text{ CH}_4$); rising gas pressure pushes spent slurry into the outlet tank, maintaining nearly self-regulating gas supply.",
+    "citation": {
+      "label": "Wikipedia — Biomass",
+      "url": "https://en.wikipedia.org/wiki/Biomass"
+    }
+  },
+  "sem1_eme_2015_91_q3_s1": {
+    "text": "A fluid system undergoes a non-flow frictionless process following the pressure-volume relation as \\(p = 5 / v + 1.5\\), where \\(p\\) is in bar and \\(v\\) is in m\\(^3\\). During the process, the volume changes from 0.15 m\\(^3\\) and the system rejects 45 kJ of heat. Determine the—<br/>(i) change in internal energy;<br/>(ii) change in enthalpy.",
+    "body": "**Missing Final Volume Note:** The digitized statement gives initial volume $v_1 = 0.15\\text{ m}^3$ and heat rejected $Q = -45\\text{ kJ}$, but omits the **final volume $v_2$** (*\"volume changes from $0.15\\text{ m}^3$\"*). No $v_2$ is fabricated.\n**General Formulas (with $p = 5/v + 1.5$ bar, $1\\text{ bar} = 100\\text{ kPa}$):**\n- $W = 100\\int_{v_1}^{v_2}\\left(\\frac{5}{v} + 1.5\\right)dv = 500\\ln\\!\\left(\\frac{v_2}{v_1}\\right) + 150(v_2 - v_1)\\text{ kJ}$\n- $\\Delta U = Q - W = -45 - W$\n- $\\Delta H = \\Delta U + 100(p_2 v_2 - p_1 v_1) = \\Delta U + 150(v_2 - v_1)$.",
+    "citation": {
+      "label": "Wikipedia — First law of thermodynamics",
+      "url": "https://en.wikipedia.org/wiki/First_law_of_thermodynamics"
+    }
+  },
+  "sem1_eme_2015_91_q3_s2": {
+    "text": "1 kg of steam at 8 bar, entropy 6.55 kJ/kg-K, is heated reversibly at constant pressure until the temperature is 200 °C. Calculate the heat supplied and show on a \\(T-S\\) diagram the area which represents the heat flow.",
+    "body": "**Constant-Pressure Reversible Heating of 1 kg Steam (8 bar, $s_1 = 6.55\\text{ kJ/(kg}\\cdot\\text{K)} \\to 200^\\circ\\text{C}$):**\nAt $p = 8\\text{ bar}$, standard steam tables give $T_{\\text{sat}} \\approx 170.4^\\circ\\text{C}$, $s_f \\approx 2.046$, $s_g \\approx 6.663$, $h_f \\approx 721$, $h_{fg} \\approx 2048\\text{ kJ/kg}$.\n- Initial dryness: $x_1 = \\frac{s_1 - s_f}{s_g - s_f} \\approx \\frac{6.55 - 2.046}{4.617} \\approx 0.9755 \\implies h_1 \\approx 2719\\text{ kJ/kg}$.\n- At $8\\text{ bar}, 200^\\circ\\text{C}$ (superheated): $h_2 \\approx 2839\\text{ kJ/kg}$.\n- **Heat supplied:** $q = h_2 - h_1 \\approx \\mathbf{120\\text{ kJ/kg}}$ *(represented by the area under the isobar curve on the $T$–$s$ diagram)*.",
+    "citation": {
+      "label": "Wikipedia — Thermodynamics",
+      "url": "https://en.wikipedia.org/wiki/Thermodynamics"
+    }
+  },
+  "sem1_eme_2015_91_q4_s1": {
+    "text": "Explain boiler mountings and accessories. Sketch any two.",
+    "body": "- **Mountings (safety):** Water-level indicator, Bourdon pressure gauge, safety valve, fusible plug, steam stop valve, feed check valve.\n- **Accessories (efficiency):** Economiser (preheats feedwater), air preheater (preheats combustion air), superheater (superheats steam), feed pump.",
+    "citation": {
+      "label": "Wikipedia — Boiler",
+      "url": "https://en.wikipedia.org/wiki/Boiler"
+    }
+  },
+  "sem1_eme_2015_91_q4_s2": {
+    "text": "Enumerate the factors which should be considered while selecting a boiler.",
+    "body": "**Boiler Selection Factors:** Working steam pressure & required output rate, fuel type & availability, feedwater quality, floor space & headroom, load fluctuations, initial vs. operating cost, thermal efficiency, safety/IBR compliance, and maintenance access.",
+    "citation": {
+      "label": "Wikipedia — Boiler",
+      "url": "https://en.wikipedia.org/wiki/Boiler"
+    }
+  },
+  "sem1_eme_2015_91_q5_s1": {
+    "text": "A 4-cylinder two-stroke cycle petrol engine develops 30 kW at 2500 r.p.m. The mean effective pressure on each piston is 8 bar and mechanical efficiency is 80%. Calculate the diameter and stroke of each cylinder of stroke to bore ratio 1.5. Also calculate the fuel consumption of the engine, if brake efficiency is 28%. The calorific value is in J/kg.",
+    "body": "**Given:** 4-cylinder 2-stroke engine, $BP = 30\\text{ kW}$, $N = 2500\\text{ rpm}$, $p_m = 8\\text{ bar} = 8\\times 10^5\\text{ Pa}$, $\\eta_m = 0.80$, $L/D = 1.5$.\n- Indicated power: $IP = \\dfrac{BP}{\\eta_m} = \\dfrac{30}{0.80} = \\mathbf{37.5\\text{ kW}}$.\n- Using $IP = k \\cdot p_m L A (N/60)$ with $k = 4$, $L = 1.5D$, $A = \\frac{\\pi}{4}D^2$:\n  - **Bore ($D$):** $\\mathbf{62.04\\text{ mm}}$\n  - **Stroke ($L = 1.5D$):** $\\mathbf{93.05\\text{ mm}}$\n- **Missing Calorific Value Note:** The stem omits the numerical CV (*\"The calorific value is in J/kg\"*). Once $CV$ is supplied, fuel consumption is $\\dot{m}_f = \\dfrac{BP}{\\eta_b \\cdot CV} = \\dfrac{30\\,000}{0.28 \\cdot CV}\\text{ kg/s}$.",
+    "citation": {
+      "label": "Wikipedia — Internal combustion engine",
+      "url": "https://en.wikipedia.org/wiki/Internal_combustion_engine"
+    }
+  },
+  "sem1_eme_2015_91_q5_s2": {
+    "text": "What are the two basic types of internal combustion engines? What are the fundamental differences between the two?",
+    "body": "**Two Basic Types of IC Engines:**\n1. **Spark-Ignition (SI / Petrol / Otto):** Air–fuel mixture inducted & compressed ($r \\approx 8\\text{–}11$), ignited by a **spark plug**; faster, lighter, smoother.\n2. **Compression-Ignition (CI / Diesel):** Air alone compressed strongly ($r \\approx 16\\text{–}22$), fuel injected at TDC **self-ignites**; higher thermal efficiency and torque, heavier build.",
+    "citation": {
+      "label": "Wikipedia — Internal combustion engine",
+      "url": "https://en.wikipedia.org/wiki/Internal_combustion_engine"
+    }
+  },
+  "sem1_eme_2015_91_q6_s1": {
+    "text": "Describe the working principle of thermal power plant with a neat sketch.",
+    "body": "**Thermal Power Plant:** Coal/fuel boiler generates high-pressure steam → superheater → steam turbine turns electrical generator → condenser & cooling tower condense exhaust → feed pump returns water through economiser to boiler.",
+    "citation": {
+      "label": "Wikipedia — Rankine cycle",
+      "url": "https://en.wikipedia.org/wiki/Rankine_cycle"
+    }
+  },
+  "sem1_eme_2015_91_q6_s2": {
+    "text": "Describe the working principle of nuclear power plant with a neat sketch.",
+    "body": "**Nuclear Power Plant:** Controlled fission in reactor core heats primary coolant → steam generator boils secondary water → steam turbine drives generator → condenser & cooling tower complete the loop, all housed within thick concrete radiation shielding.",
+    "citation": {
+      "label": "Wikipedia — Nuclear power plant",
+      "url": "https://en.wikipedia.org/wiki/Nuclear_power_plant"
+    }
+  },
+  "sem1_eme_2015_91_q7_s1": {
+    "text": "Differentiate clearly between open and closed air refrigeration systems.",
+    "body": "- **Open Air Refrigeration:** Air is drawn directly into the cold space, absorbs heat, and is exhausted back to atmosphere (low COP, frost/moisture problems).\n- **Closed Air Refrigeration:** Dry air circulates continuously inside sealed heat exchangers (higher pressure possible, smaller equipment, no moisture frosting).",
+    "citation": {
+      "label": "Wikipedia — Heat pump and refrigeration cycle",
+      "url": "https://en.wikipedia.org/wiki/Heat_pump_and_refrigeration_cycle"
+    }
+  },
+  "sem1_eme_2015_91_q7_s2": {
+    "text": "Enumerate the main parts of the equipment in the air-conditioning cycle.",
+    "body": "**Main Air-Conditioning Components:** Compressor, condenser, expansion device, evaporator (cooling coil), supply/return fans, air filter, humidifier/dehumidifier, thermostat/controls, and insulated ductwork.",
+    "citation": {
+      "label": "Wikipedia — Heat pump and refrigeration cycle",
+      "url": "https://en.wikipedia.org/wiki/Heat_pump_and_refrigeration_cycle"
+    }
+  },
+  "sem1_eme_2015_91_q8_s1": {
+    "text": "Name various ores of iron and explain the process of manufacturing pig iron from them.",
+    "body": "**Iron Ores:** **Hematite** ($\\text{Fe}_2\\text{O}_3$), **Magnetite** ($\\text{Fe}_3\\text{O}_4$), **Limonite**, and **Siderite** ($\\text{FeCO}_3$).\n**Pig Iron Manufacturing (Blast Furnace):** Charge alternating layers of crushed iron ore, **coke** (fuel + reducing agent), and **limestone** (flux) at the top while blowing hot air through tuyeres at the bottom. Coke burns to CO, reducing $\\text{Fe}_2\\text{O}_3 + 3\\text{CO} \\to 2\\text{Fe} + 3\\text{CO}_2$. Molten pig iron collects at the hearth beneath lighter slag.",
+    "citation": {
+      "label": "Wikipedia — Carbon steel",
+      "url": "https://en.wikipedia.org/wiki/Carbon_steel"
+    }
+  },
+  "sem1_eme_2015_91_q8_s2": {
+    "text": "Compare the construction and working of blast furnace and cupola. Explain the method of operation of cupola.",
+    "body": "- **Blast Furnace:** Very tall (~30 m) continuous reactor used to **smelt iron ore into pig iron** using hot blast air.\n- **Cupola Furnace:** Smaller vertical cylindrical shaft furnace used in foundries to **remelt pig iron and scrap** into grey **cast iron**.\n- **Cupola Operation:** Light coke bed → charge alternating pig iron, scrap, coke, and limestone → open air blast → tap molten cast iron from bottom spout and skim slag separately.",
+    "citation": {
+      "label": "Wikipedia — Casting",
+      "url": "https://en.wikipedia.org/wiki/Casting"
+    }
+  },
+  "sem1_eme_2015_91_q9_s1": {
+    "text": "Compare recrystallization in steel caused by an allotropic change and recrystallization due to cold working.",
+    "body": "- **Allotropic Recrystallization (Heating/Cooling Steel):** Triggered by **phase transformation** across critical temperatures (e.g., BCC ferrite ↔ FCC austenite at 723–910 °C); occurs even without prior cold deformation.\n- **Cold-Work Recrystallization:** Triggered by **annealing strain-hardened metal** above its recrystallization temperature ($\\approx 0.4\\text{–}0.5\\,T_m$) to nucleate new strain-free equiaxed grains with **no crystal-structure phase change**.",
+    "citation": {
+      "label": "Wikipedia — Heat treating",
+      "url": "https://en.wikipedia.org/wiki/Heat_treating"
+    }
+  },
+  "sem1_eme_2015_91_q9_s2": {
+    "text": "Draw iron-carbon equilibrium diagram and show their salient features.",
+    "body": "**Iron–Carbon ($\text{Fe–Fe}_3\text{C}$) Equilibrium Diagram — Salient Features:**\n- **Phases:** Ferrite ($\\alpha$-Fe, BCC, soft), Austenite ($\\gamma$-Fe, FCC, up to 2.1% C), Cementite ($\\text{Fe}_3\\text{C}$, hard brittle 6.67% C), Pearlite (layered $\\alpha + \\text{Fe}_3\\text{C}$).\n- **Three key invariant reactions:**\n  1. **Eutectoid:** $0.76\\%\\text{ C}, 727^\\circ\\text{C}$ ($gamma \\to \\alpha + \\text{Fe}_3\\text{C}$ pearlite).\n  2. **Eutectic:** $4.3\\%\\text{ C}, 1147^\\circ\\text{C}$ (liquid $\\to \\gamma + \\text{Fe}_3\\text{C}$ ledeburite).\n  3. **Peritectic:** $0.16\\%\\text{ C}, 1493^\\circ\\text{C}$.",
+    "citation": {
+      "label": "Wikipedia — Carbon steel",
+      "url": "https://en.wikipedia.org/wiki/Carbon_steel"
+    }
+  },
+  "sem1_eme_2015_92_q2_s1": {
+    "text": "Distinguish between conventional and non-conventional sources of energy. Give suitable examples.",
+    "body": "- **Conventional Sources:** Long-used, mostly finite fossil/hydro fuels (coal, petroleum, natural gas, large hydro).\n- **Non-Conventional Sources:** Emerging, mostly renewable clean sources (solar, wind, biomass, tidal, geothermal).",
+    "citation": {
+      "label": "Wikipedia — Renewable energy",
+      "url": "https://en.wikipedia.org/wiki/Renewable_energy"
+    }
+  },
+  "sem1_eme_2015_92_q2_s2": {
+    "text": "What are the advantages and disadvantages of liquid fuels over solid fuels?",
+    "body": "**Liquid Fuels vs. Solid Fuels:**\n- **Advantages:** Higher calorific value, clean combustion (no ash/clinker), easy storage/pumping/metering, instant start/stop control.\n- **Disadvantages:** Higher cost, greater fire/explosion hazard during storage, unpleasant odor, import vulnerability.",
+    "citation": {
+      "label": "Wikipedia — Renewable energy",
+      "url": "https://en.wikipedia.org/wiki/Renewable_energy"
+    }
+  },
+  "sem1_eme_2015_92_q3_s1": {
+    "text": "Define the following:<br/>(i) Closed, open and isolated systems<br/>(ii) Intensive and extensive property",
+    "body": "- **(i) Systems:** **Closed** (fixed mass, energy crosses); **Open** (both mass and energy cross); **Isolated** (neither mass nor energy crosses).\n- **(ii) Properties:** **Intensive** (independent of mass: $P, T, \\rho$); **Extensive** (proportional to mass: $V, U, H$).",
+    "citation": {
+      "label": "Wikipedia — Thermodynamics",
+      "url": "https://en.wikipedia.org/wiki/Thermodynamics"
+    }
+  },
+  "sem1_eme_2015_92_q3_s2": {
+    "text": "Air weighing 2.5 kg, occupying 0.8 m\\(^3\\), had a temperature of 25 °C. It was then heated at constant volume until its temperature becomes 205 °C. How much heat was transferred to the air and what was its final pressure? [\\(C_v\\) = 0.719 kJ/kg K, R = 0.287 kJ/kg K]",
+    "body": "**Given:** $m = 2.5\\text{ kg}$, $V = 0.8\\text{ m}^3$ (constant), $T_1 = 25^\\circ\\text{C} = 298.15\\text{ K}$, $T_2 = 205^\\circ\\text{C} = 478.15\\text{ K}$, $c_v = 0.719\\text{ kJ/(kg}\\cdot\\text{K)}$, $R = 0.287\\text{ kJ/(kg}\\cdot\\text{K)}$.\n- **Heat transferred:** $Q = m c_v(T_2 - T_1) = 2.5(0.719)(478.15 - 298.15) = \\mathbf{323.55\\text{ kJ}}$.\n- **Final pressure:** $P_2 = \\dfrac{m R T_2}{V} = \\dfrac{2.5(0.287)(478.15)}{0.8} = \\mathbf{428.84\\text{ kPa} \\approx 4.29\\text{ bar}}$.",
+    "citation": {
+      "label": "Wikipedia — First law of thermodynamics",
+      "url": "https://en.wikipedia.org/wiki/First_law_of_thermodynamics"
+    }
+  },
+  "sem1_eme_2015_92_q4_s1": {
+    "text": "What are the special features of good boilers?",
+    "body": "**Features of a Good Boiler:** High thermal efficiency, rapid steam generation, safe high-pressure operation, compact footprint, easy cleaning/inspection/maintenance, leak-proof joints, and good water circulation.",
+    "citation": {
+      "label": "Wikipedia — Boiler",
+      "url": "https://en.wikipedia.org/wiki/Boiler"
+    }
+  },
+  "sem1_eme_2015_92_q4_s2": {
+    "text": "Why are water-tube boilers more preferred for steam power plants?",
+    "body": "Water-tube boilers are preferred in steam power plants because they safely handle **very high pressures and temperatures** (small-diameter tubes carry less hoop stress), raise steam **rapidly**, achieve **huge capacities**, and allow easy tube replacement without dismantling a giant drum.",
+    "citation": {
+      "label": "Wikipedia — Boiler",
+      "url": "https://en.wikipedia.org/wiki/Boiler"
+    }
+  },
+  "sem1_eme_2015_92_q4_s3": {
+    "text": "Explain the working of economizer with suitable sketch.",
+    "body": "**Economiser:** A bank of vertical/horizontal steel tubes placed in the **flue-gas duct between the boiler and air preheater/chimney**. Waste heat from exiting flue gases preheats boiler **feedwater** before it enters the drum, saving ~10–15% fuel and reducing thermal shock.",
+    "citation": {
+      "label": "Wikipedia — Boiler",
+      "url": "https://en.wikipedia.org/wiki/Boiler"
+    }
+  },
+  "sem1_eme_2015_92_q5_s1": {
+    "text": "What are the advantages of steam turbine over steam engine?",
+    "body": "**Advantages of Steam Turbine over Steam Engine:** Much higher thermal efficiency, smooth continuous rotary motion (no balancing problems), far higher unit power capacity (hundreds of MW), compact size per kW, oil-free exhaust steam, and higher reliability.",
+    "citation": {
+      "label": "Wikipedia — Steam turbine",
+      "url": "https://en.wikipedia.org/wiki/Steam_turbine"
+    }
+  },
+  "sem1_eme_2015_92_q5_s2": {
+    "text": "Why is steam turbine compounded? Give reasons.",
+    "body": "**Why Steam Turbines Are Compounded:** Single-stage expansion from high boiler pressure to condenser pressure produces an impractically high rotor speed (>30,000 rpm). **Compounding** (velocity, pressure, or pressure–velocity staging) splits the drop across multiple stages to keep rotor speed practical (1500–3000 rpm) and maximize efficiency.",
+    "citation": {
+      "label": "Wikipedia — Steam turbine",
+      "url": "https://en.wikipedia.org/wiki/Steam_turbine"
+    }
+  },
+  "sem1_eme_2015_92_q5_s3": {
+    "text": "Differentiate between open-cycle gas turbine and closed-cycle gas turbine.",
+    "body": "- **Open-Cycle Gas Turbine:** Draws fresh ambient air, burns fuel internally, exhausts flue gas to atmosphere; lighter and simpler (jet engines, peaking units).\n- **Closed-Cycle Gas Turbine:** Recirculates a clean working gas through an external heat exchanger and cooler; no internal fouling, uses nuclear/solar/solid-fuel heat sources, constant high efficiency at part load.",
+    "citation": {
+      "label": "Wikipedia — Brayton cycle",
+      "url": "https://en.wikipedia.org/wiki/Brayton_cycle"
+    }
+  },
+  "sem1_eme_2015_92_q6_s1": {
+    "text": "Differentiate between SI engine and CI engine.",
+    "body": "| Feature | SI Engine (Petrol) | CI Engine (Diesel) |\n|---|---|---|\n| Cycle | Otto (constant $V$) | Diesel (constant $P$) |\n| Ignition | Spark plug | High compression self-ignition |\n| Compression ratio | 8–11 | 16–22 |\n| Efficiency & torque | Lower | **Higher** |",
+    "citation": {
+      "label": "Wikipedia — Internal combustion engine",
+      "url": "https://en.wikipedia.org/wiki/Internal_combustion_engine"
+    }
+  },
+  "sem1_eme_2015_92_q6_s2": {
+    "text": "Derive an expression for air standard efficiency of Brayton cycle.",
+    "body": "For Brayton cycle with pressure ratio $r_p = P_2/P_1$: $Q_s = mc_p(T_3 - T_2)$, $Q_r = mc_p(T_4 - T_1)$, and $T_2/T_1 = T_3/T_4 = r_p^{(\\gamma-1)/\\gamma}$.\n$$\\mathbf{\\eta_{\\text{Brayton}} = 1 - \\frac{1}{r_p^{(\\gamma - 1)/\\gamma}}}$$",
+    "citation": {
+      "label": "Wikipedia — Brayton cycle",
+      "url": "https://en.wikipedia.org/wiki/Brayton_cycle"
+    }
+  },
+  "sem1_eme_2015_92_q7_s1": {
+    "text": "Explain with a neat sketch the working of hydel power plant. What are the functions of surge tank and draft tube?",
+    "body": "**Hydel Power Plant:** Water stored in a dam flows down the **penstock** through a hydraulic turbine (Pelton/Francis/Kaplan) driving a generator, exiting via the **draft tube** to the tailrace.\n- **Surge Tank:** Absorbs dangerous **water-hammer pressure surges** when turbine gates close suddenly and supplies extra water on sudden load demand.\n- **Draft Tube:** Gradually widens below a reaction turbine to recover kinetic energy as pressure head, allowing the runner to sit safely above tailrace level.",
+    "citation": {
+      "label": "Wikipedia — Renewable energy",
+      "url": "https://en.wikipedia.org/wiki/Renewable_energy"
+    }
+  },
+  "sem1_eme_2015_92_q7_s2": {
+    "text": "What are the functions of moderators and control rod in nuclear power plant?",
+    "body": "- **Moderator (water, heavy water, graphite):** Slows fast fission neutrons down to **thermal speeds** so they sustain the $^{235}\\text{U}$ chain reaction efficiently.\n- **Control Rods (boron, cadmium, hafnium):** Strongly **absorb neutrons**; inserted or withdrawn to regulate reactor power output or perform emergency shutdown (SCRAM).",
+    "citation": {
+      "label": "Wikipedia — Nuclear power plant",
+      "url": "https://en.wikipedia.org/wiki/Nuclear_power_plant"
+    }
+  },
+  "sem1_eme_2015_92_q8_s1": {
+    "text": "Define the following:<br/>(i) Refrigeration effect<br/>(ii) Tonne of refrigeration<br/>(iii) COP",
+    "body": "- **(i) Refrigeration Effect ($Q_L$):** Amount of heat absorbed from the cold refrigerated space per unit time (or per kg of refrigerant).\n- **(ii) Tonne of Refrigeration (TR):** Cooling rate required to freeze 1 short ton of water at $0^\\circ\\text{C}$ into ice at $0^\\circ\\text{C}$ in 24 hours $= \\mathbf{3.517\\text{ kW}}$ ($211\\text{ kJ/min}$).\n- **(iii) COP (Coefficient of Performance):** $\\text{COP} = \\dfrac{\\text{Refrigeration effect}}{\\text{Work input}} = \\dfrac{Q_L}{W}$.",
+    "citation": {
+      "label": "Wikipedia — Heat pump and refrigeration cycle",
+      "url": "https://en.wikipedia.org/wiki/Heat_pump_and_refrigeration_cycle"
+    }
+  },
+  "sem1_eme_2015_92_q8_s2": {
+    "text": "Explain the working of vapour absorption system of refrigeration indicating all components.",
+    "body": "**Vapour Absorption Refrigeration (VAR) System:** Replaces the mechanical compressor with a thermal **absorber + solution pump + generator** loop (commonly $\\text{NH}_3$–water or $\\text{LiBr}$–water):\n`[Evaporator] → [Absorber] → [Solution Pump] → [Generator (heated)] → [Condenser] → [Expansion Valve] → back to Evaporator`.",
+    "citation": {
+      "label": "Wikipedia — Vapor-compression refrigeration",
+      "url": "https://en.wikipedia.org/wiki/Vapor-compression_refrigeration"
+    }
+  },
+  "sem1_eme_2015_92_q9_s1": {
+    "text": "Explain the following properties of material:<br/>(i) Ductility<br/>(ii) Hardness<br/>(iii) Toughness<br/>(iv) Resilience",
+    "body": "- **(i) Ductility:** Ability to deform plastically into thin wires under tension (measured by % elongation).\n- **(ii) Hardness:** Resistance to scratching, indentation, or abrasion.\n- **(iii) Toughness:** Energy absorbed before fracture (total area under stress–strain curve).\n- **(iv) Resilience:** Energy absorbed **elastically** and recovered fully on unloading.",
+    "citation": {
+      "label": "Wikipedia — Stress–strain curve",
+      "url": "https://en.wikipedia.org/wiki/Stress%E2%80%93strain_curve"
+    }
+  },
+  "sem1_eme_2015_92_q9_s2": {
+    "text": "Explain the heat treatment process of annealing. What are its advantages?",
+    "body": "**Annealing:** Heating metal above its critical temperature, holding uniformly to transform microstructure, and **cooling very slowly inside the furnace**.\n**Advantages:** Relieves internal stresses, softens hard/cold-worked metal, improves ductility and machinability, refines grain structure, and homogenizes composition.",
+    "citation": {
+      "label": "Wikipedia — Heat treating",
+      "url": "https://en.wikipedia.org/wiki/Heat_treating"
+    }
   }
 }
