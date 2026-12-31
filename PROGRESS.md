@@ -11,13 +11,13 @@ Run `npm test` (or `node scripts/audit_answers.mjs`) to reproduce:
 | Examination papers | 508 | 508 | 0 |
 | Subjects | 125 | 125 | 0 |
 | Total subquestions | 12,738 | 12,738 | 0 |
-| Total `src/data/solutions.json` entries | **3,884** | 3,787 | +97 |
-| Referenced MCQ answers | **3,110** | 3,018 | +92 |
+| Total `src/data/solutions.json` entries | **4,084** | 3,884 | +200 |
+| Referenced MCQ answers | **3,304** | 3,110 | +194 |
 | Referenced written answers | **585** | 585 | 0 |
-| Referenced but ungraded MCQs | **189** | 184 | +5 |
+| Referenced but ungraded MCQs | **195** | 189 | +6 |
 | Unverified study notes | **0** | 0 | 0 |
 | Missing question statements | 110 | 110 | 0 |
-| Missing solutions | **8,744** | 8,841 | -97 |
+| Missing solutions | **8,544** | 8,744 | -200 |
 
 Note: Solutions are academically referenced study solutions, not official BEU answer keys.
 
@@ -213,13 +213,27 @@ Downloaded and visually read 7 original PDFs from `Beuconnect/beu-pyq-pdfs` (`10
 - Verified numericals in Node (`6.51 m³` sand, `6.34` ≈ `6 bags` cement).
 - All 88 Wikipedia citation URLs verified HTTP 200 before writing.
 
-### Batch 56–59 (current) — 97 EMFT, Surveying, Analog Comm & Applied Thermo MCQs (**Crossed 3,880+ Total Solutions!**)
+### Batch 56–59 (`a04eaa3`) — 97 EMFT, Surveying, Analog Comm & Applied Thermo MCQs (**Crossed 3,880+ Total Solutions!**)
 - **Electromagnetic Field Theory (`emft`)**: Completed all **29/29** remaining MCQs (**28 graded**, **1 ungraded**: `2020_29_q1_s5` two identical flux-density options).
 - **Surveying (`survey`)**: Completed all **28/28** remaining MCQs (**27 graded**, **1 ungraded**: `2023_74_q1_s1` Bowditch `√L` vs `L`).
 - **Analog Communication (`anacom`)**: Completed all **20/20** remaining MCQs (**18 graded**, **2 ungraded**: `2023_2_q1_s1` NBFM `β << 1`, `s2` AM max efficiency `33.33%` missing).
 - **Applied Thermodynamics (`ath`)**: Completed all **20/20** remaining MCQs (**19 graded**, **1 ungraded**: `2022_5_q1_s9` regenerator both (a) & (b) true).
 - Verified numericals in Node (`2`, `3.645 W`, `205°`, `335°`, `4.33×10⁻⁴`, `17.24`, `COP=5`).
 - All 62 Wikipedia citation URLs verified HTTP 200 before writing.
+
+### Batch 60–69 (current) — 200 CEM, CNS, Digicom, ETC, Mech, Trans, Adcom, DSP, Geotech-2 & Heat Transfer MCQs (**Crossed 4,000+ Total Solutions!**)
+- **Construction Eng & Mgmt (`cem`)**: 20/20 (19 graded, 1 ungraded: `2022_31_q1_s9` misprinted "None of the above").
+- **Computer Network Security (`cns`)**: 20/20 (all graded).
+- **Digital Communication (`digicom`)**: 20/20 (all graded).
+- **Effective Technical Comm (`etc`)**: 20/20 (all graded).
+- **Mechanical Thermodynamics (`mech`)**: 20/20 (19 graded, 1 ungraded: `2022_36_q1_s9` missing `T` factor in `dU ≤ TdS - pdV`).
+- **Transportation Engineering (`trans`)**: 20/20 (16 graded, 4 ungraded: outdated NH length, missing decimals `0.5` & `3.92`, Enoscope & Radar both true).
+- **Advanced Communication (`adcom`)**: 20/20 (all graded).
+- **Digital Signal Processing (`dsp`)**: 20/20 (all graded).
+- **Geotechnical Engineering-2 (`geotech2`)**: 20/20 (all graded).
+- **Heat Transfer (`heat`)**: 20/20 (all graded).
+- Verified all numericals in Node (`3.5`, `25/36`, `3480`, `64.94`, `90 kJ`, `650 K`, `1 in 60`, `100 kN/m²`, `2`, `0.1 m`).
+- All Wikipedia citation URLs verified HTTP 200 before writing.
 
 ## Unresolved Diagram & Stem Issues
 - **Missing `100212` (BEE 2026) diagrams**: `Q2(a)` partial (supply voltage missing), `Q4(a)` missing, `Q5(b)` missing, `Q7(b)` missing. No alternate source found online; no values fabricated.
